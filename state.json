@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sidny-lopes-cabral-reaksiyon-gostermekte-gec-kaldim-h1586009",
    "https://www.ensonhaber.com/trump-putinin-askeri-saldirganligini-geri-cekmesini-istedim-h1586010",
    "https://www.ensonhaber.com/noah-saviolo-takimimla-gurur-duyuyorum-h1586011",
    "https://www.ensonhaber.com/bddk-baskanligina-yusuf-kenan-bagir-atandi-h1586012",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/adiyamanda-iki-grup-arasindaki-kavgada-2-kisi-yaralandi-12937-h1586505",
    "https://www.ensonhaber.com/abd-baskani-trumptan-medyaya-super-zeka-uyarisi-h1586506",
    "https://www.ensonhaber.com/sakaryada-uyusturucu-operasyonu-1-tutuklama-52087-h1586507",
-   "https://www.ensonhaber.com/turk-f-16lari-romanyada-nato-gelistirilmis-hava-polisligi-gorevini-devraldi-h1586508"
+   "https://www.ensonhaber.com/turk-f-16lari-romanyada-nato-gelistirilmis-hava-polisligi-gorevini-devraldi-h1586508",
+   "https://www.ensonhaber.com/ankarada-iki-boz-ayinin-vurulmasi-olayina-iliskin-sorusturma-h1586509"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/hatay/3680221-hatayda-ogrenciler-zimem-defteri-gelenegiyle-mahallenin-borclarini-odedi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680225-2-ilac-daha-sgknin-geri-odeme-listesine-alindi",
    "https://www.haber7.com/guncel/haber/3680226-ankarada-iki-bozayi-oldurulmustu-milli-park-muduru-gorevden-alindi",
    "https://www.haber7.com/dunya/haber/3680227-yaptirimlardan-kuresel-guce-bbc-turkiyenin-yuzde-80-yerli-savunma-basarisini-anlatti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680228-gumus-yatirimcisina-kritik-uyari-45-dolar-asilirsa-hedef-50-dolar",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3680671-tek-basina-5-gol-atip-takimina-zaferi-getirdi",
    "https://www.haber7.com/resmi-ilanlar/haber/3679795-istanbul-vakiflar-1-bolge-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3679786-giresun-3-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/guncel/haber/3680672-aracindan-inip-engelli-genci-tekme-tokat-darbetti-cezasi-agir-oldu"
+   "https://www.haber7.com/guncel/haber/3680672-aracindan-inip-engelli-genci-tekme-tokat-darbetti-cezasi-agir-oldu",
+   "https://spor.haber7.com/super-lig/haber/3680673-besnik-hasiden-galibiyet-yorumu",
+   "https://www.haber7.com/guncel/haber/3680674-kar-istanbulun-kapisina-dayandi-valilik-gun-vererek-uyardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2338,8 +2338,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda korkunç kaza 2 kişi hayatını kaybetti",
-  "vedat muriqi fenerbahçenin kasasını doldurdu",
   "şampiyonlar liginde bruno fernandesin attığı gol viral oldu",
   "borsa günün ilk yarısında pozitif seyretti",
   "tüm tesla modellerine starlink uydu interneti geliyor elon musk tarih verdi",
@@ -3837,6 +3835,8 @@
   "türk f16ları romanyada nato geliştirilmiş hava polisliği görevini devraldı",
   "aracından inip engelli genci tekme tokat darbetti cezası ağır oldu",
   "besnik hasiden galibiyet yorumu",
-  "kar istanbulun kapısına dayandı valilik gün vererek uyardı"
+  "kar istanbulun kapısına dayandı valilik gün vererek uyardı",
+  "ankarada iki boz ayının vurulması olayına ilişkin soruşturma",
+  "erdoğanın kuran hocası ali kemal hut jandarma baskınına uğramamak için köyün girişinde gözcüler beklerdi"
  ]
 }
