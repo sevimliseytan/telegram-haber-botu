@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aydinda-funyeyle-patlatilan-cantadan-cocuk-bezi-cikti-h1586286",
    "https://www.ensonhaber.com/kocaelide-138-milyon-liralik-dolandiriciliga-28-gozalti-h1586287",
    "https://www.ensonhaber.com/beklenen-yagislar-13-milyon-gazzeliyi-tehdit-ediyor-h1586288",
    "https://www.ensonhaber.com/batmanda-supheli-canta-kontrollu-sekilde-patlatildi-h1586289",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kirklarelinde-kar-yagisi-bulgaristana-gecislerde-trafik-yogunlugu-h1586782",
    "https://www.ensonhaber.com/a-milli-erkek-basketbol-takimi-izlandayi-yikti-h1586783",
    "https://www.ensonhaber.com/eczacibasi-galatasaraya-set-vermedi-78815-h1586784",
-   "https://www.ensonhaber.com/ankara-keciorengucu-ile-kayserispor-yenisemedi-h1586785"
+   "https://www.ensonhaber.com/ankara-keciorengucu-ile-kayserispor-yenisemedi-h1586785",
+   "https://www.ensonhaber.com/fenerbahce-taraftari-kerem-akturkoglunu-islikladi-h1586786"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -1899,7 +1899,8 @@
    "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939",
    "https://www.mynet.com/magazin/rumer-willis-ten-demansla-mucadele-eden-babasi-bruce-willis-le-duygulandiran-paylasim-130100607942",
    "https://www.mynet.com/magazin/omur-usta-nin-10-bolum-fragmaninda-ortaya-cikti-o-isim-kadroda-130100607945",
-   "https://www.mynet.com/magazin/strictly-come-dancing-canli-yayininda-talihsiz-kaza-neye-ugradigini-sasirdi-130100607930"
+   "https://www.mynet.com/magazin/strictly-come-dancing-canli-yayininda-talihsiz-kaza-neye-ugradigini-sasirdi-130100607930",
+   "https://www.mynet.com/magazin/peker-acikalin-dan-yillar-sonra-olay-itiraf-130100607948"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
@@ -2366,7 +2367,8 @@
    "https://anlatilaninotesi.com.tr/20261129/fransa-ekonomisi-resesyona-girdi-borclanma-maliyetleri-yukseliyor-1110680167.html",
    "https://anlatilaninotesi.com.tr/20261129/ebola-salgininda-bilanco-agirlasiyor-can-kaybi-6-bini-asti-1110679723.html",
    "https://anlatilaninotesi.com.tr/20261129/sivasta-amator-macta-carpisan-iki-oyuncu-hastaneye-kaldirildi-1110680513.html",
-   "https://anlatilaninotesi.com.tr/20261129/a-milli-erkek-basketbol-takimi-2027-dunya-kupasi-elemelerinde-izlandayi-101-83-yendi-1110681433.html"
+   "https://anlatilaninotesi.com.tr/20261129/a-milli-erkek-basketbol-takimi-2027-dunya-kupasi-elemelerinde-izlandayi-101-83-yendi-1110681433.html",
+   "https://anlatilaninotesi.com.tr/20261129/fenerbahce-erzurumspora-karsi-3-0-kazandi-1110681963.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2402,8 +2404,6 @@
   ]
  },
  "recent_titles": [
-  "krem kutularındaki kavanoz işareti bakın ne anlama geliyor 3m 6m 12m yazıyorsa",
-  "ab liderleri 12 saat müzakere etti yine uzlaşamadı",
   "aynı apartmandaki 3 çocuğun şüpheli ölümü yıllar sonra aydınlatıldı 7 gözaltı",
   "kasım ayında ekonomik güven endeksi 984 oldu",
   "xe ebeveyn denetimi geldi işte genç hesaplar için 6 yeni özellik",
@@ -3901,6 +3901,8 @@
   "libyadan son dakika türkiye duyurusu ap kararına tokat gibi yanıt",
   "ankaranın küresel vizyonuna övgü yağdı miktadan cop31 teşekkürü",
   "ankara keçiörengücü ile kayserispor yenişemedi",
-  "fenerbahçe taraftarı kerem aktürkoğlunu ıslıkladı"
+  "fenerbahçe taraftarı kerem aktürkoğlunu ıslıkladı",
+  "peker açıkalından yıllar sonra olay itiraf",
+  "fenerbahçe erzurumspora karşı 30 kazandı"
  ]
 }
