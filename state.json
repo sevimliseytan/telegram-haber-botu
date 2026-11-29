@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/konyaspor-alanyasporu-son-dakika-penaltisiyla-yendi-h1586268",
    "https://www.ensonhaber.com/adanada-tavuk-doner-yiyen-25-ogrenci-hastanelik-oldu-h1586269",
    "https://www.ensonhaber.com/galatasarayin-milli-yildizi-yunus-akgun-evlendi-h1586270",
    "https://www.ensonhaber.com/istanbul-kucukcekmecede-evde-yasanan-patlamada-1-kisi-yaralandi-h1586271",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/motogpde-valencia-grand-prixsinin-galibi-raul-fernandez-oldu-h1586764",
    "https://www.ensonhaber.com/istanbul-catalcada-sel-66-kisi-kurtarildi-h1586765",
    "https://www.ensonhaber.com/corum-fk-taraftarlari-burak-yilmazdan-ozur-diledi-h1586766",
-   "https://www.ensonhaber.com/batmanda-kamp-atesinde-patlama-12-arkadas-panik-yasadi-h1586767"
+   "https://www.ensonhaber.com/batmanda-kamp-atesinde-patlama-12-arkadas-panik-yasadi-h1586767",
+   "https://www.ensonhaber.com/canakkalede-siddetli-ruzgar-romorku-devirdi-h1586768"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3680408-super-ligde-perde-2-macla-aciliyor-ilk-11ler-belli-oldu",
    "https://www.haber7.com/dunya/haber/3680410-atinadan-istanbula-kritik-ziyaret-tasulas-cumhurbaskani-erdogan-ile-gorusecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3680411-omur-boyu-garanti-tuzagina-1-milyon-tlyi-asan-ceza",
    "https://spor.haber7.com/fenerbahce/haber/3680412-uefa-fenerbahceden-ozur-diledi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-66-kisi-kurtarildi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680846-13-yil-ust-uste-sampiyon-olmuslardi-bayerni-deviren-efsane-takim-kume-dustu",
    "https://www.haber7.com/dunya/haber/3680847-mavi-vatanda-omuz-omuza",
-   "https://www.haber7.com/guncel/haber/3680848-muayeneye-goturulen-otomobil-muayene-olamadan-alev-topuna-dondu"
+   "https://www.haber7.com/guncel/haber/3680848-muayeneye-goturulen-otomobil-muayene-olamadan-alev-topuna-dondu",
+   "https://www.haber7.com/dunya/haber/3680847-mavi-vatanda-sarsilmaz-irade-turkiye-kktc-ikili-sat-tatbikati-tamamlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2395,10 +2395,6 @@
   ]
  },
  "recent_titles": [
-  "ünlülere uyuşturucu operasyonu 3 isim tutuklandı",
-  "enerjide tarihi gün abdli chevron ile dev imza avrupa ile 5 yıllık mutabakat",
-  "serbest piyasada döviz açılış fiyatları",
-  "yerin 4 metre altındaki üretim tesisi her gün 35 kilo topluyor",
   "japonyadan fatma şahine türkiyejaponya dostluğuna katkılarından dolayı nişan",
   "filmim temiz demek akciğerlerin sağlam olduğu anlamına gelmiyor",
   "gürcistanın derdi ne",
@@ -3894,6 +3890,10 @@
   "mavi vatanda omuz omuza",
   "muayeneye götürülen otomobil muayene olamadan alev topuna döndü",
   "ispanyada sıcak saatler erken seçimde tarihi anlar gözler pedro sancheze çevrildi",
-  "batmanda kamp ateşinde patlama 12 arkadaş panik yaşadı"
+  "batmanda kamp ateşinde patlama 12 arkadaş panik yaşadı",
+  "mavi vatanda sarsılmaz irade türkiyekktc ikili sat tatbikatı tamamlandı",
+  "bakan bolattan uyuşturucuyla mücadele mesajı",
+  "altın ne zaman yükselecek 2027de 8 bin tlyi aşabilir işte dikkat çeken senaryo",
+  "çanakkalede şiddetli rüzgar römorku devirdi"
  ]
 }
