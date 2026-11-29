@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gurcu-polisinin-iki-yuzlulugu-israil-bayragini-gormezden-geldiler-h1586062",
-   "https://www.ensonhaber.com/murat-kurumdan-tipli-vekile-tepki-istedigin-kadar-polemik-yap-onemi-yok-h1586063",
-   "https://www.ensonhaber.com/avm-kapali-otoparklarinda-lpgli-arac-yasagi-belirli-sartlarla-kalkiyor-h1586064",
-   "https://www.ensonhaber.com/suriyede-feshedilen-sdg-mensubu-ilham-ahmed-meclise-atandi-h1586065",
-   "https://www.ensonhaber.com/bilecikte-bacadan-cikan-yanginda-iki-katli-ev-yandi-h1586066",
    "https://www.ensonhaber.com/fiat-fastback-ve-grizzly-icin-opsiyon-fiyatlari-aciklandi-h1586067",
    "https://www.ensonhaber.com/murat-kurumdan-muhalefete-cop31-cevabi-turkiye-kimsenin-piyonu-olmadi-h1586068",
    "https://www.ensonhaber.com/antalyada-alevlerin-sardigi-gecekondudan-esyalarini-kurtardi-h1586069",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/ziynet-saliden-elestirilere-yanit-askin-yasi-olmaz-h1586560",
    "https://www.ensonhaber.com/dunyanin-en-degerli-50-otomotiv-sirketinden-16si-cinli-h1586561",
    "https://www.ensonhaber.com/rizede-cay-bahcesine-iha-dustu-h1586562",
-   "https://www.ensonhaber.com/polislerin-calisma-saatlerine-iliskin-yeni-duzenleme-h1586563"
+   "https://www.ensonhaber.com/polislerin-calisma-saatlerine-iliskin-yeni-duzenleme-h1586563",
+   "https://www.ensonhaber.com/the-economist-yasal-duzenlemeler-ve-sahadaki-adimlar-terorsuz-turkiye-surecini-hizlandirdi-h1586564",
+   "https://www.ensonhaber.com/sanliurfada-tofas-kamyona-carpti-1-olu-2-yarali-h1586565",
+   "https://www.ensonhaber.com/jose-mourinhodan-tartisma-yaratan-arda-guler-karari-oyundan-cikardi-real-madrid-kaybetti-h1586566",
+   "https://www.ensonhaber.com/hatayda-onundeki-aractan-dusen-para-dolu-cantayi-polise-teslim-etti-h1586567",
+   "https://www.ensonhaber.com/yerel-gazetelerde-asgari-satis-fiyati-10-yaygin-gazetelerde-30-lira-oldu-h1586568"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680255-bitliste-dereye-devrilen-otomobildeki-4-kisi-yaralandi",
-   "https://www.haber7.com/guncel/haber/3680257-eskisehirde-pompali-tufekli-saldiri-7-supheli-gozaltina-alindi",
    "https://spor.haber7.com/futbol/haber/3680256-son-dakika-super-lig-ve-1-ligde-yeni-donem-tff-yayin-ihalesinin-tarihini-acikladi",
    "https://www.haber7.com/seyahat/haber/3680258-giresunun-ozel-misafirlere-sunulan-lezzeti-tavsan-ici",
    "https://www.haber7.com/otomobil/haber/3680259-hyundai-ioniq-3-topgearcom-odullerinde-yilin-kucuk-otomobili-secildi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680709-merkezden-enflasyon-yatirim-ve-ihracat-mesaji-yatirimcilarin-bekledigi-sarti-acikladi",
    "https://www.haber7.com/guncel/haber/3680710-cevat-ozkaya-mi-sariyer-aslani-mi",
    "https://www.haber7.com/yasam/haber/3647307-kredi-karti-olanlar-dikkat-bu-hata-pahaliya-patliyor-cebinizi-yakiyor",
-   "https://www.haber7.com/guncel/haber/3680711-gaziler-sultani"
+   "https://www.haber7.com/guncel/haber/3680711-gaziler-sultani",
+   "https://spor.haber7.com/super-lig/haber/3680712-yildiz-isim-geri-donuyor-fenerbahce-erzurumspor-fk-muhtemel-11ler",
+   "https://www.haber7.com/medya/haber/3680713-gelinin-sevilen-oyuncusu-arif-nazim-nevsehiri-memleket-gibisi-yok-ile-gezdiriyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2317,7 +2317,8 @@
    "https://anlatilaninotesi.com.tr/20261129/beach-boysun-kurucu-uyesi-mike-love-hayatini-kaybetti-1110666643.html",
    "https://anlatilaninotesi.com.tr/20261129/bakan-ciftci-dolunay-projesini-anlatti-butun-birimler-bir-masa-etrafinda-olacak-18-20-dakikada-1110666911.html",
    "https://anlatilaninotesi.com.tr/20261129/ispanya-sandik-basinda-vox-francodan-sonra-bir-ilk-olabilir-1110667371.html",
-   "https://anlatilaninotesi.com.tr/20261129/fenerbahceden-aciklama-geldi-maltepedeki-stadyum-projesine-teklif-mi-gitti-1110667565.html"
+   "https://anlatilaninotesi.com.tr/20261129/fenerbahceden-aciklama-geldi-maltepedeki-stadyum-projesine-teklif-mi-gitti-1110667565.html",
+   "https://anlatilaninotesi.com.tr/20261129/iran-abd-dronu-hurmuz-aciklarinda-balikci-teknesini-vurdu-1110668225.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2350,10 +2351,6 @@
   ]
  },
  "recent_titles": [
-  "zeytin üreticilerine 590 milyon tl müjdesi ödeme tarihi belli oldu",
-  "baba vanganın 2027 kehanetleri putin altın ve gizemli hastalık",
-  "sevda türküsev celal şengörün türk kadını kompleksi var",
-  "girnedeki filo jet faciasında aranan eski gemici yakalandı",
   "yüzbinlerce sağlık çalışanına müjdeli haber yıllardır uygulanıyordu iptal edildi",
   "vali şimşek  önceliğimiz can ve mal güvenliği ile güvenli ulaşım",
   "karamanda kayıp olarak aranıyordu cesedi bulundu arkadaşı tutuklandı 2 gözaltı",
@@ -3849,6 +3846,10 @@
   "polise mesai geliyor artık fazla çalışma ücreti alınacak",
   "şanlıurfada tofaş kamyona çarptı 1 ölü 2 yaralı",
   "jose mourinhodan tartışma yaratan arda güler kararı oyundan çıkardı real madrid kaybetti",
-  "hatayda önündeki araçtan düşen para dolu çantayı polise teslim etti"
+  "hatayda önündeki araçtan düşen para dolu çantayı polise teslim etti",
+  "yerel gazetelerde asgari satış fiyatı 10 yaygın gazetelerde 30 lira oldu",
+  "aydında hava sıcaklıkları düşüyor sağanak geliyor",
+  "tbmmde yeni hafta mesaisi gss borçlarının silinmesi gündemde",
+  "iran abd dronu hürmüz açıklarında balıkçı teknesini vurdu"
  ]
 }
