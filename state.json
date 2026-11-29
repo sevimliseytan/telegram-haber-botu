@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gurcu-polisinin-geri-kactigi-anlar-kameraya-yansidi-h1586071",
-   "https://www.ensonhaber.com/akin-gurlek-bir-cinayetin-daha-aydinlatildigini-duyurdu-h1586072",
    "https://www.ensonhaber.com/cafer-mahiroglu-sorusturmasinda-yeni-dalga-h1586073",
    "https://www.ensonhaber.com/demet-sener-kucukluk-halini-paylasti-paylasimi-ilgi-odagi-oldu-h1586074",
    "https://www.ensonhaber.com/ankarada-oldurulen-ayilara-iliskin-soguksu-milli-park-muduru-gorevden-alindi-h1586075",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/aydinda-hava-sicakliklari-dusuyor-saganak-geliyor-h1586569",
    "https://www.ensonhaber.com/tbmmde-yeni-hafta-mesaisi-gss-borclarinin-silinmesi-gundemde-h1586570",
    "https://www.ensonhaber.com/istanbulda-park-halindeki-araci-atese-vermeye-calisan-sahis-kamerada-h1586571",
-   "https://www.ensonhaber.com/antalyada-ticari-arac-100-metre-yukseklikten-sahile-uctu-h1586572"
+   "https://www.ensonhaber.com/antalyada-ticari-arac-100-metre-yukseklikten-sahile-uctu-h1586572",
+   "https://www.ensonhaber.com/tbmm-gundemine-geliyor-fon-tasfiyesinde-gorev-alanlara-hukuki-koruma-h1586573",
+   "https://www.ensonhaber.com/abdli-pilottan-trumpa-net-yanit-para-verseniz-bile-f-16yi-degismem-h1586574"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680261-natonun-hava-nobetini-turk-hava-kuvvetleri-devralacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3680262-ozellestirme-idaresi-6-ilde-tasinmaz-satisi-yapacak",
    "https://www.haber7.com/dunya/haber/3680263-guncel-liste-belli-oldu-iste-filistin-ve-israili-destekleyen-unluler",
    "https://spor.haber7.com/super-lig/haber/3680264-super-ligde-derbi-zamani-iste-haftanin-programi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680716-rizeye-iha-dustu-siddetli-patlama-evlerin-cami-kirildi",
    "https://www.haber7.com/guncel/haber/3680715-elleri-ve-ayaklari-bagli-halde-bulunmustu-kan-donduran-itiraf",
    "https://www.haber7.com/medya/haber/3680714-bizim-giz-duygu-aydinin-bahcelerinde-hunerlerini-sergiliyor",
-   "https://www.haber7.com/medya/haber/3680717-asiye-6-bolum-asiyeye-gelen-not"
+   "https://www.haber7.com/medya/haber/3680717-asiye-6-bolum-asiyeye-gelen-not",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680721-turkiyenin-yumurta-ihracati-105-ayda-469-milyon-dolara-ulasti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2319,7 +2319,8 @@
    "https://anlatilaninotesi.com.tr/20261129/ispanya-sandik-basinda-vox-francodan-sonra-bir-ilk-olabilir-1110667371.html",
    "https://anlatilaninotesi.com.tr/20261129/fenerbahceden-aciklama-geldi-maltepedeki-stadyum-projesine-teklif-mi-gitti-1110667565.html",
    "https://anlatilaninotesi.com.tr/20261129/iran-abd-dronu-hurmuz-aciklarinda-balikci-teknesini-vurdu-1110668225.html",
-   "https://anlatilaninotesi.com.tr/20261129/beklenen-kar-basladi-iki-kent-beyaza-burundu-1110667709.html"
+   "https://anlatilaninotesi.com.tr/20261129/beklenen-kar-basladi-iki-kent-beyaza-burundu-1110667709.html",
+   "https://anlatilaninotesi.com.tr/20261129/afad-duyurdu-akdenizde-deprem-1110668749.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2352,11 +2353,6 @@
   ]
  },
  "recent_titles": [
-  "rusya başbakan yardımcısı novak türkiyede petrokimya fabrikasının açılışına katıldı",
-  "ocaktaki düdüklü tencere bomba gibi patladı",
-  "avrupada hazır ol dönemi acil durum çantası artık herkesin gündeminde",
-  "evde doğum yapıp bebeğini çöpe atan anneye müebbet hapis",
-  "paşinyan ruslara resmen çekilin dedi ermenistan 34 yıllık kararı bozuyor",
   "melis sandalın ailesinin yaşadığı ev kurşunlandı 2 kişi gözaltında",
   "aymden sağlık çalışanlarının nöbet ücretinde 6 saat şartına iptal",
   "2027nin şanslı burcu belli üzerine para yağacak",
@@ -3851,6 +3847,11 @@
   "kar balkanlardan edirneye giriş yaptı",
   "haftalar sonra ilk alaves seriye son verdi real madrid yıkıldı",
   "antalyada ticari araç 100 metre yükseklikten sahile uçtu",
-  "tbmm gündemine geliyor fon tasfiyesinde görev alanlara hukuki koruma"
+  "tbmm gündemine geliyor fon tasfiyesinde görev alanlara hukuki koruma",
+  "türkiyenin yumurta ihracatı 105 ayda 469 milyon dolara ulaştı",
+  "tbmm başkanı kurtulmuş melburndeki türkiyeavustralya dostluk anıtına çelenk bıraktı",
+  "abdli pilottan trumpa net yanıt para verseniz bile f16yı değişmem",
+  "eskişehirde alkollü sürücüler cezadan kaçamadı",
+  "afad duyurdu akdenizde deprem"
  ]
 }
