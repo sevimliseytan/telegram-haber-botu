@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kpss-ortaogretim-sinavina-katilan-adaylarin-brans-bazinda-siralamalari-aciklandi-h1586084",
-   "https://www.ensonhaber.com/beyaz-perdede-bir-koylu-yonetmen-ahmet-ulucay-h1586085",
-   "https://www.ensonhaber.com/ufuk-beydemirden-yogun-bakim-paylasimi-kiziyla-poz-verdi-h1586086",
    "https://www.ensonhaber.com/abdde-cin-sermayeli-sirketlere-nvidianin-en-gelismis-ciplerinden-satis-iddiasi-h1586087",
    "https://www.ensonhaber.com/yilbasinda-unluler-antalya-ve-kktcde-sahne-alacak-h1586088",
    "https://www.ensonhaber.com/ford-gt41-tanitildi-ford-le-mansa-zafer-icin-geri-donuyor-h1586089",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/edirnede-sinir-koyleri-beyaza-burundu-h1586581",
    "https://www.ensonhaber.com/adananin-otantik-cadir-duragi-gorenleri-mest-ediyor-h1586582",
    "https://www.ensonhaber.com/tursab-gurcistan-turlarini-iptal-etme-karari-aldik-h1586583",
-   "https://www.ensonhaber.com/gelir-idaresine-138-personel-alinacak-h1586584"
+   "https://www.ensonhaber.com/gelir-idaresine-138-personel-alinacak-h1586584",
+   "https://www.ensonhaber.com/malatyada-95-yasinda-ilk-kez-dogum-gununu-kutladi-h1586585",
+   "https://www.ensonhaber.com/karamanda-otomobilin-karsi-seride-gectigi-kaza-ucuz-atlatildi-h1586586",
+   "https://www.ensonhaber.com/stellantis-avrupa-fabrikalarinda-uretime-ara-veriyor-h1586587"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680272-tbmm-baskani-kurtulmus-mikta-12-parlamento-baskanlari-toplantisinda-konustu",
-   "https://www.haber7.com/guncel/haber/3680273-japonyadan-fatma-sahine-buyuk-onur-imparator-onayladi-nisan-takildi",
    "https://www.haber7.com/guncel/haber/3680274-internette-gordugu-videoyla-basladi-16-yilda-3-bin-eser-ortaya-cikardi",
    "https://spor.haber7.com/futbol/haber/3680275-gurcu-makamlardan-rezalete-skandal-savunma-butun-sucu-taraftarlarimiza-attilar",
    "https://www.haber7.com/yemek/haber/3680276-lezzet-tutkunlarinin-yeni-yol-haritasi-incili-gastronomi-rehberi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680725-imfnin-giremedigi-13-ulke-aciklandi-avrupa-ve-afrikadan-ulkeler-sasirtti",
    "https://www.haber7.com/yasam/haber/3680726-300-metre-derinlikte-dunyaya-gelen-ilginc-canli-yilan-baligi-iste-dikkat-ceken-dongu",
    "https://www.haber7.com/dunya/haber/3680727-suudi-arabistanda-kritik-noktalar-hedef-alindi-son-48-saatte-5-saldiri",
-   "https://www.haber7.com/teknoloji/haber/3680728-google-kesenin-agzini-acti-elon-muska-yeni-talep-spacex-plani-buyuyor"
+   "https://www.haber7.com/teknoloji/haber/3680728-google-kesenin-agzini-acti-elon-muska-yeni-talep-spacex-plani-buyuyor",
+   "https://www.haber7.com/mugla/3680726-300-metre-derinlikte-dunyaya-gelen-ilginc-canli-yilan-baligi-iste-dikkat-ceken-dongu",
+   "https://www.haber7.com/seyahat/haber/3680729-antalyanin-betonsuz-koyune-turist-akini-ziyaretciler-600-yillik-camiye-hayran-kaliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2356,10 +2356,6 @@
   ]
  },
  "recent_titles": [
-  "zonguldakta cinsel istismar davasında sanığa 17 yıl 5 ay hapis cezası",
-  "yeni partili belediyede heykel mesaisi dedikoducu kadınlar yeniden sokaklarda",
-  "fas ve israil anlaştı ortak askeri eylem planı yapacaklar",
-  "hikmet çetinin cenazesi ankaraya uğurlandı",
   "yök duyurdu öğrenci affı için yeni karar",
   "mersinde haşemalı kadını havuza almayan site yöneticisi ve görevlisine hapis ve tahliye",
   "kpss adaylarına müjde büro memuru alımında öne çıkan iller belli oldu",
@@ -3855,6 +3851,10 @@
   "google kesenin ağzını açtı elon muska yeni talep spacex planı büyüyor",
   "gelir idaresine 138 personel alınacak",
   "malatyada 95 yaşında ilk kez doğum gününü kutladı",
-  "karamanda otomobilin karşı şeride geçtiği kaza ucuz atlatıldı"
+  "karamanda otomobilin karşı şeride geçtiği kaza ucuz atlatıldı",
+  "antalyanın betonsuz köyüne turist akını ziyaretçiler 600 yıllık camiye hayran kalıyor",
+  "pakistan suudi arabistana asker konuşlandırdı",
+  "stellantis avrupa fabrikalarında üretime ara veriyor",
+  "chpli il başkanından kılıçdaroğlu aleyhine protestoya tepki kafanıza yumurtayı yersiniz"
  ]
 }
