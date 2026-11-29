@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bakan-yumakli-tarimsal-hasilada-90-milyar-dolar-tavanina-yaklastik-h1586200",
-   "https://www.ensonhaber.com/rus-gazindan-vazgecen-ab-abdye-bagimli-olabilir-h1586201",
    "https://www.ensonhaber.com/samsung-galaxy-s27-pro-ve-s27-ultra-maketleri-ortaya-cikti-iste-yeni-tasarim-h1586202",
    "https://www.ensonhaber.com/adanada-cigere-talep-artti-h1586203",
    "https://www.ensonhaber.com/abd-hava-kuvvetlerine-siber-saldiri-saldirganlar-bulut-bilisim-platformuna-sizdi-h1586204",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696",
    "https://www.ensonhaber.com/fenerbahce-ilbank-karsisinda-zorlanmadi-h1586697",
    "https://www.ensonhaber.com/kocaelide-tren-raylarina-giren-dana-ekipleri-harekete-gecirdi-h1586698",
-   "https://www.ensonhaber.com/gaziantep-fk-super-ligde-9-mactir-galip-gelemiyor-h1586699"
+   "https://www.ensonhaber.com/gaziantep-fk-super-ligde-9-mactir-galip-gelemiyor-h1586699",
+   "https://www.ensonhaber.com/adiyamanda-motora-kedi-girdi-h1586700",
+   "https://www.ensonhaber.com/samsunda-otomobil-orta-refuje-cikti-1-yarali-h1586701"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3680368-turkcell-ortak-internet-paketi-donemini-baslatti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680369-teknosa-is-ortaklariyla-birlikte-guclu-mottosuyla-bulustu",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680371-son-dakika-uefa-besiktas-hapoel-beer-sheva-maci-icin-sorusturma-baslatti",
    "https://www.haber7.com/otomobil/haber/3679401-bursada-uretildi-renault-boreal-hibrit-4x4-turkiyede-satisa-cikti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor",
    "https://www.haber7.com/siyaset/haber/3680809-chp-sozcusu-sari-chpyi-sifirdan-kuruyoruz",
    "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-vali-gulden-aciklama",
-   "https://www.haber7.com/yasam/haber/3670301-peyniri-golgede-birakti-kemikleri-beton-gibi-yapiyor-tahtini-kapti"
+   "https://www.haber7.com/yasam/haber/3670301-peyniri-golgede-birakti-kemikleri-beton-gibi-yapiyor-tahtini-kapti",
+   "https://www.haber7.com/guncel/haber/3680810-bulent-turan-gonulluluk-yasasi-icin-calisma-baslatildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2383,12 +2383,6 @@
   ]
  },
  "recent_titles": [
-  "içişleri bakanı çiftçi öğrencilik yıllarındaki sözlü sınav anılarını paylaştı",
-  "iletişim başkanı durandan apnin türkiyelibya mutabakatına ilişkin kararına tepki",
-  "a milli erkek basketbol takımı italyaya yenildi",
-  "beşiktaş başkanı adalı gürcistan polisi orantısız güç kullandı",
-  "serdal adalıdan olaylı gürcistan gecesi sonrası taraftar açıklaması 2 yaralı var",
-  "salih özcan bu akşam oynanan maç milli bir mesele oldu",
   "ömer çelik numan kurtulmuş bakan bak beşiktaşa büyük destek tüm türkiye yanında",
   "beşiktaşın yıldızları zaferin ardından konuştu milli mesele oldu",
   "beşiktaştan beer sheva maçına özel galibiyet pozu filistin unutulmadı",
@@ -3882,6 +3876,12 @@
   "rumer willisten demansla mücadele eden babası bruce willisle duygulandıran paylaşım",
   "gaziantep fk süper ligde 9 maçtır galip gelemiyor",
   "adıyamanda motora kedi girdi",
-  "ömür ustanın 10 bölüm fragmanında ortaya çıktı o isim kadroda"
+  "ömür ustanın 10 bölüm fragmanında ortaya çıktı o isim kadroda",
+  "bülent turan gönüllülük yasası için çalışma başlatıldı",
+  "samsunda otomobil orta refüje çıktı 1 yaralı",
+  "yargıtay kararı alındıktan 3 yıl sonra boyası atan otomobil yenisiyle değişti",
+  "bursada 200 motosikletliden farkındalık korteji",
+  "antalyada ölen ineği için ağlayan kadına destek",
+  "akın gürlek duyurdu antalyada kadını yumruklayan kurye tutuklandı"
  ]
 }
