@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kayseride-alkollu-surucu-dehseti-kazada-2-kisi-yaralandi-h1586305",
    "https://www.ensonhaber.com/akinci-ihalar-boludaki-arama-faaliyetlerinde-yer-ekiplerine-destek-oldu-h1586306",
    "https://www.ensonhaber.com/ergin-atamandan-irkcilik-iddialarina-yanit-h1586307",
    "https://www.ensonhaber.com/konaklama-vergisinde-yuzde-1lik-oran-2027-sonuna-kadar-korunacak-h1586308",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/serkan-ozbalta-yedigimiz-gollerle-planlarimiz-bitti-h1586799",
    "https://www.ensonhaber.com/nilufer-belediyespor-besiktasi-maglup-etti-h1586800",
    "https://www.ensonhaber.com/esh-spor-sordu-emre-belozoglu-yanitladi-aidiyetimiz-degismedi-h1586801",
-   "https://www.ensonhaber.com/denizlide-otomobillerin-carpistigi-kaza-kameraya-yansidi-h1586802"
+   "https://www.ensonhaber.com/denizlide-otomobillerin-carpistigi-kaza-kameraya-yansidi-h1586802",
+   "https://www.ensonhaber.com/usakta-golete-dusen-paramotorun-pilotu-yaralandi-h1586803"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680447-gazzedeki-yetim-cocuklardan-besiktasa-tesekkur-mazlumlar-direniyorsa-zafer-yakindir",
    "https://spor.haber7.com/super-lig/haber/3680446-ugur-ucar-sistem-degisikliginin-acisini-yasiyoruz",
    "https://www.haber7.com/resmi-ilanlar/haber/3680072-urla-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680071-kucukcekmece-2-icra-ceza-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680883-catalcada-selde-mahsur-kalanlarin-kurtarilma-anlari-kamerada",
    "https://spor.haber7.com/fenerbahce/haber/3680884-emre-belozoglundan-kerem-akturkoglu-sozleri-problemmis-gibi-algilanmamali",
    "https://www.haber7.com/dunya/haber/3680885-petrol-devinde-akaryakit-krizi-yeni-plani-duyurdular",
-   "https://www.haber7.com/dunya/haber/3680886-herkesin-gozu-o-gorusmedeydi-yunan-basinindan-gizemli-randevu-degerlendirmesi"
+   "https://www.haber7.com/dunya/haber/3680886-herkesin-gozu-o-gorusmedeydi-yunan-basinindan-gizemli-randevu-degerlendirmesi",
+   "https://www.haber7.com/guncel/haber/3680888-bursada-edebiyat-bulusmasi-yazar-tarik-tufan-okurlariyla-bir-araya-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2406,10 +2406,6 @@
   ]
  },
  "recent_titles": [
-  "batmanda suça özendirici paylaşımlara operasyon 6 gözaltı",
-  "türkiyede elektrikli araç şarj istasyonu sayısı artıyor",
-  "akom tarih verdi istanbula sibirya soğukları geliyor sıcaklıklar 10 derece birden düşecek",
-  "son dakika halk tv soruşturmasında ece üner ve deniz bayramoğlu dahil 9 kişi gözaltında",
   "bitliste dereye devrilen otomobildeki 4 kişi yaralandı",
   "eskişehirde pompalı tüfekli saldırı 7 şüpheli gözaltına alındı",
   "son dakika süper lig ve 1 ligde yeni dönem tff yayın ihalesinin tarihini açıkladı",
@@ -3905,6 +3901,10 @@
   "esh spor sordu emre belözoğlu yanıtladı aidiyetimiz değişmedi",
   "petrol devinde akaryakıt krizi yeni planı duyurdular",
   "herkesin gözü o görüşmedeydi yunan basınından gizemli randevu değerlendirmesi",
-  "denizlide otomobillerin çarpıştığı kaza kameraya yansıdı"
+  "denizlide otomobillerin çarpıştığı kaza kameraya yansıdı",
+  "bursada edebiyat buluşması yazar tarık tufan okurlarıyla bir araya geldi",
+  "mhpden açıklama geldi devlet bahçeliden özgür özel talimatı",
+  "derbide oynayacak mı galatasarayda osimhen için son karar verildi",
+  "uşakta gölete düşen paramotorun pilotu yaralandı"
  ]
 }
