@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/alihan-kuris-suc-orgutune-yonelik-operasyonda-18-kisi-tutuklandi-h1586252",
-   "https://www.ensonhaber.com/mekke-ortak-savunma-anlasmasi-komitesi-islamabadda-toplandi-h1586253",
-   "https://www.ensonhaber.com/irak-turkiye-petrol-boru-hatti-yeniden-faaliyete-gececek-h1586254",
-   "https://www.ensonhaber.com/afrikada-catlak-iyice-buyudu-kita-ikiye-bolunuyor-42290-h1586255",
    "https://www.ensonhaber.com/fon-tasfiye-surecinde-odemeler-tamamlandi-h1586256",
    "https://www.ensonhaber.com/unlulere-uyusturucu-sorusturmasi-test-sonuclari-belli-oldu-h1586257",
    "https://www.ensonhaber.com/4-ibb-meclis-uyesi-daha-ak-partiye-katildi-h1586258",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/eskisehirde-adliyeye-sevk-edilirken-gulumseyerek-opucuk-atti-tutuklandi-h1586748",
    "https://www.ensonhaber.com/sanliurfada-saganak-yagis-etkili-oluyor-h1586749",
    "https://www.ensonhaber.com/abdnin-son-yaptirimlarinin-ardindan-iranda-dolar-rekor-kirdi-h1586750",
-   "https://www.ensonhaber.com/iran-iaea-saldirilari-kinamadan-nukleer-tesislerde-denetim-talep-edemez-h1586751"
+   "https://www.ensonhaber.com/iran-iaea-saldirilari-kinamadan-nukleer-tesislerde-denetim-talep-edemez-h1586751",
+   "https://www.ensonhaber.com/tayvandaki-referandumda-halk-nukleer-enerjiye-evet-dedi-h1586752",
+   "https://www.ensonhaber.com/antalyada-siparis-getiren-motokuryenin-saldirisina-ugrayan-kadin-o-anlari-anlatti-h1586753",
+   "https://www.ensonhaber.com/emniyet-kemerindeki-etikete-bakin-aracin-gecmisini-gosteriyor-h1586754",
+   "https://www.ensonhaber.com/mersinde-zincirleme-kaza-5-yarali-h1586755"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3680398-besiktas-sadece-israili-yenmemis-gurcu-polisinin-bir-skandal-goruntusu-daha-ortaya-cikti",
    "https://spor.haber7.com/galatasaray/haber/3680399-galatasarayda-besiktas-hazirliklari-devam-etti",
    "https://www.haber7.com/dunya/haber/3680400-iran-operasyon-vakti-geldi",
    "https://www.haber7.com/kultur/haber/3680401-yedi-guzel-adamin-mirasi-yeniden-hayat-buluyor-50-bin-kitaplik-kutuphane",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3680837-ve-fernando-muslera-40-yasinda-futbola-veda-etti",
    "https://spor.haber7.com/fenerbahce/haber/3680838-fenerbahcede-kojo-oppong-kadrodan-cikarildi",
    "https://www.haber7.com/dunya/haber/3680839-myanmar-ordusundan-katliam-70den-fazla-kisi-oldu-aralarinda-cocuklar-da-var",
-   "https://www.haber7.com/dunya/haber/3680840-gazzeli-minik-kizin-besiktasa-tesekkuru-yurekleri-isitti-sevinci-gozlerine-yansidi"
+   "https://www.haber7.com/dunya/haber/3680840-gazzeli-minik-kizin-besiktasa-tesekkuru-yurekleri-isitti-sevinci-gozlerine-yansidi",
+   "https://www.haber7.com/dunya/haber/3680839-ordu-katliam-yapti-70ten-fazla-kisi-hayatini-kaybetti-aralarinda-cocuklar-da-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2393,9 +2393,6 @@
   ]
  },
  "recent_titles": [
-  "kamu alacakları için gecikme zammı oranı düşürüldü",
-  "berfu yenenler hastanelik oldu serumlu paylaşım yaptı",
-  "cuma hutbesi paylaşıldı 27 kasım 2026 hutbe konusu ve metni",
   "erzincanda 15 bin adet kaçak makaron ele geçirildi",
   "özgür özel terörsüz türkiye meselesinde neden sürekli zikzak çiziyor sorusunun cevabı",
   "bursada yem fabrikasında büyük yangın",
@@ -3892,6 +3889,9 @@
   "iran iaea saldırıları kınamadan nükleer tesislerde denetim talep edemez",
   "tayvandaki referandumda halk nükleer enerjiye evet dedi",
   "antalyada sipariş getiren motokuryenin saldırısına uğrayan kadın o anları anlattı",
-  "emniyet kemerindeki etikete bakın aracın geçmişini gösteriyor"
+  "emniyet kemerindeki etikete bakın aracın geçmişini gösteriyor",
+  "ordu katliam yaptı 70ten fazla kişi hayatını kaybetti aralarında çocuklar da var",
+  "mersinde zincirleme kaza 5 yaralı",
+  "altın ve gümüşte yeni yükseliş sinyali"
  ]
 }
