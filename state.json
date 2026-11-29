@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hikmet-cetin-son-yolculuguna-ugurlandi-h1586212",
-   "https://www.ensonhaber.com/isgal-altindaki-bati-seriada-beytullahim-kenti-noele-hazirlaniyor-h1586213",
    "https://www.ensonhaber.com/sakaryada-atilan-gizemli-taslar-koyde-korkuya-neden-oluyor-h1586214",
    "https://www.ensonhaber.com/corumun-tandir-kebabi-tescillendi-h1586215",
    "https://www.ensonhaber.com/orkun-kokcu-uefa-sorusturma-acarsa-sonuclarina-katlaniriz-hicbir-sikinti-yok-h1586216",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/tekirdagda-dalgalar-kara-yolunu-tasla-doldurdu-h1586708",
    "https://www.ensonhaber.com/gazzeli-cocuklar-filistine-destegi-dolayisiyla-besiktasa-tesekkur-etti-h1586709",
    "https://www.ensonhaber.com/fransiz-basini-yazdi-made-in-europe-ile-turkiyeyi-dislamak-hata-olabilir-h1586710",
-   "https://www.ensonhaber.com/boluspor-icin-destek-kampanyasi-basladi-h1586711"
+   "https://www.ensonhaber.com/boluspor-icin-destek-kampanyasi-basladi-h1586711",
+   "https://www.ensonhaber.com/bati-seriadaki-uluslararasi-dayanisma-eyleminde-turk-bayragi-tasindi-h1586712",
+   "https://www.ensonhaber.com/imf-onerdi-yuksek-emekli-ayliklarini-vergilendirin-h1586713"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680374-yuruyen-merdivenlerde-kahreden-olay-yasli-kadin-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680373-dunya-ekonomisinin-nabzi-palandokende-atacak",
    "https://www.haber7.com/guncel/haber/3680375-tbmm-baskani-kurtulmus-avustralya-senatosu-baskani-lines-ile-gorustu",
    "https://www.haber7.com/kultur/haber/3680377-hatayin-tarihi-ve-manevi-mirasi-yeniden-yukseliyor-bakan-ersoy-20-eserin-acilisini-yapti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680810-bulent-turan-gonulluluk-yasasi-icin-calisma-baslatildi",
    "https://www.haber7.com/guncel/haber/3680811-ali-sami-yene-ait-101-yillik-cep-saati-satildi",
    "https://www.haber7.com/teknoloji/haber/3680813-hangi-futbolcular-ve-unluler-sac-ektirdi-onceki-ve-sonraki-goruntuleri-saskina-cevirdi",
-   "https://spor.haber7.com/super-lig/haber/3680812-super-ligde-gunun-ikinci-maci-eyupspor-basaksehir-canli"
+   "https://spor.haber7.com/super-lig/haber/3680812-super-ligde-gunun-ikinci-maci-eyupspor-basaksehir-canli",
+   "https://spor.haber7.com/besiktas/haber/3680815-butun-istanbul-sesimizi-duysun-besiktastan-galatasaray-derbisi-oncesi-cagri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1898,7 +1898,8 @@
    "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933",
    "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939",
    "https://www.mynet.com/magazin/rumer-willis-ten-demansla-mucadele-eden-babasi-bruce-willis-le-duygulandiran-paylasim-130100607942",
-   "https://www.mynet.com/magazin/omur-usta-nin-10-bolum-fragmaninda-ortaya-cikti-o-isim-kadroda-130100607945"
+   "https://www.mynet.com/magazin/omur-usta-nin-10-bolum-fragmaninda-ortaya-cikti-o-isim-kadroda-130100607945",
+   "https://www.mynet.com/magazin/strictly-come-dancing-canli-yayininda-talihsiz-kaza-neye-ugradigini-sasirdi-130100607930"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
@@ -2384,10 +2385,6 @@
   ]
  },
  "recent_titles": [
-  "fransız haber ajansı afp siber saldırıya uğradı",
-  "beşiktaş yendi hacıosmanoğlu resti çekti bebek katili bu topraklarda oynayamaz",
-  "sultangazide beton mikseri dehşeti yaya geçidinde çarptığı kadın hayatını kaybetti",
-  "istanbul gaziosmanpaşada 185 bin uyuşturucu hap ele geçirildi 2 gözaltı",
   "bulgaristanda fırtına esti trabzonspor 903te geri döndü",
   "bakanlık istanbuldaki 7 kişilik aile için harekete geçti",
   "trabzonspor cska sofyaya karşı 21 kazandı",
@@ -3883,6 +3880,10 @@
   "fransız basını yazdı made in europe ile türkiyeyi dışlamak hata olabilir",
   "adalet bakanı gürlek açıkladı sipariş götürdüğü kadına yumrukla saldırıp bayıltan kurye tutuklandı",
   "boluspor için destek kampanyası başladı",
-  "batı şeriadaki uluslararası dayanışma eyleminde türk bayrağı taşındı"
+  "batı şeriadaki uluslararası dayanışma eyleminde türk bayrağı taşındı",
+  "bütün istanbul sesimizi duysun beşiktaştan galatasaray derbisi öncesi çağrı",
+  "imf önerdi yüksek emekli aylıklarını vergilendirin",
+  "vladimir zelensky rusya bu hafta bin 960tan fazla iha ile saldırdı",
+  "strictly come dancing canlı yayınında talihsiz kaza neye uğradığını şaşırdı"
  ]
 }
