@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israilde-eisenkotun-hukumeti-kisa-surede-kurmasi-bekleniyor-h1586274",
    "https://www.ensonhaber.com/aydinda-motosikletin-yayalara-carptigi-anlar-kamerada-3-yarali-h1586275",
    "https://www.ensonhaber.com/istanbul-esenyurtta-korna-calan-surucuyu-darbeden-sahislara-371-bin-lira-ceza-kesildi-h1586276",
    "https://www.ensonhaber.com/istanbul-beykozda-hatali-sollama-nedeniyle-otomobiller-carpisti-h1586277",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/turk-hava-yollari-goztepeye-set-vermedi-h1586770",
    "https://www.ensonhaber.com/fenerbahceden-filistine-destek-pankarti-h1586771",
    "https://www.ensonhaber.com/nuri-sahin-fenerbahce-macina-kazanmak-icin-cikacagiz-h1586772",
-   "https://www.ensonhaber.com/hull-city-crystal-palace-deplasmaninda-kazandi-h1586773"
+   "https://www.ensonhaber.com/hull-city-crystal-palace-deplasmaninda-kazandi-h1586773",
+   "https://www.ensonhaber.com/tottenham-sunderlandi-iki-golle-yikti-h1586774"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/diger-branslar/haber/3680417-milli-guresci-avrupa-sampiyonu-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680418-fon-tasfiyesinde-1995-milyar-tl-odeme-yapildi-iletisim-baskanligindan-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3680419-bakan-bolat-5inci-ulusal-bahcelievler-kitap-fuarinin-acilis-torenine-katildi",
    "https://spor.haber7.com/super-lig/haber/3680408-super-ligde-2-mac-birden-canli",
    "https://ekonomi.haber7.com/ekonomi/haber/3680418-fon-tasfiyesinde-yeni-donem-odeme-bekleyenleri-ilgilendiren-gelisme",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3680842-fenerbahce-erzurumspor-canli",
    "https://www.haber7.com/dunya/haber/3680855-rumlardan-beklenmedik-turkiye-itirafi-resmen-kabul-ettiler-avrupanin-ihtiyaci-var",
    "https://spor.haber7.com/spor/haber/3680854-burak-yilmazin-kalbim-kirildi-sozu-taraftari-harekete-gecirdi-gidip-helallik-istediler",
-   "https://spor.haber7.com/super-lig/haber/3680857-5-gollu-zaferin-ardindan-nuri-sahinden-iddiali-fenerbahce-sozleri"
+   "https://spor.haber7.com/super-lig/haber/3680857-5-gollu-zaferin-ardindan-nuri-sahinden-iddiali-fenerbahce-sozleri",
+   "https://www.haber7.com/dunya/haber/3680855-rumlardan-beklenmedik-turkiye-itirafi-yillar-sonra-kabul-ettiler-surpriz-baykar-detayi",
+   "https://www.haber7.com/otomobil/haber/3680856-avrupadan-hibrit-otomobiller-icin-kritik-karar-2030a-ertelendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2362,7 +2362,8 @@
    "https://anlatilaninotesi.com.tr/20261129/pakistanda-maden-iscilerine-teror-saldirisi-en-az-11-kisi-olduruldu-1110678226.html",
    "https://anlatilaninotesi.com.tr/20261129/trakyada-firtina-dalgalarin-boyu-yer-yer-3-metreye-ulasti-1110679212.html",
    "https://anlatilaninotesi.com.tr/20261129/yunanistana-gocmen-akini--girite-24-saatte-2-binden-fazla-kisi-ulasti-1110678561.html",
-   "https://anlatilaninotesi.com.tr/20261129/marsin-kuzey-kutbunda-yeni-kesif-buz-tabakalari-sanilandan-cok-daha-temiz-1110678726.html"
+   "https://anlatilaninotesi.com.tr/20261129/marsin-kuzey-kutbunda-yeni-kesif-buz-tabakalari-sanilandan-cok-daha-temiz-1110678726.html",
+   "https://anlatilaninotesi.com.tr/20261129/fransa-ekonomisi-resesyona-girdi-borclanma-maliyetleri-yukseliyor-1110680167.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2398,8 +2399,6 @@
   ]
  },
  "recent_titles": [
-  "suriyede feshedilen sdg mensubu ilham ahmed meclise atandı",
-  "bilecikte bacadan çıkan yangında iki katlı ev yandı",
   "fiat fastback ve grizzly için opsiyon fiyatları açıklandı",
   "murat kurumdan muhalefete cop31 cevabı türkiye kimsenin piyonu olmadı",
   "2 ilaç daha sgknın geri ödeme listesine alındı",
@@ -3897,6 +3896,8 @@
   "rumlardan beklenmedik türkiye itirafı yıllar sonra kabul ettiler sürpriz baykar detayı",
   "avrupadan hibrit otomobiller için kritik karar 2030a ertelendi",
   "hull city crystal palace deplasmanında kazandı",
-  "tottenham sunderlandi iki golle yıktı"
+  "tottenham sunderlandi iki golle yıktı",
+  "fransa ekonomisi resesyona girdi borçlanma maliyetleri yükseliyor",
+  "ebola salgınında bilanço ağırlaşıyor can kaybı 6 bini aştı"
  ]
 }
