@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/canakkalede-kacakcilik-operasyonu-bin-60-litre-sarap-ele-gecirildi-h1586192",
-   "https://www.ensonhaber.com/kastamonuda-evinin-balkonundan-dustu-h1586193",
-   "https://www.ensonhaber.com/uefanin-batumdaki-olaylara-iliskin-aciklamasi-pes-dedirtti-h1586194",
    "https://www.ensonhaber.com/kizilcik-serbetinde-baba-ogul-surprizi-abdullahin-dostu-geliyor-nursemaya-ortak-cikiyor-h1586195",
    "https://www.ensonhaber.com/avrupada-kar-ve-buzlanma-isvicrede-37-arac-carpisti-almanyada-400den-fazla-kaza-yasandi-h1586196",
    "https://www.ensonhaber.com/bursa-ankara-ve-istanbula-hizli-trenle-baglaniyor-h1586197",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/kirklarelide-deniz-ile-dere-birlesti-h1586688",
    "https://www.ensonhaber.com/antalyada-arasinda-baygin-bulunan-kedi-kurtarilamadi-h1586689",
    "https://www.ensonhaber.com/ankarada-iki-ayri-uyusturucu-operasyonu-2-gozalti-h1586690",
-   "https://www.ensonhaber.com/duzcede-uyusturucu-operasyonu-98967-h1586691"
+   "https://www.ensonhaber.com/duzcede-uyusturucu-operasyonu-98967-h1586691",
+   "https://www.ensonhaber.com/kocaelispor-corum-fk-deplasmaninda-kazandi-h1586692",
+   "https://www.ensonhaber.com/samsunda-yemin-toreninden-donen-aile-kaza-yapti-h1586693",
+   "https://www.ensonhaber.com/pendikspor-igdir-fkya-3-atti-h1586694"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680364-cumhurbaskani-erdogan-unesco-genel-direktoru-halid-el-enanyyi-kabul-etti",
    "https://www.haber7.com/3sayfa/haber/3680365-21-yasindaki-nazardan-27-gun-sonra-aci-haber",
    "https://www.haber7.com/guncel/haber/3680366-sosyal-medyada-sehitlere-kufreden-supheli-ters-kelepceyle-alindi",
    "https://www.haber7.com/teknoloji/haber/3680368-turkcell-ortak-internet-paketi-donemini-baslatti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680807-samsunda-barda-silahli-saldiri-2-yarali",
    "https://www.haber7.com/siyaset/haber/3680806-hangi-partiye-gidecek-sinem-dedetas-iddiasi-ters-kose-yapti",
    "https://www.haber7.com/siyaset/haber/3680808-yuce-dirilis-partisi-4-olagan-buyuk-kongresinde-yilmaz-guven-tazeledi",
-   "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor"
+   "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor",
+   "https://www.haber7.com/siyaset/haber/3680809-chp-sozcusu-sari-chpyi-sifirdan-kuruyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2381,9 +2381,6 @@
   ]
  },
  "recent_titles": [
-  "sarıgazi vergi dairesi müdürlüğü",
-  "elmadağ sulh hukuk mahkemesi",
-  "istanbul 12 sulh hukuk mahkemesi",
   "güngören vergi dairesi müdürlüğü",
   "istanbul 7 ağır ceza mahkemesi",
   "samsun 2 asliye hukuk mahkemesi",
@@ -3880,6 +3877,9 @@
   "selçuk inan burak yılmazı mat etti çorumda düşüş sürüyor",
   "düzcede uyuşturucu operasyonu",
   "kocaelispor çorum fk deplasmanında kazandı",
-  "samsunda yemin töreninden dönen aile kaza yaptı"
+  "samsunda yemin töreninden dönen aile kaza yaptı",
+  "chp sözcüsü sarı chpyi sıfırdan kuruyoruz",
+  "pendikspor iğdır fkya 3 attı",
+  "manisada tartıştığı arkadaşını öldürdü"
  ]
 }
