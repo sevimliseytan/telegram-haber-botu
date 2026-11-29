@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-drone-destekli-operasyon-12-kilo-840-gram-uyusturucu-ele-gecirildi-h1586106",
    "https://www.ensonhaber.com/yasin-ozcan-israilli-oyuncunun-uzerine-yurudu-fotograf-karesi-gundem-oldu-h1586107",
    "https://www.ensonhaber.com/trump-iran-israile-ve-orta-dogudaki-ulkelere-nukleer-silahlarla-ates-acarsa-nukleer-bir-so-h1586108",
    "https://www.ensonhaber.com/kasim-ayi-dogum-yardimlari-annelerin-hesaplarina-yatirildi-h1586109",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/adiyamanda-silahli-kavga-h1586603",
    "https://www.ensonhaber.com/bayburtta-kis-uykusuna-yatmayan-anne-ve-yavru-ayilar-kamerada-h1586604",
    "https://www.ensonhaber.com/trabzonda-yapay-zekayla-profesorun-sesini-taklit-edip-sahte-surup-sattilar-h1586605",
-   "https://www.ensonhaber.com/sanliurfada-tirin-yayalara-carptigi-kazada-bir-kisi-hayatini-kaybetti-h1586606"
+   "https://www.ensonhaber.com/sanliurfada-tirin-yayalara-carptigi-kazada-bir-kisi-hayatini-kaybetti-h1586606",
+   "https://www.ensonhaber.com/musta-uyusturucu-operasyonunda-4-zanli-tutuklandi-h1586607"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680296-vakif-katilima-global-banking-and-markets-awardsdan-yilin-banka-sukuk-ihraci-odulu",
-   "https://www.haber7.com/guncel/haber/3680297-kokorec-tezgahinda-uyusturucu-bulundu-is-yeri-sahibi-tutuklandi",
    "https://www.haber7.com/medya/haber/3680298-kalbim-sana-emanet-66-bolum-rajanin-mucizevi-kurtulusu",
    "https://www.haber7.com/guncel/haber/3680299-unutulan-miras-yillar-sonra-satiliyor-degeri-177-milyon-lira",
    "https://www.haber7.com/medya/haber/3680301-bilmezler-ki-kalbimdesin-133-bolum-imlie-bebegini-kaybediyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3680747-abdli-profesor-sachs-uyardi-abdliler-haritadaki-yerinizi-bilmez-rusyaya-havlamayin",
    "https://www.haber7.com/otomobil/haber/3680746-otomobil-sahiplerini-ilgilendiren-karar-100-bin-lirayi-kabul-etmedi-arac-yenilenecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3680749-ev-ve-arsa-sahipleri-dikkat-emlak-vergisi-icin-sure-yarin-doluyor",
-   "https://www.haber7.com/3sayfa/haber/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti"
+   "https://www.haber7.com/3sayfa/haber/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
+   "https://www.haber7.com/bursa/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
+   "https://www.haber7.com/guncel/haber/3680752-meta-tiktok-ve-ab-israil-karsiti-soylemleri-belirleyecek-yapay-zekaya-sponsor-oldular"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2362,12 +2362,6 @@
   ]
  },
  "recent_titles": [
-  "lavrov abd yaptırımlara rağmen rusya ile diyaloğa açık",
-  "erdoğan başkanlığında yılın son mgk toplantısı 9 maddelik yazılı açıklama",
-  "süresiz nafaka düzenlemesinde hakime geniş yetki iddiası",
-  "libya anlaşması resmileşti yunan basınından atina için hezimet itirafı",
-  "türkiyenin savaş gemilerine son savunma kalkanı ortaya çıktı",
-  "kayıp olarak aranırken ormanda cesedi bulundu",
   "7 ünlü isim 5 yıl boyunca adli tıp kurumuna gidecek",
   "çanakkalede kazada ölen uzman çavuş son yolculuğuna uğurlandı",
   "göz enfeksiyonu sandı gerçek bambaşka çıktı göz kapağında dört tane bulundu",
@@ -3861,6 +3855,12 @@
   "trabzonda yapay zekayla profesörün sesini taklit edip sahte şurup sattılar",
   "mine tugay 48 yaşında nasıl bu kadar fit pozlarına beğeni yağdı",
   "bursada kızını almak için gittiği okul önünde öldürüldü detaylar kahretti",
-  "şanlıurfada tırın yayalara çarptığı kazada bir kişi hayatını kaybetti"
+  "şanlıurfada tırın yayalara çarptığı kazada bir kişi hayatını kaybetti",
+  "meta tiktok ve ab israil karşıtı söylemleri belirleyecek yapay zekaya sponsor oldular",
+  "maça saatler kala çorum fkden 2 sakatlık açıklaması",
+  "muşta uyuşturucu operasyonunda 4 zanlı tutuklandı",
+  "çanakkalede ölü yunus yavrusu sahile vurdu",
+  "sivasın dipsizgöl şelalesinde nefes kesen anlar",
+  "nusaybin sınır kapısı yeniden açılıyor"
  ]
 }
