@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/narin-gurana-iliskin-sucluyu-kayirma-davasinda-12-sanigin-yargilanmasi-surdu-h1586175",
-   "https://www.ensonhaber.com/motogpde-sezon-ispanyada-sona-erecek-h1586176",
-   "https://www.ensonhaber.com/istanbul-2027-avrupa-oyunlari-gonullu-basvurusu-basladi-h1586177",
-   "https://www.ensonhaber.com/sehit-volkan-demirhan-son-yolculuguna-ugurlandi-h1586178",
    "https://www.ensonhaber.com/formula-1de-siradaki-durak-katar-h1586179",
    "https://www.ensonhaber.com/bursada-trafikte-mahsur-kalan-yavru-kediyi-kurtardilar-h1586180",
    "https://www.ensonhaber.com/bddknin-yeni-baskani-yusuf-kenan-bagir-kimdir-daha-once-hangi-gorevlerde-bulundu-h1586181",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/tekirdagda-siddetli-firtina-binalarin-dis-cephelerini-soktu-h1586672",
    "https://www.ensonhaber.com/emekli-maaslari-icin-masadaki-3-formul-h1586673",
    "https://www.ensonhaber.com/icisleri-bakanligi-duyurdu-pazar-gunu-icin-39-ile-sari-kodlu-uyari-h1586674",
-   "https://www.ensonhaber.com/hatayda-sahte-parayla-telefon-almaya-calisan-supheli-tutuklandi-h1586675"
+   "https://www.ensonhaber.com/hatayda-sahte-parayla-telefon-almaya-calisan-supheli-tutuklandi-h1586675",
+   "https://www.ensonhaber.com/kocaelide-yanan-araci-fark-eden-otobus-soforu-yardima-kostu-h1586676",
+   "https://www.ensonhaber.com/gazzede-hayatini-kaybedenlerin-sayisi-74-bin-793e-yukseldi-h1586677",
+   "https://www.ensonhaber.com/bir-sinyal-hayatini-degistirdi-dedektorle-27-kiloluk-altin-buldu-h1586678",
+   "https://www.ensonhaber.com/ugur-sahin-ve-ozlem-turecinin-yeni-sirketi-arife-h1586679"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3680358-74-bin-mac-incelendi-turkiyeden-4-kulup-avrupanin-zirvesinde-yer-aldi",
-   "https://www.haber7.com/dunya/haber/3680359-gazzedeki-gonullu-doktorlardan-besiktasa-selam-acinin-kalbinden-tesekkur-ediyoruz",
-   "https://www.haber7.com/guncel/haber/3680360-esenlerde-akilalmaz-goruntu-yon-tabelasina-tirmanip-karsiya-gecti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680361-gazprom-avrupada-dogal-gaz-fiyatlarinin-artmaya-devam-etmesini-bekliyor",
    "https://spor.haber7.com/besiktas/haber/3680316-batumda-yeni-kriz-350-turk-vatandasi-havalimaninda-bekletildi-sebebi-israilliler",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680362-fenerbahce-maci-sonrasi-ukraynada-arda-turana-buyuk-sok",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3680799-brezilya-amazonlarinda-kasim-yanginlari-17-yilin-en-yuksek-seviyesine-ulasti",
    "https://www.haber7.com/dunya/haber/3680800-kolombiyada-silahli-isyanci-orgut-elnnin-kacirdigi-kadin-olu-bulundu",
    "https://www.haber7.com/yasam/haber/3680801-enkazdan-kurtardigi-antikalari-tatlici-dukkaninda-sergiliyor",
-   "https://www.haber7.com/dunya/haber/3680802-bm-albanesenin-kosta-rikaya-alinmamasini-kabul-edilemez-saldiri-olarak-niteledi"
+   "https://www.haber7.com/dunya/haber/3680802-bm-albanesenin-kosta-rikaya-alinmamasini-kabul-edilemez-saldiri-olarak-niteledi",
+   "https://www.haber7.com/otomobil/haber/3680803-avrupa-otomotivinde-turkiye-alarmi-kendi-ayagimiza-sikacagiz",
+   "https://www.haber7.com/dunya/haber/3680804-4-yil-suren-krizin-ardindan-diplomatik-iliskileri-gelistirme-karari",
+   "https://www.haber7.com/dunya/haber/3680805-filistin-kulturu-pariste-unescoda-yasatildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1895,7 +1895,8 @@
    "https://www.mynet.com/magazin/mine-tugay-48-yasinda-nasil-bu-kadar-fit-pozlarina-begeni-yagdi-130100607921",
    "https://www.mynet.com/magazin/masterchef-beyza-isleri-buyuttu-konya-dan-sonra-ankara-130100607924",
    "https://www.mynet.com/magazin/sana-deger-programi-bitti-mi-sessiz-sedasiz-final-yapildi-130100607927",
-   "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933"
+   "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933",
+   "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
@@ -2379,8 +2380,6 @@
   ]
  },
  "recent_titles": [
-  "gaziantep büyükşehir belediyesinden eczacılara ve memurlara konut müjdesi",
-  "beşiktaşa kötü haber emirhan topçu sakatlandı",
   "gürcistan polisi beşiktaş taraftarına saldırdı yüzlerce gözaltı var iddiası",
   "esenler belediyesinin yapay zekâ projesine altın karınca",
   "cska sofyatrabzonspor canli",
@@ -3878,6 +3877,8 @@
   "gazzede hayatını kaybedenlerin sayısı 74 bin 793e yükseldi",
   "bir sinyal hayatını değiştirdi dedektörle 27 kiloluk altın buldu",
   "uğur şahin ve özlem türecinin yeni şirketi arife",
-  "biyometrik kimlik ve ehliyet için uyarı"
+  "biyometrik kimlik ve ehliyet için uyarı",
+  "filistin kültürü pariste unescoda yaşatıldı",
+  "beşiktaş taraftarına şiddet sonrası ebru polat batumdaki konserini iptal etti"
  ]
 }
