@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/peygamberimizin-en-guzel-cuma-duasi-ev-evlat-aile-ve-ahiret-icin-okunacak-dualar-h1586097",
-   "https://www.ensonhaber.com/israilde-zorunlu-askerlik-karsiti-harediler-ben-gurion-havalimaninin-girisini-kapatti-h1586098",
-   "https://www.ensonhaber.com/turk-f-16lari-romanyada-nato-hava-sahasinin-guvenligini-saglayacak-h1586099",
-   "https://www.ensonhaber.com/73-ilde-uyusturucu-operasyonu-bin-17-kisi-tutuklandi-h1586100",
-   "https://www.ensonhaber.com/volkswagen-id-buzz-beach-tanitildi-elektrikli-minibus-kamp-aracina-donustu-h1586101",
    "https://www.ensonhaber.com/antalyada-asla-sollamam-diyen-surucu-facianin-esiginden-dondu-h1586102",
    "https://www.ensonhaber.com/izmir-karsiyakada-cop-yiginlarina-karsi-sandalyeli-protesto-h1586103",
    "https://www.ensonhaber.com/124-donem-ogg-sinavi-ne-zaman-yapilacak-2026-ozel-guvenlik-gorevlisi-sinav-takvimi-h1586104",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/fatih-karahan-enflasyonun-yuksek-seyretmesinin-nedeni-jeopolitik-gelismeler-h1586594",
    "https://www.ensonhaber.com/serdar-dursun-canli-yayinda-taraftara-soz-verdi-kume-dusmeyecegiz-h1586595",
    "https://www.ensonhaber.com/301-bin-kimlik-ve-ehliyet-icin-yenileme-vakti-suresi-dolanlara-ceza-uygulanacak-h1586596",
-   "https://www.ensonhaber.com/emine-erdogan-filistinin-yaninda-olmaya-devam-edecegiz-h1586597"
+   "https://www.ensonhaber.com/emine-erdogan-filistinin-yaninda-olmaya-devam-edecegiz-h1586597",
+   "https://www.ensonhaber.com/budo-seferleri-olumsuz-hava-kosullari-nedeniyle-iptal-edildi-h1586598",
+   "https://www.ensonhaber.com/diyarbakirda-yolda-kalan-surucunun-imdadina-trafik-polisi-yetisti-h1586599",
+   "https://www.ensonhaber.com/burdurda-tavayla-darbettiler-parasini-aldilar-h1586600",
+   "https://www.ensonhaber.com/duzcede-genis-capli-huzur-uygulamasi-h1586601",
+   "https://www.ensonhaber.com/artvinde-kilosu-60-bin-tl-olan-yesil-bala-talep-cok-h1586602"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3680287-nvidianin-en-guclu-cipleri-cine-mi-gidiyor-abdde-gundem-olan-satis-iddiasi",
    "https://spor.haber7.com/spor/haber/3680289-besiktas-macinin-ardindan-israil-medyasindan-hazimsizlik-dolu-yayin",
    "https://www.haber7.com/guncel/haber/3680291-konyadan-ornek-olacak-teknoloji-hamlesi-havelsan-da-devrede",
    "https://www.haber7.com/guncel/haber/3680290-sehitlere-hakaret-eden-supheli-gozaltina-alindi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/antalya/3680738-antalyada-yasayan-gorme-engelli-3-kardesin-kaldirim-talebi",
    "https://spor.haber7.com/fenerbahce/haber/3680739-manchester-united-fenerbahcenin-yildizini-gozune-kestirdi-23-milyon-euro-detayi",
    "https://www.haber7.com/guncel/haber/3680740-chpli-il-baskanindan-kilicdarogluna-protestoya-tepki-kafaniza-yumurtayi-yersiniz",
-   "https://www.haber7.com/yasam/haber/3648497-agziniza-surerken-bir-daha-dusunun-dis-kaybina-davetiye-cikariyor"
+   "https://www.haber7.com/yasam/haber/3648497-agziniza-surerken-bir-daha-dusunun-dis-kaybina-davetiye-cikariyor",
+   "https://www.haber7.com/guncel/haber/3680742-eskisehirde-eglence-mekanlari-bolgesinde-silahli-kavga-2-yarali-2-supheli-adliyede"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2361,13 +2361,6 @@
   ]
  },
  "recent_titles": [
-  "süpürgelikleri sürekli silmekten kurtaran yöntem bir kez sürün farkı görün",
-  "zaharovadan abye sert suçlama müzakere söylemleri rusyaya yönelik saldırganlığı gizleme amacı taşıyor",
-  "gsaray ve fbahçeden şampiyonlar liginde büyük sıçrama haftayı ilk 18de kapattılar",
-  "kağıt gibi savrulan köprüden geçmek isteyen turistin inadı pes dedirtti",
-  "pendikte alkollü ve ehliyetsiz sürücü polis aracına çarptı olay anı kamerada",
-  "aydında operasyon üzerinde 1100 sentetik hap ile yakalandı",
-  "vücudun gizli ihtiyacı elektrolitli su nasıl yapılır 3 malzemeyle elektrolit desteği",
   "emlak vergisinde son gün 30 kasım pazartesi",
   "samsunda 3 çocuk annesinin şüpheli ölümü kayıp telefonu aranıyor",
   "yılın son mgk toplantısı sona erdi gözler yazılı açıklamada",
@@ -3860,6 +3853,13 @@
   "diyarbakırda yolda kalan sürücünün imdadına trafik polisi yetişti",
   "burdurda tavayla darbettiler parasını aldılar",
   "düzcede geniş çaplı huzur uygulaması",
-  "kasım 2026 enflasyon tahmini enflasyon rakamları ne zaman saat kaçta açıklanacak"
+  "kasım 2026 enflasyon tahmini enflasyon rakamları ne zaman saat kaçta açıklanacak",
+  "eskişehirde eğlence mekanları bölgesinde silahlı kavga 2 yaralı 2 şüpheli adliyede",
+  "bondi plajı saldırısının kahramanına en yüksek cesaret ödülü takdim edildi",
+  "okan burukun gözü yeni rekorda beşiktaş derbisinde büyük fırsat",
+  "ispanyada seçim günü 4 aday başbakanlık için yarışıyor",
+  "artvinde kilosu 60 bin tl olan yeşil bala talep çok",
+  "adıyamanda silahlı kavga",
+  "bayburtta kış uykusuna yatmayan anne ve yavru ayılar kamerada"
  ]
 }
