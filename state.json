@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktas-macindaki-olaylar-dunya-basininin-gundeminde-polis-mudahalesi-kabul-edilemez-h1586095",
    "https://www.ensonhaber.com/japonyada-dunyada-bir-ilk-suni-dollenmeyle-penguen-yavrusu-dunyaya-geldi-h1586096",
    "https://www.ensonhaber.com/peygamberimizin-en-guzel-cuma-duasi-ev-evlat-aile-ve-ahiret-icin-okunacak-dualar-h1586097",
    "https://www.ensonhaber.com/israilde-zorunlu-askerlik-karsiti-harediler-ben-gurion-havalimaninin-girisini-kapatti-h1586098",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/dunyanin-ilk-hidrojenle-calisan-yolcu-gemisi-viking-libra-teslim-edildi-iste-ozellikleri-h1586592",
    "https://www.ensonhaber.com/pakistan-suudi-arabistana-askeri-birlik-konuslandirdi-h1586593",
    "https://www.ensonhaber.com/fatih-karahan-enflasyonun-yuksek-seyretmesinin-nedeni-jeopolitik-gelismeler-h1586594",
-   "https://www.ensonhaber.com/serdar-dursun-canli-yayinda-taraftara-soz-verdi-kume-dusmeyecegiz-h1586595"
+   "https://www.ensonhaber.com/serdar-dursun-canli-yayinda-taraftara-soz-verdi-kume-dusmeyecegiz-h1586595",
+   "https://www.ensonhaber.com/301-bin-kimlik-ve-ehliyet-icin-yenileme-vakti-suresi-dolanlara-ceza-uygulanacak-h1586596"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ekonomi/haber/3680281-milli-teknoloji-uzmanlik-programlari-basliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680283-bitcoin-ethereum-ve-solana-yukseliste-iste-27-kasim-guncel-fiyatlari",
    "https://www.haber7.com/siyaset/haber/3680282-mustafa-sarigulun-dokunulmazlik-dosyasi-mecliste",
    "https://spor.haber7.com/galatasaray/haber/3680284-lucas-torreira-besiktas-macinda-tarihe-gececek",
    "https://www.haber7.com/dunya/haber/3680286-meksika-devlet-baskani-trump-yonetimini-hedef-aldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3680733-yolda-para-dolu-canta-buldu-polise-teslim-etti",
    "https://www.haber7.com/dunya/haber/3680735-abdde-deprem-havalimani-hasar-aldi-petrol-tesisinden-dumanlar-yukseldi",
    "https://www.haber7.com/dunya/haber/3680736-devlet-baskani-milei-arjantini-resmen-soydu-yuzlerce-kulce-altini-londraya-tasimis",
-   "https://www.haber7.com/guncel/haber/3680737-emine-erdogan-filistin-halki-artik-huzura-ve-refaha-kavusmali"
+   "https://www.haber7.com/guncel/haber/3680737-emine-erdogan-filistin-halki-artik-huzura-ve-refaha-kavusmali",
+   "https://www.haber7.com/dunya/haber/3680736-devlet-baskani-milei-arjantini-resmen-soydu-yuzlerce-kulce-altini-londraya-kacirmis",
+   "https://www.haber7.com/ulkede-bugun/haber/3680738-antalyada-yasayan-gorme-engelli-3-kardesin-kaldirim-talebi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2359,8 +2359,6 @@
   ]
  },
  "recent_titles": [
-  "konyada çeşmede su dolduran yaşlı kadın defalarca bıçaklandı",
-  "süper lig ekibi transfer yasağını kaldırdı",
   "boluda eczanede heimlich manevrası kamerada",
   "akdenizde rus gemisi vuruldu meloniden çok net savaş mesajı",
   "yök kayıt hakkını kullanamayan öğrencileri af kapsamına aldı",
@@ -3858,6 +3856,8 @@
   "fatih karahan enflasyonun yüksek seyretmesinin nedeni jeopolitik gelişmeler",
   "serdar dursun canlı yayında taraftara söz verdi küme düşmeyeceğiz",
   "rus güçleri ukrayna ordusu için mühimmat üreten bir tütün fabrikasını vurdu",
-  "emine erdoğan filistin halkı artık huzura ve refaha kavuşmalı"
+  "emine erdoğan filistin halkı artık huzura ve refaha kavuşmalı",
+  "antalyada yaşayan görme engelli 3 kardeşin kaldırım talebi",
+  "301 bin kimlik ve ehliyet için yenileme vakti süresi dolanlara ceza uygulanacak"
  ]
 }
