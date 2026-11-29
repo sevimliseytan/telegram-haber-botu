@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-3-kattan-dusen-genc-agir-yaralandi-h1586284",
    "https://www.ensonhaber.com/boluda-kaybolan-minibusun-surucusu-yasananlari-anlatti-h1586285",
    "https://www.ensonhaber.com/aydinda-funyeyle-patlatilan-cantadan-cocuk-bezi-cikti-h1586286",
    "https://www.ensonhaber.com/kocaelide-138-milyon-liralik-dolandiriciliga-28-gozalti-h1586287",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/meteoroloji-uyarilarini-surduruyor-yeni-haftada-yagis-kar-ve-firtina-etkili-olacak-h1586780",
    "https://www.ensonhaber.com/barcelona-deportivo-la-corunaya-fark-atti-h1586781",
    "https://www.ensonhaber.com/kirklarelinde-kar-yagisi-bulgaristana-gecislerde-trafik-yogunlugu-h1586782",
-   "https://www.ensonhaber.com/a-milli-erkek-basketbol-takimi-izlandayi-yikti-h1586783"
+   "https://www.ensonhaber.com/a-milli-erkek-basketbol-takimi-izlandayi-yikti-h1586783",
+   "https://www.ensonhaber.com/eczacibasi-galatasaraya-set-vermedi-78815-h1586784"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680428-abdden-umman-korfezinde-dikkat-ceken-saldiri-ablukayi-asmaya-calisan-gemiyi-vurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680429-2027-butcesi-komisyonda-kabul-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680431-turk-savunma-sanayisinden-ingilterede-milyonlarca-dolarlik-hamle-hedef-4-katina-cikti",
    "https://spor.haber7.com/basketbol/haber/3680432-ergin-atamandan-fransizlarin-irkcilik-iddiasina-cok-sert-cevap",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680866-isinmak-icin-yaktiklari-ates-bomba-gibi-patladi-ortalik-savas-alanina-dondu",
    "https://www.haber7.com/3sayfa/haber/3680865-bakirkoyde-korkutan-yangin-park-halindeki-minibus-alev-alev-yandi",
    "https://www.haber7.com/guncel/haber/3680867-sarigul-dosyasinda-soke-eden-viski-ifadesi-ozgur-ozel-dahil-mecliste-icip-eglenirlerdi",
-   "https://www.haber7.com/dunya/haber/3680868-yeni-adresleri-belli-oldu-biontechin-turk-mucitleri-kendi-sirketini-kuruyor"
+   "https://www.haber7.com/dunya/haber/3680868-yeni-adresleri-belli-oldu-biontechin-turk-mucitleri-kendi-sirketini-kuruyor",
+   "https://spor.haber7.com/ikinci-lig/haber/3680870-inanilmaz-son-her-sey-bitti-derken-902de-liderligi-kaybettiler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2402,10 +2402,6 @@
   ]
  },
  "recent_titles": [
-  "mahiroğlu soruşturmasında yeni dalga operasyon spiker ece ünerin de aralarında olduğu 12 kişi hakkında gözaltı kararı",
-  "elektrikli araç sahipleri dikkat şarjda yeni kural geldi artık resmen yasaklandı",
-  "son dakika halk tv soruşturmasında 2 ünlü spiker dahil 9 kişi gözaltında",
-  "22 milyon sütü tarlalara dökmek için izin istediler nedeni şoke etti",
   "ülke puanında 44lük hafta yunanistan 0 çekti türkiye coştu en iyi 2nci ülkeyiz",
   "çinde keçi yüklü kamyon devrildi trafik kilitlendi",
   "israil ve hindistandan ortak şeytani akıl filistin ve pakistan nasıl siliniyor",
@@ -3901,6 +3897,10 @@
   "kırklarelinde kar yağışı bulgaristana geçişlerde trafik yoğunluğu",
   "yeni adresleri belli oldu biontechin türk mucitleri kendi şirketini kuruyor",
   "a milli erkek basketbol takımı izlandayı yıktı",
-  "a milli erkek basketbol takımı 2027 dünya kupası elemelerinde izlandayı 10183 yendi"
+  "a milli erkek basketbol takımı 2027 dünya kupası elemelerinde izlandayı 10183 yendi",
+  "inanılmaz son her şey bitti derken 902de liderliği kaybettiler",
+  "yeşilay avrupa puzzle şampiyonasında final coşkusu ödüller sahiplerini buldu",
+  "fenerbahçe hata yapmadı ikinci yarıda farka koştu",
+  "eczacıbaşı galatasaraya set vermedi"
  ]
 }
