@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cevizlibagda-dolmus-duraginin-sevimli-sakinleri-ilgi-odagi-oldu-h1586070",
    "https://www.ensonhaber.com/gurcu-polisinin-geri-kactigi-anlar-kameraya-yansidi-h1586071",
    "https://www.ensonhaber.com/akin-gurlek-bir-cinayetin-daha-aydinlatildigini-duyurdu-h1586072",
    "https://www.ensonhaber.com/cafer-mahiroglu-sorusturmasinda-yeni-dalga-h1586073",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/yerel-gazetelerde-asgari-satis-fiyati-10-yaygin-gazetelerde-30-lira-oldu-h1586568",
    "https://www.ensonhaber.com/aydinda-hava-sicakliklari-dusuyor-saganak-geliyor-h1586569",
    "https://www.ensonhaber.com/tbmmde-yeni-hafta-mesaisi-gss-borclarinin-silinmesi-gundemde-h1586570",
-   "https://www.ensonhaber.com/istanbulda-park-halindeki-araci-atese-vermeye-calisan-sahis-kamerada-h1586571"
+   "https://www.ensonhaber.com/istanbulda-park-halindeki-araci-atese-vermeye-calisan-sahis-kamerada-h1586571",
+   "https://www.ensonhaber.com/antalyada-ticari-arac-100-metre-yukseklikten-sahile-uctu-h1586572"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3680258-giresunun-ozel-misafirlere-sunulan-lezzeti-tavsan-ici",
-   "https://www.haber7.com/otomobil/haber/3680259-hyundai-ioniq-3-topgearcom-odullerinde-yilin-kucuk-otomobili-secildi",
-   "https://www.haber7.com/guncel/haber/3680260-73-ilde-uyusturucu-operasyonu-1017-supheli-tutuklandi",
    "https://www.haber7.com/guncel/haber/3680261-natonun-hava-nobetini-turk-hava-kuvvetleri-devralacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3680262-ozellestirme-idaresi-6-ilde-tasinmaz-satisi-yapacak",
    "https://www.haber7.com/dunya/haber/3680263-guncel-liste-belli-oldu-iste-filistin-ve-israili-destekleyen-unluler",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3680711-gaziler-sultani",
    "https://spor.haber7.com/super-lig/haber/3680712-yildiz-isim-geri-donuyor-fenerbahce-erzurumspor-fk-muhtemel-11ler",
    "https://www.haber7.com/medya/haber/3680713-gelinin-sevilen-oyuncusu-arif-nazim-nevsehiri-memleket-gibisi-yok-ile-gezdiriyor",
-   "https://www.haber7.com/guncel/haber/3680716-rizeye-iha-dustu-siddetli-patlama-evlerin-cami-kirildi"
+   "https://www.haber7.com/guncel/haber/3680716-rizeye-iha-dustu-siddetli-patlama-evlerin-cami-kirildi",
+   "https://www.haber7.com/guncel/haber/3680715-elleri-ve-ayaklari-bagli-halde-bulunmustu-kan-donduran-itiraf",
+   "https://www.haber7.com/medya/haber/3680714-bizim-giz-duygu-aydinin-bahcelerinde-hunerlerini-sergiliyor",
+   "https://www.haber7.com/medya/haber/3680717-asiye-6-bolum-asiyeye-gelen-not"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2352,11 +2352,6 @@
   ]
  },
  "recent_titles": [
-  "güller ve günahlar 43 bölüm 2 fragman seyirci sitem etti",
-  "bakan kacır duyurdu 81 ilde 100 teknoloji atölyesi kurulacak",
-  "samsunda bebeğini çöpe atan anneye müebbet hapis",
-  "ak partiye geçen izmir belediyesinde yollar birer birer yenileniyor",
-  "tcmbnin net rezervleri 2419 milyar dolara geriledi",
   "rusya başbakan yardımcısı novak türkiyede petrokimya fabrikasının açılışına katıldı",
   "ocaktaki düdüklü tencere bomba gibi patladı",
   "avrupada hazır ol dönemi acil durum çantası artık herkesin gündeminde",
@@ -3851,6 +3846,11 @@
   "elleri ve ayakları bağlı halde bulunmuştu kan donduran itiraf",
   "bizim gız duygu aydının bahçelerinde hünerlerini sergiliyor",
   "istanbulda park halindeki aracı ateşe vermeye çalışan şahıs kamerada",
-  "beklenen kar başladı iki kent beyaza büründü"
+  "beklenen kar başladı iki kent beyaza büründü",
+  "asiye 6 bölüm asiyeye gelen not",
+  "kar balkanlardan edirneye giriş yaptı",
+  "haftalar sonra ilk alaves seriye son verdi real madrid yıkıldı",
+  "antalyada ticari araç 100 metre yükseklikten sahile uçtu",
+  "tbmm gündemine geliyor fon tasfiyesinde görev alanlara hukuki koruma"
  ]
 }
