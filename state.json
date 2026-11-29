@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/konya-kapali-havzasinda-su-krizi-tuzlanma-tehlikesini-buyutuyor-h1586129",
-   "https://www.ensonhaber.com/iphone-18e-iphone-18-ve-iphone-air-2nin-tasarimi-ortaya-cikti-h1586130",
    "https://www.ensonhaber.com/iran-abdnin-el-koydugu-iki-petrol-tankerini-geri-aldik-h1586131",
    "https://www.ensonhaber.com/istanbulda-uyusturucu-operasyonu-173-kilo-metamfetamin-ele-gecirildi-h1586132",
    "https://www.ensonhaber.com/ritmik-86-milyon-kisinin-kisisel-saglik-asistani-olacak-h1586133",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/besiktas-ve-galatasarayda-derbi-oncesi-eksikler-h1586626",
    "https://www.ensonhaber.com/trabzonda-palamut-balik-tezgahlarindan-cekilmeye-hazirlaniyor-h1586627",
    "https://www.ensonhaber.com/istanbulda-uyusturucu-operasyonu-2-gozalti-85258-h1586628",
-   "https://www.ensonhaber.com/hatayda-olusan-devasa-yariklar-tedirginlik-yaratti-h1586629"
+   "https://www.ensonhaber.com/hatayda-olusan-devasa-yariklar-tedirginlik-yaratti-h1586629",
+   "https://www.ensonhaber.com/f74-olayi-nedir-gercek-mi-tiktokta-yayilan-f74-hikayesi-h1586630",
+   "https://www.ensonhaber.com/turkiye-ve-kktcnin-ortak-gerceklestirdigi-ikili-sat-tatbikati-2026-tamamlandi-h1586631"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680313-5-arkadasin-domuz-avi-kotu-sonla-bitti-1-olu",
-   "https://www.haber7.com/siyaset/haber/3680314-hikmet-cetinin-cenazesinde-dikkat-ceken-anlar-parti-liderleri-yan-yana",
    "https://www.haber7.com/dunya/haber/3680315-trumptan-son-dakika-irak-aciklamasi-destekliyorum",
    "https://spor.haber7.com/besiktas/haber/3680316-batumda-yeni-kriz-350-turk-vatandasi-havalimaninda-bekletiliyor-sebebi-israilliler",
    "https://www.haber7.com/guncel/haber/3680317-izmirde-depremi-buyuten-tehlike-uzman-isim-4-ilceyi-tek-tek-uyardi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/ulkede-bugun/haber/3680762-kirklareli-ve-edirnede-lapa-lapa-kar-yagdi",
    "https://www.haber7.com/edirne/3680762-kirklareli-ve-edirnede-lapa-lapa-kar-yagdi",
    "https://www.haber7.com/guncel/haber/3680763-omer-celikten-filistin-mesaji",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680764-turkiye-ekonomisi-icin-yeni-tahmin-buyume-hizlanacak-enflasyon-dusecek"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680764-turkiye-ekonomisi-icin-yeni-tahmin-buyume-hizlanacak-enflasyon-dusecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680765-ekonomide-kritik-aralik-mesaisi-milyonlarin-gozu-bu-kararlarda",
+   "https://www.haber7.com/dunya/haber/3680727-kritik-noktalara-saldirilar-sonrasi-suudi-arabistandan-tahliye-cagrisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2367,10 +2367,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğanın hocası kemal hut efendi hakka yürüdü",
-  "ingiltere londrada metro makinistleri greve gitti",
-  "ousmane diabate premier ligdeki rekabete hazır",
-  "irak başbakanı zeydiden ikby açıklaması ordu sınırlarda konuşlanacak",
   "muğla büyükşehir belediye başkanı ahmet aras ak partiye mi geçecek açıklama yaptı",
   "galatasaraydan ugochukwu için kritik hamle 225 milyon euroluk şart değişiyor",
   "hidayet türkoğlu ülkemizi en iyi şekilde temsil ettiğimizi düşünüyorum",
@@ -3866,6 +3862,10 @@
   "türkiye ekonomisi için yeni tahmin büyüme hızlanacak enflasyon düşecek",
   "ekonomide kritik aralık mesaisi milyonların gözü bu kararlarda",
   "hatayda oluşan devasa yarıklar tedirginlik yarattı",
-  "f74 olayı nedir gerçek mi tiktokta yayılan f74 hikayesi"
+  "f74 olayı nedir gerçek mi tiktokta yayılan f74 hikayesi",
+  "kritik noktalara saldırılar sonrası suudi arabistandan tahliye çağrısı",
+  "altın saklayanlar dikkat hatayı yapan kaybediyor hurda sayılıyor",
+  "türk mühendislerden nato başarısı havelsandan 2 uzman seçildi",
+  "türkiye ve kktcnin ortak gerçekleştirdiği ikili sat tatbikatı2026 tamamlandı"
  ]
 }
