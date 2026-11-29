@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ingilterede-yapay-zeka-kaynakli-hukuki-hatalar-mahkeme-dosyalarina-yansidi-h1586217",
-   "https://www.ensonhaber.com/istanbulda-donus-yapmak-isterken-kaza-yapti-h1586218",
-   "https://www.ensonhaber.com/2-saatlik-yolu-2-dakikaya-indirdi-33-milyon-kisi-kopruyu-gormeye-geldi-h1586219",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-unesco-genel-direktoru-el-enanyyi-kabul-etti-h1586220",
    "https://www.ensonhaber.com/amasyada-insaatta-bulup-besledigi-kediyle-aralarinda-bag-olustu-h1586221",
    "https://www.ensonhaber.com/hatayda-otomobilin-uzerindeki-cantanin-calindigi-anlar-kamerada-h1586222",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/imf-onerdi-yuksek-emekli-ayliklarini-vergilendirin-h1586713",
    "https://www.ensonhaber.com/vladimir-zelensky-rusya-bu-hafta-bin-960tan-fazla-iha-ile-saldirdi-h1586714",
    "https://www.ensonhaber.com/burak-yilmazdan-istifa-seslerine-yanit-gitmiyorum-h1586715",
-   "https://www.ensonhaber.com/yadigar-diye-sakladigi-battaniyeyi-satti-77-saniyede-milyoner-oldu-h1586716"
+   "https://www.ensonhaber.com/yadigar-diye-sakladigi-battaniyeyi-satti-77-saniyede-milyoner-oldu-h1586716",
+   "https://www.ensonhaber.com/trabzonspor-kafilesi-goztepe-maci-icin-izmire-gitti-25654-h1586717",
+   "https://www.ensonhaber.com/elazigda-karsi-seride-gecip-yan-yatan-kamyonette-bir-kisi-hayatini-kaybetti-h1586718",
+   "https://www.ensonhaber.com/canakkalede-tarihi-caminin-avlusundaki-agac-devrildi-h1586719"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680375-tbmm-baskani-kurtulmus-avustralya-senatosu-baskani-lines-ile-gorustu",
    "https://www.haber7.com/kultur/haber/3680377-hatayin-tarihi-ve-manevi-mirasi-yeniden-yukseliyor-bakan-ersoy-20-eserin-acilisini-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680373-dunya-ekonomisinin-kalbi-palandokende-atacak-dev-zirveye-ust-duzey-isimler-katilacak",
    "https://spor.haber7.com/besiktas/haber/3680378-onder-ozenden-galatasaray-derbisi-hakkinda-aciklama-erteleme-talebi-olacak-mi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3680813-hangi-futbolcular-ve-unluler-sac-ektirdi-onceki-ve-sonraki-goruntuleri-saskina-cevirdi",
    "https://spor.haber7.com/super-lig/haber/3680812-super-ligde-gunun-ikinci-maci-eyupspor-basaksehir-canli",
    "https://spor.haber7.com/besiktas/haber/3680815-butun-istanbul-sesimizi-duysun-besiktastan-galatasaray-derbisi-oncesi-cagri",
-   "https://www.haber7.com/guncel/haber/3680816-adalet-bakani-akin-gurlek-kadini-yumruklayan-kuryenin-tutuklandigini-acikladi"
+   "https://www.haber7.com/guncel/haber/3680816-adalet-bakani-akin-gurlek-kadini-yumruklayan-kuryenin-tutuklandigini-acikladi",
+   "https://spor.haber7.com/super-lig/haber/3680817-tribunler-istifa-dedi-burak-yilmaz-rest-cekti-buraya-5-maclik-gelmedim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2387,9 +2387,6 @@
   ]
  },
  "recent_titles": [
-  "dmitriyev biden yönetimi sosyal medyayı silah olarak kullandı",
-  "ahlakimiza ne oldu",
-  "ibrahim hacıosmanoğlu bebek katili bir ülkenin takımı bu topraklarda oynayamaz",
   "istanbul büyükçekmecede ehliyetsiz sürücünün çarptığı kadın öldü",
   "thomas reis mutlu ve gururluyum",
   "chibuike nwaiwu konferans liginde hedefimiz kazanmak",
@@ -3886,6 +3883,9 @@
   "yadigar diye sakladığı battaniyeyi sattı 77 saniyede milyoner oldu",
   "trabzonspor kafilesi göztepe maçı için izmire gitti",
   "elazığda karşı şeride geçip yan yatan kamyonette bir kişi hayatını kaybetti",
-  "futbol yayın ihalesi yarın gerçekleştirilecek yayın gelirleri artacak yayıncılık kalitesi yükselecek"
+  "futbol yayın ihalesi yarın gerçekleştirilecek yayın gelirleri artacak yayıncılık kalitesi yükselecek",
+  "tribünler istifa dedi burak yılmaz rest çekti buraya 5 maçlık gelmedim",
+  "çanakkalede tarihi caminin avlusundaki ağaç devrildi",
+  "adıyamanda baraj gölünde boğulan ramazana veda"
  ]
 }
