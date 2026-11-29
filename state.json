@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/zelenskyden-trumpa-tepki-putin-bir-katil-arkadas-olamaz-h1586112",
-   "https://www.ensonhaber.com/volvo-otomobil-uretiminde-insansi-robotlari-test-etmeye-basladi-h1586113",
    "https://www.ensonhaber.com/ermenistan-turkiye-sinirindaki-rus-muhafizlari-cekme-hazirliginda-h1586114",
    "https://www.ensonhaber.com/hatayda-zimem-defteri-gelenegini-yasatan-ogrenciler-harcliklariyla-mahallenin-borclarini-o-h1586115",
    "https://www.ensonhaber.com/emekli-ayliklarinin-iyilestirilmesine-yonelik-duzenleme-yolda-h1586116",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sivasin-dipsizgol-selalesinde-nefes-kesen-anlar-h1586609",
    "https://www.ensonhaber.com/nusaybin-sinir-kapisi-yeniden-aciliyor-h1586610",
    "https://www.ensonhaber.com/yargitay-duyurdu-tavan-boyasi-atan-uc-yillik-otomobil-yenisiyle-degisecek-h1586611",
-   "https://www.ensonhaber.com/besiktas-galatasaray-derbinin-sifresi-15-h1586612"
+   "https://www.ensonhaber.com/besiktas-galatasaray-derbinin-sifresi-15-h1586612",
+   "https://www.ensonhaber.com/afyonkarahisarda-otomobilin-motoru-firladi-2-yarali-h1586613",
+   "https://www.ensonhaber.com/istanbulda-saganak-hayati-felc-etti-catalcada-dere-tasti-araclar-sular-altinda-kaldi-h1586614"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680304-ito-baskani-sekib-avdagic-86-milyon-turkiye-seninle-gurur-duyuyor-kara-kartal",
    "https://www.haber7.com/guncel/haber/3680305-narin-guran-davasinda-4uncu-durusma-15-sanik-yargilandi",
    "https://www.haber7.com/saglik/haber/3680306-araba-kullanmanin-bilinmeyen-etkisi-ortaya-cikti-kalp-ritmi-alarm-veriyor",
    "https://www.haber7.com/guncel/haber/3680305-narin-guran-sorusturmasinda-yeni-gelisme-15-sanik-yargilandi-dava-ertelendi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680753-emtia-piyasasinda-dengeler-degisti-haftanin-kazanani-surpriz-oldu",
    "https://www.haber7.com/guncel/haber/3680755-budonun-14-seferi-iptal-edildi",
    "https://spor.haber7.com/basketbol/haber/3680754-alperen-sengun-yildizlasti-houston-76ersi-38-sayi-farkla-parkeden-sildi",
-   "https://www.haber7.com/guncel/haber/3680756-sanliurfada-tir-yayalara-carpti-1-olu-1-yarali"
+   "https://www.haber7.com/guncel/haber/3680756-sanliurfada-tir-yayalara-carpti-1-olu-1-yarali",
+   "https://www.haber7.com/dunya/haber/3680757-netanyahunun-eisenkotla-hukumet-pazarligi-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2364,10 +2364,6 @@
   ]
  },
  "recent_titles": [
-  "olmaz demeyin kokusuyla ikna ediyor köfte harcına tarçın ilavesi",
-  "amed sportif faaliyetler mbaye diagne ile yolları ayırdı",
-  "rockets alperen şengünün tripledouble yaptığı maçta sunsı yendi",
-  "kuveytte kritik tesise iha saldırısı romadan açıklama 2 italyan hayatını kaybetti",
   "şanlıurfada silahlı kavga 7 yaralı",
   "derbi biletleri satışa çıkıyor fiyatlar açıklandı",
   "ceyhun kazancı a milli takım yeniden ayağa kalkabilecek güçte",
@@ -3863,6 +3859,10 @@
   "şanlıurfada tır yayalara çarptı 1 ölü 1 yaralı",
   "beşiktaş  galatasaray derbinin şifresi 15",
   "afyonkarahisarda otomobilin motoru fırladı 2 yaralı",
-  "opec toplantısı bugün ne bekleniyor"
+  "opec toplantısı bugün ne bekleniyor",
+  "netanyahunun eisenkotla hükümet pazarlığı başladı",
+  "istanbulda sağanak hayatı felç etti çatalcada dere taştı araçlar sular altında kaldı",
+  "antalyada hırsızlık anları kamerada seçe seçe çaldılar",
+  "gayrimenkul satışlarında yeni dönem 1 aralıkta başlıyor"
  ]
 }
