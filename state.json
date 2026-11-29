@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-asla-sollamam-diyen-surucu-facianin-esiginden-dondu-h1586102",
-   "https://www.ensonhaber.com/izmir-karsiyakada-cop-yiginlarina-karsi-sandalyeli-protesto-h1586103",
    "https://www.ensonhaber.com/124-donem-ogg-sinavi-ne-zaman-yapilacak-2026-ozel-guvenlik-gorevlisi-sinav-takvimi-h1586104",
    "https://www.ensonhaber.com/sarkici-gokselden-yillar-sonra-itiraf-etti-bosanmak-kolay-olmadi-h1586105",
    "https://www.ensonhaber.com/istanbulda-drone-destekli-operasyon-12-kilo-840-gram-uyusturucu-ele-gecirildi-h1586106",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/diyarbakirda-yolda-kalan-surucunun-imdadina-trafik-polisi-yetisti-h1586599",
    "https://www.ensonhaber.com/burdurda-tavayla-darbettiler-parasini-aldilar-h1586600",
    "https://www.ensonhaber.com/duzcede-genis-capli-huzur-uygulamasi-h1586601",
-   "https://www.ensonhaber.com/artvinde-kilosu-60-bin-tl-olan-yesil-bala-talep-cok-h1586602"
+   "https://www.ensonhaber.com/artvinde-kilosu-60-bin-tl-olan-yesil-bala-talep-cok-h1586602",
+   "https://www.ensonhaber.com/adiyamanda-silahli-kavga-h1586603",
+   "https://www.ensonhaber.com/bayburtta-kis-uykusuna-yatmayan-anne-ve-yavru-ayilar-kamerada-h1586604"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3680289-besiktas-macinin-ardindan-israil-medyasindan-hazimsizlik-dolu-yayin",
-   "https://www.haber7.com/guncel/haber/3680291-konyadan-ornek-olacak-teknoloji-hamlesi-havelsan-da-devrede",
-   "https://www.haber7.com/guncel/haber/3680290-sehitlere-hakaret-eden-supheli-gozaltina-alindi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680293-bitcoinde-tepki-yukselisi-mi-kalici-toparlanma-mi-o-seviyeye-dikkat",
    "https://www.haber7.com/guncel/haber/3680276-lezzet-tutkunlarinin-yeni-yol-haritasi-incili-gastronomi-rehberi",
    "https://www.haber7.com/dunya/haber/3680292-israil-kanali-secim-oncesi-avrupali-lideri-hedef-aldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680294-vakifbank-kadin-girisimciligi-finansmaninda-avrupanin-en-iyisi-secildi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/fenerbahce/haber/3680739-manchester-united-fenerbahcenin-yildizini-gozune-kestirdi-23-milyon-euro-detayi",
    "https://www.haber7.com/guncel/haber/3680740-chpli-il-baskanindan-kilicdarogluna-protestoya-tepki-kafaniza-yumurtayi-yersiniz",
    "https://www.haber7.com/yasam/haber/3648497-agziniza-surerken-bir-daha-dusunun-dis-kaybina-davetiye-cikariyor",
-   "https://www.haber7.com/guncel/haber/3680742-eskisehirde-eglence-mekanlari-bolgesinde-silahli-kavga-2-yarali-2-supheli-adliyede"
+   "https://www.haber7.com/guncel/haber/3680742-eskisehirde-eglence-mekanlari-bolgesinde-silahli-kavga-2-yarali-2-supheli-adliyede",
+   "https://www.haber7.com/dunya/haber/3680741-bondi-plaji-saldirisinin-kahramanina-en-yuksek-cesaret-odulu-takdim-edildi",
+   "https://spor.haber7.com/galatasaray/haber/3680743-okan-burukun-gozu-yeni-rekorda-besiktas-derbisinde-buyuk-firsat",
+   "https://www.haber7.com/dunya/haber/3680744-ispanyada-secim-gunu-4-aday-basbakanlik-icin-yarisiyor",
+   "https://www.haber7.com/aydin/3680745-aydinda-37-yasindaki-okul-muduru-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2361,9 +2361,6 @@
   ]
  },
  "recent_titles": [
-  "emlak vergisinde son gün 30 kasım pazartesi",
-  "samsunda 3 çocuk annesinin şüpheli ölümü kayıp telefonu aranıyor",
-  "yılın son mgk toplantısı sona erdi gözler yazılı açıklamada",
   "arda gülerin yeni arabasının değeri akıllara durgunluk verdi",
   "genel müdür çaydan bir yıllık faaliyet değerlendirmesi",
   "hizmet ihracatçılarına 20 kategoride 60 ödül verildi",
@@ -3860,6 +3857,9 @@
   "ispanyada seçim günü 4 aday başbakanlık için yarışıyor",
   "artvinde kilosu 60 bin tl olan yeşil bala talep çok",
   "adıyamanda silahlı kavga",
-  "bayburtta kış uykusuna yatmayan anne ve yavru ayılar kamerada"
+  "bayburtta kış uykusuna yatmayan anne ve yavru ayılar kamerada",
+  "aydında 37 yaşındaki okul müdürü hayatını kaybetti",
+  "abdli profesör sachs uyardı abdliler haritadaki yerinizi bilmez rusyaya havlamayın",
+  "otomobil sahiplerini ilgilendiren karar 100 bin lirayı kabul etmedi araç yenilenecek"
  ]
 }
