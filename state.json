@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ak-partiye-gecen-busra-ozdemir-vicdanim-gayet-rahat-h1586235",
-   "https://www.ensonhaber.com/gurcistan-elcisi-disislerine-cagrildi-h1586236",
-   "https://www.ensonhaber.com/elektrikli-bmw-m3-ces-2027de-tanitilabilir-1200-nm-tork-ve-650-km-menzil-h1586237",
    "https://www.ensonhaber.com/izmirde-tombala-baskini-63-kisiye-731-bin-tl-ceza-h1586238",
    "https://www.ensonhaber.com/samsunda-gazetecilere-gulerek-ben-oldurdum-diyen-saniktan-mahkemede-ilginc-savunma-h1586239",
    "https://www.ensonhaber.com/noel-babanin-sehri-antalyada-9-ulkeli-festival-h1586240",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/fenerbahcede-kojo-oppong-kadrodan-cikarildi-h1586731",
    "https://www.ensonhaber.com/eskisehirde-hurdaci-denetiminde-15-is-yerine-para-cezasi-h1586732",
    "https://www.ensonhaber.com/eskisehirde-apartmanin-merdivenlerinde-olu-bulundu-h1586733",
-   "https://www.ensonhaber.com/emlak-vergisinde-ikinci-taksit-icin-sure-yarin-doluyor-h1586734"
+   "https://www.ensonhaber.com/emlak-vergisinde-ikinci-taksit-icin-sure-yarin-doluyor-h1586734",
+   "https://www.ensonhaber.com/kktc-kapali-marasta-depreme-dayanikli-olmayan-binalari-yikacagiz-h1586735",
+   "https://www.ensonhaber.com/hakkaride-3-bin-200-rakimda-zorlu-kis-tirmanisi-h1586736",
+   "https://www.ensonhaber.com/everton-liverpool-derbisinde-kazanan-yok-h1586737"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680386-fenerbahceden-ayrilan-dirk-kuyt-surpriz-bir-takimin-basina-geciyor",
-   "https://spor.haber7.com/besiktas/haber/3680319-israil-ekibini-deviren-besiktas-yurda-dondu-milli-meseleydi",
    "https://www.haber7.com/samsun/3680385-ben-oldurdum-diyerek-kahkaha-atan-saniktan-akil-disi-savunma",
    "https://ekonomi.haber7.com/ekonomi/haber/3680342-turkiyenin-caydirici-gucu-yukseliyor-3-adet-nukleer-denizalti-uretilecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3680387-istanbul-ve-ankara-yolculugu-2-saat-15-dakikaya-dusuyor-bursa-icin-geri-sayim-basladi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3680823-buyukcekmecede-servis-midibusu-devrildi-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3680825-baris-kurulundan-israile-cagri-suikastlari-durdurun",
    "https://ekonomi.haber7.com/ekonomi/haber/3680824-gaziantep-buyuksehirden-ciftcilere-20-bin-sumak-fidani-destegi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680826-tezgahlarin-yildizi-palamut-icin-yolun-sonu-gorundu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680826-tezgahlarin-yildizi-palamut-icin-yolun-sonu-gorundu",
+   "https://www.haber7.com/manisa/3680827-manisada-cinayet-arkadasi-tarafindan-olduruldu",
+   "https://www.haber7.com/guncel/haber/3680828-atesin-icine-atilan-beton-blok-bomba-gibi-patladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2390,10 +2390,6 @@
   ]
  },
  "recent_titles": [
-  "nijeryada silahlı saldırıda 17 kişi öldü",
-  "bakan kurumdan bela diyen vekile tepki 14 milyon vatandaşımızın gönlü kırılmıştır",
-  "meteoroloji son tahminlerini duyurdu öğleden sonraya dikkat gök gürültülü sağanak geliyor",
-  "uşakta otomobilin çarptığı genç kız can verdi",
   "izmir güne depremle uyandı ege denizi 41 büyüklüğünde sallandı",
   "izmir açıklarında 41 büyüklüğünde deprem",
   "4 türk takımından 4 büyük zafer uefa ülke puanında son durum güncellendi",
@@ -3889,6 +3885,10 @@
   "manisada cinayet arkadaşı tarafından öldürüldü",
   "emlak vergisinde ikinci taksit için süre yarın doluyor",
   "kktc kapalı maraşta depreme dayanıklı olmayan binaları yıkacağız",
-  "hakkaride 3 bin 200 rakımda zorlu kış tırmanışı"
+  "hakkaride 3 bin 200 rakımda zorlu kış tırmanışı",
+  "ateşin içine atılan beton blok bomba gibi patladı",
+  "everton  liverpool derbisinde kazanan yok",
+  "aksarayda sevgilisini öldürüp cesediyle teslim olan şüpheli tutuklandı",
+  "israilliler batı şeriada 24 saatte 37 saldırı düzenledi"
  ]
 }
