@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonda-heyelan-kopruyu-kullanilamaz-hale-getirdi-yeniden-yapilacak-h1586187",
-   "https://www.ensonhaber.com/batmanda-bir-ogretmenin-22-yil-once-cektigi-okul-vlogu-gundem-oldu-h1586188",
-   "https://www.ensonhaber.com/yazin-pek-olmuyor-kisin-siklasiyor-kapi-koluna-dokununca-neden-carpiliyoruz-h1586189",
-   "https://www.ensonhaber.com/ismail-jakobstan-pape-gueyeye-cagri-galatasaraya-hos-geldin-h1586190",
-   "https://www.ensonhaber.com/ege-universitesinde-ogretmene-bicakli-saldiri-saldirgan-gozaltinda-h1586191",
    "https://www.ensonhaber.com/canakkalede-kacakcilik-operasyonu-bin-60-litre-sarap-ele-gecirildi-h1586192",
    "https://www.ensonhaber.com/kastamonuda-evinin-balkonundan-dustu-h1586193",
    "https://www.ensonhaber.com/uefanin-batumdaki-olaylara-iliskin-aciklamasi-pes-dedirtti-h1586194",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/yazarlar/fatih-yildirim/kentsel-donusumde-cati-kati-formulu",
    "https://www.ensonhaber.com/batmanda-silahli-kavga-5-kisi-tutuklandi-h1586684",
    "https://www.ensonhaber.com/kahramanmarasta-engelli-genci-darbeden-surucuye-260-bin-lira-ceza-h1586685",
-   "https://www.ensonhaber.com/zonguldakta-dalgalarin-boyu-7-metreyi-asti-h1586686"
+   "https://www.ensonhaber.com/zonguldakta-dalgalarin-boyu-7-metreyi-asti-h1586686",
+   "https://www.ensonhaber.com/tffden-yayin-ihalesi-aciklamasi-ilk-kez-bu-olcekte-olacak-h1586687",
+   "https://www.ensonhaber.com/kirklarelide-deniz-ile-dere-birlesti-h1586688",
+   "https://www.ensonhaber.com/antalyada-arasinda-baygin-bulunan-kedi-kurtarilamadi-h1586689",
+   "https://www.ensonhaber.com/ankarada-iki-ayri-uyusturucu-operasyonu-2-gozalti-h1586690",
+   "https://www.ensonhaber.com/duzcede-uyusturucu-operasyonu-98967-h1586691"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3680319-israil-ekibini-deviren-besiktas-yurda-dondu",
    "https://www.haber7.com/guncel/haber/3680364-cumhurbaskani-erdogan-unesco-genel-direktoru-halid-el-enanyyi-kabul-etti",
    "https://www.haber7.com/3sayfa/haber/3680365-21-yasindaki-nazardan-27-gun-sonra-aci-haber",
    "https://www.haber7.com/guncel/haber/3680366-sosyal-medyada-sehitlere-kufreden-supheli-ters-kelepceyle-alindi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3680793-kizilayin-buyuttugu-filistinli-doktor-ay-yildizli-onlukle-hayat-kurtariyor",
    "https://www.haber7.com/guncel/haber/3680807-samsunda-barda-silahli-saldiri-2-yarali",
    "https://www.haber7.com/siyaset/haber/3680806-hangi-partiye-gidecek-sinem-dedetas-iddiasi-ters-kose-yapti",
-   "https://www.haber7.com/siyaset/haber/3680808-yuce-dirilis-partisi-4-olagan-buyuk-kongresinde-yilmaz-guven-tazeledi"
+   "https://www.haber7.com/siyaset/haber/3680808-yuce-dirilis-partisi-4-olagan-buyuk-kongresinde-yilmaz-guven-tazeledi",
+   "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2381,10 +2381,6 @@
   ]
  },
  "recent_titles": [
-  "batmanda silahlı kavga 2 yaralı",
-  "gürcistanda skandal müdahale beşiktaş taraftarına yumruklu saldırı",
-  "ebola salgınında bilanço ağırlaşıyor 12 bin vaka 5 bin 904 ölüm",
-  "reklam kurulunun affı yok sahte yetkili servis tuzağına milyonluk ceza",
   "sarıgazi vergi dairesi müdürlüğü",
   "elmadağ sulh hukuk mahkemesi",
   "istanbul 12 sulh hukuk mahkemesi",
@@ -3880,6 +3876,10 @@
   "kırklarelide deniz ile dere birleşti",
   "antalyada arasında baygın bulunan kedi kurtarılamadı",
   "ankarada iki ayrı uyuşturucu operasyonu 2 gözaltı",
-  "süper el nino ile kutup girdabı arasında bu kış tuhaf geçebilir uyarısı"
+  "süper el nino ile kutup girdabı arasında bu kış tuhaf geçebilir uyarısı",
+  "selçuk inan burak yılmazı mat etti çorumda düşüş sürüyor",
+  "düzcede uyuşturucu operasyonu",
+  "kocaelispor çorum fk deplasmanında kazandı",
+  "samsunda yemin töreninden dönen aile kaza yaptı"
  ]
 }
