@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/uydudan-tespit-edildi-kazinca-ortaya-cikti-2-bin-600-yil-sakli-kalmis-h1586117",
-   "https://www.ensonhaber.com/palandokende-sezon-acilisina-gunler-kaldi-h1586118",
    "https://www.ensonhaber.com/gurcistanda-gozaltina-alinan-16-besiktas-taraftari-serbest-birakildi-h1586119",
    "https://www.ensonhaber.com/adanada-aranan-firari-cadirda-yakalandi-h1586120",
    "https://www.ensonhaber.com/istanbulda-kaza-sonrasi-surucuyu-gizlemeye-calistilar-arbedeye-neden-olan-3-kisi-tutukland-h1586121",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-saganak-hayati-felc-etti-catalcada-dere-tasti-araclar-sular-altinda-kaldi-h1586614",
    "https://www.ensonhaber.com/antalyada-hirsizlik-anlari-kamerada-sece-sece-caldilar-h1586615",
    "https://www.ensonhaber.com/gayrimenkul-satislarinda-yeni-donem-1-aralikta-basliyor-h1586616",
-   "https://www.ensonhaber.com/altin-fiyatlari-toparlandi-h1586617"
+   "https://www.ensonhaber.com/altin-fiyatlari-toparlandi-h1586617",
+   "https://www.ensonhaber.com/besiktas-macinin-sembol-galatasaraylisi-konustu-yurt-disinda-hepimiz-turk-milletiyiz-h1586618",
+   "https://www.ensonhaber.com/sinem-dedetas-ile-yeni-parti-arasinda-kriz-h1586619"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/saglik/haber/3680306-araba-kullanmanin-bilinmeyen-etkisi-ortaya-cikti-kalp-ritmi-alarm-veriyor",
    "https://www.haber7.com/guncel/haber/3680305-narin-guran-sorusturmasinda-yeni-gelisme-15-sanik-yargilandi-dava-ertelendi",
    "https://spor.haber7.com/besiktas/haber/3680307-hastaneye-kaldirilan-emirhan-topcunun-durumu-belli-oldu-gsaray-macinda-oynayacak-mi",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680308-besiktasin-israil-ekibini-devirmesi-kasasini-doldurdu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3680754-alperen-sengun-yildizlasti-houston-76ersi-38-sayi-farkla-parkeden-sildi",
    "https://www.haber7.com/guncel/haber/3680756-sanliurfada-tir-yayalara-carpti-1-olu-1-yarali",
    "https://www.haber7.com/dunya/haber/3680757-netanyahunun-eisenkotla-hukumet-pazarligi-basladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680758-gayrimenkul-satislarinda-yeni-donem-1-aralikta-basliyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680758-gayrimenkul-satislarinda-yeni-donem-1-aralikta-basliyor",
+   "https://www.haber7.com/guncel/haber/3680759-dere-tasti-araclar-su-altinda-kaldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2331,7 +2331,8 @@
    "https://anlatilaninotesi.com.tr/20261129/gozyaslari-icinde-kale-direklerini-optu-galatasarayin-eski-kalecisi-muslera-futbolu-birakti-1110670076.html",
    "https://anlatilaninotesi.com.tr/20261129/kasim-2026-enflasyon-tahmini-enflasyon-rakamlari-ne-zaman-saat-kacta-aciklanacak-1110670227.html",
    "https://anlatilaninotesi.com.tr/20261129/turkiye-sigorta-birliginden-veri-paylasimi-iddialarina-iliskin-aciklama-genelleyici-cikarimlar-1110670561.html",
-   "https://anlatilaninotesi.com.tr/20261129/opec-toplantisi-bugun-ne-bekleniyor-1110670737.html"
+   "https://anlatilaninotesi.com.tr/20261129/opec-toplantisi-bugun-ne-bekleniyor-1110670737.html",
+   "https://anlatilaninotesi.com.tr/20261129/hegseth-karakasta-abd-ile-venezuela-arasinda-askeri-isbirligi-anlasmasi-1110670858.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2364,10 +2365,6 @@
   ]
  },
  "recent_titles": [
-  "ceyhun kazancı a milli takım yeniden ayağa kalkabilecek güçte",
-  "antrenmanlara çıkmamıştı amedspordan mbaye diagne kararı",
-  "amedde diagne defteri kapandı ayrılık resmen açıklandı",
-  "iğdırda akrabalar arasında bıçaklı kavga 1 ölü",
   "beşiktaş taraftarından filistine özgürlük pankartı",
   "byd tai 9 tanıtıldı direksiyonu katlanıp konsola saklanan ilk seri üretim otomobil",
   "türkiye ve suudi arabistan arasında savunma sanayisi alanında iş birliği mutabakatı",
@@ -3863,6 +3860,10 @@
   "antalyada hırsızlık anları kamerada seçe seçe çaldılar",
   "gayrimenkul satışlarında yeni dönem 1 aralıkta başlıyor",
   "altın fiyatları toparlandı",
-  "beşiktaş maçının sembol galatasaraylısı konuştu yurt dışında hepimiz türk milletiyiz"
+  "beşiktaş maçının sembol galatasaraylısı konuştu yurt dışında hepimiz türk milletiyiz",
+  "dere taştı araçlar su altında kaldı",
+  "sinem dedetaş ile yeni parti arasında kriz",
+  "istanbul çatalcada dere taştı",
+  "hegseth karakasta abd ile venezuela arasında askeri işbirliği anlaşması"
  ]
 }
