@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3680069-istanbul-anadolu-22-icra-ceza-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680067-bakirkoy-18-asliye-ceza-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680066-izmir-7-aile-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680037-balikesir-kadastro-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680035-soke-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680033-soke-3-asliye-hukuk-mahkemesi-hakimligi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/siyaset/haber/3680887-mhpden-aciklama-geldi-devlet-bahceliden-ozgur-ozel-talimati",
    "https://spor.haber7.com/galatasaray/haber/3680889-derbide-oynayacak-mi-galatasarayda-osimhen-icin-son-karar-verildi",
    "https://www.haber7.com/dunya/haber/3680890-komsu-ulkede-yeni-kriz-patlak-verdi-durum-kontrolden-cikti-diyerek-duyurdular",
-   "https://www.haber7.com/guncel/haber/3680891-gulistan-doku-sorusturmasinda-masak-raporu-100-milyon-liralik-kirli-trafik-ifsa-oldu"
+   "https://www.haber7.com/guncel/haber/3680891-gulistan-doku-sorusturmasinda-masak-raporu-100-milyon-liralik-kirli-trafik-ifsa-oldu",
+   "https://spor.haber7.com/spor/haber/3680892-dunyaca-unlu-fransiz-yildiz-musluman-oldu-sadio-mane-yanindan-ayrilmadi",
+   "https://www.haber7.com/guncel/haber/3680893-bodrumda-kaybolan-yasli-kadin-6-saat-sonra-bulundu",
+   "https://www.haber7.com/guncel/haber/3680894-son-dakika-kirklarelinde-okullar-1-gun-tatil-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2406,8 +2406,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaş maçındaki olaylar dünya basınının gündeminde polis müdahalesi kabul edilemez",
-  "73 ilde uyuşturucu operasyonu 1017 şüpheli tutuklandı",
   "natonun hava nöbetini türk hava kuvvetleri devralacak",
   "japonyada dünyada bir ilk suni döllenmeyle penguen yavrusu dünyaya geldi",
   "özelleştirme idaresi 6 ilde taşınmaz satışı yapacak",
@@ -3905,6 +3903,8 @@
   "antalyada alzheimer hastası kadın yangında hayatını kaybetti",
   "gülistan doku soruşturmasında masak raporu 100 milyon liralık kirli trafik ifşa oldu",
   "dünyaca ünlü fransız yıldız müslüman oldu sadio mane yanından ayrılmadı",
-  "bodrumda kaybolan yaşlı kadın 6 saat sonra bulundu"
+  "bodrumda kaybolan yaşlı kadın 6 saat sonra bulundu",
+  "son dakika kırklarelinde okullar 1 gün tatil edildi",
+  "istanbul anadolu 57 iş mahkemesi hakimliği"
  ]
 }
