@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sifanur-gulden-29-yas-pozlari-dogum-gunu-pozlari-begeni-topladi-h1586182",
-   "https://www.ensonhaber.com/yasli-kadinin-47-milyon-lirasini-aldilar-doktor-ve-iki-bakimevi-calisanina-hapis-cezasi-h1586183",
    "https://www.ensonhaber.com/emlak-katilim-birevim-ve-katilimevimi-bunyesine-dahil-etti-h1586184",
    "https://www.ensonhaber.com/islamabad-sokaklari-turk-pakistan-ve-suudi-arabistan-bayraklariyla-suslendi-h1586185",
    "https://www.ensonhaber.com/hurda-tesviki-cikacak-mi-eski-araclara-2027-tesviki-h1586186",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ugur-sahin-ve-ozlem-turecinin-yeni-sirketi-arife-h1586679",
    "https://www.ensonhaber.com/besiktas-ile-galatasaray-361-randevuya-cikacak-h1586680",
    "https://www.ensonhaber.com/yalovada-hamsinin-kilosu-300-liraya-cikti-h1586681",
-   "https://www.ensonhaber.com/samsunda-barda-silahli-saldiri-2-yarali-h1586682"
+   "https://www.ensonhaber.com/samsunda-barda-silahli-saldiri-2-yarali-h1586682",
+   "https://www.ensonhaber.com/usaktaki-trafik-kazasinda-olen-3-kisi-erzurumda-topraga-verildi-h1586683",
+   "https://www.ensonhaber.com/yazarlar/fatih-yildirim/kentsel-donusumde-cati-kati-formulu"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3680316-batumda-yeni-kriz-350-turk-vatandasi-havalimaninda-bekletildi-sebebi-israilliler",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680362-fenerbahce-maci-sonrasi-ukraynada-arda-turana-buyuk-sok",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680363-bravo-orkun-hapoelin-kaptani-her-seyi-anlatti-neden-tokalasmadi",
    "https://spor.haber7.com/besiktas/haber/3680319-israil-ekibini-deviren-besiktas-yurda-dondu",
    "https://www.haber7.com/guncel/haber/3680364-cumhurbaskani-erdogan-unesco-genel-direktoru-halid-el-enanyyi-kabul-etti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/otomobil/haber/3680803-avrupa-otomotivinde-turkiye-alarmi-kendi-ayagimiza-sikacagiz",
    "https://www.haber7.com/dunya/haber/3680804-4-yil-suren-krizin-ardindan-diplomatik-iliskileri-gelistirme-karari",
    "https://www.haber7.com/dunya/haber/3680805-filistin-kulturu-pariste-unescoda-yasatildi",
-   "https://www.haber7.com/yasam/haber/3680793-kizilayin-buyuttugu-filistinli-doktor-ay-yildizli-onlukle-hayat-kurtariyor"
+   "https://www.haber7.com/yasam/haber/3680793-kizilayin-buyuttugu-filistinli-doktor-ay-yildizli-onlukle-hayat-kurtariyor",
+   "https://www.haber7.com/guncel/haber/3680807-samsunda-barda-silahli-saldiri-2-yarali",
+   "https://www.haber7.com/siyaset/haber/3680806-hangi-partiye-gidecek-sinem-dedetas-iddiasi-ters-kose-yapti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2380,9 +2380,6 @@
   ]
  },
  "recent_titles": [
-  "türk sanat müziği bestecisi hüsnü üstün hayatını kaybetti",
-  "hapoele gürcistanda beşiktaş tokadı kartal uefayı da yendi",
-  "venezuelanın en büyük petrol rafinerisinde yangın işçiler tahliye edildi",
   "istanbul pendikte alkollü sürücü polis aracına çarptı 2 yaralı",
   "içişleri bakanı mustafa çiftçi gürcistan içişleri bakanı ile görüştü",
   "zeytinburnunda toprak kayması 4 katlı bina boşaltıldı",
@@ -3879,6 +3876,9 @@
   "beşiktaş ile galatasaray 361 randevuya çıkacak",
   "yalovada hamsinin kilosu 300 liraya çıktı",
   "samsunda barda silahlı saldırı 2 yaralı",
-  "uşaktaki trafik kazasında ölen 3 kişi erzurumda toprağa verildi"
+  "uşaktaki trafik kazasında ölen 3 kişi erzurumda toprağa verildi",
+  "hangi partiye gidecek sinem dedetaş iddiası ters köşe yaptı",
+  "kentsel dönüşümde çatı katı formülü",
+  "batmanda silahlı kavga 5 kişi tutuklandı"
  ]
 }
