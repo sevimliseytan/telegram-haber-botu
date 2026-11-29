@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gazzede-8-aylik-emel-bebek-acil-ameliyat-bekliyor-h1586226",
-   "https://www.ensonhaber.com/burhanettin-durandan-dezenformasyonla-mucadele-mesaji-gencler-kilit-rol-oynuyor-h1586227",
-   "https://www.ensonhaber.com/putin-yapay-zekaya-sahip-olmak-dunyaya-hukmetmeyi-garanti-etmiyor-h1586228",
-   "https://www.ensonhaber.com/gaziantepte-gurultu-ihbari-icin-112yi-aradi-gelen-ceza-ile-hayatinin-sokunu-yasadi-h1586230",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-fatih-sultan-mehmet-han-turbesini-ziyaret-etti-h1586229",
    "https://www.ensonhaber.com/ikinci-el-otomobil-pazarinda-dengeler-degisti-turkiye-suv-tercih-ediyor-h1586231",
    "https://www.ensonhaber.com/ormanin-derininde-3-dev-yapi-ortaya-cikti-80-yillik-gecmisi-var-h1586232",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/bursada-kaza-sonrasi-ilginc-anlar-cay-soyleyeyim-ac-kopekler-h1586722",
    "https://www.ensonhaber.com/irak-saglik-bakanligi-ulkede-menenjit-salgini-bulunmuyor-h1586723",
    "https://www.ensonhaber.com/duzcedeki-uyusturucuyla-mucadelede-operasyonlarinda-5-supheli-tutuklandi-h1586724",
-   "https://www.ensonhaber.com/bingolde-hapis-cezasiyla-aranan-sahis-yakalandi-h1586725"
+   "https://www.ensonhaber.com/bingolde-hapis-cezasiyla-aranan-sahis-yakalandi-h1586725",
+   "https://www.ensonhaber.com/duzcede-asayis-uygulamalarinda-16-kisi-tutuklandi-h1586726",
+   "https://www.ensonhaber.com/zerenspor-afyon-belediye-yuntasi-yendi-h1586727",
+   "https://www.ensonhaber.com/deniz-oncu-valensiya-grand-prixsini-14-sirada-tamamladi-h1586728",
+   "https://www.ensonhaber.com/hatayda-traktorun-pulluguna-carpan-motosikletli-yaralandi-h1586729"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680381-paraya-para-demeyen-meslekler-belli-oldu-yapay-zeka-onlari-etkileyemedi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680383-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuarinin-ucuncu-gunu-sona-erdi",
    "https://www.haber7.com/siyaset/haber/3680384-chpden-ak-partiye-gecen-busra-ozdemir-vicdanim-cok-rahat",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680371-uefa-besiktas-hapoel-beer-sheva-maci-icin-sorusturma-baslatti",
    "https://www.haber7.com/3sayfa/haber/3680385-ben-oldurdum-diyerek-kahkaha-atan-saniktan-akil-disi-savunma",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/antalya/3680818-olen-ineginin-ardindan-gozyasi-dokmustu-hapa-nineden-haber-var",
    "https://www.haber7.com/siyaset/haber/3680819-huseyin-yayman-11-vilayetimiz-kullerinden-doguyor-burada-hayat-yeniden-basliyor",
    "https://www.haber7.com/guncel/haber/3680820-iletisim-baskanligi-yapay-zeka-ve-iletisim-forumu-duzenleyecek",
-   "https://spor.haber7.com/futbol/haber/3680821-kuluplerin-kasasini-yakindan-ilgilendiriyor-tffden-yayin-ihalesi-aciklamasi-bir-ilk"
+   "https://spor.haber7.com/futbol/haber/3680821-kuluplerin-kasasini-yakindan-ilgilendiriyor-tffden-yayin-ihalesi-aciklamasi-bir-ilk",
+   "https://www.haber7.com/seyahat/haber/3680822-zigana-daginda-kis-sezonuna-coskulu-baslangic-karin-tadini-kizak-ile-cikardilar",
+   "https://www.haber7.com/guncel/haber/3680823-buyukcekmecede-servis-midibusu-devrildi-yaralilar-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2389,14 +2389,6 @@
   ]
  },
  "recent_titles": [
-  "uefa avrupa ligi ve konferans liginde gecenin sonuçları",
-  "atama kararları resmi gazetede",
-  "filistin bayrağı açan beşiktaşlı taraftarlar açar açmaz bir beş dakika sonra bir anda üstümüze çullandılar",
-  "yargıtay üyeliklerine seçilen 5 yeni isim resmi gazetede",
-  "düzcede patpat uçuruma yuvarlandı 1 ölü 1 yaralı",
-  "bazı bakanlık ve kamu kurumlarına yeni atamalar yapıldı",
-  "varşovadan kritik mesaj türkiyenin tecrübelerinden yararlanacağız",
-  "muğlada bıçaklı kavgada 17 yaşındaki genç öldü",
   "avrupa birliği liderleri yeni bütçede anlaşma sağlayamadı",
   "istanbul bağcılarda silahlı saldırıda 2 çocuk yaralandı",
   "abd güney koredeki hava birliğinin faaliyetlerine son verdi",
@@ -3888,6 +3880,14 @@
   "bingölde hapis cezasıyla aranan şahıs yakalandı",
   "düzcede asayiş uygulamalarında 16 kişi tutuklandı",
   "zerenspor afyon belediye yüntaşı yendi",
-  "deniz öncü valensiya grand prixsini 14 sırada tamamladı"
+  "deniz öncü valensiya grand prixsini 14 sırada tamamladı",
+  "büyükçekmecede servis midibüsü devrildi yaralılar var",
+  "barış kurulundan israile çağrı suikastları durdurun",
+  "gaziantep büyükşehirden çiftçilere 20 bin sumak fidanı desteği",
+  "hatayda traktörün pulluğuna çarpan motosikletli yaralandı",
+  "selçuk inan oyuncularımız planı neredeyse eksiksiz yerine getirdi",
+  "fenerbahçede kojo oppong kadrodan çıkarıldı",
+  "eskişehirde hurdacı denetiminde 15 iş yerine para cezası",
+  "eskişehirde apartmanın merdivenlerinde ölü bulundu"
  ]
 }
