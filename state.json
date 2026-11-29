@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzurumda-internette-gordugu-videoyla-basladigi-sanatin-miras-tasiyicisi-oldu-h1586163",
-   "https://www.ensonhaber.com/edirnede-kokorec-tezgahinda-uyusturucu-ele-gecirildi-h1586164",
    "https://www.ensonhaber.com/batmanda-22-yasindaki-genc-parkta-olu-bulundu-h1586165",
    "https://www.ensonhaber.com/marsilya-taraftarlari-rakip-tribunu-basip-kemerlerle-saldirdi-kadin-cocuk-ayirmadilar-h1586166",
    "https://www.ensonhaber.com/the-economist-insansi-robotlar-dunyayi-degistirecek-h1586167",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-firtina-karaburun-sahilini-vurdu-dev-dalgalar-kiyiya-tasti-h1586660",
    "https://www.ensonhaber.com/mustaki-uyusturucu-operasyonunda-4-supheli-tutuklandi-h1586661",
    "https://www.ensonhaber.com/waffle-dukkani-acmak-ne-kadar-tutar-1-kova-wafflein-maliyeti-ve-kari-h1586662",
-   "https://www.ensonhaber.com/vanspor-bursaspor-macinda-fikra-gibi-olay-taraftarin-kalp-isareti-yanlis-anlasildi-ortalik-h1586663"
+   "https://www.ensonhaber.com/vanspor-bursaspor-macinda-fikra-gibi-olay-taraftarin-kalp-isareti-yanlis-anlasildi-ortalik-h1586663",
+   "https://www.ensonhaber.com/gaziantepteki-tahtakopru-barajinda-doluluk-yuzde-60a-cikti-h1586664",
+   "https://www.ensonhaber.com/saglik-sigortasinda-10-aylik-prim-uretimi-2223-milyar-lira-h1586665"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/sakarya/3680336-yer-sakarya-tum-koye-musallat-oldu-gece-ortaya-cikiyor",
    "https://spor.haber7.com/dunya-ligleri/haber/3680338-alex-2-ligde-1-puanla-kumede-kalan-takima-teknik-direktor-oldu",
    "https://www.haber7.com/guncel/haber/3680339-tesetturlu-anneye-havuz-yasagi-skandalinda-karar-verildi",
    "https://spor.haber7.com/besiktas/haber/3680337-uefadan-skandal-aciklama-besiktas-taraftarlarini-suclamaya-kalktilar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680778-yuksekovada-kamyon-ile-hafif-ticari-arac-carpisti-1-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3680779-ticaret-bakanligindan-ikinci-el-arac-alim-satiminda-dolandiricilik-uyarisi",
    "https://www.haber7.com/guncel/haber/3680780-atasehirde-uyusturucu-zulasina-operasyon-2-supheli-yakalandi",
-   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-ve-firtina-vurdu-dere-tasti-mahsur-kalanlar-var"
+   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-ve-firtina-vurdu-dere-tasti-mahsur-kalanlar-var",
+   "https://spor.haber7.com/diger-branslar/haber/3680782-bahreynde-turk-zaferi-milli-sporcumuz-205-kiloyu-kaldirdi-dunya-sampiyonu-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2341,7 +2341,8 @@
    "https://anlatilaninotesi.com.tr/20261129/catalcada-dere-tasti-araclar-su-altinda-kaldi-1110672473.html",
    "https://anlatilaninotesi.com.tr/20261129/rus-sporculara-vize-vermeyi-reddeden-kanada-iki-turnuvadan-mahrum-kaldi-1110672782.html",
    "https://anlatilaninotesi.com.tr/20261129/netanyahu-ile-eisenkot-arasinda-rotasyonlu-hukumet-gorusmesi-ilk-basbakanlik-senin-olsun-1110672892.html",
-   "https://anlatilaninotesi.com.tr/20261129/ev-ve-arsa-alip-satacaklar-dikkat-tapuda-yeni-donem-1-aralikta-basliyor-1110673080.html"
+   "https://anlatilaninotesi.com.tr/20261129/ev-ve-arsa-alip-satacaklar-dikkat-tapuda-yeni-donem-1-aralikta-basliyor-1110673080.html",
+   "https://anlatilaninotesi.com.tr/20261129/avrupanin-dogal-gaz-depolari-hizla-bosaliyor-bes-gun-ust-uste-rekor-kirildi-1110673691.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2374,12 +2375,6 @@
   ]
  },
  "recent_titles": [
-  "gürcistan polisinden beşiktaş taraftarına olay müdahale",
-  "cumhurbaşkanı yardımcısı yılmazdan son dakika seçim açıklaması",
-  "gürcistan polisi haddini aştı filistin bayrağı açan taraftara müdahale",
-  "dursun özbek düğmeye bastı gsaray devler liginin flaş takımı ile iş birliği yapacak",
-  "cumhurbaşkanı yardımcısı yılmaz seçimler 2028 yılında yapılacak",
-  "rusya dışişleri azerbaycanı nahçıvana bağlayacak trump rotasının ayrıntıları belirsiz",
   "beşiktaş hapoel beersheva takımı ile tokalaşmadı",
   "beşiktaşın yıldızları gereğini yaptı israilli futbolcuların elini sıkmadı",
   "kizilelma başarısı türk dünyasında gururla karşılandı",
@@ -3873,6 +3868,12 @@
   "istanbulda fırtına karaburun sahilini vurdu dev dalgalar kıyıya taştı",
   "waffle dükkanı açmak ne kadar tutar 1 kova waffleın maliyeti ve kârı",
   "vansporbursaspor maçında fıkra gibi olay taraftarın kalp işareti yanlış anlaşıldı ortalık karıştı",
-  "gaziantepteki tahtaköprü barajında doluluk yüzde 60a çıktı"
+  "gaziantepteki tahtaköprü barajında doluluk yüzde 60a çıktı",
+  "bahreynde türk zaferi milli sporcumuz 205 kiloyu kaldırdı dünya şampiyonu oldu",
+  "marmarabirlik ihracatta çıtayı 40 milyon dolara çıkardı",
+  "kulak ardı edilmeyecek uyarı farenjit hastalığında virüs ile bakteriyi karıştırmayın",
+  "monakoda zenginler neyi konuştu",
+  "sağlık sigortasında 10 aylık prim üretimi 2223 milyar lira",
+  "avrupanın doğal gaz depoları hızla boşalıyor beş gün üst üste rekor kırıldı"
  ]
 }
