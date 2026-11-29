@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-kucukcekmecede-evde-yasanan-patlamada-1-kisi-yaralandi-h1586271",
    "https://www.ensonhaber.com/orduda-kiz-ogrencilere-carpip-kacan-alkollu-surucu-tutuklandi-h1586272",
    "https://www.ensonhaber.com/batumda-besiktasli-taraftarlar-bicakli-saldiriya-ugradi-h1586273",
    "https://www.ensonhaber.com/israilde-eisenkotun-hukumeti-kisa-surede-kurmasi-bekleniyor-h1586274",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/batmanda-kamp-atesinde-patlama-12-arkadas-panik-yasadi-h1586767",
    "https://www.ensonhaber.com/canakkalede-siddetli-ruzgar-romorku-devirdi-h1586768",
    "https://www.ensonhaber.com/tribundeki-tepkilerle-ilgili-corum-fk-baskani-savas-balciktan-aciklama-h1586769",
-   "https://www.ensonhaber.com/turk-hava-yollari-goztepeye-set-vermedi-h1586770"
+   "https://www.ensonhaber.com/turk-hava-yollari-goztepeye-set-vermedi-h1586770",
+   "https://www.ensonhaber.com/fenerbahceden-filistine-destek-pankarti-h1586771"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3680414-besiktasin-yildizinin-mesaji-gazzede-duvara-cizildi",
-   "https://www.haber7.com/guncel/haber/3680415-ankarada-alihan-kuris-operasyonu-18-kisi-tutuklandi",
    "https://www.haber7.com/teknoloji/haber/3680416-turk-deniz-kuvvetlerinin-amfibi-gucune-yeni-katki-zaha-gemiden-denize-indirildi",
    "https://spor.haber7.com/super-lig/haber/3680408-super-ligde-2-mac-birden-ilk-yarilar-oynaniyor-canli",
    "https://spor.haber7.com/diger-branslar/haber/3680417-milli-guresci-avrupa-sampiyonu-oldu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3680850-bakan-bolattan-uyusturucuyla-mucadele-mesaji",
    "https://ekonomi.haber7.com/ekonomi/haber/3680851-altin-ne-zaman-yukselecek-2027de-8-bin-tlyi-asabilir-iste-dikkat-ceken-senaryo",
    "https://www.haber7.com/dunya/haber/3680852-komsuda-doviz-yangini-para-birimi-tarihi-dibi-gordu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680853-acun-ilicalinin-takimi-hull-city-premier-ligde-alev-aldi-gol-duellosunu-kazandi"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3680853-acun-ilicalinin-takimi-hull-city-premier-ligde-alev-aldi-gol-duellosunu-kazandi",
+   "https://spor.haber7.com/super-lig/haber/3680842-fenerbahce-erzurumspor-canli",
+   "https://www.haber7.com/dunya/haber/3680855-rumlardan-beklenmedik-turkiye-itirafi-resmen-kabul-ettiler-avrupanin-ihtiyaci-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2398,9 +2398,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda öğrenciler zimem defteri geleneğiyle mahallenin borçlarını ödedi",
-  "bakan kurum tarih verdi 10 bin liradan başlayan kiralık sosyal konutlar hizmete sunuluyor",
-  "nato savaş uçakları havalandı avrupa ülkesinde sabaha karşı alarm verildi",
   "yeni bddk başkanı yusuf kenan bağır kimdir",
   "askerde tanıdığı meyveyi 30 yıl sonra bahçesine ekti bir fidanla başladı 80 ağaca ulaştı",
   "hsbcden tcmbnin faiz kararına ilişkin yeni analiz",
@@ -3897,6 +3894,9 @@
   "yunanistana göçmen akını girite 24 saatte 2 binden fazla kişi ulaştı",
   "marsın kuzey kutbunda yeni keşif buz tabakaları sanılandan çok daha temiz",
   "acun ilıcalının takımı hull city premier ligde alev aldı gol düellosunu kazandı",
-  "fenerbahçeerzurumspor canli"
+  "fenerbahçeerzurumspor canli",
+  "rumlardan beklenmedik türkiye itirafı resmen kabul ettiler avrupanın ihtiyacı var",
+  "burak yılmazın kalbim kırıldı sözü taraftarı harekete geçirdi gidip helallik istediler",
+  "fenerbahçeden filistine destek pankartı"
  ]
 }
