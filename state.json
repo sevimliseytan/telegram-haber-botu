@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/diyarbakirda-magarada-bulunan-bircok-kafatasi-ve-kemik-incelenmek-uzere-istanbula-gonderil-h1586061",
    "https://www.ensonhaber.com/gurcu-polisinin-iki-yuzlulugu-israil-bayragini-gormezden-geldiler-h1586062",
    "https://www.ensonhaber.com/murat-kurumdan-tipli-vekile-tepki-istedigin-kadar-polemik-yap-onemi-yok-h1586063",
    "https://www.ensonhaber.com/avm-kapali-otoparklarinda-lpgli-arac-yasagi-belirli-sartlarla-kalkiyor-h1586064",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/iranin-abd-guclerine-yonelik-operasyonlarinda-starlinkten-yararlandigi-iddiasi-h1586559",
    "https://www.ensonhaber.com/ziynet-saliden-elestirilere-yanit-askin-yasi-olmaz-h1586560",
    "https://www.ensonhaber.com/dunyanin-en-degerli-50-otomotiv-sirketinden-16si-cinli-h1586561",
-   "https://www.ensonhaber.com/rizede-cay-bahcesine-iha-dustu-h1586562"
+   "https://www.ensonhaber.com/rizede-cay-bahcesine-iha-dustu-h1586562",
+   "https://www.ensonhaber.com/polislerin-calisma-saatlerine-iliskin-yeni-duzenleme-h1586563"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/adana/3680252-adanada-sazan-sarmaliyla-35-milyon-tllik-vurgun-16-tutuklama",
-   "https://spor.haber7.com/besiktas/haber/3680254-her-seyden-once-insanlik-diyen-ouattaradan-filistin-mesaji-sozunu-sakinmadi",
    "https://www.haber7.com/guncel/haber/3680255-bitliste-dereye-devrilen-otomobildeki-4-kisi-yaralandi",
    "https://www.haber7.com/guncel/haber/3680257-eskisehirde-pompali-tufekli-saldiri-7-supheli-gozaltina-alindi",
    "https://spor.haber7.com/futbol/haber/3680256-son-dakika-super-lig-ve-1-ligde-yeni-donem-tff-yayin-ihalesinin-tarihini-acikladi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3680708-bugun-rasit-kucuk-hoca-ile-hayat-hikayesini-konustuk-72",
    "https://www.haber7.com/yasam/haber/3652456-tuketmeyi-hemen-birakin-mide-kanseri-riskinizi-2-katina-cikariyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3680709-merkezden-enflasyon-yatirim-ve-ihracat-mesaji-yatirimcilarin-bekledigi-sarti-acikladi",
-   "https://www.haber7.com/guncel/haber/3680710-cevat-ozkaya-mi-sariyer-aslani-mi"
+   "https://www.haber7.com/guncel/haber/3680710-cevat-ozkaya-mi-sariyer-aslani-mi",
+   "https://www.haber7.com/yasam/haber/3647307-kredi-karti-olanlar-dikkat-bu-hata-pahaliya-patliyor-cebinizi-yakiyor",
+   "https://www.haber7.com/guncel/haber/3680711-gaziler-sultani"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2350,13 +2350,6 @@
   ]
  },
  "recent_titles": [
-  "tpao chevron ile gine bissauda iki deniz sahasında ortaklık kurdu",
-  "yeni partili eskişehir belediyesinden heykel onarım hizmeti",
-  "almanya federal meclisinde eski mossad başkanına protesto",
-  "94 yıldır trenlerin üzerinde yaşıyorlar balıkesirdeki köy demir yolu ile dikkat çekiyor",
-  "yabancı yatırımcıların tahvil ve hisse portföyü azaldı",
-  "erbilde irak hükümetinin kararları protesto edildi",
-  "taha akgül ve rıza kayaalp sosyal sorumluluk projesi kapsamında yeşil sahaya çıktı",
   "zeytin üreticilerine 590 milyon tl müjdesi ödeme tarihi belli oldu",
   "baba vanganın 2027 kehanetleri putin altın ve gizemli hastalık",
   "sevda türküsev celal şengörün türk kadını kompleksi var",
@@ -3849,6 +3842,13 @@
   "rizede çay bahçesine iha düştü",
   "polislerin çalışma saatlerine ilişkin yeni düzenleme",
   "the economist yasal düzenlemeler ve sahadaki adımlar terörsüz türkiye sürecini hızlandırdı",
-  "fenerbahçeden açıklama geldi maltepedeki stadyum projesine teklif mi gitti"
+  "fenerbahçeden açıklama geldi maltepedeki stadyum projesine teklif mi gitti",
+  "gaziler sultanı",
+  "yıldız isim geri dönüyor fenerbahçe  erzurumspor fk muhtemel 11ler",
+  "gelinin sevilen oyuncusu arif nazım nevşehiri memleket gibisi yok ile gezdiriyor",
+  "polise mesai geliyor artık fazla çalışma ücreti alınacak",
+  "şanlıurfada tofaş kamyona çarptı 1 ölü 2 yaralı",
+  "jose mourinhodan tartışma yaratan arda güler kararı oyundan çıkardı real madrid kaybetti",
+  "hatayda önündeki araçtan düşen para dolu çantayı polise teslim etti"
  ]
 }
