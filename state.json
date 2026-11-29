@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/unlu-markanin-kahveleri-toksik-cikti-ucreti-iade-edilecek-h1586155",
    "https://www.ensonhaber.com/boluda-domuz-avinda-kazara-vuruldugu-iddiasi-5-kisi-gozaltinda-h1586156",
    "https://www.ensonhaber.com/donald-trump-irak-basbakaninin-devlet-otoritesini-koruma-cabasini-destekliyorum-h1586157",
    "https://www.ensonhaber.com/eskisehirde-aracta-sikisan-surucu-kurtarildi-h1586158",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sakaryada-dakikalar-icinde-suyu-cekilen-golet-saskinlik-yaratti-h1586652",
    "https://www.ensonhaber.com/bilecikte-bina-alevlere-teslim-oldu-h1586653",
    "https://www.ensonhaber.com/bereket-tanrisi-sukran-gunu-derken-black-friday-h1586654",
-   "https://www.ensonhaber.com/bursada-bosanma-asamasindaki-esinin-evine-satirla-saldirdi-h1586655"
+   "https://www.ensonhaber.com/bursada-bosanma-asamasindaki-esinin-evine-satirla-saldirdi-h1586655",
+   "https://www.ensonhaber.com/istanbulda-mantar-toplarken-akima-kapilan-adam-agir-yaralandi-h1586656"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3680333-aydinda-cami-duvarina-yazilan-yazi-korkuttu-bir-cocuk-gozaltinda",
-   "https://spor.haber7.com/besiktas/haber/3680319-resmi-aciklama-geldi-besiktasa-gurcistanda-bir-sikinti-daha",
-   "https://www.haber7.com/aydin/3680333-aydinda-cami-duvarina-yazilan-yazi-korkuttu-bir-cocuk-gozaltinda",
-   "https://spor.haber7.com/spor/haber/3680335-helal-olsun-orkun-filistin-bayragina-set-oldugu-anlar-viral-oldu",
    "https://www.haber7.com/ulkede-bugun/haber/3680336-yer-sakarya-tum-koye-musallat-oldu-gece-ortaya-cikiyor",
    "https://spor.haber7.com/besiktas/haber/3680337-uefadan-skandal-aciklama-besiktas-taraftarlarini-suclamaya-kalkti",
    "https://www.haber7.com/sakarya/3680336-yer-sakarya-tum-koye-musallat-oldu-gece-ortaya-cikiyor",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680774-karahandan-turk-lirasi-mesaji-talep-guclu-ve-istikrarli-sekilde-suruyor",
    "https://www.haber7.com/dunya/haber/3680727-kritik-noktalara-saldirilar-sonrasi-suudi-arabistandan-tahliye-cagrisi-basliyoruz",
    "https://spor.haber7.com/super-lig/haber/3680772-super-ligde-gunun-acilis-maci-corum-fk-kocaelispor-canli",
-   "https://www.haber7.com/dunya/haber/3680777-gazzede-bombalarin-etkisiyle-sakat-bebekler-doguyor-elleri-olmadan-dogan-kucuk-nur"
+   "https://www.haber7.com/dunya/haber/3680777-gazzede-bombalarin-etkisiyle-sakat-bebekler-doguyor-elleri-olmadan-dogan-kucuk-nur",
+   "https://spor.haber7.com/besiktas/haber/3680776-besiktas-gsaray-macinda-gol-yagmuru-bekleniyor-yapay-zekalarin-skor-tahminleri-sasirtti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680775-bakan-acikladi-calismalar-suruyor-31-milyon-istanbullu-marmaraya-baglanacak",
+   "https://www.haber7.com/guncel/haber/3680778-yuksekovada-kamyon-ile-hafif-ticari-arac-carpisti-1-yarali",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680779-ticaret-bakanligindan-ikinci-el-arac-alim-satiminda-dolandiricilik-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2373,7 +2373,6 @@
   ]
  },
  "recent_titles": [
-  "italiano rotasyon kararı hakkında konuştu oynamayı hak etti",
   "bakan gürlek açıkladı fon soruşturmasında 4536 milyar tl tahsil edildi",
   "türkiye olimpiyat ev sahipliği vizyonunu iocye sundu",
   "israilde tarihi gelişme netanyahu devri sona eriyor muhalefet partileri resmen duyurdu",
@@ -3872,6 +3871,7 @@
   "bakan açıkladı çalışmalar sürüyor 31 milyon istanbullu marmaraya bağlanacak",
   "yüksekovada kamyon ile hafif ticari araç çarpıştı 1 yaralı",
   "bursada boşanma aşamasındaki eşinin evine satırla saldırdı",
-  "istanbulda mantar toplarken akıma kapılan adam ağır yaralandı"
+  "istanbulda mantar toplarken akıma kapılan adam ağır yaralandı",
+  "ticaret bakanlığından ikinci el araç alım satımında dolandırıcılık uyarısı"
  ]
 }
