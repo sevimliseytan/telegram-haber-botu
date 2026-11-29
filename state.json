@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kizilcik-serbetinde-baba-ogul-surprizi-abdullahin-dostu-geliyor-nursemaya-ortak-cikiyor-h1586195",
-   "https://www.ensonhaber.com/avrupada-kar-ve-buzlanma-isvicrede-37-arac-carpisti-almanyada-400den-fazla-kaza-yasandi-h1586196",
    "https://www.ensonhaber.com/bursa-ankara-ve-istanbula-hizli-trenle-baglaniyor-h1586197",
    "https://www.ensonhaber.com/evi-arabayi-sattirdi-suleymani-kandiran-kadinin-gercek-hali-ortaya-cikti-h1586198",
    "https://www.ensonhaber.com/kocaelide-namaza-gelen-vatandas-darbedilmisti-cuma-namazi-icin-akin-ettiler-h1586199",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/duzcede-uyusturucu-operasyonu-98967-h1586691",
    "https://www.ensonhaber.com/kocaelispor-corum-fk-deplasmaninda-kazandi-h1586692",
    "https://www.ensonhaber.com/samsunda-yemin-toreninden-donen-aile-kaza-yapti-h1586693",
-   "https://www.ensonhaber.com/pendikspor-igdir-fkya-3-atti-h1586694"
+   "https://www.ensonhaber.com/pendikspor-igdir-fkya-3-atti-h1586694",
+   "https://www.ensonhaber.com/manisada-tartistigi-arkadasini-oldurdu-h1586695",
+   "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3680365-21-yasindaki-nazardan-27-gun-sonra-aci-haber",
    "https://www.haber7.com/guncel/haber/3680366-sosyal-medyada-sehitlere-kufreden-supheli-ters-kelepceyle-alindi",
    "https://www.haber7.com/teknoloji/haber/3680368-turkcell-ortak-internet-paketi-donemini-baslatti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680369-teknosa-is-ortaklariyla-birlikte-guclu-mottosuyla-bulustu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3680806-hangi-partiye-gidecek-sinem-dedetas-iddiasi-ters-kose-yapti",
    "https://www.haber7.com/siyaset/haber/3680808-yuce-dirilis-partisi-4-olagan-buyuk-kongresinde-yilmaz-guven-tazeledi",
    "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor",
-   "https://www.haber7.com/siyaset/haber/3680809-chp-sozcusu-sari-chpyi-sifirdan-kuruyoruz"
+   "https://www.haber7.com/siyaset/haber/3680809-chp-sozcusu-sari-chpyi-sifirdan-kuruyoruz",
+   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-vali-gulden-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1896,7 +1896,8 @@
    "https://www.mynet.com/magazin/masterchef-beyza-isleri-buyuttu-konya-dan-sonra-ankara-130100607924",
    "https://www.mynet.com/magazin/sana-deger-programi-bitti-mi-sessiz-sedasiz-final-yapildi-130100607927",
    "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933",
-   "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939"
+   "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939",
+   "https://www.mynet.com/magazin/rumer-willis-ten-demansla-mucadele-eden-babasi-bruce-willis-le-duygulandiran-paylasim-130100607942"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
@@ -2381,12 +2382,6 @@
   ]
  },
  "recent_titles": [
-  "güngören vergi dairesi müdürlüğü",
-  "istanbul 7 ağır ceza mahkemesi",
-  "samsun 2 asliye hukuk mahkemesi",
-  "antalyada 5 kattan düşen kadın can verdi 2 tutuklama",
-  "beşiktaşın yıldızından uefaya filistin cevabı yaptığı hareket gündem oldu",
-  "orkun kökçünün sevinç gözyaşları",
   "macron ab zirvesinde bütçe uzlaşması zor görünüyor",
   "bağdaterbil krizi ikby kontrolündeki iki sınır kapısı kapatıldı",
   "kubra yigitbası medya kadın ve toplumsal sorumluluk panelinde konuştu",
@@ -3880,6 +3875,12 @@
   "samsunda yemin töreninden dönen aile kaza yaptı",
   "chp sözcüsü sarı chpyi sıfırdan kuruyoruz",
   "pendikspor iğdır fkya 3 attı",
-  "manisada tartıştığı arkadaşını öldürdü"
+  "manisada tartıştığı arkadaşını öldürdü",
+  "istanbulu sağanak vurdu dere taştı araçlar suya gömüldü vali gülden açıklama",
+  "peyniri gölgede bıraktı kemikleri beton gibi yapıyor tahtını kaptı",
+  "trabzonspor ile göztepe ligde 33 randevuda",
+  "fenerbahçe ilbank karşısında zorlanmadı",
+  "kocaelide tren raylarına giren dana ekipleri harekete geçirdi",
+  "rumer willisten demansla mücadele eden babası bruce willisle duygulandıran paylaşım"
  ]
 }
