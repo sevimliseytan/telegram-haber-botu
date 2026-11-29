@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tuzlanin-ilk-spor-kompleksinin-temeli-yarin-atiliyor-h1586208",
-   "https://www.ensonhaber.com/bebegi-beklerken-gokce-bahadir-ve-emir-ersoydan-romantik-poz-h1586209",
-   "https://www.ensonhaber.com/mersindeki-uyusturucu-operasyonlarinda-23-supheli-tutuklandi-h1586210",
-   "https://www.ensonhaber.com/uefa-besiktas-macinda-yasananlarla-ilgili-sorusturma-baslatti-h1586211",
    "https://www.ensonhaber.com/hikmet-cetin-son-yolculuguna-ugurlandi-h1586212",
    "https://www.ensonhaber.com/isgal-altindaki-bati-seriada-beytullahim-kenti-noele-hazirlaniyor-h1586213",
    "https://www.ensonhaber.com/sakaryada-atilan-gizemli-taslar-koyde-korkuya-neden-oluyor-h1586214",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/antalyada-olen-inegi-icin-aglayan-kadina-destek-h1586704",
    "https://www.ensonhaber.com/akin-gurlek-duyurdu-antalyada-kadini-yumruklayan-kurye-tutuklandi-h1586705",
    "https://www.ensonhaber.com/adiyamanda-basindan-silahla-yaralanan-17-yasindaki-oktay-oldu-h1586706",
-   "https://www.ensonhaber.com/alis-satisi-olanlar-dikkat-tapuda-yeni-sistem-basliyor-h1586707"
+   "https://www.ensonhaber.com/alis-satisi-olanlar-dikkat-tapuda-yeni-sistem-basliyor-h1586707",
+   "https://www.ensonhaber.com/tekirdagda-dalgalar-kara-yolunu-tasla-doldurdu-h1586708",
+   "https://www.ensonhaber.com/gazzeli-cocuklar-filistine-destegi-dolayisiyla-besiktasa-tesekkur-etti-h1586709",
+   "https://www.ensonhaber.com/fransiz-basini-yazdi-made-in-europe-ile-turkiyeyi-dislamak-hata-olabilir-h1586710",
+   "https://www.ensonhaber.com/boluspor-icin-destek-kampanyasi-basladi-h1586711"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3679401-bursada-uretildi-renault-boreal-hibrit-4x4-turkiyede-satisa-cikti",
    "https://www.haber7.com/guncel/haber/3680374-yuruyen-merdivenlerde-kahreden-olay-yasli-kadin-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680373-dunya-ekonomisinin-nabzi-palandokende-atacak",
    "https://www.haber7.com/guncel/haber/3680375-tbmm-baskani-kurtulmus-avustralya-senatosu-baskani-lines-ile-gorustu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3670301-peyniri-golgede-birakti-kemikleri-beton-gibi-yapiyor-tahtini-kapti",
    "https://www.haber7.com/guncel/haber/3680810-bulent-turan-gonulluluk-yasasi-icin-calisma-baslatildi",
    "https://www.haber7.com/guncel/haber/3680811-ali-sami-yene-ait-101-yillik-cep-saati-satildi",
-   "https://www.haber7.com/teknoloji/haber/3680813-hangi-futbolcular-ve-unluler-sac-ektirdi-onceki-ve-sonraki-goruntuleri-saskina-cevirdi"
+   "https://www.haber7.com/teknoloji/haber/3680813-hangi-futbolcular-ve-unluler-sac-ektirdi-onceki-ve-sonraki-goruntuleri-saskina-cevirdi",
+   "https://spor.haber7.com/super-lig/haber/3680812-super-ligde-gunun-ikinci-maci-eyupspor-basaksehir-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2384,8 +2384,6 @@
   ]
  },
  "recent_titles": [
-  "siyasilerden beşiktaşa büyük destek tüm türkiye yanında",
-  "kassoum ouattaradan paylaşım tüm ezilen insanlar için",
   "fransız haber ajansı afp siber saldırıya uğradı",
   "beşiktaş yendi hacıosmanoğlu resti çekti bebek katili bu topraklarda oynayamaz",
   "sultangazide beton mikseri dehşeti yaya geçidinde çarptığı kadın hayatını kaybetti",
@@ -3883,6 +3881,8 @@
   "tekirdağda dalgalar kara yolunu taşla doldurdu",
   "gazzeli çocuklar filistine desteği dolayısıyla beşiktaşa teşekkür etti",
   "fransız basını yazdı made in europe ile türkiyeyi dışlamak hata olabilir",
-  "adalet bakanı gürlek açıkladı sipariş götürdüğü kadına yumrukla saldırıp bayıltan kurye tutuklandı"
+  "adalet bakanı gürlek açıkladı sipariş götürdüğü kadına yumrukla saldırıp bayıltan kurye tutuklandı",
+  "boluspor için destek kampanyası başladı",
+  "batı şeriadaki uluslararası dayanışma eyleminde türk bayrağı taşındı"
  ]
 }
