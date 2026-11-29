@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yazarlar/mustafa-armagan/bati-icinden-batiya-itiraz-guenon-ve-celine",
-   "https://www.ensonhaber.com/galibiyetin-ardindan-salih-ozcan-allahu-ekber-h1586049",
    "https://www.ensonhaber.com/sicakliklar-dusecek-sibiryadan-soguk-hava-geliyor-h1586050",
    "https://www.ensonhaber.com/google-ceosundan-turkiye-aciklamasi-100-milyar-dolar-katki-saglayabilir-h1586051",
    "https://www.ensonhaber.com/besiktasi-destekleyen-galatasarayli-ve-fenerbahceli-taraftarlar-gurcu-polisine-direndi-h1586052",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/karsta-ac-kalan-kurt-kazi-kaptigi-gibi-kacti-h1586546",
    "https://www.ensonhaber.com/usakta-emniyet-ve-jandarmadan-huzur-ve-guven-uygulamasi-49145-h1586547",
    "https://www.ensonhaber.com/istanbulda-kadin-surucunun-motosikletini-tekmeleyen-sahsa-185-bin-tl-ceza-h1586548",
-   "https://www.ensonhaber.com/hatayda-10-yil-3-ay-hapis-cezasi-bulunan-sahis-yurt-disina-kacmak-isterken-yakalandi-h1586549"
+   "https://www.ensonhaber.com/hatayda-10-yil-3-ay-hapis-cezasi-bulunan-sahis-yurt-disina-kacmak-isterken-yakalandi-h1586549",
+   "https://www.ensonhaber.com/abdde-efsane-cumada-internetten-harcamalar-13-milyar-dolari-gecti-h1586550",
+   "https://www.ensonhaber.com/husiler-son-48-saatte-suudi-arabistana-5-saldiri-duzenledi-h1586551"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3679952-trump-rutte-ile-gorustu-daha-once-gorulmemis-silahlar-uretecegiz",
    "https://ekonomi.haber7.com/ekonomi/haber/3680245-434-milyon-liralik-tasarruf-saglayacak-ulasimda-sure-4te-1e-dusuyor",
    "https://www.haber7.com/dunya/haber/3680246-israili-soykirimla-sucladi-diye-bm-yetkilisini-ulkeye-almadilar",
    "https://www.haber7.com/guncel/haber/3680248-kpss-ortaogretimin-brans-bazinda-siralamalari-yayimlandi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680692-asgari-ucret-maratonu-icin-geri-sayim-basladi",
    "https://www.haber7.com/seyahat/haber/3680693-dunyada-sadece-konyada-goruldu-nadir-renkteki-kelebek-koruma-altinda-tutulacak",
    "https://www.haber7.com/guncel/haber/3680694-istanbulda-saganak-etkili-oluyor",
-   "https://www.haber7.com/kultur/haber/3680695-usta-yazar-besir-ayvazoglu-mizah-duygusu-yoksa-iyi-yazar-olunamaz"
+   "https://www.haber7.com/kultur/haber/3680695-usta-yazar-besir-ayvazoglu-mizah-duygusu-yoksa-iyi-yazar-olunamaz",
+   "https://www.haber7.com/medya/haber/3680702-dugun-hazirliklarinda-yasanan-gerilimler-ulkede-hayatta-ele-alinacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2344,9 +2344,6 @@
   ]
  },
  "recent_titles": [
-  "bayburtta sıcaklık sıfırın altında 162 derece ölçüldü",
-  "meriç araldan serkan keskine doğum günü kutlaması beni her zaman şaşırtıyorsun",
-  "bankaların kredi hacmi 99 milyar lira azaldı",
   "yunan vekil türkiyeye dil uzattı tarihi yok sabıka kaydı var",
   "kim jongundan nükleer talimatı acil deyip duyurdu",
   "174 milyar dolarlık ithalat faturasına yerli fren gebzede dev tesis devreye girdi",
@@ -3843,6 +3840,9 @@
   "jennifer lopezin sahne kıyafetlerine oğlundan olay yorum neden hiç pantolon giymiyorsun",
   "usta yazar beşir ayvazoğlu mizah duygusu yoksa iyi yazar olunamaz",
   "hatayda 10 yıl 3 ay hapis cezası bulunan şahıs yurt dışına kaçmak isterken yakalandı",
-  "abdde efsane cumada internetten harcamalar 13 milyar doları geçti"
+  "abdde efsane cumada internetten harcamalar 13 milyar doları geçti",
+  "düğün hazırlıklarında yaşanan gerilimler ülkede hayatta ele alınacak",
+  "husiler son 48 saatte suudi arabistana 5 saldırı düzenledi",
+  "karabükte zincirleme kaza 2 kişi yaralandı"
  ]
 }
