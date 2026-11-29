@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fon-sorusturmasi-kemal-akkaya-serbest-birakildi-3-kisi-tutuklandi-h1586057",
    "https://www.ensonhaber.com/yerin-4-metre-altindaki-uretim-tesisi-her-gun-35-kilo-topluyor-h1586058",
    "https://www.ensonhaber.com/japonyadan-fatma-sahine-turkiye-japonya-dostluguna-katkilarindan-dolayi-nisan-h1586059",
    "https://www.ensonhaber.com/amasyada-asirlik-cinar-gunlerini-namaz-kilarak-geciriyor-h1586060",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/finans-ve-sigortada-dijital-yetkinliklere-talep-artiyor-h1586555",
    "https://www.ensonhaber.com/ispanya-erken-genel-secimler-icin-bugun-sandik-basinda-h1586556",
    "https://www.ensonhaber.com/israilin-gazzeye-saldirilarinda-can-kayiplari-artiyor-h1586557",
-   "https://www.ensonhaber.com/abdde-yapay-zeka-yatirimlari-ithalati-rekor-seviyeye-tasidi-h1586558"
+   "https://www.ensonhaber.com/abdde-yapay-zeka-yatirimlari-ithalati-rekor-seviyeye-tasidi-h1586558",
+   "https://www.ensonhaber.com/iranin-abd-guclerine-yonelik-operasyonlarinda-starlinkten-yararlandigi-iddiasi-h1586559"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680251-bakan-uraloglu-tarih-verdi-bursanin-ulasiminda-yeni-donem",
-   "https://www.haber7.com/3sayfa/haber/3680252-ayni-apartmanda-3-cocugun-supheli-olumu-20-yillik-sir-dosya-acildi-7-gozalti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680253-ekonomik-guven-kasim-ayinda-yukseldi",
-   "https://www.haber7.com/3sayfa/haber/3680252-adanada-sazan-sarmaliyla-35-milyon-tllik-vurgun-16-tutuklama",
    "https://www.haber7.com/guncel/haber/3680232-son-dakika-halk-tv-sorusturmasinda-ece-uner-ve-deniz-bayramoglu-dahil-9-kisi-gozaltinda",
    "https://www.haber7.com/adana/3680252-adanada-sazan-sarmaliyla-35-milyon-tllik-vurgun-16-tutuklama",
    "https://spor.haber7.com/besiktas/haber/3680254-her-seyden-once-insanlik-diyen-ouattaradan-filistin-mesaji-sozunu-sakinmadi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3680703-ermenistan-cozuldu-sira-yunanistanda",
    "https://www.haber7.com/kayseri/3680704-kayseri-buyuksehir-hayvanat-bahcesine-yeni-uyeler-katildi",
    "https://www.haber7.com/dunya/haber/3680705-sanchez-giderse-ne-olacak",
-   "https://www.haber7.com/dunya/haber/3680706-elon-muski-cildirtan-iran-iddiasi-abdde-deprem-etkisine-neden-oldu"
+   "https://www.haber7.com/dunya/haber/3680706-elon-muski-cildirtan-iran-iddiasi-abdde-deprem-etkisine-neden-oldu",
+   "https://www.haber7.com/konya/3680707-vali-akin-ve-baskan-altay-ilgina-kazandirilacak-yeni-emniyet-binasinin-temelini-atti",
+   "https://www.haber7.com/guncel/haber/3680708-bugun-rasit-kucuk-hoca-ile-hayat-hikayesini-konustuk-72",
+   "https://www.haber7.com/yasam/haber/3652456-tuketmeyi-hemen-birakin-mide-kanseri-riskinizi-2-katina-cikariyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680709-merkezden-enflasyon-yatirim-ve-ihracat-mesaji-yatirimcilarin-bekledigi-sarti-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2314,7 +2314,8 @@
    "https://anlatilaninotesi.com.tr/20261129/tifliste-muhalefet-ozgurluk-meydaninda-toplandi-1110665403.html",
    "https://anlatilaninotesi.com.tr/20261129/meteoroloji-uyardi-hava-sicakligi-dusecek-firtina-ve-yagis-geliyor-hangi-illerde-kar-beklentisi-var-1110665523.html",
    "https://anlatilaninotesi.com.tr/20261129/beach-boysun-kurucu-uyesi-mike-love-hayatini-kaybetti-1110666643.html",
-   "https://anlatilaninotesi.com.tr/20261129/bakan-ciftci-dolunay-projesini-anlatti-butun-birimler-bir-masa-etrafinda-olacak-18-20-dakikada-1110666911.html"
+   "https://anlatilaninotesi.com.tr/20261129/bakan-ciftci-dolunay-projesini-anlatti-butun-birimler-bir-masa-etrafinda-olacak-18-20-dakikada-1110666911.html",
+   "https://anlatilaninotesi.com.tr/20261129/ispanya-sandik-basinda-vox-francodan-sonra-bir-ilk-olabilir-1110667371.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2347,10 +2348,6 @@
   ]
  },
  "recent_titles": [
-  "rusya türkiye ile ortaklığı geliştirmeye hazırız",
-  "türkiye şehitlerine veda ediyor",
-  "süresiz nafaka düzenlemesinde yeni formül hakime geniş yetki tanınacak",
-  "tekirdağda trafik kavgasının faturası ağır oldu 640 bin lira ceza kesildi",
   "şampiyonlar liginde fenerbahçegalatasaray derbisi tarihte bir ilk yaşanabilir",
   "süper lig ekibinde deprem 4 futbolcu kadro dışı bırakıldı",
   "ingiltereden 100 bin eski askere savaş mektubu hazırlıklı olun",
@@ -3846,6 +3843,10 @@
   "vali akın ve başkan altay ilgına kazandırılacak yeni emniyet binasının temelini attı",
   "bugün raşit küçük hoca ile hayat hikayesini konuştuk72",
   "tüketmeyi hemen bırakın mide kanseri riskinizi 2 katına çıkarıyor",
-  "bakan çiftçi dolunay projesini anlattı bütün birimler bir masa etrafında olacak 1820 dakikada devreye girecek"
+  "bakan çiftçi dolunay projesini anlattı bütün birimler bir masa etrafında olacak 1820 dakikada devreye girecek",
+  "merkezden enflasyon yatırım ve ihracat mesajı yatırımcıların beklediği şartı açıkladı",
+  "iranın abd güçlerine yönelik operasyonlarında starlinkten yararlandığı iddiası",
+  "ziynet saliden eleştirilere yanıt aşkın yaşı olmaz",
+  "ispanya sandık başında vox francodan sonra bir ilk olabilir"
  ]
 }
