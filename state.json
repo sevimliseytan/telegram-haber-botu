@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatayda-otomobilin-uzerindeki-cantanin-calindigi-anlar-kamerada-h1586222",
-   "https://www.ensonhaber.com/fransada-polisin-gosterilerde-ses-bombasi-kullanmasi-yasaklandi-h1586223",
    "https://www.ensonhaber.com/derbi-ertelenecek-mi-besiktas-cephesinden-aciklama-geldi-h1586224",
    "https://www.ensonhaber.com/ramazan-ayi-icin-geri-sayim-basladi-uc-aylar-baslangic-tarihi-2026-2027-h1586225",
    "https://www.ensonhaber.com/gazzede-8-aylik-emel-bebek-acil-ameliyat-bekliyor-h1586226",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/elazigda-karsi-seride-gecip-yan-yatan-kamyonette-bir-kisi-hayatini-kaybetti-h1586718",
    "https://www.ensonhaber.com/canakkalede-tarihi-caminin-avlusundaki-agac-devrildi-h1586719",
    "https://www.ensonhaber.com/adiyamanda-baraj-golunde-bogulan-ramazana-veda-h1586720",
-   "https://www.ensonhaber.com/klozet-deligi-ondeyse-sasirmayin-iste-sebebi-h1586721"
+   "https://www.ensonhaber.com/klozet-deligi-ondeyse-sasirmayin-iste-sebebi-h1586721",
+   "https://www.ensonhaber.com/bursada-kaza-sonrasi-ilginc-anlar-cay-soyleyeyim-ac-kopekler-h1586722",
+   "https://www.ensonhaber.com/irak-saglik-bakanligi-ulkede-menenjit-salgini-bulunmuyor-h1586723"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680373-dunya-ekonomisinin-kalbi-palandokende-atacak-dev-zirveye-ust-duzey-isimler-katilacak",
-   "https://spor.haber7.com/besiktas/haber/3680378-onder-ozenden-galatasaray-derbisi-hakkinda-aciklama-erteleme-talebi-olacak-mi",
-   "https://spor.haber7.com/besiktas/haber/3680319-israil-ekibini-deviren-besiktas-yurda-dondu-turkiye-arkamizdaydi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680380-dunyada-145-ulke-arasinda-turkiye-ruzgari-turkiyeden-kiskandiran-hamle",
    "https://www.haber7.com/guncel/haber/3680382-konyaya-376-milyon-lira-bedelle-20-yeni-cevreci-otobus",
    "https://ekonomi.haber7.com/ekonomi/haber/3680381-paraya-para-demeyen-meslekler-belli-oldu-yapay-zeka-onlari-etkileyemedi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680383-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuarinin-ucuncu-gunu-sona-erdi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/besiktas/haber/3680815-butun-istanbul-sesimizi-duysun-besiktastan-galatasaray-derbisi-oncesi-cagri",
    "https://www.haber7.com/guncel/haber/3680816-adalet-bakani-akin-gurlek-kadini-yumruklayan-kuryenin-tutuklandigini-acikladi",
    "https://spor.haber7.com/super-lig/haber/3680817-tribunler-istifa-dedi-burak-yilmaz-rest-cekti-buraya-5-maclik-gelmedim",
-   "https://www.haber7.com/dunya/haber/3680757-netanyahunun-eisenkotla-hukumet-pazarligi-ilerleme-kaydedilemedi"
+   "https://www.haber7.com/dunya/haber/3680757-netanyahunun-eisenkotla-hukumet-pazarligi-ilerleme-kaydedilemedi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680760-vergi-borclarinda-yeni-donem-faiz-orani-dustu",
+   "https://www.haber7.com/antalya/3680818-olen-ineginin-ardindan-gozyasi-dokmustu-hapa-nineden-haber-var",
+   "https://www.haber7.com/siyaset/haber/3680819-huseyin-yayman-11-vilayetimiz-kullerinden-doguyor-burada-hayat-yeniden-basliyor",
+   "https://www.haber7.com/guncel/haber/3680820-iletisim-baskanligi-yapay-zeka-ve-iletisim-forumu-duzenleyecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2354,7 +2354,8 @@
    "https://anlatilaninotesi.com.tr/20261129/adalet-bakani-gurlek-acikladi-siparis-goturdugu-kadina-yumrukla-saldirip-bayiltan-kurye-tutuklandi-1110676539.html",
    "https://anlatilaninotesi.com.tr/20261129/icisleri-bakanligi-kuvvetlenerek-geliyor-dedi-karla-karisik-yagmur-ve-kar-etkili-olacak-1110676956.html",
    "https://anlatilaninotesi.com.tr/20261129/futbol-yayin-ihalesi-yarin-gerceklestirilecek--1110676370.html",
-   "https://anlatilaninotesi.com.tr/20261129/cinden-yeni-uzay-gorevi-dort-uydu-daha-yorungeye-yerlestirildi-1110673339.html"
+   "https://anlatilaninotesi.com.tr/20261129/cinden-yeni-uzay-gorevi-dort-uydu-daha-yorungeye-yerlestirildi-1110673339.html",
+   "https://anlatilaninotesi.com.tr/20261129/afganistanda-okul-yakinindaki-patlamanin-bilancosu-agirlasiyor-can-kaybi-22ye-yukseldi-1110674056.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2388,9 +2389,6 @@
   ]
  },
  "recent_titles": [
-  "noah saviolo takımımla gurur duyuyorum",
-  "fındık diyarında onun mesaisi başladı kilosu 50 liradan satılıyor 500 ton bekleniyor",
-  "mekke anlaşması onaylandı resmi gazetede yayımlandı",
   "thomas reis devre arasında çevirebileceğimizi söyledim",
   "kayseride haber alınamayan adam ölü bulundu",
   "gürcistan içişleri bakanlığı filistin bayrağı açtıkları için taraftara müdahale edildiğine dair bilgileri reddediyoruz",
@@ -3887,6 +3885,9 @@
   "klozet deliği öndeyse şaşırmayın işte sebebi",
   "bursada kaza sonrası ilginç anlar çay söyleyeyim aç köpekler",
   "çinden yeni uzay görevi dört uydu daha yörüngeye yerleştirildi",
-  "afganistanda okul yakınındaki patlamanın bilançosu ağırlaşıyor can kaybı 22ye yükseldi"
+  "afganistanda okul yakınındaki patlamanın bilançosu ağırlaşıyor can kaybı 22ye yükseldi",
+  "iletişim başkanlığı yapay zeka ve iletişim forumu düzenleyecek",
+  "irak sağlık bakanlığı ülkede menenjit salgını bulunmuyor",
+  "düzcedeki uyuşturucuyla mücadelede operasyonlarında 5 şüpheli tutuklandı"
  ]
 }
