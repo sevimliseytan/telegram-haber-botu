@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ergin-atamandan-irkcilik-iddialarina-yanit-h1586307",
    "https://www.ensonhaber.com/konaklama-vergisinde-yuzde-1lik-oran-2027-sonuna-kadar-korunacak-h1586308",
    "https://www.ensonhaber.com/iran-hurmuz-bogazinda-2-petrol-tankeri-mayina-carpti-59730-h1586309",
    "https://www.ensonhaber.com/erzincanda-iki-evladini-sehit-veren-annenin-hayatindaki-tarih-benzerlikleri-yurekleri-dagl-h1586310",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/esh-spor-sordu-emre-belozoglu-yanitladi-aidiyetimiz-degismedi-h1586801",
    "https://www.ensonhaber.com/denizlide-otomobillerin-carpistigi-kaza-kameraya-yansidi-h1586802",
    "https://www.ensonhaber.com/usakta-golete-dusen-paramotorun-pilotu-yaralandi-h1586803",
-   "https://www.ensonhaber.com/antalyada-alzheimer-hastasi-kadin-yanginda-hayatini-kaybetti-h1586804"
+   "https://www.ensonhaber.com/antalyada-alzheimer-hastasi-kadin-yanginda-hayatini-kaybetti-h1586804",
+   "https://www.ensonhaber.com/pakistanda-silahli-saldirganlar-11-madenciyi-oldurdu-h1586805"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3680035-soke-3-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680033-soke-3-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680012-tuzluca-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680005-istanbul-45-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680004-kahramanmaras-10-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680003-erzurum-bolge-adliye-mahkemesi-4-hukuk-dairesi-baskanligi",
    "https://spor.haber7.com/super-lig/haber/3680448-ilhan-palut-artik-bir-seri-yakalamamiz-gerekiyor",
    "https://spor.haber7.com/super-lig/haber/3680449-recep-ucardan-zaferin-ardindan-galatasaray-sozleri",
    "https://www.haber7.com/hayat/haber/3680450-12-gundur-hastanedeydi-yavuz-bingolun-saglik-durumuna-iliskin-esinden-aciklama",
@@ -1391,7 +1385,13 @@
    "https://spor.haber7.com/spor/haber/3680892-dunyaca-unlu-fransiz-yildiz-musluman-oldu-sadio-mane-yanindan-ayrilmadi",
    "https://www.haber7.com/guncel/haber/3680893-bodrumda-kaybolan-yasli-kadin-6-saat-sonra-bulundu",
    "https://www.haber7.com/guncel/haber/3680894-son-dakika-kirklarelinde-okullar-1-gun-tatil-edildi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680074-isparta-2-sulh-hukuk-mah-satis-memurlugu"
+   "https://www.haber7.com/resmi-ilanlar/haber/3680074-isparta-2-sulh-hukuk-mah-satis-memurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3680394-kemalpasa-2-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3680376-kucukcekmece-icra-dairesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3680372-istanbul-anadolu-gayrimenkul-satis-icra-dairesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3680370-sile-sulh-hukuk-mahkemesi-satis-memurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3680356-tc-golcuk-1-sulh-hukuk-mah-satis-memurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3680325-istanbul-anadolu-57-is-mahkemesi-hakimligi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2406,7 +2406,6 @@
   ]
  },
  "recent_titles": [
-  "süper ligde derbi zamanı işte haftanın programı",
   "israilde zorunlu askerlik karşıtı harediler ben gurion havalimanının girişini kapattı",
   "türk f16ları romanyada nato hava sahasının güvenliğini sağlayacak",
   "volkswagen id buzz beach tanıtıldı elektrikli minibüs kamp aracına dönüştü",
@@ -3905,6 +3904,7 @@
   "küçükçekmece icra dairesi",
   "istanbul anadolu gayrimenkul satış icra dairesi",
   "şile sulh hukuk mahkemesi satış memurluğu",
-  "tc gölcük 1 sulh hukuk mah satış memurluğu"
+  "tc gölcük 1 sulh hukuk mah satış memurluğu",
+  "pakistanda silahlı saldırganlar 11 madenciyi öldürdü"
  ]
 }
