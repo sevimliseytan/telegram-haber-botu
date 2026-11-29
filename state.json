@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-elleme-bozuk-de-diyen-otomotiv-servisi-muhurlendi-h1586247",
    "https://www.ensonhaber.com/istanbulda-3-cocugun-supheli-olumune-iliskin-sorusturmada-7-gozalti-h1586248",
    "https://www.ensonhaber.com/samsunda-155-hayvan-uygunsuz-kosullarda-bulundu-mahkeme-karariyla-el-konuldu-h1586249",
    "https://www.ensonhaber.com/filistinli-cocuklardan-besiktasa-tesekkur-mesaji-h1586250",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ekonomide-yilin-son-ayi-yogun-gececek-h1586743",
    "https://www.ensonhaber.com/boluda-adam-arac-icerisinde-bir-kisinin-cansiz-bedeni-bulundu-h1586744",
    "https://www.ensonhaber.com/orduda-hamsi-festivalinde-5-ton-balik-ikram-edildi-h1586745",
-   "https://www.ensonhaber.com/ispartada-patpat-ile-otomobil-carpisti-4-yarali-h1586746"
+   "https://www.ensonhaber.com/ispartada-patpat-ile-otomobil-carpisti-4-yarali-h1586746",
+   "https://www.ensonhaber.com/orduda-iki-katli-ahsap-evde-yangin-h1586747"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680391-bik-acikladi-resmi-ilan-fiyat-tarifesine-yapilacak-artis-oranlari-belirlendi",
-   "https://www.haber7.com/guncel/haber/3680392-is-vaadiyle-17-kisiyi-dolandiran-sahte-avukat-tutuklandi",
-   "https://www.haber7.com/guncel/haber/3680389-adalar-denizinde-kritik-rafale-hamlesi-yunanistan-neyin-pesinde",
    "https://www.haber7.com/guncel/haber/3680393-kara-kartal-yurda-dondu-heastan-besiktasa-anlamli-karsilama",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680395-galatasaray-ile-adi-aniliyordu-bruno-fernandes-imzayi-atti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680396-super-lig-devleriyle-aniliyordu-real-madrid-brahim-diazin-sozlesmesini-uzatti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/aksaray/3680830-rabiayi-oldurup-cesediyle-polis-merkezine-giden-supheli-tutuklandi",
    "https://www.haber7.com/guncel/haber/3680814-kadim-bir-hikayenin-izleri-asiye-dizisinin-basrollerinden-cok-ozel-aciklamalar",
    "https://spor.haber7.com/super-lig/haber/3680832-fenerbahce-ve-erzurumspordan-alkislanacak-hareket-gelirlerin-tamami-bagislanacak",
-   "https://www.haber7.com/dunya/haber/3680833-israilli-yerlesimciler-ispanyol-gazeteciye-saldirdi"
+   "https://www.haber7.com/dunya/haber/3680833-israilli-yerlesimciler-ispanyol-gazeteciye-saldirdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680834-ticaret-bakanligindan-90-dakikada-arac-satisi-reklamina-durdurma-karari",
+   "https://www.haber7.com/teknoloji/haber/3680835-openaidan-applea-karsi-dava-kisitlamakla-sucladi",
+   "https://www.haber7.com/dunya/haber/3680836-biskekte-teknoloji-soleni-350-ogrencinin-gozu-teknofestte"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2392,9 +2392,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye ile karadağ arasındaki vize muafiyeti anlaşması askıya alındı",
-  "kasım indirimindeki alışveriş sepeti alışkanlıkları değişti yeni trend ne",
-  "erzincanda 9 kilo 600 gram esrar ele geçirildi",
   "lpgli araç sahipleri dikkat şartlar açıklandı milyonlarca kişiyi ilgilendiren düzenleme",
   "israilin gazzeye yönelik saldırıları sürüyor",
   "kayseride kuaförde nefes borusuna şeker kaçtı hayat kurtaran hamle kamerada",
@@ -3891,6 +3888,9 @@
   "ispartada patpat ile otomobil çarpıştı 4 yaralı",
   "israilli yerleşimciler ispanyol gazeteciye saldırdı",
   "ticaret bakanlığından 90 dakikada araç satışı reklamına durdurma kararı",
-  "openaidan applea karşı dava kısıtlamakla suçladı"
+  "openaidan applea karşı dava kısıtlamakla suçladı",
+  "bişkekte teknoloji şöleni 350 öğrencinin gözü teknofestte",
+  "orduda iki katlı ahşap evde yangın",
+  "eskişehirde adliyeye sevk edilirken gülümseyerek öpücük attı tutuklandı"
  ]
 }
