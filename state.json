@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mustafa-sarigule-yeni-cinsel-saldiri-sorusturmasi-dosya-ankaraya-gonderildi-h1586241",
    "https://www.ensonhaber.com/boluda-polis-denetiminde-kacak-gocmen-yakalandi-h1586242",
    "https://www.ensonhaber.com/belcikali-yayincilardan-kitaplara-yapay-zekasiz-etiketi-onerisi-h1586243",
    "https://www.ensonhaber.com/adiyamanda-konteyner-kentler-kaldiriliyor-h1586244",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/everton-liverpool-derbisinde-kazanan-yok-h1586737",
    "https://www.ensonhaber.com/aksarayda-sevgilisini-oldurup-cesediyle-teslim-olan-supheli-tutuklandi-h1586738",
    "https://www.ensonhaber.com/israilliler-bati-seriada-24-saatte-37-saldiri-duzenledi-h1586739",
-   "https://www.ensonhaber.com/edirnede-kar-yagisi-siddetini-artirdi-h1586740"
+   "https://www.ensonhaber.com/edirnede-kar-yagisi-siddetini-artirdi-h1586740",
+   "https://www.ensonhaber.com/rum-basini-avrupanin-turkiyeye-ihtiyaci-var-h1586741"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680387-istanbul-ve-ankara-yolculugu-2-saat-15-dakikaya-dusuyor-bursa-icin-geri-sayim-basladi",
-   "https://www.haber7.com/siyaset/haber/3680388-son-dakika-haberi-turkiyeden-gurcistana-nota-disislerine-cagrildi",
    "https://www.haber7.com/guncel/haber/3680389-egede-kritik-rafale-hamlesi-yunanistan-neyin-pesinde",
    "https://spor.haber7.com/spor/haber/3680390-sinirlenen-hakem-futbolcuya-yumruk-atti",
    "https://www.haber7.com/guncel/haber/3680391-bik-acikladi-resmi-ilan-fiyat-tarifesine-yapilacak-artis-oranlari-belirlendi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/manisa/3680827-manisada-cinayet-arkadasi-tarafindan-olduruldu",
    "https://www.haber7.com/guncel/haber/3680828-atesin-icine-atilan-beton-blok-bomba-gibi-patladi",
    "https://spor.haber7.com/trabzonspor/haber/3680829-trabzonsporda-14-mac-sonra-mujde-yildiz-isim-kadroya-dondu",
-   "https://www.haber7.com/siyaset/haber/3680831-ak-partili-buyukgumus-kim-olursa-olsun-hesap-sorulmasi-iradesini-erdogan-koydu"
+   "https://www.haber7.com/siyaset/haber/3680831-ak-partili-buyukgumus-kim-olursa-olsun-hesap-sorulmasi-iradesini-erdogan-koydu",
+   "https://www.haber7.com/aksaray/3680830-rabiayi-oldurup-cesediyle-polis-merkezine-giden-supheli-tutuklandi",
+   "https://www.haber7.com/guncel/haber/3680814-kadim-bir-hikayenin-izleri-asiye-dizisinin-basrollerinden-cok-ozel-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2392,12 +2392,6 @@
   ]
  },
  "recent_titles": [
-  "abdyi vuran şiddetli fırtına tarihte bir ilke imza attı 1 milyona yakın abone elektriksiz kaldı yüzlerce uçuş iptal",
-  "emekliler için kritik zirve çalışmalarda sona gelindi işte masadaki rakam",
-  "yatırımda güvenli liman",
-  "denizlide devrilen tırın sürücüsü öldü",
-  "soner sarıkabadayının özlemi çocuklarının çoğunlukla kolombiyada yaşıyor",
-  "türkiyeden karadağa vize hamlesi muafiyet sona eriyor",
   "tiktokta insan ticareti skandalı",
   "altında sert düşüş sonrası dev bankadan yıl sonu tahmini",
   "abdden sürpriz karar resmen doğrulandı hava birliğini lağvetti",
@@ -3891,6 +3885,12 @@
   "polis basın gazetesinin yeni sayısı beğenildi",
   "ak partili büyükgümüş kim olursa olsun hesap sorulması iradesini erdoğan koydu",
   "rabiayı öldürüp cesediyle polis merkezine giden zanlı tutuklandı",
-  "edirnede kar yağışı şiddetini artırdı"
+  "edirnede kar yağışı şiddetini artırdı",
+  "kadim bir hikayenin izleri asiye dizisinin başrollerinden çok özel açıklamalar",
+  "fenerbahçe ve erzurumspordan alkışlanacak hareket gelirlerin tamamı bağışlanacak",
+  "rum basını avrupanın türkiyeye ihtiyacı var",
+  "2027 asgari ücreti için süreç aralıkta başlıyor",
+  "ekonomide yılın son ayı yoğun geçecek",
+  "boluda adam araç içerisinde bir kişinin cansız bedeni bulundu"
  ]
 }
