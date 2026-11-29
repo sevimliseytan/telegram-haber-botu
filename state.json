@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/batmanda-22-yasindaki-genc-parkta-olu-bulundu-h1586165",
    "https://www.ensonhaber.com/marsilya-taraftarlari-rakip-tribunu-basip-kemerlerle-saldirdi-kadin-cocuk-ayirmadilar-h1586166",
    "https://www.ensonhaber.com/the-economist-insansi-robotlar-dunyayi-degistirecek-h1586167",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-kurra-hafiz-ali-kemal-huta-veda-h1586168",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/waffle-dukkani-acmak-ne-kadar-tutar-1-kova-wafflein-maliyeti-ve-kari-h1586662",
    "https://www.ensonhaber.com/vanspor-bursaspor-macinda-fikra-gibi-olay-taraftarin-kalp-isareti-yanlis-anlasildi-ortalik-h1586663",
    "https://www.ensonhaber.com/gaziantepteki-tahtakopru-barajinda-doluluk-yuzde-60a-cikti-h1586664",
-   "https://www.ensonhaber.com/saglik-sigortasinda-10-aylik-prim-uretimi-2223-milyar-lira-h1586665"
+   "https://www.ensonhaber.com/saglik-sigortasinda-10-aylik-prim-uretimi-2223-milyar-lira-h1586665",
+   "https://www.ensonhaber.com/balikesirde-orman-personeline-yonelik-egitimler-tamamlandi-h1586666"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680343-abdde-siddetli-firtina-su-baskinlari-ve-iptaller",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680344-yaptigi-dedektiflik-degil-kamuoyunu-yaniltmak-goruntuler-eski-cikti",
    "https://spor.haber7.com/besiktas/haber/3680345-besiktas-derbisi-oncesi-galatasaraya-osimhen-mujdesi",
    "https://www.haber7.com/teknoloji/haber/3680318-trumptan-muska-dev-yetki-uzaya-kurulacak-1-milyon-uydu-icin-yesil-isik",
    "https://www.haber7.com/guncel/haber/3680346-engelli-onuru-olduren-17-yasindaki-sanigin-cezasi-belli",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/saglik/haber/3680783-kulak-ardi-edilmeyecek-uyari-farenjit-hastaliginda-virus-ile-bakteriyi-karistirmayin",
    "https://www.haber7.com/guncel/haber/3680785-monakoda-zenginler-neyi-konustu",
    "https://www.haber7.com/kayseri/3680786-baskan-buyukkilic-ozbekistanin-andican-sehrinde",
-   "https://www.haber7.com/yasam/haber/3664401-sira-disi-goruntusuyle-ezber-bozuyor-yiyeni-hastaliklara-karsi-koruyor"
+   "https://www.haber7.com/yasam/haber/3664401-sira-disi-goruntusuyle-ezber-bozuyor-yiyeni-hastaliklara-karsi-koruyor",
+   "https://www.haber7.com/dunya/haber/3680787-gta-bati-seria-surumu-filistinlilerin-yasadigi-gercekligi-gozler-onune-seriyor",
+   "https://spor.haber7.com/fenerbahce/haber/3680788-fenerbahce-acik-bir-manipulasyon-diyerek-gazeteci-sercan-hamzaogluna-tepki-gosterdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2375,10 +2375,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğandan kurra hafız ali kemal hut için taziye mesajı",
-  "sözcü soruşturmasında sıcak gelişme patron başvurdu",
-  "ünlülere yönelik uyuşturucu soruşturmasında 3 isime tutuklama talebi",
-  "putin rusyanın arktik kalkınma ve güvenlik stratejisini onayladı",
   "beşiktaş  hapoel beersheva maçında ortalık karıştı",
   "çocuğunuzun akran zorbalığına uğradığını nasıl anlarsınız annebabalara ipuçları",
   "beşiktaş  hapoel beer sheva maçı durdu hakem soyunma odasına gitti",
@@ -3874,6 +3870,10 @@
   "avrupanın doğal gaz depoları hızla boşalıyor beş gün üst üste rekor kırıldı",
   "başkan büyükkılıç özbekistanın andican şehrinde",
   "sıra dışı görüntüsüyle ezber bozuyor yiyeni hastalıklara karşı koruyor",
-  "gta batı şeria sürümü filistinlilerin yaşadığı gerçekliği gözler önüne seriyor"
+  "gta batı şeria sürümü filistinlilerin yaşadığı gerçekliği gözler önüne seriyor",
+  "fenerbahçe açık bir manipülasyon diyerek gazeteci sercan hamzaoğluna tepki gösterdi",
+  "başkan altay ereğlide serdar tuncerin konuk olduğu şehir konferanslarına katıldı",
+  "ekran bağımlılığı omurgayı vuruyor fıtık yaşı çocukluğa kadar indi",
+  "balıkesirde orman personeline yönelik eğitimler tamamlandı"
  ]
 }
