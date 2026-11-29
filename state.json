@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/donald-trump-irak-basbakaninin-devlet-otoritesini-koruma-cabasini-destekliyorum-h1586157",
-   "https://www.ensonhaber.com/eskisehirde-aracta-sikisan-surucu-kurtarildi-h1586158",
-   "https://www.ensonhaber.com/2026-steam-odulleri-adayliklari-basladi-son-10-yilin-en-iyi-oyunu-da-secilecek-h1586159",
    "https://www.ensonhaber.com/emlak-katilim-katilimevim-birevim-ve-iktisat-katilim-bankasini-bunyesine-katti-h1586160",
    "https://www.ensonhaber.com/aydinda-cami-duvarina-tehditler-yazan-15-yasindaki-supheli-gozaltinda-h1586161",
    "https://www.ensonhaber.com/kibrit-kutularini-biriktirmeye-baslayin-evde-cok-isinize-yarayacak-h1586162",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/bereket-tanrisi-sukran-gunu-derken-black-friday-h1586654",
    "https://www.ensonhaber.com/bursada-bosanma-asamasindaki-esinin-evine-satirla-saldirdi-h1586655",
    "https://www.ensonhaber.com/istanbulda-mantar-toplarken-akima-kapilan-adam-agir-yaralandi-h1586656",
-   "https://www.ensonhaber.com/isgalci-israilliler-ispanyol-gazeteciye-saldirdi-h1586658"
+   "https://www.ensonhaber.com/isgalci-israilliler-ispanyol-gazeteciye-saldirdi-h1586658",
+   "https://www.ensonhaber.com/sarikamista-kayak-sezonu-acilisina-gunler-kaldi-h1586657",
+   "https://www.ensonhaber.com/istanbulda-5-katli-binada-mahsur-kalan-kedi-kurtarildi-h1586659",
+   "https://www.ensonhaber.com/istanbulda-firtina-karaburun-sahilini-vurdu-dev-dalgalar-kiyiya-tasti-h1586660"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3680337-uefadan-skandal-aciklama-besiktas-taraftarlarini-suclamaya-kalkti",
    "https://www.haber7.com/sakarya/3680336-yer-sakarya-tum-koye-musallat-oldu-gece-ortaya-cikiyor",
    "https://spor.haber7.com/dunya-ligleri/haber/3680338-alex-2-ligde-1-puanla-kumede-kalan-takima-teknik-direktor-oldu",
    "https://www.haber7.com/guncel/haber/3680339-tesetturlu-anneye-havuz-yasagi-skandalinda-karar-verildi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680775-bakan-acikladi-calismalar-suruyor-31-milyon-istanbullu-marmaraya-baglanacak",
    "https://www.haber7.com/guncel/haber/3680778-yuksekovada-kamyon-ile-hafif-ticari-arac-carpisti-1-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3680779-ticaret-bakanligindan-ikinci-el-arac-alim-satiminda-dolandiricilik-uyarisi",
-   "https://www.haber7.com/guncel/haber/3680780-atasehirde-uyusturucu-zulasina-operasyon-2-supheli-yakalandi"
+   "https://www.haber7.com/guncel/haber/3680780-atasehirde-uyusturucu-zulasina-operasyon-2-supheli-yakalandi",
+   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-ve-firtina-vurdu-dere-tasti-mahsur-kalanlar-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2374,9 +2374,6 @@
   ]
  },
  "recent_titles": [
-  "borsada yapay zeka dönemi başlıyor manipülasyon anında tespit edilecek",
-  "bursalı sporcular avrupayı salladı 9 madalya ile döndüler",
-  "şampiyonlar liginde haftanın 11i belli oldu",
   "trump rutteyi putinle yaptığım görüşmesinin sonuçları hakkında bilgilendirdim",
   "türk taraftarlar beşiktaşa destek oldu",
   "gürcistan polisinden beşiktaş taraftarına olay müdahale",
@@ -3873,6 +3870,9 @@
   "işgalci israilliler ispanyol gazeteciye saldırdı",
   "sarıkamışta kayak sezonu açılışına günler kaldı",
   "istanbulda 5 katlı binada mahsur kalan kedi kurtarıldı",
-  "sana değer programı bitti mi sessiz sedasız final yapıldı"
+  "sana değer programı bitti mi sessiz sedasız final yapıldı",
+  "istanbulu sağanak ve fırtına vurdu dere taştı mahsur kalanlar var",
+  "istanbulda fırtına karaburun sahilini vurdu dev dalgalar kıyıya taştı",
+  "waffle dükkanı açmak ne kadar tutar 1 kova waffleın maliyeti ve kârı"
  ]
 }
