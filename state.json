@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursa-ankara-ve-istanbula-hizli-trenle-baglaniyor-h1586197",
-   "https://www.ensonhaber.com/evi-arabayi-sattirdi-suleymani-kandiran-kadinin-gercek-hali-ortaya-cikti-h1586198",
-   "https://www.ensonhaber.com/kocaelide-namaza-gelen-vatandas-darbedilmisti-cuma-namazi-icin-akin-ettiler-h1586199",
    "https://www.ensonhaber.com/bakan-yumakli-tarimsal-hasilada-90-milyar-dolar-tavanina-yaklastik-h1586200",
    "https://www.ensonhaber.com/rus-gazindan-vazgecen-ab-abdye-bagimli-olabilir-h1586201",
    "https://www.ensonhaber.com/samsung-galaxy-s27-pro-ve-s27-ultra-maketleri-ortaya-cikti-iste-yeni-tasarim-h1586202",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/samsunda-yemin-toreninden-donen-aile-kaza-yapti-h1586693",
    "https://www.ensonhaber.com/pendikspor-igdir-fkya-3-atti-h1586694",
    "https://www.ensonhaber.com/manisada-tartistigi-arkadasini-oldurdu-h1586695",
-   "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696"
+   "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696",
+   "https://www.ensonhaber.com/fenerbahce-ilbank-karsisinda-zorlanmadi-h1586697",
+   "https://www.ensonhaber.com/kocaelide-tren-raylarina-giren-dana-ekipleri-harekete-gecirdi-h1586698",
+   "https://www.ensonhaber.com/gaziantep-fk-super-ligde-9-mactir-galip-gelemiyor-h1586699"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680366-sosyal-medyada-sehitlere-kufreden-supheli-ters-kelepceyle-alindi",
    "https://www.haber7.com/teknoloji/haber/3680368-turkcell-ortak-internet-paketi-donemini-baslatti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680369-teknosa-is-ortaklariyla-birlikte-guclu-mottosuyla-bulustu",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680371-son-dakika-uefa-besiktas-hapoel-beer-sheva-maci-icin-sorusturma-baslatti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3680808-yuce-dirilis-partisi-4-olagan-buyuk-kongresinde-yilmaz-guven-tazeledi",
    "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor",
    "https://www.haber7.com/siyaset/haber/3680809-chp-sozcusu-sari-chpyi-sifirdan-kuruyoruz",
-   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-vali-gulden-aciklama"
+   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-vali-gulden-aciklama",
+   "https://www.haber7.com/yasam/haber/3670301-peyniri-golgede-birakti-kemikleri-beton-gibi-yapiyor-tahtini-kapti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1897,7 +1897,8 @@
    "https://www.mynet.com/magazin/sana-deger-programi-bitti-mi-sessiz-sedasiz-final-yapildi-130100607927",
    "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933",
    "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939",
-   "https://www.mynet.com/magazin/rumer-willis-ten-demansla-mucadele-eden-babasi-bruce-willis-le-duygulandiran-paylasim-130100607942"
+   "https://www.mynet.com/magazin/rumer-willis-ten-demansla-mucadele-eden-babasi-bruce-willis-le-duygulandiran-paylasim-130100607942",
+   "https://www.mynet.com/magazin/omur-usta-nin-10-bolum-fragmaninda-ortaya-cikti-o-isim-kadroda-130100607945"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
@@ -2382,9 +2383,6 @@
   ]
  },
  "recent_titles": [
-  "macron ab zirvesinde bütçe uzlaşması zor görünüyor",
-  "bağdaterbil krizi ikby kontrolündeki iki sınır kapısı kapatıldı",
-  "kubra yigitbası medya kadın ve toplumsal sorumluluk panelinde konuştu",
   "içişleri bakanı çiftçi öğrencilik yıllarındaki sözlü sınav anılarını paylaştı",
   "iletişim başkanı durandan apnin türkiyelibya mutabakatına ilişkin kararına tepki",
   "a milli erkek basketbol takımı italyaya yenildi",
@@ -3881,6 +3879,9 @@
   "trabzonspor ile göztepe ligde 33 randevuda",
   "fenerbahçe ilbank karşısında zorlanmadı",
   "kocaelide tren raylarına giren dana ekipleri harekete geçirdi",
-  "rumer willisten demansla mücadele eden babası bruce willisle duygulandıran paylaşım"
+  "rumer willisten demansla mücadele eden babası bruce willisle duygulandıran paylaşım",
+  "gaziantep fk süper ligde 9 maçtır galip gelemiyor",
+  "adıyamanda motora kedi girdi",
+  "ömür ustanın 10 bölüm fragmanında ortaya çıktı o isim kadroda"
  ]
 }
