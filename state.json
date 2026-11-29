@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turk-savunma-sanayiinde-gucler-amfibi-harekat-icin-bir-araya-geldi-h1586282",
    "https://www.ensonhaber.com/kayseride-bogazina-yemek-kacan-ogrenciyi-heimlich-manevrasiyla-kurtardilar-h1586283",
    "https://www.ensonhaber.com/aksarayda-3-kattan-dusen-genc-agir-yaralandi-h1586284",
    "https://www.ensonhaber.com/boluda-kaybolan-minibusun-surucusu-yasananlari-anlatti-h1586285",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/duzcede-ambulans-ile-otomobil-carpisti-4-yarali-h1586778",
    "https://www.ensonhaber.com/istanbul-genclikspor-onikisubat-belediyesporu-yendi-h1586779",
    "https://www.ensonhaber.com/meteoroloji-uyarilarini-surduruyor-yeni-haftada-yagis-kar-ve-firtina-etkili-olacak-h1586780",
-   "https://www.ensonhaber.com/barcelona-deportivo-la-corunaya-fark-atti-h1586781"
+   "https://www.ensonhaber.com/barcelona-deportivo-la-corunaya-fark-atti-h1586781",
+   "https://www.ensonhaber.com/kirklarelinde-kar-yagisi-bulgaristana-gecislerde-trafik-yogunlugu-h1586782"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3680426-mevlevi-sema-mukabelesi-ve-turk-tasavvuf-musikisi-ingilterede",
    "https://www.haber7.com/siyaset/haber/3680427-imamoglu-taca-cikti-ozel-deme-dirsek-cevirdi-siyasette-yeni-ittifak-hazirligi-mi",
    "https://www.haber7.com/dunya/haber/3680428-abdden-umman-korfezinde-dikkat-ceken-saldiri-ablukayi-asmaya-calisan-gemiyi-vurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680429-2027-butcesi-komisyonda-kabul-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680863-rizede-dusen-gizemli-ihanin-sirri-aydinlandi-bakin-hangi-ulkenin-cikti",
    "https://www.haber7.com/guncel/haber/3680864-canakkalede-firtina-alarmi-feribot-seferleri-iptal-edildi",
    "https://www.haber7.com/guncel/haber/3680866-isinmak-icin-yaktiklari-ates-bomba-gibi-patladi-ortalik-savas-alanina-dondu",
-   "https://www.haber7.com/3sayfa/haber/3680865-bakirkoyde-korkutan-yangin-park-halindeki-minibus-alev-alev-yandi"
+   "https://www.haber7.com/3sayfa/haber/3680865-bakirkoyde-korkutan-yangin-park-halindeki-minibus-alev-alev-yandi",
+   "https://www.haber7.com/guncel/haber/3680867-sarigul-dosyasinda-soke-eden-viski-ifadesi-ozgur-ozel-dahil-mecliste-icip-eglenirlerdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2401,8 +2401,6 @@
   ]
  },
  "recent_titles": [
-  "hırsız muhtar ömerin hikâyesini duydunuz mu",
-  "elektrikli araç sahipleri dikkat uzatma kablosu devri bitti artık resmen yasaklandı",
   "son dakika 2 ünlü spiker gözaltında",
   "ankarada öldürülen ayılara ilişkin soğuksu milli park müdürü görevden alındı",
   "ümit özdağın çorum programı hüsranla sonuçlandı vatandaşlar katılmadı",
@@ -3900,6 +3898,8 @@
   "çanakkalede fırtına alarmı feribot seferleri iptal edildi",
   "barcelona deportivo la corunaya fark attı",
   "isınmak için yaktıkları ateş bomba gibi patladı ortalık savaş alanına döndü",
-  "bakırköyde korkutan yangın park halindeki minibüs alev alev yandı"
+  "bakırköyde korkutan yangın park halindeki minibüs alev alev yandı",
+  "sarıgül dosyasında şoke eden viski ifadesi özgür özel dahil mecliste içip eğlenirlerdi",
+  "kırklarelinde kar yağışı bulgaristana geçişlerde trafik yoğunluğu"
  ]
 }
