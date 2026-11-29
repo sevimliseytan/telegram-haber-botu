@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/orduda-alkollu-surucunun-carptigi-2-lise-ogrencisi-yaralandi-h1586046",
-   "https://www.ensonhaber.com/kamu-alacaklarinda-gecikme-zammi-orani-ve-tecil-faizi-dusuruldu-h1586047",
    "https://www.ensonhaber.com/zigana-daginda-gun-batimi-kar-ve-sis-gorsel-solen-olusturdu-h1586048",
    "https://www.ensonhaber.com/yazarlar/mustafa-armagan/bati-icinden-batiya-itiraz-guenon-ve-celine",
    "https://www.ensonhaber.com/galibiyetin-ardindan-salih-ozcan-allahu-ekber-h1586049",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kocaelide-tramvay-duraginda-dehset-kadina-pes-pese-vurdu-h1586543",
    "https://www.ensonhaber.com/turkiye-yumurta-uretiminde-dunyada-9uncu-h1586544",
    "https://www.ensonhaber.com/eskisehirde-anneannesine-kafa-atan-torun-ekipleri-harekete-gecirdi-h1586545",
-   "https://www.ensonhaber.com/karsta-ac-kalan-kurt-kazi-kaptigi-gibi-kacti-h1586546"
+   "https://www.ensonhaber.com/karsta-ac-kalan-kurt-kazi-kaptigi-gibi-kacti-h1586546",
+   "https://www.ensonhaber.com/usakta-emniyet-ve-jandarmadan-huzur-ve-guven-uygulamasi-49145-h1586547",
+   "https://www.ensonhaber.com/istanbulda-kadin-surucunun-motosikletini-tekmeleyen-sahsa-185-bin-tl-ceza-h1586548"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680244-15-bin-ogretmen-adayi-icin-kritik-aciklama-atama-dagilimi-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680243-brent-petrol-fiyati-100-dolara-yaklasti",
    "https://www.haber7.com/medya/haber/3680242-dugun-hazirliklari-ailelerin-beklentileri-ve-evlilikte-uyum-ulkede-hayatta-ele-alinacak",
    "https://www.haber7.com/dunya/haber/3679952-trump-rutte-ile-gorustu-daha-once-gorulmemis-silahlar-uretecegiz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680689-polise-mesai-geliyor-gece-gorevi-icin-ayri-ucret",
    "https://www.haber7.com/guncel/haber/3680690-unlu-eczacinin-cocuklari-sucustu-yakalandi-miras-perdesi-altinda-tarihi-eser-kacakciligi",
    "https://www.haber7.com/siyaset/haber/3680691-cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680692-asgari-ucret-maratonu-icin-geri-sayim-basladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680692-asgari-ucret-maratonu-icin-geri-sayim-basladi",
+   "https://www.haber7.com/seyahat/haber/3680693-dunyada-sadece-konyada-goruldu-nadir-renkteki-kelebek-koruma-altinda-tutulacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1888,7 +1888,8 @@
    "https://www.mynet.com/magazin/dizisi-ani-final-yapmisti-basak-gumulcinelioglu-nun-yeni-adresi-belli-oldu-130100607882",
    "https://www.mynet.com/magazin/osimhen-in-yunus-akgun-e-dugun-hediyesi-gundemde-130100607894",
    "https://www.mynet.com/magazin/kizilcik-serbeti-nde-cikarildi-feyza-civelek-yasak-elma-s-dizisiyle-donuyor-130100607903",
-   "https://www.mynet.com/magazin/riza-kocaoglu-ve-ilay-erkok-yeni-aska-yelken-acti-iddiasi-130100607906"
+   "https://www.mynet.com/magazin/riza-kocaoglu-ve-ilay-erkok-yeni-aska-yelken-acti-iddiasi-130100607906",
+   "https://www.mynet.com/magazin/jennifer-lopez-in-sahne-kiyafetlerine-oglundan-olay-yorum-neden-hic-pantolon-giymiyorsun-130100607909"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
@@ -2343,9 +2344,6 @@
   ]
  },
  "recent_titles": [
-  "eskişehirde şehit olan hava pilot albay mehmet çöl son yolculuğuna uğurlandı",
-  "yeni suzuki ignis tanıtıldı artık tamamen elektrikli",
-  "abnin en kritik zirvesi başladı bütçe ve ukrayna konusu masada",
   "rusyada abye uyarı ukraynaya maddi desteğini sürmesi barış süreci için iyi olmayacak",
   "adı açıklanmayan ülkeden dev sipariş izmirli savunma sanayii firması kapa bildirim yaptı",
   "cumhurbaşkanı erdoğan başkanlığındaki kritik mgk başladı",
@@ -3842,6 +3840,9 @@
   "eskişehirde anneannesine kafa atan torun ekipleri harekete geçirdi",
   "karsta aç kalan kurt kazı kaptığı gibi kaçtı",
   "uşakta emniyet ve jandarmadan huzur ve güven uygulaması",
-  "istanbulda kadın sürücünün motosikletini tekmeleyen şahsa 185 bin tl ceza"
+  "istanbulda kadın sürücünün motosikletini tekmeleyen şahsa 185 bin tl ceza",
+  "dünyada sadece konyada görüldü nadir renkteki kelebek koruma altında tutulacak",
+  "istanbulda sağanak etkili oluyor",
+  "jennifer lopezin sahne kıyafetlerine oğlundan olay yorum neden hiç pantolon giymiyorsun"
  ]
 }
