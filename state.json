@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yasin-ozcan-israilli-oyuncunun-uzerine-yurudu-fotograf-karesi-gundem-oldu-h1586107",
-   "https://www.ensonhaber.com/trump-iran-israile-ve-orta-dogudaki-ulkelere-nukleer-silahlarla-ates-acarsa-nukleer-bir-so-h1586108",
-   "https://www.ensonhaber.com/kasim-ayi-dogum-yardimlari-annelerin-hesaplarina-yatirildi-h1586109",
-   "https://www.ensonhaber.com/hikmet-cetin-icin-tbmmde-toren-siyasi-parti-liderleri-yan-yana-h1586110",
    "https://www.ensonhaber.com/ingilterede-savas-alarmi-usler-korumaya-alindi-eski-askerlere-cagri-yapildi-h1586111",
    "https://www.ensonhaber.com/zelenskyden-trumpa-tepki-putin-bir-katil-arkadas-olamaz-h1586112",
    "https://www.ensonhaber.com/volvo-otomobil-uretiminde-insansi-robotlari-test-etmeye-basladi-h1586113",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/bayburtta-kis-uykusuna-yatmayan-anne-ve-yavru-ayilar-kamerada-h1586604",
    "https://www.ensonhaber.com/trabzonda-yapay-zekayla-profesorun-sesini-taklit-edip-sahte-surup-sattilar-h1586605",
    "https://www.ensonhaber.com/sanliurfada-tirin-yayalara-carptigi-kazada-bir-kisi-hayatini-kaybetti-h1586606",
-   "https://www.ensonhaber.com/musta-uyusturucu-operasyonunda-4-zanli-tutuklandi-h1586607"
+   "https://www.ensonhaber.com/musta-uyusturucu-operasyonunda-4-zanli-tutuklandi-h1586607",
+   "https://www.ensonhaber.com/canakkalede-olu-yunus-yavrusu-sahile-vurdu-h1586608",
+   "https://www.ensonhaber.com/sivasin-dipsizgol-selalesinde-nefes-kesen-anlar-h1586609",
+   "https://www.ensonhaber.com/nusaybin-sinir-kapisi-yeniden-aciliyor-h1586610",
+   "https://www.ensonhaber.com/yargitay-duyurdu-tavan-boyasi-atan-uc-yillik-otomobil-yenisiyle-degisecek-h1586611"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3680298-kalbim-sana-emanet-66-bolum-rajanin-mucizevi-kurtulusu",
-   "https://www.haber7.com/guncel/haber/3680299-unutulan-miras-yillar-sonra-satiliyor-degeri-177-milyon-lira",
    "https://www.haber7.com/medya/haber/3680301-bilmezler-ki-kalbimdesin-133-bolum-imlie-bebegini-kaybediyor",
    "https://www.haber7.com/guncel/haber/3680300-gazeteciler-saban-sevinc-ve-mustafa-balci-hakkinda-karar",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680302-besiktas-hapoel-maci-dunyada-gundem-oldu-israil-basininda-besiktasa-skandal-sozler",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680749-ev-ve-arsa-sahipleri-dikkat-emlak-vergisi-icin-sure-yarin-doluyor",
    "https://www.haber7.com/3sayfa/haber/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
    "https://www.haber7.com/bursa/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
-   "https://www.haber7.com/guncel/haber/3680752-meta-tiktok-ve-ab-israil-karsiti-soylemleri-belirleyecek-yapay-zekaya-sponsor-oldular"
+   "https://www.haber7.com/guncel/haber/3680752-meta-tiktok-ve-ab-israil-karsiti-soylemleri-belirleyecek-yapay-zekaya-sponsor-oldular",
+   "https://spor.haber7.com/super-lig/haber/3680751-maca-saatler-kala-corum-fkden-2-sakatlik-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3680748-mhp-genel-baskan-yardimcisi-mevlut-karakayadan-onemli-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2329,7 +2329,8 @@
    "https://anlatilaninotesi.com.tr/20261129/bursa-deniz-otobuslerinin-bugunku-tum-seferleri-iptal-edildi-1110669385.html",
    "https://anlatilaninotesi.com.tr/20261129/rus-gucleri-ukrayna-ordusu-icin-muhimmat-ureten-bir-tutun-fabrikasini-vurdu-1110669711.html",
    "https://anlatilaninotesi.com.tr/20261129/gozyaslari-icinde-kale-direklerini-optu-galatasarayin-eski-kalecisi-muslera-futbolu-birakti-1110670076.html",
-   "https://anlatilaninotesi.com.tr/20261129/kasim-2026-enflasyon-tahmini-enflasyon-rakamlari-ne-zaman-saat-kacta-aciklanacak-1110670227.html"
+   "https://anlatilaninotesi.com.tr/20261129/kasim-2026-enflasyon-tahmini-enflasyon-rakamlari-ne-zaman-saat-kacta-aciklanacak-1110670227.html",
+   "https://anlatilaninotesi.com.tr/20261129/turkiye-sigorta-birliginden-veri-paylasimi-iddialarina-iliskin-aciklama-genelleyici-cikarimlar-1110670561.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2362,12 +2363,6 @@
   ]
  },
  "recent_titles": [
-  "7 ünlü isim 5 yıl boyunca adli tıp kurumuna gidecek",
-  "çanakkalede kazada ölen uzman çavuş son yolculuğuna uğurlandı",
-  "göz enfeksiyonu sandı gerçek bambaşka çıktı göz kapağında dört tane bulundu",
-  "abdde ulusal borç sistemi çökertiyor mu",
-  "gerard depardieu cinsel saldırı suçlamasıyla hakim karşısına çıkacak",
-  "fifa siber saldırıya uğradı hackerlar 12 gb veri çaldıklarını iddia etti",
   "aydında üzerinde sentetik ecza ile yakalanan kadın tutuklandı",
   "ankarada bir ailenin ev hayali temelde kaldı 50 günde teslim sözüyle 700 bin lira dolandırıldılar",
   "emekli polislere evlerinde vefa ziyareti",
@@ -3861,6 +3856,12 @@
   "muşta uyuşturucu operasyonunda 4 zanlı tutuklandı",
   "çanakkalede ölü yunus yavrusu sahile vurdu",
   "sivasın dipsizgöl şelalesinde nefes kesen anlar",
-  "nusaybin sınır kapısı yeniden açılıyor"
+  "nusaybin sınır kapısı yeniden açılıyor",
+  "mhp genel başkan yardımcısı mevlüt karakayadan önemli açıklamalar",
+  "emtia piyasasında dengeler değişti haftanın kazananı sürpriz oldu",
+  "budonun 14 seferi iptal edildi",
+  "alperen şengün yıldızlaştı houston 76ersı 38 sayı farkla parkeden sildi",
+  "yargıtay duyurdu tavan boyası atan üç yıllık otomobil yenisiyle değişecek",
+  "türkiye sigorta birliğinden veri paylaşımı iddialarına ilişkin açıklama genelleyici çıkarımlar doğru değil"
  ]
 }
