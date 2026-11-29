@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yasa-disi-bahis-mesajlarinin-perde-arkasindaki-kazanc-agi-desifre-edildi-h1586124",
-   "https://www.ensonhaber.com/istanbulda-7-yil-hapis-cezasiyla-aranan-sahis-gizli-bolmede-yakalandi-h1586125",
    "https://www.ensonhaber.com/elektrikli-arac-sahiplerine-uyari-uzatma-kablosu-ve-ev-priziyle-sarj-yasaklandi-h1586126",
    "https://www.ensonhaber.com/kayseride-dort-kez-olumun-kiyisindan-donen-taksici-akciger-kanserini-de-yendi-h1586127",
    "https://www.ensonhaber.com/besiktas-taraftari-israil-basinini-kudurttu-uefa-kurallarina-karsi-duzenlenen-protesto-h1586128",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/tekirdagda-firtina-hayati-olumsuz-etkiledi-agac-kokunden-sokuldu-gemiler-kiyiya-sigindi-h1586621",
    "https://www.ensonhaber.com/vergi-alacaklarina-iliskin-yeni-duzenleme-faiz-indirildi-vade-imkani-taninacak-h1586622",
    "https://www.ensonhaber.com/almanyada-akaryakita-tavan-fiyat-uygulamasi-geliyor-h1586623",
-   "https://www.ensonhaber.com/ticaret-bakanligindan-ikinci-el-arac-alim-satiminda-guvenli-odeme-uyarisi-h1586624"
+   "https://www.ensonhaber.com/ticaret-bakanligindan-ikinci-el-arac-alim-satiminda-guvenli-odeme-uyarisi-h1586624",
+   "https://www.ensonhaber.com/abdulkadir-uraloglu-31-milyon-istanbullu-daha-rayli-sisteme-ulasacak-h1586625",
+   "https://www.ensonhaber.com/besiktas-ve-galatasarayda-derbi-oncesi-eksikler-h1586626"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680308-besiktasin-israil-ekibini-devirmesi-kasasini-doldurdu",
    "https://www.haber7.com/3sayfa/haber/3680309-istanbulda-173-kilo-metamfetamin-ele-gecirildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680311-turk-rus-20-donem-kek-protokolu-imzalandi",
    "https://spor.haber7.com/trabzonspor/haber/3680312-bulgar-basini-trabzonsporu-konusuyor-salah-ve-arkadaslari-mahvetti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680758-gayrimenkul-satislarinda-yeni-donem-1-aralikta-basliyor",
    "https://www.haber7.com/guncel/haber/3680759-dere-tasti-araclar-su-altinda-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680760-maliyeden-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi",
-   "https://www.haber7.com/dunya/haber/3680761-israilden-yunanistana-teslimatlar-basladi-turkiye-korkusunu-boyle-itiraf-ettiler"
+   "https://www.haber7.com/dunya/haber/3680761-israilden-yunanistana-teslimatlar-basladi-turkiye-korkusunu-boyle-itiraf-ettiler",
+   "https://www.haber7.com/ulkede-bugun/haber/3680762-kirklareli-ve-edirnede-lapa-lapa-kar-yagdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2367,10 +2367,6 @@
   ]
  },
  "recent_titles": [
-  "anadolu efes fatts russell ile yollarını ayırdı",
-  "ziraat bankkart yacine louatiyi transfer etti",
-  "antalya expo için yeni dönem dev kongre ve fuar merkezine dönüşüyor",
-  "otobüste kalbi duran yolcuya şoförden hayat kurtaran müdahale o anlar kamerada",
   "qazim laçi kasımpaşa maçından umutlu",
   "tff yeni klasman temsilci aday kursu düzenleneceğini duyurdu",
   "almanyada tedavi görüyordu killa hakandan yeni haber",
@@ -3866,6 +3862,10 @@
   "israilden yunanistana teslimatlar başladı türkiye korkusunu böyle itiraf ettiler",
   "ticaret bakanlığından ikinci el araç alım satımında güvenli ödeme uyarısı",
   "abdulkadir uraloğlu 31 milyon istanbullu daha raylı sisteme ulaşacak",
-  "rus ordusu adım adım ilerliyor dnepropetrovsk bölgesinde bir yerleşim daha rus askerlerin kontrolünde"
+  "rus ordusu adım adım ilerliyor dnepropetrovsk bölgesinde bir yerleşim daha rus askerlerin kontrolünde",
+  "kırklareli ve edirnede lapa lapa kar yağdı",
+  "ömer çelikten filistin mesajı",
+  "beşiktaş ve galatasarayda derbi öncesi eksikler",
+  "trabzonda palamut balık tezgahlarından çekilmeye hazırlanıyor"
  ]
 }
