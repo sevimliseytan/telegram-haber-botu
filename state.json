@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tamir-hizmetlerinde-yaniltici-reklam-yapan-firmaya-1-milyon-tlyi-askin-ceza-h1586251",
    "https://www.ensonhaber.com/alihan-kuris-suc-orgutune-yonelik-operasyonda-18-kisi-tutuklandi-h1586252",
    "https://www.ensonhaber.com/mekke-ortak-savunma-anlasmasi-komitesi-islamabadda-toplandi-h1586253",
    "https://www.ensonhaber.com/irak-turkiye-petrol-boru-hatti-yeniden-faaliyete-gececek-h1586254",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/orduda-iki-katli-ahsap-evde-yangin-h1586747",
    "https://www.ensonhaber.com/eskisehirde-adliyeye-sevk-edilirken-gulumseyerek-opucuk-atti-tutuklandi-h1586748",
    "https://www.ensonhaber.com/sanliurfada-saganak-yagis-etkili-oluyor-h1586749",
-   "https://www.ensonhaber.com/abdnin-son-yaptirimlarinin-ardindan-iranda-dolar-rekor-kirdi-h1586750"
+   "https://www.ensonhaber.com/abdnin-son-yaptirimlarinin-ardindan-iranda-dolar-rekor-kirdi-h1586750",
+   "https://www.ensonhaber.com/iran-iaea-saldirilari-kinamadan-nukleer-tesislerde-denetim-talep-edemez-h1586751"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680397-burhanettin-durandan-genclere-cagri-hakikat-hic-olmadigi-kadar-kusatma-altinda",
    "https://spor.haber7.com/besiktas/haber/3680398-besiktas-sadece-israili-yenmemis-gurcu-polisinin-bir-skandal-goruntusu-daha-ortaya-cikti",
    "https://spor.haber7.com/galatasaray/haber/3680399-galatasarayda-besiktas-hazirliklari-devam-etti",
    "https://www.haber7.com/dunya/haber/3680400-iran-operasyon-vakti-geldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3680836-biskekte-teknoloji-soleni-350-ogrencinin-gozu-teknofestte",
    "https://spor.haber7.com/spor/haber/3680837-ve-fernando-muslera-40-yasinda-futbola-veda-etti",
    "https://spor.haber7.com/fenerbahce/haber/3680838-fenerbahcede-kojo-oppong-kadrodan-cikarildi",
-   "https://www.haber7.com/dunya/haber/3680839-myanmar-ordusundan-katliam-70den-fazla-kisi-oldu-aralarinda-cocuklar-da-var"
+   "https://www.haber7.com/dunya/haber/3680839-myanmar-ordusundan-katliam-70den-fazla-kisi-oldu-aralarinda-cocuklar-da-var",
+   "https://www.haber7.com/dunya/haber/3680840-gazzeli-minik-kizin-besiktasa-tesekkuru-yurekleri-isitti-sevinci-gozlerine-yansidi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2393,11 +2393,6 @@
   ]
  },
  "recent_titles": [
-  "kayseride polisten kaçan yoklama kaçağı sürücü bedavaya kaçtık",
-  "altın fiyatları sert yükseldi gram 6 bin lira sınırına dayandı",
-  "kırıkkalede oto elektrik dükkanında yangın 5 araç alevlere teslim oldu",
-  "rusya savunma bakanlığı ukraynada vurulan hedefleri açıkladı",
-  "lpgli araç sahipleri dikkat resmi gazetede yayımlandı avm otoparklarına 6 kritik şart geldi",
   "kamu alacakları için gecikme zammı oranı düşürüldü",
   "berfu yenenler hastanelik oldu serumlu paylaşım yaptı",
   "cuma hutbesi paylaşıldı 27 kasım 2026 hutbe konusu ve metni",
@@ -3892,6 +3887,11 @@
   "şanlıurfada sağanak yağış etkili oluyor",
   "myanmar ordusundan katliam 70den fazla kişi öldü aralarında çocuklar da var",
   "abdnin son yaptırımlarının ardından iranda dolar rekor kırdı",
-  "rus ordusu ukrayna silahlı kuvvetleri için mühimmat üreten bir tütün fabrikasını daha vurdu"
+  "rus ordusu ukrayna silahlı kuvvetleri için mühimmat üreten bir tütün fabrikasını daha vurdu",
+  "gazzeli minik kızın beşiktaşa teşekkürü yürekleri ısıttı sevinci gözlerine yansıdı",
+  "iran iaea saldırıları kınamadan nükleer tesislerde denetim talep edemez",
+  "tayvandaki referandumda halk nükleer enerjiye evet dedi",
+  "antalyada sipariş getiren motokuryenin saldırısına uğrayan kadın o anları anlattı",
+  "emniyet kemerindeki etikete bakın aracın geçmişini gösteriyor"
  ]
 }
