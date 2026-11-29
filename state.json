@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-unesco-genel-direktoru-el-enanyyi-kabul-etti-h1586220",
-   "https://www.ensonhaber.com/amasyada-insaatta-bulup-besledigi-kediyle-aralarinda-bag-olustu-h1586221",
    "https://www.ensonhaber.com/hatayda-otomobilin-uzerindeki-cantanin-calindigi-anlar-kamerada-h1586222",
    "https://www.ensonhaber.com/fransada-polisin-gosterilerde-ses-bombasi-kullanmasi-yasaklandi-h1586223",
    "https://www.ensonhaber.com/derbi-ertelenecek-mi-besiktas-cephesinden-aciklama-geldi-h1586224",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yadigar-diye-sakladigi-battaniyeyi-satti-77-saniyede-milyoner-oldu-h1586716",
    "https://www.ensonhaber.com/trabzonspor-kafilesi-goztepe-maci-icin-izmire-gitti-25654-h1586717",
    "https://www.ensonhaber.com/elazigda-karsi-seride-gecip-yan-yatan-kamyonette-bir-kisi-hayatini-kaybetti-h1586718",
-   "https://www.ensonhaber.com/canakkalede-tarihi-caminin-avlusundaki-agac-devrildi-h1586719"
+   "https://www.ensonhaber.com/canakkalede-tarihi-caminin-avlusundaki-agac-devrildi-h1586719",
+   "https://www.ensonhaber.com/adiyamanda-baraj-golunde-bogulan-ramazana-veda-h1586720",
+   "https://www.ensonhaber.com/klozet-deligi-ondeyse-sasirmayin-iste-sebebi-h1586721"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3680377-hatayin-tarihi-ve-manevi-mirasi-yeniden-yukseliyor-bakan-ersoy-20-eserin-acilisini-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680373-dunya-ekonomisinin-kalbi-palandokende-atacak-dev-zirveye-ust-duzey-isimler-katilacak",
    "https://spor.haber7.com/besiktas/haber/3680378-onder-ozenden-galatasaray-derbisi-hakkinda-aciklama-erteleme-talebi-olacak-mi",
    "https://spor.haber7.com/besiktas/haber/3680319-israil-ekibini-deviren-besiktas-yurda-dondu-turkiye-arkamizdaydi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3680812-super-ligde-gunun-ikinci-maci-eyupspor-basaksehir-canli",
    "https://spor.haber7.com/besiktas/haber/3680815-butun-istanbul-sesimizi-duysun-besiktastan-galatasaray-derbisi-oncesi-cagri",
    "https://www.haber7.com/guncel/haber/3680816-adalet-bakani-akin-gurlek-kadini-yumruklayan-kuryenin-tutuklandigini-acikladi",
-   "https://spor.haber7.com/super-lig/haber/3680817-tribunler-istifa-dedi-burak-yilmaz-rest-cekti-buraya-5-maclik-gelmedim"
+   "https://spor.haber7.com/super-lig/haber/3680817-tribunler-istifa-dedi-burak-yilmaz-rest-cekti-buraya-5-maclik-gelmedim",
+   "https://www.haber7.com/dunya/haber/3680757-netanyahunun-eisenkotla-hukumet-pazarligi-ilerleme-kaydedilemedi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2353,7 +2353,8 @@
    "https://anlatilaninotesi.com.tr/20261129/super-el-nino-ile-kutup-girdabi-arasinda-bu-kis-tuhaf-gecebilir-uyarisi-1110676213.html",
    "https://anlatilaninotesi.com.tr/20261129/adalet-bakani-gurlek-acikladi-siparis-goturdugu-kadina-yumrukla-saldirip-bayiltan-kurye-tutuklandi-1110676539.html",
    "https://anlatilaninotesi.com.tr/20261129/icisleri-bakanligi-kuvvetlenerek-geliyor-dedi-karla-karisik-yagmur-ve-kar-etkili-olacak-1110676956.html",
-   "https://anlatilaninotesi.com.tr/20261129/futbol-yayin-ihalesi-yarin-gerceklestirilecek--1110676370.html"
+   "https://anlatilaninotesi.com.tr/20261129/futbol-yayin-ihalesi-yarin-gerceklestirilecek--1110676370.html",
+   "https://anlatilaninotesi.com.tr/20261129/cinden-yeni-uzay-gorevi-dort-uydu-daha-yorungeye-yerlestirildi-1110673339.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2387,14 +2388,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul büyükçekmecede ehliyetsiz sürücünün çarptığı kadın öldü",
-  "thomas reis mutlu ve gururluyum",
-  "chibuike nwaiwu konferans liginde hedefimiz kazanmak",
-  "andre onana çok önemli bir galibiyet",
-  "sidny lopes cabral reaksiyon göstermekte geç kaldım",
-  "trump putinin askeri saldırganlığını geri çekmesini istedim",
-  "a milli takım italyaya kaybetti",
-  "bddk başkanlığına yusuf kenan bağır atandı",
   "noah saviolo takımımla gurur duyuyorum",
   "fındık diyarında onun mesaisi başladı kilosu 50 liradan satılıyor 500 ton bekleniyor",
   "mekke anlaşması onaylandı resmi gazetede yayımlandı",
@@ -3886,6 +3879,14 @@
   "futbol yayın ihalesi yarın gerçekleştirilecek yayın gelirleri artacak yayıncılık kalitesi yükselecek",
   "tribünler istifa dedi burak yılmaz rest çekti buraya 5 maçlık gelmedim",
   "çanakkalede tarihi caminin avlusundaki ağaç devrildi",
-  "adıyamanda baraj gölünde boğulan ramazana veda"
+  "adıyamanda baraj gölünde boğulan ramazana veda",
+  "netanyahunun eisenkotla hükümet pazarlığı ilerleme kaydedilemedi",
+  "vergi borçlarında yeni dönem faiz oranı düştü",
+  "ölen ineğinin ardından gözyaşı dökmüştü hapa nineden haber var",
+  "hüseyin yayman 11 vilayetimiz küllerinden doğuyor burada hayat yeniden başlıyor",
+  "klozet deliği öndeyse şaşırmayın işte sebebi",
+  "bursada kaza sonrası ilginç anlar çay söyleyeyim aç köpekler",
+  "çinden yeni uzay görevi dört uydu daha yörüngeye yerleştirildi",
+  "afganistanda okul yakınındaki patlamanın bilançosu ağırlaşıyor can kaybı 22ye yükseldi"
  ]
 }
