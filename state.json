@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cafer-mahiroglu-sorusturmasinda-yeni-dalga-h1586073",
-   "https://www.ensonhaber.com/demet-sener-kucukluk-halini-paylasti-paylasimi-ilgi-odagi-oldu-h1586074",
    "https://www.ensonhaber.com/ankarada-oldurulen-ayilara-iliskin-soguksu-milli-park-muduru-gorevden-alindi-h1586075",
    "https://www.ensonhaber.com/umit-ozdagin-corum-programi-husranla-sonuclandi-vatandaslar-katilmadi-h1586076",
    "https://www.ensonhaber.com/kizilcik-serbetinde-omere-yeni-partner-idil-geliyor-h1586077",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-park-halindeki-araci-atese-vermeye-calisan-sahis-kamerada-h1586571",
    "https://www.ensonhaber.com/antalyada-ticari-arac-100-metre-yukseklikten-sahile-uctu-h1586572",
    "https://www.ensonhaber.com/tbmm-gundemine-geliyor-fon-tasfiyesinde-gorev-alanlara-hukuki-koruma-h1586573",
-   "https://www.ensonhaber.com/abdli-pilottan-trumpa-net-yanit-para-verseniz-bile-f-16yi-degismem-h1586574"
+   "https://www.ensonhaber.com/abdli-pilottan-trumpa-net-yanit-para-verseniz-bile-f-16yi-degismem-h1586574",
+   "https://www.ensonhaber.com/eskisehirde-alkollu-suruculer-cezadan-kacamadi-h1586575",
+   "https://www.ensonhaber.com/selcuk-bayraktar-baykar-formula-1-gibi-calisiyor-h1586576"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680262-ozellestirme-idaresi-6-ilde-tasinmaz-satisi-yapacak",
-   "https://www.haber7.com/dunya/haber/3680263-guncel-liste-belli-oldu-iste-filistin-ve-israili-destekleyen-unluler",
-   "https://spor.haber7.com/super-lig/haber/3680264-super-ligde-derbi-zamani-iste-haftanin-programi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680265-avrupali-ureticiler-turkiyedeki-tesislerinin-made-in-eu-kapsamina-alinmasini-istiyor",
-   "https://spor.haber7.com/futbol/haber/3680256-super-lig-ve-1-ligde-yeni-donem-tff-yayin-ihalesinin-tarihini-acikladi",
    "https://www.haber7.com/karaman/3680266-karamanda-kayip-olarak-aranan-mehmet-ali-olu-bulunmustu-3-supheli-serbest",
    "https://www.haber7.com/guncel/haber/3680267-skydagger-dronlari-aselsan-radar-verisiyle-sahada-gorev-basinda",
    "https://www.haber7.com/seyahat/haber/3680268-kura-nehrinde-sasirtan-manzara-buz-adaciklari-ilginc-goruntuler-olusturdu",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3680715-elleri-ve-ayaklari-bagli-halde-bulunmustu-kan-donduran-itiraf",
    "https://www.haber7.com/medya/haber/3680714-bizim-giz-duygu-aydinin-bahcelerinde-hunerlerini-sergiliyor",
    "https://www.haber7.com/medya/haber/3680717-asiye-6-bolum-asiyeye-gelen-not",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680721-turkiyenin-yumurta-ihracati-105-ayda-469-milyon-dolara-ulasti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680721-turkiyenin-yumurta-ihracati-105-ayda-469-milyon-dolara-ulasti",
+   "https://www.haber7.com/guncel/haber/3680716-rizeye-iha-dustu-siddetli-patlama-evlerin-camlari-kirildi",
+   "https://www.haber7.com/guncel/haber/3680718-kar-balkanlardan-edirneye-giris-yapti",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3680719-haftalar-sonra-ilk-alaves-seriye-son-verdi-real-madrid-yikildi",
+   "https://www.haber7.com/guncel/haber/3680720-tbmm-baskani-kurtulmus-melburndeki-turkiye-avustralya-dostluk-anitina-celenk-birakti",
+   "https://www.haber7.com/ulkede-bugun/haber/3680722-artvinde-yilda-en-fazla-10-kilo-uretiliyor-kilogram-fiyati-60-bin-tl"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2353,9 +2353,6 @@
   ]
  },
  "recent_titles": [
-  "melis sandalın ailesinin yaşadığı ev kurşunlandı 2 kişi gözaltında",
-  "aymden sağlık çalışanlarının nöbet ücretinde 6 saat şartına iptal",
-  "2027nin şanslı burcu belli üzerine para yağacak",
   "topladığı çöplerden ev yaptı şimdi turistleri ağırlıyor",
   "mhk başkanı anthony taylor hakem kararlarını değerlendirdi galatasaray ve beşiktaş",
   "derya uluğun gelinliği gündem oldu 680 bin tl",
@@ -3852,6 +3849,9 @@
   "tbmm başkanı kurtulmuş melburndeki türkiyeavustralya dostluk anıtına çelenk bıraktı",
   "abdli pilottan trumpa net yanıt para verseniz bile f16yı değişmem",
   "eskişehirde alkollü sürücüler cezadan kaçamadı",
-  "afad duyurdu akdenizde deprem"
+  "afad duyurdu akdenizde deprem",
+  "artvinde yılda en fazla 10 kilo üretiliyor kilogram fiyatı 60 bin tl",
+  "polise büyük müjde 89 yıllık kanun değişiyor",
+  "selçuk bayraktar baykar formula 1 gibi hızlı çalışıyor"
  ]
 }
