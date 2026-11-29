@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/izmirde-uyusturucu-saticilarina-sucustu-2-gozalti-h1586091",
-   "https://www.ensonhaber.com/eskisehirde-parkta-pompali-tufekle-saldiri-7-kisi-gozaltinda-h1586092",
-   "https://www.ensonhaber.com/batmanda-suca-ozendirici-paylasimlara-operasyon-6-gozalti-h1586093",
    "https://www.ensonhaber.com/turkiyede-elektrikli-arac-sarj-istasyonu-sayisi-artiyor-h1586094",
    "https://www.ensonhaber.com/besiktas-macindaki-olaylar-dunya-basininin-gundeminde-polis-mudahalesi-kabul-edilemez-h1586095",
    "https://www.ensonhaber.com/japonyada-dunyada-bir-ilk-suni-dollenmeyle-penguen-yavrusu-dunyaya-geldi-h1586096",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/chpli-il-baskanindan-kilicdaroglu-aleyhine-protestoya-tepki-kafaniza-yumurtayi-yersiniz-h1586588",
    "https://www.ensonhaber.com/besiktas-galatasaray-derbilerinde-kirmizi-kartlar-havada-ucusuyor-h1586589",
    "https://www.ensonhaber.com/uyusturucu-testi-negatif-cikmisti-burcu-ozberkten-ilk-aciklama-h1586590",
-   "https://www.ensonhaber.com/kisin-sicak-su-keyfi-turkiyenin-en-guzel-kaplica-rotalari-h1586591"
+   "https://www.ensonhaber.com/kisin-sicak-su-keyfi-turkiyenin-en-guzel-kaplica-rotalari-h1586591",
+   "https://www.ensonhaber.com/dunyanin-ilk-hidrojenle-calisan-yolcu-gemisi-viking-libra-teslim-edildi-iste-ozellikleri-h1586592",
+   "https://www.ensonhaber.com/pakistan-suudi-arabistana-askeri-birlik-konuslandirdi-h1586593",
+   "https://www.ensonhaber.com/fatih-karahan-enflasyonun-yuksek-seyretmesinin-nedeni-jeopolitik-gelismeler-h1586594"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680277-kasim-ayi-dogum-yardimi-odemeleri-hesaplara-yatirildi",
-   "https://spor.haber7.com/besiktas/haber/3680278-son-dakika-cumhurbaskani-erdogan-devreye-girdi-besiktasli-16-taraftar-serbest-birakildi",
-   "https://spor.haber7.com/besiktas/haber/3680278-cumhurbaskani-erdogan-devreye-girdi-besiktasli-16-taraftar-serbest-birakildi",
    "https://www.haber7.com/ulkede-bugun/haber/3680280-adanada-20-yil-once-kasaplar-cope-atiyordu-simdi-fiyati-eti-solladi",
    "https://www.haber7.com/guncel/haber/3680279-mit-ve-emniyetten-ortak-operasyon-tilki-selim-evindeki-saunada-yakalandi",
    "https://www.haber7.com/ekonomi/haber/3680281-milli-teknoloji-uzmanlik-programlari-basliyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/seyahat/haber/3680729-antalyanin-betonsuz-koyune-turist-akini-ziyaretciler-600-yillik-camiye-hayran-kaliyor",
    "https://www.haber7.com/dunya/haber/3680730-pakistan-suudi-arabistana-asker-konuslandirdi",
    "https://spor.haber7.com/super-lig/haber/3680731-super-ligde-haftanin-maci-besiktas-evinde-gsaray-deplasmanda-iddiali-iste-eksikler",
-   "https://www.haber7.com/dunya/haber/3680732-hindistan-medyasindan-baykar-analizi-canavar-dronelar-denklemi-tersine-cevirdi"
+   "https://www.haber7.com/dunya/haber/3680732-hindistan-medyasindan-baykar-analizi-canavar-dronelar-denklemi-tersine-cevirdi",
+   "https://www.haber7.com/seyahat/haber/3680734-karsin-batik-koyu-gun-yuzune-cikti-cami-kilise-ve-tarihi-yapilar-dikkat-cekti",
+   "https://www.haber7.com/guncel/haber/3680733-yolda-para-dolu-canta-buldu-polise-teslim-etti",
+   "https://www.haber7.com/dunya/haber/3680735-abdde-deprem-havalimani-hasar-aldi-petrol-tesisinden-dumanlar-yukseldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2325,7 +2325,8 @@
    "https://anlatilaninotesi.com.tr/20261129/cumhurbaskani-erdogan-kadem-ekibiyle-bir-araya-geldi-1110668864.html",
    "https://anlatilaninotesi.com.tr/20261129/abd-basini-karl-marxin-fikirleri-avrupada-geri-donuyor-1110669173.html",
    "https://anlatilaninotesi.com.tr/20261129/pakistan-suudi-arabistana-askeri-birlik-konuslandirdigini-duyurdu-1110669436.html",
-   "https://anlatilaninotesi.com.tr/20261129/bursa-deniz-otobuslerinin-bugunku-tum-seferleri-iptal-edildi-1110669385.html"
+   "https://anlatilaninotesi.com.tr/20261129/bursa-deniz-otobuslerinin-bugunku-tum-seferleri-iptal-edildi-1110669385.html",
+   "https://anlatilaninotesi.com.tr/20261129/rus-gucleri-ukrayna-ordusu-icin-muhimmat-ureten-bir-tutun-fabrikasini-vurdu-1110669711.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2358,11 +2359,6 @@
   ]
  },
  "recent_titles": [
-  "israilden gazzeye yeni saldırı tehdidi bir milyon filistinli yerinden edilebilir",
-  "yalnızlığın sağlık üzerindeki ağır etkileri erken ölüm riskini yüzde 30 artırabiliyor",
-  "küresel sermayenin yeni rotası erzurum palandöken ekonomi forumu başlıyor",
-  "seçimleri bilen şirketin yayımladı son anket sonuçlarında çarpıcı taplo",
-  "en çok borcu olan 40 futbol takımı belli oldu ilk 5te türk devi var",
   "yök duyurdu kayıt yaptıramayan öğrenciler için af kararı",
   "konyada çeşmede su dolduran yaşlı kadın defalarca bıçaklandı",
   "süper lig ekibi transfer yasağını kaldırdı",
@@ -3857,6 +3853,11 @@
   "yolda para dolu çanta buldu polise teslim etti",
   "kışın sıcak su keyfi türkiyenin en güzel kaplıca rotaları",
   "dünyanın ilk hidrojenle çalışan yolcu gemisi viking libra teslim edildi işte özellikleri",
-  "bursa deniz otobüslerinin bugünkü tüm seferleri iptal edildi"
+  "bursa deniz otobüslerinin bugünkü tüm seferleri iptal edildi",
+  "abdde deprem havalimanı hasar aldı petrol tesisinden dumanlar yükseldi",
+  "devlet başkanı milei arjantini resmen soydu yüzlerce külçe altını londraya taşımış",
+  "fatih karahan enflasyonun yüksek seyretmesinin nedeni jeopolitik gelişmeler",
+  "serdar dursun canlı yayında taraftara söz verdi küme düşmeyeceğiz",
+  "rus güçleri ukrayna ordusu için mühimmat üreten bir tütün fabrikasını vurdu"
  ]
 }
