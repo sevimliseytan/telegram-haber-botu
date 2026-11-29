@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ritmik-86-milyon-kisinin-kisisel-saglik-asistani-olacak-h1586133",
-   "https://www.ensonhaber.com/tarlada-goren-patates-sandi-altin-kulcesi-cikti-h1586134",
-   "https://www.ensonhaber.com/saban-sevinc-ve-mustafa-balci-hakkinda-tahliye-karari-h1586135",
    "https://www.ensonhaber.com/dsinin-2027-butcesinde-oncelik-su-ve-toprak-kaynaklarinin-yonetimi-olacak-h1586136",
    "https://www.ensonhaber.com/yapay-zeka-gogolun-yakilan-romanini-tamamladi-h1586137",
    "https://www.ensonhaber.com/direksiyon-basinda-kalp-ritmi-dinlenme-seviyesine-donemiyor-h1586138",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/f74-olayi-nedir-gercek-mi-tiktokta-yayilan-f74-hikayesi-h1586630",
    "https://www.ensonhaber.com/turkiye-ve-kktcnin-ortak-gerceklestirdigi-ikili-sat-tatbikati-2026-tamamlandi-h1586631",
    "https://www.ensonhaber.com/antalyada-gorme-engelli-3-kardesin-kaldirim-talebi-h1586632",
-   "https://www.ensonhaber.com/ubpden-turkiye-icin-buyume-tahmini-h1586633"
+   "https://www.ensonhaber.com/ubpden-turkiye-icin-buyume-tahmini-h1586633",
+   "https://www.ensonhaber.com/marmara-bolgesinde-kis-yuzunu-gosterdi-kar-kalinligi-10-santimi-buldu-h1586634",
+   "https://www.ensonhaber.com/sanliurfada-aranan-kesinlesmis-hapis-cezasi-bulunan-2-sahis-yakalandi-h1586635",
+   "https://www.ensonhaber.com/rusya-ukraynanin-askeri-sanayi-lojistik-ve-ulasim-tesislerini-vurduk-h1586636"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3680319-resmi-aciklama-geldi-besiktasin-ucagi-kalkamiyor",
    "https://www.haber7.com/guncel/haber/3680321-kurra-hafiz-ali-kemal-huta-veda-cumhurbaskani-erdogan-cenaze-toreninde",
    "https://www.haber7.com/3sayfa/haber/3680323-ayni-apartmanda-3-cocuk-olmustu-cinayetlerin-arkasindan-seri-katil-cikti",
    "https://www.haber7.com/istanbul/3680323-ayni-apartmanda-3-cocuk-olmustu-cinayetlerin-arkasindan-seri-katil-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3645922-altin-saklayanlar-dikkat-hatayi-yapan-kaybediyor-hurda-sayiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3680766-turk-muhendislerden-nato-basarisi-havelsandan-2-uzman-secildi",
    "https://www.haber7.com/ulkede-bugun/haber/3680767-hatayda-korkutan-manzara-dev-kayalar-ortadan-yarildi-yerlesim-yerine-yalin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680721-yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680721-yumurtada-ihracat-469-milyon-dolarlik-gelir-sagladi",
+   "https://www.haber7.com/hatay/3680767-hatayda-korkutan-manzara-dev-kayalar-ortadan-yarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2368,10 +2368,6 @@
   ]
  },
  "recent_titles": [
-  "sakaryada hayvan toplama istasyonunda 20 köpek öldü barınak tahliye ediliyor",
-  "gıda sahtekarlığında başı çeken 6 ürün belli oldu",
-  "taha akgül ve rıza kayaalp futbol oynadı",
-  "iran duyurdu katar ve pakistanın arabuluculuk faaliyetleri sürüyor",
   "siaka bakayoko kasımpaşa maçı öncesi değerlendirmede bulundu",
   "dışişlerinden apye libya mutabakatı yanıtı böyle bir yetkiniz yok",
   "beşiktaş  hapoel beer sheva",
@@ -3867,6 +3863,10 @@
   "ubpden türkiye için büyüme tahmini",
   "marmara bölgesinde kış yüzünü gösterdi kar kalınlığı 10 santimi buldu",
   "şanlıurfada aranan kesinleşmiş hapis cezası bulunan 2 şahıs yakalandı",
-  "sibiryadan geldi istanbulda etkili oluyor fırtına ve yağış sebebiyle bazı seferler iptal edildi"
+  "sibiryadan geldi istanbulda etkili oluyor fırtına ve yağış sebebiyle bazı seferler iptal edildi",
+  "hatayda korkutan manzara dev kayalar ortadan yarıldı",
+  "türk kızılay gazzede bir asırlık merhamet köprüsünü yaşatıyor",
+  "rusya ukraynanın askeri sanayi lojistik ve ulaşım tesislerini vurduk",
+  "ales3 sonuç tarihi 2026 ales sonuçları ne zaman açıklanacak"
  ]
 }
