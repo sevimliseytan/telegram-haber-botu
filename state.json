@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ingilterede-savas-alarmi-usler-korumaya-alindi-eski-askerlere-cagri-yapildi-h1586111",
    "https://www.ensonhaber.com/zelenskyden-trumpa-tepki-putin-bir-katil-arkadas-olamaz-h1586112",
    "https://www.ensonhaber.com/volvo-otomobil-uretiminde-insansi-robotlari-test-etmeye-basladi-h1586113",
    "https://www.ensonhaber.com/ermenistan-turkiye-sinirindaki-rus-muhafizlari-cekme-hazirliginda-h1586114",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/canakkalede-olu-yunus-yavrusu-sahile-vurdu-h1586608",
    "https://www.ensonhaber.com/sivasin-dipsizgol-selalesinde-nefes-kesen-anlar-h1586609",
    "https://www.ensonhaber.com/nusaybin-sinir-kapisi-yeniden-aciliyor-h1586610",
-   "https://www.ensonhaber.com/yargitay-duyurdu-tavan-boyasi-atan-uc-yillik-otomobil-yenisiyle-degisecek-h1586611"
+   "https://www.ensonhaber.com/yargitay-duyurdu-tavan-boyasi-atan-uc-yillik-otomobil-yenisiyle-degisecek-h1586611",
+   "https://www.ensonhaber.com/besiktas-galatasaray-derbinin-sifresi-15-h1586612"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3680301-bilmezler-ki-kalbimdesin-133-bolum-imlie-bebegini-kaybediyor",
-   "https://www.haber7.com/guncel/haber/3680300-gazeteciler-saban-sevinc-ve-mustafa-balci-hakkinda-karar",
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680302-besiktas-hapoel-maci-dunyada-gundem-oldu-israil-basininda-besiktasa-skandal-sozler",
-   "https://www.haber7.com/medya/haber/3680303-gelin-523-bolum-cihanin-ofkesi-diniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3680304-ito-baskani-sekib-avdagic-86-milyon-turkiye-seninle-gurur-duyuyor-kara-kartal",
    "https://www.haber7.com/guncel/haber/3680305-narin-guran-davasinda-4uncu-durusma-15-sanik-yargilandi",
    "https://www.haber7.com/saglik/haber/3680306-araba-kullanmanin-bilinmeyen-etkisi-ortaya-cikti-kalp-ritmi-alarm-veriyor",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/bursa/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
    "https://www.haber7.com/guncel/haber/3680752-meta-tiktok-ve-ab-israil-karsiti-soylemleri-belirleyecek-yapay-zekaya-sponsor-oldular",
    "https://spor.haber7.com/super-lig/haber/3680751-maca-saatler-kala-corum-fkden-2-sakatlik-aciklamasi",
-   "https://www.haber7.com/guncel/haber/3680748-mhp-genel-baskan-yardimcisi-mevlut-karakayadan-onemli-aciklamalar"
+   "https://www.haber7.com/guncel/haber/3680748-mhp-genel-baskan-yardimcisi-mevlut-karakayadan-onemli-aciklamalar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680753-emtia-piyasasinda-dengeler-degisti-haftanin-kazanani-surpriz-oldu",
+   "https://www.haber7.com/guncel/haber/3680755-budonun-14-seferi-iptal-edildi",
+   "https://spor.haber7.com/basketbol/haber/3680754-alperen-sengun-yildizlasti-houston-76ersi-38-sayi-farkla-parkeden-sildi",
+   "https://www.haber7.com/guncel/haber/3680756-sanliurfada-tir-yayalara-carpti-1-olu-1-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2330,7 +2330,8 @@
    "https://anlatilaninotesi.com.tr/20261129/rus-gucleri-ukrayna-ordusu-icin-muhimmat-ureten-bir-tutun-fabrikasini-vurdu-1110669711.html",
    "https://anlatilaninotesi.com.tr/20261129/gozyaslari-icinde-kale-direklerini-optu-galatasarayin-eski-kalecisi-muslera-futbolu-birakti-1110670076.html",
    "https://anlatilaninotesi.com.tr/20261129/kasim-2026-enflasyon-tahmini-enflasyon-rakamlari-ne-zaman-saat-kacta-aciklanacak-1110670227.html",
-   "https://anlatilaninotesi.com.tr/20261129/turkiye-sigorta-birliginden-veri-paylasimi-iddialarina-iliskin-aciklama-genelleyici-cikarimlar-1110670561.html"
+   "https://anlatilaninotesi.com.tr/20261129/turkiye-sigorta-birliginden-veri-paylasimi-iddialarina-iliskin-aciklama-genelleyici-cikarimlar-1110670561.html",
+   "https://anlatilaninotesi.com.tr/20261129/opec-toplantisi-bugun-ne-bekleniyor-1110670737.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2363,10 +2364,6 @@
   ]
  },
  "recent_titles": [
-  "aydında üzerinde sentetik ecza ile yakalanan kadın tutuklandı",
-  "ankarada bir ailenin ev hayali temelde kaldı 50 günde teslim sözüyle 700 bin lira dolandırıldılar",
-  "emekli polislere evlerinde vefa ziyareti",
-  "türkiye ve suudi arabistandan savunma imzası",
   "olmaz demeyin kokusuyla ikna ediyor köfte harcına tarçın ilavesi",
   "amed sportif faaliyetler mbaye diagne ile yolları ayırdı",
   "rockets alperen şengünün tripledouble yaptığı maçta sunsı yendi",
@@ -3862,6 +3859,10 @@
   "budonun 14 seferi iptal edildi",
   "alperen şengün yıldızlaştı houston 76ersı 38 sayı farkla parkeden sildi",
   "yargıtay duyurdu tavan boyası atan üç yıllık otomobil yenisiyle değişecek",
-  "türkiye sigorta birliğinden veri paylaşımı iddialarına ilişkin açıklama genelleyici çıkarımlar doğru değil"
+  "türkiye sigorta birliğinden veri paylaşımı iddialarına ilişkin açıklama genelleyici çıkarımlar doğru değil",
+  "şanlıurfada tır yayalara çarptı 1 ölü 1 yaralı",
+  "beşiktaş  galatasaray derbinin şifresi 15",
+  "afyonkarahisarda otomobilin motoru fırladı 2 yaralı",
+  "opec toplantısı bugün ne bekleniyor"
  ]
 }
