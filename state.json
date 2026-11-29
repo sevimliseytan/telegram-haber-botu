@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-3-cocugun-supheli-olumune-iliskin-sorusturmada-7-gozalti-h1586248",
-   "https://www.ensonhaber.com/samsunda-155-hayvan-uygunsuz-kosullarda-bulundu-mahkeme-karariyla-el-konuldu-h1586249",
    "https://www.ensonhaber.com/filistinli-cocuklardan-besiktasa-tesekkur-mesaji-h1586250",
    "https://www.ensonhaber.com/tamir-hizmetlerinde-yaniltici-reklam-yapan-firmaya-1-milyon-tlyi-askin-ceza-h1586251",
    "https://www.ensonhaber.com/alihan-kuris-suc-orgutune-yonelik-operasyonda-18-kisi-tutuklandi-h1586252",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/boluda-adam-arac-icerisinde-bir-kisinin-cansiz-bedeni-bulundu-h1586744",
    "https://www.ensonhaber.com/orduda-hamsi-festivalinde-5-ton-balik-ikram-edildi-h1586745",
    "https://www.ensonhaber.com/ispartada-patpat-ile-otomobil-carpisti-4-yarali-h1586746",
-   "https://www.ensonhaber.com/orduda-iki-katli-ahsap-evde-yangin-h1586747"
+   "https://www.ensonhaber.com/orduda-iki-katli-ahsap-evde-yangin-h1586747",
+   "https://www.ensonhaber.com/eskisehirde-adliyeye-sevk-edilirken-gulumseyerek-opucuk-atti-tutuklandi-h1586748",
+   "https://www.ensonhaber.com/sanliurfada-saganak-yagis-etkili-oluyor-h1586749"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680393-kara-kartal-yurda-dondu-heastan-besiktasa-anlamli-karsilama",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680395-galatasaray-ile-adi-aniliyordu-bruno-fernandes-imzayi-atti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680396-super-lig-devleriyle-aniliyordu-real-madrid-brahim-diazin-sozlesmesini-uzatti",
    "https://www.haber7.com/guncel/haber/3680397-burhanettin-durandan-genclere-cagri-hakikat-hic-olmadigi-kadar-kusatma-altinda",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3680833-israilli-yerlesimciler-ispanyol-gazeteciye-saldirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680834-ticaret-bakanligindan-90-dakikada-arac-satisi-reklamina-durdurma-karari",
    "https://www.haber7.com/teknoloji/haber/3680835-openaidan-applea-karsi-dava-kisitlamakla-sucladi",
-   "https://www.haber7.com/dunya/haber/3680836-biskekte-teknoloji-soleni-350-ogrencinin-gozu-teknofestte"
+   "https://www.haber7.com/dunya/haber/3680836-biskekte-teknoloji-soleni-350-ogrencinin-gozu-teknofestte",
+   "https://spor.haber7.com/spor/haber/3680837-ve-fernando-muslera-40-yasinda-futbola-veda-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2392,8 +2392,6 @@
   ]
  },
  "recent_titles": [
-  "lpgli araç sahipleri dikkat şartlar açıklandı milyonlarca kişiyi ilgilendiren düzenleme",
-  "israilin gazzeye yönelik saldırıları sürüyor",
   "kayseride kuaförde nefes borusuna şeker kaçtı hayat kurtaran hamle kamerada",
   "resmi gazetede yayımlandı 18 yıllık anlaşma bitti türkiye de vize isteyecek",
   "doktor çakar beşiktaşın maçı batumda oynanmasının gerekçelerini anlattı",
@@ -3891,6 +3889,8 @@
   "openaidan applea karşı dava kısıtlamakla suçladı",
   "bişkekte teknoloji şöleni 350 öğrencinin gözü teknofestte",
   "orduda iki katlı ahşap evde yangın",
-  "eskişehirde adliyeye sevk edilirken gülümseyerek öpücük attı tutuklandı"
+  "eskişehirde adliyeye sevk edilirken gülümseyerek öpücük attı tutuklandı",
+  "ve fernando muslera 40 yaşında futbola veda etti",
+  "şanlıurfada sağanak yağış etkili oluyor"
  ]
 }
