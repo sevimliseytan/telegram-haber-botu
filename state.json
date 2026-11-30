@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/batmanda-is-yerine-silahli-saldiriya-3-tutuklama-h1586381",
-   "https://www.ensonhaber.com/afganistanda-okul-yakininda-patlama-7-olu-97-yarali-h1586382",
-   "https://www.ensonhaber.com/abdulkadir-uraloglu-duyurdu-turistik-erzurum-kars-bolgesel-treni-biletleri-erisime-aciliyo-h1586383",
    "https://www.ensonhaber.com/afyon-belediye-yuntasin-oyunculari-ligde-kalacaklarina-inaniyor-h1586384",
    "https://www.ensonhaber.com/jennifer-lopezin-oglu-isyan-etti-anne-neden-pantolon-giymiyorsun-h1586385",
    "https://www.ensonhaber.com/a-milli-erkek-basketbol-takimi-1069-macina-cikacak-h1586386",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/son-dakika-tuik-ekim-ayina-ait-isizlik-verisini-acikladi-h1586876",
    "https://www.ensonhaber.com/imamoglunun-belcikadan-yeni-diploma-belgesi-ortaya-cikti-sahtecilik-sorusturmasi-baslatild-h1586877",
    "https://www.ensonhaber.com/hatayda-patlamalarin-yasandigi-yanginda-atolyenin-kapisini-kirabilmek-icin-zamanla-yaristi-h1586874",
-   "https://www.ensonhaber.com/cildir-golunde-iklim-degisikligi-etkisi-kar-yerine-yagmur-yagiyor-h1586878"
+   "https://www.ensonhaber.com/cildir-golunde-iklim-degisikligi-etkisi-kar-yerine-yagmur-yagiyor-h1586878",
+   "https://www.ensonhaber.com/at-kestanesi-yenir-mi-normal-kestaneden-ayiran-fark-kabugunda-h1586879",
+   "https://www.ensonhaber.com/son-dakika-dis-ticaret-acigi-ekim-ayinda-yuzde-113-azaldi-h1586880",
+   "https://www.ensonhaber.com/ece-uner-ve-deniz-bayramoglu-dahil-9-kisi-adliyede-h1586881"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3680509-fenerbahce-erzurumspor-fkyi-konuk-edecek",
    "https://www.haber7.com/dunya/haber/3680508-tel-avivde-koalisyon-cikmazi-netanyahudan-yeni-secim-senaryosu-mu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680510-akkuyu-ngsde-geri-sayim-basladi-ilk-elektrik-2027de",
    "https://www.haber7.com/saglik/haber/3680511-obeziteyle-mucadelede-dijital-yol-haritasi-e-nabiz-ve-yapay-zeka-devrede",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680955-dolar-ve-euro-haftaya-nasil-basladi-iste-guncel-fiyatlar",
    "https://www.haber7.com/dunya/haber/3680956-irandan-yeni-tehdit-yuzyilin-en-buyuk-krizini-yasatacagiz",
    "https://www.haber7.com/guncel/haber/3680957-14-ile-son-dakika-kar-uyarisi-firtina-ile-birlikte-gelecek-tum-hafta-etkili-olacak",
-   "https://www.haber7.com/yasam/haber/3680958-uzak-durun-vucudu-zehirliyor-olumcul-tehlikeye-yol-aciyor"
+   "https://www.haber7.com/yasam/haber/3680958-uzak-durun-vucudu-zehirliyor-olumcul-tehlikeye-yol-aciyor",
+   "https://www.haber7.com/guncel/haber/3680959-kacak-tutun-mamulleri-ureten-iki-fabrikaya-operasyon"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2434,13 +2434,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaş galatasaray derbisinde dusan vlahovice güveniyor",
-  "yayın ihalesi için tarih belli oldu",
-  "narin gürana ilişkin suçluyu kayırma davasında 12 sanığın yargılanması sürdü",
-  "motogpde sezon ispanyada sona erecek",
-  "istanbul 2027 avrupa oyunları gönüllü başvurusu başladı",
-  "şehit volkan demirhan son yolculuğuna uğurlandı",
-  "formula 1de sıradaki durak katar",
   "türkiyenin en soğuk yeri belli oldu termometreler eksi 18i gösterdi",
   "aydında cami duvarına yazılan yazı korkuttu bir çocuk gözaltında",
   "mesam 40ıncı yıl dönümünü kutladı 35 ödül sahiplerini buldu",
@@ -3933,6 +3926,13 @@
   "uzak durun vücudu zehirliyor ölümcül tehlikeye yol açıyor",
   "çıldır gölünde iklim değişikliği etkisi kar yerine yağmur yağıyor",
   "at kestanesi yenir mi normal kestaneden ayıran fark kabuğunda",
-  "son dakika dış ticaret açığı ekim ayında yüzde 113 azaldı"
+  "son dakika dış ticaret açığı ekim ayında yüzde 113 azaldı",
+  "kaçak tütün mamulleri üreten iki fabrikaya operasyon",
+  "yerebatan sarnıcında 5 aylık sorun çözüldü ibbnin söktüğü havalandırma yeniden devrede",
+  "ece üner ve deniz bayramoğlu dahil 9 kişi adliyede",
+  "23 yıl önce işlenen cinayetin faili jasatın çalışmasıyla yakalandı",
+  "doğurmak için gün saymaya devam alina bozdan hamilelik kareleri",
+  "kırklarelinde fabrikada patlama",
+  "türk futbolunda kritik gün yayın ihalesi yapılacak işte paketler ve yayıncı adayları"
  ]
 }
