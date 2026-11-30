@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erdoganin-kuran-hocasi-ali-kemal-hut-jandarma-baskinina-ugramamak-icin-koyun-girisinde-goz-16369-h1586536",
-   "https://www.ensonhaber.com/53-yillik-hanedanlik-11-gunde-devrildi-saldirganligi-caydirmadan-suriye-devrimine-h1586537",
    "https://www.ensonhaber.com/sultan-selimin-goremedigi-selimiye-ilk-namaz-27-kasimda-kilinacakti-h1586538",
    "https://www.ensonhaber.com/yesilin-seni-kaziga-oturtacaktim-dedigi-tilki-selim-uyusturucu-sorusturmalarinin-40-yillik-h1586539",
    "https://www.ensonhaber.com/hatayda-cikan-orman-yangini-buyumeden-sonduruldu-h1586540",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/uyusturucu-kacakcisi-naci-yilmaz-portekizda-kaza-yapmasi-sonucu-yakalandi-hastanede-gozeti-h1587029",
    "https://www.ensonhaber.com/yunanistan-cumhurbaskani-tasulas-fener-rum-patrikhanesini-ziyaret-etti-h1587030",
    "https://www.ensonhaber.com/istanbulda-25-yillik-siddetten-kacti-kiziyla-birlikte-bicaklandi-h1587031",
-   "https://www.ensonhaber.com/gazze-seridine-3-yil-aradan-sonra-ilk-kez-sinirli-sayida-grip-asisi-ulastirildi-h1587032"
+   "https://www.ensonhaber.com/gazze-seridine-3-yil-aradan-sonra-ilk-kez-sinirli-sayida-grip-asisi-ulastirildi-h1587032",
+   "https://www.ensonhaber.com/istanbulda-1-milyon-dolarlik-tarihi-eser-operasyonu-900-yillik-el-yazmasi-ele-gecirildi-h1587033",
+   "https://www.ensonhaber.com/ceren-ayruk-onsuz-asla-dedi-iste-yanindan-ayirmadigi-parca-h1587034"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680654-sehrin-gobeginde-korkunc-olay-tramvay-bekleyen-genc-kadina-kosarak-saldirdi",
-   "https://www.haber7.com/guncel/haber/3680655-uyusturucu-testi-belli-olmustu-burcu-ozberkten-ilk-aciklama",
    "https://www.haber7.com/dunya/haber/3680656-abdnin-california-aciklarinda-50-buyuklugunde-deprem-oldu",
    "https://spor.haber7.com/super-lig/haber/3680657-ust-uste-maglubiyetlerin-ardindan-volkan-demirel-bu-devran-donecek",
    "https://www.haber7.com/guncel/haber/3680658-boluda-kaybolan-cocuklar-nasil-bulundu-bakan-ciftci-saat-saat-anlatti",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3680965-super-ligin-yayin-hakki-5-yil-daha-bein-medyada-kuluplerin-beklentisi-karsilanmadi",
    "https://www.haber7.com/guncel/haber/3681105-asra-damga-vuran-tilavet-onun-gibisi-gelmedi",
    "https://www.haber7.com/yasam/haber/3668462-yesil-altin-vitamin-deposu-cikti-limona-60-kat-birden-fark-atti",
-   "https://spor.haber7.com/super-lig/haber/3681108-amedde-amed-ulug-istifa-etti"
+   "https://spor.haber7.com/super-lig/haber/3681108-amedde-amed-ulug-istifa-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681109-bakan-kacir-2027de-uretici-ve-ihracatcilara-destek-artacak",
+   "https://www.haber7.com/guncel/haber/3681110-yasam-mucadelesi-3-gunlukken-baslamisti-berfin-bebekten-sevindiren-haber"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,11 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "evindeki battaniyesini 91 milyon tlye sattı başına talih kuşu kondu",
-  "istanbulda x corpa siber saldırı iddiası 4 şüpheli gözaltına alındı",
-  "uşakta feci kaza astsubay ve polis memurundan acı haber",
-  "boğazına şeker kaçan çalışanı iş yeri sahibi kurtardı",
-  "fenerbahçe erzurumspor fkyi konuk edecek",
   "tel avivde koalisyon çıkmazı netanyahudan yeni seçim senaryosu mu",
   "akkuyu ngsde geri sayım başladı ilk elektrik 2027de",
   "obeziteyle mücadelede dijital yol haritası enabız ve yapay zeka devrede",
@@ -3959,6 +3954,11 @@
   "gazze şeridine 3 yıl aradan sonra ilk kez sınırlı sayıda grip aşısı ulaştırıldı",
   "özgür özelden ekrem imamoğlu açıklaması",
   "amedde amed uluğ istifa etti",
-  "bakan kacır 2027de üretici ve ihracatçılara destek artacak"
+  "bakan kacır 2027de üretici ve ihracatçılara destek artacak",
+  "yaşam mücadelesi 3 günlükken başlamıştı berfin bebekten sevindiren haber",
+  "ceren ayruk onsuz asla dedi işte yanından ayırmadığı parça",
+  "artvinde su çekilince köy gün yüzüne çıktı köy evleri görüntülendi",
+  "tesla fsd v15in en dikkat çekici özelliği avrupaya gelmeyebilir",
+  "yayın ihalesini bein kazandı o anlarda yapılan pazarlık dikkat çekti"
  ]
 }
