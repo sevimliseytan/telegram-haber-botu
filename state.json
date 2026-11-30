@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/zonguldakta-ataturk-bustunu-calan-2-supheli-tutuklandi-h1586517",
-   "https://www.ensonhaber.com/real-madride-sahasinda-alaves-celmesi-galibiyet-serisi-sona-erdi-h1586518",
    "https://www.ensonhaber.com/paris-saint-germain-evinde-lorienti-yendi-h1586519",
    "https://www.ensonhaber.com/interden-sahasinda-genoaya-gol-yagmuru-h1586520",
    "https://www.ensonhaber.com/japonyadan-nufus-hamlesi-ucuncu-cocuga-dev-tesvik-h1586521",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/arnavutkoy-belediyesinden-ogrencilere-90-milyon-tllik-burs-destegi-h1587011",
    "https://www.ensonhaber.com/turkiyenin-ham-celik-uretimi-332-milyon-tona-ulasti-h1587012",
    "https://www.ensonhaber.com/ispartada-hapis-cezasiyla-aranan-sahis-yakalandi-h1587013",
-   "https://www.ensonhaber.com/mardinde-esini-pencereden-attigi-iddiasiyla-yargilanan-saniga-20-yil-hapis-cezasi-h1587014"
+   "https://www.ensonhaber.com/mardinde-esini-pencereden-attigi-iddiasiyla-yargilanan-saniga-20-yil-hapis-cezasi-h1587014",
+   "https://www.ensonhaber.com/233-nufuslu-koy-yeni-sakinlerini-ariyor-iste-sartlari-h1587015",
+   "https://www.ensonhaber.com/ozgur-ozel-ekrem-imamoglunun-belcikadan-aldigi-diplomayi-gosterdi-h1587016"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680634-gaziantepli-ciftcilere-5-yilda-yuzde-yuz-hibe-215-milyon-litre-mazot-dagitildi",
    "https://www.haber7.com/yerel-yonetimler/haber/3680635-konyada-106-kilometrelik-dev-hat-acildi-4-mahalle-mavi-tunel-suyuna-kavusuyor",
    "https://www.haber7.com/guncel/haber/3680636-selcuk-bayraktar-avrupanin-bir-yilda-yaptigi-testi-biz-bir-gunde-yapiyoruz",
    "https://www.haber7.com/dunya/haber/3680637-yuzde-70-indirim-icin-saatlerce-beklediler-abdde-magazalar-dolup-tasti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/tekirdag/3681011-tekirdagda-kan-donduran-olay-haliya-sarili-erkek-cesedi-bulundu",
    "https://spor.haber7.com/fenerbahce/haber/3681092-emre-belozoglunun-yuzunu-gulduren-gelisme-yildiz-isim-aylar-sonra-antrenmana-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681091-bakan-kurum-mujdeyi-verdi-yillardir-beklenen-imar-sorunu-cozuldu",
-   "https://spor.haber7.com/spor/haber/3681093-gaziantepte-amator-macta-hakemlere-saldiri-o-anlar-kamerada"
+   "https://spor.haber7.com/spor/haber/3681093-gaziantepte-amator-macta-hakemlere-saldiri-o-anlar-kamerada",
+   "https://www.haber7.com/guncel/haber/3681068-1-yilda-universiteden-mezun-olmustu-diplomayi-masondan-almis"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,9 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "kocaelide park halindeki araç 6 metre yükseklikten uçtu",
-  "openaidan applea karşı ticari sır ve rekabet davası",
-  "kanarya adalarına ulaşmaya çalışan 14 düzensiz göçmen hayatını kaybetti 90ı kurtarıldı",
   "hapoel beersheva başkanı ömrümde böyle bir nefret görmedim",
   "mfönün fuatı fuat güner davete sevgilisiyle geldi yaş farkı dikkat çekti",
   "abdden son dakika açıklaması artık bir donanmaları yok uydurulmuş bir yalan",
@@ -3959,6 +3956,9 @@
   "kütahyalı ressam abdullah taktakın ibretlik hikayesi",
   "mardinde eşini pencereden attığı iddiasıyla yargılanan sanığa 20 yıl hapis cezası",
   "233 nüfuslu köy yeni sakinlerini arıyor işte şartları",
-  "özgür özel ekrem imamoğlunun belçikadan aldığı diplomayı gösterdi"
+  "özgür özel ekrem imamoğlunun belçikadan aldığı diplomayı gösterdi",
+  "1 yılda üniversiteden mezun olmuştu diplomayı masondan almış",
+  "sahada zafer gönüllerde filistin gazzeden beşiktaşa direniş mesajı",
+  "özgür özel cumhurbaşkanı adayını açıkladı"
  ]
 }
