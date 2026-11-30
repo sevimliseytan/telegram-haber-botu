@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vakifbank-kuzeyboruya-set-vermedi-90181-h1586434",
-   "https://www.ensonhaber.com/erzurumda-cikan-yanginda-ahsap-catili-yapi-kule-dondu-h1586435",
    "https://www.ensonhaber.com/bodrum-fk-sivasspora-4-atti-h1586436",
    "https://www.ensonhaber.com/konyada-ciftlige-giren-kurt-koyunu-telef-etti-o-anlar-kamerada-h1586437",
    "https://www.ensonhaber.com/universitelerden-yapay-zeka-saglik-ve-teknoloji-alaninda-yenilikci-projeler-h1586438",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yerebatan-sarnicinda-ibbnin-soktugu-havalandirma-sistemi-yeniden-devrede-h1586928",
    "https://www.ensonhaber.com/melis-sezen-formula-1de-basortulu-kombini-sosyal-medyada-konusuldu-h1586929",
    "https://www.ensonhaber.com/erzurum-gune-beyaz-ortuyle-uyandi-h1586930",
-   "https://www.ensonhaber.com/makarnalar-neden-farkli-sekillerde-uretiliyor-her-birinin-tabakta-ayri-bir-gorevi-var-h1586931"
+   "https://www.ensonhaber.com/makarnalar-neden-farkli-sekillerde-uretiliyor-her-birinin-tabakta-ayri-bir-gorevi-var-h1586931",
+   "https://www.ensonhaber.com/masterchefin-ironik-karakteriydi-eleme-gecesini-gecemedi-h1586932",
+   "https://www.ensonhaber.com/adanada-1-kisiyi-oldurup-1-kisiyi-yaralayan-saniga-verilen-cezanin-gerekcesi-aciklandi-h1586933"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3680547-fenerbahcede-emre-belozoglundan-radikal-karar-kimsenin-aklinin-ucundan-bile-gecmezdi",
-   "https://www.haber7.com/siyaset/haber/3680548-bakan-fidandan-musluman-alemine-cagri-birlik-olmaliyiz",
    "https://www.haber7.com/dunya/haber/3680549-turkiyenin-yukselen-savunma-sanayisi-dost-olmayanlari-dusman-etti-hindistan-yerini-aldi",
    "https://www.haber7.com/yasam/haber/3679657-baliga-rakip-cikti-omega-3u-tavana-cikariyor-kapis-kapis-gidiyor",
    "https://www.haber7.com/guncel/haber/3680550-fatihteki-kuyumcu-soygunu-kamerada",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680999-merkez-bankasinin-karari-degisebilir-uzman-isim-rezervlere-dikkat-cekti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680998-12-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuari-sona-erdi",
    "https://www.haber7.com/dunya/haber/3681000-hristiyan-dunyasinda-gerginlik-yunan-bakan-devreye-girdi",
-   "https://www.haber7.com/guncel/haber/3681002-bingolde-kaygan-yol-can-aldi-2-olu-3-yarali"
+   "https://www.haber7.com/guncel/haber/3681002-bingolde-kaygan-yol-can-aldi-2-olu-3-yarali",
+   "https://www.haber7.com/dunya/haber/3681001-californiada-iki-gunde-100den-fazla-deprem",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681003-ispanyada-arda-gulere-sok-sozler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1910,7 +1910,6 @@
    "https://www.mynet.com/magazin/harry-styles-konserinde-korkunc-kaza-fotograf-cektirirken-balkondan-asagi-dustu-130100607993"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/abd-istihbarat-kurumlarinin-acik-kaynak-analiz-sistemine-siber-saldiri-1110567443.html",
    "https://anlatilaninotesi.com.tr/20261125/halife-hafter-ilk-kez-turkiyeye-geldi-ankarada-resmi-torenle-karsilandi-1110566876.html",
    "https://anlatilaninotesi.com.tr/20261125/valiler-kararnamesi-resmi-gazetede-yayinlandi-cok-sayida-kisinin-gorev-yeri-degisti-1110565897.html",
    "https://anlatilaninotesi.com.tr/20261125/magyar-macaristan-abnin-ukraynaya-saglayacagi-45-milyar-euroluk-krediye-katilmak-istemiyor-1110565767.html",
@@ -2409,7 +2408,8 @@
    "https://anlatilaninotesi.com.tr/20261130/ukrayna-ozel-yolsuzlukla-mucadele-savciligi-kiev-yonetimi-en-ust-duzeyde-yolsuzlukla-mucadele-etmek-1110692286.html",
    "https://anlatilaninotesi.com.tr/20261130/istanbulda-35-dakikalik-yol-5-dakikaya-inecek-sariyer-kilyos-tuneli-ne-zaman-acilacak-1110692138.html",
    "https://anlatilaninotesi.com.tr/20261130/turk-futbolunun-yayin-hedefi-500-milyon-dolar--1110692435.html",
-   "https://anlatilaninotesi.com.tr/20261130/rusyadan-abdye-sert-suclama-usaid-rus-muhalif-medyayi-fonladi-1110692637.html"
+   "https://anlatilaninotesi.com.tr/20261130/rusyadan-abdye-sert-suclama-usaid-rus-muhalif-medyayi-fonladi-1110692637.html",
+   "https://anlatilaninotesi.com.tr/20261130/bakan-bayraktar-acikladi-gabarda-uretilen-petrol-miktari-75-milyon-varili-asti-1110691501.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2449,9 +2449,6 @@
   ]
  },
  "recent_titles": [
-  "chpden ak partiye geçen büşra özdemir vicdanım çok rahat",
-  "ramazan ayı için geri sayım başladı üç aylar başlangıç tarihi 20262027",
-  "okan aslan beşiktaş taraftarına yönelik şiddet kabul edilemez",
   "altında sert toparlanma ons yüzde 3 yükseldi gram altın 6 bin lirayı aştı",
   "ben öldürdüm diyerek kahkaha atan sanıktan akıl dışı savunma",
   "fenerbahçeden ayrılan dirk kuyt sürpriz bir takımın başına geçiyor",
@@ -3948,6 +3945,9 @@
   "bingölde kaygan yol can aldı 2 ölü 3 yaralı",
   "californiada iki günde 100den fazla deprem",
   "makarnalar neden farklı şekillerde üretiliyor her birinin tabakta ayrı bir görevi var",
-  "masterchefin ironik karakteriydi eleme gecesini geçemedi"
+  "masterchefin ironik karakteriydi eleme gecesini geçemedi",
+  "ispanyada arda gülere şok sözler",
+  "adanada 1 kişiyi öldürüp 1 kişiyi yaralayan sanığa verilen cezanın gerekçesi açıklandı",
+  "bakan bayraktar açıkladı gabarda üretilen petrol miktarı 75 milyon varili aştı"
  ]
 }
