@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elazigda-kayip-olarak-aranan-adam-mezarlikta-olu-bulundu-h1586418",
-   "https://www.ensonhaber.com/abdulkadir-uraloglu-5-dakikaya-dusen-boyabat-gecisiyle-434-milyon-tl-tasarruf-edecegiz-h1586419",
    "https://www.ensonhaber.com/hakan-fidan-filistin-bizim-icin-en-onemli-ahlaki-pusula-h1586420",
    "https://www.ensonhaber.com/gelibolu-tarihi-alan-baskanligindaki-kamu-zarari-sorusturmasinda-yeni-detaylar-h1586421",
    "https://www.ensonhaber.com/aksarayda-ayrilmak-isteyen-sevgilisini-oldurup-cesediyle-polis-merkezine-gitti-h1586422",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sira-istanbula-geldi-harita-pembelesti-7-8-aralikta-kapida-h1586912",
    "https://www.ensonhaber.com/eskisehirde-tramvay-yoluna-giren-otomobil-katener-diregine-carpti-seferler-aksadi-h1586913",
    "https://www.ensonhaber.com/youtube-ana-sayfasi-yenilendi-videoyu-acmadan-etkilesim-devri-basliyor-h1586914",
-   "https://www.ensonhaber.com/bjk-gs-derbisi-iptal-mi-ertelendi-mi-30-kasim-2026-derbi-karari-h1586915"
+   "https://www.ensonhaber.com/bjk-gs-derbisi-iptal-mi-ertelendi-mi-30-kasim-2026-derbi-karari-h1586915",
+   "https://www.ensonhaber.com/seddk-quick-sigortaya-680-milyon-tl-ceza-testi-h1586916",
+   "https://www.ensonhaber.com/kemal-kilicdaroglundan-ozel-aciklamasi-dokunulmazligin-kaldirilmasini-dogru-bulmam-h1586917"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680538-turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basliyor",
-   "https://www.haber7.com/medya/haber/3680537-c-vitaminini-evde-hazirlamanin-puf-noktalari-feridun-kunakla-evlerinize-saglikta",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680539-irak-12-yildir-kapali-turkiye-petrol-boru-hattini-acmaya-hazirlaniyor",
    "https://www.haber7.com/hayat/haber/3680540-nereden-nereye-dedirten-goruntu-yesilcam-emektarlari-borekci-acilisinda",
    "https://www.haber7.com/guncel/haber/3680541-batmanda-supheli-valiz-funyeyle-patlatildi",
    "https://www.haber7.com/guncel/haber/3680542-komsuya-birakilan-150-milyonluk-servet-calindi-altindan-ahbap-sorusturmasi-cikti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/yasam/haber/3680987-yilda-sadece-5-kilo-uretiliyor-kilosu-60-bin-lira-turkiyede-sadece-tek-bir-yerde-var",
    "https://spor.haber7.com/spor/haber/3680988-119-yil-sonra-gelen-sampiyonluk-coskusu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680989-turkiyenin-petrol-haritasi-genisliyor-uretimde-cifte-hamle-iste-gunluk-guncel-rakamlar",
-   "https://www.haber7.com/dunya/haber/3680990-samin-aslanlari-askeri-torende-namazlarini-eda-ettiler"
+   "https://www.haber7.com/dunya/haber/3680990-samin-aslanlari-askeri-torende-namazlarini-eda-ettiler",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3680992-ingiltereyi-karistiran-karar-dev-macin-onune-hakem-gecti",
+   "https://www.haber7.com/guncel/haber/3680991-usakta-korkunc-olay-olu-inegi-gece-mezarindan-cikarip-goturduler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680993-altin-fiyatlarinda-dengeler-degisiyor-bu-3-basliga-dikkat"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2405,7 +2405,8 @@
    "https://anlatilaninotesi.com.tr/20261130/ispanyada-yeni-hukumet-kurulacak-alberto-nunez-feijoo-kimdir-hangi-politikalari-savunuyor-1110690667.html",
    "https://anlatilaninotesi.com.tr/20261130/selda-bagcan-vasiyetini-acikladi-miras-kavgalarinin-ardindan-kararini-verdi--1110690952.html",
    "https://anlatilaninotesi.com.tr/20261130/yazar-fatih-yuksel-bir-sehri-anlamak-icin-gorunmeyen-yuzunu-incelemek-gerekir-1110691326.html",
-   "https://anlatilaninotesi.com.tr/20261130/balkanlardan-gelen-soguk-hava-etkisini-gosterdi-meteoroloji-uzmanlarindan-istanbul-icin-kar-1110691621.html"
+   "https://anlatilaninotesi.com.tr/20261130/balkanlardan-gelen-soguk-hava-etkisini-gosterdi-meteoroloji-uzmanlarindan-istanbul-icin-kar-1110691621.html",
+   "https://anlatilaninotesi.com.tr/20261130/ukrayna-ozel-yolsuzlukla-mucadele-savciligi-kiev-yonetimi-en-ust-duzeyde-yolsuzlukla-mucadele-etmek-1110692286.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2445,14 +2446,6 @@
   ]
  },
  "recent_titles": [
-  "teknosa iş ortaklarıyla birlikte güçlü mottosuyla buluştu",
-  "bebeği beklerken gökçe bahadır ve emir ersoydan romantik poz",
-  "mersindeki uyuşturucu operasyonlarında 23 şüpheli tutuklandı",
-  "uefa beşiktaş maçında yaşananlarla ilgili soruşturma başlattı",
-  "hikmet çetin son yolculuğuna uğurlandı",
-  "işgal altındaki batı şeriada beytüllahim kenti noele hazırlanıyor",
-  "son dakika uefa beşiktaş  hapoel beer sheva maçı için soruşturma başlattı",
-  "bursada üretildi renault boreal hibrit 4x4 türkiyede satışa çıktı",
   "yürüyen merdivenlerde kahreden olay yaşlı kadın hayatını kaybetti",
   "dünya ekonomisinin nabzı palandökende atacak",
   "tbmm başkanı kurtulmuş avustralya senatosu başkanı lines ile görüştü",
@@ -3944,6 +3937,14 @@
   "uşakta korkunç olay ölü ineği gece mezarından çıkarıp götürdüler",
   "bjkgs derbisi iptal mi ertelendi mi 30 kasım 2026 derbi kararı",
   "seddk quick sigortaya 680 milyon tl ceza testi",
-  "balkanlardan gelen soğuk hava etkisini gösterdi meteoroloji uzmanlarından istanbul için kar açıklaması"
+  "balkanlardan gelen soğuk hava etkisini gösterdi meteoroloji uzmanlarından istanbul için kar açıklaması",
+  "altın fiyatlarında dengeler değişiyor bu 3 başlığa dikkat",
+  "kemal kılıçdaroğlundan özel açıklaması dokunulmazlığın kaldırılmasını doğru bulmam",
+  "istanbulda kumsalda ceset bulundu",
+  "bilge yönetmene büyük vefa",
+  "milyonerde ömer halis demir sorusu yarışmacı bakın ne yaptı",
+  "ukrayna özel yolsuzlukla mücadele savcılığı kiev yönetimi en üst düzeyde yolsuzlukla mücadele etmek istemiyor",
+  "istanbulda 35 dakikalık yol 5 dakikaya inecek sarıyerkilyos tüneli ne zaman açılacak",
+  "türk futbolunun yayın hedefi 500 milyon dolar"
  ]
 }
