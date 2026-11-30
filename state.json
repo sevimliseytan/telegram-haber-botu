@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bilecikte-kadinlardan-mehmetcike-anlamli-destek-h1586429",
-   "https://www.ensonhaber.com/hatayda-10-yil-hapisle-aranan-firari-hukumlunun-yakalanma-ani-kamerada-h1586430",
-   "https://www.ensonhaber.com/burak-elmastan-okan-buruk-aciklamasi-paramparca-ederlerdi-h1586431",
    "https://www.ensonhaber.com/antalyada-gogsunden-bicaklandi-agabeyim-yapti-dedikten-sonra-oldu-h1586432",
    "https://www.ensonhaber.com/hamsi-azaldi-palamut-izgaraya-cikti-rizede-festivalin-yildizi-degisti-h1586433",
    "https://www.ensonhaber.com/vakifbank-kuzeyboruya-set-vermedi-90181-h1586434",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/istanbulda-hirsizlar-10-daireden-kombi-caldi-h1586923",
    "https://www.ensonhaber.com/81-ilde-gocmen-kacakciligi-operasyonu-898-duzensiz-gocmen-yakalandi-h1586924",
    "https://www.ensonhaber.com/el-bombasina-dayanan-elektrikli-otomobil-bataryasi-gac-danxia-battery-30-h1586925",
-   "https://www.ensonhaber.com/elektrikli-arac-sarjina-utts-benzeri-sistem-onerisi-h1586926"
+   "https://www.ensonhaber.com/elektrikli-arac-sarjina-utts-benzeri-sistem-onerisi-h1586926",
+   "https://www.ensonhaber.com/ingilterenin-ukraynaya-gonderdigi-patlayicilar-sahte-cikti-gizli-baglanti-desifre-oldu-h1586927",
+   "https://www.ensonhaber.com/yerebatan-sarnicinda-ibbnin-soktugu-havalandirma-sistemi-yeniden-devrede-h1586928",
+   "https://www.ensonhaber.com/melis-sezen-formula-1de-basortulu-kombini-sosyal-medyada-konusuldu-h1586929"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680543-150-milyon-liralik-altin-hirsizliginda-ahbap-detayi-6-gozalti",
-   "https://www.haber7.com/dunya/haber/3680544-bursada-silah-sesleri-polisi-harekete-gecirdi",
    "https://www.haber7.com/dunya/haber/3680545-tutkusu-basini-yakti-mamdani-ameliyat-masasinda",
    "https://www.haber7.com/saglik/haber/3680546-kan-kanseri-tedavisinde-kisisellestirilmis-tip-ve-hedefe-yonelik-ilac-donemi",
    "https://www.haber7.com/siyaset/haber/3680548-bakan-fidandan-istanbulda-onemli-aciklamalar",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680993-altin-fiyatlarinda-dengeler-degisiyor-bu-3-basliga-dikkat",
    "https://ekonomi.haber7.com/ekonomi/haber/3680994-hizmet-sektorunde-ekim-ayi-karnesi-aciklandi-iste-dususte-ve-yukseliste-olan-hizmetler",
    "https://www.haber7.com/dunya/haber/3680995-yedigi-pizza-14-yasindaki-cocugu-canindan-etti",
-   "https://www.haber7.com/guncel/haber/3680996-hataydaki-dev-yariklarin-nedeni-ortaya-cikti-uzmandan-fay-hareketliligi-aciklamasi"
+   "https://www.haber7.com/guncel/haber/3680996-hataydaki-dev-yariklarin-nedeni-ortaya-cikti-uzmandan-fay-hareketliligi-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3680997-81-ilde-gocmen-kacakciligi-denetimi-58-organizator-yakalandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680999-merkez-bankasinin-karari-degisebilir-uzman-isim-rezervlere-dikkat-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2449,11 +2449,6 @@
   ]
  },
  "recent_titles": [
-  "uefa açıkladı beşiktaşhapoel beersheva maçı için soruşturma kararı",
-  "dünyada 145 ülke arasında türkiye rüzgarı türkiyeden kıskandıran hamle",
-  "amasyada inşaatta bulup beslediği kediyle aralarında bağ oluştu",
-  "hatayda otomobilin üzerindeki çantanın çalındığı anlar kamerada",
-  "50 metrelik bir canavar godzilla nasıl bir atmosferde doğdu",
   "konyaya 376 milyon lira bedelle 20 yeni çevreci otobüs",
   "paraya para demeyen meslekler belli oldu yapay zeka onları etkileyemedi",
   "fransada polisin gösterilerde ses bombası kullanması yasaklandı",
@@ -3948,6 +3943,11 @@
   "elektrikli araç şarjına utts benzeri sistem önerisi",
   "ingilterenin ukraynaya gönderdiği patlayıcılar sahte çıktı gizli bağlantı deşifre oldu",
   "yerebatan sarnıcında ibbnin söktüğü havalandırma sistemi yeniden devrede",
-  "rusyadan abdye sert suçlama usaid rus muhalif medyayı fonladı"
+  "rusyadan abdye sert suçlama usaid rus muhalif medyayı fonladı",
+  "merkez bankasının kararı değişebilir uzman isim rezervlere dikkat çekti",
+  "12 dünya helal zirvesi ve helal expo uluslararası ticaret fuarı sona erdi",
+  "hristiyan dünyasında gerginlik yunan bakan devreye girdi",
+  "melis sezen formula 1de başörtülü kombini sosyal medyada konuşuldu",
+  "erzurum güne beyaz örtüyle uyandı"
  ]
 }
