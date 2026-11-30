@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-gogsunden-bicaklandi-agabeyim-yapti-dedikten-sonra-oldu-h1586432",
-   "https://www.ensonhaber.com/hamsi-azaldi-palamut-izgaraya-cikti-rizede-festivalin-yildizi-degisti-h1586433",
    "https://www.ensonhaber.com/vakifbank-kuzeyboruya-set-vermedi-90181-h1586434",
    "https://www.ensonhaber.com/erzurumda-cikan-yanginda-ahsap-catili-yapi-kule-dondu-h1586435",
    "https://www.ensonhaber.com/bodrum-fk-sivasspora-4-atti-h1586436",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/elektrikli-arac-sarjina-utts-benzeri-sistem-onerisi-h1586926",
    "https://www.ensonhaber.com/ingilterenin-ukraynaya-gonderdigi-patlayicilar-sahte-cikti-gizli-baglanti-desifre-oldu-h1586927",
    "https://www.ensonhaber.com/yerebatan-sarnicinda-ibbnin-soktugu-havalandirma-sistemi-yeniden-devrede-h1586928",
-   "https://www.ensonhaber.com/melis-sezen-formula-1de-basortulu-kombini-sosyal-medyada-konusuldu-h1586929"
+   "https://www.ensonhaber.com/melis-sezen-formula-1de-basortulu-kombini-sosyal-medyada-konusuldu-h1586929",
+   "https://www.ensonhaber.com/erzurum-gune-beyaz-ortuyle-uyandi-h1586930",
+   "https://www.ensonhaber.com/makarnalar-neden-farkli-sekillerde-uretiliyor-her-birinin-tabakta-ayri-bir-gorevi-var-h1586931"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680545-tutkusu-basini-yakti-mamdani-ameliyat-masasinda",
-   "https://www.haber7.com/saglik/haber/3680546-kan-kanseri-tedavisinde-kisisellestirilmis-tip-ve-hedefe-yonelik-ilac-donemi",
-   "https://www.haber7.com/siyaset/haber/3680548-bakan-fidandan-istanbulda-onemli-aciklamalar",
    "https://spor.haber7.com/fenerbahce/haber/3680547-fenerbahcede-emre-belozoglundan-radikal-karar-kimsenin-aklinin-ucundan-bile-gecmezdi",
    "https://www.haber7.com/siyaset/haber/3680548-bakan-fidandan-musluman-alemine-cagri-birlik-olmaliyiz",
    "https://www.haber7.com/dunya/haber/3680549-turkiyenin-yukselen-savunma-sanayisi-dost-olmayanlari-dusman-etti-hindistan-yerini-aldi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3680995-yedigi-pizza-14-yasindaki-cocugu-canindan-etti",
    "https://www.haber7.com/guncel/haber/3680996-hataydaki-dev-yariklarin-nedeni-ortaya-cikti-uzmandan-fay-hareketliligi-aciklamasi",
    "https://www.haber7.com/guncel/haber/3680997-81-ilde-gocmen-kacakciligi-denetimi-58-organizator-yakalandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680999-merkez-bankasinin-karari-degisebilir-uzman-isim-rezervlere-dikkat-cekti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680999-merkez-bankasinin-karari-degisebilir-uzman-isim-rezervlere-dikkat-cekti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680998-12-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuari-sona-erdi",
+   "https://www.haber7.com/dunya/haber/3681000-hristiyan-dunyasinda-gerginlik-yunan-bakan-devreye-girdi",
+   "https://www.haber7.com/guncel/haber/3681002-bingolde-kaygan-yol-can-aldi-2-olu-3-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2449,10 +2449,6 @@
   ]
  },
  "recent_titles": [
-  "konyaya 376 milyon lira bedelle 20 yeni çevreci otobüs",
-  "paraya para demeyen meslekler belli oldu yapay zeka onları etkileyemedi",
-  "fransada polisin gösterilerde ses bombası kullanması yasaklandı",
-  "derbi ertelenecek mi beşiktaş cephesinden açıklama geldi",
   "chpden ak partiye geçen büşra özdemir vicdanım çok rahat",
   "ramazan ayı için geri sayım başladı üç aylar başlangıç tarihi 20262027",
   "okan aslan beşiktaş taraftarına yönelik şiddet kabul edilemez",
@@ -3948,6 +3944,10 @@
   "12 dünya helal zirvesi ve helal expo uluslararası ticaret fuarı sona erdi",
   "hristiyan dünyasında gerginlik yunan bakan devreye girdi",
   "melis sezen formula 1de başörtülü kombini sosyal medyada konuşuldu",
-  "erzurum güne beyaz örtüyle uyandı"
+  "erzurum güne beyaz örtüyle uyandı",
+  "bingölde kaygan yol can aldı 2 ölü 3 yaralı",
+  "californiada iki günde 100den fazla deprem",
+  "makarnalar neden farklı şekillerde üretiliyor her birinin tabakta ayrı bir görevi var",
+  "masterchefin ironik karakteriydi eleme gecesini geçemedi"
  ]
 }
