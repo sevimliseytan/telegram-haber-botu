@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiye-ve-kktcnin-ortak-gerceklestirdigi-ikili-sat-tatbikati-2026-tamamlandi-h1586631",
    "https://www.ensonhaber.com/antalyada-gorme-engelli-3-kardesin-kaldirim-talebi-h1586632",
    "https://www.ensonhaber.com/ubpden-turkiye-icin-buyume-tahmini-h1586633",
    "https://www.ensonhaber.com/marmara-bolgesinde-kis-yuzunu-gosterdi-kar-kalinligi-10-santimi-buldu-h1586634",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/baris-alper-yilmaz-hedefimiz-hep-sampiyonluk-h1587124",
    "https://www.ensonhaber.com/dusan-vlahovic-gollerim-3-puani-getirsin-istiyorum-h1587125",
    "https://www.ensonhaber.com/vincenzo-italiano-hatadan-sonra-olebilirdik-h1587126",
-   "https://www.ensonhaber.com/istanbul-fatihte-yikimi-suren-binada-ceset-bulundu-h1587127"
+   "https://www.ensonhaber.com/istanbul-fatihte-yikimi-suren-binada-ceset-bulundu-h1587127",
+   "https://www.ensonhaber.com/galatasaraydan-victor-osimhen-aciklamasi-eski-gucunde-gelecek-h1587128"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680747-abdli-profesor-sachs-uyardi-abdliler-haritadaki-yerinizi-bilmez-rusyaya-havlamayin",
-   "https://www.haber7.com/otomobil/haber/3680746-otomobil-sahiplerini-ilgilendiren-karar-100-bin-lirayi-kabul-etmedi-arac-yenilenecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680749-ev-ve-arsa-sahipleri-dikkat-emlak-vergisi-icin-sure-yarin-doluyor",
    "https://www.haber7.com/3sayfa/haber/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
    "https://www.haber7.com/bursa/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
    "https://www.haber7.com/guncel/haber/3680752-meta-tiktok-ve-ab-israil-karsiti-soylemleri-belirleyecek-yapay-zekaya-sponsor-oldular",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3681179-israilden-ispanyaya-bomba-mesaj-pedro-sanchez-devrildi-tel-aviv-harekete-gecti",
    "https://spor.haber7.com/besiktas/haber/3681181-besiktasin-yildizlarinin-derbi-uzuntusu-biz-hak-etmistik",
    "https://spor.haber7.com/besiktas/haber/3681167-derbinin-onune-gecen-pozisyonlar-iki-kez-penalti-beklediler",
-   "https://www.haber7.com/guncel/haber/3681183-radyo-7nin-aci-gunu-kaan-ozdemir-hayatini-kaybetti"
+   "https://www.haber7.com/guncel/haber/3681183-radyo-7nin-aci-gunu-kaan-ozdemir-hayatini-kaybetti",
+   "https://spor.haber7.com/galatasaray/haber/3681182-galatasarayin-yildizlari-skordan-memnun-1-puan-ideal",
+   "https://spor.haber7.com/besiktas/haber/3681184-vincenzo-italiano-o-hatadan-sonra-olebilirdik",
+   "https://www.haber7.com/dunya/haber/3681185-irandan-aciklama-mesru-hedef-sayilacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,8 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "numan kurtulmuştan yeni partiye çağrı emeklerini inkar etmiş olurlar",
-  "gürcistana turizm boykotu turlar iptal edildi",
   "hatayda 10 yıl hapisle aranan firari hükümlünün yakalanma anı kamerada",
   "bakan işıkhandan toplu sözleşme açıklaması",
   "burak elmastan okan buruk açıklaması paramparça ederlerdi",
@@ -3959,6 +3957,8 @@
   "radyo 7nin acı günü kaan özdemir hayatını kaybetti",
   "galatasarayın yıldızları skordan memnun 1 puan ideal",
   "irandan açıklama meşru hedef sayılacak",
-  "istanbul fatihte yıkımı süren binada ceset bulundu"
+  "istanbul fatihte yıkımı süren binada ceset bulundu",
+  "galatasaraydan victor osimhen açıklaması eski gücünde gelecek",
+  "gökçeada ve bozcaada feribot seferlerine fırtına engeli"
  ]
 }
