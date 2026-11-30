@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-kaybolan-10-cocuk-sag-salim-bulundu-goktas-gozyaslarina-hakim-olamadi-h1586356",
-   "https://www.ensonhaber.com/sivasta-forma-giyemedigi-mahallesinin-takimini-namaglup-liderlige-tasiyor-h1586357",
-   "https://www.ensonhaber.com/istanbulda-duzenlenen-operasyonda-sahte-196-pasaport-ve-30-kimlik-ele-gecirildi-h1586358",
-   "https://www.ensonhaber.com/dugmeye-basildi-kanalizasyon-suyundan-icme-suyu-uretecekler-h1586359",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulas-ile-gorusecek-h1586360",
    "https://www.ensonhaber.com/29-ilde-deas-operasyonu-85-supheli-gozaltinda-h1586361",
    "https://www.ensonhaber.com/istanbulda-trafikte-cikan-kavgaya-721-bin-246-tl-ceza-h1586362",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/ticaret-bakanligi-ekim-ayina-ait-izin-belgesi-listelerini-yayimladi-h1586850",
    "https://www.ensonhaber.com/mhp-ozgur-ozelin-dokunulmazliginin-kaldirilmasina-sicak-bakmiyor-h1586851",
    "https://www.ensonhaber.com/iran-abd-ile-muzakerelerde-kayda-deger-yeni-bir-gelisme-yok-h1586852",
-   "https://www.ensonhaber.com/israil-abd-baskisiyla-uluslararasi-istikrar-gucunun-gazzeye-girisine-onay-verdi-h1586853"
+   "https://www.ensonhaber.com/israil-abd-baskisiyla-uluslararasi-istikrar-gucunun-gazzeye-girisine-onay-verdi-h1586853",
+   "https://www.ensonhaber.com/letonyada-raylari-kosarak-gecen-kisi-trenin-altinda-kalmaktan-son-anda-kurtuldu-h1586854",
+   "https://www.ensonhaber.com/israil-karsiti-yahudiler-filistinle-dayanisma-eyleminde-h1586855",
+   "https://www.ensonhaber.com/besiktas-ve-galatasarayda-derbi-icin-prim-hamlesi-h1586856",
+   "https://www.ensonhaber.com/yeni-bmw-i3-uzun-sasi-tanitildi-iste-fiyati-ve-ozellikleri-h1586857"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680489-borsa-ve-fonlar-geriledi-altin-ibreyi-yukari-cevirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680485-thynin-apex-basarisi-bir-tesaduf-mu",
    "https://www.haber7.com/3sayfa/haber/3680484-mus-merkezli-5-ilde-tefecilik-operasyonu-27-tutuklama",
    "https://www.haber7.com/dunya/haber/3680483-istikrar-icin-guc-guc-icin-istikrar",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680925-ikinci-el-arac-alacaklar-dikkat-bakanliktan-yeni-dolandiricilik-uyarisi",
    "https://www.haber7.com/seyahat/haber/3680926-palandokende-heyecan-sezon-acilmadan-basladi-hafta-sonu-aileler-akin-etti",
    "https://www.haber7.com/guncel/haber/3680928-ozgur-ozel-ne-diyecek-mansur-yavas-ne-yapacak",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680930-vergi-borcu-olanlara-buyuk-kolaylik-son-basvuru-tarihi-ve-sartlar-aciklandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680930-vergi-borcu-olanlara-buyuk-kolaylik-son-basvuru-tarihi-ve-sartlar-aciklandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680932-emeklilikte-prim-gunu-yetmeyenlere-toplu-para-iadesi-kimler-alabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2428,10 +2428,6 @@
   ]
  },
  "recent_titles": [
-  "emin günenç haysiyetin finaline üzüldü reytingleri iyiydi",
-  "ünlülere uyuşturucu soruşturması 3 kişi tutuklandı",
-  "sakaryada taş atan gizemli kişi korku salıyor bu köyün içinden biri ama kim",
-  "adli kontrolle serbest kaldı özcan denizden ilk açıklama geldi",
   "halk tv operasyonunda yeni dalga ece üner deniz bayramoğlu ve kürşad oğuz için gözaltı kararı",
   "canlı yayına bağlandı blok3 sandılar gerçek başka çıktı",
   "tuzlu kahveye mike tyson konuk oluyor",
@@ -3927,6 +3923,10 @@
   "letonyada rayları koşarak geçen kişi trenin altında kalmaktan son anda kurtuldu",
   "israil karşıtı yahudiler filistinle dayanışma eyleminde",
   "beşiktaş ve galatasarayda derbi için prim hamlesi",
-  "rusya savunma bakanlığı ukraynadaki askeri hedefler ve hava savunma unsurları ihalarla vuruldu"
+  "rusya savunma bakanlığı ukraynadaki askeri hedefler ve hava savunma unsurları ihalarla vuruldu",
+  "emeklilikte prim günü yetmeyenlere toplu para iadesi kimler alabilir",
+  "denizlerde kurulan bağımsızlık türkiyenin yüzer enerji mimarisi",
+  "yeni bmw i3 uzun şasi tanıtıldı işte fiyatı ve özellikleri",
+  "galatasarayda victor osimhenle ilgili son karar verildi"
  ]
 }
