@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iranin-abd-guclerine-yonelik-operasyonlarinda-starlinkten-yararlandigi-iddiasi-h1586559",
-   "https://www.ensonhaber.com/ziynet-saliden-elestirilere-yanit-askin-yasi-olmaz-h1586560",
    "https://www.ensonhaber.com/dunyanin-en-degerli-50-otomotiv-sirketinden-16si-cinli-h1586561",
    "https://www.ensonhaber.com/rizede-cay-bahcesine-iha-dustu-h1586562",
    "https://www.ensonhaber.com/polislerin-calisma-saatlerine-iliskin-yeni-duzenleme-h1586563",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ak-parti-izleme-komisyonu-uyelerini-belirledi-h1587051",
    "https://www.ensonhaber.com/imamoglunun-diploma-aldigi-vubun-bulundugu-flaman-bolgesinin-egitim-bakani-zuhal-demir-ban-h1587052",
    "https://www.ensonhaber.com/istanbulda-esi-tarafindan-oldurulen-kadinin-agabeyi-konustu-h1587053",
-   "https://www.ensonhaber.com/kocaelide-ani-manevra-yapan-otomobil-surucusu-kazaya-neden-oldu-h1587054"
+   "https://www.ensonhaber.com/kocaelide-ani-manevra-yapan-otomobil-surucusu-kazaya-neden-oldu-h1587054",
+   "https://www.ensonhaber.com/fenerbahceye-savunma-hattinda-cifte-mujde-h1587055",
+   "https://www.ensonhaber.com/en-az-ariza-yapan-otomobiller-belli-oldu-iki-model-zirvede-h1587056"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680672-aracindan-inip-engelli-genci-tekme-tokat-darbetti-cezasi-agir-oldu",
-   "https://spor.haber7.com/super-lig/haber/3680673-besnik-hasiden-galibiyet-yorumu",
-   "https://www.haber7.com/guncel/haber/3680674-kar-istanbulun-kapisina-dayandi-valilik-gun-vererek-uyardi",
-   "https://www.haber7.com/dunya/haber/3680675-mekke-ittifakinin-yeni-hamlesi-korkuttu-bir-degil-iki-kez-dusunun",
-   "https://www.haber7.com/3sayfa/haber/3680676-izmirde-kiz-meselesi-kanli-bitti-pompali-tufekle-4-kisiyi-vurdu",
-   "https://www.haber7.com/dunya/haber/3680677-israilde-sicak-saatler-eisenkot-ve-netanyahu-anlasti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680678-alaves-deplasmanda-real-madridi-devirdi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680679-libertadores-kupasinda-sampiyon-palmeiras",
    "https://www.haber7.com/dunya/haber/3680680-iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/ulkede-bugun/haber/3681123-istanbulda-tarihi-eser-operasyonu-degeri-1-milyon-dolar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
    "https://spor.haber7.com/futbol/haber/3681125-joao-felixten-super-lig-devlerinin-istahini-kabartacak-aciklama",
-   "https://www.haber7.com/3sayfa/haber/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi"
+   "https://www.haber7.com/3sayfa/haber/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
+   "https://www.haber7.com/istanbul/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
+   "https://www.haber7.com/guncel/haber/3681126-msu-rektorunden-yerli-silah-vurgusu-daha-ilkel-olsun-daha-zayif-olsun-ama-bizim-olsun",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680380-dunyada-145-ulke-arasinda-turkiye-ruzgari-turkiyeden-kiskandiran-hamle",
+   "https://www.haber7.com/medya/haber/3681128-gelin-alma-merasiminde-gelenekler-ve-ailelerin-beklentilerinin-ciftler-uzerindeki-baskilari-ulkede-hayatta",
+   "https://www.haber7.com/guncel/haber/3681129-yerli-ve-milli-gucten-govde-gosterisi",
+   "https://www.haber7.com/siyaset/haber/3681106-bagdat-erbil-hattinda-kritik-hesaplasma-gozler-yarinki-toplantida"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1919,7 +1919,6 @@
    "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/cinden-abdye-ihracat-karari-kisitlamalar-iki-ay-daha-askida-kalacak-1110554575.html",
    "https://anlatilaninotesi.com.tr/20261124/dunyada-kara-mayini-tehdidi-buyuyor-olu-ve-yarali-sayisi-son-bes-yilin-zirvesinde-1110559013.html",
    "https://anlatilaninotesi.com.tr/20261124/rusya-savunma-bakanligi-ukraynanin-savunma-sanayisine-enerji-saglayan-uc-trafo-merkezi-vuruldu-1110559285.html",
    "https://anlatilaninotesi.com.tr/20261124/birlesik-krallikta-yoksulluk-rekor-seviyede-1-milyon-cocuk-temel-ihtiyaclarini-karsilayamiyor-1110556904.html",
@@ -2418,7 +2417,8 @@
    "https://anlatilaninotesi.com.tr/20261130/ak-partide-izleme-komisyonu-uyeleri-belli-oldu-1110701276.html",
    "https://anlatilaninotesi.com.tr/20261130/meksikada-68-buyuklugunde-deprem-acil-durum-protokolleri-devreye-alindi-1110701826.html",
    "https://anlatilaninotesi.com.tr/20261130/iscilerine-cingeneler-sizi-demisti-patron-gozaltina-alindi-1110702227.html",
-   "https://anlatilaninotesi.com.tr/20261130/norvecli-havayolu-sirketinin-iflasi-nedeniyle-4000den-fazla-kisi-evlerine-donemiyor-1110702353.html"
+   "https://anlatilaninotesi.com.tr/20261130/norvecli-havayolu-sirketinin-iflasi-nedeniyle-4000den-fazla-kisi-evlerine-donemiyor-1110702353.html",
+   "https://anlatilaninotesi.com.tr/20261130/son-dakikak-haberleri-paris-istinaf-mahkemesi-sarkozyye-5-yil-hapis-cezasi-verdi-1110702461.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2460,11 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "irandan hürmüz açıklaması 2 petrol tankeri daha patladı",
-  "düğmeye basıldı kanalizasyon suyundan içme suyu üretecekler",
-  "arabalarının bataklığa saplandığı ortaya çıktı 10 çocuğun nasıl kurtulduğunu bakan göktaş anlattı",
-  "içi para dolu çantayı çalan hırsız kamerada",
-  "izlediği haberden etkilendi 19 kez kan bağışladı",
   "pakistanın uzay hamlesine hindistandan tepki türkiyeden yardım alacakları kesin",
   "abdullah kayapınar avrupa rekoru kırarak dünya şampiyonu oldu",
   "letonyada dehşet anları kamerada raylarda koşarken trenle burun buruna geldi",
@@ -3959,6 +3954,11 @@
   "kocaelide ani manevra yapan otomobil sürücüsü kazaya neden oldu",
   "fenerbahçeye savunma hattında çifte müjde",
   "norveçli havayolu şirketinin iflası nedeniyle 4000den fazla kişi evlerine dönemiyor",
-  "paris istinaf mahkemesi sarkozyye 5 yıl hapis cezası verdi"
+  "paris istinaf mahkemesi sarkozyye 5 yıl hapis cezası verdi",
+  "bağdaterbil hattında kritik hesaplaşma gözler yarınki toplantıda",
+  "şeriften rusyaya resmi ziyaret",
+  "insansız helikopter alpin 2 tam donanımlı haliyle ilk otonom uçuşunu yaptı",
+  "en az arıza yapan otomobiller belli oldu iki model zirvede",
+  "borsa istanbulda altının kilogram fiyatı yüzde 06 geriledi"
  ]
 }
