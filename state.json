@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonspor-goztepe-macinin-hazirliklarini-surdurdu-h1586450",
-   "https://www.ensonhaber.com/48-yillik-ese-veda-mustafa-keserin-aci-gunu-h1586451",
-   "https://www.ensonhaber.com/kayseri-yahyalida-sulama-kanalinda-erkek-cesedi-bulundu-h1586452",
-   "https://www.ensonhaber.com/besiktasta-derbi-mesaisi-basladi-56048-h1586453",
    "https://www.ensonhaber.com/adiyamanda-yem-karma-makinesine-kapilan-cocuk-hayatini-kaybetti-h1586454",
    "https://www.ensonhaber.com/amasyada-8-aylik-hamileyken-bebegini-kaybetti-doktora-ihmal-davasi-h1586455",
    "https://www.ensonhaber.com/wwe-gurescisi-bronson-reed-38-yasinda-hayatini-kaybetti-h1586456",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/hak-isten-turk-is-ve-diske-asgari-ucrette-bir-olma-cagrisi-h1586944",
    "https://www.ensonhaber.com/zeynep-mestan-yonetimindeki-turgutluspor-ilk-macinda-farka-kostu-h1586945",
    "https://www.ensonhaber.com/mehmet-simsekin-londra-gundeminde-msci-var-h1586946",
-   "https://www.ensonhaber.com/kocaeli-gebzede-mezarliklar-dijital-ortama-tasindi-h1586947"
+   "https://www.ensonhaber.com/kocaeli-gebzede-mezarliklar-dijital-ortama-tasindi-h1586947",
+   "https://www.ensonhaber.com/manisada-iki-ev-alevlere-teslim-oldu-1-yarali-h1586948",
+   "https://www.ensonhaber.com/kars-beyaz-ortusunu-giydi-h1586949",
+   "https://www.ensonhaber.com/asgari-ucrette-gozler-gecen-yil-gorusmelere-katilmayan-turk-iste-h1586950",
+   "https://www.ensonhaber.com/lapa-lapa-kar-bekleniyor-tarih-verildi-h1586951"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3680569-muhammed-salah-yanlislikla-rakip-takimin-otobusune-bindi",
-   "https://www.haber7.com/guncel/haber/3680557-para-aklama-sorusturmasinda-ozgur-ozel-ve-4-milletvekili-hakkinda-yeni-karar",
-   "https://www.haber7.com/dunya/haber/3680570-afganistanda-korkunc-patlama-7-olu-97-yarali",
-   "https://www.haber7.com/guncel/haber/3680571-antalyada-kan-donduran-olay-olmeden-once-katilinin-adini-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680572-asgari-ucret-maratonu-icin-geri-sayim-basladi",
    "https://www.haber7.com/guncel/haber/3680573-insan-yasadigi-muddetce-talebedir-ilim-yayma-cemiyetinde-ogrencilerle-sohbetimiz",
    "https://www.haber7.com/kultur/haber/3680575-milli-sinema-gunleri-rami-kutuphanesinde-sinemaseverleri-bulusturuyor",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/medya/haber/3681019-kalbim-sana-emanette-ayse-icin-zor-karar-hamileligini-sonlandiracak-mi",
    "https://www.haber7.com/guncel/haber/3681021-baraj-suyu-cekildi-koy-yeniden-gun-yuzune-cikti",
    "https://www.haber7.com/siyaset/haber/3681020-kilicdaroglundan-ozgur-ozelin-dokunulmazligi-icin-dikkat-ceken-cikis-dogru-degil",
-   "https://www.haber7.com/medya/haber/3681023-bilmezler-ki-kalbimdesinde-hisler-yalan-soylemez-yeniden-bir-araya-gelecekler-mi"
+   "https://www.haber7.com/medya/haber/3681023-bilmezler-ki-kalbimdesinde-hisler-yalan-soylemez-yeniden-bir-araya-gelecekler-mi",
+   "https://www.haber7.com/guncel/haber/3681021-baraj-suyu-cekildi-sakli-koy-yeniden-gun-yuzune-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681022-borsa-devlerinden-piyasaya-guclu-mesaj-66-sirketten-3-milyar-liralik-guven-hamlesi",
+   "https://www.haber7.com/nevsehir/3681024-nevsehirde-soba-faciasi-bir-cocuk-oldu-2si-cocuk-3-kisi-yasam-savasi-veriyor",
+   "https://www.haber7.com/medya/haber/3681025-gelinde-cihan-hanceri-kiskaniyor-hayatinda-biri-oldugundan-supheleniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1912,7 +1912,6 @@
    "https://www.mynet.com/magazin/yalova-da-30-milyon-tl-ye-koy-evi-aldi-iddiasi-sefo-fiyati-duyunca-130100607996"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/dombrovskis-ab-kamu-maliyesinde-kritik-esige-ulasildi-1110565448.html",
    "https://anlatilaninotesi.com.tr/20261124/galatasaray-aston-villayi-tek-golle-devirdi-1110564928.html",
    "https://anlatilaninotesi.com.tr/20261124/iletisim-baskanligi-duyurdu-1-milyon-liraya-kadar-ara-odeme-sureclerinin-son-kisim-odemeleri-cuma-1110564648.html",
    "https://anlatilaninotesi.com.tr/20261124/rusyadan-gazzede-ateskese-uyulmasi-cagrisi-1110564513.html",
@@ -2411,7 +2410,8 @@
    "https://anlatilaninotesi.com.tr/20261130/bati-medyasi-von-der-leyenin-konusmasini-takip-eden-sosyal-medya-fenomenlerine-on-binlerce-euro-1110693135.html",
    "https://anlatilaninotesi.com.tr/20261130/benzin-ve-motorine-yeni-zam-beklentisi-litre-fiyati-ne-kadar-olacak-1110693250.html",
    "https://anlatilaninotesi.com.tr/20261130/tamirci-dukkaninda-kacak-elektrikle-kripto-para-uretildigi-ortaya-cikti-olagan-disi-elektrik-1110693969.html",
-   "https://anlatilaninotesi.com.tr/20261130/abdnin-venezuela-ve-iraka-opecten-cikin-baskisi-yaptigi-iddia-edildi-1110694425.html"
+   "https://anlatilaninotesi.com.tr/20261130/abdnin-venezuela-ve-iraka-opecten-cikin-baskisi-yaptigi-iddia-edildi-1110694425.html",
+   "https://anlatilaninotesi.com.tr/20261130/aymden-konkordato-karari-borclu-ve-alacaklilari-ilgilendiriyor-1110694647.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2451,10 +2451,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı başdanışmanı orhandan beğeni toplayan kürtçe türkü performansı",
-  "istanbulda elleme bozuk de diyen otomotiv servisi mühürlendi",
-  "istanbul valiliğinden soğuk hava uyarısı karla karışık yağmur geliyor",
-  "mourinho gazeteciyi anlından öptü gerçek ortaya çıktı",
   "thomas reis 35 yıl sonra ilki gerçekleştirdi",
   "interpol kırmızı bültenle arıyordu havalimanında yakalandı",
   "istanbulda 3 çocuğun şüpheli ölümüne ilişkin soruşturmada 7 gözaltı",
@@ -3950,6 +3946,10 @@
   "kars beyaz örtüsünü giydi",
   "asgari ücrette gözler geçen yıl görüşmelere katılmayan türkişte",
   "abdnin venezuela ve iraka opecten çıkın baskısı yaptığı iddia edildi",
-  "aymden konkordato kararı borçlu ve alacaklıları ilgilendiriyor"
+  "aymden konkordato kararı borçlu ve alacaklıları ilgilendiriyor",
+  "gelinde cihan hançeri kıskanıyor hayatında biri olduğundan şüpheleniyor",
+  "savaş ve krizlere rağmen durmadı ihracat rekorla 4134 milyar dolara koşuyor",
+  "lapa lapa kar bekleniyor tarih verildi",
+  "türkiyenin büyüme rakamları yarın açıklanacak"
  ]
 }
