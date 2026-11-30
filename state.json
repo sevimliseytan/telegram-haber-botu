@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-kaybolan-kopegi-getirene-100-bin-tl-odul-h1586394",
-   "https://www.ensonhaber.com/izmirde-yasli-ciftin-75-yillik-aski-genclere-ornek-oluyorlar-h1586395",
    "https://www.ensonhaber.com/israilin-saldirilarinda-babasini-ve-kardesini-kaybeden-filistinli-cocuk-vurularak-yaraland-h1586396",
    "https://www.ensonhaber.com/corumda-10-binden-fazla-kitap-okudu-evini-kutuphaneye-cevirdi-h1586397",
    "https://www.ensonhaber.com/kocaelide-feci-kaza-iki-kamyon-arasinda-kalarak-can-verdi-h1586398",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bist-100-gune-yuzde-071-artisla-basladi-h1586888",
    "https://www.ensonhaber.com/fenerbahce-taraftari-voleybolculari-tribune-cekmek-istedi-ortaya-ilginc-goruntuler-cikti-h1586889",
    "https://www.ensonhaber.com/isvicre-kati-silah-ihracati-kurallarini-gevsetme-karari-aldi-h1586890",
-   "https://www.ensonhaber.com/new-yorktan-milyarderlere-luks-konut-vergisi-trump-bezos-ve-taylor-swift-de-listede-h1586891"
+   "https://www.ensonhaber.com/new-yorktan-milyarderlere-luks-konut-vergisi-trump-bezos-ve-taylor-swift-de-listede-h1586891",
+   "https://www.ensonhaber.com/istanbulda-motosikletli-kuryelerin-bicakli-kavgasi-kamerada-h1586892",
+   "https://www.ensonhaber.com/japonya-veliaht-prensi-imparatorluk-uyeleri-icin-de-emeklilik-yasi-olmali-h1586893"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680518-spk-golden-global-yatirim-bankasinin-faaliyetlerini-durdurdu",
    "https://www.haber7.com/yasam/haber/3679359-yumurtayi-tahtindan-etti-protein-sampiyonu-secildi-mutlaka-tuketin",
    "https://www.haber7.com/guncel/haber/3680520-kucukcekmecede-5-katli-bina-yanginindan-aci-haber-olu-sayisi-3e-yukseldi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3680519-4te-4-ile-rahat-bir-nefes-almisken-ulke-puaninda-buyuk-tehlike-bizi-bekliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3680964-sanliurfada-23-yil-once-ahmet-beyburu-olduren-firari-jasat-operasyonuyla-yakalandi",
    "https://www.haber7.com/dunya/haber/3680966-kuzey-kore-lideri-kim-cine-gidiyor-xi-jinping-ile-gorusecek",
    "https://spor.haber7.com/fenerbahce/haber/3680967-dilmen-fenerbahce-macinin-ardindan-hayretler-icerisindeyim-diyerek-saskinligini-acikladi",
-   "https://www.haber7.com/guncel/haber/3680969-arnavutkoyde-kanli-hesaplasma-motosikletli-kuryeyi-defalarca-bicakladi"
+   "https://www.haber7.com/guncel/haber/3680969-arnavutkoyde-kanli-hesaplasma-motosikletli-kuryeyi-defalarca-bicakladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680968-tuik-duyurdu-issizlik-yuzde-83e-dustu-istihdamda-131-bin-kisilik-artis"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2396,7 +2396,8 @@
    "https://anlatilaninotesi.com.tr/20261130/abdde-yilin-en-yogun-seyahat-gununde-ucuslarda-aksama-yasandi-1110688494.html",
    "https://anlatilaninotesi.com.tr/20261130/iyi-partili-ridvan-uz-13-madde-yatirimciyi-korumuyor-1110688775.html",
    "https://anlatilaninotesi.com.tr/20261130/fon-sorusturmasinda-yeni-gelisme-14-supheli-daha-gozaltina-alindi-1110688746.html",
-   "https://anlatilaninotesi.com.tr/20261130/22-yasindaki-teknik-direktor-zeynep-mestan-turgutluspordaki-ilk-macinda-fark-atti-1110689124.html"
+   "https://anlatilaninotesi.com.tr/20261130/22-yasindaki-teknik-direktor-zeynep-mestan-turgutluspordaki-ilk-macinda-fark-atti-1110689124.html",
+   "https://anlatilaninotesi.com.tr/20261130/hamastan-israile-ateskes-uyarisi-cekilme-secenegi-masada-1110689570.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2436,11 +2437,6 @@
   ]
  },
  "recent_titles": [
-  "abdde şiddetli fırtına su baskınları ve iptaller",
-  "ismail jakobstan pape gueyeye çağrı galatasaraya hoş geldin",
-  "emekli tümamiral ali deniz kutluk anlattı atinanın türkiyelibya itirazı ne anlama geliyor",
-  "yaptığı dedektiflik değil kamuoyunu yanıltmak görüntüler eski çıktı",
-  "beşiktaş derbisi öncesi galatasaraya osimhen müjdesi",
   "ege üniversitesinde öğretmene bıçaklı saldırı saldırgan gözaltında",
   "çanakkalede kaçakçılık operasyonu bin 60 litre şarap ele geçirildi",
   "kastamonuda evinin balkonundan düştü",
@@ -3935,6 +3931,11 @@
   "kırklarelinde bir fabrikada patlama yaralılar var",
   "new yorktan milyarderlere lüks konut vergisi trump bezos ve taylor swift de listede",
   "istanbulda motosikletli kuryelerin bıçaklı kavgası kamerada",
-  "japonya veliaht prensi imparatorluk üyeleri için de emeklilik yaşı olmalı"
+  "japonya veliaht prensi imparatorluk üyeleri için de emeklilik yaşı olmalı",
+  "tüik duyurdu işsizlik yüzde 83e düştü istihdamda 131 bin kişilik artış",
+  "dünyayı izliyor olabilirler hep aynı noktada fark ediliyor 25 sinyal tespit edildi",
+  "hamastan israile ateşkes uyarısı çekilme seçeneği masada",
+  "rusyada bir ibadethane ile iki eğitim kurumuna yönelik saldırılar son anda önlendi",
+  "irandan abdye uyarı yüzyılın en büyük ekonomik krizini başlatırız"
  ]
 }
