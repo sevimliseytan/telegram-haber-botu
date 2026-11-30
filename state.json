@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eskisehirde-yuksek-sesle-ibrahim-tatlises-ayrilamam-dinleyen-surucuye-ceza-h1586578",
-   "https://www.ensonhaber.com/istanbulda-beton-mikserinin-devrilip-kaydigi-kaza-kamerada-h1586579",
    "https://www.ensonhaber.com/yazarlar/asli-didari/yapay-zeka-gazetecilerin-isini-elinden-alamayacak",
    "https://www.ensonhaber.com/loris-karius-9-gollu-macta-taraftara-sac-bas-yoldurdu-h1586580",
    "https://www.ensonhaber.com/edirnede-sinir-koyleri-beyaza-burundu-h1586581",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mahmut-bozteke-para-tekvando-yilin-erkek-sporcusu-secildi-h1587070",
    "https://www.ensonhaber.com/bursada-tekstil-iscilerine-irkci-soylemlerde-bulunan-isveren-gozaltina-alindi-h1587071",
    "https://www.ensonhaber.com/basaksehirden-super-ligde-dort-dortluk-performans-h1587072",
-   "https://www.ensonhaber.com/ispanyada-barcelona-zirvede-farki-aciyor-h1587073"
+   "https://www.ensonhaber.com/ispanyada-barcelona-zirvede-farki-aciyor-h1587073",
+   "https://www.ensonhaber.com/erzurumda-istinat-duvari-minibusun-ustune-coktu-h1587074",
+   "https://www.ensonhaber.com/7-gemiyi-batirip-sehir-kurdular-futbol-sahasi-bile-var-h1587075"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680692-asgari-ucret-maratonu-icin-geri-sayim-basladi",
    "https://www.haber7.com/seyahat/haber/3680693-dunyada-sadece-konyada-goruldu-nadir-renkteki-kelebek-koruma-altinda-tutulacak",
    "https://www.haber7.com/guncel/haber/3680694-istanbulda-saganak-etkili-oluyor",
    "https://www.haber7.com/kultur/haber/3680695-usta-yazar-besir-ayvazoglu-mizah-duygusu-yoksa-iyi-yazar-olunamaz",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3681137-arda-gulerin-hayali-25-yil-sonra-gercek-oldu",
    "https://spor.haber7.com/galatasaray/haber/3681138-yeni-takimi-ses-getirecek-galatasarayda-1-maca-cikmisti-fransiz-devine-gidiyor",
    "https://www.haber7.com/dunya/haber/3681139-meksikada-68-buyuklugunde-siddetli-deprem",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681140-borsa-gunu-dususle-tamamladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681140-borsa-gunu-dususle-tamamladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681141-turkiyenin-de-yer-aldigi-9-ulke-savunma-bankasinin-kurulus-anlasmasina-imza-atti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,9 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "kan kanseri tedavisinde kişiselleştirilmiş tıp ve hedefe yönelik ilaç dönemi",
-  "kışın pencere camına bunu yapıştırıyorlar evi sıcacık yapıyor",
-  "bakan fidandan istanbulda önemli açıklamalar",
   "fenerbahçede emre belözoğlundan radikal karar kimsenin aklının ucundan bile geçmezdi",
   "turistik erzurumkars bölgesel treni sefere başlıyor biletler ne zaman satışa çıkıyor",
   "lvbel c5ten cengiz topel tepkileri sonrası özür gecikmedi şarkı sözlerini değiştirdi",
@@ -3959,6 +3956,9 @@
   "türkiyenin de yer aldığı 9 ülke savunma bankasının kuruluş anlaşmasına imza attı",
   "ispanyada barcelona zirvede farkı açıyor",
   "erzurumda istinat duvarı minibüsün üstüne çöktü",
-  "anthropicin kuantum sonrası şifrelemenin güvenliğine ilişkin kritik açıklama"
+  "anthropicin kuantum sonrası şifrelemenin güvenliğine ilişkin kritik açıklama",
+  "7 gemiyi batırıp şehir kurdular futbol sahası bile var",
+  "fenerbahçe başakşehir maçı hazırlıklarına başladı",
+  "isveçte ulf kristersson yeniden başbakan seçildi"
  ]
 }
