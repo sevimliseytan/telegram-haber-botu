@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/duzcede-genis-capli-huzur-uygulamasi-h1586601",
    "https://www.ensonhaber.com/artvinde-kilosu-60-bin-tl-olan-yesil-bala-talep-cok-h1586602",
    "https://www.ensonhaber.com/adiyamanda-silahli-kavga-h1586603",
    "https://www.ensonhaber.com/bayburtta-kis-uykusuna-yatmayan-anne-ve-yavru-ayilar-kamerada-h1586604",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/galatasaraydan-ali-sansalan-tepkisi-takipcisi-olacagiz-h1587094",
    "https://www.ensonhaber.com/sungurlu-belediyespor-basantrenor-okan-demirbas-ile-vedalasti-h1587095",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-akdeniz-universitesi-rektoru-ozlenen-ozkani-kabul-etti-h1587096",
-   "https://www.ensonhaber.com/istanbul-ve-kocaelinde-silahli-saldiri-ile-kundaklama-olayina-iliskin-2-gozalti-h1587097"
+   "https://www.ensonhaber.com/istanbul-ve-kocaelinde-silahli-saldiri-ile-kundaklama-olayina-iliskin-2-gozalti-h1587097",
+   "https://www.ensonhaber.com/besiktastan-galatasaray-maci-oncesi-filistine-destek-h1587098"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680719-haftalar-sonra-ilk-alaves-seriye-son-verdi-real-madrid-yikildi",
-   "https://www.haber7.com/guncel/haber/3680720-tbmm-baskani-kurtulmus-melburndeki-turkiye-avustralya-dostluk-anitina-celenk-birakti",
-   "https://www.haber7.com/ulkede-bugun/haber/3680722-artvinde-yilda-en-fazla-10-kilo-uretiliyor-kilogram-fiyati-60-bin-tl",
    "https://www.haber7.com/guncel/haber/3680723-polise-buyuk-mujde-89-yillik-kanun-degisiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3680724-tedarik-sureci-52-haftaya-kadar-uzadi-fiyatlar-altust-oldu-buyuk-artis",
    "https://ekonomi.haber7.com/ekonomi/haber/3680725-imfnin-giremedigi-13-ulke-aciklandi-avrupa-ve-afrikadan-ulkeler-sasirtti",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/spor/haber/3681155-spor-yaptirimlarinda-cifte-standart-rusyaya-yaptirim-israile-muafiyet",
    "https://www.haber7.com/dunya/haber/3681157-sinir-tanimayan-doktorlar-surekli-hedefte",
    "https://www.haber7.com/dunya/haber/3681158-rum-basininda-turkiye-itirafi-hedefte-hristodulidis-var",
-   "https://www.haber7.com/guncel/haber/3681159-iskele-arizalandi-metrelerce-yukseklikte-asili-kaldilar-4-isci-boyle-kurtarildi"
+   "https://www.haber7.com/guncel/haber/3681159-iskele-arizalandi-metrelerce-yukseklikte-asili-kaldilar-4-isci-boyle-kurtarildi",
+   "https://www.haber7.com/guncel/haber/3681156-halk-tv-sorusturmasinda-6-kisiye-tutuklama-talebi-ece-unere-ev-hapsi-talebi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681160-bakan-simsek-londrada-yatirimcilar-ve-msci-yetkilileriyle-bir-araya-gelecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681161-turk-ve-uluslararasi-yatirimcilar-londrada-bir-araya-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,9 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "çorumda 10 binden fazla kitap okudu evini kütüphaneye çevirdi",
-  "kocaelide feci kaza iki kamyon arasında kalarak can verdi",
-  "para aklama soruşturmasında özgür özel ve 4 milletvekili hakkında yeni karar",
   "antalyada kan donduran olay ölmeden önce katilinin adını verdi",
   "insan yaşadığı müddetçe talebedir ilim yayma cemiyetinde öğrencilerle sohbetimiz",
   "gürcistanda gerginlik hapoel beershevalı taraftar beşiktaşlılar arasında atkı açtı",
@@ -3959,6 +3956,9 @@
   "cumhurbaşkanı erdoğan akdeniz üniversitesi rektörü özlenen özkanı kabul etti",
   "istanbul ve kocaelinde silahlı saldırı ile kundaklama olayına ilişkin 2 gözaltı",
   "iskele arızalandı metrelerce yükseklikte asılı kaldılar 4 işçi böyle kurtarıldı",
-  "bakan şimşek londrada yatırımcılar ve msci yetkilileriyle bir araya gelecek"
+  "bakan şimşek londrada yatırımcılar ve msci yetkilileriyle bir araya gelecek",
+  "türk ve uluslararası yatırımcılar londrada bir araya geldi",
+  "türkiyenin ham çelik üretimi 10 ayda yüzde 6 yükselişle 332 milyon tona çıktı",
+  "beşiktaştan galatasaray maçı öncesi filistine destek"
  ]
 }
