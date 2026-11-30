@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kayseride-balik-tutmaya-gittigi-sulama-kanalina-duserek-can-verdi-h1586407",
    "https://www.ensonhaber.com/izmirin-iklim-avantaji-tekne-ve-yat-ihracatina-rekor-artis-getirdi-h1586408",
    "https://www.ensonhaber.com/rizede-400-kiloluk-cay-bardagi-salincak-turistlerin-ilgi-odagi-oldu-h1586409",
    "https://www.ensonhaber.com/nigdede-sokaklar-guvende-operasyonunda-binlerce-uyusturucu-hap-ele-gecirildi-h1586410",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/gumuste-kritik-esik-60-dolar-icin-gozler-abd-verilerinde-h1586901",
    "https://www.ensonhaber.com/mersinde-10-yasinda-kanseri-yendi-h1586903",
    "https://www.ensonhaber.com/besiktas-ve-galatasaray-derbiyi-nasil-kazanir-h1586904",
-   "https://www.ensonhaber.com/besiktas-galatasaray-derbisi-canli-yayin-bilgileri-osimhen-ve-leao-oynayacak-mi-h1586905"
+   "https://www.ensonhaber.com/besiktas-galatasaray-derbisi-canli-yayin-bilgileri-osimhen-ve-leao-oynayacak-mi-h1586905",
+   "https://www.ensonhaber.com/gabarda-petrol-uretimi-75-milyon-varili-asti-2027-hedefi-gunluk-160-bin-varil-h1586906"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3680527-erciyeste-sezon-erken-aciliyor-35-milyon-ziyaretci-hedefi",
-   "https://www.haber7.com/guncel/haber/3680526-29-ilde-deas-operasyonu-84-supheli-yakalandi",
-   "https://www.haber7.com/dunya/haber/3680528-irandan-hurmuz-aciklamasi-2-petrol-tankeri-daha-patladi",
-   "https://www.haber7.com/yasam/haber/3680529-ormanda-gezerken-hazine-buldu-bin-yil-once-saklanmis-ilk-kez-sergilenecek",
-   "https://www.haber7.com/guncel/haber/3680530-ici-para-dolu-cantayi-calan-hirsiz-kamerada",
-   "https://www.haber7.com/guncel/haber/3680532-izledigi-haberden-etkilendi-19-kez-kan-bagisladi",
-   "https://www.haber7.com/dunya/haber/3680531-pakistanin-uzay-hamlesine-hindistandan-tepki-turkiyeden-yardim-alacaklari-kesin",
-   "https://spor.haber7.com/diger-branslar/haber/3680533-abdullah-kayapinar-avrupa-rekoru-kirarak-dunya-sampiyonu-oldu",
    "https://www.haber7.com/dunya/haber/3680534-letonyada-dehset-anlari-kamerada-raylarda-kosarken-trenle-burun-buruna-geldi",
    "https://www.haber7.com/siyaset/haber/3680535-yeniden-refah-partili-meclis-uyesi-ve-70-kisi-ak-partiye-katildi",
    "https://www.haber7.com/siyaset/haber/3680536-adaylik-iddialarina-carpici-cevap-abdullah-gulun-destekledigi-aday-erdogan",
@@ -1391,7 +1383,15 @@
    "https://www.haber7.com/guncel/haber/3680975-sariyerde-kumsalda-ceset-bulundu",
    "https://www.haber7.com/dunya/haber/3680976-new-yorkta-filistinle-dayanisma-yuruyusu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680977-turkiyenin-ihracati-ekimde-yuzde-8-artti-dis-ticaret-aciginda-dikkat-ceken-dusus",
-   "https://www.haber7.com/guncel/haber/3680941-fon-sorusturmasinda-vakkas-altinbasin-oglu-ve-eski-bddk-basmurakibi-dahil-14-gozalti"
+   "https://www.haber7.com/guncel/haber/3680941-fon-sorusturmasinda-vakkas-altinbasin-oglu-ve-eski-bddk-basmurakibi-dahil-14-gozalti",
+   "https://www.haber7.com/guncel/haber/3680978-bolu-daginda-yogun-sis",
+   "https://www.haber7.com/dunya/haber/3680979-colun-altindan-hayat-fiskirdi-iki-buyuk-su-rezervi-bulundu",
+   "https://www.haber7.com/guncel/haber/3680980-kar-erzurumu-esir-aldi-140-kirsal-mahallenin-yolu-kapandi",
+   "https://www.haber7.com/yasam/haber/3680981-araba-kullananlar-dikkat-94e-yukseliyor-herkesi-ilgilendiriyor",
+   "https://www.haber7.com/ulkede-bugun/haber/3680982-adanada-ilginc-vasiyet-annesinden-kaldi",
+   "https://www.haber7.com/guncel/haber/3680983-ankarada-ego-otobusu-tira-carpti-9-yarali",
+   "https://spor.haber7.com/spor/haber/3680984-besiktastan-derbi-oncesi-ilk-paylasim-geldi",
+   "https://www.haber7.com/guncel/haber/3680985-ankarada-ego-otobusu-tira-carparak-tarlaya-uctu-9-kisi-yaralandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2403,7 +2403,8 @@
    "https://anlatilaninotesi.com.tr/20261130/irandan-abdye-uyari-yuzyilin-en-buyuk-ekonomik-krizini-baslatiriz-1110689956.html",
    "https://anlatilaninotesi.com.tr/20261130/yazar-onur-yanik-her-marka-bir-sozdur-iyi-marka-sozunu-tutandir-1110690199.html",
    "https://anlatilaninotesi.com.tr/20261130/ispanyada-yeni-hukumet-kurulacak-alberto-nunez-feijoo-kimdir-hangi-politikalari-savunuyor-1110690667.html",
-   "https://anlatilaninotesi.com.tr/20261130/selda-bagcan-vasiyetini-acikladi-miras-kavgalarinin-ardindan-kararini-verdi--1110690952.html"
+   "https://anlatilaninotesi.com.tr/20261130/selda-bagcan-vasiyetini-acikladi-miras-kavgalarinin-ardindan-kararini-verdi--1110690952.html",
+   "https://anlatilaninotesi.com.tr/20261130/yazar-fatih-yuksel-bir-sehri-anlamak-icin-gorunmeyen-yuzunu-incelemek-gerekir-1110691326.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2443,12 +2444,6 @@
   ]
  },
  "recent_titles": [
-  "74 bin maç incelendi türkiyeden 4 kulüp avrupanın zirvesinde yer aldı",
-  "samsung galaxy s27 pro ve s27 ultra maketleri ortaya çıktı işte yeni tasarım",
-  "adanada ciğere talep arttı",
-  "derya uluğun özel tasarım gelinliği hiç beğenilmemişti fiyatı dudak uçuklattı",
-  "gazzedeki gönüllü doktorlardan beşiktaşa selam acının kalbinden teşekkür ediyoruz",
-  "esenlerde akılalmaz görüntü yön tabelasına tırmanıp karşıya geçti",
   "abd hava kuvvetlerine siber saldırı saldırganlar bulut bilişim platformuna sızdı",
   "türkiyenin 2040 enerji vizyonu türkiye 70 yıl sonra nükleer hayaline kavuşmuş olacak",
   "motogpnin şampiyon pilotu marc marquez emekliliğini duyurdu",
@@ -3942,6 +3937,12 @@
   "beşiktaşgalatasaray derbisi canlı yayın bilgileri osimhen ve leao oynayacak mı",
   "gabarda petrol üretimi 75 milyon varili aştı 2027 hedefi günlük 160 bin varil",
   "harry styles konserinde korkunç kaza fotoğraf çektirirken balkondan aşağı düştü",
-  "selda bağcan vasiyetini açıkladı miras kavgalarının ardından kararını verdi"
+  "selda bağcan vasiyetini açıkladı miras kavgalarının ardından kararını verdi",
+  "ankarada ego otobüsü tıra çarparak tarlaya uçtu 9 kişi yaralandı",
+  "yılda sadece 5 kilo üretiliyor kilosu 60 bin lira türkiyede sadece tek bir yerde var",
+  "gabarda petrol üretimi 75 milyon varili aştı cari açığa 6 milyar dolarlık katkı",
+  "sosyal medya dolandırıcılarının yeni tuzağı yaş doğrulaması",
+  "enerji ithalatında yüzde 721lik artış",
+  "yazar fatih yüksel bir şehri anlamak için görünmeyen yüzünü incelemek gerekir"
  ]
 }
