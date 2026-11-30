@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-otomobiliyle-patates-yuklu-romorka-carpti-polisleri-gorunce-kacti-h1586412",
-   "https://www.ensonhaber.com/konyada-caddeden-karsiya-gecmeye-calisan-kadina-otomobil-carpti-h1586413",
    "https://www.ensonhaber.com/suriyede-732-subay-yemin-ederek-gorevlerine-basladi-h1586414",
    "https://www.ensonhaber.com/fenerbahceden-erzurumspor-fk-maci-oncesi-taraftara-cagri-h1586415",
    "https://www.ensonhaber.com/ay-yuzeyinin-altinda-devasa-yeralti-tunelleri-tespit-edildi-h1586416",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/adanada-kacak-tutun-mamulleri-ureten-iki-fabrikaya-operasyon-h1586902",
    "https://www.ensonhaber.com/sosyal-medya-dolandiricilarinin-yeni-tuzagi-yas-dogrulamasi-h1586907",
    "https://www.ensonhaber.com/enerji-ithalatinda-yuzde-721lik-artis-h1586908",
-   "https://www.ensonhaber.com/mardinde-kripto-para-uretilen-barakaya-kacak-elektrik-baskini-240-hanenin-tuketimine-es-de-h1586909"
+   "https://www.ensonhaber.com/mardinde-kripto-para-uretilen-barakaya-kacak-elektrik-baskini-240-hanenin-tuketimine-es-de-h1586909",
+   "https://www.ensonhaber.com/goztepe-trabzonspor-muhtemel-11ler-90000-h1586910",
+   "https://www.ensonhaber.com/rusya-akaryakit-arzini-artirmak-icin-ithalata-ve-uretime-yonelecek-h1586911"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3680536-adaylik-iddialarina-carpici-cevap-abdullah-gulun-destekledigi-aday-erdogan",
    "https://www.haber7.com/siyaset/haber/3680536-abdullah-gul-ile-ilgili-iddialara-carpici-cevap-destekledigi-aday-erdogan",
    "https://ekonomi.haber7.com/ekonomi/haber/3680538-turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basliyor",
    "https://www.haber7.com/medya/haber/3680537-c-vitaminini-evde-hazirlamanin-puf-noktalari-feridun-kunakla-evlerinize-saglikta",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3680984-besiktastan-derbi-oncesi-ilk-paylasim-geldi",
    "https://www.haber7.com/guncel/haber/3680985-ankarada-ego-otobusu-tira-carparak-tarlaya-uctu-9-kisi-yaralandi",
    "https://www.haber7.com/yasam/haber/3680987-yilda-sadece-5-kilo-uretiliyor-kilosu-60-bin-lira-turkiyede-sadece-tek-bir-yerde-var",
-   "https://spor.haber7.com/spor/haber/3680988-119-yil-sonra-gelen-sampiyonluk-coskusu"
+   "https://spor.haber7.com/spor/haber/3680988-119-yil-sonra-gelen-sampiyonluk-coskusu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680989-turkiyenin-petrol-haritasi-genisliyor-uretimde-cifte-hamle-iste-gunluk-guncel-rakamlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2444,10 +2444,6 @@
   ]
  },
  "recent_titles": [
-  "gazprom avrupada doğal gaz fiyatlarının artmaya devam etmesini bekliyor",
-  "fenerbahçe maçı sonrası ukraynada arda turana büyük şok",
-  "trump yönetiminde güvenlik önlemleri artırıldı kabine üyeleri askeri üslere taşınıyor",
-  "tuzlanın ilk spor kompleksinin temeli yarın atılıyor",
   "bravo orkun hapoelin kaptanı her şeyi anlattı neden tokalaşmadı",
   "israil ekibini deviren beşiktaş yurda döndü",
   "cumhurbaşkanı erdoğan unesco genel direktörü halid elenanyyi kabul etti",
@@ -3943,6 +3939,10 @@
   "119 yıl sonra gelen şampiyonluk coşkusu",
   "türkiyenin petrol haritası genişliyor üretimde çifte hamle işte günlük güncel rakamlar",
   "mardinde kripto para üretilen barakaya kaçak elektrik baskını 240 hanenin tüketimine eş değer",
-  "göztepe  trabzonspor muhtemel 11ler"
+  "göztepe  trabzonspor muhtemel 11ler",
+  "rusya akaryakıt arzını artırmak için ithalata ve üretime yönelecek",
+  "sıra istanbula geldi harita pembeleşti 78 aralıkta kapıda",
+  "eskişehirde tramvay yoluna giren otomobil katener direğine çarptı seferler aksadı",
+  "youtube ana sayfası yenilendi videoyu açmadan etkileşim devri başlıyor"
  ]
 }
