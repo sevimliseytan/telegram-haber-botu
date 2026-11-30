@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ankarada-sali-gununden-itibaren-kar-yagisi-bekleniyor-h1586498",
-   "https://www.ensonhaber.com/california-aciklarinda-5-buyuklugunde-deprem-h1586499",
    "https://www.ensonhaber.com/bursada-iscilerin-yonelik-soylemler-sonrasi-bakanlik-harekete-gecti-h1586500",
    "https://www.ensonhaber.com/binyamin-netanyahu-basbakanlik-israrindan-vazgecti-h1586501",
    "https://www.ensonhaber.com/ibrahim-yumaklidan-umit-ozlaleye-yalan-ve-iftiralariniza-karsi-gercekler-su-sekildedir-h1586502",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mert-basaran-fenomenler-kirasini-odeyemiyor-h1586992",
    "https://www.ensonhaber.com/izmirde-otizmli-cocuklara-siddet-goruntuler-ortaya-cikti-h1586993",
    "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994",
-   "https://www.ensonhaber.com/aydindaki-operasyonda-34-aranan-sahis-yakalandi-h1586995"
+   "https://www.ensonhaber.com/aydindaki-operasyonda-34-aranan-sahis-yakalandi-h1586995",
+   "https://www.ensonhaber.com/gazzede-hayatini-kaybedenlerin-sayisi-74-bin-795e-yukseldi-h1586996",
+   "https://www.ensonhaber.com/kirmizi-kayalarda-buldu-degeri-altini-unutturdu-h1586997"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680620-iranda-sunni-din-adami-suikast",
-   "https://spor.haber7.com/super-lig/haber/3680601-samsunspor-genclerbirligini-3-golle-yikti-hayati-galibiyet",
    "https://www.haber7.com/siyaset/haber/3680612-cumhurbaskani-erdoganin-yunan-mevkidasi-tasulas-ile-gorustu",
    "https://spor.haber7.com/ikinci-lig/haber/3680621-bursaspordan-deplasmanda-kritik-kayip-1-ligde-lider-degisebilir",
    "https://spor.haber7.com/super-lig/haber/3680622-gaziantep-fk-amed-ilk-11ler-belli-oldu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/saglik/haber/3681073-kanser-tedavisinde-dogru-yol-haritasi-hayati-oneme-sahip-uzman-isim-anlatti",
    "https://www.haber7.com/saglik/haber/3681074-evde-saglik-hizmetlerinde-yeni-donem-27-ilde-pilot-uygulama-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681075-is-dunyasiyla-kritik-ekonomi-zirvesi-bakan-bolat-toplantinin-detaylarini-paylasti",
-   "https://spor.haber7.com/fenerbahce/haber/3681077-aziz-yildirimdan-camiaya-umut-dolu-sozler"
+   "https://spor.haber7.com/fenerbahce/haber/3681077-aziz-yildirimdan-camiaya-umut-dolu-sozler",
+   "https://spor.haber7.com/ikinci-lig/haber/3681078-besiktasli-futbolcu-outtara-ornek-oldu-5-1lik-macta-filistin-ve-gazzeye-selam",
+   "https://www.haber7.com/dunya/haber/3681079-47-yillik-suphe-fransiz-bakanin-mezari-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2455,11 +2455,6 @@
   ]
  },
  "recent_titles": [
-  "israilde eisenkotun hükümeti kısa sürede kurması bekleniyor",
-  "merkez bankasından elektronik para kuruluşuna faaliyet yasağı",
-  "aydında motosikletin yayalara çarptığı anlar kamerada 3 yaralı",
-  "istanbul esenyurtta korna çalan sürücüyü darbeden şahıslara 371 bin lira ceza kesildi",
-  "boludan güzel haber geldi bakan göktaş kayıp 13 kişi bulundu",
   "istanbul beykozda hatalı sollama nedeniyle otomobiller çarpıştı",
   "boluda düştüğü traktörün altında kalan şahıs öldü",
   "yunus akgünün mutlu günü nikahına futbol dünyası akın etti",
@@ -3954,6 +3949,11 @@
   "aziz yıldırımdan camiaya umut dolu sözler",
   "beşiktaşlı futbolcu outtara örnek oldu 51lik maçta filistin ve gazzeye selam",
   "aydındaki operasyonda 34 aranan şahıs yakalandı",
-  "750 bin tlye estetik yaptırmıştı nagihandan geçim sıkıntısı itirafı"
+  "750 bin tlye estetik yaptırmıştı nagihandan geçim sıkıntısı itirafı",
+  "47 yıllık şüphe fransız bakanın mezarı açıldı",
+  "bedriye 5inci kattan düşen ölmüştü eşine haksız tahrik indirimiyle 20 yıl hapis",
+  "kırmızı kayalarda buldu değeri altını unutturdu",
+  "cevdet yılmaz iş dünyası temsilcileriyle buluştu",
+  "rapor yayımlandı türkiye 2050ye kadar 5 basamak yükselecek"
  ]
 }
