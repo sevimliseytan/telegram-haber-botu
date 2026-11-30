@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mfonun-kurucu-uyesi-fuat-guner-35-yas-kucuk-sevgilisiyle-el-ele-goruntulendi-h1586479",
-   "https://www.ensonhaber.com/erzurumda-ozel-halk-otobusu-ile-kamyonetin-carpistigi-kazada-5-kisi-yaralandi-h1586480",
-   "https://www.ensonhaber.com/motokurye-siparis-goturdugu-kadini-yumruklayarak-bayiltti-h1586481",
    "https://www.ensonhaber.com/fenerbahce-duyurdu-maltepedeki-stadyum-projesi-icn-resmi-teklif-almadik-h1586482",
    "https://www.ensonhaber.com/kisisel-bakim-harcamalarinda-kadin-ve-erkek-arasinda-ucurum-var-h1586483",
    "https://www.ensonhaber.com/boluda-10-kiz-cocugu-ve-3-personelin-kayboldugu-olayla-ilgili-teftis-baslatildi-h1586484",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/vedat-isikhan-is-gucu-istatistiklerini-degerlendirdi-h1586973",
    "https://www.ensonhaber.com/kastamonuda-uyusturucu-maddeyle-yakalanan-cifte-hapis-cezasi-cocuklarimi-bakanlik-alacak-h1586974",
    "https://www.ensonhaber.com/pedro-sanchez-isci-partisi-uyeliginden-istifa-etti-h1586975",
-   "https://www.ensonhaber.com/kastamonuda-yagmur-nedeniyle-yollar-gole-dondu-h1586976"
+   "https://www.ensonhaber.com/kastamonuda-yagmur-nedeniyle-yollar-gole-dondu-h1586976",
+   "https://www.ensonhaber.com/gunduz-kusaklarinda-pes-pese-final-iki-program-birden-bitirildi-h1586977",
+   "https://www.ensonhaber.com/esnaf-vergi-yapilandirmasindan-memnun-h1586978",
+   "https://www.ensonhaber.com/kirmizi-bultenle-aranan-6-suclu-dahil-8-kisi-gurcistandan-iade-edildi-h1586979"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680600-cocuklarin-kurtarilma-anlari-yurekleri-isitti-15-kilometrelik-guzergah-sasirtti",
-   "https://spor.haber7.com/super-lig/haber/3680601-super-ligde-gunun-ilk-maci-samsunspor-genclerbirligi-canli",
-   "https://www.haber7.com/otomobil/haber/3668498-835-bin-tlye-otomobil-geliyor-ulasilabilir-fiyatiyla-cok-konusulacak",
-   "https://www.haber7.com/guncel/haber/3680602-samsunda-egitim-ucagi-kaza-kirima-ugradi-bakanliktan-aciklama-geldi",
    "https://www.haber7.com/dunya/haber/3680604-yemin-ederek-gorevlerine-basladilar-suriyedeki-torende-turk-yapimi-kcr556-detayi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680603-bakan-kacir-bilisim-vadisi-ekol-42-yazilim-okulu-egitim-yolculugunu-sirkecide-surdurecek",
    "https://www.haber7.com/guncel/haber/3680605-istanbulda-elektrik-kesintisi-gece-yarisi-baslayacak-saatler-surecek",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3681053-secimi-kaybetmisti-sanchezden-son-dakika-istifa-karari",
    "https://www.haber7.com/dunya/haber/3681054-hong-kongda-feci-kaza-musluman-toplumunun-lideri-hayatini-kaybetti",
    "https://www.haber7.com/seyahat/haber/3681056-antalyada-turistlerin-kar-topu-keyfi-tahtali-dagina-mevsimin-ilk-kari-dustu",
-   "https://www.haber7.com/guncel/haber/3681058-cinin-robot-teknolojisi-uctu-insanin-hareketlerini-80-milisaniyede-robota-aktariyor"
+   "https://www.haber7.com/guncel/haber/3681058-cinin-robot-teknolojisi-uctu-insanin-hareketlerini-80-milisaniyede-robota-aktariyor",
+   "https://www.haber7.com/guncel/haber/3681057-gurcistandan-turkiyeye-8-suclu-iade-edildi-6si-kirmizi-bultenle-araniyordu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681060-rekor-hasat-piyasayi-hareketlendirdi-ureticilerden-2-maddelik-destek-cagrisi",
+   "https://spor.haber7.com/fenerbahce/haber/3681059-acun-ilicali-aziz-yildirim-cekismesinde-kazanan-belli-oldu",
+   "https://www.haber7.com/dunya/haber/3681062-abd-irana-ait-deniz-aracini-vurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2453,11 +2453,6 @@
   ]
  },
  "recent_titles": [
-  "mehmet ali bulut gdo deccal çağının kasıtlı bir operasyonudur",
-  "mekke ortak savunma ittifakı toplandı 3 ülkeden ortak açıklama",
-  "elleri bağlayıp boğarak öldürmüşler kocasını eve çağırdığı arkadaşlarına öldürttü",
-  "boluda çocukların bulunduğu araçtan haber alınamıyor arama çalışması başlatıldı",
-  "ingiliz general carter rusyaya karşı baltık ülkeleri askeri kirpiye dönüştürülmeli",
   "pfdkdan beşiktaş ve fenerbahçeye ceza",
   "35 kalite kongresi ortak ritim temasıyla gerçekleştirildi",
   "denizlide evinde bağlı halde ölü bulunmuştu darp edilip boğulduğu ortaya çıktı 3 kişi tutuklandı",
@@ -3952,6 +3947,11 @@
   "kastamonuda yağmur nedeniyle yollar göle döndü",
   "gündüz kuşaklarında peş peşe final iki program birden bitirildi",
   "esnaf vergi yapılandırmasından memnun",
-  "kırmızı bültenle aranan 6 suçlu dahil 8 kişi gürcistandan iade edildi"
+  "kırmızı bültenle aranan 6 suçlu dahil 8 kişi gürcistandan iade edildi",
+  "abd irana ait deniz aracını vurdu",
+  "ahmet türk ömrümün sonlarındayım diyerek tek arzusunu açıkladı",
+  "kırmızı bültenle ve ulusal seviyede aranan 8 suçlu türkiyeye getirildi",
+  "samsunda trafikte çıkan tartışmada iki sürücü yaralandı",
+  "kassoum ouattaranın hareketi yayılmaya başladı"
  ]
 }
