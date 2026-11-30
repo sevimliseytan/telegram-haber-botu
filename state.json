@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rusya-ukraynanin-askeri-sanayi-lojistik-ve-ulasim-tesislerini-vurduk-h1586636",
    "https://www.ensonhaber.com/ales3-sonuc-tarihi-2026-ales-sonuclari-ne-zaman-aciklanacak-h1586637",
    "https://www.ensonhaber.com/sigorta-birliginden-yasa-disi-bilgi-agi-nitelemesine-itiraz-h1586638",
    "https://www.ensonhaber.com/bursada-esi-tarafindan-olduren-filizin-hayatindan-aci-detay-h1586639",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli-35655-h1587129",
    "https://www.ensonhaber.com/ugurcan-cakir-biraz-kotuyum-h1587130",
    "https://www.ensonhaber.com/antalyada-bosanma-asamasinda-oldugu-karisini-bicaklayan-sahis-tutuklandi-h1587131",
-   "https://www.ensonhaber.com/salih-ozcan-uzgun-ayriliyoruz-h1587132"
+   "https://www.ensonhaber.com/salih-ozcan-uzgun-ayriliyoruz-h1587132",
+   "https://www.ensonhaber.com/mersinde-binadaki-iskelede-mahsur-kalan-4-isci-kurtarildi-h1587133"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680756-sanliurfada-tir-yayalara-carpti-1-olu-1-yarali",
-   "https://www.haber7.com/dunya/haber/3680757-netanyahunun-eisenkotla-hukumet-pazarligi-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680758-gayrimenkul-satislarinda-yeni-donem-1-aralikta-basliyor",
    "https://www.haber7.com/guncel/haber/3680759-dere-tasti-araclar-su-altinda-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680760-maliyeden-vergi-alacaklarinin-taksitlendirilmesi-icin-faiz-indirimi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/resmi-ilanlar/haber/3680250-banaz-2-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680249-kozan-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3680013-sereflikochisar-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/dunya/haber/3681189-husiler-suudi-arabistanda-iki-kritik-sehri-fuzelerle-hedef-aldi-sirenler-caliyor"
+   "https://www.haber7.com/dunya/haber/3681189-husiler-suudi-arabistanda-iki-kritik-sehri-fuzelerle-hedef-aldi-sirenler-caliyor",
+   "https://spor.haber7.com/spor/haber/3681188-jakobsa-tukurdugu-tespit-edilen-taraftara-islem",
+   "https://spor.haber7.com/galatasaray/haber/3681190-ugurcan-cakirdan-korkutan-aciklama-sakatligini-kendi-duyurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,10 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "bodrum fk deplasmanda sivassporu dağıttı",
-  "konyada çiftliğe giren kurt koyunu telef etti o anlar kamerada",
-  "ayın yüzeyinin altında dev tüneller olabilir bilim insanları 4 olası yapı tespit etti",
-  "mansur yavaş duyurdu aday olacak mı",
   "çocukların kurtarılma anları yürekleri ısıttı 15 kilometrelik güzergah şaşırttı",
   "süper ligde günün ilk maçı samsunsporgençlerbirliği  canli",
   "üniversitelerden yapay zeka sağlık ve teknoloji alanında yenilikçi projeler",
@@ -3959,6 +3955,10 @@
   "salih özcan üzgün ayrılıyoruz",
   "lübnanlı uzman usaid faaliyetleri insani ve ekonomik projelerin çok ötesine uzanan bir kuruluştur",
   "husiler suudi arabistanda iki kritik şehri füzelerle hedef aldı sirenler çalıyor",
-  "jakobsa tükürdüğü tespit edilen taraftara işlem"
+  "jakobsa tükürdüğü tespit edilen taraftara işlem",
+  "uğurcan çakırdan korkutan açıklama sakatlığını kendi duyurdu",
+  "derbide topun oyunda kaldığı süre dikkat çekti",
+  "beşiktaş derbi sonrası acı haberi duyurdu",
+  "mersinde binadaki iskelede mahsur kalan 4 işçi kurtarıldı"
  ]
 }
