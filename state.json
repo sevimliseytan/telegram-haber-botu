@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/corumda-10-binden-fazla-kitap-okudu-evini-kutuphaneye-cevirdi-h1586397",
-   "https://www.ensonhaber.com/kocaelide-feci-kaza-iki-kamyon-arasinda-kalarak-can-verdi-h1586398",
    "https://www.ensonhaber.com/hapoel-beer-shevali-taraftar-besiktaslilara-atki-gosterince-gerginlik-yasandi-h1586399",
    "https://www.ensonhaber.com/istiklal-caddesindeki-goruntuleri-gundem-olmustu-istiklalin-gulu-konustu-h1586400",
    "https://www.ensonhaber.com/deprem-enkazindan-yayilan-tozlarda-agir-metal-mikroplastik-ve-asbest-tespit-edildi-h1586401",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/new-yorktan-milyarderlere-luks-konut-vergisi-trump-bezos-ve-taylor-swift-de-listede-h1586891",
    "https://www.ensonhaber.com/istanbulda-motosikletli-kuryelerin-bicakli-kavgasi-kamerada-h1586892",
    "https://www.ensonhaber.com/japonya-veliaht-prensi-imparatorluk-uyeleri-icin-de-emeklilik-yasi-olmali-h1586893",
-   "https://www.ensonhaber.com/sinemaya-adanmis-bir-omur-ahmet-ulucay-h1586894"
+   "https://www.ensonhaber.com/sinemaya-adanmis-bir-omur-ahmet-ulucay-h1586894",
+   "https://www.ensonhaber.com/almanyanin-ithalat-fiyatlari-ekimde-yuzde-122-artti-h1586895",
+   "https://www.ensonhaber.com/bakir-fiyatlarinin-yukseldi-japonyada-hirsizlar-tapinaklari-soymaya-basladi-h1586896"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3680521-mardinden-renkli-goruntuler-harunla-sen-yollarda",
-   "https://www.haber7.com/guncel/haber/3680523-hayali-vurgun-iddiasi-unlu-spikerler-gozaltina-alinmisti-bakin-nasil-fonlamislar",
    "https://www.haber7.com/guncel/haber/3680522-ihhnin-nijerde-yetimler-icin-insa-ettigi-egitim-kompleksi-acildi",
    "https://www.haber7.com/guncel/haber/3680524-13-kisinin-bulundugu-haberi-bakan-goktasi-gozyaslarina-bogdu",
    "https://www.haber7.com/guncel/haber/3680525-linet-besiktas-macindaki-olaylara-iliskin-tarafini-secti-ben-bizden-degilim",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680968-tuik-duyurdu-issizlik-yuzde-83e-dustu-istihdamda-131-bin-kisilik-artis",
    "https://www.haber7.com/guncel/haber/3680970-kirklarelinde-bir-fabrikada-patlama-yaralilar-var",
    "https://www.haber7.com/teknoloji/haber/3680971-dunyayi-izliyor-olabilirler-hep-ayni-noktada-fark-ediliyor-25-sinyal-tespit-edildi",
-   "https://www.haber7.com/guncel/haber/3680972-vanda-ucurumda-mahsur-kalan-hayvan-kurtarildi"
+   "https://www.haber7.com/guncel/haber/3680972-vanda-ucurumda-mahsur-kalan-hayvan-kurtarildi",
+   "https://www.haber7.com/guncel/haber/3680973-msb-duyurdu-51-kilo-uyusturucu-ele-gecirildi",
+   "https://www.haber7.com/guncel/haber/3680975-sariyerde-kumsalda-ceset-bulundu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2440,11 +2440,6 @@
   ]
  },
  "recent_titles": [
-  "uefanın batumdaki olaylara ilişkin açıklaması pes dedirtti",
-  "kızılcık şerbetinde baba oğul sürprizi abdullahın dostu geliyor nursemaya ortak çıkıyor",
-  "avrupada kar ve buzlanma isviçrede 37 araç çarpıştı almanyada 400den fazla kaza yaşandı",
-  "engelli onuru öldüren 17 yaşındaki sanığın cezası belli",
-  "abdde tarihi kırılma nbcnin yayınladığı israil karşıtı reklam dünya gündemine oturdu",
   "bursa ankara ve istanbula hızlı trenle bağlanıyor",
   "ahmet kayanın ailesi dava açmıştı iki gözüm ahmet filmi için mahkemeden karar çıktı",
   "çocuktan al haberinin kutu bebek ebrarı sete çıkmaktan vazgeçmişti now tv ile anlaştı",
@@ -3939,6 +3934,11 @@
   "msb duyurdu 51 kilo uyuşturucu ele geçirildi",
   "sinemaya adanmış bir ömür ahmet uluçay",
   "almanyanın ithalat fiyatları ekimde yüzde 122 arttı",
-  "yazar onur yanık her marka bir sözdür iyi marka sözünü tutandır"
+  "yazar onur yanık her marka bir sözdür iyi marka sözünü tutandır",
+  "sarıyerde kumsalda ceset bulundu",
+  "new yorkta filistinle dayanışma yürüyüşü",
+  "bakır fiyatlarının yükseldi japonyada hırsızlar tapınakları soymaya başladı",
+  "bayburtta 5 gün süren afad gönüllüsü eğitimleri tamamlandı",
+  "7 yıllık aşk sona erdi sıla ile ilker kaleli ayrıldı"
  ]
 }
