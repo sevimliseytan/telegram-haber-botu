@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-150-milyon-lira-degerinde-altinin-oldugu-canta-calindi-ahbapla-iliskisi-arastir-h1586376",
-   "https://www.ensonhaber.com/edirnede-saganak-etkili-oldu-29007-h1586377",
    "https://www.ensonhaber.com/batmanda-supheli-valiz-harekete-gecirdi-h1586378",
    "https://www.ensonhaber.com/abd-ordusu-ingilteredeki-askeri-uste-6-ihayi-etkisiz-hale-getirdi-h1586379",
    "https://www.ensonhaber.com/karamanda-otomobille-carpisan-motosikletli-yola-firladi-h1586380",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/viopta-endeks-kontrati-haftaya-yukselisle-basladi-h1586870",
    "https://www.ensonhaber.com/cin-imalatinda-daralma-surdu-h1586871",
    "https://www.ensonhaber.com/son-10-derbide-galatasarayin-ustunlugu-var-h1586872",
-   "https://www.ensonhaber.com/hatayda-48-alkollu-isletme-denetlendi-h1586873"
+   "https://www.ensonhaber.com/hatayda-48-alkollu-isletme-denetlendi-h1586873",
+   "https://www.ensonhaber.com/dunyanin-en-degerli-otomotiv-sirketleri-belli-oldu-listede-2-turk-sirketi-var-h1586875",
+   "https://www.ensonhaber.com/son-dakika-tuik-ekim-ayina-ait-isizlik-verisini-acikladi-h1586876"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3680499-polonyada-gundem-olan-goruntu-macin-ortasinda-sahaya-scooterla-girdi",
-   "https://www.haber7.com/dunya/haber/3680501-suriye-haritasi-3e-bolundu-israil-televizyonunda-sinsi-plani-paylastilar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680502-goldman-sachstan-borsalara-100-milyar-dolarlik-uyari",
-   "https://www.haber7.com/saglik/haber/3680504-saglikta-yapay-zeka-donemi-86-milyon-kisiye-bireysel-saglik-asistani-geliyor",
-   "https://www.haber7.com/seyahat/haber/3680503-7-ay-sonra-yeniden-acildigumushanenin-15-milyon-yillik-hazinesi-ziyaretcilerini-bekliyor",
-   "https://www.haber7.com/guncel/haber/3680505-usakta-feci-kaza-3-olu-2-yarali",
    "https://www.haber7.com/yasam/haber/3680506-evindeki-battaniyesini-91-milyon-tlye-satti-basina-talih-kusu-kondu",
    "https://www.haber7.com/guncel/haber/3680505-usakta-feci-kaza-astsubay-ve-polis-memurundan-aci-haber",
    "https://www.haber7.com/guncel/haber/3680507-bogazina-seker-kacan-calisani-is-yeri-sahibi-kurtardi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3680946-yeni-partiye-sinyal-cakan-kararli-aksakal",
    "https://ekonomi.haber7.com/ekonomi/haber/3680947-turkiyenin-nukleer-enerji-hamlesi",
    "https://www.haber7.com/dunya/haber/3680948-yeni-irak-ve-suriye-ve-degisen-ortadogu",
-   "https://www.haber7.com/guncel/haber/3680950-halk-tvyi-fonlama-sorusturmasi-ece-uner-ve-deniz-bayramoglu-dahil-9-kisi-adliyede"
+   "https://www.haber7.com/guncel/haber/3680950-halk-tvyi-fonlama-sorusturmasi-ece-uner-ve-deniz-bayramoglu-dahil-9-kisi-adliyede",
+   "https://spor.haber7.com/galatasaray/haber/3680949-besiktas-maci-oncesi-galatasarayda-osimhenin-talebine-ret",
+   "https://www.haber7.com/siyaset/haber/3680952-yeni-rahsan-dilek-imamoglu-mu-olacak",
+   "https://www.haber7.com/guncel/haber/3680951-milyonlari-sevindirecek-yeni-hat-yolculuk-suresi-4-saatten-15-saate-iniyor",
+   "https://www.haber7.com/dunya/haber/3680953-hamas-israilin-ihlalleri-devam-ederse-ateskesten-cekiliriz",
+   "https://spor.haber7.com/besiktas/haber/3680954-besiktasta-galatasaray-derbisi-icin-prim-karari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680955-dolar-ve-euro-haftaya-nasil-basladi-iste-guncel-fiyatlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2393,7 +2393,8 @@
    "https://anlatilaninotesi.com.tr/20261130/asgari-ucret-maratonu-basliyor-gorusmeler-ne-zaman-baslayacak-1110687395.html",
    "https://anlatilaninotesi.com.tr/20261130/kirklarelinde-fabrikada-patlama-meydana-geldi-1110687903.html",
    "https://anlatilaninotesi.com.tr/20261130/abdde-yilin-en-yogun-seyahat-gununde-ucuslarda-aksama-yasandi-1110688494.html",
-   "https://anlatilaninotesi.com.tr/20261130/iyi-partili-ridvan-uz-13-madde-yatirimciyi-korumuyor-1110688775.html"
+   "https://anlatilaninotesi.com.tr/20261130/iyi-partili-ridvan-uz-13-madde-yatirimciyi-korumuyor-1110688775.html",
+   "https://anlatilaninotesi.com.tr/20261130/fon-sorusturmasinda-yeni-gelisme-14-supheli-daha-gozaltina-alindi-1110688746.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2433,11 +2434,6 @@
   ]
  },
  "recent_titles": [
-  "demet özdemirin düğün tarzı çok beğenildi arkasını dönünce mest etti",
-  "tarımda tarihi zirve hasıla 90 milyar dolara dayandı ihracat 30 milyar doları aştı",
-  "ahmet necdet sezer uzun bir aranın ardından görüntülendi",
-  "muhteşem yüzyılın aybigesini bir de şimdi görün aradan 15 yıl geçti",
-  "fransada büyük vahşet rakip tribünleri bastılar kadın taraftarı bile dövdüler",
   "ailelere 9 ayda dev destek tam 15 milyar 258 milyon lira analık ödeneği ödendi",
   "tolga akıştan aile pozu geldi başarısız",
   "hz musanın diktiğine inanılıyor hatayın 3 bin 600 yıllık musa ağacına yoğun ilgi",
@@ -3932,6 +3928,11 @@
   "hatayda patlamaların yaşandığı yangında atölyenin kapısını kırabilmek için zamanla yarıştılar",
   "dünyanın en değerli otomotiv şirketleri belli oldu listede 2 türk şirketi var",
   "iyi partili rıdvan uz 13 madde yatırımcıyı korumuyor",
-  "fon soruşturmasında yeni gelişme 14 şüpheli daha gözaltına alındı"
+  "fon soruşturmasında yeni gelişme 14 şüpheli daha gözaltına alındı",
+  "dolar ve euro haftaya nasıl başladı işte güncel fiyatlar",
+  "irandan yeni tehdit yüzyılın en büyük krizini yaşatacağız",
+  "14 ile son dakika kar uyarısı fırtına ile birlikte gelecek tüm hafta etkili olacak",
+  "son dakika tüik ekim ayına ait işsizlik verisini açıkladı",
+  "imamoğlunun belçikadan yeni diploma belgesi ortaya çıktı sahtecilik soruşturması başlatıldı"
  ]
 }
