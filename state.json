@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sanliurfada-2-kilo-uyusturucu-ele-gecirildi-h1586340",
-   "https://www.ensonhaber.com/boluda-10-kiz-cocugunun-mahsur-kaldigi-yolu-ormanci-anlatti-h1586341",
-   "https://www.ensonhaber.com/x-corpa-yonelik-siber-saldiri-sorusturmasinda-4-supheli-gozaltinda-h1586342",
    "https://www.ensonhaber.com/afgan-madencinin-oldukten-sonra-cesedinin-yakilmasina-iliskin-davada-yargitay-cezalari-ona-h1586343",
    "https://www.ensonhaber.com/antalyadan-papaya-554-yillik-zincir-icin-iade-cagrisi-h1586331",
    "https://www.ensonhaber.com/bagcilarda-otomobil-ile-motosiklet-carpisti-kaza-kamerada-h1586325",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/tugce-tayfurun-cocuklarinin-babasi-cezaevinde-h1586831",
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-76ya-cikti-87787-h1586832",
    "https://www.ensonhaber.com/ankarada-hafta-ortasindan-itibaren-kar-yagisi-bekleniyor-h1586833",
-   "https://www.ensonhaber.com/oyuncu-anil-altandan-dubai-45-katli-binadan-atladi-h1586834"
+   "https://www.ensonhaber.com/oyuncu-anil-altandan-dubai-45-katli-binadan-atladi-h1586834",
+   "https://www.ensonhaber.com/istanbulda-olumsuz-hava-kosullari-nedeniyle-bazi-vapur-seferleri-iptal-edildi-h1586835",
+   "https://www.ensonhaber.com/besiktas-galatasaray-muhtemel-11ler-92424-h1586836",
+   "https://www.ensonhaber.com/istanbul-uskudarda-korna-caldin-tartismasinda-surucuye-saldiri-kamerada-h1586837"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680473-abdden-son-dakika-aciklamasi-artik-bir-donanmalari-yok-uydurulmus-bir-yalan",
    "https://spor.haber7.com/basketbol/haber/3680477-potada-derbi-gunu-galatasaray-fenerbahce",
    "https://www.haber7.com/guncel/haber/3680478-egitime-adanmis-bir-omur-muallim-mahir-iz",
    "https://www.haber7.com/guncel/haber/3680479-emeklinin-bitmeyen-gecim-mucadelesi-zamlar-care-olur-mu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3680915-ilk-pakistanli-astronot-dunyaya-dondu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-bir-ilk",
    "https://www.haber7.com/dunya/haber/3680912-alaskada-art-arda-75-ve-72-buyuklugunde-depremler-tsunami-uyarisi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-ilk-petrolde-kritik-esik"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-ilk-petrolde-kritik-esik",
+   "https://www.haber7.com/guncel/haber/3680917-istanbulda-bazi-vapur-seferleri-iptal-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2426,13 +2426,6 @@
   ]
  },
  "recent_titles": [
-  "kalbim sana emanet 66 bölüm rajanın mucizevi kurtuluşu",
-  "unutulan miras yıllar sonra satılıyor değeri 177 milyon lira",
-  "dsinin 2027 bütçesinde öncelik su ve toprak kaynaklarının yönetimi olacak",
-  "yapay zeka gogolün yakılan romanını tamamladı",
-  "bilmezler ki kalbimdesin 133 bölüm imlie bebeğini kaybediyor",
-  "gazeteciler şaban sevinç ve mustafa balcı hakkında karar",
-  "beşiktaş  hapoel maçı dünyada gündem oldu israil basınında beşiktaşa skandal sözler",
   "direksiyon başında kalp ritmi dinlenme seviyesine dönemiyor",
   "mars meteoritinde daha önce rastlanmamış granat minerali bulundu",
   "muhammed salah trabzonsporu sırtlamaya devam ediyor",
@@ -3925,6 +3918,13 @@
   "adanada iki fabrikaya 2047 milyon liralık kaçak tütün operasyonu",
   "oyuncu anıl altan dubaide 45 katlı binadan atladı",
   "istanbulda olumsuz hava koşulları nedeniyle bazı vapur seferleri iptal edildi",
-  "beşiktaş  galatasaray muhtemel 11ler"
+  "beşiktaş  galatasaray muhtemel 11ler",
+  "istanbulda bazı vapur seferleri iptal edildi",
+  "istanbul üsküdarda korna çaldın tartışmasında sürücüye saldırı kamerada",
+  "altın yeni haftaya yükselişle başladı",
+  "israilin gazzeye saldırısında 5 filistinli yaralandı",
+  "babası şirketin idaresini kızına verdi miras için babasını öldürttüğü suçlamasıyla tutuklu",
+  "ispanyada 8 yıllık pedro sanchez dönemi sona erdi",
+  "donald trump ispanyada sanchezin seçimleri kaybetmesi çok güzel bir şey"
  ]
 }
