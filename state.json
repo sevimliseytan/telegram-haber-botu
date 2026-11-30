@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/okan-buruk-besiktas-derbisinde-rekor-pesinde-h1586473",
    "https://www.ensonhaber.com/eskisehirde-iki-grup-arasinda-silahli-kavga-2-yarali-h1586474",
    "https://www.ensonhaber.com/ege-universitesinde-akademisyeni-bicaklayan-saldirgan-tutuklandi-h1586475",
    "https://www.ensonhaber.com/abdulkadir-uraloglu-duyurdu-10-dakika-suren-turkeli-sehir-gecisini-15-dakikaya-dusurduk-h1586476",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/denizli-buldanda-kuyulardan-cikan-alandiz-kestanesi-satisa-hazir-h1586967",
    "https://www.ensonhaber.com/dmitri-medvedevden-boris-johnsona-trafalgar-meydaninda-asilmali-h1586968",
    "https://www.ensonhaber.com/zincir-marketlerde-satiliyordu-bu-urunler-raflardan-kaldirildi-h1586969",
-   "https://www.ensonhaber.com/hatayda-acilan-su-dolu-kuyuya-dustu-h1586970"
+   "https://www.ensonhaber.com/hatayda-acilan-su-dolu-kuyuya-dustu-h1586970",
+   "https://www.ensonhaber.com/21-yil-hurda-topladi-yillardir-kendisine-ait-olani-tesadufen-ogrendi-h1586971"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680589-turkiye-ile-derin-ittifak-suudi-uzman-munif-amas-el-harbi-yeni-uye-icin-tek-isim-geciyor",
-   "https://www.haber7.com/guncel/haber/3680590-milyonluk-konutlarin-golgesinde-tarim-yapiyor-tek-bir-amaci-var",
-   "https://www.haber7.com/dunya/haber/3680591-askeri-helikopter-yere-cakildi-peruda-8-olu",
    "https://www.haber7.com/siyaset/haber/3680592-numan-kurtulmustan-gurcistana-tepki-amacini-asan-bir-mudahale",
    "https://www.haber7.com/guncel/haber/3680593-cesme-belediye-baskani-lal-denizli-hakkinda-islem-baslatildi",
    "https://www.haber7.com/siyaset/haber/3680592-numan-kurtulmustan-yeni-partiye-cagri-emeklerini-inkar-etmis-olurlar",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681040-65-yas-ve-engelli-ayligi-alanlara-aralik-mujdesi-odeme-tarihleri-aciklandi",
    "https://www.haber7.com/yasam/haber/3681043-57-yillik-program-resmen-kaldiriliyor-kimsenin-beklemedigi-karar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681042-turkiye-ile-kanadadan-iha-hamlesi-ortak-uretim-icin-imzalar-atildi",
-   "https://www.haber7.com/guncel/haber/3681044-valilikten-yogun-yagis-sonrasi-kritik-aciklama-barajlardan-su-tahliyesi-uyarisi"
+   "https://www.haber7.com/guncel/haber/3681044-valilikten-yogun-yagis-sonrasi-kritik-aciklama-barajlardan-su-tahliyesi-uyarisi",
+   "https://www.haber7.com/dunya/haber/3681045-afrikali-genc-liderden-milli-kaynak-mesaji-kontrolu-geri-aliyoruz",
+   "https://spor.haber7.com/basketbol/haber/3681046-victor-wembanyama-40-sayi-atti-san-antonio-spurs-boston-celticsi-devirdi",
+   "https://www.haber7.com/guncel/haber/3681047-banu-parlak-hakkinda-yakalama-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1909,7 +1909,8 @@
    "https://www.mynet.com/magazin/selda-bagcan-vasiyetini-acikladi-tum-mal-varligini-vakfina-birakacak-130100607990",
    "https://www.mynet.com/magazin/harry-styles-konserinde-korkunc-kaza-fotograf-cektirirken-balkondan-asagi-dustu-130100607993",
    "https://www.mynet.com/magazin/gelinler-sofrada-bitti-mi-now-yayin-akisindan-cikarildi-130100607981",
-   "https://www.mynet.com/magazin/yalova-da-30-milyon-tl-ye-koy-evi-aldi-iddiasi-sefo-fiyati-duyunca-130100607996"
+   "https://www.mynet.com/magazin/yalova-da-30-milyon-tl-ye-koy-evi-aldi-iddiasi-sefo-fiyati-duyunca-130100607996",
+   "https://www.mynet.com/magazin/pinar-deniz-ve-selahattin-pasali-basrolde-sapkaci-kadinlar-dan-ilk-fotograflar-130100607999"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261124/trabzonu-saganak-vurdu-istinat-duvari-coktu-5-arac-hasar-gordu-1110564062.html",
@@ -2451,13 +2452,6 @@
   ]
  },
  "recent_titles": [
-  "mevlevi sema mukabelesi ve türk tasavvuf musikisi ingilterede",
-  "kuzey kıbrısta batan yolcu gemisi davasında 9 şüpheli tutuklu yargılanmak üzere cezaevine gönderildi",
-  "ünlülere uyuşturucu soruşturması test sonuçları belli oldu",
-  "türkiye kupasında kura heyecanı devlerin rakipleri belli oluyor",
-  "imamoğlu taca çıktı özel deme dirsek çevirdi siyasette yeni ittifak hazırlığı mı",
-  "abdden umman körfezinde dikkat çeken saldırı ablukayı aşmaya çalışan gemiyi vurdu",
-  "2027 bütçesi komisyonda kabul edildi",
   "cumhurbaşkanı erdoğan yarın yunanistan cumhurbaşkanı tasulas ile istanbulda görüşecek",
   "türk savunma sanayisinden ingilterede milyonlarca dolarlık hamle hedef 4 katına çıktı",
   "ergin atamandan fransızların irkçılık iddiasına çok sert cevap",
@@ -3950,6 +3944,13 @@
   "zincir marketlerde satılıyordu bu ürünler raflardan kaldırıldı",
   "valilikten yoğun yağış sonrası kritik açıklama barajlardan su tahliyesi uyarısı",
   "victor wembanyama 40 sayı attı san antonio spurs boston celticsi devirdi",
-  "hatayda açılan su dolu kuyuya düştü"
+  "hatayda açılan su dolu kuyuya düştü",
+  "banu parlak hakkında yakalama kararı",
+  "kumru belediyesi öğrencileri su sporuyla buluşturuyor",
+  "kılıçdaroğlu yeniden aday olacak mı kararını açıkladı",
+  "yunanistandan suriyeye 5 maddelik türkiye karşıtı plan",
+  "watchguarda göre bulut riski oturum açıldıktan sonra başlıyor",
+  "21 yıl hurda topladı yıllardır kendisine ait olanı tesadüfen öğrendi",
+  "pınar deniz ve selahattin paşalı başrolde şapkacı kadınlardan ilk fotoğraflar"
  ]
 }
