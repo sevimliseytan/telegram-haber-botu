@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/izmirin-iklim-avantaji-tekne-ve-yat-ihracatina-rekor-artis-getirdi-h1586408",
-   "https://www.ensonhaber.com/rizede-400-kiloluk-cay-bardagi-salincak-turistlerin-ilgi-odagi-oldu-h1586409",
-   "https://www.ensonhaber.com/nigdede-sokaklar-guvende-operasyonunda-binlerce-uyusturucu-hap-ele-gecirildi-h1586410",
-   "https://www.ensonhaber.com/denizli-merkezli-19-ilde-suc-orgutune-operasyonda-71-tutuklama-h1586411",
    "https://www.ensonhaber.com/boluda-otomobiliyle-patates-yuklu-romorka-carpti-polisleri-gorunce-kacti-h1586412",
    "https://www.ensonhaber.com/konyada-caddeden-karsiya-gecmeye-calisan-kadina-otomobil-carpti-h1586413",
    "https://www.ensonhaber.com/suriyede-732-subay-yemin-ederek-gorevlerine-basladi-h1586414",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/mersinde-10-yasinda-kanseri-yendi-h1586903",
    "https://www.ensonhaber.com/besiktas-ve-galatasaray-derbiyi-nasil-kazanir-h1586904",
    "https://www.ensonhaber.com/besiktas-galatasaray-derbisi-canli-yayin-bilgileri-osimhen-ve-leao-oynayacak-mi-h1586905",
-   "https://www.ensonhaber.com/gabarda-petrol-uretimi-75-milyon-varili-asti-2027-hedefi-gunluk-160-bin-varil-h1586906"
+   "https://www.ensonhaber.com/gabarda-petrol-uretimi-75-milyon-varili-asti-2027-hedefi-gunluk-160-bin-varil-h1586906",
+   "https://www.ensonhaber.com/adanada-kacak-tutun-mamulleri-ureten-iki-fabrikaya-operasyon-h1586902",
+   "https://www.ensonhaber.com/sosyal-medya-dolandiricilarinin-yeni-tuzagi-yas-dogrulamasi-h1586907",
+   "https://www.ensonhaber.com/enerji-ithalatinda-yuzde-721lik-artis-h1586908",
+   "https://www.ensonhaber.com/mardinde-kripto-para-uretilen-barakaya-kacak-elektrik-baskini-240-hanenin-tuketimine-es-de-h1586909"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680534-letonyada-dehset-anlari-kamerada-raylarda-kosarken-trenle-burun-buruna-geldi",
-   "https://www.haber7.com/siyaset/haber/3680535-yeniden-refah-partili-meclis-uyesi-ve-70-kisi-ak-partiye-katildi",
    "https://www.haber7.com/siyaset/haber/3680536-adaylik-iddialarina-carpici-cevap-abdullah-gulun-destekledigi-aday-erdogan",
    "https://www.haber7.com/siyaset/haber/3680536-abdullah-gul-ile-ilgili-iddialara-carpici-cevap-destekledigi-aday-erdogan",
    "https://ekonomi.haber7.com/ekonomi/haber/3680538-turistik-erzurum-kars-bolgesel-treni-icin-bilet-satislari-basliyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/ulkede-bugun/haber/3680982-adanada-ilginc-vasiyet-annesinden-kaldi",
    "https://www.haber7.com/guncel/haber/3680983-ankarada-ego-otobusu-tira-carpti-9-yarali",
    "https://spor.haber7.com/spor/haber/3680984-besiktastan-derbi-oncesi-ilk-paylasim-geldi",
-   "https://www.haber7.com/guncel/haber/3680985-ankarada-ego-otobusu-tira-carparak-tarlaya-uctu-9-kisi-yaralandi"
+   "https://www.haber7.com/guncel/haber/3680985-ankarada-ego-otobusu-tira-carparak-tarlaya-uctu-9-kisi-yaralandi",
+   "https://www.haber7.com/yasam/haber/3680987-yilda-sadece-5-kilo-uretiliyor-kilosu-60-bin-lira-turkiyede-sadece-tek-bir-yerde-var",
+   "https://spor.haber7.com/spor/haber/3680988-119-yil-sonra-gelen-sampiyonluk-coskusu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2444,10 +2444,6 @@
   ]
  },
  "recent_titles": [
-  "abd hava kuvvetlerine siber saldırı saldırganlar bulut bilişim platformuna sızdı",
-  "türkiyenin 2040 enerji vizyonu türkiye 70 yıl sonra nükleer hayaline kavuşmuş olacak",
-  "motogpnin şampiyon pilotu marc marquez emekliliğini duyurdu",
-  "katy perry ve justin trudeau çifti macron ile bir araya geldi",
   "gazprom avrupada doğal gaz fiyatlarının artmaya devam etmesini bekliyor",
   "fenerbahçe maçı sonrası ukraynada arda turana büyük şok",
   "trump yönetiminde güvenlik önlemleri artırıldı kabine üyeleri askeri üslere taşınıyor",
@@ -3943,6 +3939,10 @@
   "gabarda petrol üretimi 75 milyon varili aştı cari açığa 6 milyar dolarlık katkı",
   "sosyal medya dolandırıcılarının yeni tuzağı yaş doğrulaması",
   "enerji ithalatında yüzde 721lik artış",
-  "yazar fatih yüksel bir şehri anlamak için görünmeyen yüzünü incelemek gerekir"
+  "yazar fatih yüksel bir şehri anlamak için görünmeyen yüzünü incelemek gerekir",
+  "119 yıl sonra gelen şampiyonluk coşkusu",
+  "türkiyenin petrol haritası genişliyor üretimde çifte hamle işte günlük güncel rakamlar",
+  "mardinde kripto para üretilen barakaya kaçak elektrik baskını 240 hanenin tüketimine eş değer",
+  "göztepe  trabzonspor muhtemel 11ler"
  ]
 }
