@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/izmirde-silahli-kavgada-4-kisi-yaralandi-h1586514",
    "https://www.ensonhaber.com/istanbulda-bisikletle-kiz-cocuklarini-takip-edip-taciz-eden-supheli-yakalandi-h1586515",
    "https://www.ensonhaber.com/adiyamanda-kazara-kendini-vuran-cocuk-hayatini-kaybetti-h1586516",
    "https://www.ensonhaber.com/zonguldakta-ataturk-bustunu-calan-2-supheli-tutuklandi-h1586517",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ispanyadaki-secim-depremi-euroyu-vurdu-h1587008",
    "https://www.ensonhaber.com/ozgur-ozel-imamoglu-diplomasini-belcikadan-aldi-h1587009",
    "https://www.ensonhaber.com/turk-dunyasinda-siber-guvenlik-alaninda-ortak-kurumsal-yapi-olusturulacak-h1587010",
-   "https://www.ensonhaber.com/arnavutkoy-belediyesinden-ogrencilere-90-milyon-tllik-burs-destegi-h1587011"
+   "https://www.ensonhaber.com/arnavutkoy-belediyesinden-ogrencilere-90-milyon-tllik-burs-destegi-h1587011",
+   "https://www.ensonhaber.com/turkiyenin-ham-celik-uretimi-332-milyon-tona-ulasti-h1587012"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680632-aydinda-cinsel-istismar-iddiasiyla-4-cocuk-tutuklandi",
-   "https://spor.haber7.com/spor/haber/3680625-batumdaki-olaylar-fitili-atesledi-filistin-destegi-tum-statlara-yayiliyor",
    "https://spor.haber7.com/super-lig/haber/3680622-gaziantep-fk-amed-canli",
    "https://www.haber7.com/medya/haber/3680633-siyasetin-nabzi-baskent-kulisinde-atiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3680634-gaziantepli-ciftcilere-5-yilda-yuzde-yuz-hibe-215-milyon-litre-mazot-dagitildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681088-ormanlik-alanda-korkunc-olay-27-yasindaki-genc-olu-bulundu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681089-manchester-citynin-yildizi-hocasina-tepki-gosterdi-arsenal-macinda-kadro-disi-kaldi",
    "https://www.haber7.com/medya/haber/3681090-asiyede-gercekler-asiyeye-ulasacak-mi-gelen-kadin-herkesi-korkutuyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681091-bakan-kurum-mujdeyi-verdi-istanbulda-yillardir-beklenen-imar-sorunu-cozuldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681091-bakan-kurum-mujdeyi-verdi-istanbulda-yillardir-beklenen-imar-sorunu-cozuldu",
+   "https://www.haber7.com/tekirdag/3681011-tekirdagda-kan-donduran-olay-haliya-sarili-erkek-cesedi-bulundu",
+   "https://spor.haber7.com/fenerbahce/haber/3681092-emre-belozoglunun-yuzunu-gulduren-gelisme-yildiz-isim-aylar-sonra-antrenmana-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1915,10 +1915,10 @@
    "https://www.mynet.com/magazin/6-ayda-19-kilo-verdi-lauren-goodger-hedefini-acikladi-130100607984",
    "https://www.mynet.com/magazin/750-bin-tl-ye-estetik-yaptirmisti-nagihan-dan-gecim-sikintisi-itirafi-130100608005",
    "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608008",
-   "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608011"
+   "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608011",
+   "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/bati-medyasi-abd-cin-ve-onlarca-diger-ulke-icin-gumruk-vergilerini-artirmaya-hazirlaniyor-1110561859.html",
    "https://anlatilaninotesi.com.tr/20261124/cumhurbaskani-erdogan-ogretmenler-gununu-tebrik-ediyorum-1110561989.html",
    "https://anlatilaninotesi.com.tr/20261124/kalp-krizinin-sessiz-habercileri-belirtiler-30-yil-oncesinden-ortaya-cikabiliyor-1110561643.html",
    "https://anlatilaninotesi.com.tr/20261124/rizeden-sonra-trabzonda-da-goruldu-dereler-kirmiziya-burundu-1110561501.html",
@@ -2417,7 +2417,8 @@
    "https://anlatilaninotesi.com.tr/20261130/kremlinden-ispanya-aciklamasi-isbirligi-isteyen-herkesle-isbirligine-haziriz-1110697525.html",
    "https://anlatilaninotesi.com.tr/20261130/aymden-milyonlari-ilgilendiren-kidem-tazminati-tavan-karari-1110697687.html",
    "https://anlatilaninotesi.com.tr/20261130/tek-irak-turkiye-acisindan-daha-kiymetli-suriye-modeli-dogru-bir-benzetme-degil-1110697864.html",
-   "https://anlatilaninotesi.com.tr/20261130/uzmani-uyardi-kar-yagisi-3-gun-surebilir-okullar-tatil-olabilir--1110698051.html"
+   "https://anlatilaninotesi.com.tr/20261130/uzmani-uyardi-kar-yagisi-3-gun-surebilir-okullar-tatil-olabilir--1110698051.html",
+   "https://anlatilaninotesi.com.tr/20261130/turk-is-acikladi-aclik-siniri-39-bin-508-liraya-yoksulluk-siniri-128-bin-690-liraya-yukseldi-1110698200.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2453,15 +2454,11 @@
    "https://www.turkiyehaberajansi.com/4-isim-ak-parti-ye-katildi-ibb-meclisi-nde-sandalye-dagilimi-degisti/131956/",
    "https://www.turkiyehaberajansi.com/imamoglu-nun-diplomasinin-iptali-kesinlesti-danistay-son-sozu-soyledi/131955/",
    "https://www.turkiyehaberajansi.com/candan-yuceer-in-makaminda-erdogan-fotografi/131954/",
-   "https://www.turkiyehaberajansi.com/mansur-yavas-tan-cumhurbaskani-adayligi-aciklamasi/131953/"
+   "https://www.turkiyehaberajansi.com/mansur-yavas-tan-cumhurbaskani-adayligi-aciklamasi/131953/",
+   "https://www.turkiyehaberajansi.com/kades-ile-2026-yilinda-yaklasik-2-bin-400-ihbar/131957/"
   ]
  },
  "recent_titles": [
-  "spkdan 55 milyon liralık ceza 116 kişi ve kuruluşa işlem yasağı",
-  "kartal belediyesine yönelik soruşturmada 10 şüpheli tutuklandı",
-  "biri ısırmaya çalıştı biri yumruk attı canlı yayındaki o anlar gündem oldu",
-  "şehitlere hakaret eden şüpheli tutuklandı",
-  "düzcede kış masalı topuk yaylası beyaza büründü",
   "kassoum ouattaranın filistine desteği gazzede duvara taşındı",
   "hatayda canlı yayında şehitlere küfreden şüpheli tutuklandı",
   "chpdeki anketten ak parti birinci çıktı yeni partide işler tersine döndü",
@@ -3956,6 +3953,11 @@
   "arnavutköy belediyesinden öğrencilere 90 milyon tllik burs desteği",
   "tek irak türkiye açısından daha kıymetli suriye modeli doğru bir benzetme değil",
   "bakan kurum müjdeyi verdi istanbulda yıllardır beklenen imar sorunu çözüldü",
-  "uzmanı uyardı kar yağışı 3 gün sürebilir okullar tatil olabilir"
+  "uzmanı uyardı kar yağışı 3 gün sürebilir okullar tatil olabilir",
+  "emre belözoğlunun yüzünü güldüren gelişme yıldız isim aylar sonra antrenmana çıktı",
+  "türkiyenin ham çelik üretimi 332 milyon tona ulaştı",
+  "ricky gervaisin servetindeki dudak uçuklatan artış kazancının sırrı ortaya çıktı",
+  "türkiş açıkladı açlık sınırı 39 bin 508 liraya yoksulluk sınırı 128 bin 690 liraya yükseldi",
+  "kades ile 2026 yılında yaklaşık 2 bin 400 ihbar"
  ]
 }
