@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/artvinde-kilosu-60-bin-tl-olan-yesil-bala-talep-cok-h1586602",
    "https://www.ensonhaber.com/adiyamanda-silahli-kavga-h1586603",
    "https://www.ensonhaber.com/bayburtta-kis-uykusuna-yatmayan-anne-ve-yavru-ayilar-kamerada-h1586604",
    "https://www.ensonhaber.com/trabzonda-yapay-zekayla-profesorun-sesini-taklit-edip-sahte-surup-sattilar-h1586605",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sungurlu-belediyespor-basantrenor-okan-demirbas-ile-vedalasti-h1587095",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-akdeniz-universitesi-rektoru-ozlenen-ozkani-kabul-etti-h1587096",
    "https://www.ensonhaber.com/istanbul-ve-kocaelinde-silahli-saldiri-ile-kundaklama-olayina-iliskin-2-gozalti-h1587097",
-   "https://www.ensonhaber.com/besiktastan-galatasaray-maci-oncesi-filistine-destek-h1587098"
+   "https://www.ensonhaber.com/besiktastan-galatasaray-maci-oncesi-filistine-destek-h1587098",
+   "https://www.ensonhaber.com/istanbulda-etkili-olan-firtina-agaci-devirdi-h1587099"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680723-polise-buyuk-mujde-89-yillik-kanun-degisiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680724-tedarik-sureci-52-haftaya-kadar-uzadi-fiyatlar-altust-oldu-buyuk-artis",
    "https://ekonomi.haber7.com/ekonomi/haber/3680725-imfnin-giremedigi-13-ulke-aciklandi-avrupa-ve-afrikadan-ulkeler-sasirtti",
    "https://www.haber7.com/yasam/haber/3680726-300-metre-derinlikte-dunyaya-gelen-ilginc-canli-yilan-baligi-iste-dikkat-ceken-dongu",
    "https://www.haber7.com/dunya/haber/3680727-suudi-arabistanda-kritik-noktalar-hedef-alindi-son-48-saatte-5-saldiri",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681159-iskele-arizalandi-metrelerce-yukseklikte-asili-kaldilar-4-isci-boyle-kurtarildi",
    "https://www.haber7.com/guncel/haber/3681156-halk-tv-sorusturmasinda-6-kisiye-tutuklama-talebi-ece-unere-ev-hapsi-talebi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681160-bakan-simsek-londrada-yatirimcilar-ve-msci-yetkilileriyle-bir-araya-gelecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681161-turk-ve-uluslararasi-yatirimcilar-londrada-bir-araya-geldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681161-turk-ve-uluslararasi-yatirimcilar-londrada-bir-araya-geldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681162-turkiyenin-ham-celik-uretimi-10-ayda-yuzde-6-yukselisle-332-milyon-tona-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681163-borsada-temettu-takvimi-26-sirketin-odeme-tarihi-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,10 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "antalyada kan donduran olay ölmeden önce katilinin adını verdi",
-  "insan yaşadığı müddetçe talebedir ilim yayma cemiyetinde öğrencilerle sohbetimiz",
-  "gürcistanda gerginlik hapoel beershevalı taraftar beşiktaşlılar arasında atkı açtı",
-  "istiklal caddesindeki görüntüleri gündem olmuştu istiklalin gülü konuştu",
   "deprem enkazından yayılan tozlarda ağır metal mikroplastik ve asbest tespit edildi",
   "bolu yedigöllerde mahsur kaldıktan sonra ulaşılan aracın güzergahı görüntülendi",
   "milli sinema günleri rami kütüphanesinde sinemaseverleri buluşturuyor",
@@ -3959,6 +3955,10 @@
   "bakan şimşek londrada yatırımcılar ve msci yetkilileriyle bir araya gelecek",
   "türk ve uluslararası yatırımcılar londrada bir araya geldi",
   "türkiyenin ham çelik üretimi 10 ayda yüzde 6 yükselişle 332 milyon tona çıktı",
-  "beşiktaştan galatasaray maçı öncesi filistine destek"
+  "beşiktaştan galatasaray maçı öncesi filistine destek",
+  "borsada temettü takvimi 26 şirketin ödeme tarihi belli oldu",
+  "salah  muci iş birliği fırtına izmirde esti",
+  "kripto para borsasına siber saldırı 190 bin kullanıcının bilgileri çalındı",
+  "istanbulda etkili olan fırtına ağacı devirdi"
  ]
 }
