@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sakarya-merkezli-yasa-disi-bahis-operasyonlari-81-supheli-tutuklandi-h1586487",
    "https://www.ensonhaber.com/boluda-yasanan-olayla-ilgili-sosyal-medya-paylasimlari-hakkinda-sorusturma-h1586488",
    "https://www.ensonhaber.com/abdde-indirim-gununde-magazalar-onunde-uzun-kuyruklar-olustu-h1586489",
    "https://www.ensonhaber.com/chpden-asgari-ucret-icin-52-bin-tl-onerisi-temmuz-ayinda-da-zam-yapilmali-h1586490",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kassoum-ouattaranin-hareketi-yayilmaya-basladi-h1586981",
    "https://www.ensonhaber.com/tuncelide-21-koy-yolu-ulasima-kapandi-h1586982",
    "https://www.ensonhaber.com/nevsehirde-sobadan-sizan-gazdan-zehirlendiler-1-kisi-oldu-3-kisi-hastaneye-kaldirildi-h1586983",
-   "https://www.ensonhaber.com/trump-yeni-hukumet-kurulmadan-israil-irana-saldiri-baslatmamali-h1586984"
+   "https://www.ensonhaber.com/trump-yeni-hukumet-kurulmadan-israil-irana-saldiri-baslatmamali-h1586984",
+   "https://www.ensonhaber.com/kutahyada-kacak-kazi-yapan-11-supheli-yakalandi-h1586985"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680607-binancein-kurucusu-zhaodan-guvenlik-ittifaki-onerisi",
    "https://www.haber7.com/guncel/haber/3680608-canakkalede-milyarlik-vurgun-sevgiliye-ask-plakali-arac-yengeye-otel-enisteye",
    "https://www.haber7.com/guncel/haber/3680606-kurye-adresi-bulamadigi-icin-kadini-yumruklayarak-bayiltti-iddiasi-iste-dehset-anlari",
    "https://www.haber7.com/guncel/haber/3680609-gurcu-vatandastan-tamazasviliye-sert-tepki-turk-bakana-acikca-yalan-soyledi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3681061-ahmet-turk-omrumun-sonlarindayim-diyerek-tek-arzusunu-acikladi",
    "https://spor.haber7.com/super-lig/haber/3680965-super-ligde-yeni-yayinci-belli-oluyor-kuluplerin-beklentisi-500-milyon-5-sirket-yarista",
    "https://www.haber7.com/dunya/haber/3681063-trumptan-netanyahuya-veto-irana-saldirma",
-   "https://www.haber7.com/dunya/haber/3681064-israil-kuzey-afrika-ulkesiyle-anlasti-ordular-birlikte-calisacak"
+   "https://www.haber7.com/dunya/haber/3681064-israil-kuzey-afrika-ulkesiyle-anlasti-ordular-birlikte-calisacak",
+   "https://www.haber7.com/guncel/haber/3681065-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1911,7 +1911,8 @@
    "https://www.mynet.com/magazin/gelinler-sofrada-bitti-mi-now-yayin-akisindan-cikarildi-130100607981",
    "https://www.mynet.com/magazin/yalova-da-30-milyon-tl-ye-koy-evi-aldi-iddiasi-sefo-fiyati-duyunca-130100607996",
    "https://www.mynet.com/magazin/pinar-deniz-ve-selahattin-pasali-basrolde-sapkaci-kadinlar-dan-ilk-fotograflar-130100607999",
-   "https://www.mynet.com/magazin/cagatay-ulusoy-un-yeni-dizisi-esref-tek-icin-tarih-belli-oldu-130100608002"
+   "https://www.mynet.com/magazin/cagatay-ulusoy-un-yeni-dizisi-esref-tek-icin-tarih-belli-oldu-130100608002",
+   "https://www.mynet.com/magazin/6-ayda-19-kilo-verdi-lauren-goodger-hedefini-acikladi-130100607984"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261124/diyarbakirda-bir-magarada-cok-sayida-insan-kafatasi-ve-kemigi-bulundu-sorusturma-baslatildi-1110563566.html",
@@ -2453,8 +2454,6 @@
   ]
  },
  "recent_titles": [
-  "boluda 10 çocuk ve 3 personeli taşıyan araçla irtibat kesildi arama kurtarma çalışması başlatıldı",
-  "adanada tavuk döner yiyen 25 öğrenci hastanelik oldu",
   "ibb meclisinde ak partiye 4 yeni katılım sandalye sayısı değişti",
   "rize taraftarından beşiktaş ve filistine destek benzer pankart açıldı",
   "galatasarayın milli yıldızı yunus akgün evlendi",
@@ -3952,6 +3951,8 @@
   "trumptan netanyahuya veto irana saldırma",
   "israil kuzey afrika ülkesiyle anlaştı ordular birlikte çalışacak",
   "trump yeni hükümet kurulmadan israil irana saldırı başlatmamalı",
-  "kütahyada kaçak kazı yapan 11 şüpheli yakalandı"
+  "kütahyada kaçak kazı yapan 11 şüpheli yakalandı",
+  "torununa vurduğu terlik silah sayılan kadına para cezası",
+  "6 ayda 19 kilo verdi lauren goodger hedefini açıkladı"
  ]
 }
