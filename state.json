@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fenerbahce-duyurdu-maltepedeki-stadyum-projesi-icn-resmi-teklif-almadik-h1586482",
-   "https://www.ensonhaber.com/kisisel-bakim-harcamalarinda-kadin-ve-erkek-arasinda-ucurum-var-h1586483",
-   "https://www.ensonhaber.com/boluda-10-kiz-cocugu-ve-3-personelin-kayboldugu-olayla-ilgili-teftis-baslatildi-h1586484",
    "https://www.ensonhaber.com/tuncelide-rahatsizlanan-surucuye-trafik-polisleri-yardim-etti-h1586485",
    "https://www.ensonhaber.com/donald-trump-f-16-pilotuna-sordu-dunyanin-en-iyi-savas-ucagi-hangisi-h1586486",
    "https://www.ensonhaber.com/sakarya-merkezli-yasa-disi-bahis-operasyonlari-81-supheli-tutuklandi-h1586487",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/kastamonuda-yagmur-nedeniyle-yollar-gole-dondu-h1586976",
    "https://www.ensonhaber.com/gunduz-kusaklarinda-pes-pese-final-iki-program-birden-bitirildi-h1586977",
    "https://www.ensonhaber.com/esnaf-vergi-yapilandirmasindan-memnun-h1586978",
-   "https://www.ensonhaber.com/kirmizi-bultenle-aranan-6-suclu-dahil-8-kisi-gurcistandan-iade-edildi-h1586979"
+   "https://www.ensonhaber.com/kirmizi-bultenle-aranan-6-suclu-dahil-8-kisi-gurcistandan-iade-edildi-h1586979",
+   "https://www.ensonhaber.com/samsunda-trafikte-cikan-tartismada-iki-surucu-yaralandi-h1586980",
+   "https://www.ensonhaber.com/kassoum-ouattaranin-hareketi-yayilmaya-basladi-h1586981",
+   "https://www.ensonhaber.com/tuncelide-21-koy-yolu-ulasima-kapandi-h1586982"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680604-yemin-ederek-gorevlerine-basladilar-suriyedeki-torende-turk-yapimi-kcr556-detayi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680603-bakan-kacir-bilisim-vadisi-ekol-42-yazilim-okulu-egitim-yolculugunu-sirkecide-surdurecek",
    "https://www.haber7.com/guncel/haber/3680605-istanbulda-elektrik-kesintisi-gece-yarisi-baslayacak-saatler-surecek",
    "https://www.haber7.com/guncel/haber/3680606-kurye-adresi-bulamadigi-icin-kadini-yumruklayarak-bayiltti-iddiasi-dehset-anlari-kamera",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681057-gurcistandan-turkiyeye-8-suclu-iade-edildi-6si-kirmizi-bultenle-araniyordu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681060-rekor-hasat-piyasayi-hareketlendirdi-ureticilerden-2-maddelik-destek-cagrisi",
    "https://spor.haber7.com/fenerbahce/haber/3681059-acun-ilicali-aziz-yildirim-cekismesinde-kazanan-belli-oldu",
-   "https://www.haber7.com/dunya/haber/3681062-abd-irana-ait-deniz-aracini-vurdu"
+   "https://www.haber7.com/dunya/haber/3681062-abd-irana-ait-deniz-aracini-vurdu",
+   "https://www.haber7.com/siyaset/haber/3681061-ahmet-turk-omrumun-sonlarindayim-diyerek-tek-arzusunu-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2453,8 +2453,6 @@
   ]
  },
  "recent_titles": [
-  "pfdkdan beşiktaş ve fenerbahçeye ceza",
-  "35 kalite kongresi ortak ritim temasıyla gerçekleştirildi",
   "denizlide evinde bağlı halde ölü bulunmuştu darp edilip boğulduğu ortaya çıktı 3 kişi tutuklandı",
   "bakanlık açıkladı boluya geziye giden 10 kız çocuğu ile 3 personel kayıp",
   "rizespor kasımpaşayı 901de yıktı",
@@ -3952,6 +3950,8 @@
   "ahmet türk ömrümün sonlarındayım diyerek tek arzusunu açıkladı",
   "kırmızı bültenle ve ulusal seviyede aranan 8 suçlu türkiyeye getirildi",
   "samsunda trafikte çıkan tartışmada iki sürücü yaralandı",
-  "kassoum ouattaranın hareketi yayılmaya başladı"
+  "kassoum ouattaranın hareketi yayılmaya başladı",
+  "tuncelide 21 köy yolu ulaşıma kapandı",
+  "nevşehirde sobadan sızan gazdan zehirlendiler 1 kişi öldü 3 kişi hastaneye kaldırıldı"
  ]
 }
