@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cesme-belediye-baskani-lal-denizli-hakkinda-islem-baslatildi-h1586471",
    "https://www.ensonhaber.com/boluda-minibusun-uzerinde-kizlarin-camurlu-el-izleri-cabalari-kurtarmaya-yetmemis-h1586472",
    "https://www.ensonhaber.com/okan-buruk-besiktas-derbisinde-rekor-pesinde-h1586473",
    "https://www.ensonhaber.com/eskisehirde-iki-grup-arasinda-silahli-kavga-2-yarali-h1586474",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/istanbulda-kopegi-komsunun-kopegini-olduren-banu-parlak-icin-yakalama-karari-h1586965",
    "https://www.ensonhaber.com/ingiliz-savunma-sanayisinde-kriz-hukumet-cagri-yapti-h1586966",
    "https://www.ensonhaber.com/denizli-buldanda-kuyulardan-cikan-alandiz-kestanesi-satisa-hazir-h1586967",
-   "https://www.ensonhaber.com/dmitri-medvedevden-boris-johnsona-trafalgar-meydaninda-asilmali-h1586968"
+   "https://www.ensonhaber.com/dmitri-medvedevden-boris-johnsona-trafalgar-meydaninda-asilmali-h1586968",
+   "https://www.ensonhaber.com/zincir-marketlerde-satiliyordu-bu-urunler-raflardan-kaldirildi-h1586969"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kitap/haber/3680584-istanbulun-tarihine-isik-tutan-calisma-antikcagdan-xxi-yuzyila-buyuk-istanbul-tarihi",
-   "https://www.haber7.com/medya/haber/3680586-asiyede-gercege-yaklasiyor-duyduklari-karsisinda-ne-yapacak",
-   "https://www.haber7.com/otomobil/haber/3673817-arabalarda-bir-devir-kapaniyor-100-yillik-parca-tarihe-karisiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3680587-roketsan-gozunu-samsuna-cevirdi-340-donumluk-yatirim-hazirligi",
    "https://spor.haber7.com/galatasaray/haber/3680588-burak-elmastan-galatasaray-itiraflari-ve-okan-buruk-sozleri-serefsizlik",
    "https://www.haber7.com/dunya/haber/3680589-turkiye-ile-derin-ittifak-suudi-uzman-munif-amas-el-harbi-yeni-uye-icin-tek-isim-geciyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3681036-myanmarda-ogrencileri-tasiyan-otobus-kazasinda-24-kisi-oldu-14-kisi-yaralandi",
    "https://www.haber7.com/guncel/haber/3681038-ak-parti-istanbul-il-baskani-ozdemir-vefatinin-17nci-yilinda-ahmet-ulucayi-andi",
    "https://www.haber7.com/guncel/haber/3681037-izmirdeki-kurye-gerilimi-kamerada-burada-ayakta-beklemek-yasak-deyip-cikardilar",
-   "https://www.haber7.com/dunya/haber/3681039-new-yorkta-binanin-coktugu-anlar-8-kisinin-oldugu-facianin-goruntuleri-ortaya-cikti"
+   "https://www.haber7.com/dunya/haber/3681039-new-yorkta-binanin-coktugu-anlar-8-kisinin-oldugu-facianin-goruntuleri-ortaya-cikti",
+   "https://www.haber7.com/dunya/haber/3681041-hindistanda-feci-kaza-kamerada-iki-suvnin-carptigi-motosikletli-havaya-savruldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681040-65-yas-ve-engelli-ayligi-alanlara-aralik-mujdesi-odeme-tarihleri-aciklandi",
+   "https://www.haber7.com/yasam/haber/3681043-57-yillik-program-resmen-kaldiriliyor-kimsenin-beklemedigi-karar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2451,11 +2451,6 @@
   ]
  },
  "recent_titles": [
-  "fon tasfiyesinde yeni dönem ödeme bekleyenleri ilgilendiren gelişme",
-  "27 kişiye mezar olmuştu girnedeki gemi faciasında ilk karar",
-  "ünlülere yönelik uyuşturucu soruşturması deniz çakır özcan deniz ve burcu özberkin uyuşturucu testleri negatif çıktı",
-  "düğün hazırlığında gerilim ve evliliğin ilk sınavları ülkede hayatta",
-  "bahçelievler kitap fuarı bir milyon kitapla kapılarını açtı",
   "durmuşun rotası bu hafta afrikayı gösteriyor",
   "gündüz gece izmir ve ispartadan renkli görüntülerle kanal 7de",
   "türkiye beşiktaş için tek yumruk oldu senegalli komedyen mustinin sözleri gündem oldu",
@@ -3950,6 +3945,11 @@
   "filipinlerin eski devlet başkanı duterte insanlığa karşı suçlardan yargılanmaya başladı",
   "new yorkta binanın çöktüğü anlar 8 kişinin öldüğü facianın görüntüleri ortaya çıktı",
   "hindistanda feci kaza kamerada iki suvnin çarptığı motosikletli havaya savruldu",
-  "65 yaş ve engelli aylığı alanlara aralık müjdesi ödeme tarihleri açıklandı"
+  "65 yaş ve engelli aylığı alanlara aralık müjdesi ödeme tarihleri açıklandı",
+  "57 yıllık program resmen kaldırılıyor kimsenin beklemediği karar",
+  "türkiye ile kanadadan iha hamlesi ortak üretim için imzalar atıldı",
+  "valilik uyardı barajlardan su tahliyesi yapılabilir",
+  "afrikalı genç liderden milli kaynak mesajı kontrolü geri alıyoruz",
+  "zincir marketlerde satılıyordu bu ürünler raflardan kaldırıldı"
  ]
 }
