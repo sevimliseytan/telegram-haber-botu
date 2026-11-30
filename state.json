@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-iscilerin-yonelik-soylemler-sonrasi-bakanlik-harekete-gecti-h1586500",
-   "https://www.ensonhaber.com/binyamin-netanyahu-basbakanlik-israrindan-vazgecti-h1586501",
-   "https://www.ensonhaber.com/ibrahim-yumaklidan-umit-ozlaleye-yalan-ve-iftiralariniza-karsi-gercekler-su-sekildedir-h1586502",
    "https://www.ensonhaber.com/arnavutluk-savas-alanina-dondu-tiranda-gostericiler-ile-polis-catisti-h1586503",
    "https://www.ensonhaber.com/adiyamanda-calisirken-yorgun-mermi-isabet-etti-h1586504",
    "https://www.ensonhaber.com/adiyamanda-iki-grup-arasindaki-kavgada-2-kisi-yaralandi-12937-h1586505",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994",
    "https://www.ensonhaber.com/aydindaki-operasyonda-34-aranan-sahis-yakalandi-h1586995",
    "https://www.ensonhaber.com/gazzede-hayatini-kaybedenlerin-sayisi-74-bin-795e-yukseldi-h1586996",
-   "https://www.ensonhaber.com/kirmizi-kayalarda-buldu-degeri-altini-unutturdu-h1586997"
+   "https://www.ensonhaber.com/kirmizi-kayalarda-buldu-degeri-altini-unutturdu-h1586997",
+   "https://www.ensonhaber.com/cevdet-yilmaz-is-dunyasi-temsilcileriyle-bulustu-h1586998",
+   "https://www.ensonhaber.com/rapor-yayimlandi-turkiye-2050ye-kadar-5-basamak-yukselecek-h1586999",
+   "https://www.ensonhaber.com/ozlem-denizmen-damat-alirken-kredi-notuna-bakin-h1587000"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3680612-cumhurbaskani-erdoganin-yunan-mevkidasi-tasulas-ile-gorustu",
-   "https://spor.haber7.com/ikinci-lig/haber/3680621-bursaspordan-deplasmanda-kritik-kayip-1-ligde-lider-degisebilir",
-   "https://spor.haber7.com/super-lig/haber/3680622-gaziantep-fk-amed-ilk-11ler-belli-oldu",
    "https://www.haber7.com/siyaset/haber/3680612-cumhurbaskani-erdogan-yunan-mevkidasi-tasulas-ile-gorustu",
    "https://www.haber7.com/3sayfa/haber/3680623-10-yasindaki-gazinin-feci-olumu-kolunu-yem-karma-makinesine-kaptirdi",
    "https://www.haber7.com/dunya/haber/3680620-iranda-sunni-din-adamina-suikast",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681075-is-dunyasiyla-kritik-ekonomi-zirvesi-bakan-bolat-toplantinin-detaylarini-paylasti",
    "https://spor.haber7.com/fenerbahce/haber/3681077-aziz-yildirimdan-camiaya-umut-dolu-sozler",
    "https://spor.haber7.com/ikinci-lig/haber/3681078-besiktasli-futbolcu-outtara-ornek-oldu-5-1lik-macta-filistin-ve-gazzeye-selam",
-   "https://www.haber7.com/dunya/haber/3681079-47-yillik-suphe-fransiz-bakanin-mezari-acildi"
+   "https://www.haber7.com/dunya/haber/3681079-47-yillik-suphe-fransiz-bakanin-mezari-acildi",
+   "https://www.haber7.com/dunya/haber/3681055-yunan-basini-sasti-kaldi-ankaradan-f-35-icin-stratejik-s-400-formulu",
+   "https://www.haber7.com/mardin/3681080-bedriye-5inci-kattan-duserek-olmustu-esine-haksiz-tahrik-indirimiyle-20-yil-hapis",
+   "https://www.haber7.com/dunya/haber/3681081-japon-itfaiyeci-celik-burunlu-botla-meslektasina-saldirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2455,9 +2455,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul beykozda hatalı sollama nedeniyle otomobiller çarpıştı",
-  "boluda düştüğü traktörün altında kalan şahıs öldü",
-  "yunus akgünün mutlu günü nikahına futbol dünyası akın etti",
   "istanbul soğuk ve yağışlı havanın etkisine giriyor",
   "türkiye kardeş ülkede iha merkezi açacak tarih verip duyurdular",
   "imf türkiye zorlu bir yılla karşı karşıya kaldı",
@@ -3954,6 +3951,9 @@
   "bedriye 5inci kattan düşen ölmüştü eşine haksız tahrik indirimiyle 20 yıl hapis",
   "kırmızı kayalarda buldu değeri altını unutturdu",
   "cevdet yılmaz iş dünyası temsilcileriyle buluştu",
-  "rapor yayımlandı türkiye 2050ye kadar 5 basamak yükselecek"
+  "rapor yayımlandı türkiye 2050ye kadar 5 basamak yükselecek",
+  "japon itfaiyeci çelik burunlu botla meslektaşına saldırdı",
+  "özlem denizmen damat alırken kredi notuna bakın",
+  "boşanma iddiaları vardı selahattin paşalı ve ailesinden yeni kare geldi"
  ]
 }
