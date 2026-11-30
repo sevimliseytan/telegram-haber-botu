@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatayda-2-milyon-tllik-vurgun-yapan-maskeli-hirsizlarin-oyununu-polis-bozdu-h1586389",
-   "https://www.ensonhaber.com/fenerbahcede-erzurumspor-fk-ilk-11i-sekilleniyor-h1586390",
    "https://www.ensonhaber.com/aselsanin-antidot-sistemi-10-bin-saatlik-ucus-suresini-geride-birakti-h1586391",
    "https://www.ensonhaber.com/hatay-stadindaki-onarim-calismalarinda-sona-gelindi-h1586392",
    "https://www.ensonhaber.com/sarigul-sorusturmasinda-ozgur-ozel-ve-4-isim-icin-fezleke-duzenlemesi-h1586393",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/dogurmak-icin-gun-saymaya-devam-alina-bozdan-hamilelik-kareleri-h1586883",
    "https://www.ensonhaber.com/kirklarelinde-fabrikada-patlama-h1586884",
    "https://www.ensonhaber.com/turk-futbolunda-kritik-gun-yayin-ihalesi-yapilacak-iste-paketler-ve-yayinci-adaylari-h1586885",
-   "https://www.ensonhaber.com/suriye-ordusunun-ilk-astsubay-mezuniyet-toreninde-askerler-namaz-kildi-h1586886"
+   "https://www.ensonhaber.com/suriye-ordusunun-ilk-astsubay-mezuniyet-toreninde-askerler-namaz-kildi-h1586886",
+   "https://www.ensonhaber.com/tapuda-guvenli-odeme-donemi-yarin-basliyor-h1586887",
+   "https://www.ensonhaber.com/bist-100-gune-yuzde-071-artisla-basladi-h1586888"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680513-istanbulda-kundaklamada-can-kaybi-3-oldu",
-   "https://www.haber7.com/guncel/haber/3680516-54-yillik-arzuhalci-daktiloyu-dunyaya-degismem",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680515-tcmb-bir-odeme-kurulusunun-faaliyet-iznini-iptal-etti",
    "https://www.haber7.com/guncel/haber/3680514-11-ildeki-bazi-alanlar-orman-sinirlari-disina-cikarildi",
    "https://www.haber7.com/dunya/haber/3680517-abd-hava-kuvvetlerine-siber-saldiri",
    "https://ekonomi.haber7.com/ekonomi/haber/3680518-spk-golden-global-yatirim-bankasinin-faaliyetlerini-durdurdu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3680960-yerebatan-sarnicinda-5-aylik-sorun-cozuldu-ibbnin-soktugu-havalandirma-yeniden-devrede",
    "https://ekonomi.haber7.com/ekonomi/haber/3680961-borsa-gune-yukselisle-basladi",
    "https://www.haber7.com/eskisehir/3680962-sosyal-medyada-viral-oldu-bir-kilo-portakaldan-alinacak-c-vitamini-bir-bardaktan-aliniyor",
-   "https://www.haber7.com/guncel/haber/3680963-sanliurfada-trafodaki-patlama-sonrasi-cikan-yangin-is-yerine-sicradi"
+   "https://www.haber7.com/guncel/haber/3680963-sanliurfada-trafodaki-patlama-sonrasi-cikan-yangin-is-yerine-sicradi",
+   "https://spor.haber7.com/super-lig/haber/3680965-super-lig-yayin-ihalesinde-tarihi-gun-kuluplerin-beklentisi-500-milyon-5-sirket-yarista",
+   "https://www.haber7.com/guncel/haber/3680964-sanliurfada-23-yil-once-ahmet-beyburu-olduren-firari-jasat-operasyonuyla-yakalandi",
+   "https://www.haber7.com/dunya/haber/3680966-kuzey-kore-lideri-kim-cine-gidiyor-xi-jinping-ile-gorusecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2436,11 +2436,6 @@
   ]
  },
  "recent_titles": [
-  "uefadan skandal açıklama beşiktaş taraftarlarını suçlamaya kalktı",
-  "alex 2 ligde 1 puanla kümede kalan takıma teknik direktör oldu",
-  "emlak katılım birevim ve katılımevimi bünyesine dahil etti",
-  "islamabad sokakları türk pakistan ve suudi arabistan bayraklarıyla süslendi",
-  "hurda teşviki çıkacak mı eski araçlara 2027 teşviki",
   "tesettürlü anneye havuz yasağı skandalında karar verildi",
   "türkiyenin en soğuk noktası senelerdir değişmedi",
   "trabzonda heyelan köprüyü kullanılamaz hale getirdi yeniden yapılacak",
@@ -3935,6 +3930,11 @@
   "süper lig yayın ihalesinde tarihi gün kulüplerin beklentisi 500 milyon 5 şirket yarışta",
   "şanlıurfada 23 yıl önce ahmet beyburu öldüren firari jasat operasyonuyla yakalandı",
   "suriye ordusunun ilk astsubay mezuniyet töreninde askerler namaz kıldı",
-  "tapuda güvenli ödeme dönemi yarın başlıyor"
+  "tapuda güvenli ödeme dönemi yarın başlıyor",
+  "kuzey kore lideri kim çine gidiyor xi jinping ile görüşecek",
+  "dilmen fenerbahçe maçının ardından hayretler içerisindeyim diyerek şaşkınlığını açıkladı",
+  "bist 100 güne yüzde 071 artışla başladı",
+  "fenerbahçe taraftarı voleybolcuları tribüne çekmek istedi ortaya ilginç görüntüler çıktı",
+  "isviçre katı silah ihracatı kurallarını gevşetme kararı aldı"
  ]
 }
