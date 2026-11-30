@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aselsanin-antidot-sistemi-10-bin-saatlik-ucus-suresini-geride-birakti-h1586391",
-   "https://www.ensonhaber.com/hatay-stadindaki-onarim-calismalarinda-sona-gelindi-h1586392",
-   "https://www.ensonhaber.com/sarigul-sorusturmasinda-ozgur-ozel-ve-4-isim-icin-fezleke-duzenlemesi-h1586393",
    "https://www.ensonhaber.com/aksarayda-kaybolan-kopegi-getirene-100-bin-tl-odul-h1586394",
    "https://www.ensonhaber.com/izmirde-yasli-ciftin-75-yillik-aski-genclere-ornek-oluyorlar-h1586395",
    "https://www.ensonhaber.com/israilin-saldirilarinda-babasini-ve-kardesini-kaybeden-filistinli-cocuk-vurularak-yaraland-h1586396",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/turk-futbolunda-kritik-gun-yayin-ihalesi-yapilacak-iste-paketler-ve-yayinci-adaylari-h1586885",
    "https://www.ensonhaber.com/suriye-ordusunun-ilk-astsubay-mezuniyet-toreninde-askerler-namaz-kildi-h1586886",
    "https://www.ensonhaber.com/tapuda-guvenli-odeme-donemi-yarin-basliyor-h1586887",
-   "https://www.ensonhaber.com/bist-100-gune-yuzde-071-artisla-basladi-h1586888"
+   "https://www.ensonhaber.com/bist-100-gune-yuzde-071-artisla-basladi-h1586888",
+   "https://www.ensonhaber.com/fenerbahce-taraftari-voleybolculari-tribune-cekmek-istedi-ortaya-ilginc-goruntuler-cikti-h1586889",
+   "https://www.ensonhaber.com/isvicre-kati-silah-ihracati-kurallarini-gevsetme-karari-aldi-h1586890",
+   "https://www.ensonhaber.com/new-yorktan-milyarderlere-luks-konut-vergisi-trump-bezos-ve-taylor-swift-de-listede-h1586891"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680514-11-ildeki-bazi-alanlar-orman-sinirlari-disina-cikarildi",
-   "https://www.haber7.com/dunya/haber/3680517-abd-hava-kuvvetlerine-siber-saldiri",
    "https://ekonomi.haber7.com/ekonomi/haber/3680518-spk-golden-global-yatirim-bankasinin-faaliyetlerini-durdurdu",
    "https://www.haber7.com/yasam/haber/3679359-yumurtayi-tahtindan-etti-protein-sampiyonu-secildi-mutlaka-tuketin",
    "https://www.haber7.com/guncel/haber/3680520-kucukcekmecede-5-katli-bina-yanginindan-aci-haber-olu-sayisi-3e-yukseldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3680963-sanliurfada-trafodaki-patlama-sonrasi-cikan-yangin-is-yerine-sicradi",
    "https://spor.haber7.com/super-lig/haber/3680965-super-lig-yayin-ihalesinde-tarihi-gun-kuluplerin-beklentisi-500-milyon-5-sirket-yarista",
    "https://www.haber7.com/guncel/haber/3680964-sanliurfada-23-yil-once-ahmet-beyburu-olduren-firari-jasat-operasyonuyla-yakalandi",
-   "https://www.haber7.com/dunya/haber/3680966-kuzey-kore-lideri-kim-cine-gidiyor-xi-jinping-ile-gorusecek"
+   "https://www.haber7.com/dunya/haber/3680966-kuzey-kore-lideri-kim-cine-gidiyor-xi-jinping-ile-gorusecek",
+   "https://spor.haber7.com/fenerbahce/haber/3680967-dilmen-fenerbahce-macinin-ardindan-hayretler-icerisindeyim-diyerek-saskinligini-acikladi",
+   "https://www.haber7.com/guncel/haber/3680969-arnavutkoyde-kanli-hesaplasma-motosikletli-kuryeyi-defalarca-bicakladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2436,12 +2436,6 @@
   ]
  },
  "recent_titles": [
-  "tesettürlü anneye havuz yasağı skandalında karar verildi",
-  "türkiyenin en soğuk noktası senelerdir değişmedi",
-  "trabzonda heyelan köprüyü kullanılamaz hale getirdi yeniden yapılacak",
-  "batmanda bir öğretmenin 22 yıl önce çektiği okul vlogu gündem oldu",
-  "yazın pek olmuyor kışın sıklaşıyor kapı koluna dokununca neden çarpılıyoruz",
-  "beşiktaş kafilesini taşıyan uçak batumdan ayrıldı 25 saat gecikme yaşandı",
   "abdde şiddetli fırtına su baskınları ve iptaller",
   "ismail jakobstan pape gueyeye çağrı galatasaraya hoş geldin",
   "emekli tümamiral ali deniz kutluk anlattı atinanın türkiyelibya itirazı ne anlama geliyor",
@@ -3935,6 +3929,12 @@
   "dilmen fenerbahçe maçının ardından hayretler içerisindeyim diyerek şaşkınlığını açıkladı",
   "bist 100 güne yüzde 071 artışla başladı",
   "fenerbahçe taraftarı voleybolcuları tribüne çekmek istedi ortaya ilginç görüntüler çıktı",
-  "isviçre katı silah ihracatı kurallarını gevşetme kararı aldı"
+  "isviçre katı silah ihracatı kurallarını gevşetme kararı aldı",
+  "arnavutköyde kanlı hesaplaşma motosikletli kuryeyi defalarca bıçakladı",
+  "tüik duyurdu işsizlik oranı düştü istihdamda büyük artış",
+  "kırklarelinde bir fabrikada patlama yaralılar var",
+  "new yorktan milyarderlere lüks konut vergisi trump bezos ve taylor swift de listede",
+  "istanbulda motosikletli kuryelerin bıçaklı kavgası kamerada",
+  "japonya veliaht prensi imparatorluk üyeleri için de emeklilik yaşı olmalı"
  ]
 }
