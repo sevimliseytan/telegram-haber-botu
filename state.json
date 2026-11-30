@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dunyanin-en-degerli-50-otomotiv-sirketinden-16si-cinli-h1586561",
-   "https://www.ensonhaber.com/rizede-cay-bahcesine-iha-dustu-h1586562",
    "https://www.ensonhaber.com/polislerin-calisma-saatlerine-iliskin-yeni-duzenleme-h1586563",
    "https://www.ensonhaber.com/the-economist-yasal-duzenlemeler-ve-sahadaki-adimlar-terorsuz-turkiye-surecini-hizlandirdi-h1586564",
    "https://www.ensonhaber.com/sanliurfada-tofas-kamyona-carpti-1-olu-2-yarali-h1586565",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-esi-tarafindan-oldurulen-kadinin-agabeyi-konustu-h1587053",
    "https://www.ensonhaber.com/kocaelide-ani-manevra-yapan-otomobil-surucusu-kazaya-neden-oldu-h1587054",
    "https://www.ensonhaber.com/fenerbahceye-savunma-hattinda-cifte-mujde-h1587055",
-   "https://www.ensonhaber.com/en-az-ariza-yapan-otomobiller-belli-oldu-iki-model-zirvede-h1587056"
+   "https://www.ensonhaber.com/en-az-ariza-yapan-otomobiller-belli-oldu-iki-model-zirvede-h1587056",
+   "https://www.ensonhaber.com/borsa-istanbulda-altinin-kilogram-fiyati-yuzde-06-geriledi-h1587057",
+   "https://www.ensonhaber.com/chp-kurultay-davasinda-gerekceli-karar-aciklandi-h1587058"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680678-alaves-deplasmanda-real-madridi-devirdi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680679-libertadores-kupasinda-sampiyon-palmeiras",
-   "https://www.haber7.com/dunya/haber/3680680-iran-ordusu-hurmuz-bogazinda-bir-petrol-tankeri-mayina-carparak-alev-aldi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680681-galatasaray-efsanesi-muslera-futbolu-birakti",
    "https://www.haber7.com/guncel/haber/3680682-ataturk-bustunu-calip-hurdaciya-goturduler",
    "https://www.haber7.com/dunya/haber/3680683-mescid-i-aksaya-binden-fazla-israilli-baskin-duzenledi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680380-dunyada-145-ulke-arasinda-turkiye-ruzgari-turkiyeden-kiskandiran-hamle",
    "https://www.haber7.com/medya/haber/3681128-gelin-alma-merasiminde-gelenekler-ve-ailelerin-beklentilerinin-ciftler-uzerindeki-baskilari-ulkede-hayatta",
    "https://www.haber7.com/guncel/haber/3681129-yerli-ve-milli-gucten-govde-gosterisi",
-   "https://www.haber7.com/siyaset/haber/3681106-bagdat-erbil-hattinda-kritik-hesaplasma-gozler-yarinki-toplantida"
+   "https://www.haber7.com/siyaset/haber/3681106-bagdat-erbil-hattinda-kritik-hesaplasma-gozler-yarinki-toplantida",
+   "https://www.haber7.com/guncel/haber/3681127-bakan-goktastan-diploma-tartismasina-sert-yanit",
+   "https://www.haber7.com/dunya/haber/3681130-seriften-rusyaya-resmi-ziyaret",
+   "https://www.haber7.com/guncel/haber/3681131-insansiz-helikopter-alpin-2-tam-donanimli-haliyle-ilk-otonom-ucusunu-yapti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,7 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "pakistanın uzay hamlesine hindistandan tepki türkiyeden yardım alacakları kesin",
   "abdullah kayapınar avrupa rekoru kırarak dünya şampiyonu oldu",
   "letonyada dehşet anları kamerada raylarda koşarken trenle burun buruna geldi",
   "istanbulda trafikte çıkan kavgaya 721 bin 246 tl ceza",
@@ -3959,6 +3958,7 @@
   "şeriften rusyaya resmi ziyaret",
   "insansız helikopter alpin 2 tam donanımlı haliyle ilk otonom uçuşunu yaptı",
   "en az arıza yapan otomobiller belli oldu iki model zirvede",
-  "borsa istanbulda altının kilogram fiyatı yüzde 06 geriledi"
+  "borsa istanbulda altının kilogram fiyatı yüzde 06 geriledi",
+  "chp kurultay davasında gerekçeli karar açıklandı"
  ]
 }
