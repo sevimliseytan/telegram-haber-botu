@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ubpden-turkiye-icin-buyume-tahmini-h1586633",
    "https://www.ensonhaber.com/marmara-bolgesinde-kis-yuzunu-gosterdi-kar-kalinligi-10-santimi-buldu-h1586634",
    "https://www.ensonhaber.com/sanliurfada-aranan-kesinlesmis-hapis-cezasi-bulunan-2-sahis-yakalandi-h1586635",
    "https://www.ensonhaber.com/rusya-ukraynanin-askeri-sanayi-lojistik-ve-ulasim-tesislerini-vurduk-h1586636",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/vincenzo-italiano-hatadan-sonra-olebilirdik-h1587126",
    "https://www.ensonhaber.com/istanbul-fatihte-yikimi-suren-binada-ceset-bulundu-h1587127",
    "https://www.ensonhaber.com/galatasaraydan-victor-osimhen-aciklamasi-eski-gucunde-gelecek-h1587128",
-   "https://www.ensonhaber.com/gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli-35655-h1587129"
+   "https://www.ensonhaber.com/gokceada-ve-bozcaada-feribot-seferlerine-firtina-engeli-35655-h1587129",
+   "https://www.ensonhaber.com/ugurcan-cakir-biraz-kotuyum-h1587130"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/bursa/3680750-bursada-kizini-almak-icin-gittigi-okul-onunde-olduruldu-detaylar-kahretti",
-   "https://www.haber7.com/guncel/haber/3680752-meta-tiktok-ve-ab-israil-karsiti-soylemleri-belirleyecek-yapay-zekaya-sponsor-oldular",
    "https://spor.haber7.com/super-lig/haber/3680751-maca-saatler-kala-corum-fkden-2-sakatlik-aciklamasi",
    "https://www.haber7.com/guncel/haber/3680748-mhp-genel-baskan-yardimcisi-mevlut-karakayadan-onemli-aciklamalar",
    "https://ekonomi.haber7.com/ekonomi/haber/3680753-emtia-piyasasinda-dengeler-degisti-haftanin-kazanani-surpriz-oldu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/galatasaray/haber/3681182-galatasarayin-yildizlari-skordan-memnun-1-puan-ideal",
    "https://spor.haber7.com/besiktas/haber/3681184-vincenzo-italiano-o-hatadan-sonra-olebilirdik",
    "https://www.haber7.com/dunya/haber/3681185-irandan-aciklama-mesru-hedef-sayilacak",
-   "https://spor.haber7.com/super-lig/haber/3681186-derbi-zirveyi-karistirdi-puan-farkli-dustu"
+   "https://spor.haber7.com/super-lig/haber/3681186-derbi-zirveyi-karistirdi-puan-farkli-dustu",
+   "https://spor.haber7.com/super-lig/haber/3681186-derbi-zirveyi-karistirdi-puan-farki-dustu",
+   "https://spor.haber7.com/galatasaray/haber/3681187-galatasaray-cephesi-sonuctan-memnun-1-puanla-donmek-onemliydi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,8 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "bakan işıkhandan toplu sözleşme açıklaması",
-  "burak elmastan okan buruk açıklaması paramparça ederlerdi",
   "antalyada göğsünden bıçaklandı ağabeyim yaptı dedikten sonra öldü",
   "hamsi azaldı palamut ızgaraya çıktı rizede festivalin yıldızı değişti",
   "vakıfbank kuzeyboruya set vermedi",
@@ -3959,6 +3957,8 @@
   "istanbul fatihte yıkımı süren binada ceset bulundu",
   "galatasaraydan victor osimhen açıklaması eski gücünde gelecek",
   "gökçeada ve bozcaada feribot seferlerine fırtına engeli",
-  "derbi zirveyi karıştırdı puan farklı düştü"
+  "derbi zirveyi karıştırdı puan farklı düştü",
+  "galatasaray cephesi sonuçtan memnun 1 puanla dönmek önemliydi",
+  "uğurcan çakır biraz kötüyüm"
  ]
 }
