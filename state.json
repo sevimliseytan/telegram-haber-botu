@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/2026-copa-libertadores-sampiyonu-palmeiras-oldu-h1586522",
-   "https://www.ensonhaber.com/fernando-muslera-22-yillik-futbol-kariyerini-noktaladi-h1586523",
    "https://www.ensonhaber.com/kayseride-rezidansta-tabancayla-vurulan-genc-yaralandi-h1586524",
    "https://www.ensonhaber.com/nevsehirde-bir-saatte-6-yer-kundakladi-h1586525",
    "https://www.ensonhaber.com/meteorolojiden-39-ile-sari-kodlu-soguk-ve-yagis-uyarisi-h1586526",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ozgur-ozel-ekrem-imamoglunun-belcikadan-aldigi-diplomayi-gosterdi-h1587016",
    "https://www.ensonhaber.com/karsta-kar-ve-karla-karisik-yagmur-etkili-olacak-soguk-hava-hafta-boyunca-surecek-h1587017",
    "https://www.ensonhaber.com/teknoloji-hisseleri-kuresel-borsalari-sarsti-h1587018",
-   "https://www.ensonhaber.com/hadise-mustafa-sarigulun-evinde-konakladi-iddialarini-yalanladi-h1587019"
+   "https://www.ensonhaber.com/hadise-mustafa-sarigulun-evinde-konakladi-iddialarini-yalanladi-h1587019",
+   "https://www.ensonhaber.com/arabali-vapur-kuyruguna-yeni-alternatif-yillardir-kullanilan-rota-degisiyor-h1587020",
+   "https://www.ensonhaber.com/kocaelide-tamvay-duraginda-kadina-saldiran-zihinsel-engelliye-ev-hapsi-h1587021"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680638-super-ligin-3-eski-yildizi-oynadi-deplasmanda-8-yediler",
    "https://www.haber7.com/guncel/haber/3680639-boluda-tum-turkiyenin-yuregini-agzina-getiren-olayla-ilgili-paylasimlara-sorusturma",
    "https://www.haber7.com/guncel/haber/3680639-boluda-kaybolan-cocuklarla-ilgili-sosyal-medya-paylasimlarina-sorusturma",
    "https://spor.haber7.com/galatasaray/haber/3680640-okan-buruk-derbi-11ini-belirledi-dikkat-ceken-osimhen-karari",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681068-1-yilda-universiteden-mezun-olmustu-diplomayi-masondan-almis",
    "https://www.haber7.com/yasam/haber/3681094-kutahyali-ressam-abdullah-taktakin-ibretlik-hikayesi",
    "https://www.haber7.com/dunya/haber/3681095-sahada-zafer-gonullerde-filistin-gazzeden-besiktasa-direnis-mesaji",
-   "https://www.haber7.com/siyaset/haber/3681096-ozgur-ozel-cumhurbaskani-adayini-acikladi"
+   "https://www.haber7.com/siyaset/haber/3681096-ozgur-ozel-cumhurbaskani-adayini-acikladi",
+   "https://www.haber7.com/dunya/haber/3681054-feci-kaza-hong-kong-musluman-toplumunun-lideri-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1919,7 +1919,6 @@
    "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/cumhurbaskani-erdogan-ogretmenler-gununu-tebrik-ediyorum-1110561989.html",
    "https://anlatilaninotesi.com.tr/20261124/kalp-krizinin-sessiz-habercileri-belirtiler-30-yil-oncesinden-ortaya-cikabiliyor-1110561643.html",
    "https://anlatilaninotesi.com.tr/20261124/rizeden-sonra-trabzonda-da-goruldu-dereler-kirmiziya-burundu-1110561501.html",
    "https://anlatilaninotesi.com.tr/20261124/husiler-riyadi-hedef-aldi-finans-merkezine-duzenlenen-saldirida-11-yarali-1110560986.html",
@@ -2418,7 +2417,8 @@
    "https://anlatilaninotesi.com.tr/20261130/aymden-milyonlari-ilgilendiren-kidem-tazminati-tavan-karari-1110697687.html",
    "https://anlatilaninotesi.com.tr/20261130/tek-irak-turkiye-acisindan-daha-kiymetli-suriye-modeli-dogru-bir-benzetme-degil-1110697864.html",
    "https://anlatilaninotesi.com.tr/20261130/uzmani-uyardi-kar-yagisi-3-gun-surebilir-okullar-tatil-olabilir--1110698051.html",
-   "https://anlatilaninotesi.com.tr/20261130/turk-is-acikladi-aclik-siniri-39-bin-508-liraya-yoksulluk-siniri-128-bin-690-liraya-yukseldi-1110698200.html"
+   "https://anlatilaninotesi.com.tr/20261130/turk-is-acikladi-aclik-siniri-39-bin-508-liraya-yoksulluk-siniri-128-bin-690-liraya-yukseldi-1110698200.html",
+   "https://anlatilaninotesi.com.tr/20261130/gundem-olan-sirada-istanbul-mu-var-sorusuna-prof-dr-sener-usemezsoy-yanit-verdi---1110698994.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2460,13 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "potada derbi günü galatasarayfenerbahçe",
-  "eğitime adanmış bir ömür muallim mahir iz",
-  "emeklinin bitmeyen geçim mücadelesi zamlar çare olur mu",
-  "mahsun kırmızıgül miras kararını açıkladı serveti merak ediliyor",
-  "rusya ordusunun ukraynadaki askeri hedefleri vurduğu bildirildi",
-  "abdde şükran günü fırtınasının bilançosu ağırlaştı elektrik kesintileri ve ulaşım aksaklıkları sürüyor",
-  "islamda uyanıklık",
   "borsa ve fonlar geriledi altın ibreyi yukarı çevirdi",
   "thynin apex başarısı bir tesadüf mü",
   "muş merkezli 5 ilde tefecilik operasyonu 27 tutuklama",
@@ -3959,6 +3952,13 @@
   "karsta kar ve karla karışık yağmur etkili olacak soğuk hava hafta boyunca sürecek",
   "teknoloji hisseleri küresel borsaları sarstı",
   "hadise mustafa sarıgülün evinde konakladı iddialarını yalanladı",
-  "arabalı vapur kuyruğuna yeni alternatif yıllardır kullanılan rota değişiyor"
+  "arabalı vapur kuyruğuna yeni alternatif yıllardır kullanılan rota değişiyor",
+  "feci kaza hong kong müslüman toplumunun lideri hayatını kaybetti",
+  "galatasarayın gençleri beşiktaşı devirdi",
+  "eskişehirde yürekler ağza geldi kadın ve çocuklar ölümden döndü",
+  "kocaelide tramvay durağında kadına saldıran zihinsel engelliye ev hapsi",
+  "deprem kahini frank hoogerbeetstan istanbul paylaşımı yakında çok büyük",
+  "istanbulda tekneler battı denizden köpük yağdı",
+  "gündem olan sırada istanbul mu var sorusuna prof dr şener üşemezsoy yanıt verdi"
  ]
 }
