@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/meteoroloji-39-il-icin-sari-kodlu-uyari-verdi-firtina-saganak-ve-kar-bekleniyor-h1586497",
    "https://www.ensonhaber.com/ankarada-sali-gununden-itibaren-kar-yagisi-bekleniyor-h1586498",
    "https://www.ensonhaber.com/california-aciklarinda-5-buyuklugunde-deprem-h1586499",
    "https://www.ensonhaber.com/bursada-iscilerin-yonelik-soylemler-sonrasi-bakanlik-harekete-gecti-h1586500",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/apple-intelligencea-kullanim-siniri-geliyor-siri-ai-icin-token-donemi-h1586991",
    "https://www.ensonhaber.com/mert-basaran-fenomenler-kirasini-odeyemiyor-h1586992",
    "https://www.ensonhaber.com/izmirde-otizmli-cocuklara-siddet-goruntuler-ortaya-cikti-h1586993",
-   "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994"
+   "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994",
+   "https://www.ensonhaber.com/aydindaki-operasyonda-34-aranan-sahis-yakalandi-h1586995"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3680618-bir-grup-taraftar-okan-buruk-ve-futbolcular-icin-pilav-dagitip-dua-okuttular",
-   "https://www.haber7.com/dunya/haber/3680619-cekyadan-abnin-yeni-butce-taslagina-ret",
    "https://www.haber7.com/dunya/haber/3680620-iranda-sunni-din-adami-suikast",
    "https://spor.haber7.com/super-lig/haber/3680601-samsunspor-genclerbirligini-3-golle-yikti-hayati-galibiyet",
    "https://www.haber7.com/siyaset/haber/3680612-cumhurbaskani-erdoganin-yunan-mevkidasi-tasulas-ile-gorustu",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681070-ruzgari-gorunce-fiyati-10a-katlaniyor-25-liraya-aliniyor-300-liraya-satiliyor",
    "https://www.haber7.com/siyaset/haber/3681072-huda-par-lideri-yapicioglu-polemik-siyasetinin-hicbir-zaman-parcasi-olmadik",
    "https://www.haber7.com/saglik/haber/3681073-kanser-tedavisinde-dogru-yol-haritasi-hayati-oneme-sahip-uzman-isim-anlatti",
-   "https://www.haber7.com/saglik/haber/3681074-evde-saglik-hizmetlerinde-yeni-donem-27-ilde-pilot-uygulama-basladi"
+   "https://www.haber7.com/saglik/haber/3681074-evde-saglik-hizmetlerinde-yeni-donem-27-ilde-pilot-uygulama-basladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681075-is-dunyasiyla-kritik-ekonomi-zirvesi-bakan-bolat-toplantinin-detaylarini-paylasti",
+   "https://spor.haber7.com/fenerbahce/haber/3681077-aziz-yildirimdan-camiaya-umut-dolu-sozler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1912,7 +1912,8 @@
    "https://www.mynet.com/magazin/yalova-da-30-milyon-tl-ye-koy-evi-aldi-iddiasi-sefo-fiyati-duyunca-130100607996",
    "https://www.mynet.com/magazin/pinar-deniz-ve-selahattin-pasali-basrolde-sapkaci-kadinlar-dan-ilk-fotograflar-130100607999",
    "https://www.mynet.com/magazin/cagatay-ulusoy-un-yeni-dizisi-esref-tek-icin-tarih-belli-oldu-130100608002",
-   "https://www.mynet.com/magazin/6-ayda-19-kilo-verdi-lauren-goodger-hedefini-acikladi-130100607984"
+   "https://www.mynet.com/magazin/6-ayda-19-kilo-verdi-lauren-goodger-hedefini-acikladi-130100607984",
+   "https://www.mynet.com/magazin/750-bin-tl-ye-estetik-yaptirmisti-nagihan-dan-gecim-sikintisi-itirafi-130100608005"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261124/italya-basbakan-yardimcisi-salviniden-ukraynanin-bingazi-saldirisina-tepki-1110562339.html",
@@ -2454,10 +2455,6 @@
   ]
  },
  "recent_titles": [
-  "batumda beşiktaşlı türk öğrenciye bıçaklı saldırı",
-  "alihan kuriş çıkar amaçlı suç örgütü soruşturması 18 kişi tutuklandı",
-  "batumda beşiktaşlı taraftarlar bıçaklı saldırıya uğradı",
-  "spkden 553 milyon liralık idari para cezası",
   "israilde eisenkotun hükümeti kısa sürede kurması bekleniyor",
   "merkez bankasından elektronik para kuruluşuna faaliyet yasağı",
   "aydında motosikletin yayalara çarptığı anlar kamerada 3 yaralı",
@@ -3953,6 +3950,10 @@
   "irandan amerikan ekipmanlarına ilişkin açıklama nasıl kullanılacağına biz karar veririz",
   "evde sağlık hizmetlerinde yeni dönem 27 ilde pilot uygulama başladı",
   "iş dünyasıyla kritik ekonomi zirvesi bakan bolat toplantının detaylarını paylaştı",
-  "kremlinden ispanya açıklaması işbirliği isteyen herkesle işbirliğine hazırız"
+  "kremlinden ispanya açıklaması işbirliği isteyen herkesle işbirliğine hazırız",
+  "aziz yıldırımdan camiaya umut dolu sözler",
+  "beşiktaşlı futbolcu outtara örnek oldu 51lik maçta filistin ve gazzeye selam",
+  "aydındaki operasyonda 34 aranan şahıs yakalandı",
+  "750 bin tlye estetik yaptırmıştı nagihandan geçim sıkıntısı itirafı"
  ]
 }
