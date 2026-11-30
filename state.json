@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulas-ile-gorusecek-h1586360",
-   "https://www.ensonhaber.com/29-ilde-deas-operasyonu-85-supheli-gozaltinda-h1586361",
    "https://www.ensonhaber.com/istanbulda-trafikte-cikan-kavgaya-721-bin-246-tl-ceza-h1586362",
    "https://www.ensonhaber.com/30-ilde-ailem-guvende-operasyonu-70-kisi-gozaltinda-h1586363",
    "https://www.ensonhaber.com/muhammed-salah-yanlislikla-cska-sofya-otobusune-bindi-h1586364",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/letonyada-raylari-kosarak-gecen-kisi-trenin-altinda-kalmaktan-son-anda-kurtuldu-h1586854",
    "https://www.ensonhaber.com/israil-karsiti-yahudiler-filistinle-dayanisma-eyleminde-h1586855",
    "https://www.ensonhaber.com/besiktas-ve-galatasarayda-derbi-icin-prim-hamlesi-h1586856",
-   "https://www.ensonhaber.com/yeni-bmw-i3-uzun-sasi-tanitildi-iste-fiyati-ve-ozellikleri-h1586857"
+   "https://www.ensonhaber.com/yeni-bmw-i3-uzun-sasi-tanitildi-iste-fiyati-ve-ozellikleri-h1586857",
+   "https://www.ensonhaber.com/galatasarayda-victor-osimhenle-ilgili-son-karar-verildi-h1586858",
+   "https://www.ensonhaber.com/yunan-basini-yazdi-turkiyeden-suudi-arabistana-s-400-teklifi-h1586859"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680485-thynin-apex-basarisi-bir-tesaduf-mu",
-   "https://www.haber7.com/3sayfa/haber/3680484-mus-merkezli-5-ilde-tefecilik-operasyonu-27-tutuklama",
    "https://www.haber7.com/dunya/haber/3680483-istikrar-icin-guc-guc-icin-istikrar",
    "https://spor.haber7.com/galatasaray/haber/3680486-besiktas-derbisinde-oynayacak-mi-victor-osimhen-icin-karar-verildi",
    "https://www.haber7.com/guncel/haber/3680488-cok-sayida-hesap-ele-gecirildi-turk-abdli-siyasetciler-ve-sirketler-hedefte",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3680926-palandokende-heyecan-sezon-acilmadan-basladi-hafta-sonu-aileler-akin-etti",
    "https://www.haber7.com/guncel/haber/3680928-ozgur-ozel-ne-diyecek-mansur-yavas-ne-yapacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3680930-vergi-borcu-olanlara-buyuk-kolaylik-son-basvuru-tarihi-ve-sartlar-aciklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680932-emeklilikte-prim-gunu-yetmeyenlere-toplu-para-iadesi-kimler-alabilir"
+   "https://ekonomi.haber7.com/ekonomi/haber/3680932-emeklilikte-prim-gunu-yetmeyenlere-toplu-para-iadesi-kimler-alabilir",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680933-denizlerde-kurulan-bagimsizlik-turkiyenin-yuzer-enerji-mimarisi",
+   "https://www.haber7.com/medya/haber/3680934-8-trt-humanitarian-film-festival-odulleri-sahiplerini-buldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2428,12 +2428,6 @@
   ]
  },
  "recent_titles": [
-  "halk tv operasyonunda yeni dalga ece üner deniz bayramoğlu ve kürşad oğuz için gözaltı kararı",
-  "canlı yayına bağlandı blok3 sandılar gerçek başka çıktı",
-  "tuzlu kahveye mike tyson konuk oluyor",
-  "malatyada yüzde 56 görme engelli vatandaş hurda malzemelerden bahçe işlerinde kullanmak için araç üretti",
-  "tur şirketlerinden tepki gürcistan turları iptal ediliyor",
-  "mbaye diagne diyarbakıra ahmet kaya türküsüyle veda etti",
   "hatayda devlet benim dedi şehitlere küfretti ters kelepçeyle gözaltına alındı",
   "evrensel muhabiri nisa sude demirel 14 yaşındaki mahmutun öldüğü otoparkın fişi hâlâ ismailağaya kesiliyor",
   "türkrus 20 dönem kek protokolü imzalandı",
@@ -3927,6 +3921,12 @@
   "emeklilikte prim günü yetmeyenlere toplu para iadesi kimler alabilir",
   "denizlerde kurulan bağımsızlık türkiyenin yüzer enerji mimarisi",
   "yeni bmw i3 uzun şasi tanıtıldı işte fiyatı ve özellikleri",
-  "galatasarayda victor osimhenle ilgili son karar verildi"
+  "galatasarayda victor osimhenle ilgili son karar verildi",
+  "8 trt humanitarian film festival ödülleri sahiplerini buldu",
+  "bağcılarda akılalmaz hırsızlık 10 dairenin kombisini söktü",
+  "süper ligde derbi günü beşiktaşgalatasaray muhtemel 11ler",
+  "yunan basını yazdı türkiyeden suudi arabistana s400 teklifi",
+  "japonyada bakır değerlendi tapınaklara hırsızlar dadandı",
+  "hatayda konteynerlerden 31 kapıyı çalan hırsızlardan pes dedirten savunma"
  ]
 }
