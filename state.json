@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ege-universitesinde-akademisyeni-bicaklayan-saldirgan-tutuklandi-h1586475",
-   "https://www.ensonhaber.com/abdulkadir-uraloglu-duyurdu-10-dakika-suren-turkeli-sehir-gecisini-15-dakikaya-dusurduk-h1586476",
-   "https://www.ensonhaber.com/konya-seydisehirde-is-yerine-pompali-tufekle-saldiri-2-tutuklama-h1586477",
    "https://www.ensonhaber.com/samsunspor-genclerbirligine-3-atti-h1586478",
    "https://www.ensonhaber.com/mfonun-kurucu-uyesi-fuat-guner-35-yas-kucuk-sevgilisiyle-el-ele-goruntulendi-h1586479",
    "https://www.ensonhaber.com/erzurumda-ozel-halk-otobusu-ile-kamyonetin-carpistigi-kazada-5-kisi-yaralandi-h1586480",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/zincir-marketlerde-satiliyordu-bu-urunler-raflardan-kaldirildi-h1586969",
    "https://www.ensonhaber.com/hatayda-acilan-su-dolu-kuyuya-dustu-h1586970",
    "https://www.ensonhaber.com/21-yil-hurda-topladi-yillardir-kendisine-ait-olani-tesadufen-ogrendi-h1586971",
-   "https://www.ensonhaber.com/antalyada-kadin-musteriyi-darbeden-motokuryenin-ifadesi-ilaclarimi-icmedigim-icin-sinirlen-h1586972"
+   "https://www.ensonhaber.com/antalyada-kadin-musteriyi-darbeden-motokuryenin-ifadesi-ilaclarimi-icmedigim-icin-sinirlen-h1586972",
+   "https://www.ensonhaber.com/vedat-isikhan-is-gucu-istatistiklerini-degerlendirdi-h1586973",
+   "https://www.ensonhaber.com/kastamonuda-uyusturucu-maddeyle-yakalanan-cifte-hapis-cezasi-cocuklarimi-bakanlik-alacak-h1586974",
+   "https://www.ensonhaber.com/pedro-sanchez-isci-partisi-uyeliginden-istifa-etti-h1586975"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3680596-2-cocuk-annesi-sevgilisi-tarafindan-katledildi-korkunc-detay",
    "https://www.haber7.com/dunya/haber/3680597-lubnandan-kritik-karar-israil-isgali-altindaki-bolgelerde-tasinmaz-satisi-yasaklandi",
    "https://spor.haber7.com/ikinci-lig/haber/3680598-bodrum-fk-deplasmanda-sivassporu-dagitti",
    "https://www.haber7.com/siyaset/haber/3680599-mansur-yavas-duyurdu-aday-olacak-mi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3681048-kilicdaroglu-yeniden-aday-olacak-mi-kararini-acikladi",
    "https://www.haber7.com/dunya/haber/3681051-yunanistandan-suriyeye-5-maddelik-turkiye-karsiti-plan",
    "https://www.haber7.com/teknoloji/haber/3681050-watchguarda-gore-bulut-riski-oturum-acildiktan-sonra-basliyor",
-   "https://spor.haber7.com/galatasaray/haber/3681052-gsarayda-bir-doneme-damga-vuran-muslera-gozyaslariyla-birakti-son-sozu-yurek-burktu"
+   "https://spor.haber7.com/galatasaray/haber/3681052-gsarayda-bir-doneme-damga-vuran-muslera-gozyaslariyla-birakti-son-sozu-yurek-burktu",
+   "https://www.haber7.com/dunya/haber/3681053-secimi-kaybetmisti-sanchezden-son-dakika-istifa-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2452,7 +2452,6 @@
   ]
  },
  "recent_titles": [
-  "2027 yılı bütçesi tbmm plan ve bütçe komisyonunda kabul edildi",
   "2027 bütçesi tbmmde komisyondan geçti",
   "unesconun edebiyat şehri kahramanmaraş 16 ülkeyi kültür ve edebiyatla buluşturdu",
   "özgür özel cumhurbaşkanı adaylığına ilişkin 4 aralıkı işaret etti",
@@ -3951,6 +3950,7 @@
   "vedat işıkhan iş gücü istatistiklerini değerlendirdi",
   "kastamonuda uyuşturucu maddeyle yakalanan çifte hapis cezası çocuklarımı bakanlık alacak",
   "pedro sanchez işçi partisi üyeliğinden istifa etti",
-  "ispanyada seçim yenilgisinin ardından pedro sanchez istifa etti"
+  "ispanyada seçim yenilgisinin ardından pedro sanchez istifa etti",
+  "seçimi kaybetmişti sanchezden son dakika istifa kararı"
  ]
 }
