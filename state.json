@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/chpden-asgari-ucret-icin-52-bin-tl-onerisi-temmuz-ayinda-da-zam-yapilmali-h1586490",
-   "https://www.ensonhaber.com/alparslan-bayraktar-gabarda-2027de-gunluk-100-bin-varilin-uzerine-cikacagiz-h1586491",
-   "https://www.ensonhaber.com/usakta-duvara-carpan-otomobilde-3-kisi-yasamini-yitirdi-h1586492",
    "https://www.ensonhaber.com/adiyamanda-barajda-kaybolan-gencin-cansiz-bedenine-ulasildi-h1586493",
    "https://www.ensonhaber.com/burhanettin-duran-israil-iletisim-sahasinda-da-hakikat-soykirimi-gerceklestirmeye-calisiyo-h1586494",
    "https://www.ensonhaber.com/amedspor-deplasmanda-gaziantep-fkyi-2-1-maglup-etti-h1586495",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/trump-yeni-hukumet-kurulmadan-israil-irana-saldiri-baslatmamali-h1586984",
    "https://www.ensonhaber.com/kutahyada-kacak-kazi-yapan-11-supheli-yakalandi-h1586985",
    "https://www.ensonhaber.com/aziz-yildirim-sezon-sonunda-cocuklar-mutlu-olacak-h1586986",
-   "https://www.ensonhaber.com/sivasta-13-yasindaki-cocuk-15-basibos-kopegin-saldirisina-ugrayarak-agir-yaralandi-h1586987"
+   "https://www.ensonhaber.com/sivasta-13-yasindaki-cocuk-15-basibos-kopegin-saldirisina-ugrayarak-agir-yaralandi-h1586987",
+   "https://www.ensonhaber.com/danilo-zannadan-aciklama-geldi-eski-esimle-bir-sorunum-yok-h1586989",
+   "https://www.ensonhaber.com/mustafa-armagan-sivas-kongresinin-sultah-vahdettine-telgrafini-anlatti-h1586988",
+   "https://www.ensonhaber.com/istanbul-catalcada-sel-sularina-kapilan-arac-traktorle-cikarildi-bu-kez-camura-saplandi-h1586990"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3680612-cumhurbaskani-erdoganin-yunan-mevkidasi-tasulas-ile-gorusmesi-basladi",
    "https://spor.haber7.com/voleybol/haber/3680611-fenerbahce-de-direnemedi-halkbanktan-8de-8",
    "https://www.haber7.com/guncel/haber/3680613-31-ilde-ailem-guvende-operasyonu-73-gozalti",
    "https://spor.haber7.com/super-lig/haber/3680615-kulupler-birligi-yayin-ihalesindeki-hedeflerini-acikladi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3680965-super-ligde-yeni-yayinci-belli-oluyor-kuluplerin-beklentisi-500-milyon",
    "https://www.haber7.com/dunya/haber/3681066-filipinlerde-otoparkin-4-katindan-dusen-otomobil-surucusu-oldu-2-kisi-son-anda-kurtuldu",
    "https://www.haber7.com/guncel/haber/3681068-4-yillik-bolumden-1-yilda-mezun-olmustu-diplomayi-masondan-almis",
-   "https://spor.haber7.com/diger-branslar/haber/3681067-mas-guresinde-tarihi-basari-ilk-katilisimizda-dunya-ucuncusu-olduk"
+   "https://spor.haber7.com/diger-branslar/haber/3681067-mas-guresinde-tarihi-basari-ilk-katilisimizda-dunya-ucuncusu-olduk",
+   "https://www.haber7.com/dunya/haber/3681031-rum-bakandan-turk-bayragi-ile-mucadele-sozu-canlar-calana-dek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2454,8 +2454,6 @@
   ]
  },
  "recent_titles": [
-  "küçükçekmece 2 icra ceza mahkemesi",
-  "istanbul anadolu 22 icra ceza mahkemesi",
   "bakırköy 18 asliye ceza mahkemesi",
   "izmir 7 aile mahkemesi",
   "balıkesir kadastro mahkemesi",
@@ -3953,6 +3951,8 @@
   "aziz yıldırım sezon sonunda çocuklar mutlu olacak",
   "sivasta 13 yaşındaki çocuk 15 başıboş köpeğin saldırısına uğrayarak ağır yaralandı",
   "danilo zannadan açıklama geldi eski eşimle bir sorunum yok",
-  "mustafa armağan sivas kongresinin sultah vahdettine telgrafını anlattı"
+  "mustafa armağan sivas kongresinin sultah vahdettine telgrafını anlattı",
+  "rum bakandan türk bayrağı ile mücadele sözü çanlar çalana dek",
+  "istanbul çatalcada sel sularına kapılan araç traktörle çıkarıldı bu kez çamura saplandı"
  ]
 }
