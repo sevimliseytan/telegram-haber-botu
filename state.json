@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emlak-konut-melikgazi-kayseri-basketbolu-yendi-h1586448",
    "https://www.ensonhaber.com/canakkale-saricaya-olu-kopek-baligi-yavrusu-vurdu-h1586449",
    "https://www.ensonhaber.com/trabzonspor-goztepe-macinin-hazirliklarini-surdurdu-h1586450",
    "https://www.ensonhaber.com/48-yillik-ese-veda-mustafa-keserin-aci-gunu-h1586451",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/dirk-kuytin-yeni-takimi-resmen-aciklandi-h1586942",
    "https://www.ensonhaber.com/damla-ersubasinin-eski-esi-paylasimiyla-gundem-oldu-darisi-eski-esimin-basina-h1586943",
    "https://www.ensonhaber.com/hak-isten-turk-is-ve-diske-asgari-ucrette-bir-olma-cagrisi-h1586944",
-   "https://www.ensonhaber.com/zeynep-mestan-yonetimindeki-turgutluspor-ilk-macinda-farka-kostu-h1586945"
+   "https://www.ensonhaber.com/zeynep-mestan-yonetimindeki-turgutluspor-ilk-macinda-farka-kostu-h1586945",
+   "https://www.ensonhaber.com/mehmet-simsekin-londra-gundeminde-msci-var-h1586946"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3680561-denizli-merkezli-19-ilde-suc-orgutune-operasyonda-71-tutuklama",
-   "https://www.haber7.com/siyaset/haber/3680563-yskdan-secim-aciklamasi-siber-saldiri-senaryolari-olusturuyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3675910-suruculere-uyari-e-devletten-kontrol-edin-yoksa-muayene-edemezsiniz",
    "https://www.haber7.com/3sayfa/haber/3680564-70-yasindaki-kadini-kulagina-gelen-bicakla-sesi-yuzunden-bicaklamis",
    "https://www.haber7.com/yasam/haber/3680565-manisanin-topraklarinda-sakli-kalan-endemik-tur-kesfedildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680566-vergi-ve-sgk-borclari-yapilandiriliyor-72-ay-vade-imkani",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3681012-eski-guney-kore-basbakanina-3-yil-hapis-cezasi",
    "https://www.haber7.com/siyaset/haber/3681014-ozgur-ozelin-cuma-hesabi-ikinci-diplomaya-takildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681013-vergi-borclarina-nefes-af-degil-finansal-oksijen",
-   "https://www.haber7.com/dunya/haber/3681015-japon-prensten-emeklilik-yasi-cikisi-hanedan-icin-de-olmali"
+   "https://www.haber7.com/dunya/haber/3681015-japon-prensten-emeklilik-yasi-cikisi-hanedan-icin-de-olmali",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681017-dirk-kuyttan-surpriz-tercih-iste-yeni-takimi",
+   "https://www.haber7.com/3sayfa/haber/3681016-kemer-ve-sarj-kablosuyla-siddete-ugramisti-davada-gerekceli-karar-aciklandi",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3681018-turkiye-kupasinda-4-eleme-turu-basliyor-iste-mac-programi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2451,9 +2451,6 @@
   ]
  },
  "recent_titles": [
-  "boluda polis denetiminde kaçak göçmen yakalandı",
-  "belçikalı yayıncılardan kitaplara yapay zekasız etiketi önerisi",
-  "adıyamanda konteyner kentler kaldırılıyor",
   "burhanettin durandan gençlere çağrı hakikat hiç olmadığı kadar kuşatma altında",
   "kuveyt iranın büyükelçisini dışişleri bakanlığına çağırdı iran saldırıyla ilgimiz yok",
   "beşiktaş sadece israili yenmemiş gürcü polisinin bir skandal görüntüsü daha ortaya çıktı",
@@ -3950,6 +3947,9 @@
   "japon prensten emeklilik yaşı çıkışı hanedan için de olmalı",
   "dirk kuyttan sürpriz tercih işte yeni takımı",
   "kemer ve şarj kablosuyla şiddete uğramıştı davada gerekçeli karar açıklandı",
-  "zeynep mestan yönetimindeki turgutluspor ilk maçında farka koştu"
+  "zeynep mestan yönetimindeki turgutluspor ilk maçında farka koştu",
+  "türkiye kupasında 4 eleme turu başlıyor işte maç programı",
+  "kalbim sana emanette ayşe için zor karar hamileliğini sonlandıracak mı",
+  "mehmet şimşekin londra gündeminde msci var"
  ]
 }
