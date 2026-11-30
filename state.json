@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-50-adrese-es-zamanli-operasyon-bazanin-altinda-yakalandi-h1586348",
-   "https://www.ensonhaber.com/borsa-ve-fonlar-geriledi-altin-ibreyi-yukari-cevirdi-h1586349",
-   "https://www.ensonhaber.com/murat-kurum-yol-haritamiz-belirlendi-demisti-izmir-korfezinden-66-bin-kamyon-dip-camuru-ci-h1586350",
-   "https://www.ensonhaber.com/survivor-2027-halk-oylamasi-nasil-yapilacak-secmelerin-yayin-saati-belli-oldu-h1586351",
    "https://www.ensonhaber.com/bursada-evinden-tufekle-ates-acan-supheli-tutuklandi-h1586352",
    "https://www.ensonhaber.com/antetokounmponun-23-ribauntluk-kariyer-rekoruyla-heat-knicksi-yendi-h1586353",
    "https://www.ensonhaber.com/irandan-abd-israil-aleyhine-241-iddianame-ceza-mahkemelerine-gonderildi-h1586354",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/donald-trump-ispanyada-sanchezin-secimleri-kaybetmesi-cok-guzel-bir-sey-h1586842",
    "https://www.ensonhaber.com/tcmb-kira-enflasyonundaki-yavaslama-egilimi-belirginlesti-h1586843",
    "https://www.ensonhaber.com/ebru-polattan-besiktas-taraftarlarina-destek-batumdaki-konserini-iptal-etti-h1586844",
-   "https://www.ensonhaber.com/hamas-ateskes-anlasmasindan-cekilme-secenegi-masada-h1586845"
+   "https://www.ensonhaber.com/hamas-ateskes-anlasmasindan-cekilme-secenegi-masada-h1586845",
+   "https://www.ensonhaber.com/kgm-acikladi-karayollarinda-son-durum-11084-h1586846",
+   "https://www.ensonhaber.com/gulistan-doku-sorusturmasi-tuncay-sonelin-mal-varligi-ortaya-cikti-h1586847",
+   "https://www.ensonhaber.com/kizilcik-serbetinin-kadrosuna-bir-isim-daha-salkim-icin-gelecek-h1586848",
+   "https://www.ensonhaber.com/brent-petrolde-kritik-esik-92-dolara-dayandi-h1586849"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3680477-potada-derbi-gunu-galatasaray-fenerbahce",
    "https://www.haber7.com/guncel/haber/3680478-egitime-adanmis-bir-omur-muallim-mahir-iz",
    "https://www.haber7.com/guncel/haber/3680479-emeklinin-bitmeyen-gecim-mucadelesi-zamlar-care-olur-mu",
    "https://www.haber7.com/guncel/haber/3680480-islamda-uyaniklik",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-bir-ilk",
    "https://www.haber7.com/dunya/haber/3680912-alaskada-art-arda-75-ve-72-buyuklugunde-depremler-tsunami-uyarisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680916-piyasalar-hareketli-altin-fiyatlarinda-sicrama-1980den-beri-ilk-petrolde-kritik-esik",
-   "https://www.haber7.com/guncel/haber/3680917-istanbulda-bazi-vapur-seferleri-iptal-edildi"
+   "https://www.haber7.com/guncel/haber/3680917-istanbulda-bazi-vapur-seferleri-iptal-edildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3680925-ikinci-el-arac-alacaklar-dikkat-bakanliktan-yeni-dolandiricilik-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2426,10 +2426,6 @@
   ]
  },
  "recent_titles": [
-  "narin güran davasında 4üncü duruşma 15 sanık yargılandı",
-  "kocaelide izinsiz hafriyat döken 2 firmaya 46 milyon lira ceza",
-  "gürcü hamsisi nasıl anlaşılır işte yerli hamsiden ayıran özellik",
-  "araba kullanmanın bilinmeyen etkisi ortaya çıktı kalp ritmi alarm veriyor",
   "hatayda devlet benim diyerek sanal medyada şehitlere hakaret eden şüpheli gözaltına alındı",
   "beşiktaş dönüş yoluna geçti",
   "narin güran soruşturmasında yeni gelişme 15 sanık yargılandı dava ertelendi",
@@ -3925,6 +3921,10 @@
   "hamas ateşkes anlaşmasından çekilme seçeneği masada",
   "kgm açıkladı karayollarında son durum",
   "gülistan doku soruşturması tuncay sonelin mal varlığı ortaya çıktı",
-  "kızılcık şerbetinin kadrosuna bir isim daha salkım için gelecek"
+  "kızılcık şerbetinin kadrosuna bir isim daha salkım için gelecek",
+  "ikinci el araç alacaklar dikkat bakanlıktan yeni dolandırıcılık uyarısı",
+  "palandökende heyecan sezon açılmadan başladı hafta sonu aileler akın etti",
+  "özgür özel ne diyecek mansur yavaş ne yapacak",
+  "brent petrolde kritik eşik 92 dolara dayandı"
  ]
 }
