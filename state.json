@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yazarlar/asli-didari/yapay-zeka-gazetecilerin-isini-elinden-alamayacak",
-   "https://www.ensonhaber.com/loris-karius-9-gollu-macta-taraftara-sac-bas-yoldurdu-h1586580",
    "https://www.ensonhaber.com/edirnede-sinir-koyleri-beyaza-burundu-h1586581",
    "https://www.ensonhaber.com/adananin-otantik-cadir-duragi-gorenleri-mest-ediyor-h1586582",
    "https://www.ensonhaber.com/tursab-gurcistan-turlarini-iptal-etme-karari-aldik-h1586583",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/basaksehirden-super-ligde-dort-dortluk-performans-h1587072",
    "https://www.ensonhaber.com/ispanyada-barcelona-zirvede-farki-aciyor-h1587073",
    "https://www.ensonhaber.com/erzurumda-istinat-duvari-minibusun-ustune-coktu-h1587074",
-   "https://www.ensonhaber.com/7-gemiyi-batirip-sehir-kurdular-futbol-sahasi-bile-var-h1587075"
+   "https://www.ensonhaber.com/7-gemiyi-batirip-sehir-kurdular-futbol-sahasi-bile-var-h1587075",
+   "https://www.ensonhaber.com/fenerbahce-basaksehir-maci-hazirliklarina-basladi-57823-h1587076",
+   "https://www.ensonhaber.com/isvecte-ulf-kristersson-yeniden-basbakan-secildi-h1587077"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3680693-dunyada-sadece-konyada-goruldu-nadir-renkteki-kelebek-koruma-altinda-tutulacak",
    "https://www.haber7.com/guncel/haber/3680694-istanbulda-saganak-etkili-oluyor",
    "https://www.haber7.com/kultur/haber/3680695-usta-yazar-besir-ayvazoglu-mizah-duygusu-yoksa-iyi-yazar-olunamaz",
    "https://www.haber7.com/medya/haber/3680702-dugun-hazirliklarinda-yasanan-gerilimler-ulkede-hayatta-ele-alinacak",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3681138-yeni-takimi-ses-getirecek-galatasarayda-1-maca-cikmisti-fransiz-devine-gidiyor",
    "https://www.haber7.com/dunya/haber/3681139-meksikada-68-buyuklugunde-siddetli-deprem",
    "https://ekonomi.haber7.com/ekonomi/haber/3681140-borsa-gunu-dususle-tamamladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681141-turkiyenin-de-yer-aldigi-9-ulke-savunma-bankasinin-kurulus-anlasmasina-imza-atti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681141-turkiyenin-de-yer-aldigi-9-ulke-savunma-bankasinin-kurulus-anlasmasina-imza-atti",
+   "https://www.haber7.com/dunya/haber/3681142-nato-ulkesi-isvecin-yeni-basbakani-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1919,7 +1919,6 @@
    "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/dursun-ozbek-duyurdu-netanyahu-galatasarayi-uefaya-sikayet-etti-1110558506.html",
    "https://anlatilaninotesi.com.tr/20261124/eski-chp-genel-baskani-hikmet-cetin-hayatini-kaybetti-1110558370.html",
    "https://anlatilaninotesi.com.tr/20261124/korna-caldigi-icin-ambulans-soforunu-darp-etti-kacan-saldirgan-araniyor-1110557989.html",
    "https://anlatilaninotesi.com.tr/20261124/kolombiyada-bombali-arac-saldirisi-21-yarali-1110556078.html",
@@ -2418,7 +2417,8 @@
    "https://anlatilaninotesi.com.tr/20261130/melania-trumpin-noel-dekorasyonu-gorucuye-cikti-binlerce-mum-ve-56-agac-1110702870.html",
    "https://anlatilaninotesi.com.tr/20261130/rus-ordusu-ukrayna-silahli-kuvvetlerine-yonelik-malzemelerin-tutuldugu-novaya-pocta-terminalini-1110703636.html",
    "https://anlatilaninotesi.com.tr/20261130/trumptan-israile-iran-mesaji-yeni-hukumet-kurulmadan-saldiri-duzenlenmemeli-1110703439.html",
-   "https://anlatilaninotesi.com.tr/20261130/anthropicin-kuantum-sonrasi-sifrelemenin-guvenligine-iliskin-kritik-aciklama-1110704140.html"
+   "https://anlatilaninotesi.com.tr/20261130/anthropicin-kuantum-sonrasi-sifrelemenin-guvenligine-iliskin-kritik-aciklama-1110704140.html",
+   "https://anlatilaninotesi.com.tr/20261130/fenerbahcede-loca-krizi-aziz-yildirimin-acun-ilicaliya-actigi-dordundu-davada-karar-1110704623.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2460,8 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçede emre belözoğlundan radikal karar kimsenin aklının ucundan bile geçmezdi",
-  "turistik erzurumkars bölgesel treni sefere başlıyor biletler ne zaman satışa çıkıyor",
   "lvbel c5ten cengiz topel tepkileri sonrası özür gecikmedi şarkı sözlerini değiştirdi",
   "bakan fidandan müslüman alemine çağrı birlik olmalıyız",
   "başakşehir renato nhaga ile ilgileniyor",
@@ -3959,6 +3957,8 @@
   "anthropicin kuantum sonrası şifrelemenin güvenliğine ilişkin kritik açıklama",
   "7 gemiyi batırıp şehir kurdular futbol sahası bile var",
   "fenerbahçe başakşehir maçı hazırlıklarına başladı",
-  "isveçte ulf kristersson yeniden başbakan seçildi"
+  "isveçte ulf kristersson yeniden başbakan seçildi",
+  "nato ülkesi isveçin yeni başbakanı belli oldu",
+  "fenerbahçede loca krizi aziz yıldırımın acun ilıcalıya açtığı dördündü davada karar"
  ]
 }
