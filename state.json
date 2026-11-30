@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-yasanan-olayla-ilgili-sosyal-medya-paylasimlari-hakkinda-sorusturma-h1586488",
    "https://www.ensonhaber.com/abdde-indirim-gununde-magazalar-onunde-uzun-kuyruklar-olustu-h1586489",
    "https://www.ensonhaber.com/chpden-asgari-ucret-icin-52-bin-tl-onerisi-temmuz-ayinda-da-zam-yapilmali-h1586490",
    "https://www.ensonhaber.com/alparslan-bayraktar-gabarda-2027de-gunluk-100-bin-varilin-uzerine-cikacagiz-h1586491",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/tuncelide-21-koy-yolu-ulasima-kapandi-h1586982",
    "https://www.ensonhaber.com/nevsehirde-sobadan-sizan-gazdan-zehirlendiler-1-kisi-oldu-3-kisi-hastaneye-kaldirildi-h1586983",
    "https://www.ensonhaber.com/trump-yeni-hukumet-kurulmadan-israil-irana-saldiri-baslatmamali-h1586984",
-   "https://www.ensonhaber.com/kutahyada-kacak-kazi-yapan-11-supheli-yakalandi-h1586985"
+   "https://www.ensonhaber.com/kutahyada-kacak-kazi-yapan-11-supheli-yakalandi-h1586985",
+   "https://www.ensonhaber.com/aziz-yildirim-sezon-sonunda-cocuklar-mutlu-olacak-h1586986"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680608-canakkalede-milyarlik-vurgun-sevgiliye-ask-plakali-arac-yengeye-otel-enisteye",
-   "https://www.haber7.com/guncel/haber/3680606-kurye-adresi-bulamadigi-icin-kadini-yumruklayarak-bayiltti-iddiasi-iste-dehset-anlari",
    "https://www.haber7.com/guncel/haber/3680609-gurcu-vatandastan-tamazasviliye-sert-tepki-turk-bakana-acikca-yalan-soyledi",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680610-hapoel-beer-shevadan-gurcu-polislere-tesekkur-bu-zulum-de-nefrette-sizin-eseriniz-barkat",
    "https://www.haber7.com/siyaset/haber/3680612-cumhurbaskani-erdoganin-yunan-mevkidasi-tasulas-ile-gorusmesi-basladi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3680965-super-ligde-yeni-yayinci-belli-oluyor-kuluplerin-beklentisi-500-milyon-5-sirket-yarista",
    "https://www.haber7.com/dunya/haber/3681063-trumptan-netanyahuya-veto-irana-saldirma",
    "https://www.haber7.com/dunya/haber/3681064-israil-kuzey-afrika-ulkesiyle-anlasti-ordular-birlikte-calisacak",
-   "https://www.haber7.com/guncel/haber/3681065-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi"
+   "https://www.haber7.com/guncel/haber/3681065-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi",
+   "https://spor.haber7.com/super-lig/haber/3680965-super-ligde-yeni-yayinci-belli-oluyor-kuluplerin-beklentisi-500-milyon",
+   "https://www.haber7.com/dunya/haber/3681066-filipinlerde-otoparkin-4-katindan-dusen-otomobil-surucusu-oldu-2-kisi-son-anda-kurtuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2454,10 +2454,6 @@
   ]
  },
  "recent_titles": [
-  "ibb meclisinde ak partiye 4 yeni katılım sandalye sayısı değişti",
-  "rize taraftarından beşiktaş ve filistine destek benzer pankart açıldı",
-  "galatasarayın milli yıldızı yunus akgün evlendi",
-  "dmmden somali iddialarına yalanlama",
   "gazzedeki yetim çocuklardan beşiktaşa teşekkür mazlumlar direniyorsa zafer yakındır",
   "uğur uçar sistem değişikliğinin acısını yaşıyoruz",
   "erzurum bölge adliye mahkemesi 4 hukuk dairesi başkanlığı",
@@ -3953,6 +3949,10 @@
   "trump yeni hükümet kurulmadan israil irana saldırı başlatmamalı",
   "kütahyada kaçak kazı yapan 11 şüpheli yakalandı",
   "torununa vurduğu terlik silah sayılan kadına para cezası",
-  "6 ayda 19 kilo verdi lauren goodger hedefini açıkladı"
+  "6 ayda 19 kilo verdi lauren goodger hedefini açıkladı",
+  "filipinlerde otoparkın 4 katından düşen otomobil sürücüsü öldü 2 kişi son anda kurtuldu",
+  "4 yıllık bölümden 1 yılda mezun olmuştu diplomayı masondan almış",
+  "mas güreşinde tarihi başarı ilk katılışımızda dünya üçüncüsü olduk",
+  "aziz yıldırım sezon sonunda çocuklar mutlu olacak"
  ]
 }
