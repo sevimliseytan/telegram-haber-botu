@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-kadin-surucunun-motosikletini-tekmeleyen-sahsa-185-bin-tl-ceza-h1586548",
-   "https://www.ensonhaber.com/hatayda-10-yil-3-ay-hapis-cezasi-bulunan-sahis-yurt-disina-kacmak-isterken-yakalandi-h1586549",
    "https://www.ensonhaber.com/abdde-efsane-cumada-internetten-harcamalar-13-milyar-dolari-gecti-h1586550",
    "https://www.ensonhaber.com/husiler-son-48-saatte-suudi-arabistana-5-saldiri-duzenledi-h1586551",
    "https://www.ensonhaber.com/karabukte-zincirleme-kaza-2-kisi-yaralandi-h1586552",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yazarlar/sevda-turkusev/haddini-bil-lvbel-c5",
    "https://www.ensonhaber.com/istanbulda-10-katli-binanin-catisinda-yangin-h1587041",
    "https://www.ensonhaber.com/yayin-ihalesinde-rekor-bekleniyordu-arada-158-milyon-dolarlik-fark-kaldi-h1587042",
-   "https://www.ensonhaber.com/belcikadan-diploma-alan-ekrem-imamoglunun-ingilizcesi-tartisma-konusu-oldu-h1587043"
+   "https://www.ensonhaber.com/belcikadan-diploma-alan-ekrem-imamoglunun-ingilizcesi-tartisma-konusu-oldu-h1587043",
+   "https://www.ensonhaber.com/sanliurfada-seyir-halindeki-otomobil-kule-dondu-h1587044",
+   "https://www.ensonhaber.com/izmirde-nefes-kesen-firari-kovalamacasi-kamerada-h1587045"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3680665-fenerbahceye-2-isimden-mujde",
-   "https://www.haber7.com/guncel/haber/3680666-tir-ile-carpisan-otomobilin-surucusu-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3680667-myanmardaki-kutlamalarda-dehset-anlari-festivalde-gokten-alev-yagdi",
    "https://www.haber7.com/dunya/haber/3680668-osmanlinin-mektubu-4-asir-sonra-gun-yuzune-cikti-akdeniz-tarihini-degistirme-firsati",
    "https://www.haber7.com/guncel/haber/3680669-soguksu-milli-parkinda-2-bozayinin-vurulmasiyla-ilgili-sorusturma-baslatildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3681115-israil-askerleri-haremi-ibrahim-camisine-davut-yildizi-yerlestirdi",
    "https://www.haber7.com/seyahat/haber/3681118-gaziantepin-dogal-antibiyotigi-sogan-kebabi-sofralardaki-yerini-aldi",
    "https://www.haber7.com/3sayfa/haber/3681117-adanada-trafikte-kadinli-erkekli-kavga-o-anlar-kamerada",
-   "https://ekonomi.haber7.com/ekonomi/haber/3678422-evini-satip-1-kilo-altin-almisti-iki-cocuk-babasinin-zarari-dudak-ucuklatti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3678422-evini-satip-1-kilo-altin-almisti-iki-cocuk-babasinin-zarari-dudak-ucuklatti",
+   "https://www.haber7.com/dunya/haber/3681119-bakan-fidan-arap-ligini-agirladi",
+   "https://www.haber7.com/guncel/haber/3681120-21-koye-ulasim-saglanamiyor-saatler-suren-kar-yagisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,10 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "adanada karadenizi aratmayan ormanda kendi teleferiğini yaptı",
-  "peruda askeri helikopter düştü 8 kişi hayatını kaybetti",
-  "bursada 50 adrese eş zamanlı operasyon bazanın altında yakalandı",
-  "murat kurum yol haritamız belirlendi demişti izmir körfezinden 66 bin kamyon dip çamuru çıkarıldı",
   "abd hava kuvvetlerine siber saldırı",
   "survivor 2027 halk oylaması nasıl yapılacak seçmelerin yayın saati belli oldu",
   "bursada evinden tüfekle ateş açan şüpheli tutuklandı",
@@ -3959,6 +3955,10 @@
   "bakan fidan arap ligini ağırladı",
   "belçikadan diploma alan ekrem imamoğlunun ingilizcesi yeniden gündemde",
   "şanlıurfada seyir halindeki otomobil küle döndü",
-  "ak partide izleme komisyonu üyeleri belli oldu"
+  "ak partide izleme komisyonu üyeleri belli oldu",
+  "21 köye ulaşım sağlanamıyor saatler süren kar yağışı",
+  "izmirde nefes kesen firari kovalamacası kamerada",
+  "2 milyardan fazla kişisel veri çalındı netflix google ve amazon da listede",
+  "direniş kültürü filistinin sesi belgeseli gazzede izleyiciyle buluştu"
  ]
 }
