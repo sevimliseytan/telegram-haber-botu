@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kirikkalede-uyusturucu-yapiminda-kullanilan-4-kilo-kimyasal-madde-ele-gecirildi-h1586534",
    "https://www.ensonhaber.com/arap-koalisyonu-3-balistik-fuze-imha-edildi-h1586535",
    "https://www.ensonhaber.com/erdoganin-kuran-hocasi-ali-kemal-hut-jandarma-baskinina-ugramamak-icin-koyun-girisinde-goz-16369-h1586536",
    "https://www.ensonhaber.com/53-yillik-hanedanlik-11-gunde-devrildi-saldirganligi-caydirmadan-suriye-devrimine-h1586537",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/2027-sinema-destek-butcesi-yuzde-36-artirildi-h1587027",
    "https://www.ensonhaber.com/ekrem-imamoglunun-belcikadan-aldigi-iddia-edilen-diploma-sosyal-medyanin-gundeminde-h1587028",
    "https://www.ensonhaber.com/uyusturucu-kacakcisi-naci-yilmaz-portekizda-kaza-yapmasi-sonucu-yakalandi-hastanede-gozeti-h1587029",
-   "https://www.ensonhaber.com/yunanistan-cumhurbaskani-tasulas-fener-rum-patrikhanesini-ziyaret-etti-h1587030"
+   "https://www.ensonhaber.com/yunanistan-cumhurbaskani-tasulas-fener-rum-patrikhanesini-ziyaret-etti-h1587030",
+   "https://www.ensonhaber.com/istanbulda-25-yillik-siddetten-kacti-kiziyla-birlikte-bicaklandi-h1587031"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3680647-dunyanin-en-degerli-50-otomotiv-sirketi-aciklandi-turkiyeden-2-marka-listede",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680648-manchester-sahasinda-hezimet-yasadi-ligin-dibine-demir-attilar",
    "https://spor.haber7.com/basketbol/haber/3680649-pota-derbisinde-galatasaray-fenerbahceyi-devirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680650-kis-hazirliklari-basladi-komurun-tonu-16-20-bin-lira",
    "https://www.haber7.com/guncel/haber/3680651-bakan-memisoglu-1-uluslararasi-fizyoterapi-ve-rehabilitasyon-kongresine-katildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/siyaset/haber/3681096-ozgur-ozel-sahte-diplomali-adayini-acikladi-ekrem-imamoglu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681103-tugiadda-yeni-baskan-aykut-cakmakli-oldu-is-dunyasina-finansman-mesaji",
    "https://www.haber7.com/seyahat/haber/3681104-edirne-sarayindaki-dev-restorasyonda-son-duzluge-girildi",
-   "https://spor.haber7.com/super-lig/haber/3680965-son-dakika-super-ligde-yeni-yayinci-belli-oldu-yayin-hakki-5-yil-daha-bein-sportsta"
+   "https://spor.haber7.com/super-lig/haber/3680965-son-dakika-super-ligde-yeni-yayinci-belli-oldu-yayin-hakki-5-yil-daha-bein-sportsta",
+   "https://www.haber7.com/guncel/haber/3681105-asra-damga-vuran-tilavet-onu-gibisi-gelmedi",
+   "https://www.haber7.com/ulkede-bugun/haber/3681107-izmirde-vicdan-sizlatan-olay-otizmli-cocuklara-yonelik-siddetin-goruntuleri-ortaya-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2460,9 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "altın için çarpıcı tahmin resmen tarih verdiler",
-  "antalyadan papaya 554 yıllık zincirimizi geri verin mektubu",
-  "polonyada gündem olan görüntü maçın ortasında sahaya scooterla girdi",
   "suriye haritası 3e bölündü israil televizyonunda sinsi planı paylaştılar",
   "goldman sachstan borsalara 100 milyar dolarlık uyarı",
   "sağlıkta yapay zeka dönemi 86 milyon kişiye bireysel sağlık asistanı geliyor",
@@ -3959,6 +3956,9 @@
   "son dakika süper ligde yeni yayıncı belli oldu yayın hakkı 5 yıl daha bein sportsta",
   "asra damga vuran tilavet onu gibisi gelmedi",
   "yunanistan cumhurbaşkanı tasulas fener rum patrikhanesini ziyaret etti",
-  "sahte gülümseme ters etki yaratabilir mutluluğu azaltıp öfkeyi artırıyor"
+  "sahte gülümseme ters etki yaratabilir mutluluğu azaltıp öfkeyi artırıyor",
+  "izmirde vicdan sızlatan olay otizmli çocuklara yönelik şiddetin görüntüleri ortaya çıktı",
+  "yeşil altın vitamin deposu çıktı limona 60 kat birden fark attı",
+  "istanbulda 25 yıllık şiddetten kaçtı kızıyla birlikte bıçaklandı"
  ]
 }
