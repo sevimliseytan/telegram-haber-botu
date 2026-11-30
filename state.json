@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/victor-osimhenin-son-durumu-belli-oldu-h1586553",
-   "https://www.ensonhaber.com/denizlide-kendisini-karakola-goturmek-icin-gelen-polislere-bicakla-saldirdi-h1586554",
    "https://www.ensonhaber.com/finans-ve-sigortada-dijital-yetkinliklere-talep-artiyor-h1586555",
    "https://www.ensonhaber.com/ispanya-erken-genel-secimler-icin-bugun-sandik-basinda-h1586556",
    "https://www.ensonhaber.com/israilin-gazzeye-saldirilarinda-can-kayiplari-artiyor-h1586557",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/izmirde-nefes-kesen-firari-kovalamacasi-kamerada-h1587045",
    "https://www.ensonhaber.com/2-milyardan-fazla-kisisel-veri-calindi-netflix-google-ve-amazon-da-listede-h1587046",
    "https://www.ensonhaber.com/direnis-kulturu-filistinin-sesi-belgeseli-gazzede-izleyiciyle-bulustu-h1587047",
-   "https://www.ensonhaber.com/m7-mecidiyekoy-metrosu-aralikta-acilacak-mi-beklenen-tarih-h1587048"
+   "https://www.ensonhaber.com/m7-mecidiyekoy-metrosu-aralikta-acilacak-mi-beklenen-tarih-h1587048",
+   "https://www.ensonhaber.com/nasa-dev-bir-gezegenin-yedi-yil-boyunca-kaybolusunu-gozlemledi-h1587049",
+   "https://www.ensonhaber.com/zonguldakta-copler-sahile-vurdu-h1587050"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680668-osmanlinin-mektubu-4-asir-sonra-gun-yuzune-cikti-akdeniz-tarihini-degistirme-firsati",
-   "https://www.haber7.com/guncel/haber/3680669-soguksu-milli-parkinda-2-bozayinin-vurulmasiyla-ilgili-sorusturma-baslatildi",
-   "https://www.haber7.com/kitap/haber/3680670-muhammed-simsek-kardes-payi-ile-istanbul-kitap-fuarinda-okurlariyla-bulusuyor",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680671-tek-basina-5-gol-atip-takimina-zaferi-getirdi",
    "https://www.haber7.com/resmi-ilanlar/haber/3679795-istanbul-vakiflar-1-bolge-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3679786-giresun-3-sulh-hukuk-mahkemesi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3678422-evini-satip-1-kilo-altin-almisti-iki-cocuk-babasinin-zarari-dudak-ucuklatti",
    "https://www.haber7.com/dunya/haber/3681119-bakan-fidan-arap-ligini-agirladi",
    "https://www.haber7.com/guncel/haber/3681120-21-koye-ulasim-saglanamiyor-saatler-suren-kar-yagisi",
-   "https://www.haber7.com/guncel/haber/3681068-imamoglu-diplomayi-masondan-almis-teranin-yoneticisi-de-ayni-yerden-mezun"
+   "https://www.haber7.com/guncel/haber/3681068-imamoglu-diplomayi-masondan-almis-teranin-yoneticisi-de-ayni-yerden-mezun",
+   "https://www.haber7.com/3sayfa/haber/3681121-boluda-kiz-meselesi-ortaligi-karistirdi-cadde-ortasinda-tekme-ve-yumruklu-kavga",
+   "https://www.haber7.com/guncel/haber/3681122-firtina-sonrasi-sahile-vuranlar-soke-etti-resmen-copluge-dondu",
+   "https://www.haber7.com/ulkede-bugun/haber/3681123-istanbulda-tarihi-eser-operasyonu-degeri-1-milyon-dolar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1919,7 +1919,6 @@
    "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/cas-kararini-verdi-2025-afrika-uluslar-kupasi-sampiyonu-belli-oldu-1110559948.html",
    "https://anlatilaninotesi.com.tr/20261124/prens-william-ve-katein-kir-evine-hirsizlik-girisimi-iki-supheli-gozaltinda-1110559593.html",
    "https://anlatilaninotesi.com.tr/20261124/cinden-abdye-ihracat-karari-kisitlamalar-iki-ay-daha-askida-kalacak-1110554575.html",
    "https://anlatilaninotesi.com.tr/20261124/dunyada-kara-mayini-tehdidi-buyuyor-olu-ve-yarali-sayisi-son-bes-yilin-zirvesinde-1110559013.html",
@@ -2418,7 +2417,8 @@
    "https://anlatilaninotesi.com.tr/20261130/super-lig-ve-1-lig-yayin-ihalesini-tamamlandi-5-sezon-icin-342-milyon-dolar--1110701132.html",
    "https://anlatilaninotesi.com.tr/20261130/netanyahudan-eisenkota-iran-teklifi-birkac-ay-daha-verin-isi-bitireyim-1110701305.html",
    "https://anlatilaninotesi.com.tr/20261130/ak-partide-izleme-komisyonu-uyeleri-belli-oldu-1110701276.html",
-   "https://anlatilaninotesi.com.tr/20261130/meksikada-68-buyuklugunde-deprem-acil-durum-protokolleri-devreye-alindi-1110701826.html"
+   "https://anlatilaninotesi.com.tr/20261130/meksikada-68-buyuklugunde-deprem-acil-durum-protokolleri-devreye-alindi-1110701826.html",
+   "https://anlatilaninotesi.com.tr/20261130/iscilerine-cingeneler-sizi-demisti-patron-gozaltina-alindi-1110702227.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2460,10 +2460,6 @@
   ]
  },
  "recent_titles": [
-  "iran abd ve israile karşı 241 iddianame hazırlandığını duyurdu",
-  "spk golden global yatırım bankasının faaliyetlerini durdurdu",
-  "yumurtayı tahtından etti protein şampiyonu seçildi mutlaka tüketin",
-  "küçükçekmecede 5 katlı bina yangınından acı haber ölü sayısı 3e yükseldi",
   "4te 4 ile rahat bir nefes almışken ülke puanında büyük tehlike bizi bekliyor",
   "mardinden renkli görüntüler harun şenle yollarda",
   "boluda kaybolan 10 çocuk sağ salim bulundu göktaş gözyaşlarına hakim olamadı",
@@ -3959,6 +3955,10 @@
   "fırtına sonrası sahile vuranlar şoke etti resmen çöplüğe döndü",
   "m7 mecidiyeköy metrosu aralıkta açılacak mı beklenen tarih",
   "nasa dev bir gezegenin yedi yıl boyunca kayboluşunu gözlemledi",
-  "meksikada 68 büyüklüğünde deprem acil durum protokolleri devreye alındı"
+  "meksikada 68 büyüklüğünde deprem acil durum protokolleri devreye alındı",
+  "istanbulda tarihi eser operasyonu değeri 1 milyon dolar",
+  "akaryakıtta tabela değişiyor gece yarısından sonra pompaya yansıyacak",
+  "zonguldakta çöpler sahile vurdu",
+  "işçilerine çingeneler sizi demişti patron gözaltına alındı"
  ]
 }
