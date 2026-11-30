@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/amedspor-deplasmanda-gaziantep-fkyi-2-1-maglup-etti-h1586495",
-   "https://www.ensonhaber.com/istanbul-2027-avrupa-oyunlarina-dogru-galata-kulesinde-isik-gosterisi-h1586496",
    "https://www.ensonhaber.com/meteoroloji-39-il-icin-sari-kodlu-uyari-verdi-firtina-saganak-ve-kar-bekleniyor-h1586497",
    "https://www.ensonhaber.com/ankarada-sali-gununden-itibaren-kar-yagisi-bekleniyor-h1586498",
    "https://www.ensonhaber.com/california-aciklarinda-5-buyuklugunde-deprem-h1586499",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mustafa-armagan-sivas-kongresinin-sultah-vahdettine-telgrafini-anlatti-h1586988",
    "https://www.ensonhaber.com/istanbul-catalcada-sel-sularina-kapilan-arac-traktorle-cikarildi-bu-kez-camura-saplandi-h1586990",
    "https://www.ensonhaber.com/apple-intelligencea-kullanim-siniri-geliyor-siri-ai-icin-token-donemi-h1586991",
-   "https://www.ensonhaber.com/mert-basaran-fenomenler-kirasini-odeyemiyor-h1586992"
+   "https://www.ensonhaber.com/mert-basaran-fenomenler-kirasini-odeyemiyor-h1586992",
+   "https://www.ensonhaber.com/izmirde-otizmli-cocuklara-siddet-goruntuler-ortaya-cikti-h1586993",
+   "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3680610-hapoel-beer-shevadan-gurcu-polislere-tesekkur-zulum-de-nefret-de-sizin-eseriniz-barkat",
-   "https://www.haber7.com/guncel/haber/3680617-istanbul-icin-pes-pese-firtina-ve-saganak-uyarisi-ruzgarin-hizi-90-kilometreyi-bulacak",
    "https://spor.haber7.com/spor/haber/3680618-bir-grup-taraftar-okan-buruk-ve-futbolcular-icin-pilav-dagitip-dua-okuttular",
    "https://www.haber7.com/dunya/haber/3680619-cekyadan-abnin-yeni-butce-taslagina-ret",
    "https://www.haber7.com/dunya/haber/3680620-iranda-sunni-din-adami-suikast",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3680986-muslumanlarin-evleri-ve-camileri-yikiliyor-hint-yonetimi-bayram-temizligi-yapiyoruz",
    "https://www.haber7.com/kultur/haber/3681069-bakan-ersoy-duyurdu-kapadokyaya-uc-uluslararasi-odul",
    "https://ekonomi.haber7.com/ekonomi/haber/3681070-ruzgari-gorunce-fiyati-10a-katlaniyor-25-liraya-aliniyor-300-liraya-satiliyor",
-   "https://www.haber7.com/siyaset/haber/3681072-huda-par-lideri-yapicioglu-polemik-siyasetinin-hicbir-zaman-parcasi-olmadik"
+   "https://www.haber7.com/siyaset/haber/3681072-huda-par-lideri-yapicioglu-polemik-siyasetinin-hicbir-zaman-parcasi-olmadik",
+   "https://www.haber7.com/saglik/haber/3681073-kanser-tedavisinde-dogru-yol-haritasi-hayati-oneme-sahip-uzman-isim-anlatti",
+   "https://www.haber7.com/saglik/haber/3681074-evde-saglik-hizmetlerinde-yeni-donem-27-ilde-pilot-uygulama-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1915,7 +1915,6 @@
    "https://www.mynet.com/magazin/6-ayda-19-kilo-verdi-lauren-goodger-hedefini-acikladi-130100607984"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/7-avrupa-ulkesinden-abye-rus-ve-belaruslu-sporculara-vize-verilmemesi-cagrisi-1110562833.html",
    "https://anlatilaninotesi.com.tr/20261124/italya-basbakan-yardimcisi-salviniden-ukraynanin-bingazi-saldirisina-tepki-1110562339.html",
    "https://anlatilaninotesi.com.tr/20261124/msb-eskisehirde-askeri-helikopter-kaza-kirima-ugradi-1110562225.html",
    "https://anlatilaninotesi.com.tr/20261124/ak-parti-genel-baskan-yardimcisi-yazici-myk-ve-mkyk-uyeliginden-istifa-etti-1110562126.html",
@@ -2414,7 +2413,8 @@
    "https://anlatilaninotesi.com.tr/20261130/ispanyada-secim-yenilgisinin-ardindan-pedro-sanchez-istifa-etti-1110696153.html",
    "https://anlatilaninotesi.com.tr/20261130/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1135ten-fazla-askerini-kaybetti-1110696692.html",
    "https://anlatilaninotesi.com.tr/20261130/bingazi-limanina-saldiri-libyadan-ukraynaya-yonelik-uluslararasi-sorusturma-ve-tazminat-talebi-1110697385.html",
-   "https://anlatilaninotesi.com.tr/20261130/irandan-amerikan-ekipmanlarina-iliskin-aciklama-nasil-kullanilacagina-biz-karar-veririz-1110696344.html"
+   "https://anlatilaninotesi.com.tr/20261130/irandan-amerikan-ekipmanlarina-iliskin-aciklama-nasil-kullanilacagina-biz-karar-veririz-1110696344.html",
+   "https://anlatilaninotesi.com.tr/20261130/kremlinden-ispanya-aciklamasi-isbirligi-isteyen-herkesle-isbirligine-haziriz-1110697525.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2454,9 +2454,6 @@
   ]
  },
  "recent_titles": [
-  "kartal belediyesine yönelik soruşturmada yeni gelişme 10 tutuklama",
-  "fransada cumhurbaşkanı adayı melenchondan almanyaya çağrı rusyaya karşı tonu yumuşatın",
-  "orduda kız öğrencilere çarpıp kaçan alkollü sürücü tutuklandı",
   "batumda beşiktaşlı türk öğrenciye bıçaklı saldırı",
   "alihan kuriş çıkar amaçlı suç örgütü soruşturması 18 kişi tutuklandı",
   "batumda beşiktaşlı taraftarlar bıçaklı saldırıya uğradı",
@@ -3953,6 +3950,9 @@
   "kanser tedavisinde doğru yol haritası hayati öneme sahip uzman isim anlattı",
   "mert başaran fenomenler kirasını ödeyemiyor",
   "izmirde otizmli çocuklara şiddet görüntüler ortaya çıktı",
-  "irandan amerikan ekipmanlarına ilişkin açıklama nasıl kullanılacağına biz karar veririz"
+  "irandan amerikan ekipmanlarına ilişkin açıklama nasıl kullanılacağına biz karar veririz",
+  "evde sağlık hizmetlerinde yeni dönem 27 ilde pilot uygulama başladı",
+  "iş dünyasıyla kritik ekonomi zirvesi bakan bolat toplantının detaylarını paylaştı",
+  "kremlinden ispanya açıklaması işbirliği isteyen herkesle işbirliğine hazırız"
  ]
 }
