@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/zerenspor-afyon-belediye-yuntasi-yendi-h1586727",
    "https://www.ensonhaber.com/deniz-oncu-valensiya-grand-prixsini-14-sirada-tamamladi-h1586728",
    "https://www.ensonhaber.com/hatayda-traktorun-pulluguna-carpan-motosikletli-yaralandi-h1586729",
    "https://www.ensonhaber.com/selcuk-inan-oyuncularimiz-plani-neredeyse-eksiksiz-yerine-getirdi-h1586730",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/erzurumda-kar-nedeniyle-583-koyun-yollari-kapandi-h1587221",
    "https://www.ensonhaber.com/bitcoin-yeniden-yukselise-gecti-riskler-devam-ediyor-h1587222",
    "https://www.ensonhaber.com/googledan-yeni-gizlilik-ayari-arama-gecmisiniz-yapay-zeka-egitiminde-kullanilmayacak-h1587223",
-   "https://www.ensonhaber.com/trump-media-borclarini-azaltmak-icin-bitcoin-varliklarinin-bir-kismini-satti-h1587224"
+   "https://www.ensonhaber.com/trump-media-borclarini-azaltmak-icin-bitcoin-varliklarinin-bir-kismini-satti-h1587224",
+   "https://www.ensonhaber.com/israilin-savunma-sanayisi-sirketlerine-borcu-6-milyar-dolari-asti-h1587225"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3680838-fenerbahcede-kojo-oppong-kadrodan-cikarildi",
-   "https://www.haber7.com/dunya/haber/3680839-myanmar-ordusundan-katliam-70den-fazla-kisi-oldu-aralarinda-cocuklar-da-var",
    "https://www.haber7.com/dunya/haber/3680840-gazzeli-minik-kizin-besiktasa-tesekkuru-yurekleri-isitti-sevinci-gozlerine-yansidi",
    "https://www.haber7.com/dunya/haber/3680839-ordu-katliam-yapti-70ten-fazla-kisi-hayatini-kaybetti-aralarinda-cocuklar-da-var",
    "https://www.haber7.com/guncel/haber/3680841-golbasi-adiyaman-kara-yolunda-cokme",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681265-turkiyede-2025te-kultur-harcamalari-artti",
    "https://www.haber7.com/3sayfa/haber/3681279-amasyada-okul-cikisi-yola-savrulan-ogrenci-olumden-dondu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681280-gram-gumus-7120-seviyesine-firladi-iste-yeni-alis-ve-satis-rakamlari",
-   "https://www.haber7.com/seyahat/haber/3681281-kanada-degil-kastamonu-dunyanin-en-derin-ikinci-kanyonuna-komsu-doga-harikasi-loc-vadisi"
+   "https://www.haber7.com/seyahat/haber/3681281-kanada-degil-kastamonu-dunyanin-en-derin-ikinci-kanyonuna-komsu-doga-harikasi-loc-vadisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681282-emekli-maaslarinda-yeni-donem",
+   "https://spor.haber7.com/besiktas/haber/3681283-nihat-kahveci-besiktasli-yildizi-hedef-aldi-galatasaray-maclarinda-kadroya-alinmasin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2467,9 +2467,6 @@
   ]
  },
  "recent_titles": [
-  "mescidi aksaya binden fazla israilli baskın düzenledi",
-  "yunan ve israil basını mekke ittifakının yeni hamlesini gündemine aldı",
-  "pakistanda tüp patlaması sonucu bina çöktü 2 yaralı",
   "zonguldakta iki otomobil çarpıştı 4 yaralı",
   "bakan çiftçiden 301 bin vatandaşa çağrı vakti geldi",
   "batmanda tır ile otomobil çarpıştı 1 ölü",
@@ -3966,6 +3963,9 @@
   "kanada değil kastamonu dünyanın en derin ikinci kanyonuna komşu doğa harikası loç vadisi",
   "emekli maaşlarında yeni dönem",
   "trump media borçlarını azaltmak için bitcoin varlıklarının bir kısmını sattı",
-  "rusyada demir yollarına yönelik terör saldırıları son anda önlendi"
+  "rusyada demir yollarına yönelik terör saldırıları son anda önlendi",
+  "nihat kahveci beşiktaşlı yıldızı hedef aldı galatasaray maçlarında kadroya alınmasın",
+  "israilin savunma sanayisi şirketlerine borcu 6 milyar doları aştı",
+  "güney kore ihracatı 1 trilyon doları aşan dördüncü ülke oldu"
  ]
 }
