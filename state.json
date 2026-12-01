@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680998-12-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuari-sona-erdi",
    "https://www.haber7.com/dunya/haber/3681000-hristiyan-dunyasinda-gerginlik-yunan-bakan-devreye-girdi",
    "https://www.haber7.com/guncel/haber/3681002-bingolde-kaygan-yol-can-aldi-2-olu-3-yarali",
    "https://www.haber7.com/dunya/haber/3681001-californiada-iki-gunde-100den-fazla-deprem",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681439-ak-partili-vekil-abdurrahman-babacan-izleme-komisyonunun-yol-haritasini-anlatti",
    "https://spor.haber7.com/spor/haber/3681440-mma-sprocusu-nakavt-sonrasinda-hayatini-kaybetti",
    "https://spor.haber7.com/spor/haber/3681440-mma-sporcusu-nakavt-sonrasinda-hayatini-kaybetti",
-   "https://spor.haber7.com/super-lig/haber/3681441-super-ligde-8-mactir-yenilen-takim-turkiye-kupasinda-patladi-6-0-kazandilar"
+   "https://spor.haber7.com/super-lig/haber/3681441-super-ligde-8-mactir-yenilen-takim-turkiye-kupasinda-patladi-6-0-kazandilar",
+   "https://spor.haber7.com/futbol/haber/3681443-ali-koc-premier-ligin-9-sampiyonlugu-olan-takimini-satin-aliyor-iddiasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1930,7 +1930,6 @@
    "https://www.mynet.com/magazin/fahriye-evcen-in-son-hali-gundem-oldu-genclesmis-resmen-130100608062"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/dogum-borclanmasinda-kritik-tarih-228-bin-tl-fark-olusabilir-1110571460.html",
    "https://anlatilaninotesi.com.tr/20261125/petrol-fiyatlarinda-yon-degisti-gozler-opec-toplantisinda-1110572092.html",
    "https://anlatilaninotesi.com.tr/20261125/ukraynada-2022den-bu-yana-rusya-baglantili-sokaklarin-yuzde-96sinin-ismi-degistirildi-1110572701.html",
    "https://anlatilaninotesi.com.tr/20261125/papa-francisin-gizli-gunlukleri-yayinlandi-seytanla-uc-kez-karsilastim-cehennemin-kapilarini-gordum-1110572319.html",
@@ -2429,7 +2428,8 @@
    "https://anlatilaninotesi.com.tr/20261201/moritanya-aciklarinda-gocmen-teknesi-alabora-oldu-en-az-50-olu-1110725745.html",
    "https://anlatilaninotesi.com.tr/20261201/dunyanin-en-iyi-sucuklari-aciklandi-turkiye-ilk-sirada-1110726685.html",
    "https://anlatilaninotesi.com.tr/20261201/bati-basini-ingilterenin-askeri-harcamalari-soguk-savas-doneminin-zirve-degerlerini-asti-1110726882.html",
-   "https://anlatilaninotesi.com.tr/20261201/sarp-sinir-kapisinda-yogunluk-cikis-islemi-icin-1470-giris-icin-959-tir-bekliyor-1110727177.html"
+   "https://anlatilaninotesi.com.tr/20261201/sarp-sinir-kapisinda-yogunluk-cikis-islemi-icin-1470-giris-icin-959-tir-bekliyor-1110727177.html",
+   "https://anlatilaninotesi.com.tr/20261201/sputnik-analizi-iran-ve-abd-iha-savasinda-birbirlerinin-tasarimlarini-uyarliyor-1110728087.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2476,10 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "süper ligde günün ikinci maçı eyüpsporbaşakşehir  canli",
-  "alışsatışı olanlar dikkat tapuda yeni sistem başlıyor",
-  "tekirdağda dalgalar kara yolunu taşla doldurdu",
-  "gazzeli çocuklar filistine desteği dolayısıyla beşiktaşa teşekkür etti",
   "fransız basını yazdı made in europe ile türkiyeyi dışlamak hata olabilir",
   "adalet bakanı gürlek açıkladı sipariş götürdüğü kadına yumrukla saldırıp bayıltan kurye tutuklandı",
   "boluspor için destek kampanyası başladı",
@@ -3975,6 +3971,10 @@
   "mma sprocusu nakavt sonrasında hayatını kaybetti",
   "süper ligde 8 maçtır yenilen takım türkiye kupasında patladı 60 kazandılar",
   "antalyada bir binanın 7nci katındaki yangın panik yarattı",
-  "sarp sınır kapısında yoğunluk çıkış işlemi için 1470 giriş için 959 tir bekliyor"
+  "sarp sınır kapısında yoğunluk çıkış işlemi için 1470 giriş için 959 tir bekliyor",
+  "ali koç premier ligin 9 şampiyonluğu olan takımını satın alıyor iddiası",
+  "begüm filin ölümüne neden olan sürücü tahliye edildi",
+  "türkiye kupasında 7 gollü çılgın maç rakibi gole boğdular",
+  "sputnik analizi iran ve abd iha savaşında birbirlerinin tasarımlarını uyarlıyor"
  ]
 }
