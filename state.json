@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sanliurfada-patlamalar-yasanan-trafo-alev-aldi-h1586825",
    "https://www.ensonhaber.com/peker-acikalindan-olay-gulse-birsel-aciklamasi-sari-bir-yilan-vardi-h1586826",
    "https://www.ensonhaber.com/yavuz-bingolun-esi-saglik-durumunu-acikladi-ameliyat-olamadi-h1586827",
    "https://www.ensonhaber.com/abdnin-alaska-aciklarinda-74-buyuklugunde-deprem-tsunami-uyarisi-yapildi-h1586828",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/akin-gurlek-hicbir-guc-yargimizin-bagimsizligina-etki-edemez-h1587319",
    "https://www.ensonhaber.com/81-ilde-sahte-tibbi-urun-operasyonu-168-sahis-hakkinda-adli-ve-idari-islem-yapildi-h1587320",
    "https://www.ensonhaber.com/igdirda-ihbar-ettin-kavgasi-kanli-bitti-6-yarali-3-tutuklama-h1587321",
-   "https://www.ensonhaber.com/istanbulun-kasim-enflasyonu-yuzde-124-artti-h1587322"
+   "https://www.ensonhaber.com/istanbulun-kasim-enflasyonu-yuzde-124-artti-h1587322",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-hakim-ve-savcilara-seslendi-adalet-sosyal-medyada-tecelli-etmez-h1587323"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680932-emeklilikte-prim-gunu-yetmeyenlere-toplu-para-iadesi-kimler-alabilir",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680933-denizlerde-kurulan-bagimsizlik-turkiyenin-yuzer-enerji-mimarisi",
    "https://www.haber7.com/medya/haber/3680934-8-trt-humanitarian-film-festival-odulleri-sahiplerini-buldu",
    "https://www.haber7.com/istanbul/3680937-bagcilarda-akilalmaz-hirsizlik-10-dairenin-kombisini-soktu",
    "https://spor.haber7.com/super-lig/haber/3680936-super-ligde-derbi-gunu-besiktas-galatasaray-muhtemel-11ler",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/3sayfa/haber/3681369-bilecikte-damperi-acilan-kum-yuklu-tir-otoparka-savruldu",
    "https://www.haber7.com/dunya/haber/3681371-son-dakika-israilde-koalisyon-donemi-eisenkot-bennet-ve-lapid-ile-anlasti",
    "https://www.haber7.com/dunya/haber/3681370-seker-kamisi-calmakla-suclanan-2-medrese-ogrencisinin-dovulerek-olduruldugu-iddia-edildi",
-   "https://www.haber7.com/dunya/haber/3680966-trumpa-randevu-vermeyen-kuzey-kore-lideri-kim-pekinde-xi-jinping-ile-gorustu"
+   "https://www.haber7.com/dunya/haber/3680966-trumpa-randevu-vermeyen-kuzey-kore-lideri-kim-pekinde-xi-jinping-ile-gorustu",
+   "https://www.haber7.com/guncel/haber/3681299-gumushanede-tasimali-egitime-ara-verildi",
+   "https://www.haber7.com/yasam/haber/3681373-113-yillik-luks-italyan-markanin-adi-degisti-miras-yeni-isimle-yasayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1929,7 +1929,6 @@
    "https://www.mynet.com/magazin/guller-ve-gunahlar-44-bolum-fragmani-izle-yeter-artik-130100608059"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261123/avrupa-komisyonunun-rusya-ile-istisareleri-reddetmesine-zaharovadan-tepki-1110539512.html",
    "https://anlatilaninotesi.com.tr/20261123/erzurumun-cat-ilcesinde-39-buyuklugunde-deprem-1110539232.html",
    "https://anlatilaninotesi.com.tr/20261123/unai-emery-galatasaray-turkiyenin-en-iyi-takimi-1110539113.html",
    "https://anlatilaninotesi.com.tr/20261123/endonezyadaki-fabrika-yangininda-bilanco-yukseldi-en-az-24-kisi-hayatini-kaybetti-1110538561.html",
@@ -2428,7 +2427,8 @@
    "https://anlatilaninotesi.com.tr/20261201/kievde-dinyeper-uzerindeki-kopruler-kapatildi-iki-yaka-arasinda-ulasim-tamamen-durdu-1110722560.html",
    "https://anlatilaninotesi.com.tr/20261201/dunyanin-borcu-111-trilyon-dolara-ulasti-turkiyede-de-korkunc-bir-dengesizlik-var-1110722681.html",
    "https://anlatilaninotesi.com.tr/20261201/cumhurbaskani-erdogan-yargi-mensubu-bagimsiz-ve-tarafsiz-kalabilme-dirayetini-gosterebilmelidir-1110722891.html",
-   "https://anlatilaninotesi.com.tr/20261201/putinden-batiya-mesaj-isbirligi-isteyen-yabanci-ortaklari-kabul-etmeye-haziriz-1110723086.html"
+   "https://anlatilaninotesi.com.tr/20261201/putinden-batiya-mesaj-isbirligi-isteyen-yabanci-ortaklari-kabul-etmeye-haziriz-1110723086.html",
+   "https://anlatilaninotesi.com.tr/20261201/macrondan-trumpa-secim-uyarisi-fransanin-ic-siyasetine-mudahale-etmeyin-1110719431.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2475,9 +2475,6 @@
   ]
  },
  "recent_titles": [
-  "rus sporculara vize vermeyi reddeden kanada iki turnuvadan mahrum kaldı",
-  "netanyahu ile eisenkot arasında rotasyonlu hükümet görüşmesi ilk başbakanlık senin olsun",
-  "süper ligde günün açılış maçı çorum fkkocaelispor ilk 11ler",
   "adıyamanda doğalgaz faciası 6 kişi hastaneye kaldırıldı",
   "houston rockets alperen şengünün en skorer oyuncu olduğu maçta 76ersı yendi",
   "milyonerde gözyaşları aktı yarışmaya ara verildi gülün hikayesi damga vurdu",
@@ -3974,6 +3971,9 @@
   "iğdırda ihbar ettin kavgası kanlı bitti 6 yaralı 3 tutuklama",
   "trumpa randevu vermeyen kuzey kore lideri kim pekinde xi jinping ile görüştü",
   "istanbulun kasım enflasyonu yüzde 124 arttı",
-  "cumhurbaşkanı erdoğan hakim ve savcılara seslendi adalet sosyal medyada tecelli etmez"
+  "cumhurbaşkanı erdoğan hakim ve savcılara seslendi adalet sosyal medyada tecelli etmez",
+  "113 yıllık lüks italyan markanın adı değişti miras yeni isimle yaşayacak",
+  "şanlıurfada yağışın ardından korkutan olay istinat duvarı çöktü",
+  "macrondan trumpa seçim uyarısı fransanın iç siyasetine müdahale etmeyin"
  ]
 }
