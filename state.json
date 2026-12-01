@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696",
-   "https://www.ensonhaber.com/fenerbahce-ilbank-karsisinda-zorlanmadi-h1586697",
-   "https://www.ensonhaber.com/kocaelide-tren-raylarina-giren-dana-ekipleri-harekete-gecirdi-h1586698",
-   "https://www.ensonhaber.com/gaziantep-fk-super-ligde-9-mactir-galip-gelemiyor-h1586699",
    "https://www.ensonhaber.com/adiyamanda-motora-kedi-girdi-h1586700",
    "https://www.ensonhaber.com/samsunda-otomobil-orta-refuje-cikti-1-yarali-h1586701",
    "https://www.ensonhaber.com/yargitay-karari-alindiktan-3-yil-sonra-boyasi-atan-otomobil-yenisiyle-degisti-h1586702",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/netanyahudan-muhalefetin-arap-partileriyle-hukumet-kurma-ihtimaline-karsi-meclis-onunde-ey-h1587190",
    "https://www.ensonhaber.com/aydina-hic-gitmedi-kokorec-satmaktan-ceza-yedi-h1587191",
    "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
-   "https://www.ensonhaber.com/mavi-yakalilar-daha-sik-is-degistiriyor-h1587193"
+   "https://www.ensonhaber.com/mavi-yakalilar-daha-sik-is-degistiriyor-h1587193",
+   "https://www.ensonhaber.com/usakta-mahsur-kalan-kopegin-imdadina-afad-yetisti-h1587194",
+   "https://www.ensonhaber.com/eskisehirde-dur-ihtarina-uymayan-surucu-ehliyetsiz-cikti-286-bin-lira-ceza-h1587195",
+   "https://www.ensonhaber.com/son-dakika-turkiye-2026nin-ucuncu-ceyreginde-yuzde-3-buyudu-h1587196",
+   "https://www.ensonhaber.com/erzincanda-agir-tonajli-araclarin-gecisine-kar-engeli-h1587197"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3680803-avrupa-otomotivinde-turkiye-alarmi-kendi-ayagimiza-sikacagiz",
-   "https://www.haber7.com/dunya/haber/3680804-4-yil-suren-krizin-ardindan-diplomatik-iliskileri-gelistirme-karari",
-   "https://www.haber7.com/dunya/haber/3680805-filistin-kulturu-pariste-unescoda-yasatildi",
-   "https://www.haber7.com/yasam/haber/3680793-kizilayin-buyuttugu-filistinli-doktor-ay-yildizli-onlukle-hayat-kurtariyor",
    "https://www.haber7.com/guncel/haber/3680807-samsunda-barda-silahli-saldiri-2-yarali",
    "https://www.haber7.com/siyaset/haber/3680806-hangi-partiye-gidecek-sinem-dedetas-iddiasi-ters-kose-yapti",
    "https://www.haber7.com/siyaset/haber/3680808-yuce-dirilis-partisi-4-olagan-buyuk-kongresinde-yilmaz-guven-tazeledi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/besiktas/haber/3681243-besiktas-galatasaray-savunmasini-gecti-ama-kalede-ugurcana-takildi",
    "https://www.haber7.com/yasam/haber/3681242-bu-telefonlarda-whatsapp-donemi-sona-eriyor-artik-acilmayacak",
    "https://www.haber7.com/guncel/haber/3681245-bu-cukur-kapatilmali",
-   "https://www.haber7.com/otomobil/haber/3681246-bursada-uretilecek-dacia-strikerin-fiyati-belli-oldu-otv-muafiyeti-kapsaminda"
+   "https://www.haber7.com/otomobil/haber/3681246-bursada-uretilecek-dacia-strikerin-fiyati-belli-oldu-otv-muafiyeti-kapsaminda",
+   "https://www.haber7.com/guncel/haber/3681247-deniz-bayramoglunun-ifadesi-ortaya-cikti-250-bin-tl-detayi",
+   "https://www.haber7.com/3sayfa/haber/3681249-istanbulda-trafikte-dehset-sacan-suruculere-agir-ceza",
+   "https://spor.haber7.com/super-lig/haber/3681248-super-lig-ekibi-kocaelisporda-flas-ayrilik-oyuncu-sozlesmesini-feshetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681178-turkiye-ekonomisinin-buyume-rakamlari-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1924,7 +1924,6 @@
    "https://www.mynet.com/magazin/cem-yilmaz-ile-eski-esi-ahu-yagtu-pisti-oldu-sevgilisini-alip-hemen-gitti-130100608044"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/fatura-ve-odeme-sisteminde-yeni-donem-resmi-gazetede-yayimlandi-1110547215.html",
    "https://anlatilaninotesi.com.tr/20261124/bakan-kurumdan-ab-heyetine-mesaj-biz-kabile-devleti-degiliz-1110547507.html",
    "https://anlatilaninotesi.com.tr/20261124/kartal-belediyesine-operasyon-10-supheli-gozaltina-alindi-1110546960.html",
    "https://anlatilaninotesi.com.tr/20261124/kushner-rusya-ile-avrupa-iliskilerinin-yeniden-baslatilmasi-en-buyuk-odul-olacak-1110546836.html",
@@ -2423,7 +2422,8 @@
    "https://anlatilaninotesi.com.tr/20261201/rus-ordusu-ukraynada-askeri-amacla-kullanilan-enerji-ve-ulasim-altyapisini-hedef-aldi-1110713311.html",
    "https://anlatilaninotesi.com.tr/20261201/italya-basbakani-meloniden-rusyaya-ukrayna-mesaji-muzakere-masasina-oturmaya-hazir-1110713925.html",
    "https://anlatilaninotesi.com.tr/20261201/devlet-kurumlarina-siber-saldiri-dalgasi-sistemler-kapatildi-1110713631.html",
-   "https://anlatilaninotesi.com.tr/20261201/abdulkadir-selvi-kuresel-guclerin-adayi-imamoglu-1110713540.html"
+   "https://anlatilaninotesi.com.tr/20261201/abdulkadir-selvi-kuresel-guclerin-adayi-imamoglu-1110713540.html",
+   "https://anlatilaninotesi.com.tr/20261201/buyume-rakamlari-aciklandi-turkiye-ekonomisi-yuzde-3-buyudu-1110714391.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2466,8 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "meteoroloji 39 il için sarı kodlu uyarı verdi fırtına sağanak ve kar bekleniyor",
-  "abdnin california açıklarında 50 büyüklüğünde deprem oldu",
   "üst üste mağlubiyetlerin ardından volkan demirel bu devran dönecek",
   "ankarada salı gününden itibaren kar yağışı bekleniyor",
   "boluda kaybolan çocuklar nasıl bulundu bakan çiftçi saat saat anlattı",
@@ -3965,6 +3963,8 @@
   "mavi yakalılar daha sık iş değiştiriyor",
   "uşakta mahsur kalan köpeğin imdadına afad yetişti",
   "eskişehirde dur ihtarına uymayan sürücü ehliyetsiz çıktı 286 bin lira ceza",
-  "son dakika türkiye 2026nın üçüncü çeyreğinde yüzde 3 büyüdü"
+  "son dakika türkiye 2026nın üçüncü çeyreğinde yüzde 3 büyüdü",
+  "erzincanda ağır tonajlı araçların geçişine kar engeli",
+  "büyüme rakamları açıklandı türkiye ekonomisi yüzde 3 büyüdü"
  ]
 }
