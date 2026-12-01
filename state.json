@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eisenkot-netanyahu-gorusmesinden-sonuc-cikmadi-h1586796",
    "https://www.ensonhaber.com/hidayet-turkoglundan-izlanda-maci-degerlendirmesi-h1586797",
    "https://www.ensonhaber.com/dorgeles-nene-kendimizi-asmaya-devam-edecegiz-h1586798",
    "https://www.ensonhaber.com/serkan-ozbalta-yedigimiz-gollerle-planlarimiz-bitti-h1586799",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/diyarbakirda-tasan-dereler-tarim-arazilerini-ve-ulasim-yollarini-vurdu-h1587290",
    "https://www.ensonhaber.com/turk-hekimler-abdde-duzenlenen-bilgi-yarismasinda-dunya-birincisi-oldu-h1587291",
    "https://www.ensonhaber.com/ukrayna-israil-teknolojisiyle-starlink-kisitlamalarini-asarak-rusyaya-saldirilarini-artird-h1587292",
-   "https://www.ensonhaber.com/infaz-sisteminde-degisiklik-yapilacak-h1587293"
+   "https://www.ensonhaber.com/infaz-sisteminde-degisiklik-yapilacak-h1587293",
+   "https://www.ensonhaber.com/ticaret-bakanligi-e-ihracat-desteklerinin-esaslarini-yeniden-duzenledi-h1587294"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3680376-kucukcekmece-icra-dairesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680372-istanbul-anadolu-gayrimenkul-satis-icra-dairesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680370-sile-sulh-hukuk-mahkemesi-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3680356-tc-golcuk-1-sulh-hukuk-mah-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3680325-istanbul-anadolu-57-is-mahkemesi-hakimligi",
    "https://www.haber7.com/dunya/haber/3680895-3-petrol-tankeri-hurmuz-bogazinda-alev-aldi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681340-fed-oncesi-piyasalar-icin-dikkat-ceken-tahmin",
    "https://ekonomi.haber7.com/ekonomi/haber/3681341-bakan-yumakli-acikladitohum-ureticilerine-yeni-destek-geliyor",
    "https://www.haber7.com/dunya/haber/3681342-abd-polisinin-sert-mudahalesi-tepki-cekti",
-   "https://www.haber7.com/guncel/haber/3681343-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari-duzenlemeyi-iptal-etti"
+   "https://www.haber7.com/guncel/haber/3681343-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari-duzenlemeyi-iptal-etti",
+   "https://spor.haber7.com/besiktas/haber/3681344-vlahovicin-galatasaraya-golu-avrupayi-salladi-derbiyi-mercek-altina-aldilar",
+   "https://www.haber7.com/yasam/haber/3679088-hafizayi-demir-gibi-guclendiriyor-4-balik-yaslanmanizi-yavaslatiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681345-bakan-uraloglu-duyurdu-eskisehire-yerli-lokomotif-fabrikasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2472,9 +2472,6 @@
   ]
  },
  "recent_titles": [
-  "trabzonda yapay zekayla profesörün sesini taklit edip sahte şurup sattılar",
-  "mine tugay 48 yaşında nasıl bu kadar fit pozlarına beğeni yağdı",
-  "bursada kızını almak için gittiği okul önünde öldürüldü detaylar kahretti",
   "şanlıurfada tırın yayalara çarptığı kazada bir kişi hayatını kaybetti",
   "meta tiktok ve ab israil karşıtı söylemleri belirleyecek yapay zekaya sponsor oldular",
   "maça saatler kala çorum fkden 2 sakatlık açıklaması",
@@ -3971,6 +3968,9 @@
   "aymden milyonları ilgilendiren hisseli arazi kararı düzenlemeyi iptal etti",
   "vlahovicin galatasaraya golü avrupayı salladı derbiyi mercek altına aldılar",
   "hafızayı demir gibi güçlendiriyor 4 balık yaşlanmanızı yavaşlatıyor",
-  "emniyet özel güvenlik denetleme başkanlığından duyuru"
+  "emniyet özel güvenlik denetleme başkanlığından duyuru",
+  "bakan uraloğlu duyurdu eskişehire yerli lokomotif fabrikası",
+  "eihracat desteğine yüzde 50 sınırı",
+  "hakan bilgin atatürkle ilgili sözlerine açıklık getirdi yanlış anlaşıldı"
  ]
 }
