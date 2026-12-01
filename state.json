@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/manisada-tartistigi-arkadasini-oldurdu-h1586695",
    "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696",
    "https://www.ensonhaber.com/fenerbahce-ilbank-karsisinda-zorlanmadi-h1586697",
    "https://www.ensonhaber.com/kocaelide-tren-raylarina-giren-dana-ekipleri-harekete-gecirdi-h1586698",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/demet-akalina-okan-kurt-seninle-evlenmez-demisti-alisandan-aciklama-geldi-h1587189",
    "https://www.ensonhaber.com/netanyahudan-muhalefetin-arap-partileriyle-hukumet-kurma-ihtimaline-karsi-meclis-onunde-ey-h1587190",
    "https://www.ensonhaber.com/aydina-hic-gitmedi-kokorec-satmaktan-ceza-yedi-h1587191",
-   "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192"
+   "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
+   "https://www.ensonhaber.com/mavi-yakalilar-daha-sik-is-degistiriyor-h1587193"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680799-brezilya-amazonlarinda-kasim-yanginlari-17-yilin-en-yuksek-seviyesine-ulasti",
-   "https://www.haber7.com/dunya/haber/3680800-kolombiyada-silahli-isyanci-orgut-elnnin-kacirdigi-kadin-olu-bulundu",
-   "https://www.haber7.com/yasam/haber/3680801-enkazdan-kurtardigi-antikalari-tatlici-dukkaninda-sergiliyor",
-   "https://www.haber7.com/dunya/haber/3680802-bm-albanesenin-kosta-rikaya-alinmamasini-kabul-edilemez-saldiri-olarak-niteledi",
    "https://www.haber7.com/otomobil/haber/3680803-avrupa-otomotivinde-turkiye-alarmi-kendi-ayagimiza-sikacagiz",
    "https://www.haber7.com/dunya/haber/3680804-4-yil-suren-krizin-ardindan-diplomatik-iliskileri-gelistirme-karari",
    "https://www.haber7.com/dunya/haber/3680805-filistin-kulturu-pariste-unescoda-yasatildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3681240-irakta-neler-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681239-dolar-ve-euro-gune-kac-tlden-basladi-iste-guncel-fiyatlar",
    "https://www.haber7.com/dunya/haber/3681241-ziyaretten-5-gun-sonra-devreye-girdi-libya-turkiye-iliskilerinde-kritik-adim",
-   "https://www.haber7.com/dunya/haber/3681244-tarihe-gecen-anlasma-trump-ve-aliyev-imzalayacak-abdden-bir-ilk"
+   "https://www.haber7.com/dunya/haber/3681244-tarihe-gecen-anlasma-trump-ve-aliyev-imzalayacak-abdden-bir-ilk",
+   "https://spor.haber7.com/besiktas/haber/3681243-besiktas-galatasaray-savunmasini-gecti-ama-kalede-ugurcana-takildi",
+   "https://www.haber7.com/yasam/haber/3681242-bu-telefonlarda-whatsapp-donemi-sona-eriyor-artik-acilmayacak",
+   "https://www.haber7.com/guncel/haber/3681245-bu-cukur-kapatilmali",
+   "https://www.haber7.com/otomobil/haber/3681246-bursada-uretilecek-dacia-strikerin-fiyati-belli-oldu-otv-muafiyeti-kapsaminda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2466,14 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "kış hazırlıkları başladı kömürün tonu 1620 bin lira",
-  "bakan memişoğlu 1 uluslararası fizyoterapi ve rehabilitasyon kongresine katıldı",
-  "istanbul 2027 avrupa oyunlarına 200 gün kaldı galata kulesinde ışık gösterisi yapıldı",
-  "seçimi kaybeden netanyahu resmen kabul etti eisenkota bomba teklif",
-  "istanbul 2027 avrupa oyunlarına doğru galata kulesinde ışık gösterisi",
-  "şehrin göbeğinde korkunç olay tramvay bekleyen genç kadına koşarak saldırdı",
-  "almanya kievin vergi ve gümrük uygulamaları nedeniyle ukrayna ile iha anlaşması yapmak istemiyor",
-  "uyuşturucu testi belli olmuştu burcu özberkten ilk açıklama",
   "meteoroloji 39 il için sarı kodlu uyarı verdi fırtına sağanak ve kar bekleniyor",
   "abdnin california açıklarında 50 büyüklüğünde deprem oldu",
   "üst üste mağlubiyetlerin ardından volkan demirel bu devran dönecek",
@@ -3965,6 +3957,14 @@
   "tarihe geçen anlaşma trump ve aliyev imzalayacak abdden bir ilk",
   "beşiktaş galatasaray savunmasını geçti ama kalede uğurcana takıldı",
   "bu telefonlarda whatsapp dönemi sona eriyor artık açılmayacak",
-  "bu çukur kapatılmalı"
+  "bu çukur kapatılmalı",
+  "bursada üretilecek dacia strikerın fiyatı belli oldu ötv muafiyeti kapsamında",
+  "deniz bayramoğlunun ifadesi ortaya çıktı 250 bin tl detayı",
+  "istanbulda trafikte dehşet saçan sürücülere ağır ceza",
+  "süper lig ekibi kocaelisporda flaş ayrılık oyuncu sözleşmesini feshetti",
+  "mavi yakalılar daha sık iş değiştiriyor",
+  "uşakta mahsur kalan köpeğin imdadına afad yetişti",
+  "eskişehirde dur ihtarına uymayan sürücü ehliyetsiz çıktı 286 bin lira ceza",
+  "son dakika türkiye 2026nın üçüncü çeyreğinde yüzde 3 büyüdü"
  ]
 }
