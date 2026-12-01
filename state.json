@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turk-hava-yollari-goztepeye-set-vermedi-h1586770",
-   "https://www.ensonhaber.com/fenerbahceden-filistine-destek-pankarti-h1586771",
    "https://www.ensonhaber.com/nuri-sahin-fenerbahce-macina-kazanmak-icin-cikacagiz-h1586772",
    "https://www.ensonhaber.com/hull-city-crystal-palace-deplasmaninda-kazandi-h1586773",
    "https://www.ensonhaber.com/tottenham-sunderlandi-iki-golle-yikti-h1586774",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/vanda-zirve-tirmanisi-yapildi-h1587264",
    "https://www.ensonhaber.com/xiaominin-yeni-hizli-sarj-istasyonu-ilk-kez-goruntulendi-h1587265",
    "https://www.ensonhaber.com/mekkede-yemenli-sofor-turkce-ilahilerle-umrecilerin-gonullerine-dokunuyor-h1587266",
-   "https://www.ensonhaber.com/samsunda-otobus-soforu-sakiz-cignerken-21-kisiyi-canindan-ediyordu-h1587267"
+   "https://www.ensonhaber.com/samsunda-otobus-soforu-sakiz-cignerken-21-kisiyi-canindan-ediyordu-h1587267",
+   "https://www.ensonhaber.com/ahu-yagtu-ve-kucuk-sevgilisi-cem-yilmaz-ile-pisti-oldu-h1587268",
+   "https://www.ensonhaber.com/coken-yolu-incelediler-yuzyillardir-sakli-kalan-sir-ortaya-cikti-h1587269"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3680870-inanilmaz-son-mac-bitti-derken-902de-liderligi-kaybettiler",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680874-ankaranin-kuresel-vizyonuna-ovgu-yagdi-miktadan-cop31-tesekkuru",
    "https://ekonomi.haber7.com/ekonomi/haber/3680875-havalar-sogudu-fiyatlar-artti",
    "https://www.haber7.com/dunya/haber/3680871-misirda-tanker-yangini-faciasi-olu-sayisi-aciklandi",
    "https://spor.haber7.com/fenerbahce/haber/3680876-greenwood-takim-arkadasina-ovguler-yagdirdi-keyif-aliyorum",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgiler-iste-fb-sampiyonlar-ligi-takvimi",
    "https://www.haber7.com/dunya/haber/3681315-trumptan-eisenkota-icazet-telefonu-ilk-gorusmede-iran-ve-hamas-pazarligi",
    "https://www.haber7.com/guncel/haber/3681316-dunyanin-en-uzun-kadini-pes-etmedi-10-yillik-hayali-gercek-oldu",
-   "https://www.haber7.com/seyahat/haber/3681317-mitolojik-tanricalardan-insan-yuzlerine-egede-her-kapi-tokmagi-ayri-bir-hikaye-anlatiyor"
+   "https://www.haber7.com/seyahat/haber/3681317-mitolojik-tanricalardan-insan-yuzlerine-egede-her-kapi-tokmagi-ayri-bir-hikaye-anlatiyor",
+   "https://www.haber7.com/ulkede-bugun/haber/3681318-izmirde-ambulans-soforune-saldiran-maganda-tutuklandi",
+   "https://www.haber7.com/medya/haber/3681319-kalbim-sana-emanette-ayse-hastalaniyor-durumu-ne-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2470,9 +2470,6 @@
   ]
  },
  "recent_titles": [
-  "tarihinde ilk kez ak parti tarafından yönetilen izmirde hizmet şaşkınlığı",
-  "eskişehirde yüksek sesle ibrahim tatlıses ayrılamam dinleyen sürücüye ceza",
-  "istanbulda beton mikserinin devrilip kaydığı kaza kamerada",
   "yapay zeka gazetecilerin işini elinden alamayacak",
   "abd basını karl marxın fikirleri avrupada geri dönüyor",
   "loris karius 9 gollü maçta taraftara saç baş yoldurdu",
@@ -3969,6 +3966,9 @@
   "izmirde ambulans şoförüne saldıran maganda tutuklandı",
   "samsunda otobüs şoförü sakız çiğnerken 21 kişiyi canından ediyordu",
   "ahu yağtu ve küçük sevgilisi cem yılmaz ile pişti oldu",
-  "kızılcık şerbeti 149 bölüm 2 fragman izle tadında bitmeli"
+  "kızılcık şerbeti 149 bölüm 2 fragman izle tadında bitmeli",
+  "kalbim sana emanette ayşe hastalanıyor durumu ne olacak",
+  "cumhuriyet savcısının boğazını keserek öldüren sanığa müebbet hapis cezası",
+  "çöken yolu incelediler yüzyıllardır saklı kalan sır ortaya çıktı"
  ]
 }
