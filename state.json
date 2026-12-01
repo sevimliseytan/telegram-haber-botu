@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eczacibasi-galatasaraya-set-vermedi-78815-h1586784",
-   "https://www.ensonhaber.com/ankara-keciorengucu-ile-kayserispor-yenisemedi-h1586785",
-   "https://www.ensonhaber.com/fenerbahce-taraftari-kerem-akturkoglunu-islikladi-h1586786",
    "https://www.ensonhaber.com/milan-skriniardan-2-haftada-2-gol-h1586787",
    "https://www.ensonhaber.com/erzurumspor-fk-macinda-yildizlasti-mason-greenwooddan-1-gol-2-asist-h1586788",
    "https://www.ensonhaber.com/galatasaray-besiktas-derbisine-hazir-18607-h1586789",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/bursada-bosanma-asamasindaki-esinin-bulundugu-eve-satirla-saldiran-h1587276",
    "https://www.ensonhaber.com/istanbula-karla-karisik-yagmur-geliyor-h1587279",
    "https://www.ensonhaber.com/israil-gazzede-sari-hat-boyunca-hendek-ve-bariyer-kurdu-h1587280",
-   "https://www.ensonhaber.com/mercedesten-elektrikli-otomobillere-sahte-egzoz-alev-efekti-ve-patlama-sesi-geliyor-h1587282"
+   "https://www.ensonhaber.com/mercedesten-elektrikli-otomobillere-sahte-egzoz-alev-efekti-ve-patlama-sesi-geliyor-h1587282",
+   "https://www.ensonhaber.com/corumda-kupelerle-alinan-asirlik-ucagin-hatirasi-bulundu-simdi-gozler-yozgat-tayyaresinde-h1587283",
+   "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-dustu-74858-h1587281",
+   "https://www.ensonhaber.com/tapuda-yeni-doneme-ait-soru-ve-cevaplar-h1587284"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680885-petrol-devinde-akaryakit-krizi-yeni-plani-duyurdular",
    "https://www.haber7.com/dunya/haber/3680886-herkesin-gozu-o-gorusmedeydi-yunan-basinindan-gizemli-randevu-degerlendirmesi",
    "https://www.haber7.com/guncel/haber/3680888-bursada-edebiyat-bulusmasi-yazar-tarik-tufan-okurlariyla-bir-araya-geldi",
    "https://www.haber7.com/siyaset/haber/3680887-mhpden-aciklama-geldi-devlet-bahceliden-ozgur-ozel-talimati",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681328-suc-orgutlerine-yonelik-infaz-sistemi-degisiyor-bakan-ciftci-acikladi",
    "https://www.haber7.com/3sayfa/haber/3681329-istanbulda-ambulansa-yol-vermeyen-surucuye-agir-ceza",
    "https://www.haber7.com/guncel/haber/3681331-turkiyede-yasam-kalitesi-en-yuksek-olan-iller-belli-oldu",
-   "https://spor.haber7.com/spor/haber/3681330-oyuncu-kaleciyle-karsi-karsiya-kaldi-hakem-maci-bitirdi-ortalik-karisti"
+   "https://spor.haber7.com/spor/haber/3681330-oyuncu-kaleciyle-karsi-karsiya-kaldi-hakem-maci-bitirdi-ortalik-karisti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681333-ciftcinin-alternatif-urun-hamlesi-kazandirdi-mersinli-uretici-bile-hayran-kaldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2471,11 +2471,6 @@
   ]
  },
  "recent_titles": [
-  "abdde deprem havalimanı hasar aldı petrol tesisinden dumanlar yükseldi",
-  "devlet başkanı milei arjantini resmen soydu yüzlerce külçe altını londraya taşımış",
-  "fatih karahan enflasyonun yüksek seyretmesinin nedeni jeopolitik gelişmeler",
-  "serdar dursun canlı yayında taraftara söz verdi küme düşmeyeceğiz",
-  "rus güçleri ukrayna ordusu için mühimmat üreten bir tütün fabrikasını vurdu",
   "emine erdoğan filistin halkı artık huzura ve refaha kavuşmalı",
   "antalyada yaşayan görme engelli 3 kardeşin kaldırım talebi",
   "301 bin kimlik ve ehliyet için yenileme vakti süresi dolanlara ceza uygulanacak",
@@ -3970,6 +3965,11 @@
   "istanbula mevsimin ilk karı düştü",
   "mercedesten elektrikli otomobillere sahte egzoz alev efekti ve patlama sesi geliyor",
   "çorumda küpelerle alınan asırlık uçağın hatırası bulundu şimdi gözler yozgat tayyaresinde",
-  "trafik ihlalini ihbar etti gereği yapılmayınca şikayetçi oldu"
+  "trafik ihlalini ihbar etti gereği yapılmayınca şikayetçi oldu",
+  "çiftçinin alternatif ürün hamlesi kazandırdı mersinli üretici bile hayran kaldı",
+  "tüm zamanların en çok üretilen savaş uçakları açıklandı rekorunu geçemediler",
+  "galatasaray yıllarca unutulmayacak skandal demişti federasyon ceza verdi",
+  "tapuda yeni döneme ait soru ve cevaplar",
+  "istanbul şişlide trafik kazasına karışan sürücü polise mukavemette bulundu gözaltına alındı"
  ]
 }
