@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tekirdagda-dalgalar-kara-yolunu-tasla-doldurdu-h1586708",
-   "https://www.ensonhaber.com/gazzeli-cocuklar-filistine-destegi-dolayisiyla-besiktasa-tesekkur-etti-h1586709",
-   "https://www.ensonhaber.com/fransiz-basini-yazdi-made-in-europe-ile-turkiyeyi-dislamak-hata-olabilir-h1586710",
-   "https://www.ensonhaber.com/boluspor-icin-destek-kampanyasi-basladi-h1586711",
    "https://www.ensonhaber.com/bati-seriadaki-uluslararasi-dayanisma-eyleminde-turk-bayragi-tasindi-h1586712",
    "https://www.ensonhaber.com/imf-onerdi-yuksek-emekli-ayliklarini-vergilendirin-h1586713",
    "https://www.ensonhaber.com/vladimir-zelensky-rusya-bu-hafta-bin-960tan-fazla-iha-ile-saldirdi-h1586714",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/turkiyede-uretilecek-dacia-strikerin-fiyati-belli-oldu-h1587202",
    "https://www.ensonhaber.com/vergi-borcu-yapilandirma-2026-e-devlet-basvurusu-nasil-yapilacak-son-gun-ne-zaman-h1587203",
    "https://www.ensonhaber.com/olumsuz-hava-deniz-ulasimini-vurdu-iste-1-aralik-iptal-edilen-vapur-seferleri-h1587204",
-   "https://www.ensonhaber.com/kisin-arabaya-bir-kalip-sabun-koyuyorlar-iste-sebebi-h1587205"
+   "https://www.ensonhaber.com/kisin-arabaya-bir-kalip-sabun-koyuyorlar-iste-sebebi-h1587205",
+   "https://www.ensonhaber.com/kamu-mali-raporlamasinda-yeni-donem-h1587206",
+   "https://www.ensonhaber.com/karsta-kar-ve-tipi-etkili-oluyor-h1587207",
+   "https://www.ensonhaber.com/denizlide-atil-okul-binasi-dron-uretim-ve-egitim-merkezine-donusturuldu-h1587208",
+   "https://www.ensonhaber.com/aksarayda-eski-sevgilisini-olduren-caninin-cansiz-bedenle-arabada-25-kilometre-dolastigi-o-h1587209"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3680822-zigana-daginda-kis-sezonuna-coskulu-baslangic-karin-tadini-kizak-ile-cikardilar",
    "https://www.haber7.com/guncel/haber/3680823-buyukcekmecede-servis-midibusu-devrildi-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3680825-baris-kurulundan-israile-cagri-suikastlari-durdurun",
    "https://ekonomi.haber7.com/ekonomi/haber/3680824-gaziantep-buyuksehirden-ciftcilere-20-bin-sumak-fidani-destegi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3681263-bakan-ersoy-duyurdu-pergede-bin-800-yillik-kadin-heykeli-gun-yuzune-cikti",
    "https://www.haber7.com/dunya/haber/3681266-son-dakika-hurmuzde-patlama-iki-petrol-tankeri-mayina-carpti",
    "https://www.haber7.com/guncel/haber/3681267-iletisim-baskani-durandan-yapay-zeka-ve-iletisim-forumunda-onemli-aciklamalar",
-   "https://www.haber7.com/guncel/haber/3681268-bursada-2-katli-evde-korkunc-yangin-1-olu-1-agir-yarali"
+   "https://www.haber7.com/guncel/haber/3681268-bursada-2-katli-evde-korkunc-yangin-1-olu-1-agir-yarali",
+   "https://www.haber7.com/guncel/haber/3681270-spkdan-5-hissedeki-islemlere-iliskin-101-kisi-hakkinda-suc-duyurusu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2466,13 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul vakıflar 1 bölge müdürlüğü",
-  "türk f16ları romanyada nato geliştirilmiş hava polisliği görevini devraldı",
-  "aracından inip engelli genci tekme tokat darbetti cezası ağır oldu",
-  "besnik hasiden galibiyet yorumu",
-  "kar istanbulun kapısına dayandı valilik gün vererek uyardı",
-  "ankarada iki boz ayının vurulması olayına ilişkin soruşturma",
-  "erdoğanın kuran hocası ali kemal hut jandarma baskınına uğramamak için köyün girişinde gözcüler beklerdi",
   "tifliste muhalefet özgürlük meydanında toplandı",
   "bayern münih deplasmanda hamburg ile yenişemedi",
   "manchester united sahasında brentforda farklı yenildi",
@@ -3965,6 +3958,13 @@
   "kışın arabaya bir kalıp sabun koyuyorlar işte sebebi",
   "kamu mali raporlamasında yeni dönem",
   "karsta kar ve tipi etkili oluyor",
-  "denizlide atıl okul binası dron üretim ve eğitim merkezine dönüştürüldü"
+  "denizlide atıl okul binası dron üretim ve eğitim merkezine dönüştürüldü",
+  "spkdan 5 hissedeki işlemlere ilişkin 101 kişi hakkında suç duyurusu",
+  "bugün başlıyor ücretsiz oldu toplam fiyatı 3 bin tlyi aşıyordu",
+  "emine erdoğan gelin hazineleri sergisinin açılışını dohada yaptı",
+  "trafik sigortasında yeni fiyatlar açıklandı aralık ayında ödenecek tutarlar değişti",
+  "aksarayda eski sevgilisini öldüren caninin cansız bedenle arabada 25 kilometre dolaştığı ortaya çıktı",
+  "italyan sporcu altın madalyasını özgür filistin tişörtüyle aldı",
+  "tapuda güvenli ödeme sistemi başladı işlem başına 600 lira kesilecek"
  ]
 }
