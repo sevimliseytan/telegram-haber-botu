@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israil-karsiti-yahudiler-filistinle-dayanisma-eyleminde-h1586855",
-   "https://www.ensonhaber.com/besiktas-ve-galatasarayda-derbi-icin-prim-hamlesi-h1586856",
-   "https://www.ensonhaber.com/yeni-bmw-i3-uzun-sasi-tanitildi-iste-fiyati-ve-ozellikleri-h1586857",
    "https://www.ensonhaber.com/galatasarayda-victor-osimhenle-ilgili-son-karar-verildi-h1586858",
    "https://www.ensonhaber.com/yunan-basini-yazdi-turkiyeden-suudi-arabistana-s-400-teklifi-h1586859",
    "https://www.ensonhaber.com/japonyada-bakir-degerlendi-tapinaklara-hirsizlar-dadandi-h1586860",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/agac-gibi-dallanan-bina-yaptilar-klimaya-daha-az-is-dusecek-h1587349",
    "https://www.ensonhaber.com/aydinda-tefecilik-operasyonu-h1587350",
    "https://www.ensonhaber.com/antalyada-aralik-ayinin-ilk-gunu-deniz-keyfi-h1587351",
-   "https://www.ensonhaber.com/whatsapp-kullananlar-dikkat-bu-telefonlarda-artik-calismayacak-h1587352"
+   "https://www.ensonhaber.com/whatsapp-kullananlar-dikkat-bu-telefonlarda-artik-calismayacak-h1587352",
+   "https://www.ensonhaber.com/ankarada-fetonun-guncel-finans-yapilanmasina-operasyon-5-gozalti-h1587353",
+   "https://www.ensonhaber.com/turk-sarkuteri-devi-rakibini-satin-aldi-3-marka-birlesiyor-h1587354",
+   "https://www.ensonhaber.com/sivassporda-cagdas-cavus-ile-yollar-ayrildi-h1587355"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680980-kar-erzurumu-esir-aldi-140-kirsal-mahallenin-yolu-kapandi",
-   "https://www.haber7.com/yasam/haber/3680981-araba-kullananlar-dikkat-94e-yukseliyor-herkesi-ilgilendiriyor",
    "https://www.haber7.com/ulkede-bugun/haber/3680982-adanada-ilginc-vasiyet-annesinden-kaldi",
    "https://www.haber7.com/guncel/haber/3680983-ankarada-ego-otobusu-tira-carpti-9-yarali",
    "https://spor.haber7.com/spor/haber/3680984-besiktastan-derbi-oncesi-ilk-paylasim-geldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681421-karadenizde-alabora-olan-gemi-catalca-sahiline-vurdu",
    "https://www.haber7.com/guncel/haber/3681423-canakkale-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi",
    "https://www.haber7.com/guncel/haber/3681422-antalyada-ayni-gun-iki-mevsim-zirvede-kar-sahilde-deniz-keyfi",
-   "https://www.haber7.com/guncel/haber/3681426-canakkalede-feribot-seferlerine-firtina-engeli"
+   "https://www.haber7.com/guncel/haber/3681426-canakkalede-feribot-seferlerine-firtina-engeli",
+   "https://www.haber7.com/teknoloji/haber/3681427-vodafone-business-odeabankin-dijital-altyapisini-guclendirdi",
+   "https://www.haber7.com/guncel/haber/3681429-zincirleme-kazadan-kahreden-haber-1-kisi-oldu-2-kisi-yaralandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,12 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "kentsel dönüşümde çatı katı formülü",
-  "batmanda silahlı kavga 5 kişi tutuklandı",
-  "kahramanmaraşta engelli genci darbeden sürücüye 260 bin lira ceza",
-  "yüce diriliş partisi 4 olağan büyük kongresinde yılmaz güven tazeledi",
-  "zonguldakta dalgaların boyu 7 metreyi aştı",
-  "tffden yayın ihalesi açıklaması ilk kez bu ölçekte olacak",
   "kırklarelide deniz ile dere birleşti",
   "antalyada arasında baygın bulunan kedi kurtarılamadı",
   "ankarada iki ayrı uyuşturucu operasyonu 2 gözaltı",
@@ -3975,6 +3969,12 @@
   "whatsapp kullananlar dikkat bu telefonlarda artık çalışmayacak",
   "ankarada fetönün güncel finans yapılanmasına operasyon 5 gözaltı",
   "türk şarküteri devi rakibini satın aldı 3 marka birleşiyor",
-  "fazıl say yapay zeka müzikleri komple yasaklanmalıdır"
+  "fazıl say yapay zeka müzikleri komple yasaklanmalıdır",
+  "zincirleme kazadan kahreden haber 1 kişi öldü 2 kişi yaralandı",
+  "dünyaca ünlü televizyon markası izleyici verilerini israile satıyormuş",
+  "bitcoinde yıllık kayıp yüzde 2977ye dayandı işte son piyasa rakamları",
+  "şahinbey belediyesi 5 bin 218 engelli vatandaşın yüzünü güldürdü",
+  "sivassporda çağdaş çavuş ile yollar ayrıldı",
+  "15 yıllık subay torunlarına örnek olmak için yeniden öğrenci oldu"
  ]
 }
