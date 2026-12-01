@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/pakistanda-silahli-saldirganlar-11-madenciyi-oldurdu-h1586805",
-   "https://www.ensonhaber.com/ispanyada-genel-secimlerde-ilk-sonuclara-gore-pedro-sanchez-geride-h1586806",
    "https://www.ensonhaber.com/samsunda-otomobiller-kafa-kafaya-carpisti-1-olu-6-yarali-h1586807",
    "https://www.ensonhaber.com/sakaryada-silahli-ve-bicakli-kavgada-8-kisi-yaralandi-h1586808",
    "https://www.ensonhaber.com/kirklareli-kofcazda-egitime-bir-gun-ara-verildi-h1586809",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/siladan-aciklama-geldi-ilkerle-ayrildik-h1587299",
    "https://www.ensonhaber.com/sevda-turkusev-lvbel-c5in-rap-sozlerini-yorumladi-saygisizlik-h1587300",
    "https://www.ensonhaber.com/time-2026nin-100-fotografini-secti-gazze-fotograflari-dikkat-cekti-h1587301",
-   "https://www.ensonhaber.com/istanbulda-bu-gece-basliyor-patlamis-misir-gibi-yagacak-h1587302"
+   "https://www.ensonhaber.com/istanbulda-bu-gece-basliyor-patlamis-misir-gibi-yagacak-h1587302",
+   "https://www.ensonhaber.com/istanbulda-baldizini-oldurup-polislere-ates-acan-saldirganin-goruntuleri-ortaya-cikti-h1587303",
+   "https://www.ensonhaber.com/dunyanin-en-uzun-boylu-kadini-hayaline-kavustu-h1587304"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680749-ev-ve-arsa-sahipleri-dikkat-emlak-vergisi-icin-sure-bugun-doluyor",
    "https://www.haber7.com/dunya/haber/3680902-turklerden-kaldi-diyerek-altinlarin-pesine-dustuler-ailelerinden-bile-gizliyorlar",
    "https://www.haber7.com/dunya/haber/3680903-bosna-hersekte-casus-alarmi-4-iran-vatandasi-hakkinda-karar",
    "https://spor.haber7.com/fenerbahce/haber/3680904-oosterwolde-sahalara-donus-tarihini-acikladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681349-istanbulda-sicakliklarin-dusmesiyle-birlikte-aydosta-kar-yagisi-basladi",
    "https://www.haber7.com/guncel/haber/3681350-imamogluna-diploma-veren-universite-skandala-imza-atmis-siyonist-sansur-uygulamislar",
    "https://www.haber7.com/otomobil/haber/3681352-otomotiv-sektorunu-sarsan-karar-95-yillik-fabrikadaki-arac-uretimini-sonlandiracak",
-   "https://www.haber7.com/guncel/haber/3681351-konya-buyuksehirden-11-milyar-liralik-dev-cevre-yatirimi"
+   "https://www.haber7.com/guncel/haber/3681351-konya-buyuksehirden-11-milyar-liralik-dev-cevre-yatirimi",
+   "https://www.haber7.com/ekonomi/haber/3681353-ford-koln-fabrikasinda-arac-uretimini-2028de-sonlandiracak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2474,9 +2474,6 @@
   ]
  },
  "recent_titles": [
-  "dere taştı araçlar su altında kaldı",
-  "sinem dedetaş ile yeni parti arasında kriz",
-  "istanbul çatalcada dere taştı",
   "hegseth karakasta abd ile venezuela arasında askeri işbirliği anlaşması",
   "maliyeden vergi alacaklarının taksitlendirilmesi için faiz indirimi",
   "tekirdağda fırtına hayatı olumsuz etkiledi ağaç kökünden söküldü gemiler kıyıya sığındı",
@@ -3973,6 +3970,9 @@
   "time 2026nın 100 fotoğrafını seçti gazze fotoğrafları dikkat çekti",
   "trafik müfetişinden karayollarında oluşan buzlanmalara karşı uyarı",
   "istanbulda bu gece başlıyor patlamış mısır gibi yağacak",
-  "istanbulda baldızını öldürüp polislere ateş açan saldırganın görüntüleri ortaya çıktı"
+  "istanbulda baldızını öldürüp polislere ateş açan saldırganın görüntüleri ortaya çıktı",
+  "ford köln fabrikasında araç üretimini 2028de sonlandıracak",
+  "ücreti açıklandı ev alıp satacaklar dikkat işlem için ödemek zorunlu",
+  "dünyanın en uzun boylu kadını hayaline kavuştu"
  ]
 }
