@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yargitay-karari-alindiktan-3-yil-sonra-boyasi-atan-otomobil-yenisiyle-degisti-h1586702",
-   "https://www.ensonhaber.com/bursada-200-motosikletliden-farkindalik-korteji-h1586703",
-   "https://www.ensonhaber.com/antalyada-olen-inegi-icin-aglayan-kadina-destek-h1586704",
    "https://www.ensonhaber.com/akin-gurlek-duyurdu-antalyada-kadini-yumruklayan-kurye-tutuklandi-h1586705",
    "https://www.ensonhaber.com/adiyamanda-basindan-silahla-yaralanan-17-yasindaki-oktay-oldu-h1586706",
    "https://www.ensonhaber.com/alis-satisi-olanlar-dikkat-tapuda-yeni-sistem-basliyor-h1586707",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/son-dakika-turkiye-2026nin-ucuncu-ceyreginde-yuzde-3-buyudu-h1587196",
    "https://www.ensonhaber.com/erzincanda-agir-tonajli-araclarin-gecisine-kar-engeli-h1587197",
    "https://www.ensonhaber.com/aziz-yildirimin-160-milyon-dolarlik-gemileri-libya-donanmasina-katildi-h1587198",
-   "https://www.ensonhaber.com/nefes-darliginin-nedeni-kopan-kalp-kapagi-lifleri-cikti-sorun-ameliyatla-giderildi-h1587199"
+   "https://www.ensonhaber.com/nefes-darliginin-nedeni-kopan-kalp-kapagi-lifleri-cikti-sorun-ameliyatla-giderildi-h1587199",
+   "https://www.ensonhaber.com/besiktas-galatasaray-derbisi-avrupa-basininin-gundeminde-h1587200",
+   "https://www.ensonhaber.com/kultur-harcamalari-5484-milyar-liraya-yukseldi-h1587201",
+   "https://www.ensonhaber.com/turkiyede-uretilecek-dacia-strikerin-fiyati-belli-oldu-h1587202"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3680772-selcuk-inan-burak-yilmazi-mat-etti-corumda-dusus-suruyor",
    "https://www.haber7.com/siyaset/haber/3680809-chp-sozcusu-sari-chpyi-sifirdan-kuruyoruz",
    "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-vali-gulden-aciklama",
    "https://www.haber7.com/yasam/haber/3670301-peyniri-golgede-birakti-kemikleri-beton-gibi-yapiyor-tahtini-kapti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681178-turkiye-ekonomisinin-buyume-rakamlari-aciklandi",
    "https://www.haber7.com/ulkede-bugun/haber/3681250-kisa-dikkat-ceken-hazirlik-olu-yok-ama-600-mezar-kazildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681251-borsa-gune-yukselisle-basladi",
-   "https://www.haber7.com/guncel/haber/3681252-diyarbakirda-yogun-sis-goz-gozu-gormedi"
+   "https://www.haber7.com/guncel/haber/3681252-diyarbakirda-yogun-sis-goz-gozu-gormedi",
+   "https://www.haber7.com/ulkede-bugun/haber/3681250-kislik-hazirlik-dikkat-cekti-olu-yok-ama-600-mezar-kazildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2466,11 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "boluda gezi dönüşü mahsur kaldıktan sonra ulaşılan çocuklarla ilgili yanıltıcı paylaşımlara soruşturma",
-  "90lık çiftin 75 yıllık aşkları gençlere örnek oluyor",
-  "netanyahu başbakanlığını resmen kabul etti eisenkottan bomba karar muhalefet ayaklandı",
-  "arnavutluk savaş alanına döndü tiranda göstericiler ile polis çatıştı",
-  "erdoğanın 3 çocuk çağrısı japonyada gündem oldu servet değerinde destek",
   "bakan ibrahim yumaklı hakkında ortaya atılan spk iddialarını yalanladı",
   "13 yıldır evde yaşayan evgenci berkin aylık masrafı dudak uçuklattı",
   "arnavutlukta ortalık savaş alanına döndü göstericiler başbakanlığa saldırdı",
@@ -3965,6 +3960,11 @@
   "oxford 2026nın kelimesini açıkladı",
   "nefes darlığının nedeni kopan kalp kapağı lifleri çıktı sorun ameliyatla giderildi",
   "beşiktaşgalatasaray derbisi avrupa basınının gündeminde",
-  "kültür harcamaları 5484 milyar liraya yükseldi"
+  "kültür harcamaları 5484 milyar liraya yükseldi",
+  "kışlık hazırlık dikkat çekti ölü yok ama 600 mezar kazıldı",
+  "naneli sakız 21 kişiyi canından ediyordu yolcu otobüsündekiler ölümden kıl payı kurtuldu",
+  "imamoğlunun aldığı ikinci diplomanın tedarikçisi türk olmaktan utanan zuhal demir mi",
+  "türkiyede üretilecek dacia strikerın fiyatı belli oldu",
+  "vergi borcu yapılandırma 2026 edevlet başvurusu nasıl yapılacak son gün ne zaman"
  ]
 }
