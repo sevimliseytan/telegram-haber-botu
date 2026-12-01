@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hull-city-crystal-palace-deplasmaninda-kazandi-h1586773",
-   "https://www.ensonhaber.com/tottenham-sunderlandi-iki-golle-yikti-h1586774",
-   "https://www.ensonhaber.com/mustafa-dalci-mac-bir-anda-3-0-oldu-h1586775",
-   "https://www.ensonhaber.com/fenerbahce-ve-erzurumspor-fkdan-3-aralik-dunya-engelliler-gunu-icin-farkindalik-h1586776",
    "https://www.ensonhaber.com/istanbul-sariyerde-donerciye-silahli-saldiri-1-yarali-h1586777",
    "https://www.ensonhaber.com/duzcede-ambulans-ile-otomobil-carpisti-4-yarali-h1586778",
    "https://www.ensonhaber.com/istanbul-genclikspor-onikisubat-belediyesporu-yendi-h1586779",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/samsunda-otobus-soforu-sakiz-cignerken-21-kisiyi-canindan-ediyordu-h1587267",
    "https://www.ensonhaber.com/ahu-yagtu-ve-kucuk-sevgilisi-cem-yilmaz-ile-pisti-oldu-h1587268",
    "https://www.ensonhaber.com/coken-yolu-incelediler-yuzyillardir-sakli-kalan-sir-ortaya-cikti-h1587269",
-   "https://www.ensonhaber.com/aralikta-hangi-baliklar-yenir-iste-aralik-ayinin-en-lezzetli-baliklari-h1587270"
+   "https://www.ensonhaber.com/aralikta-hangi-baliklar-yenir-iste-aralik-ayinin-en-lezzetli-baliklari-h1587270",
+   "https://www.ensonhaber.com/erzurumda-dondurucu-kis-oncesi-600-mezar-yeri-hazirlandi-h1587271",
+   "https://www.ensonhaber.com/yeni-partinin-asgari-ucret-teklifi-belli-oldu-h1587272",
+   "https://www.ensonhaber.com/erdal-tosunun-kizindan-duygusal-aciklama-h1587273",
+   "https://www.ensonhaber.com/yapay-zeka-ile-gidanin-tarladan-sofraya-yolculugu-izlenecek-h1587274"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3680876-greenwood-takim-arkadasina-ovguler-yagdirdi-keyif-aliyorum",
-   "https://www.haber7.com/dunya/haber/3680849-ispanyada-sicak-saatler-secimde-oy-verme-islemi-sona-erdi-gozler-pedro-sanchezde",
-   "https://www.haber7.com/guncel/haber/3680878-5-ton-hamsi-saatler-icerisinde-tuketildi",
    "https://www.haber7.com/guncel/haber/3680877-kar-yagisi-etkisini-artirdi-sinir-kapisinda-1-kilometrelik-kuyruk",
    "https://www.haber7.com/dunya/haber/3680880-ustelden-rumlarin-maras-hayaline-tokat-bir-karis-toprak-bile-verilmeyecek",
    "https://www.haber7.com/dunya/haber/3680879-suudi-arabistana-pes-pese-saldirilar-kritik-gaz-istasyonlari-vuruldu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/ulkede-bugun/haber/3681318-izmirde-ambulans-soforune-saldiran-maganda-tutuklandi",
    "https://www.haber7.com/medya/haber/3681319-kalbim-sana-emanette-ayse-hastalaniyor-durumu-ne-olacak",
    "https://www.haber7.com/guncel/haber/3681320-cumhuriyet-savcisinin-bogazini-keserek-olduren-saniga-muebbet-hapis-cezasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681321-ito-acikladi-istanbulun-kasim-ayi-enflasyonu-belli-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681321-ito-acikladi-istanbulun-kasim-ayi-enflasyonu-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3681322-bakan-gulerden-s-400-aciklamasi-cikmaya-haziriz",
+   "https://www.haber7.com/medya/haber/3681323-bilmezler-ki-kalbimdesinde-yillar-sonra-ilk-karsilasma-ne-hissedecekler",
+   "https://www.haber7.com/dunya/haber/3681325-abd-basininda-kaan-firtinasi-f-35-tekeline-meydan-okuyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2470,9 +2470,6 @@
   ]
  },
  "recent_titles": [
-  "türsab gürcistan turlarını iptal etme kararı aldık",
-  "burçin terzioğlu mükemmel anneler dizisiyle anlaştı",
-  "google kesenin ağzını açtı elon muska yeni talep spacex planı büyüyor",
   "gelir idaresine 138 personel alınacak",
   "malatyada 95 yaşında ilk kez doğum gününü kutladı",
   "karamanda otomobilin karşı şeride geçtiği kaza ucuz atlatıldı",
@@ -3969,6 +3966,9 @@
   "aralıkta hangi balıklar yenir işte aralık ayının en lezzetli balıkları",
   "erzurumda dondurucu kış öncesi 600 mezar yeri hazırlandı",
   "yeni partinin asgari ücret teklifi belli oldu",
-  "erdal tosunun kızından duygusal açıklama"
+  "erdal tosunun kızından duygusal açıklama",
+  "abd basınında kaan fırtınası f35 tekeline meydan okuyor",
+  "yapay zeka ile gıdanın tarladan sofraya yolculuğu izlenecek",
+  "güney korede yangın felaketi 53 futbol sahası büyüklüğünde alan yandı"
  ]
 }
