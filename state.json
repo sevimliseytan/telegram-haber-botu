@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/deniz-oncu-valensiya-grand-prixsini-14-sirada-tamamladi-h1586728",
-   "https://www.ensonhaber.com/hatayda-traktorun-pulluguna-carpan-motosikletli-yaralandi-h1586729",
    "https://www.ensonhaber.com/selcuk-inan-oyuncularimiz-plani-neredeyse-eksiksiz-yerine-getirdi-h1586730",
    "https://www.ensonhaber.com/fenerbahcede-kojo-oppong-kadrodan-cikarildi-h1586731",
    "https://www.ensonhaber.com/eskisehirde-hurdaci-denetiminde-15-is-yerine-para-cezasi-h1586732",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bitcoin-yeniden-yukselise-gecti-riskler-devam-ediyor-h1587222",
    "https://www.ensonhaber.com/googledan-yeni-gizlilik-ayari-arama-gecmisiniz-yapay-zeka-egitiminde-kullanilmayacak-h1587223",
    "https://www.ensonhaber.com/trump-media-borclarini-azaltmak-icin-bitcoin-varliklarinin-bir-kismini-satti-h1587224",
-   "https://www.ensonhaber.com/israilin-savunma-sanayisi-sirketlerine-borcu-6-milyar-dolari-asti-h1587225"
+   "https://www.ensonhaber.com/israilin-savunma-sanayisi-sirketlerine-borcu-6-milyar-dolari-asti-h1587225",
+   "https://www.ensonhaber.com/guney-kore-ihracati-1-trilyon-dolari-asan-dorduncu-ulke-oldu-h1587226",
+   "https://www.ensonhaber.com/super-ligde-yayin-geliri-dagilimi-belli-oldu-kuluplerin-kasasina-ne-kadar-girecek-h1587227"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680840-gazzeli-minik-kizin-besiktasa-tesekkuru-yurekleri-isitti-sevinci-gozlerine-yansidi",
    "https://www.haber7.com/dunya/haber/3680839-ordu-katliam-yapti-70ten-fazla-kisi-hayatini-kaybetti-aralarinda-cocuklar-da-var",
    "https://www.haber7.com/guncel/haber/3680841-golbasi-adiyaman-kara-yolunda-cokme",
    "https://spor.haber7.com/super-lig/haber/3680812-fisi-visca-cekti-basaksehir-6-gollu-macta-eyupspora-acimadi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681280-gram-gumus-7120-seviyesine-firladi-iste-yeni-alis-ve-satis-rakamlari",
    "https://www.haber7.com/seyahat/haber/3681281-kanada-degil-kastamonu-dunyanin-en-derin-ikinci-kanyonuna-komsu-doga-harikasi-loc-vadisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681282-emekli-maaslarinda-yeni-donem",
-   "https://spor.haber7.com/besiktas/haber/3681283-nihat-kahveci-besiktasli-yildizi-hedef-aldi-galatasaray-maclarinda-kadroya-alinmasin"
+   "https://spor.haber7.com/besiktas/haber/3681283-nihat-kahveci-besiktasli-yildizi-hedef-aldi-galatasaray-maclarinda-kadroya-alinmasin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681284-bakan-simsekten-buyume-rakamlari-sonrasi-dikkat-ceken-2027-mesaji"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1925,7 +1925,6 @@
    "https://www.mynet.com/magazin/ata-demirer-aska-geldi-sevgilisiyle-galaya-el-ele-geldi-130100608047"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/kushner-rusya-ile-avrupa-iliskilerinin-yeniden-baslatilmasi-en-buyuk-odul-olacak-1110546836.html",
    "https://anlatilaninotesi.com.tr/20261124/2026-kainat-guzeli-yarismasinda-israilli-temsilcinin-kostumu-tepki-cekti-filistin-bu-yil-yarismada-1110546241.html",
    "https://anlatilaninotesi.com.tr/20261124/rusya-gece-ukraynadaki-askeri-hedefleri-vurdu-1110546505.html",
    "https://anlatilaninotesi.com.tr/20261124/rusyada-dogal-gaz-patlamasi-nedeniyle-coken-binada-1-kisi-oldu-1110545790.html",
@@ -2424,7 +2423,8 @@
    "https://anlatilaninotesi.com.tr/20261201/abdulkadir-selvi-kuresel-guclerin-adayi-imamoglu-1110713540.html",
    "https://anlatilaninotesi.com.tr/20261201/buyume-rakamlari-aciklandi-turkiye-ekonomisi-yuzde-3-buyudu-1110714391.html",
    "https://anlatilaninotesi.com.tr/20261201/otogaza-indirim-geliyor-1110714573.html",
-   "https://anlatilaninotesi.com.tr/20261201/rusyada-demir-yollarina-yonelik-teror-saldirilari-son-anda-onlendi-1110714700.html"
+   "https://anlatilaninotesi.com.tr/20261201/rusyada-demir-yollarina-yonelik-teror-saldirilari-son-anda-onlendi-1110714700.html",
+   "https://anlatilaninotesi.com.tr/20261201/yeni-partili-ozcagdastan-imamoglunun-belcika-diplomasi-elestirilerine-yanit-5-yil-okudu-1110714840.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2467,14 +2467,6 @@
   ]
  },
  "recent_titles": [
-  "zonguldakta iki otomobil çarpıştı 4 yaralı",
-  "bakan çiftçiden 301 bin vatandaşa çağrı vakti geldi",
-  "batmanda tır ile otomobil çarpıştı 1 ölü",
-  "bakan bayraktar gabarda hedef 100 bin varil",
-  "italyan şef danilo zanna ile eski eşi mahkemelik oldu",
-  "kanadada başörtüsü ve dini sembollere yasak onaylandı",
-  "polise mesai geliyor gece görevi için ayrı ücret",
-  "ünlü eczacının çocukları suçüstü yakalandı miras perdesi altında tarihi eser kaçakçılığı",
   "osimhenin yunus akgüne düğün hediyesi gündemde",
   "cumhurbaşkanı erdoğan kadem ekibiyle bir araya geldi",
   "kızılcık şerbetinde çıkarıldı feyza civelek yasak elmas dizisiyle dönüyor",
@@ -3966,6 +3958,14 @@
   "rusyada demir yollarına yönelik terör saldırıları son anda önlendi",
   "nihat kahveci beşiktaşlı yıldızı hedef aldı galatasaray maçlarında kadroya alınmasın",
   "israilin savunma sanayisi şirketlerine borcu 6 milyar doları aştı",
-  "güney kore ihracatı 1 trilyon doları aşan dördüncü ülke oldu"
+  "güney kore ihracatı 1 trilyon doları aşan dördüncü ülke oldu",
+  "bakan şimşekten büyüme rakamları sonrası dikkat çeken 2027 mesajı",
+  "karsta kış bastırdı 57 köy yolu ulaşıma kapandı",
+  "abd çinde faaliyet gösteren amerikan şirketlerini uyardı",
+  "ankarada narkotik operasyonu 14 gözaltı",
+  "17 ilde siber operasyon 368 şüpheli yakalandı",
+  "süper ligde yayın geliri dağılımı belli oldu kulüplerin kasasına ne kadar girecek",
+  "yeni partili özçağdaştan imamoğlunun belçika diploması eleştirilerine yanıt 5 yıl okudu",
+  "tapuda yeni ödeme sisteme ilişkin en çok merak edilen 5 soru ve yanıtları"
  ]
 }
