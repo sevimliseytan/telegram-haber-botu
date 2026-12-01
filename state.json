@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fenerbahcede-kojo-oppong-kadrodan-cikarildi-h1586731",
-   "https://www.ensonhaber.com/eskisehirde-hurdaci-denetiminde-15-is-yerine-para-cezasi-h1586732",
    "https://www.ensonhaber.com/eskisehirde-apartmanin-merdivenlerinde-olu-bulundu-h1586733",
    "https://www.ensonhaber.com/emlak-vergisinde-ikinci-taksit-icin-sure-yarin-doluyor-h1586734",
    "https://www.ensonhaber.com/kktc-kapali-marasta-depreme-dayanikli-olmayan-binalari-yikacagiz-h1586735",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israilin-savunma-sanayisi-sirketlerine-borcu-6-milyar-dolari-asti-h1587225",
    "https://www.ensonhaber.com/guney-kore-ihracati-1-trilyon-dolari-asan-dorduncu-ulke-oldu-h1587226",
    "https://www.ensonhaber.com/super-ligde-yayin-geliri-dagilimi-belli-oldu-kuluplerin-kasasina-ne-kadar-girecek-h1587227",
-   "https://www.ensonhaber.com/ankarada-sanal-devriyeyle-398-internet-sitesine-erisim-engeli-h1587228"
+   "https://www.ensonhaber.com/ankarada-sanal-devriyeyle-398-internet-sitesine-erisim-engeli-h1587228",
+   "https://www.ensonhaber.com/belcikadan-nikea-15-milyar-euroluk-vergi-ve-gumruk-talebi-h1587229",
+   "https://www.ensonhaber.com/artvin-sarpta-tir-yogunlugu-h1587230"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680841-golbasi-adiyaman-kara-yolunda-cokme",
-   "https://spor.haber7.com/super-lig/haber/3680812-fisi-visca-cekti-basaksehir-6-gollu-macta-eyupspora-acimadi",
-   "https://spor.haber7.com/super-lig/haber/3680842-fenerbahce-erzurumspor-ilk-11ler-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3680843-istanbula-lapa-lapa-kar-yagacak-meteoroloji-uzmani-tarih-verdi-10-derece-birden-dusecek",
    "https://www.haber7.com/guncel/haber/3680844-bayrampasada-drone-soccer-turkiye-heyecani-61-takim-ve-600-sporcu-yaristi",
    "https://www.haber7.com/dunya/haber/3680845-nato-ulkesinden-bomba-hamle-bolgeye-asker-gonderecekler",
    "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-66-kisi-kurtarildi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681282-emekli-maaslarinda-yeni-donem",
    "https://spor.haber7.com/besiktas/haber/3681283-nihat-kahveci-besiktasli-yildizi-hedef-aldi-galatasaray-maclarinda-kadroya-alinmasin",
    "https://ekonomi.haber7.com/ekonomi/haber/3681284-bakan-simsekten-buyume-rakamlari-sonrasi-dikkat-ceken-2027-mesaji",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681204-benzin-ve-motorine-otv-zammi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681204-benzin-ve-motorine-otv-zammi",
+   "https://www.haber7.com/kars/3681285-karsta-kis-bastirdi-57-koy-yolu-ulasima-kapandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681286-abd-cinde-faaliyet-gosteren-amerikan-sirketlerini-uyardi",
+   "https://www.haber7.com/guncel/haber/3681288-ankarada-narkotik-operasyonu-14-gozalti",
+   "https://www.haber7.com/guncel/haber/3681287-17-ilde-siber-operasyon-368-supheli-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2467,9 +2467,6 @@
   ]
  },
  "recent_titles": [
-  "kırıkkalede uyuşturucu yapımında kullanılan 4 kilo kimyasal madde ele geçirildi",
-  "arap koalisyonu 3 balistik füze imha edildi",
-  "53 yıllık hanedanlık 11 günde devrildi saldırganlığı caydırmadan suriye devrimine",
   "sultan selimin göremediği selimiye ilk namaz 27 kasımda kılınacaktı",
   "yeşilin seni kazığa oturtacaktım dediği tilki selim uyuşturucu soruşturmalarının 40 yıllık gediklisi",
   "hatayda çıkan orman yangını büyümeden söndürüldü",
@@ -3966,6 +3963,9 @@
   "benzin ve motorine ötv zammı",
   "ankarada sanal devriyeyle 398 internet sitesine erişim engeli",
   "belçikadan nikea 15 milyar euroluk vergi ve gümrük talebi",
-  "rihanna evine düzenlenen silahlı saldırı hakkında ilk kez konuştu çocuklarıma nasıl ulaşacağımı bilemedim"
+  "rihanna evine düzenlenen silahlı saldırı hakkında ilk kez konuştu çocuklarıma nasıl ulaşacağımı bilemedim",
+  "artvin sarpta tır yoğunluğu",
+  "17 il merkezli siber suç operasyonu 233 kişi tutuklandı",
+  "emine erdoğan anadolunun çeyiz mirasını dohada sanatseverlerle buluşturdu"
  ]
 }
