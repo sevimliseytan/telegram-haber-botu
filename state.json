@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/altin-yeni-haftaya-yukselisle-basladi-57108-h1586838",
    "https://www.ensonhaber.com/israilin-gazzeye-saldirisinda-5-filistinli-yaralandi-h1586839",
    "https://www.ensonhaber.com/babasi-sirketin-idaresini-kizina-verdi-miras-icin-babasini-oldurttugu-suclamasiyla-tutuklu-h1586840",
    "https://www.ensonhaber.com/ispanyada-8-yillik-pedro-sanchez-donemi-sona-erdi-h1586841",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/insaat-icin-kaziya-basladilar-ici-altin-dolu-kap-buldular-h1587331",
    "https://www.ensonhaber.com/kirsehirde-binlerce-hap-ele-gecirildi-h1587333",
    "https://www.ensonhaber.com/msb-somali-turk-gorev-kuvveti-komutanligi-tarafindan-warsheikh-okulu-acildi-h1587334",
-   "https://www.ensonhaber.com/ford-almanyada-100-yillik-otomobil-uretimine-son-veriyor-h1587335"
+   "https://www.ensonhaber.com/ford-almanyada-100-yillik-otomobil-uretimine-son-veriyor-h1587335",
+   "https://www.ensonhaber.com/ibrahim-yumakli-ceyreklik-bazda-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladik-h1587336"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3680952-yeni-rahsan-dilek-imamoglu-mu-olacak",
-   "https://www.haber7.com/guncel/haber/3680951-milyonlari-sevindirecek-yeni-hat-yolculuk-suresi-4-saatten-15-saate-iniyor",
-   "https://www.haber7.com/dunya/haber/3680953-hamas-israilin-ihlalleri-devam-ederse-ateskesten-cekiliriz",
-   "https://spor.haber7.com/besiktas/haber/3680954-besiktasta-galatasaray-derbisi-icin-prim-karari",
    "https://ekonomi.haber7.com/ekonomi/haber/3680955-dolar-ve-euro-haftaya-nasil-basladi-iste-guncel-fiyatlar",
    "https://www.haber7.com/dunya/haber/3680956-irandan-yeni-tehdit-yuzyilin-en-buyuk-krizini-yasatacagiz",
    "https://www.haber7.com/guncel/haber/3680957-14-ile-son-dakika-kar-uyarisi-firtina-ile-birlikte-gelecek-tum-hafta-etkili-olacak",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3681383-ak-partili-belediye-baskani-hayatini-kaybetmisti-yeni-belediye-baskani-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681384-afaddan-ankaralilara-uyari",
    "https://www.haber7.com/ulkede-bugun/haber/3681386-boluda-10-cocuk-ile-3-personelin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
-   "https://www.haber7.com/bolu/3681386-boluda-13-kisinin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu"
+   "https://www.haber7.com/bolu/3681386-boluda-13-kisinin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
+   "https://www.haber7.com/ulkede-bugun/haber/3681386-boluda-13-kisinin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
+   "https://www.haber7.com/dunya/haber/3681385-yunan-ve-rumdan-turk-kibrisi-hazimsizligi-libyanin-haritasi-rahatsiz-etti",
+   "https://www.haber7.com/yasam/haber/3681373-dev-luks-marka-ismini-degistiriyor-113-yillik-markaya-yeni-isim",
+   "https://www.haber7.com/guncel/haber/3681388-cumhurbaskani-erdogana-5-buyukelciden-guven-mektubu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,7 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "bahreynde türk zaferi milli sporcumuz 205 kiloyu kaldırdı dünya şampiyonu oldu",
   "marmarabirlik ihracatta çıtayı 40 milyon dolara çıkardı",
   "kulak ardı edilmeyecek uyarı farenjit hastalığında virüs ile bakteriyi karıştırmayın",
   "monakoda zenginler neyi konuştu",
@@ -3975,6 +3974,7 @@
   "boluda 13 kişinin mahsur kaldığı yolun tabelasının söküldüğü görüldü",
   "dev lüks marka ismini değiştiriyor 113 yıllık markaya yeni isim",
   "ford almanyada 100 yıllık otomobil üretimine son veriyor",
-  "ibrahim yumaklı çeyreklik bazda son 24 yılın en yüksek tarımsal büyümesini yakaladık"
+  "ibrahim yumaklı çeyreklik bazda son 24 yılın en yüksek tarımsal büyümesini yakaladık",
+  "cumhurbaşkanı erdoğana 5 büyükelçiden güven mektubu"
  ]
 }
