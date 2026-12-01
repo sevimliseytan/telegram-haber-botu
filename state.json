@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cildir-golunde-iklim-degisikligi-etkisi-kar-yerine-yagmur-yagiyor-h1586878",
    "https://www.ensonhaber.com/at-kestanesi-yenir-mi-normal-kestaneden-ayiran-fark-kabugunda-h1586879",
    "https://www.ensonhaber.com/son-dakika-dis-ticaret-acigi-ekim-ayinda-yuzde-113-azaldi-h1586880",
    "https://www.ensonhaber.com/ece-uner-ve-deniz-bayramoglu-dahil-9-kisi-adliyede-h1586881",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/samsunda-2-kisinin-yaralandigi-silahli-saldirinin-goruntuleri-ortaya-cikti-h1587372",
    "https://www.ensonhaber.com/13-ilde-kacak-botoks-ve-estetik-urunlerine-yonelik-operasyon-duzenlendi-h1587373",
    "https://www.ensonhaber.com/igdirda-babalarini-oldurup-magaraya-gomen-kardeslere-16-yil-hapis-h1587374",
-   "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-89a-kadar-yukseldi-60441-h1587375"
+   "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-89a-kadar-yukseldi-60441-h1587375",
+   "https://www.ensonhaber.com/susuz-yazin-baharini-63-yil-once-oynadi-iste-1963-setinden-kareler-h1587376"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3681011-tekirdagda-kan-donduran-olay-haliya-sarili-erkek-cesedi-bulundu",
-   "https://www.haber7.com/dunya/haber/3681012-iddia-iran-abdyi-starlinki-kullanarak-vurdu",
    "https://www.haber7.com/dunya/haber/3681012-eski-guney-kore-basbakanina-3-yil-hapis-cezasi",
    "https://www.haber7.com/siyaset/haber/3681014-ozgur-ozelin-cuma-hesabi-ikinci-diplomaya-takildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681013-vergi-borclarina-nefes-af-degil-finansal-oksijen",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/3sayfa/haber/3681449-eski-esini-olduren-sanik-icin-istenen-ceza-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681447-fon-sorusturmasinda-son-dakika-kararlari",
    "https://www.haber7.com/guncel/haber/3681450-13-ilde-dev-estetik-operasyonu-cok-sayida-gozalti-var",
-   "https://www.haber7.com/guncel/haber/3681451-turk-ve-balkan-medyasi-izmirde-bulusuyor-suranin-tarihi-belli-oldu"
+   "https://www.haber7.com/guncel/haber/3681451-turk-ve-balkan-medyasi-izmirde-bulusuyor-suranin-tarihi-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3681452-isparta-heyetinden-ticaret-bakani-omer-bolata-ziyaret",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681453-bakan-bolat-isonun-yeni-yonetimi-ile-bir-araya-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,9 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "tribünler istifa dedi burak yılmaz rest çekti buraya 5 maçlık gelmedim",
-  "çanakkalede tarihi caminin avlusundaki ağaç devrildi",
-  "adıyamanda baraj gölünde boğulan ramazana veda",
   "netanyahunun eisenkotla hükümet pazarlığı ilerleme kaydedilemedi",
   "vergi borçlarında yeni dönem faiz oranı düştü",
   "ölen ineğinin ardından gözyaşı dökmüştü hapa nineden haber var",
@@ -3975,6 +3972,9 @@
   "peskov avrupa rusyaya henüz bir müzakereci önermedi",
   "türk ve balkan medyası izmirde buluşuyor şuranın tarihi belli oldu",
   "isparta heyetinden ticaret bakanı ömer bolata ziyaret",
-  "susuz yazın baharını 63 yıl önce oynadı işte 1963 setinden kareler"
+  "susuz yazın baharını 63 yıl önce oynadı işte 1963 setinden kareler",
+  "bakan bolat isonun yeni yönetimi ile bir araya geldi",
+  "13 ilde kaçak botoks operasyonu 43 gözaltı",
+  "emine erdoğan şeyha fatima bint mubarak ile görüştü"
  ]
 }
