@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/brent-petrolde-kritik-esik-92-dolara-dayandi-h1586849",
    "https://www.ensonhaber.com/ticaret-bakanligi-ekim-ayina-ait-izin-belgesi-listelerini-yayimladi-h1586850",
    "https://www.ensonhaber.com/mhp-ozgur-ozelin-dokunulmazliginin-kaldirilmasina-sicak-bakmiyor-h1586851",
    "https://www.ensonhaber.com/iran-abd-ile-muzakerelerde-kayda-deger-yeni-bir-gelisme-yok-h1586852",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/milli-guresci-mehmet-atak-almanyada-silahli-saldirida-olduruldu-h1587343",
    "https://www.ensonhaber.com/fenerbahcede-archie-browna-4-talip-var-menajeri-istanbula-geldi-h1587344",
    "https://www.ensonhaber.com/canakkale-bogazinda-gemi-trafigi-arizalanan-gemi-nedeniyle-cift-yonlu-askiya-alindi-h1587345",
-   "https://www.ensonhaber.com/tmo-aralikta-4-milyon-ton-hububat-satacak-h1587346"
+   "https://www.ensonhaber.com/tmo-aralikta-4-milyon-ton-hububat-satacak-h1587346",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-buyukelcilerin-guven-mektuplarini-kabul-etti-39243-h1587347"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680970-kirklarelinde-bir-fabrikada-patlama-yaralilar-var",
-   "https://www.haber7.com/teknoloji/haber/3680971-dunyayi-izliyor-olabilirler-hep-ayni-noktada-fark-ediliyor-25-sinyal-tespit-edildi",
    "https://www.haber7.com/guncel/haber/3680972-vanda-ucurumda-mahsur-kalan-hayvan-kurtarildi",
    "https://www.haber7.com/guncel/haber/3680973-msb-duyurdu-51-kilo-uyusturucu-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3680975-sariyerde-kumsalda-ceset-bulundu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/sivas/3681407-sivasta-dehset-15-kopegin-saldirisina-ugrayan-cocuk-agir-yaralandi",
    "https://www.haber7.com/kultur/haber/3681409-barisin-kaleminden-gazze-hikayeleri-okuruyla-bulustu",
    "https://www.haber7.com/dunya/haber/3681411-uluslararasi-af-orgutunden-ebuya-cagri-israil-eurovisiondan-cikarilsin",
-   "https://www.haber7.com/kultur/haber/3681412-esenler-film-festivalinde-finalistler-aciklandi-600-bin-tl-odul-dagitilacak"
+   "https://www.haber7.com/kultur/haber/3681412-esenler-film-festivalinde-finalistler-aciklandi-600-bin-tl-odul-dagitilacak",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3681413-rizespor-gsaray-maci-oncesi-turkiye-kupasinda-hata-yapmadi-turu-ilk-yarida-kopardi",
+   "https://www.haber7.com/3sayfa/haber/3681416-mardinde-onlerini-kestikleri-2-kisiyi-dovduler-olay-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,13 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "burhanettin durandan filistin açıklaması",
-  "brezilya amazonlarında kasım yangınları 17 yılın en yüksek seviyesine ulaştı",
-  "emekli maaşları için masadaki 3 formül",
-  "kolombiyada silahlı isyancı örgüt elnnin kaçırdığı kadın ölü bulundu",
-  "enkazdan kurtardığı antikaları tatlıcı dükkanında sergiliyor",
-  "içişleri bakanlığı duyurdu pazar günü için 39 ile sarı kodlu uyarı",
-  "bm albanesenin kosta rikaya alınmamasını kabul edilemez saldırı olarak niteledi",
   "avrupa otomotivinde türkiye alarmı kendi ayağımıza sıkacağız",
   "4 yıl süren krizin ardından diplomatik ilişkileri geliştirme kararı",
   "hatayda sahte parayla telefon almaya çalışan şüpheli tutuklandı",
@@ -3975,6 +3968,13 @@
   "akom uyardı yarın karla karışık yağmur ve yer yer kar geliyor",
   "nvidia ceosu jensen huang kongrede alice huangın çin casusu olduğunu düşünmedim",
   "esenler film festivalinde finalistler açıklandı 600 bin tl ödül dağıtılacak",
-  "rizespor gsaray maçı öncesi türkiye kupasında hata yapmadı turu ilk yarıda kopardı"
+  "rizespor gsaray maçı öncesi türkiye kupasında hata yapmadı turu ilk yarıda kopardı",
+  "mardinde önlerini kestikleri 2 kişiyi dövdüler olay kamerada",
+  "tarım büyümede zirveye yerleşti gözler üretim ve ihracatta",
+  "türk gazeteci canlı yayında anlattı israil askerleri bebek kuvözlerinin fişini çekiyor",
+  "kievdeki ingiliz büyükelçinin konutuna şarapnel isabet etti",
+  "cumhurbaşkanı erdoğan büyükelçilerin güven mektuplarını kabul etti",
+  "altının kilogram fiyatı 6 milyon 87 bin liraya yükseldi",
+  "ağaç gibi dallanan bina yaptılar klimaya daha az iş düşecek"
  ]
 }
