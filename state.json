@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ugur-sahin-ve-ozlem-turecinin-yeni-sirketi-arife-h1586679",
-   "https://www.ensonhaber.com/besiktas-ile-galatasaray-361-randevuya-cikacak-h1586680",
-   "https://www.ensonhaber.com/yalovada-hamsinin-kilosu-300-liraya-cikti-h1586681",
    "https://www.ensonhaber.com/samsunda-barda-silahli-saldiri-2-yarali-h1586682",
    "https://www.ensonhaber.com/usaktaki-trafik-kazasinda-olen-3-kisi-erzurumda-topraga-verildi-h1586683",
    "https://www.ensonhaber.com/yazarlar/fatih-yildirim/kentsel-donusumde-cati-kati-formulu",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/anayasa-mahkemesinden-kidem-tazminati-karari-h1587172",
    "https://www.ensonhaber.com/deniz-bayramoglunun-ifadesi-ortaya-cikti-h1587173",
    "https://www.ensonhaber.com/ispanyada-cocuk-oyun-parkinin-altinda-gizli-kenevir-uretim-tesisi-ortaya-cikarildi-h1587174",
-   "https://www.ensonhaber.com/aralik-2026-hacamat-takvimi-yilin-son-hacamat-gunleri-h1587175"
+   "https://www.ensonhaber.com/aralik-2026-hacamat-takvimi-yilin-son-hacamat-gunleri-h1587175",
+   "https://www.ensonhaber.com/aslihan-dogan-turandan-800-bin-tllik-cantasini-ozellestirdi-esini-ve-ogullarini-cizdirdi-h1587176",
+   "https://www.ensonhaber.com/hatay-iskenderunda-yagma-ve-yaralama-olayinin-3-suphelisi-tutuklandi-h1587177",
+   "https://www.ensonhaber.com/hakkaride-kumeste-yangin-cikti-40-guvercin-telef-oldu-h1587178"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680779-ticaret-bakanligindan-ikinci-el-arac-alim-satiminda-dolandiricilik-uyarisi",
-   "https://www.haber7.com/guncel/haber/3680780-atasehirde-uyusturucu-zulasina-operasyon-2-supheli-yakalandi",
-   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-ve-firtina-vurdu-dere-tasti-mahsur-kalanlar-var",
    "https://spor.haber7.com/diger-branslar/haber/3680782-bahreynde-turk-zaferi-milli-sporcumuz-205-kiloyu-kaldirdi-dunya-sampiyonu-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680784-marmarabirlik-ihracatta-citayi-40-milyon-dolara-cikardi",
    "https://www.haber7.com/saglik/haber/3680783-kulak-ardi-edilmeyecek-uyari-farenjit-hastaliginda-virus-ile-bakteriyi-karistirmayin",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3681209-halk-tv-sorusturmasi-ece-uner-ve-deniz-bayramoglu-hakkinda-karar",
    "https://www.haber7.com/guncel/haber/3681221-meksikada-feci-kaza-hatali-sollama-yapan-kamyon-karsi-seritten-gelen-tir-ile-carpisti",
    "https://www.haber7.com/guncel/haber/3681222-bir-diploma-verilmis-olmakla-hukuken-ve-akademik-olarak-gecerli-hale-gelir-mi",
-   "https://www.haber7.com/seyahat/haber/3681223-avrupada-baska-hicbir-yerde-yok-golfculerin-yeni-gozdesi-antalya-oldu"
+   "https://www.haber7.com/seyahat/haber/3681223-avrupada-baska-hicbir-yerde-yok-golfculerin-yeni-gozdesi-antalya-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681224-e-ihracat-yapan-firmalara-yuzde-70-destek-ticaret-bakanligi-yeni-duzenlemeyi-duyurdu",
+   "https://www.haber7.com/guncel/haber/3681225-imamoglunun-bruksel-diplomasinin-yok-sinavi-odevle-mezuniyet-denklik-getirir-mi",
+   "https://www.haber7.com/guncel/haber/3681226-bu-bir-yatirim-tavsiyesi-degildir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2465,11 +2465,6 @@
   ]
  },
  "recent_titles": [
-  "selçuk bayraktardan fon krizi yorumu muhakkak çöküyor ve sıkıntı yaratıyor",
-  "konya büyükşehirin dev yatırımı ile karatayın 6 mahallesi daha memba suyuna kavuştu",
-  "boludaki kayıp 10 çocuk olayında yeni gelişme bakanlık harekete geçti",
-  "aydında cinsel istismar iddiasıyla 4 çocuk tutuklandı",
-  "batumdaki olaylar fitili ateşledi filistin desteği tüm statlara yayılıyor",
   "tuncelide rahatsızlanan sürücüye trafik polisleri yardım etti",
   "gaziantep fkamed canli",
   "siyasetin nabzı başkent kulisinde atıyor",
@@ -3964,6 +3959,11 @@
   "imamoğlunun brüksel diplomasının yök sınavı ödevle mezuniyet denklik getirir mi",
   "aralık 2026 hacamat takvimi yılın son hacamat günleri",
   "aslıhan doğan turandan 800 bin tllik çantasını özelleştirdi eşini ve oğullarını çizdirdi",
-  "hatay iskenderunda yağma ve yaralama olayının 3 şüphelisi tutuklandı"
+  "hatay iskenderunda yağma ve yaralama olayının 3 şüphelisi tutuklandı",
+  "bu bir yatırım tavsiyesi değildir",
+  "komşuya siber şok hedefte dışişleri ve adalet bakanlığı vardı",
+  "hakkaride kümeste yangın çıktı 40 güvercin telef oldu",
+  "yılın oxford kelimesi belli oldu slopaganda",
+  "altın piyasasında gözler abd istihdam raporunda"
  ]
 }
