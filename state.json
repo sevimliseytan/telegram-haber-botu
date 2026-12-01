@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ankarada-iki-ayri-uyusturucu-operasyonu-2-gozalti-h1586690",
-   "https://www.ensonhaber.com/duzcede-uyusturucu-operasyonu-98967-h1586691",
    "https://www.ensonhaber.com/kocaelispor-corum-fk-deplasmaninda-kazandi-h1586692",
    "https://www.ensonhaber.com/samsunda-yemin-toreninden-donen-aile-kaza-yapti-h1586693",
    "https://www.ensonhaber.com/pendikspor-igdir-fkya-3-atti-h1586694",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/vergi-borclarina-72-ay-taksit-imkani-faiz-yuzde-18e-dusuyor-h1587184",
    "https://www.ensonhaber.com/annelerinden-7-bin-yillik-miras-kaldi-basinda-nobet-tutuyorlar-h1587185",
    "https://www.ensonhaber.com/app-storeda-6-ay-boyunca-casus-yazilim-barindiran-uygulama-ortaya-cikti-h1587186",
-   "https://www.ensonhaber.com/hatayda-su-dolu-kuyuya-dusen-4-yasindaki-nefesin-beyin-olumu-gerceklesti-h1587187"
+   "https://www.ensonhaber.com/hatayda-su-dolu-kuyuya-dusen-4-yasindaki-nefesin-beyin-olumu-gerceklesti-h1587187",
+   "https://www.ensonhaber.com/samsunda-apartmanin-altindan-gecen-sokak-manzarasindan-deniz-gorunuyor-h1587188",
+   "https://www.ensonhaber.com/demet-akalina-okan-kurt-seninle-evlenmez-demisti-alisandan-aciklama-geldi-h1587189"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3664401-sira-disi-goruntusuyle-ezber-bozuyor-yiyeni-hastaliklara-karsi-koruyor",
-   "https://www.haber7.com/dunya/haber/3680787-gta-bati-seria-surumu-filistinlilerin-yasadigi-gercekligi-gozler-onune-seriyor",
-   "https://spor.haber7.com/fenerbahce/haber/3680788-fenerbahce-acik-bir-manipulasyon-diyerek-gazeteci-sercan-hamzaogluna-tepki-gosterdi",
    "https://www.haber7.com/konya/3680789-baskan-altay-ereglide-serdar-tuncerin-konuk-oldugu-sehir-konferanslarina-katildi",
    "https://www.haber7.com/saglik/haber/3680790-ekran-bagimliligi-omurgayi-vuruyor-fitik-yasi-cocukluga-kadar-indi",
    "https://www.haber7.com/guncel/haber/3680791-tbmm-baskani-kurtulmus-melburnde-turk-toplumu-bulusmasi-programinda-konustu",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681228-37-ay-sonra-ilk-kez-dustu-kredi-karti-faizlerinde-yeni-donem-resmen-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681229-ev-ve-arsa-satisinda-yeni-donem-guvenli-odeme-sistemi-devrede",
    "https://www.haber7.com/dunya/haber/3681230-meksikada-68-buyuklugunde-deprem-depremin-siddeti-ve-panik-ani-kamerada",
-   "https://www.haber7.com/guncel/haber/3681231-2-bin-500-yil-ile-yargilanan-sahis-savunma-yapmak-yerine-ingilizce-odev-yapmis-tabi-yersek"
+   "https://www.haber7.com/guncel/haber/3681231-2-bin-500-yil-ile-yargilanan-sahis-savunma-yapmak-yerine-ingilizce-odev-yapmis-tabi-yersek",
+   "https://www.haber7.com/guncel/haber/3681232-firtina-ve-kar-kapida-hizi-90-kilometreye-cikacak-meteorolojiden-18-il-icin-sari-alarm",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681233-arac-sahiplerine-mujde-lpgye-indirim-geliyor",
+   "https://www.haber7.com/saglik/haber/3681234-nefes-darligi-sikayetiyle-hastaneye-gitti-kalp-kapagi-liflerinin-koptugunu-ogrendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2466,11 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "dolandırıcılara karşı yeni dönem başlıyor 18 dakikada devreye girecek",
-  "prof dr neslihan karakuş ile köklerden geleceğe türkçe",
-  "uşakta duvara çarpan otomobilde 3 kişi yaşamını yitirdi",
-  "adıyamanda barajda kaybolan gencin cansız bedenine ulaşıldı",
-  "bahreyn ile lübnan arasında gerilim büyükelçi bakanlığa çağrıldı",
   "akarsu parquetry marküteri parke tasarımlarıyla ahşaba sanatsal dokunuş katıyor",
   "türk f16ları romanyada görevi devraldı 724 alarmda olacaklar",
   "gift orbana 4 dakika yetti amed deplasmanda kazandı",
@@ -3965,6 +3960,11 @@
   "araç sahiplerine müjde lpgye indirim geliyor",
   "hatayda su dolu kuyuya düşen 4 yaşındaki nefesin beyin ölümü gerçekleşti",
   "samsunda apartmanın altından geçen sokak manzarasından deniz görünüyor",
-  "cem yılmaz ile eski eşi ahu yağtu pişti oldu sevgilisini alıp hemen gitti"
+  "cem yılmaz ile eski eşi ahu yağtu pişti oldu sevgilisini alıp hemen gitti",
+  "nefes darlığı şikayetiyle hastaneye gitti kalp kapağı liflerinin koptuğunu öğrendi",
+  "istanbulda ido ve şehir hatlarında bazı seferler iptal edildi",
+  "milyonları ilgilendiriyor korkulan oldu güvenli şifreleme sistemi çözüldü",
+  "demet akalına okan kurt seninle evlenmez demişti alişandan açıklama geldi",
+  "netanyahudan muhalefetin arap partileriyle hükümet kurma ihtimaline karşı meclis önünde eylem çağrısı"
  ]
 }
