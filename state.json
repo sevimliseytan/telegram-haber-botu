@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iran-iaea-saldirilari-kinamadan-nukleer-tesislerde-denetim-talep-edemez-h1586751",
-   "https://www.ensonhaber.com/tayvandaki-referandumda-halk-nukleer-enerjiye-evet-dedi-h1586752",
    "https://www.ensonhaber.com/antalyada-siparis-getiren-motokuryenin-saldirisina-ugrayan-kadin-o-anlari-anlatti-h1586753",
    "https://www.ensonhaber.com/emniyet-kemerindeki-etikete-bakin-aracin-gecmisini-gosteriyor-h1586754",
    "https://www.ensonhaber.com/mersinde-zincirleme-kaza-5-yarali-h1586755",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-zorunlu-kis-lastigi-uygulamasi-basladi-h1587245",
    "https://www.ensonhaber.com/ozbekistandan-turk-dunyasiyla-alfabe-birligi-icin-kapsamli-gecis-plani-h1587246",
    "https://www.ensonhaber.com/turkiyede-steam-sayfasi-erisime-engellenen-oyun-sayisi-1281e-yukseldi-h1587247",
-   "https://www.ensonhaber.com/israilde-hukumet-kurma-calismalarini-surduren-eisenkot-trump-ile-ilk-kez-gorustu-h1587248"
+   "https://www.ensonhaber.com/israilde-hukumet-kurma-calismalarini-surduren-eisenkot-trump-ile-ilk-kez-gorustu-h1587248",
+   "https://www.ensonhaber.com/birikmis-kart-puanlari-silinecek-mi-31-aralika-kadar-h1587249",
+   "https://www.ensonhaber.com/altin-yatirimcisinin-yuzu-uc-aydir-gulmuyor-h1587250"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680853-acun-ilicalinin-takimi-hull-city-premier-ligde-alev-aldi-gol-duellosunu-kazandi",
    "https://spor.haber7.com/super-lig/haber/3680842-fenerbahce-erzurumspor-canli",
    "https://www.haber7.com/dunya/haber/3680855-rumlardan-beklenmedik-turkiye-itirafi-resmen-kabul-ettiler-avrupanin-ihtiyaci-var",
    "https://spor.haber7.com/spor/haber/3680854-burak-yilmazin-kalbim-kirildi-sozu-taraftari-harekete-gecirdi-gidip-helallik-istediler",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3681295-alperen-sengunun-doncice-meydan-okudugu-macta-kazanan-houston",
    "https://www.haber7.com/guncel/haber/3681296-istanbulu-da-listesine-almisti-hoogerbeetsin-deprem-uyarisina-uzmanlardan-yanit",
    "https://www.haber7.com/teknoloji/haber/3681298-turkiyede-steam-sayfasi-erisime-engellenen-oyun-sayisi-1281e-yukseldi",
-   "https://www.haber7.com/dunya/haber/3681297-abdden-karayiplerde-uyusturucu-tasiyan-tekneye-saldiri-6-olu"
+   "https://www.haber7.com/dunya/haber/3681297-abdden-karayiplerde-uyusturucu-tasiyan-tekneye-saldiri-6-olu",
+   "https://www.haber7.com/guncel/haber/3681299-bir-ilde-tasimali-egitime-yarin-icin-ara-verildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2464,17 +2464,11 @@
    "https://www.turkiyehaberajansi.com/mansur-yavas-tan-cumhurbaskani-adayligi-aciklamasi/131953/",
    "https://www.turkiyehaberajansi.com/kades-ile-2026-yilinda-yaklasik-2-bin-400-ihbar/131957/",
    "https://www.turkiyehaberajansi.com/kades-e-2026-yilinda-yaklasik-2-bin-400-ihbar-iletildi/131957/",
-   "https://www.turkiyehaberajansi.com/kagithane-turan-sokak-tematiklestiriliyor/131958/"
+   "https://www.turkiyehaberajansi.com/kagithane-turan-sokak-tematiklestiriliyor/131958/",
+   "https://www.turkiyehaberajansi.com/vatandaslar-bisiklet-ve-patenleriyle-sokaklara-cikti/131959/"
   ]
  },
  "recent_titles": [
-  "israilin gazzeye saldırılarında can kayıpları artıyor",
-  "beach boysun kurucu üyesi mike love hayatını kaybetti",
-  "abdde yapay zeka yatırımları ithalatı rekor seviyeye taşıdı",
-  "elon muskı çıldırtan iran iddiası abdde deprem etkisine neden oldu",
-  "vali akın ve başkan altay ilgına kazandırılacak yeni emniyet binasının temelini attı",
-  "bugün raşit küçük hoca ile hayat hikayesini konuştuk72",
-  "tüketmeyi hemen bırakın mide kanseri riskinizi 2 katına çıkarıyor",
   "bakan çiftçi dolunay projesini anlattı bütün birimler bir masa etrafında olacak 1820 dakikada devreye girecek",
   "merkezden enflasyon yatırım ve ihracat mesajı yatırımcıların beklediği şartı açıkladı",
   "iranın abd güçlerine yönelik operasyonlarında starlinkten yararlandığı iddiası",
@@ -3967,6 +3961,13 @@
   "türkiyede steam sayfası erişime engellenen oyun sayısı 1281e yükseldi",
   "abdden karayiplerde uyuşturucu taşıyan tekneye saldırı 6 ölü",
   "israilde hükümet kurma çalışmalarını sürdüren eisenkot trump ile ilk kez görüştü",
-  "birikmiş kart puanları silinecek mi 31 aralıka kadar"
+  "birikmiş kart puanları silinecek mi 31 aralıka kadar",
+  "bir ilde taşımalı eğitime yarın için ara verildi",
+  "belçikadan kritik tavsiye evde nakit bulundurun",
+  "toprak gaspçılarının işkencesi kamerada filistinli olsaydık bizi kesin öldürmüşlerdi",
+  "rıdvan dilmen en fazla 25 dakika oynar dedi ve osimhenin döneceği maçı açıkladı",
+  "25 çeyrektir kesintisiz büyüme bakan bolattan 1 trilyon 762 milyar dolar açıklaması",
+  "altın yatırımcısının yüzü üç aydır gülmüyor",
+  "vatandaşlar bisiklet ve patenleriyle sokaklara çıktı"
  ]
 }
