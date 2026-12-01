@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/oyuncu-anil-altandan-dubai-45-katli-binadan-atladi-h1586834",
-   "https://www.ensonhaber.com/istanbulda-olumsuz-hava-kosullari-nedeniyle-bazi-vapur-seferleri-iptal-edildi-h1586835",
-   "https://www.ensonhaber.com/besiktas-galatasaray-muhtemel-11ler-92424-h1586836",
-   "https://www.ensonhaber.com/istanbul-uskudarda-korna-caldin-tartismasinda-surucuye-saldiri-kamerada-h1586837",
    "https://www.ensonhaber.com/altin-yeni-haftaya-yukselisle-basladi-57108-h1586838",
    "https://www.ensonhaber.com/israilin-gazzeye-saldirisinda-5-filistinli-yaralandi-h1586839",
    "https://www.ensonhaber.com/babasi-sirketin-idaresini-kizina-verdi-miras-icin-babasini-oldurttugu-suclamasiyla-tutuklu-h1586840",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/emekliye-bir-odeme-de-bankalardan-iste-aralik-2026-promosyonlari-h1587328",
    "https://www.ensonhaber.com/ersan-sen-yorumladi-imamoglu-aday-olabilir-mi-h1587329",
    "https://www.ensonhaber.com/irem-sak-ekrana-donuyor-ilk-kez-boyle-bir-rolde-h1587330",
-   "https://www.ensonhaber.com/gaziantepte-yolun-karsisina-gecmeye-calisan-yasli-kadin-oldu-h1587332"
+   "https://www.ensonhaber.com/gaziantepte-yolun-karsisina-gecmeye-calisan-yasli-kadin-oldu-h1587332",
+   "https://www.ensonhaber.com/insaat-icin-kaziya-basladilar-ici-altin-dolu-kap-buldular-h1587331",
+   "https://www.ensonhaber.com/kirsehirde-binlerce-hap-ele-gecirildi-h1587333",
+   "https://www.ensonhaber.com/msb-somali-turk-gorev-kuvveti-komutanligi-tarafindan-warsheikh-okulu-acildi-h1587334",
+   "https://www.ensonhaber.com/ford-almanyada-100-yillik-otomobil-uretimine-son-veriyor-h1587335"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3680949-besiktas-maci-oncesi-galatasarayda-osimhenin-talebine-ret",
    "https://www.haber7.com/siyaset/haber/3680952-yeni-rahsan-dilek-imamoglu-mu-olacak",
    "https://www.haber7.com/guncel/haber/3680951-milyonlari-sevindirecek-yeni-hat-yolculuk-suresi-4-saatten-15-saate-iniyor",
    "https://www.haber7.com/dunya/haber/3680953-hamas-israilin-ihlalleri-devam-ederse-ateskesten-cekiliriz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681380-kura-toreninde-erdogandan-dikkat-ceken-hareket-bir-anda-sahneye-cagirdi",
    "https://www.haber7.com/guncel/haber/3681383-ak-partili-belediye-baskani-hayatini-kaybetmisti-yeni-belediye-baskani-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681384-afaddan-ankaralilara-uyari",
-   "https://www.haber7.com/ulkede-bugun/haber/3681386-boluda-10-cocuk-ile-3-personelin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu"
+   "https://www.haber7.com/ulkede-bugun/haber/3681386-boluda-10-cocuk-ile-3-personelin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
+   "https://www.haber7.com/bolu/3681386-boluda-13-kisinin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,10 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda fırtına karaburun sahilini vurdu dev dalgalar kıyıya taştı",
-  "waffle dükkanı açmak ne kadar tutar 1 kova waffleın maliyeti ve kârı",
-  "vansporbursaspor maçında fıkra gibi olay taraftarın kalp işareti yanlış anlaşıldı ortalık karıştı",
-  "gaziantepteki tahtaköprü barajında doluluk yüzde 60a çıktı",
   "bahreynde türk zaferi milli sporcumuz 205 kiloyu kaldırdı dünya şampiyonu oldu",
   "marmarabirlik ihracatta çıtayı 40 milyon dolara çıkardı",
   "kulak ardı edilmeyecek uyarı farenjit hastalığında virüs ile bakteriyi karıştırmayın",
@@ -3975,6 +3971,10 @@
   "gaziantepte yolun karşısına geçmeye çalışan yaşlı kadın öldü",
   "inşaat için kazıya başladılar içi altın dolu kap buldular",
   "kırşehirde binlerce hap ele geçirildi",
-  "msb somali türk görev kuvveti komutanlığı tarafından warsheikh okulu açıldı"
+  "msb somali türk görev kuvveti komutanlığı tarafından warsheikh okulu açıldı",
+  "boluda 13 kişinin mahsur kaldığı yolun tabelasının söküldüğü görüldü",
+  "dev lüks marka ismini değiştiriyor 113 yıllık markaya yeni isim",
+  "ford almanyada 100 yıllık otomobil üretimine son veriyor",
+  "ibrahim yumaklı çeyreklik bazda son 24 yılın en yüksek tarımsal büyümesini yakaladık"
  ]
 }
