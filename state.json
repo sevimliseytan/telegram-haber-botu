@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/konyada-bicakli-saldiriya-ugrayan-23-yasindaki-genc-hayatini-kaybetti-h1586795",
    "https://www.ensonhaber.com/eisenkot-netanyahu-gorusmesinden-sonuc-cikmadi-h1586796",
    "https://www.ensonhaber.com/hidayet-turkoglundan-izlanda-maci-degerlendirmesi-h1586797",
    "https://www.ensonhaber.com/dorgeles-nene-kendimizi-asmaya-devam-edecegiz-h1586798",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/rusya-ukraynanin-sumi-bolgesinde-bir-yerlesim-birimini-ele-gecirdi-h1587289",
    "https://www.ensonhaber.com/diyarbakirda-tasan-dereler-tarim-arazilerini-ve-ulasim-yollarini-vurdu-h1587290",
    "https://www.ensonhaber.com/turk-hekimler-abdde-duzenlenen-bilgi-yarismasinda-dunya-birincisi-oldu-h1587291",
-   "https://www.ensonhaber.com/ukrayna-israil-teknolojisiyle-starlink-kisitlamalarini-asarak-rusyaya-saldirilarini-artird-h1587292"
+   "https://www.ensonhaber.com/ukrayna-israil-teknolojisiyle-starlink-kisitlamalarini-asarak-rusyaya-saldirilarini-artird-h1587292",
+   "https://www.ensonhaber.com/infaz-sisteminde-degisiklik-yapilacak-h1587293"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680894-son-dakika-kirklarelinde-okullar-1-gun-tatil-edildi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680074-isparta-2-sulh-hukuk-mah-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3680394-kemalpasa-2-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680376-kucukcekmece-icra-dairesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680372-istanbul-anadolu-gayrimenkul-satis-icra-dairesi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681337-5-barajda-tahliye-basladi-dicle-nehrinin-su-seviyesi-yukseldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681338-buyume-rakamlari-aciklandi-piyasalari-simdi-ne-bekliyor",
    "https://www.haber7.com/guncel/haber/3681339-yogun-kara-dayanamadi-erzurumda-istinat-duvari-minibusun-uzerine-coktu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681340-fed-oncesi-piyasalar-icin-dikkat-ceken-tahmin"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681340-fed-oncesi-piyasalar-icin-dikkat-ceken-tahmin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681341-bakan-yumakli-acikladitohum-ureticilerine-yeni-destek-geliyor",
+   "https://www.haber7.com/dunya/haber/3681342-abd-polisinin-sert-mudahalesi-tepki-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1927,7 +1927,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-2-fragman-izle-tadinda-bitmeli-130100608053"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261123/ankara-buyuksehir-belediyesinin-2027-butcesi-278-milyar-lira-olarak-kabul-edildi-1110541914.html",
    "https://anlatilaninotesi.com.tr/20261123/bertug-yildirim-mac-sonrasi-aslan-itirafinda-bulundu-ben-jandarmalarla-konustum-1110541434.html",
    "https://anlatilaninotesi.com.tr/20261123/emre-mor-futbola-ara-verdigini-acikladi-1110541130.html",
    "https://anlatilaninotesi.com.tr/20261123/avrupada-rusyanin-katilimi-olmadan-guvenligin-saglanmasi-imkansiz-1110540991.html",
@@ -2426,7 +2425,8 @@
    "https://anlatilaninotesi.com.tr/20261201/trump-ve-aliyev-beyaz-sarayda-bulusuyor-yeni-anlasma-masada-1110719142.html",
    "https://anlatilaninotesi.com.tr/20261201/kremlin-italya-basbakani-meloninin-rusya-ile-gorusmelere-hazir-olduguna-dair-aciklamalarini-1110719615.html",
    "https://anlatilaninotesi.com.tr/20261201/rusya-savunma-bakanligi-sumi-bolgesinde-bir-yerlesim-birimi-daha-kontrol-altina-alindi-1110720000.html",
-   "https://anlatilaninotesi.com.tr/20261201/usta-oyuncu-ilyas-ilbey-karaciger-nakli-oldu-1110720691.html"
+   "https://anlatilaninotesi.com.tr/20261201/usta-oyuncu-ilyas-ilbey-karaciger-nakli-oldu-1110720691.html",
+   "https://anlatilaninotesi.com.tr/20261201/belcika-merkez-bankasindan-siber-saldiri-uyarisi-evde-nakit-bulundurun-1110721009.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2471,8 +2471,6 @@
   ]
  },
  "recent_titles": [
-  "adıyamanda silahlı kavga",
-  "bayburtta kış uykusuna yatmayan anne ve yavru ayılar kamerada",
   "aydında 37 yaşındaki okul müdürü hayatını kaybetti",
   "abdli profesör sachs uyardı abdliler haritadaki yerinizi bilmez rusyaya havlamayın",
   "otomobil sahiplerini ilgilendiren karar 100 bin lirayı kabul etmedi araç yenilenecek",
@@ -3970,6 +3968,8 @@
   "fed öncesi piyasalar için dikkat çeken tahmin",
   "bakan yumaklı açıkladıtohum üreticilerine yeni destek geliyor",
   "abd polisinin sert müdahalesi tepki çekti",
-  "ukrayna israil teknolojisiyle starlink kısıtlamalarını aşarak rusyaya saldırılarını artırdı"
+  "ukrayna israil teknolojisiyle starlink kısıtlamalarını aşarak rusyaya saldırılarını artırdı",
+  "infaz sisteminde değişiklik yapılacak",
+  "belçika merkez bankasından siber saldırı uyarısı evde nakit bulundurun"
  ]
 }
