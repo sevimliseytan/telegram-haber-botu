@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nuri-sahin-fenerbahce-macina-kazanmak-icin-cikacagiz-h1586772",
    "https://www.ensonhaber.com/hull-city-crystal-palace-deplasmaninda-kazandi-h1586773",
    "https://www.ensonhaber.com/tottenham-sunderlandi-iki-golle-yikti-h1586774",
    "https://www.ensonhaber.com/mustafa-dalci-mac-bir-anda-3-0-oldu-h1586775",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/mekkede-yemenli-sofor-turkce-ilahilerle-umrecilerin-gonullerine-dokunuyor-h1587266",
    "https://www.ensonhaber.com/samsunda-otobus-soforu-sakiz-cignerken-21-kisiyi-canindan-ediyordu-h1587267",
    "https://www.ensonhaber.com/ahu-yagtu-ve-kucuk-sevgilisi-cem-yilmaz-ile-pisti-oldu-h1587268",
-   "https://www.ensonhaber.com/coken-yolu-incelediler-yuzyillardir-sakli-kalan-sir-ortaya-cikti-h1587269"
+   "https://www.ensonhaber.com/coken-yolu-incelediler-yuzyillardir-sakli-kalan-sir-ortaya-cikti-h1587269",
+   "https://www.ensonhaber.com/aralikta-hangi-baliklar-yenir-iste-aralik-ayinin-en-lezzetli-baliklari-h1587270"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680875-havalar-sogudu-fiyatlar-artti",
-   "https://www.haber7.com/dunya/haber/3680871-misirda-tanker-yangini-faciasi-olu-sayisi-aciklandi",
    "https://spor.haber7.com/fenerbahce/haber/3680876-greenwood-takim-arkadasina-ovguler-yagdirdi-keyif-aliyorum",
    "https://www.haber7.com/dunya/haber/3680849-ispanyada-sicak-saatler-secimde-oy-verme-islemi-sona-erdi-gozler-pedro-sanchezde",
    "https://www.haber7.com/guncel/haber/3680878-5-ton-hamsi-saatler-icerisinde-tuketildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681316-dunyanin-en-uzun-kadini-pes-etmedi-10-yillik-hayali-gercek-oldu",
    "https://www.haber7.com/seyahat/haber/3681317-mitolojik-tanricalardan-insan-yuzlerine-egede-her-kapi-tokmagi-ayri-bir-hikaye-anlatiyor",
    "https://www.haber7.com/ulkede-bugun/haber/3681318-izmirde-ambulans-soforune-saldiran-maganda-tutuklandi",
-   "https://www.haber7.com/medya/haber/3681319-kalbim-sana-emanette-ayse-hastalaniyor-durumu-ne-olacak"
+   "https://www.haber7.com/medya/haber/3681319-kalbim-sana-emanette-ayse-hastalaniyor-durumu-ne-olacak",
+   "https://www.haber7.com/guncel/haber/3681320-cumhuriyet-savcisinin-bogazini-keserek-olduren-saniga-muebbet-hapis-cezasi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681321-ito-acikladi-istanbulun-kasim-ayi-enflasyonu-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2470,13 +2470,6 @@
   ]
  },
  "recent_titles": [
-  "yapay zeka gazetecilerin işini elinden alamayacak",
-  "abd basını karl marxın fikirleri avrupada geri dönüyor",
-  "loris karius 9 gollü maçta taraftara saç baş yoldurdu",
-  "edirnede sınır köyleri beyaza büründü",
-  "adananın otantik çadır durağı görenleri mest ediyor",
-  "300 metre derinlikte dünyaya gelen ilginç canlı yılan balığı işte dikkat çeken döngü",
-  "suudi arabistanda kritik noktalar hedef alındı son 48 saatte 5 saldırı",
   "türsab gürcistan turlarını iptal etme kararı aldık",
   "burçin terzioğlu mükemmel anneler dizisiyle anlaştı",
   "google kesenin ağzını açtı elon muska yeni talep spacex planı büyüyor",
@@ -3969,6 +3962,13 @@
   "kızılcık şerbeti 149 bölüm 2 fragman izle tadında bitmeli",
   "kalbim sana emanette ayşe hastalanıyor durumu ne olacak",
   "cumhuriyet savcısının boğazını keserek öldüren sanığa müebbet hapis cezası",
-  "çöken yolu incelediler yüzyıllardır saklı kalan sır ortaya çıktı"
+  "çöken yolu incelediler yüzyıllardır saklı kalan sır ortaya çıktı",
+  "ito açıkladı istanbulun kasım ayı enflasyonu belli oldu",
+  "bakan gülerden s400 açıklaması çıkmaya hazırız",
+  "bilmezler ki kalbimdesinde yıllar sonra ilk karşılaşma ne hissedecekler",
+  "aralıkta hangi balıklar yenir işte aralık ayının en lezzetli balıkları",
+  "erzurumda dondurucu kış öncesi 600 mezar yeri hazırlandı",
+  "yeni partinin asgari ücret teklifi belli oldu",
+  "erdal tosunun kızından duygusal açıklama"
  ]
 }
