@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vanspor-bursaspor-macinda-fikra-gibi-olay-taraftarin-kalp-isareti-yanlis-anlasildi-ortalik-h1586663",
-   "https://www.ensonhaber.com/gaziantepteki-tahtakopru-barajinda-doluluk-yuzde-60a-cikti-h1586664",
-   "https://www.ensonhaber.com/saglik-sigortasinda-10-aylik-prim-uretimi-2223-milyar-lira-h1586665",
-   "https://www.ensonhaber.com/balikesirde-orman-personeline-yonelik-egitimler-tamamlandi-h1586666",
    "https://www.ensonhaber.com/burhanettin-durandan-filistin-mesaji-insanligin-ortak-vicdanina-sahip-cikmaktir-h1586667",
    "https://www.ensonhaber.com/2026-ales3-sinavinin-soru-kitapcigi-yayinlandi-h1586668",
    "https://www.ensonhaber.com/afyonkarahisarda-sabah-namazi-bulusmalari-devam-ediyor-h1586669",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/borsa-istanbulda-yuzde-5-yukselise-devre-kesici-karari-h1587156",
    "https://www.ensonhaber.com/erzincanda-isletmelere-gida-denetimi-h1587157",
    "https://www.ensonhaber.com/wilfred-ndidi-derbilerdeki-hatalarina-bir-yenisini-ekledi-h1587158",
-   "https://www.ensonhaber.com/israilin-gazzeye-saldirilarinda-2-filistinli-hayatini-kaybetti-h1587159"
+   "https://www.ensonhaber.com/israilin-gazzeye-saldirilarinda-2-filistinli-hayatini-kaybetti-h1587159",
+   "https://www.ensonhaber.com/hazine-ic-borclanma-stratejisini-acikladi-h1587160",
+   "https://www.ensonhaber.com/meb-450-sozlesmeli-egitim-personeli-alimi-iste-basvuru-sartlari-ve-kontenjanlar-h1587161",
+   "https://www.ensonhaber.com/benzin-ve-motorinin-fiyati-artti-90-lira-yine-asildi-h1587162",
+   "https://www.ensonhaber.com/cafer-mahirogluna-yonelik-sorusturmada-6-tutuklama-h1587163"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680727-kritik-noktalara-saldirilar-sonrasi-suudi-arabistandan-tahliye-cagrisi-basliyoruz",
    "https://spor.haber7.com/super-lig/haber/3680772-super-ligde-gunun-acilis-maci-corum-fk-kocaelispor-canli",
    "https://www.haber7.com/dunya/haber/3680777-gazzede-bombalarin-etkisiyle-sakat-bebekler-doguyor-elleri-olmadan-dogan-kucuk-nur",
    "https://spor.haber7.com/besiktas/haber/3680776-besiktas-gsaray-macinda-gol-yagmuru-bekleniyor-yapay-zekalarin-skor-tahminleri-sasirtti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3681207-nvidiadan-israile-dev-yatirim",
    "https://www.haber7.com/yasam/haber/3681208-rus-kadindan-buyuk-fedakarlik-15-yildir-yatalak-sevgilisi-ibrahime-bakiyor",
    "https://www.haber7.com/guncel/haber/3681209-halk-tv-sorusturmasinda-yeni-gelisme-ece-uner-ve-esi-deniz-bayramoglu-hakkinda-karar",
-   "https://www.haber7.com/guncel/haber/3681210-istanbulda-cezaevlerine-uyusturucu-sokmaya-calisan-supheliler-yakalandi"
+   "https://www.haber7.com/guncel/haber/3681210-istanbulda-cezaevlerine-uyusturucu-sokmaya-calisan-supheliler-yakalandi",
+   "https://www.haber7.com/guncel/haber/3681215-sahte-diploma-tartismasi-yeni-partiyi-karistirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2465,11 +2465,6 @@
   ]
  },
  "recent_titles": [
-  "abdulkadir uraloğlu duyurdu 10 dakika süren türkeli şehir geçişini 15 dakikaya düşürdük",
-  "konya seydişehirde iş yerine pompalı tüfekle saldırı 2 tutuklama",
-  "samsunspor gençlerbirliğini 3 golle yıktı hayati galibiyet",
-  "samsunspor gençlerbirliğine 3 attı",
-  "bursaspordan deplasmanda kritik kayıp 1 ligde lider değişebilir",
   "mfönün kurucu üyesi fuat güner 35 yaş küçük sevgilisiyle el ele görüntülendi",
   "bakan göktaş duyurdu teftiş başlatıldı",
   "erzurumda özel halk otobüsü ile kamyonetin çarpıştığı kazada 5 kişi yaralandı",
@@ -3964,6 +3959,11 @@
   "hazine iç borçlanma stratejisini açıkladı",
   "meb 450 sözleşmeli eğitim personeli alımı işte başvuru şartları ve kontenjanlar",
   "benzin ve motorinin fiyatı arttı 90 lira yine aşıldı",
-  "melek mosso ispanyol sevgilisiyle galada aşk yaramış"
+  "melek mosso ispanyol sevgilisiyle galada aşk yaramış",
+  "sahte diploma tartışması yeni partiyi karıştırdı",
+  "altın fiyatlarında sert düşüş 2027 için 6 dev bankanın tahmini belli oldu",
+  "cafer mahiroğluna yönelik soruşturma ece üner ve deniz bayramoğluna adli kontrol",
+  "eljif elmas kassoum ouattaranın hareketini yaptı",
+  "israilliler batı şeriada bir kiliseyi ateşe verdi"
  ]
 }
