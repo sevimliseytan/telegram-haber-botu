@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/motogpde-valencia-grand-prixsinin-galibi-raul-fernandez-oldu-h1586764",
    "https://www.ensonhaber.com/istanbul-catalcada-sel-66-kisi-kurtarildi-h1586765",
    "https://www.ensonhaber.com/corum-fk-taraftarlari-burak-yilmazdan-ozur-diledi-h1586766",
    "https://www.ensonhaber.com/batmanda-kamp-atesinde-patlama-12-arkadas-panik-yasadi-h1586767",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/besiktas-avrupa-donusunde-ligde-kritik-kayiplar-yasadi-h1587258",
    "https://www.ensonhaber.com/apartman-ve-sitelerde-ev-tipi-prizle-arac-sarjina-yasak-geliyor-h1587259",
    "https://www.ensonhaber.com/istanbulda-kufurle-baslayan-tekmeli-yumruklu-kavga-kamerada-h1587260",
-   "https://www.ensonhaber.com/yasar-guler-s-400lerden-cikmaya-haziriz-h1587261"
+   "https://www.ensonhaber.com/yasar-guler-s-400lerden-cikmaya-haziriz-h1587261",
+   "https://www.ensonhaber.com/istanbulda-fuhus-operasyonunda-yakalanan-21-zanli-adliyede-h1587262"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3680865-bakirkoyde-korkutan-yangin-park-halindeki-minibus-alev-alev-yandi",
-   "https://www.haber7.com/guncel/haber/3680867-sarigul-dosyasinda-soke-eden-viski-ifadesi-ozgur-ozel-dahil-mecliste-icip-eglenirlerdi",
-   "https://www.haber7.com/dunya/haber/3680868-yeni-adresleri-belli-oldu-biontechin-turk-mucitleri-kendi-sirketini-kuruyor",
-   "https://spor.haber7.com/ikinci-lig/haber/3680870-inanilmaz-son-her-sey-bitti-derken-902de-liderligi-kaybettiler",
-   "https://www.haber7.com/guncel/haber/3680869-yesilay-avrupa-puzzle-sampiyonasinda-final-coskusu-oduller-sahiplerini-buldu",
    "https://spor.haber7.com/super-lig/haber/3680842-fenerbahce-hata-yapmadi-ikinci-yarida-farka-kostu",
    "https://spor.haber7.com/basketbol/haber/3680872-12-dev-adamdan-dunya-kupasi-yolunda-101-sayilik-zafer",
    "https://www.haber7.com/dunya/haber/3680873-libyadan-son-dakika-turkiye-duyurusu-ap-kararina-tokat-gibi-yanit",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/teknoloji/haber/3681276-turkiye-yapay-zekada-vites-yukseltiyor-10-bin-uzman-yetistirilecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3681308-dunyada-bir-ilk-turkiyede-hayata-gecti-basketbolun-silikon-vadisi",
    "https://www.haber7.com/antalya/3681309-turkiye-hapa-nineyi-olen-ineginin-ardindan-yaktigi-agitla-tanimisti-artik-yuzu-guluyor",
-   "https://www.haber7.com/guncel/haber/3681310-devam-zorunlulugu-olan-universiteye-gitmeden-mezun-olmus-operasyonda-ozgur-ozel-de-var"
+   "https://www.haber7.com/guncel/haber/3681310-devam-zorunlulugu-olan-universiteye-gitmeden-mezun-olmus-operasyonda-ozgur-ozel-de-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681311-borsa-istanbulda-yukari-yonde-devre-kesici-6-yil-sonra-geri-dondu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681312-asgari-ucrette-gozler-ilk-toplantida",
+   "https://www.haber7.com/guncel/haber/3681232-sibirya-soguklari-turkiyeyi-sardi-18-ilde-alarm-akomdan-istanbula-kar-uyarisi",
+   "https://www.haber7.com/guncel/haber/3681313-fon-sorusturmasi-kapsaminda-gozaltina-alinan-13-supheli-adliyeye-sevk-edildi",
+   "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgiler-iste-fb-sampiyonlar-ligi-takvimi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2469,9 +2469,6 @@
   ]
  },
  "recent_titles": [
-  "haftalar sonra ilk alaves seriye son verdi real madrid yıkıldı",
-  "antalyada ticari araç 100 metre yükseklikten sahile uçtu",
-  "tbmm gündemine geliyor fon tasfiyesinde görev alanlara hukuki koruma",
   "türkiyenin yumurta ihracatı 105 ayda 469 milyon dolara ulaştı",
   "tbmm başkanı kurtulmuş melburndeki türkiyeavustralya dostluk anıtına çelenk bıraktı",
   "abdli pilottan trumpa net yanıt para verseniz bile f16yı değişmem",
@@ -3968,6 +3965,9 @@
   "asgari ücrette gözler ilk toplantıda",
   "sibirya soğukları türkiyeyi sardı 18 ilde alarm akomdan istanbula kar uyarısı",
   "fon soruşturması kapsamında gözaltına alınan 13 şüpheli adliyeye sevk edildi",
-  "yaşar güler s400lerden çıkmaya hazırız"
+  "yaşar güler s400lerden çıkmaya hazırız",
+  "lask linz  fenerbahçe maçının yayın bilgiler işte fb şampiyonlar ligi takvimi",
+  "istanbulda fuhuş operasyonunda yakalanan 21 zanlı adliyede",
+  "süper ligde gol krallığı yarışında son durum zirvede iki isim var"
  ]
 }
