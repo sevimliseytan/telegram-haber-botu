@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/libyadan-apnin-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki-h1586814",
-   "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-2-cocuk-oldu-h1586815",
    "https://www.ensonhaber.com/tekirdagda-ehliyetsiz-surucunun-kullandigi-otomobil-gole-uctu-2-yarali-h1586816",
    "https://www.ensonhaber.com/izmirde-ambulans-soforune-saldiran-supheli-yakalandi-h1586817",
    "https://www.ensonhaber.com/izmirde-damadini-av-tufegiyle-olduren-sahis-yakalandi-h1586818",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/koc-holdingin-yeni-ceosu-ozgur-burak-akkol-h1587308",
    "https://www.ensonhaber.com/konya-buyuksehirden-11-milyar-liralik-dev-cevre-yatirimi-h1587309",
    "https://www.ensonhaber.com/istanbulda-uyusturucuyu-yere-atip-kacmaya-calisti-polis-tarafindan-yakalandi-h1587310",
-   "https://www.ensonhaber.com/goztepe-ic-sahada-kazanmakta-zorlaniyor-h1587311"
+   "https://www.ensonhaber.com/goztepe-ic-sahada-kazanmakta-zorlaniyor-h1587311",
+   "https://www.ensonhaber.com/bilecikte-damperi-acilan-tirin-otoparka-savruldugu-anlar-kamerada-h1587312",
+   "https://www.ensonhaber.com/aleksandar-jovanovic-kocaelispor-ile-sozlesmesini-tek-tarafli-feshetti-h1587313"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3680911-yeni-partiden-teklif-gitti-imamoglu-varsa-ben-yokum-diyerek-reddetti",
    "https://www.haber7.com/dunya/haber/3680912-alskada-art-arda-75-ve-72-buyuklugunde-depremler-tsunami-uyarisi",
    "https://www.haber7.com/siyaset/haber/3680913-ekrem-imamoglundan-yeni-diploma-skandali-cezaevinde-mezun-oldu-sorusturma-baslatildi",
    "https://www.haber7.com/guncel/haber/3680914-istanbulda-yagis-nedeniyle-uzun-arac-kuyrugu-olustu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681357-otomobilin-uzerinde-dev-kayalar-panik-yaratti-gercek-bambaska-cikti",
    "https://www.haber7.com/guncel/haber/3681358-cumhurbaskanligi-ahlat-kulliyesinin-kapilari-ogrencilere-acildi",
    "https://spor.haber7.com/dunya-ligleri/haber/3681360-vincenzo-montella-icin-surpriz-talip-teklife-evet-derse-kita-degistirecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681359-goldman-sachs-heyeti-kulliyede-cevdet-yilmaz-ile-kritik-ekonomi-gorusmesi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681359-goldman-sachs-heyeti-kulliyede-cevdet-yilmaz-ile-kritik-ekonomi-gorusmesi",
+   "https://www.haber7.com/siyaset/haber/3681361-dem-partiden-ozgur-ozele-tepki-simdi-ne-degisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2475,8 +2475,6 @@
   ]
  },
  "recent_titles": [
-  "ekonomide kritik aralık mesaisi milyonların gözü bu kararlarda",
-  "hatayda oluşan devasa yarıklar tedirginlik yarattı",
   "f74 olayı nedir gerçek mi tiktokta yayılan f74 hikayesi",
   "kritik noktalara saldırılar sonrası suudi arabistandan tahliye çağrısı",
   "altın saklayanlar dikkat hatayı yapan kaybediyor hurda sayılıyor",
@@ -3974,6 +3972,8 @@
   "goldman sachs heyeti külliyede cevdet yılmaz ile kritik ekonomi görüşmesi",
   "istanbulda uyuşturucuyu yere atıp kaçmaya çalıştı polis tarafından yakalandı",
   "göztepe iç sahada kazanmakta zorlanıyor",
-  "bilecikte damperi açılan tırın otoparka savrulduğu anlar kamerada"
+  "bilecikte damperi açılan tırın otoparka savrulduğu anlar kamerada",
+  "dem partiden özgür özele tepki şimdi ne değişti",
+  "aleksandar jovanovic kocaelispor ile sözleşmesini tek taraflı feshetti"
  ]
 }
