@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasarayda-victor-osimhenle-ilgili-son-karar-verildi-h1586858",
-   "https://www.ensonhaber.com/yunan-basini-yazdi-turkiyeden-suudi-arabistana-s-400-teklifi-h1586859",
    "https://www.ensonhaber.com/japonyada-bakir-degerlendi-tapinaklara-hirsizlar-dadandi-h1586860",
    "https://www.ensonhaber.com/hatayda-konteynerlerden-31-kapiyi-calan-hirsizlardan-pes-dedirten-savunma-h1586861",
    "https://www.ensonhaber.com/gumushanede-35-yasindan-sonra-hayalini-gerceklestirdi-h1586862",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/whatsapp-kullananlar-dikkat-bu-telefonlarda-artik-calismayacak-h1587352",
    "https://www.ensonhaber.com/ankarada-fetonun-guncel-finans-yapilanmasina-operasyon-5-gozalti-h1587353",
    "https://www.ensonhaber.com/turk-sarkuteri-devi-rakibini-satin-aldi-3-marka-birlesiyor-h1587354",
-   "https://www.ensonhaber.com/sivassporda-cagdas-cavus-ile-yollar-ayrildi-h1587355"
+   "https://www.ensonhaber.com/sivassporda-cagdas-cavus-ile-yollar-ayrildi-h1587355",
+   "https://www.ensonhaber.com/15-yillik-subay-torunlarina-ornek-olmak-icin-yeniden-ogrenci-oldu-h1587356",
+   "https://www.ensonhaber.com/cafer-mahiroglundan-ece-unerin-maas-tartismasina-yanit-tercihin-sorumlulugu-bana-ait-h1587357"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3680982-adanada-ilginc-vasiyet-annesinden-kaldi",
-   "https://www.haber7.com/guncel/haber/3680983-ankarada-ego-otobusu-tira-carpti-9-yarali",
-   "https://spor.haber7.com/spor/haber/3680984-besiktastan-derbi-oncesi-ilk-paylasim-geldi",
-   "https://www.haber7.com/guncel/haber/3680985-ankarada-ego-otobusu-tira-carparak-tarlaya-uctu-9-kisi-yaralandi",
    "https://www.haber7.com/yasam/haber/3680987-yilda-sadece-5-kilo-uretiliyor-kilosu-60-bin-lira-turkiyede-sadece-tek-bir-yerde-var",
    "https://spor.haber7.com/spor/haber/3680988-119-yil-sonra-gelen-sampiyonluk-coskusu",
    "https://ekonomi.haber7.com/ekonomi/haber/3680989-turkiyenin-petrol-haritasi-genisliyor-uretimde-cifte-hamle-iste-gunluk-guncel-rakamlar",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3681422-antalyada-ayni-gun-iki-mevsim-zirvede-kar-sahilde-deniz-keyfi",
    "https://www.haber7.com/guncel/haber/3681426-canakkalede-feribot-seferlerine-firtina-engeli",
    "https://www.haber7.com/teknoloji/haber/3681427-vodafone-business-odeabankin-dijital-altyapisini-guclendirdi",
-   "https://www.haber7.com/guncel/haber/3681429-zincirleme-kazadan-kahreden-haber-1-kisi-oldu-2-kisi-yaralandi"
+   "https://www.haber7.com/guncel/haber/3681429-zincirleme-kazadan-kahreden-haber-1-kisi-oldu-2-kisi-yaralandi",
+   "https://www.haber7.com/teknoloji/haber/3681428-dunyaca-unlu-televizyon-markasi-izleyici-verilerini-israile-satiyormus",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681430-bitcoinde-yillik-kayip-yuzde-2977ye-dayandi-iste-son-piyasa-rakamlari",
+   "https://www.haber7.com/gaziantep/3681431-sahinbey-belediyesi-5-bin-218-engelli-vatandasin-yuzunu-guldurdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681432-bakan-ersoydan-bakan-kuruma-tesekkur-ziyareti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,11 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "kırklarelide deniz ile dere birleşti",
-  "antalyada arasında baygın bulunan kedi kurtarılamadı",
-  "ankarada iki ayrı uyuşturucu operasyonu 2 gözaltı",
-  "süper el nino ile kutup girdabı arasında bu kış tuhaf geçebilir uyarısı",
-  "selçuk inan burak yılmazı mat etti çorumda düşüş sürüyor",
   "düzcede uyuşturucu operasyonu",
   "kocaelispor çorum fk deplasmanında kazandı",
   "samsunda yemin töreninden dönen aile kaza yaptı",
@@ -3975,6 +3970,11 @@
   "bitcoinde yıllık kayıp yüzde 2977ye dayandı işte son piyasa rakamları",
   "şahinbey belediyesi 5 bin 218 engelli vatandaşın yüzünü güldürdü",
   "sivassporda çağdaş çavuş ile yollar ayrıldı",
-  "15 yıllık subay torunlarına örnek olmak için yeniden öğrenci oldu"
+  "15 yıllık subay torunlarına örnek olmak için yeniden öğrenci oldu",
+  "bakan ersoydan bakan kuruma teşekkür ziyareti",
+  "altın günü artışla kapattı",
+  "cafer mahiroğlundan ece ünerin maaş tartışmasına yanıt tercihin sorumluluğu bana ait",
+  "sivasta okula gitmek için dereyi babasının sırtında geçen mustafa kemal için köprü yapıldı",
+  "kıbrıs girnedeki gemi kazasında ölen özgür gönül ve mahmut demirin mezarları açıldı"
  ]
 }
