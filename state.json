@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-sariyerde-donerciye-silahli-saldiri-1-yarali-h1586777",
-   "https://www.ensonhaber.com/duzcede-ambulans-ile-otomobil-carpisti-4-yarali-h1586778",
    "https://www.ensonhaber.com/istanbul-genclikspor-onikisubat-belediyesporu-yendi-h1586779",
    "https://www.ensonhaber.com/meteoroloji-uyarilarini-surduruyor-yeni-haftada-yagis-kar-ve-firtina-etkili-olacak-h1586780",
    "https://www.ensonhaber.com/barcelona-deportivo-la-corunaya-fark-atti-h1586781",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/erzurumda-dondurucu-kis-oncesi-600-mezar-yeri-hazirlandi-h1587271",
    "https://www.ensonhaber.com/yeni-partinin-asgari-ucret-teklifi-belli-oldu-h1587272",
    "https://www.ensonhaber.com/erdal-tosunun-kizindan-duygusal-aciklama-h1587273",
-   "https://www.ensonhaber.com/yapay-zeka-ile-gidanin-tarladan-sofraya-yolculugu-izlenecek-h1587274"
+   "https://www.ensonhaber.com/yapay-zeka-ile-gidanin-tarladan-sofraya-yolculugu-izlenecek-h1587274",
+   "https://www.ensonhaber.com/guney-korede-yangin-felaketi-53-futbol-sahasi-buyuklugunde-alan-yandi-h1587275",
+   "https://www.ensonhaber.com/guney-kore-lideri-leeden-agir-suclara-sartli-tahliyesiz-muebbet-hapis-onerisi-h1587277"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680877-kar-yagisi-etkisini-artirdi-sinir-kapisinda-1-kilometrelik-kuyruk",
-   "https://www.haber7.com/dunya/haber/3680880-ustelden-rumlarin-maras-hayaline-tokat-bir-karis-toprak-bile-verilmeyecek",
-   "https://www.haber7.com/dunya/haber/3680879-suudi-arabistana-pes-pese-saldirilar-kritik-gaz-istasyonlari-vuruldu",
    "https://spor.haber7.com/basketbol/haber/3680881-hidayet-turkoglu-ve-ergin-atamandan-zafer-sonrasi-ilk-sozler",
    "https://www.haber7.com/siyaset/haber/3680882-cumhurbaskani-adayligi-icin-sinem-dedetas-iddiasi-ozel-ve-kilicdaroglu-anlasabilir",
    "https://spor.haber7.com/basketbol/haber/3680872-12-dev-adamdan-101-sayilik-zafer",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681321-ito-acikladi-istanbulun-kasim-ayi-enflasyonu-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681322-bakan-gulerden-s-400-aciklamasi-cikmaya-haziriz",
    "https://www.haber7.com/medya/haber/3681323-bilmezler-ki-kalbimdesinde-yillar-sonra-ilk-karsilasma-ne-hissedecekler",
-   "https://www.haber7.com/dunya/haber/3681325-abd-basininda-kaan-firtinasi-f-35-tekeline-meydan-okuyor"
+   "https://www.haber7.com/dunya/haber/3681325-abd-basininda-kaan-firtinasi-f-35-tekeline-meydan-okuyor",
+   "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgileri-iste-fb-sampiyonlar-ligi-takvimi",
+   "https://www.haber7.com/kultur/haber/3681324-2027-sinema-destek-butcesi-yuzde-36-artirildi",
+   "https://www.haber7.com/medya/haber/3681326-gelinde-cihan-geri-adim-atacak-mi-cok-ozledigini-fark-ediyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1927,7 +1927,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-2-fragman-izle-tadinda-bitmeli-130100608053"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/yeniden-degerleme-orani-2026-yili-icin-yuzde-2783-olarak-belirlendi-1110542283.html",
    "https://anlatilaninotesi.com.tr/20261124/fon-sorusturmasi-4-supheli-hakkinda-tutuklama-talebi-1110542168.html",
    "https://anlatilaninotesi.com.tr/20261123/libya-uluslararasi-adalet-divaninda-ukraynaya-dava-acmaya-hazirlaniyor-1110542045.html",
    "https://anlatilaninotesi.com.tr/20261123/ankara-buyuksehir-belediyesinin-2027-butcesi-278-milyar-lira-olarak-kabul-edildi-1110541914.html",
@@ -2426,7 +2425,8 @@
    "https://anlatilaninotesi.com.tr/20261201/abd-ordusu-karayiplerde-bir-tekneyi-vurdu-6-olu-1110718406.html",
    "https://anlatilaninotesi.com.tr/20261201/bartholomeosun-birlik-girisimi-sonucsuz-kaldi--kudus-ve-antakya-patrikleri-ortak-ayine-katilmadi-1110717776.html",
    "https://anlatilaninotesi.com.tr/20261201/bm-israil-mart-2026dan-bu-yana-lubnanda-savas-sucu-ve-insanliga-karsi-suc-islemis-olabilir-1110719045.html",
-   "https://anlatilaninotesi.com.tr/20261201/trump-ve-aliyev-beyaz-sarayda-bulusuyor-yeni-anlasma-masada-1110719142.html"
+   "https://anlatilaninotesi.com.tr/20261201/trump-ve-aliyev-beyaz-sarayda-bulusuyor-yeni-anlasma-masada-1110719142.html",
+   "https://anlatilaninotesi.com.tr/20261201/kremlin-italya-basbakani-meloninin-rusya-ile-gorusmelere-hazir-olduguna-dair-aciklamalarini-1110719615.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2470,13 +2470,6 @@
   ]
  },
  "recent_titles": [
-  "gelir idaresine 138 personel alınacak",
-  "malatyada 95 yaşında ilk kez doğum gününü kutladı",
-  "karamanda otomobilin karşı şeride geçtiği kaza ucuz atlatıldı",
-  "antalyanın betonsuz köyüne turist akını ziyaretçiler 600 yıllık camiye hayran kalıyor",
-  "pakistan suudi arabistana asker konuşlandırdı",
-  "stellantis avrupa fabrikalarında üretime ara veriyor",
-  "chpli il başkanından kılıçdaroğlu aleyhine protestoya tepki kafanıza yumurtayı yersiniz",
   "süper ligde haftanın maçı beşiktaş evinde gsaray deplasmanda iddialı işte eksikler",
   "beşiktaş  galatasaray derbilerinde kırmızı kartlar havada uçuşuyor",
   "pakistan suudi arabistana askeri birlik konuşlandırdığını duyurdu",
@@ -3969,6 +3962,13 @@
   "erdal tosunun kızından duygusal açıklama",
   "abd basınında kaan fırtınası f35 tekeline meydan okuyor",
   "yapay zeka ile gıdanın tarladan sofraya yolculuğu izlenecek",
-  "güney korede yangın felaketi 53 futbol sahası büyüklüğünde alan yandı"
+  "güney korede yangın felaketi 53 futbol sahası büyüklüğünde alan yandı",
+  "gelinde cihan geri adım atacak mı çok özlediğini fark ediyor",
+  "derbide hatası pahalıya patlamıştı mario leminadan olay paylaşım",
+  "güney kore lideri leeden ağır suçlara şartlı tahliyesiz müebbet hapis önerisi",
+  "istanbul merkezli 6 ilde uyuşturucu operasyonu 26 gözaltı",
+  "bursada boşanma aşamasındaki eşinin bulunduğu eve satırla saldırdı tutuklandı",
+  "istanbula karla karışık yağmur geliyor",
+  "kremlin italya başbakanı meloninin rusya ile görüşmelere hazır olduğuna dair açıklamalarını memnuniyetle karşılıyoruz"
  ]
 }
