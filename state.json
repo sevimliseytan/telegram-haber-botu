@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tokatta-devrilen-traktorun-altinda-kalan-surucu-oldu-h1586811",
-   "https://www.ensonhaber.com/gaziantepte-tirla-carpisan-otomobilin-surucusu-yasamini-yitirdi-h1586812",
    "https://www.ensonhaber.com/israil-basini-baris-kurulu-gazzeden-cekilebilir-h1586813",
    "https://www.ensonhaber.com/libyadan-apnin-turkiye-libya-deniz-yetki-anlasmasina-iliskin-kararina-tepki-h1586814",
    "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-2-cocuk-oldu-h1586815",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yeni-nesil-suc-orgutlerine-yonelik-infaz-duzenlemesi-h1587305",
    "https://www.ensonhaber.com/filipinlerde-heyelan-felaketi-4-olu-4-yarali-h1587306",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-onemli-aciklamalar-72037-h1587307",
-   "https://www.ensonhaber.com/koc-holdingin-yeni-ceosu-ozgur-burak-akkol-h1587308"
+   "https://www.ensonhaber.com/koc-holdingin-yeni-ceosu-ozgur-burak-akkol-h1587308",
+   "https://www.ensonhaber.com/konya-buyuksehirden-11-milyar-liralik-dev-cevre-yatirimi-h1587309",
+   "https://www.ensonhaber.com/istanbulda-uyusturucuyu-yere-atip-kacmaya-calisti-polis-tarafindan-yakalandi-h1587310"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680906-israilden-gazze-karari-geri-adim-attilar",
-   "https://www.haber7.com/guncel/haber/3680907-e-5te-yoldaki-yaglanma-kazaya-neden-oldu-10-arac-birbirine-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680908-milyarlarca-liralik-borca-indirim-geliyor-arac-muayenesinde-yeni-duzenleme",
    "https://www.haber7.com/dunya/haber/3680909-sanchez-donemi-bitti-basbakan-olmasi-beklenen-feijoonun-hurjet-ve-kaan-cikisi-gundem-oldu",
    "https://www.haber7.com/guncel/haber/3680910-motosiklet-kazasinda-2-cocuk-hayatini-kaybetti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3681354-ucreti-aciklandi-ev-alip-satacaklar-dikkat-islem-icin-odemek-zorunlu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681353-merkez-bankalari-yilin-son-faiz-kararina-hazirlaniyor",
    "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogandan-onemli-aciklamalar",
-   "https://www.haber7.com/dunya/haber/3681000-ortodoks-dunyasi-karisti-patrikler-istanbulda-birbirine-girdi"
+   "https://www.haber7.com/dunya/haber/3681000-ortodoks-dunyasi-karisti-patrikler-istanbulda-birbirine-girdi",
+   "https://www.haber7.com/guncel/haber/3681356-81-ilde-sahte-tibbi-urunler-operasyonu-2-bin-549-is-yeri-denetlendi",
+   "https://www.haber7.com/guncel/haber/3681357-otomobilin-uzerinde-dev-kayalar-panik-yaratti-gercek-bambaska-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2475,11 +2475,6 @@
   ]
  },
  "recent_titles": [
-  "rus ordusu adım adım ilerliyor dnepropetrovsk bölgesinde bir yerleşim daha rus askerlerin kontrolünde",
-  "kırklareli ve edirnede lapa lapa kar yağdı",
-  "ömer çelikten filistin mesajı",
-  "beşiktaş ve galatasarayda derbi öncesi eksikler",
-  "trabzonda palamut balık tezgahlarından çekilmeye hazırlanıyor",
   "istanbulda uyuşturucu operasyonu 2 gözaltı",
   "türkiye ekonomisi için yeni tahmin büyüme hızlanacak enflasyon düşecek",
   "ekonomide kritik aralık mesaisi milyonların gözü bu kararlarda",
@@ -3974,6 +3969,11 @@
   "dünyanın borcu 111 trilyon dolara ulaştı türkiyede de korkunç bir dengesizlik var",
   "ortodoks dünyası karıştı patrikler istanbulda birbirine girdi",
   "81 ilde sahte tıbbi ürünler operasyonu 2 bin 549 iş yeri denetlendi",
-  "koç holdingin yeni ceosu özgür burak akkol"
+  "koç holdingin yeni ceosu özgür burak akkol",
+  "otomobilin üzerinde dev kayalar panik yarattı gerçek bambaşka çıktı",
+  "cumhurbaşkanlığı ahlat külliyesinin kapıları öğrencilere açıldı",
+  "vincenzo montella için sürpriz talip teklife evet derse kıta değiştirecek",
+  "goldman sachs heyeti külliyede cevdet yılmaz ile kritik ekonomi görüşmesi",
+  "istanbulda uyuşturucuyu yere atıp kaçmaya çalıştı polis tarafından yakalandı"
  ]
 }
