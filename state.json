@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bati-seriadaki-uluslararasi-dayanisma-eyleminde-turk-bayragi-tasindi-h1586712",
-   "https://www.ensonhaber.com/imf-onerdi-yuksek-emekli-ayliklarini-vergilendirin-h1586713",
-   "https://www.ensonhaber.com/vladimir-zelensky-rusya-bu-hafta-bin-960tan-fazla-iha-ile-saldirdi-h1586714",
-   "https://www.ensonhaber.com/burak-yilmazdan-istifa-seslerine-yanit-gitmiyorum-h1586715",
    "https://www.ensonhaber.com/yadigar-diye-sakladigi-battaniyeyi-satti-77-saniyede-milyoner-oldu-h1586716",
    "https://www.ensonhaber.com/trabzonspor-kafilesi-goztepe-maci-icin-izmire-gitti-25654-h1586717",
    "https://www.ensonhaber.com/elazigda-karsi-seride-gecip-yan-yatan-kamyonette-bir-kisi-hayatini-kaybetti-h1586718",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/kamu-mali-raporlamasinda-yeni-donem-h1587206",
    "https://www.ensonhaber.com/karsta-kar-ve-tipi-etkili-oluyor-h1587207",
    "https://www.ensonhaber.com/denizlide-atil-okul-binasi-dron-uretim-ve-egitim-merkezine-donusturuldu-h1587208",
-   "https://www.ensonhaber.com/aksarayda-eski-sevgilisini-olduren-caninin-cansiz-bedenle-arabada-25-kilometre-dolastigi-o-h1587209"
+   "https://www.ensonhaber.com/aksarayda-eski-sevgilisini-olduren-caninin-cansiz-bedenle-arabada-25-kilometre-dolastigi-o-h1587209",
+   "https://www.ensonhaber.com/mehmet-nuri-ersoy-duyurdu-pergede-bin-800-yillik-kadin-heykeli-gun-yuzune-cikti-h1587210",
+   "https://www.ensonhaber.com/italyan-sporcu-altin-madalyasini-ozgur-filistin-tisortuyle-aldi-h1587211",
+   "https://www.ensonhaber.com/tapuda-guvenli-odeme-sistemi-basladi-islem-basina-600-lira-kesilecek-h1587212",
+   "https://www.ensonhaber.com/spkdan-5-hissedeki-islemlere-iliskin-101-kisi-hakkinda-suc-duyurusu-h1587213"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680823-buyukcekmecede-servis-midibusu-devrildi-yaralilar-var",
-   "https://www.haber7.com/dunya/haber/3680825-baris-kurulundan-israile-cagri-suikastlari-durdurun",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680824-gaziantep-buyuksehirden-ciftcilere-20-bin-sumak-fidani-destegi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680826-tezgahlarin-yildizi-palamut-icin-yolun-sonu-gorundu",
    "https://www.haber7.com/manisa/3680827-manisada-cinayet-arkadasi-tarafindan-olduruldu",
    "https://www.haber7.com/guncel/haber/3680828-atesin-icine-atilan-beton-blok-bomba-gibi-patladi",
    "https://spor.haber7.com/trabzonspor/haber/3680829-trabzonsporda-14-mac-sonra-mujde-yildiz-isim-kadroya-dondu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3681266-son-dakika-hurmuzde-patlama-iki-petrol-tankeri-mayina-carpti",
    "https://www.haber7.com/guncel/haber/3681267-iletisim-baskani-durandan-yapay-zeka-ve-iletisim-forumunda-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3681268-bursada-2-katli-evde-korkunc-yangin-1-olu-1-agir-yarali",
-   "https://www.haber7.com/guncel/haber/3681270-spkdan-5-hissedeki-islemlere-iliskin-101-kisi-hakkinda-suc-duyurusu"
+   "https://www.haber7.com/guncel/haber/3681270-spkdan-5-hissedeki-islemlere-iliskin-101-kisi-hakkinda-suc-duyurusu",
+   "https://www.haber7.com/yasam/haber/3681269-bugun-basliyor-ucretsiz-oldu-toplam-fiyati-3-bin-tlyi-asiyordu",
+   "https://www.haber7.com/guncel/haber/3681271-emine-erdogan-gelin-hazineleri-sergisinin-acilisini-dohada-yapti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681272-trafik-sigortasinda-yeni-fiyatlar-aciklandi-aralik-ayinda-odenecek-tutarlar-degisti",
+   "https://www.haber7.com/dunya/haber/3681274-aziz-yildirimin-gemileri-bingazide-hafter-temasi-sonrasi-libya-donanmasina-katildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2466,17 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "tifliste muhalefet özgürlük meydanında toplandı",
-  "bayern münih deplasmanda hamburg ile yenişemedi",
-  "manchester united sahasında brentforda farklı yenildi",
-  "galatasaray derbide fenerbahçeye geçit vermedi",
-  "izmirde silahlı kavgada 4 kişi yaralandı",
-  "esenyurt belediye başkan vekili ulaş akhan bu şehri ortak akılla dönüştüreceğiz",
-  "mekke ittifakının yeni hamlesi korkuttu bir değil iki kez düşünün",
-  "izmirde kız meselesi kanlı bitti pompalı tüfekle 4 kişiyi vurdu",
-  "istanbulda bisikletle kız çocuklarını takip edip taciz eden şüpheli yakalandı",
-  "israilde sıcak saatler eisenkot ve netanyahu anlaştı",
-  "adıyamanda kazara kendini vuran çocuk hayatını kaybetti",
   "zonguldakta atatürk büstünü çalan 2 şüpheli tutuklandı",
   "real madride sahasında alaves çelmesi galibiyet serisi sona erdi",
   "paris saintgermain evinde lorienti yendi",
@@ -3965,6 +3954,17 @@
   "trafik sigortasında yeni fiyatlar açıklandı aralık ayında ödenecek tutarlar değişti",
   "aksarayda eski sevgilisini öldüren caninin cansız bedenle arabada 25 kilometre dolaştığı ortaya çıktı",
   "italyan sporcu altın madalyasını özgür filistin tişörtüyle aldı",
-  "tapuda güvenli ödeme sistemi başladı işlem başına 600 lira kesilecek"
+  "tapuda güvenli ödeme sistemi başladı işlem başına 600 lira kesilecek",
+  "aziz yıldırımın gemileri bingazide hafter teması sonrası libya donanmasına katıldı",
+  "15 üye bir araya geliyor izleme komisyonunun ilk toplantı tarihi belli oldu",
+  "2 çocuk annesi rabia sevgilisi tarafından katledilmişti cinayette kan donduran detay",
+  "yapay zeka iletişim forumu başladı bakan kacırdan önemli açıklamalar",
+  "whatsapp sahipleri dikkat bu telefonlarda artık kullanılamayacak",
+  "filistini savundu hapis cezasına çarptırıldı hassanın seçilme hakkı elinden alınabilir",
+  "spkdan 101 kişi hakkında suç duyurusu",
+  "ingilterede gıda fiyatları uçtu",
+  "istanbulda 15 yıllık arkadaşını öldürdü",
+  "aydında atıyla sokak sokak dolaşıp geri dönüşüm malzemesi toplayarak evini ve çocuklarını geçindiriyor",
+  "mario lemina benim için kötü bir akşamdı"
  ]
 }
