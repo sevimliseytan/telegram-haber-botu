@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/enerji-ithalatinda-yuzde-721lik-artis-h1586908",
    "https://www.ensonhaber.com/mardinde-kripto-para-uretilen-barakaya-kacak-elektrik-baskini-240-hanenin-tuketimine-es-de-h1586909",
    "https://www.ensonhaber.com/goztepe-trabzonspor-muhtemel-11ler-90000-h1586910",
    "https://www.ensonhaber.com/rusya-akaryakit-arzini-artirmak-icin-ithalata-ve-uretime-yonelecek-h1586911",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kirklarelinde-3-ilcede-egitime-kar-engeli-h1587402",
    "https://www.ensonhaber.com/trump-azerbaycana-yonelik-35-yillik-kisitlamalari-kaldirdi-h1587403",
    "https://www.ensonhaber.com/adiyamanda-havalandirma-bosluguna-dusen-kediyi-itfaiye-kurtardi-h1587404",
-   "https://www.ensonhaber.com/kocaelide-hijyen-kurallarina-uymayan-tursu-imalathanesi-muhurlendi-h1587405"
+   "https://www.ensonhaber.com/kocaelide-hijyen-kurallarina-uymayan-tursu-imalathanesi-muhurlendi-h1587405",
+   "https://www.ensonhaber.com/istanbulda-gece-saatlerinde-kar-yagisi-basladi-h1587406"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681065-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi",
-   "https://spor.haber7.com/super-lig/haber/3680965-super-ligde-yeni-yayinci-belli-oluyor-kuluplerin-beklentisi-500-milyon",
    "https://www.haber7.com/dunya/haber/3681066-filipinlerde-otoparkin-4-katindan-dusen-otomobil-surucusu-oldu-2-kisi-son-anda-kurtuldu",
    "https://www.haber7.com/guncel/haber/3681068-4-yillik-bolumden-1-yilda-mezun-olmustu-diplomayi-masondan-almis",
    "https://spor.haber7.com/diger-branslar/haber/3681067-mas-guresinde-tarihi-basari-ilk-katilisimizda-dunya-ucuncusu-olduk",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/futbol/haber/3681497-var-sistemine-yeni-alternatif-2027de-kullanilacak",
    "https://spor.haber7.com/spor/haber/3681498-sosyal-medyada-gundem-olan-animasyon-super-lig-yildizlari-gazzeli-cocuklari-korudu",
    "https://www.haber7.com/guncel/haber/3681499-istanbulda-yol-coktu-gecekondu-muhurlendi-8-kisi-tahliye-edildi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681500-mac-golle-baslayip-golle-bitti-bayern-6-1le-turladi"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681500-mac-golle-baslayip-golle-bitti-bayern-6-1le-turladi",
+   "https://www.haber7.com/guncel/haber/3681481-son-dakika-4-ilimizde-okullar-tatil-edildi-valilikler-pes-pese-duyurdu",
+   "https://www.haber7.com/dunya/haber/3681501-nicolas-maduro-olduruldu-mu-oglu-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2478,9 +2478,6 @@
   ]
  },
  "recent_titles": [
-  "5 gollü zaferin ardından nuri şahinden iddialı fenerbahçe sözleri",
-  "rumlardan beklenmedik türkiye itirafı yıllar sonra kabul ettiler sürpriz baykar detayı",
-  "avrupadan hibrit otomobiller için kritik karar 2030a ertelendi",
   "hull city crystal palace deplasmanında kazandı",
   "tottenham sunderlandi iki golle yıktı",
   "fransa ekonomisi resesyona girdi borçlanma maliyetleri yükseliyor",
@@ -3977,6 +3974,9 @@
   "kocaelide hijyen kurallarına uymayan turşu imalathanesi mühürlendi",
   "valilik duyurdu istanbulda bin 95 evsiz otellere yerleştirildi",
   "maç golle başlayıp golle bitti bayern 61le turladı",
-  "son dakika 4 ilimizde okullar tatil edildi valilikler peş peşe duyurdu"
+  "son dakika 4 ilimizde okullar tatil edildi valilikler peş peşe duyurdu",
+  "nicolas maduro öldürüldü mü oğlu açıkladı",
+  "abdde sel felaketi bir şehir sular altında kaldı",
+  "istanbulda gece saatlerinde kar yağışı başladı"
  ]
 }
