@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/formula-1-katar-grand-prixsini-kimi-antonelli-kazandi-h1586791",
-   "https://www.ensonhaber.com/a-milli-kadin-hentbol-takimi-kuzey-makedonyaya-yenildi-h1586792",
    "https://www.ensonhaber.com/arsenal-ile-manchester-city-yenisemedi-h1586793",
    "https://www.ensonhaber.com/emre-belozoglu-bu-ligde-kazanmak-kolay-degil-h1586794",
    "https://www.ensonhaber.com/konyada-bicakli-saldiriya-ugrayan-23-yasindaki-genc-hayatini-kaybetti-h1586795",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbul-sislide-trafik-kazasina-karisan-surucu-polise-mukavemette-bulundu-gozaltina-alind-h1587285",
    "https://www.ensonhaber.com/fransada-47-yil-once-olu-bulunan-eski-bakanin-mezari-acildi-h1587286",
    "https://www.ensonhaber.com/balikesirde-koruma-altindaki-sahile-moloz-doken-firmaya-46-milyon-lira-ceza-h1587287",
-   "https://www.ensonhaber.com/yusuf-ibis-belcikadan-hediye-bir-diploma-hikayesine-daha-hazir-misiniz-h1587288"
+   "https://www.ensonhaber.com/yusuf-ibis-belcikadan-hediye-bir-diploma-hikayesine-daha-hazir-misiniz-h1587288",
+   "https://www.ensonhaber.com/rusya-ukraynanin-sumi-bolgesinde-bir-yerlesim-birimini-ele-gecirdi-h1587289",
+   "https://www.ensonhaber.com/diyarbakirda-tasan-dereler-tarim-arazilerini-ve-ulasim-yollarini-vurdu-h1587290"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680890-komsu-ulkede-yeni-kriz-patlak-verdi-durum-kontrolden-cikti-diyerek-duyurdular",
-   "https://www.haber7.com/guncel/haber/3680891-gulistan-doku-sorusturmasinda-masak-raporu-100-milyon-liralik-kirli-trafik-ifsa-oldu",
    "https://spor.haber7.com/spor/haber/3680892-dunyaca-unlu-fransiz-yildiz-musluman-oldu-sadio-mane-yanindan-ayrilmadi",
    "https://www.haber7.com/guncel/haber/3680893-bodrumda-kaybolan-yasli-kadin-6-saat-sonra-bulundu",
    "https://www.haber7.com/guncel/haber/3680894-son-dakika-kirklarelinde-okullar-1-gun-tatil-edildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/teknoloji/haber/3681332-tum-zamanlarin-en-cok-uretilen-savas-ucaklari-aciklandi-rekorunu-gecemediler",
    "https://spor.haber7.com/galatasaray/haber/3681334-galatasaray-yillarca-unutulmayacak-skandal-demisti-federasyon-ceza-verdi",
    "https://www.haber7.com/seyahat/haber/3681335-kis-geldi-cankirinin-keloglan-corbasina-ilgi-artti-tam-bir-sifa-deposudur",
-   "https://www.haber7.com/guncel/haber/3681336-bakan-fidan-yarin-nato-disisleri-bakanlari-toplantisina-katilacak"
+   "https://www.haber7.com/guncel/haber/3681336-bakan-fidan-yarin-nato-disisleri-bakanlari-toplantisina-katilacak",
+   "https://www.haber7.com/guncel/haber/3681337-5-barajda-tahliye-basladi-dicle-nehrinin-su-seviyesi-yukseldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681338-buyume-rakamlari-aciklandi-piyasalari-simdi-ne-bekliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1927,7 +1927,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-2-fragman-izle-tadinda-bitmeli-130100608053"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261123/libya-uluslararasi-adalet-divaninda-ukraynaya-dava-acmaya-hazirlaniyor-1110542045.html",
    "https://anlatilaninotesi.com.tr/20261123/ankara-buyuksehir-belediyesinin-2027-butcesi-278-milyar-lira-olarak-kabul-edildi-1110541914.html",
    "https://anlatilaninotesi.com.tr/20261123/bertug-yildirim-mac-sonrasi-aslan-itirafinda-bulundu-ben-jandarmalarla-konustum-1110541434.html",
    "https://anlatilaninotesi.com.tr/20261123/emre-mor-futbola-ara-verdigini-acikladi-1110541130.html",
@@ -2426,7 +2425,8 @@
    "https://anlatilaninotesi.com.tr/20261201/bm-israil-mart-2026dan-bu-yana-lubnanda-savas-sucu-ve-insanliga-karsi-suc-islemis-olabilir-1110719045.html",
    "https://anlatilaninotesi.com.tr/20261201/trump-ve-aliyev-beyaz-sarayda-bulusuyor-yeni-anlasma-masada-1110719142.html",
    "https://anlatilaninotesi.com.tr/20261201/kremlin-italya-basbakani-meloninin-rusya-ile-gorusmelere-hazir-olduguna-dair-aciklamalarini-1110719615.html",
-   "https://anlatilaninotesi.com.tr/20261201/rusya-savunma-bakanligi-sumi-bolgesinde-bir-yerlesim-birimi-daha-kontrol-altina-alindi-1110720000.html"
+   "https://anlatilaninotesi.com.tr/20261201/rusya-savunma-bakanligi-sumi-bolgesinde-bir-yerlesim-birimi-daha-kontrol-altina-alindi-1110720000.html",
+   "https://anlatilaninotesi.com.tr/20261201/usta-oyuncu-ilyas-ilbey-karaciger-nakli-oldu-1110720691.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2471,11 +2471,6 @@
   ]
  },
  "recent_titles": [
-  "diyarbakırda yolda kalan sürücünün imdadına trafik polisi yetişti",
-  "burdurda tavayla darbettiler parasını aldılar",
-  "düzcede geniş çaplı huzur uygulaması",
-  "kasım 2026 enflasyon tahmini enflasyon rakamları ne zaman saat kaçta açıklanacak",
-  "eskişehirde eğlence mekanları bölgesinde silahlı kavga 2 yaralı 2 şüpheli adliyede",
   "bondi plajı saldırısının kahramanına en yüksek cesaret ödülü takdim edildi",
   "okan burukun gözü yeni rekorda beşiktaş derbisinde büyük fırsat",
   "ispanyada seçim günü 4 aday başbakanlık için yarışıyor",
@@ -3970,6 +3965,11 @@
   "5 barajda tahliye başladı dicle nehrinin su seviyesi yükseldi",
   "yusuf ibiş belçikadan hediye bir diploma hikayesine daha hazır mısınız",
   "rusya ukraynanın sumi bölgesinde bir yerleşim birimini ele geçirdi",
-  "rusya savunma bakanlığı sumi bölgesinde bir yerleşim birimi daha kontrol altına alındı"
+  "rusya savunma bakanlığı sumi bölgesinde bir yerleşim birimi daha kontrol altına alındı",
+  "büyüme rakamları açıklandı piyasaları şimdi ne bekliyor",
+  "yoğun kara dayanamadı erzurumda istinat duvarı minibüsün üzerine çöktü",
+  "diyarbakırda taşan dereler tarım arazilerini ve ulaşım yollarını vurdu",
+  "türk hekimler abdde düzenlenen bilgi yarışmasında dünya birincisi oldu",
+  "usta oyuncu ilyas ilbey karaciğer nakli oldu"
  ]
 }
