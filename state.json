@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kocaelispor-corum-fk-deplasmaninda-kazandi-h1586692",
-   "https://www.ensonhaber.com/samsunda-yemin-toreninden-donen-aile-kaza-yapti-h1586693",
    "https://www.ensonhaber.com/pendikspor-igdir-fkya-3-atti-h1586694",
    "https://www.ensonhaber.com/manisada-tartistigi-arkadasini-oldurdu-h1586695",
    "https://www.ensonhaber.com/trabzonspor-ile-goztepe-ligde-33-randevuda-h1586696",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/app-storeda-6-ay-boyunca-casus-yazilim-barindiran-uygulama-ortaya-cikti-h1587186",
    "https://www.ensonhaber.com/hatayda-su-dolu-kuyuya-dusen-4-yasindaki-nefesin-beyin-olumu-gerceklesti-h1587187",
    "https://www.ensonhaber.com/samsunda-apartmanin-altindan-gecen-sokak-manzarasindan-deniz-gorunuyor-h1587188",
-   "https://www.ensonhaber.com/demet-akalina-okan-kurt-seninle-evlenmez-demisti-alisandan-aciklama-geldi-h1587189"
+   "https://www.ensonhaber.com/demet-akalina-okan-kurt-seninle-evlenmez-demisti-alisandan-aciklama-geldi-h1587189",
+   "https://www.ensonhaber.com/netanyahudan-muhalefetin-arap-partileriyle-hukumet-kurma-ihtimaline-karsi-meclis-onunde-ey-h1587190",
+   "https://www.ensonhaber.com/aydina-hic-gitmedi-kokorec-satmaktan-ceza-yedi-h1587191"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/konya/3680789-baskan-altay-ereglide-serdar-tuncerin-konuk-oldugu-sehir-konferanslarina-katildi",
-   "https://www.haber7.com/saglik/haber/3680790-ekran-bagimliligi-omurgayi-vuruyor-fitik-yasi-cocukluga-kadar-indi",
-   "https://www.haber7.com/guncel/haber/3680791-tbmm-baskani-kurtulmus-melburnde-turk-toplumu-bulusmasi-programinda-konustu",
-   "https://www.haber7.com/saglik/haber/3680792-denetledigi-sigarayi-30-yil-sonra-birakti-zabita-memurunun-poliklinik-basarisi",
    "https://www.haber7.com/yasam/haber/3680793-kizilayin-buyuttugu-filistinli-doktor-ay-yildizli-formayla-hayat-kurtariyor",
    "https://www.haber7.com/konya/3680794-baskan-altay-ereglide-esnafla-vatandaslarla-ve-basin-mensuplariyla-bulustu",
    "https://www.haber7.com/saglik/haber/3680796-uzmanlardan-kritik-uyari-zayiflama-ignesine-baslamadan-once-goz-muayenesi-sart",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3681231-2-bin-500-yil-ile-yargilanan-sahis-savunma-yapmak-yerine-ingilizce-odev-yapmis-tabi-yersek",
    "https://www.haber7.com/guncel/haber/3681232-firtina-ve-kar-kapida-hizi-90-kilometreye-cikacak-meteorolojiden-18-il-icin-sari-alarm",
    "https://ekonomi.haber7.com/ekonomi/haber/3681233-arac-sahiplerine-mujde-lpgye-indirim-geliyor",
-   "https://www.haber7.com/saglik/haber/3681234-nefes-darligi-sikayetiyle-hastaneye-gitti-kalp-kapagi-liflerinin-koptugunu-ogrendi"
+   "https://www.haber7.com/saglik/haber/3681234-nefes-darligi-sikayetiyle-hastaneye-gitti-kalp-kapagi-liflerinin-koptugunu-ogrendi",
+   "https://www.haber7.com/guncel/haber/3681201-sanliurfada-kanli-pusu-kursun-yagdirilan-adam-hayatini-kaybetti",
+   "https://www.haber7.com/guncel/haber/3681235-istanbulda-ido-ve-sehir-hatlarinda-bazi-seferler-iptal-edildi",
+   "https://www.haber7.com/teknoloji/haber/3681236-milyonlari-ilgilendiriyor-korkulan-oldu-guvenli-sifreleme-sistemi-cozuldu",
+   "https://www.haber7.com/3sayfa/haber/3681238-afyonkarahisardan-aci-haber-1i-cocuk-2-olu-2-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2466,11 +2466,6 @@
   ]
  },
  "recent_titles": [
-  "akarsu parquetry marküteri parke tasarımlarıyla ahşaba sanatsal dokunuş katıyor",
-  "türk f16ları romanyada görevi devraldı 724 alarmda olacaklar",
-  "gift orbana 4 dakika yetti amed deplasmanda kazandı",
-  "trumptan f16 pilotuna en iyi savaş uçağı sorusu para verseniz kabul etmem",
-  "burhanettin duran israil iletişim sahasında da hakikat soykırımı gerçekleştirmeye çalışıyor",
   "amedspor deplasmanda gaziantep fkyi 21 mağlup etti",
   "luganskta ukraynanın iha saldırısında 3 kişi hayatını kaybetti",
   "netanyahudan ortak hükümet için geri adım başbakanlık ısrarından vazgeçti",
@@ -3965,6 +3960,11 @@
   "istanbulda ido ve şehir hatlarında bazı seferler iptal edildi",
   "milyonları ilgilendiriyor korkulan oldu güvenli şifreleme sistemi çözüldü",
   "demet akalına okan kurt seninle evlenmez demişti alişandan açıklama geldi",
-  "netanyahudan muhalefetin arap partileriyle hükümet kurma ihtimaline karşı meclis önünde eylem çağrısı"
+  "netanyahudan muhalefetin arap partileriyle hükümet kurma ihtimaline karşı meclis önünde eylem çağrısı",
+  "afyonkarahisardan acı haber 1i çocuk 2 ölü 2 yaralı",
+  "irakta neler oluyor",
+  "dolar ve euro güne kaç tlden başladı işte güncel fiyatlar",
+  "aydına hiç gitmedi kokoreç satmaktan ceza yedi",
+  "otogaza indirim geliyor litresi 420 tl ucuzlayacak"
  ]
 }
