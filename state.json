@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/2027-asgari-ucreti-icin-surec-aralikta-basliyor-h1586742",
-   "https://www.ensonhaber.com/ekonomide-yilin-son-ayi-yogun-gececek-h1586743",
-   "https://www.ensonhaber.com/boluda-adam-arac-icerisinde-bir-kisinin-cansiz-bedeni-bulundu-h1586744",
-   "https://www.ensonhaber.com/orduda-hamsi-festivalinde-5-ton-balik-ikram-edildi-h1586745",
    "https://www.ensonhaber.com/ispartada-patpat-ile-otomobil-carpisti-4-yarali-h1586746",
    "https://www.ensonhaber.com/orduda-iki-katli-ahsap-evde-yangin-h1586747",
    "https://www.ensonhaber.com/eskisehirde-adliyeye-sevk-edilirken-gulumseyerek-opucuk-atti-tutuklandi-h1586748",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/turk-dunyasi-edebiyat-odulleri-3-aralikta-ankarada-h1587236",
    "https://www.ensonhaber.com/melek-mosso-ispanyol-sevgilisiyle-poz-verdi-h1587237",
    "https://www.ensonhaber.com/kizilcik-serbetinin-firazii-bakin-hangi-diziden-cikti-imajiyla-dikkat-cekti-h1587238",
-   "https://www.ensonhaber.com/mike-tysonin-tuzlu-kahvedeki-guvercin-meraki-gercek-cikti-cocukluk-hikayesi-var-h1587239"
+   "https://www.ensonhaber.com/mike-tysonin-tuzlu-kahvedeki-guvercin-meraki-gercek-cikti-cocukluk-hikayesi-var-h1587239",
+   "https://www.ensonhaber.com/samsunda-skuter-surucusunun-olumden-dondugu-anlar-h1587240",
+   "https://www.ensonhaber.com/sakaryada-cig-kofteciler-birbirine-girdi-7-yarali-h1587241",
+   "https://www.ensonhaber.com/bartinin-yuksek-kesimlerine-kar-yagdi-h1587242",
+   "https://www.ensonhaber.com/mehmet-simsek-yilliklandirilmis-milli-gelirimiz-yaklasik-18-trilyon-dolara-yukseldi-h1587243"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680759-istanbulu-saganak-vurdu-dere-tasti-araclar-suya-gomuldu-66-kisi-kurtarildi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3680846-13-yil-ust-uste-sampiyon-olmuslardi-bayerni-deviren-efsane-takim-kume-dustu",
-   "https://www.haber7.com/dunya/haber/3680847-mavi-vatanda-omuz-omuza",
-   "https://www.haber7.com/guncel/haber/3680848-muayeneye-goturulen-otomobil-muayene-olamadan-alev-topuna-dondu",
    "https://www.haber7.com/dunya/haber/3680847-mavi-vatanda-sarsilmaz-irade-turkiye-kktc-ikili-sat-tatbikati-tamamlandi",
    "https://www.haber7.com/dunya/haber/3680849-ispanyada-sicak-saatler-erken-secimde-tarihi-anlar-gozler-pedro-sancheze-cevrildi",
    "https://www.haber7.com/guncel/haber/3680850-bakan-bolattan-uyusturucuyla-mucadele-mesaji",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3681288-ankarada-narkotik-operasyonu-14-gozalti",
    "https://www.haber7.com/guncel/haber/3681287-17-ilde-siber-operasyon-368-supheli-yakalandi",
    "https://www.haber7.com/ulkede-bugun/haber/3681289-mardinde-pes-dedirten-duzenek-disaridan-tamirhane-iceriden-kripto-para-fabrikasi",
-   "https://www.haber7.com/yasam/haber/3681290-varsa-cope-atin-telefona-zarar-veriyor-kullanmayi-acilen-birakin"
+   "https://www.haber7.com/yasam/haber/3681290-varsa-cope-atin-telefona-zarar-veriyor-kullanmayi-acilen-birakin",
+   "https://www.haber7.com/guncel/haber/3681291-antep-baklavasinin-tarihi-kitaplastirildi",
+   "https://www.haber7.com/guncel/haber/3681293-avrupa-bisiklet-baskenti-konyada-duzenlenen-bisiklet-turlari-ilgi-gordu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681292-turkiyeden-buyuk-enerji-hamlesi-ruzgar-ve-gunes-44-bin-778-megavata-firladi",
+   "https://www.haber7.com/otomobil/haber/3681294-yakit-cimrisi-hibrit-suv-model-satisa-cikacak-100-kmde-462-litre-tuketti-fiyati-goren-inanamiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2468,9 +2468,6 @@
   ]
  },
  "recent_titles": [
-  "düğün hazırlıklarında yaşanan gerilimler ülkede hayatta ele alınacak",
-  "husiler son 48 saatte suudi arabistana 5 saldırı düzenledi",
-  "karabükte zincirleme kaza 2 kişi yaralandı",
   "ermenistan çözüldü sıra yunanistanda",
   "victor osimhenin son durumu belli oldu",
   "denizlide kendisini karakola götürmek için gelen polislere bıçakla saldırdı",
@@ -3967,6 +3964,9 @@
   "mike tysonın tuzlu kahvedeki güvercin merakı gerçek çıktı çocukluk hikayesi var",
   "samsunda skuter sürücüsünün ölümden döndüğü anlar",
   "sakaryada çiğ köfteciler birbirine girdi 7 yaralı",
-  "bartının yüksek kesimlerine kar yağdı"
+  "bartının yüksek kesimlerine kar yağdı",
+  "yakıt cimrisi hibrit suv model satışa çıkacak 100 kmde 462 litre tüketti fiyatı gören inanamıyor",
+  "mehmet şimşek yıllıklandırılmış milli gelirimiz yaklaşık 18 trilyon dolara yükseldi",
+  "alperen şengün yine en skorer isim rockets lakersı devirdi"
  ]
 }
