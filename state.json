@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3681018-turkiye-kupasinda-4-eleme-turu-basliyor-iste-mac-programi",
    "https://www.haber7.com/istanbul/3681016-kemer-ve-sarj-kablosuyla-siddete-ugramisti-davada-gerekceli-karar-aciklandi",
    "https://www.haber7.com/medya/haber/3681019-kalbim-sana-emanette-ayse-icin-zor-karar-hamileligini-sonlandiracak-mi",
    "https://www.haber7.com/guncel/haber/3681021-baraj-suyu-cekildi-koy-yeniden-gun-yuzune-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681423-1915-canakkale-koprusunde-tehlikeli-anlar-petrol-tankeri-kopru-ayagina-surttu",
    "https://www.haber7.com/guncel/haber/3681456-112yi-arayip-korkunc-plani-anlatti-poh-operasyonla-aldi",
    "https://www.haber7.com/guncel/haber/3681457-atki-ve-bereleri-cikarin-istanbulda-kar-icin-bu-geceye-dikkat",
-   "https://www.haber7.com/guncel/haber/3681458-cingeneler-sizi-diyerek-iscilerine-hakaret-etmisti-tekstil-patronu-hakkinda-karar"
+   "https://www.haber7.com/guncel/haber/3681458-cingeneler-sizi-diyerek-iscilerine-hakaret-etmisti-tekstil-patronu-hakkinda-karar",
+   "https://www.haber7.com/dunya/haber/3681459-kardes-ulkede-turkiye-hazirligi-baskan-erdogan-heyecani-her-yeri-donattilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1930,7 +1930,6 @@
    "https://www.mynet.com/magazin/fahriye-evcen-in-son-hali-gundem-oldu-genclesmis-resmen-130100608062"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/rusya-savunma-bakanligi-ukraynada-ulasim-altyapisi-ve-savunma-sanayisi-tesisleri-vuruldu-1110573025.html",
    "https://anlatilaninotesi.com.tr/20261125/izmirde-kacakcinin-evinde-baskin-arkaik-roma-bizans-ve-osmanli-donemlerine-ait-187-eser-tek-evden-1110573372.html",
    "https://anlatilaninotesi.com.tr/20261125/arac-kamerasi-yetkili-servisteki-oyunu-ortaya-cikardi-1110573497.html",
    "https://anlatilaninotesi.com.tr/20261125/bm-gecen-yil-dunyada-her-saat-5-kadin-partneri-veya-aile-uyesi-tarafindan-olduruldu-1110573652.html",
@@ -2429,7 +2428,8 @@
    "https://anlatilaninotesi.com.tr/20261201/fon-sorusturmasi-3-supheli-hakkinda-tutuklama-talebi-1110728207.html",
    "https://anlatilaninotesi.com.tr/20261201/peskov-avrupa-rusyaya-henuz-bir-muzakereci-onermedi-1110728346.html",
    "https://anlatilaninotesi.com.tr/20261201/88-milyon-kisilik-arastirma-ultra-islenmis-gidalar-sekiz-saglik-riskiyle-iliskilendirildi-1110726385.html",
-   "https://anlatilaninotesi.com.tr/20261201/doc-dr-durre-kievde-yasananlar-ukrayna-yonetiminin-adina-ciddi-bir-hesap-hatasi--1110729114.html"
+   "https://anlatilaninotesi.com.tr/20261201/doc-dr-durre-kievde-yasananlar-ukrayna-yonetiminin-adina-ciddi-bir-hesap-hatasi--1110729114.html",
+   "https://anlatilaninotesi.com.tr/20261201/ekonomist-oguz-demirden-merkez-bankasi-rezervleri-uyarisi-bir-bakmissiniz-altinizdaki-sandalyeyi-1110729224.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2476,9 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "irak sağlık bakanlığı ülkede menenjit salgını bulunmuyor",
-  "düzcedeki uyuşturucuyla mücadelede operasyonlarında 5 şüpheli tutuklandı",
-  "kulüplerin kasasını yakından ilgilendiriyor tffden yayın ihalesi açıklaması bir ilk",
   "zigana dağında kış sezonuna coşkulu başlangıç karın tadını kızak ile çıkardılar",
   "bingölde hapis cezasıyla aranan şahıs yakalandı",
   "düzcede asayiş uygulamalarında 16 kişi tutuklandı",
@@ -3975,6 +3972,9 @@
   "çingeneler sizi diyerek işçilerine hakaret etmişti tekstil patronu hakkında karar",
   "bakan murat kurum beşiktaş başkanı serdal adalıyı kabul etti",
   "doç dr dürre kievde yaşananlar ukrayna yönetiminin adına ciddi bir hesap hatası",
-  "ekonomist oğuz demirden merkez bankası rezervleri uyarısı bir bakmışsınız altınızdaki sandalyeyi çekip götürmüşler"
+  "ekonomist oğuz demirden merkez bankası rezervleri uyarısı bir bakmışsınız altınızdaki sandalyeyi çekip götürmüşler",
+  "kardeş ülkede türkiye hazırlığı başkan erdoğan heyecanı her yeri donattılar",
+  "alkollü çekici kuzey marmarayı karıştırdı ters yönde giden sürücüye ceza",
+  "ingiltere ve rusya birbirine girdi ortalığı karıştıran olay bakanlığa çağrıldı"
  ]
 }
