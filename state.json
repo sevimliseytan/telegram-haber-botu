@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/viopta-endeks-kontrati-haftaya-yukselisle-basladi-h1586870",
-   "https://www.ensonhaber.com/cin-imalatinda-daralma-surdu-h1586871",
-   "https://www.ensonhaber.com/son-10-derbide-galatasarayin-ustunlugu-var-h1586872",
-   "https://www.ensonhaber.com/hatayda-48-alkollu-isletme-denetlendi-h1586873",
    "https://www.ensonhaber.com/dunyanin-en-degerli-otomotiv-sirketleri-belli-oldu-listede-2-turk-sirketi-var-h1586875",
    "https://www.ensonhaber.com/son-dakika-tuik-ekim-ayina-ait-isizlik-verisini-acikladi-h1586876",
    "https://www.ensonhaber.com/imamoglunun-belcikadan-yeni-diploma-belgesi-ortaya-cikti-sahtecilik-sorusturmasi-baslatild-h1586877",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/avrupada-elektrikli-otomobil-satislari-tarihi-esigi-asti-iste-benzinli-ve-dizel-araclarla-h1587364",
    "https://www.ensonhaber.com/bati-seriada-hristiyanlarin-dini-mekanlarina-ekim-2023ten-bu-yana-18-saldiri-duzenlendi-h1587365",
    "https://www.ensonhaber.com/basaksehirde-ambulansa-yol-vermeyen-surucuye-46-bin-lira-ceza-h1587366",
-   "https://www.ensonhaber.com/kahramanmarasta-feci-kaza-1-olu-2-yarali-h1587367"
+   "https://www.ensonhaber.com/kahramanmarasta-feci-kaza-1-olu-2-yarali-h1587367",
+   "https://www.ensonhaber.com/amasyada-yaya-gecidinde-otomobilin-carptigi-kadin-yaralandi-h1587368",
+   "https://www.ensonhaber.com/carlak-koyunu-merak-edenler-haritaya-bakti-susuz-yazin-cekim-yeri-bakin-neresi-cikti-h1587369",
+   "https://www.ensonhaber.com/10-kiz-ile-3-personelin-mahsur-kaldigi-yol-ile-ilgili-yeni-detay-h1587370",
+   "https://www.ensonhaber.com/antalyada-bir-binanin-7nci-katindaki-yangin-panik-yaratti-h1587371"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3680996-hataydaki-dev-yariklarin-nedeni-ortaya-cikti-uzmandan-fay-hareketliligi-aciklamasi",
    "https://www.haber7.com/guncel/haber/3680997-81-ilde-gocmen-kacakciligi-denetimi-58-organizator-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680999-merkez-bankasinin-karari-degisebilir-uzman-isim-rezervlere-dikkat-cekti",
    "https://ekonomi.haber7.com/ekonomi/haber/3680998-12-dunya-helal-zirvesi-ve-helal-expo-uluslararasi-ticaret-fuari-sona-erdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3681375-uzman-isimden-caatsa-yorumu-bir-ay-icinde-halledilebilir",
    "https://www.haber7.com/medya/haber/3681437-dugun-hazirliginda-ailelerin-beklentileri-ve-ciftlerin-hayalleri-ulkede-hayatta",
    "https://www.haber7.com/3sayfa/haber/3681438-samsunda-barda-silahli-saldiri-2-kisinin-yaralandigi-anlar-kamerada",
-   "https://www.haber7.com/guncel/haber/3681439-ak-partili-vekil-abdurrahman-babacan-izleme-komisyonunun-yol-haritasini-anlatti"
+   "https://www.haber7.com/guncel/haber/3681439-ak-partili-vekil-abdurrahman-babacan-izleme-komisyonunun-yol-haritasini-anlatti",
+   "https://spor.haber7.com/spor/haber/3681440-mma-sprocusu-nakavt-sonrasinda-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2476,9 +2476,6 @@
   ]
  },
  "recent_titles": [
-  "akın gürlek duyurdu antalyada kadını yumruklayan kurye tutuklandı",
-  "ali sami yene ait 101 yıllık cep saati satıldı",
-  "adıyamanda başından silahla yaralanan 17 yaşındaki oktay öldü",
   "hangi futbolcular ve ünlüler saç ektirdi önceki ve sonraki görüntüleri şaşkına çevirdi",
   "süper ligde günün ikinci maçı eyüpsporbaşakşehir  canli",
   "alışsatışı olanlar dikkat tapuda yeni sistem başlıyor",
@@ -3975,6 +3972,9 @@
   "amasyada yaya geçidinde otomobilin çarptığı kadın yaralandı",
   "çarlak köyünü merak edenler haritaya baktı susuz yazın çekim yeri bakın neresi çıktı",
   "10 kız ile 3 personelin mahsur kaldığı yol ile ilgili yeni detay",
-  "batı basını ingilterenin askeri harcamaları soğuk savaş döneminin zirve değerlerini aştı"
+  "batı basını ingilterenin askeri harcamaları soğuk savaş döneminin zirve değerlerini aştı",
+  "mma sprocusu nakavt sonrasında hayatını kaybetti",
+  "süper ligde 8 maçtır yenilen takım türkiye kupasında patladı 60 kazandılar",
+  "antalyada bir binanın 7nci katındaki yangın panik yarattı"
  ]
 }
