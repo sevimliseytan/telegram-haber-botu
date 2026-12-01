@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kim-jong-un-cini-ziyaret-edecek-h1586824",
    "https://www.ensonhaber.com/sanliurfada-patlamalar-yasanan-trafo-alev-aldi-h1586825",
    "https://www.ensonhaber.com/peker-acikalindan-olay-gulse-birsel-aciklamasi-sari-bir-yilan-vardi-h1586826",
    "https://www.ensonhaber.com/yavuz-bingolun-esi-saglik-durumunu-acikladi-ameliyat-olamadi-h1586827",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/euro-bolgesinde-yillik-enflasyon-kasimda-yuzde-37-oldu-h1587318",
    "https://www.ensonhaber.com/akin-gurlek-hicbir-guc-yargimizin-bagimsizligina-etki-edemez-h1587319",
    "https://www.ensonhaber.com/81-ilde-sahte-tibbi-urun-operasyonu-168-sahis-hakkinda-adli-ve-idari-islem-yapildi-h1587320",
-   "https://www.ensonhaber.com/igdirda-ihbar-ettin-kavgasi-kanli-bitti-6-yarali-3-tutuklama-h1587321"
+   "https://www.ensonhaber.com/igdirda-ihbar-ettin-kavgasi-kanli-bitti-6-yarali-3-tutuklama-h1587321",
+   "https://www.ensonhaber.com/istanbulun-kasim-enflasyonu-yuzde-124-artti-h1587322"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680925-ikinci-el-arac-alacaklar-dikkat-bakanliktan-yeni-dolandiricilik-uyarisi",
-   "https://www.haber7.com/seyahat/haber/3680926-palandokende-heyecan-sezon-acilmadan-basladi-hafta-sonu-aileler-akin-etti",
-   "https://www.haber7.com/guncel/haber/3680928-ozgur-ozel-ne-diyecek-mansur-yavas-ne-yapacak",
-   "https://ekonomi.haber7.com/ekonomi/haber/3680930-vergi-borcu-olanlara-buyuk-kolaylik-son-basvuru-tarihi-ve-sartlar-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3680932-emeklilikte-prim-gunu-yetmeyenlere-toplu-para-iadesi-kimler-alabilir",
    "https://ekonomi.haber7.com/ekonomi/haber/3680933-denizlerde-kurulan-bagimsizlik-turkiyenin-yuzer-enerji-mimarisi",
    "https://www.haber7.com/medya/haber/3680934-8-trt-humanitarian-film-festival-odulleri-sahiplerini-buldu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3681366-dmm-nufus-verilerinin-degistirildigi-iddialarini-yalanladi",
    "https://www.haber7.com/dunya/haber/3681367-gozu-donmus-israilin-daragaci-politikasi-ilk-filistinli-esir-icin-idam-talebi",
    "https://spor.haber7.com/super-lig/haber/3681368-super-ligde-yayin-geliri-dagilimi-belli-oldu-iste-kuluplere-dagitilacak-paralar",
-   "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogan-yanki-odalarindan-adalet-cikmaz"
+   "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogan-yanki-odalarindan-adalet-cikmaz",
+   "https://www.haber7.com/3sayfa/haber/3681369-bilecikte-damperi-acilan-kum-yuklu-tir-otoparka-savruldu",
+   "https://www.haber7.com/dunya/haber/3681371-son-dakika-israilde-koalisyon-donemi-eisenkot-bennet-ve-lapid-ile-anlasti",
+   "https://www.haber7.com/dunya/haber/3681370-seker-kamisi-calmakla-suclanan-2-medrese-ogrencisinin-dovulerek-olduruldugu-iddia-edildi",
+   "https://www.haber7.com/dunya/haber/3680966-trumpa-randevu-vermeyen-kuzey-kore-lideri-kim-pekinde-xi-jinping-ile-gorustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2475,9 +2475,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika hürmüzde 2 petrol tankeri patladı",
-  "bakanlık duyurdu 600 milyon tl değerinde kokain ele geçirildi",
-  "istanbulda motosiklet sürücüsü ölümden döndü",
   "rus sporculara vize vermeyi reddeden kanada iki turnuvadan mahrum kaldı",
   "netanyahu ile eisenkot arasında rotasyonlu hükümet görüşmesi ilk başbakanlık senin olsun",
   "süper ligde günün açılış maçı çorum fkkocaelispor ilk 11ler",
@@ -3974,6 +3971,9 @@
   "cumhurbaşkanı erdoğan yankı odalarından adalet çıkmaz",
   "son dakika israilde koalisyon dönemi eisenkot bennet ve lapid ile anlaştı",
   "şeker kamışı çalmakla suçlanan 2 medrese öğrencisinin dövülerek öldürüldüğü iddia edildi",
-  "iğdırda ihbar ettin kavgası kanlı bitti 6 yaralı 3 tutuklama"
+  "iğdırda ihbar ettin kavgası kanlı bitti 6 yaralı 3 tutuklama",
+  "trumpa randevu vermeyen kuzey kore lideri kim pekinde xi jinping ile görüştü",
+  "istanbulun kasım enflasyonu yüzde 124 arttı",
+  "cumhurbaşkanı erdoğan hakim ve savcılara seslendi adalet sosyal medyada tecelli etmez"
  ]
 }
