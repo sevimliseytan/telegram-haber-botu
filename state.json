@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/arsenal-ile-manchester-city-yenisemedi-h1586793",
-   "https://www.ensonhaber.com/emre-belozoglu-bu-ligde-kazanmak-kolay-degil-h1586794",
    "https://www.ensonhaber.com/konyada-bicakli-saldiriya-ugrayan-23-yasindaki-genc-hayatini-kaybetti-h1586795",
    "https://www.ensonhaber.com/eisenkot-netanyahu-gorusmesinden-sonuc-cikmadi-h1586796",
    "https://www.ensonhaber.com/hidayet-turkoglundan-izlanda-maci-degerlendirmesi-h1586797",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/balikesirde-koruma-altindaki-sahile-moloz-doken-firmaya-46-milyon-lira-ceza-h1587287",
    "https://www.ensonhaber.com/yusuf-ibis-belcikadan-hediye-bir-diploma-hikayesine-daha-hazir-misiniz-h1587288",
    "https://www.ensonhaber.com/rusya-ukraynanin-sumi-bolgesinde-bir-yerlesim-birimini-ele-gecirdi-h1587289",
-   "https://www.ensonhaber.com/diyarbakirda-tasan-dereler-tarim-arazilerini-ve-ulasim-yollarini-vurdu-h1587290"
+   "https://www.ensonhaber.com/diyarbakirda-tasan-dereler-tarim-arazilerini-ve-ulasim-yollarini-vurdu-h1587290",
+   "https://www.ensonhaber.com/turk-hekimler-abdde-duzenlenen-bilgi-yarismasinda-dunya-birincisi-oldu-h1587291",
+   "https://www.ensonhaber.com/ukrayna-israil-teknolojisiyle-starlink-kisitlamalarini-asarak-rusyaya-saldirilarini-artird-h1587292"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3680892-dunyaca-unlu-fransiz-yildiz-musluman-oldu-sadio-mane-yanindan-ayrilmadi",
-   "https://www.haber7.com/guncel/haber/3680893-bodrumda-kaybolan-yasli-kadin-6-saat-sonra-bulundu",
    "https://www.haber7.com/guncel/haber/3680894-son-dakika-kirklarelinde-okullar-1-gun-tatil-edildi",
    "https://www.haber7.com/resmi-ilanlar/haber/3680074-isparta-2-sulh-hukuk-mah-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3680394-kemalpasa-2-asliye-hukuk-mahkemesi-hakimligi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3681335-kis-geldi-cankirinin-keloglan-corbasina-ilgi-artti-tam-bir-sifa-deposudur",
    "https://www.haber7.com/guncel/haber/3681336-bakan-fidan-yarin-nato-disisleri-bakanlari-toplantisina-katilacak",
    "https://www.haber7.com/guncel/haber/3681337-5-barajda-tahliye-basladi-dicle-nehrinin-su-seviyesi-yukseldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681338-buyume-rakamlari-aciklandi-piyasalari-simdi-ne-bekliyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681338-buyume-rakamlari-aciklandi-piyasalari-simdi-ne-bekliyor",
+   "https://www.haber7.com/guncel/haber/3681339-yogun-kara-dayanamadi-erzurumda-istinat-duvari-minibusun-uzerine-coktu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681340-fed-oncesi-piyasalar-icin-dikkat-ceken-tahmin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2471,10 +2471,6 @@
   ]
  },
  "recent_titles": [
-  "bondi plajı saldırısının kahramanına en yüksek cesaret ödülü takdim edildi",
-  "okan burukun gözü yeni rekorda beşiktaş derbisinde büyük fırsat",
-  "ispanyada seçim günü 4 aday başbakanlık için yarışıyor",
-  "artvinde kilosu 60 bin tl olan yeşil bala talep çok",
   "adıyamanda silahlı kavga",
   "bayburtta kış uykusuna yatmayan anne ve yavru ayılar kamerada",
   "aydında 37 yaşındaki okul müdürü hayatını kaybetti",
@@ -3970,6 +3966,10 @@
   "yoğun kara dayanamadı erzurumda istinat duvarı minibüsün üzerine çöktü",
   "diyarbakırda taşan dereler tarım arazilerini ve ulaşım yollarını vurdu",
   "türk hekimler abdde düzenlenen bilgi yarışmasında dünya birincisi oldu",
-  "usta oyuncu ilyas ilbey karaciğer nakli oldu"
+  "usta oyuncu ilyas ilbey karaciğer nakli oldu",
+  "fed öncesi piyasalar için dikkat çeken tahmin",
+  "bakan yumaklı açıkladıtohum üreticilerine yeni destek geliyor",
+  "abd polisinin sert müdahalesi tepki çekti",
+  "ukrayna israil teknolojisiyle starlink kısıtlamalarını aşarak rusyaya saldırılarını artırdı"
  ]
 }
