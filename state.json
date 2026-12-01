@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gumuste-kritik-esik-60-dolar-icin-gozler-abd-verilerinde-h1586901",
    "https://www.ensonhaber.com/mersinde-10-yasinda-kanseri-yendi-h1586903",
    "https://www.ensonhaber.com/besiktas-ve-galatasaray-derbiyi-nasil-kazanir-h1586904",
    "https://www.ensonhaber.com/besiktas-galatasaray-derbisi-canli-yayin-bilgileri-osimhen-ve-leao-oynayacak-mi-h1586905",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/spk-26-yatirim-fonunun-yeniden-alim-ve-satima-acildigini-duyurdu-h1587395",
    "https://www.ensonhaber.com/adiyamanda-bicakli-kavgada-2-kisi-yaralandi-h1587396",
    "https://www.ensonhaber.com/los-angelesta-siddetli-firtina-sonrasi-sel-h1587397",
-   "https://www.ensonhaber.com/israil-basini-eisenkot-24-saat-icinde-hukumet-kurdugunu-duyuracak-h1587398"
+   "https://www.ensonhaber.com/israil-basini-eisenkot-24-saat-icinde-hukumet-kurdugunu-duyuracak-h1587398",
+   "https://www.ensonhaber.com/muglada-feto-hukumlusu-2-firari-yakalandi-h1587399"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681053-secimi-kaybetmisti-sanchezden-son-dakika-istifa-karari",
    "https://www.haber7.com/dunya/haber/3681054-hong-kongda-feci-kaza-musluman-toplumunun-lideri-hayatini-kaybetti",
    "https://www.haber7.com/seyahat/haber/3681056-antalyada-turistlerin-kar-topu-keyfi-tahtali-dagina-mevsimin-ilk-kari-dustu",
    "https://www.haber7.com/guncel/haber/3681058-cinin-robot-teknolojisi-uctu-insanin-hareketlerini-80-milisaniyede-robota-aktariyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3681488-aselsan-yeni-silahi-tanitti-silide-tarihi-anlasmayi-imzaladilar",
    "https://www.haber7.com/guncel/haber/3681489-konyaya-yilin-ilk-kari-dustu-beysehir-beyaza-burundu",
    "https://www.haber7.com/guncel/haber/3681490-1-milyon-150-bin-tl-kazanan-ece-unerden-ilginc-siyah-poset-savunmasi",
-   "https://www.haber7.com/dunya/haber/3681491-libyada-askeri-ucak-pistten-cikti-can-kayiplari-var-ucuslar-iptal-edildi"
+   "https://www.haber7.com/dunya/haber/3681491-libyada-askeri-ucak-pistten-cikti-can-kayiplari-var-ucuslar-iptal-edildi",
+   "https://www.haber7.com/saglik/haber/3681492-bakan-memisoglu-duyurdu-3-uluslararasi-ayder-forumu-icin-hazirliklar-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2478,10 +2478,6 @@
   ]
  },
  "recent_titles": [
-  "çorum fk taraftarları burak yılmazdan özür diledi",
-  "13 yıl üst üste şampiyon olmuşlardı bayerni deviren efsane takım küme düştü",
-  "mavi vatanda omuz omuza",
-  "muayeneye götürülen otomobil muayene olamadan alev topuna döndü",
   "ispanyada sıcak saatler erken seçimde tarihi anlar gözler pedro sancheze çevrildi",
   "batmanda kamp ateşinde patlama 12 arkadaş panik yaşadı",
   "mavi vatanda sarsılmaz irade türkiyekktc ikili sat tatbikatı tamamlandı",
@@ -3977,6 +3973,10 @@
   "los angelesta şiddetli fırtına sonrası sel",
   "israil basını eisenkot 24 saat içinde hükümet kurduğunu duyuracak",
   "rubio abd avrupadaki askeri konuşlanma planını yakında açıklayacak",
-  "libyada askeri uçak pistten çıktı can kayıpları var uçuşlar iptal edildi"
+  "libyada askeri uçak pistten çıktı can kayıpları var uçuşlar iptal edildi",
+  "bakan memişoğlu duyurdu 3 uluslararası ayder forumu için hazırlıklar başladı",
+  "muğlada fetö hükümlüsü 2 firari yakalandı",
+  "istanbulda iskeleden denize düşen kişi kurtarıldı",
+  "budonun 12 seferi iptal edildi"
  ]
 }
