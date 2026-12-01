@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fenerbahce-erzurumspor-fk-macinin-ilk-11leri-51780-h1586760",
-   "https://www.ensonhaber.com/besiktasli-yoneticiler-filistin-halkiyla-dayanisma-gunune-katildi-h1586761",
    "https://www.ensonhaber.com/esenler-erokspor-bolusporu-iki-golle-gecti-h1586762",
    "https://www.ensonhaber.com/antalyaspor-fatih-karagumruke-sans-tanimadi-h1586763",
    "https://www.ensonhaber.com/motogpde-valencia-grand-prixsinin-galibi-raul-fernandez-oldu-h1586764",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/dag-mi-kopek-mi-ilk-gordugunuz-sey-cok-onemli-h1587254",
    "https://www.ensonhaber.com/burhanettin-duran-bugune-kadar-20-milyonu-askin-haberi-isledik-h1587255",
    "https://www.ensonhaber.com/kenan-yildiz-icin-donus-tarihi-belli-oldu-h1587256",
-   "https://www.ensonhaber.com/altin-yatirimcisi-faiz-getirisine-yoneldi-h1587257"
+   "https://www.ensonhaber.com/altin-yatirimcisi-faiz-getirisine-yoneldi-h1587257",
+   "https://www.ensonhaber.com/besiktas-avrupa-donusunde-ligde-kritik-kayiplar-yasadi-h1587258",
+   "https://www.ensonhaber.com/apartman-ve-sitelerde-ev-tipi-prizle-arac-sarjina-yasak-geliyor-h1587259"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -1926,7 +1926,6 @@
    "https://www.mynet.com/magazin/ne-igne-ne-de-siki-bir-diyet-deniz-seki-zayiflama-sirrini-verdi-130100608050"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/jandarmadan-sanal-devriye-407-siteye-erisim-engeli-geldi-1110543927.html",
    "https://anlatilaninotesi.com.tr/20261124/meteoroloji-19-ili-uyardi-kar-saganak-ve-firtina-geliyor-1110543397.html",
    "https://anlatilaninotesi.com.tr/20261124/abdde-3-bin-500den-fazla-ucus-ertelendi-veya-iptal-edildi-1110543232.html",
    "https://anlatilaninotesi.com.tr/20261124/izmir-buyuksehir-belediyesinin-2027-yili-butcesi-kabul-edildi-183-milyar-500-milyon-lira-1110543051.html",
@@ -2425,7 +2424,8 @@
    "https://anlatilaninotesi.com.tr/20261201/rihanna-evine-duzenlenen-silahli-saldiri-hakkinda-ilk-kez-konustu-cocuklarima-nasil-ulasacagimi-1110715331.html",
    "https://anlatilaninotesi.com.tr/20261201/pergede-heyecanlandiran-kesif-1800-yillik-174-santimetre-uzunlugunda-kadin-heykeli-bulundu-1110716117.html",
    "https://anlatilaninotesi.com.tr/20261201/istanbul-dondu-sibirya-soguklari-surecek-1110717129.html",
-   "https://anlatilaninotesi.com.tr/20261201/kim-jong-undan-44-yil-sonra-cine-tarihi-devlet-ziyareti-1110716421.html"
+   "https://anlatilaninotesi.com.tr/20261201/kim-jong-undan-44-yil-sonra-cine-tarihi-devlet-ziyareti-1110716421.html",
+   "https://anlatilaninotesi.com.tr/20261201/abd-ordusu-karayiplerde-bir-tekneyi-vurdu-6-olu-1110718406.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2469,9 +2469,6 @@
   ]
  },
  "recent_titles": [
-  "polise mesai geliyor artık fazla çalışma ücreti alınacak",
-  "şanlıurfada tofaş kamyona çarptı 1 ölü 2 yaralı",
-  "jose mourinhodan tartışma yaratan arda güler kararı oyundan çıkardı real madrid kaybetti",
   "hatayda önündeki araçtan düşen para dolu çantayı polise teslim etti",
   "yerel gazetelerde asgari satış fiyatı 10 yaygın gazetelerde 30 lira oldu",
   "aydında hava sıcaklıkları düşüyor sağanak geliyor",
@@ -3968,6 +3965,9 @@
   "çiğköfteciler birbirine girdi tanınan isim de gözaltına alındı 7 kişi yaralı",
   "kim jongundan 44 yıl sonra çine tarihi devlet ziyareti",
   "altın yatırımcısı faiz getirisine yöneldi",
-  "beşiktaş avrupa dönüşünde ligde kritik kayıplar yaşadı"
+  "beşiktaş avrupa dönüşünde ligde kritik kayıplar yaşadı",
+  "apartman ve sitelerde ev tipi prizle araç şarjına yasak geliyor",
+  "abd ordusu karayiplerde bir tekneyi vurdu 6 ölü",
+  "bartholomeosun birlik girişimi sonuçsuz kaldı kudüs ve antakya patrikleri ortak ayine katılmadı"
  ]
 }
