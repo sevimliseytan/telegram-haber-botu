@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milan-skriniardan-2-haftada-2-gol-h1586787",
-   "https://www.ensonhaber.com/erzurumspor-fk-macinda-yildizlasti-mason-greenwooddan-1-gol-2-asist-h1586788",
    "https://www.ensonhaber.com/galatasaray-besiktas-derbisine-hazir-18607-h1586789",
    "https://www.ensonhaber.com/milyonerde-duygulandiran-15-temmuz-kahramani-omer-halisdemir-sorusu-h1586790",
    "https://www.ensonhaber.com/formula-1-katar-grand-prixsini-kimi-antonelli-kazandi-h1586791",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mercedesten-elektrikli-otomobillere-sahte-egzoz-alev-efekti-ve-patlama-sesi-geliyor-h1587282",
    "https://www.ensonhaber.com/corumda-kupelerle-alinan-asirlik-ucagin-hatirasi-bulundu-simdi-gozler-yozgat-tayyaresinde-h1587283",
    "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-dustu-74858-h1587281",
-   "https://www.ensonhaber.com/tapuda-yeni-doneme-ait-soru-ve-cevaplar-h1587284"
+   "https://www.ensonhaber.com/tapuda-yeni-doneme-ait-soru-ve-cevaplar-h1587284",
+   "https://www.ensonhaber.com/istanbul-sislide-trafik-kazasina-karisan-surucu-polise-mukavemette-bulundu-gozaltina-alind-h1587285",
+   "https://www.ensonhaber.com/fransada-47-yil-once-olu-bulunan-eski-bakanin-mezari-acildi-h1587286"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3680886-herkesin-gozu-o-gorusmedeydi-yunan-basinindan-gizemli-randevu-degerlendirmesi",
-   "https://www.haber7.com/guncel/haber/3680888-bursada-edebiyat-bulusmasi-yazar-tarik-tufan-okurlariyla-bir-araya-geldi",
-   "https://www.haber7.com/siyaset/haber/3680887-mhpden-aciklama-geldi-devlet-bahceliden-ozgur-ozel-talimati",
    "https://spor.haber7.com/galatasaray/haber/3680889-derbide-oynayacak-mi-galatasarayda-osimhen-icin-son-karar-verildi",
    "https://www.haber7.com/dunya/haber/3680890-komsu-ulkede-yeni-kriz-patlak-verdi-durum-kontrolden-cikti-diyerek-duyurdular",
    "https://www.haber7.com/guncel/haber/3680891-gulistan-doku-sorusturmasinda-masak-raporu-100-milyon-liralik-kirli-trafik-ifsa-oldu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/3sayfa/haber/3681329-istanbulda-ambulansa-yol-vermeyen-surucuye-agir-ceza",
    "https://www.haber7.com/guncel/haber/3681331-turkiyede-yasam-kalitesi-en-yuksek-olan-iller-belli-oldu",
    "https://spor.haber7.com/spor/haber/3681330-oyuncu-kaleciyle-karsi-karsiya-kaldi-hakem-maci-bitirdi-ortalik-karisti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681333-ciftcinin-alternatif-urun-hamlesi-kazandirdi-mersinli-uretici-bile-hayran-kaldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681333-ciftcinin-alternatif-urun-hamlesi-kazandirdi-mersinli-uretici-bile-hayran-kaldi",
+   "https://www.haber7.com/teknoloji/haber/3681332-tum-zamanlarin-en-cok-uretilen-savas-ucaklari-aciklandi-rekorunu-gecemediler",
+   "https://spor.haber7.com/galatasaray/haber/3681334-galatasaray-yillarca-unutulmayacak-skandal-demisti-federasyon-ceza-verdi",
+   "https://www.haber7.com/seyahat/haber/3681335-kis-geldi-cankirinin-keloglan-corbasina-ilgi-artti-tam-bir-sifa-deposudur"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2471,9 +2471,6 @@
   ]
  },
  "recent_titles": [
-  "emine erdoğan filistin halkı artık huzura ve refaha kavuşmalı",
-  "antalyada yaşayan görme engelli 3 kardeşin kaldırım talebi",
-  "301 bin kimlik ve ehliyet için yenileme vakti süresi dolanlara ceza uygulanacak",
   "manchester united fenerbahçenin yıldızını gözüne kestirdi 23 milyon euro detayı",
   "ağzınıza sürerken bir daha düşünün diş kaybına davetiye çıkarıyor",
   "gözyaşları içinde kale direklerini öptü galatasarayın eski kalecisi muslera futbolu bıraktı",
@@ -3970,6 +3967,9 @@
   "tüm zamanların en çok üretilen savaş uçakları açıklandı rekorunu geçemediler",
   "galatasaray yıllarca unutulmayacak skandal demişti federasyon ceza verdi",
   "tapuda yeni döneme ait soru ve cevaplar",
-  "istanbul şişlide trafik kazasına karışan sürücü polise mukavemette bulundu gözaltına alındı"
+  "istanbul şişlide trafik kazasına karışan sürücü polise mukavemette bulundu gözaltına alındı",
+  "kış geldi çankırının keloğlan çorbasına ilgi arttı tam bir şifa deposudur",
+  "fransada 47 yıl önce ölü bulunan eski bakanın mezarı açıldı",
+  "balıkesirde koruma altındaki sahile moloz döken firmaya 46 milyon lira ceza"
  ]
 }
