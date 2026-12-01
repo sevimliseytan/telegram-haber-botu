@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasaray-besiktas-derbisine-hazir-18607-h1586789",
-   "https://www.ensonhaber.com/milyonerde-duygulandiran-15-temmuz-kahramani-omer-halisdemir-sorusu-h1586790",
    "https://www.ensonhaber.com/formula-1-katar-grand-prixsini-kimi-antonelli-kazandi-h1586791",
    "https://www.ensonhaber.com/a-milli-kadin-hentbol-takimi-kuzey-makedonyaya-yenildi-h1586792",
    "https://www.ensonhaber.com/arsenal-ile-manchester-city-yenisemedi-h1586793",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-dustu-74858-h1587281",
    "https://www.ensonhaber.com/tapuda-yeni-doneme-ait-soru-ve-cevaplar-h1587284",
    "https://www.ensonhaber.com/istanbul-sislide-trafik-kazasina-karisan-surucu-polise-mukavemette-bulundu-gozaltina-alind-h1587285",
-   "https://www.ensonhaber.com/fransada-47-yil-once-olu-bulunan-eski-bakanin-mezari-acildi-h1587286"
+   "https://www.ensonhaber.com/fransada-47-yil-once-olu-bulunan-eski-bakanin-mezari-acildi-h1587286",
+   "https://www.ensonhaber.com/balikesirde-koruma-altindaki-sahile-moloz-doken-firmaya-46-milyon-lira-ceza-h1587287",
+   "https://www.ensonhaber.com/yusuf-ibis-belcikadan-hediye-bir-diploma-hikayesine-daha-hazir-misiniz-h1587288"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3680889-derbide-oynayacak-mi-galatasarayda-osimhen-icin-son-karar-verildi",
    "https://www.haber7.com/dunya/haber/3680890-komsu-ulkede-yeni-kriz-patlak-verdi-durum-kontrolden-cikti-diyerek-duyurdular",
    "https://www.haber7.com/guncel/haber/3680891-gulistan-doku-sorusturmasinda-masak-raporu-100-milyon-liralik-kirli-trafik-ifsa-oldu",
    "https://spor.haber7.com/spor/haber/3680892-dunyaca-unlu-fransiz-yildiz-musluman-oldu-sadio-mane-yanindan-ayrilmadi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681333-ciftcinin-alternatif-urun-hamlesi-kazandirdi-mersinli-uretici-bile-hayran-kaldi",
    "https://www.haber7.com/teknoloji/haber/3681332-tum-zamanlarin-en-cok-uretilen-savas-ucaklari-aciklandi-rekorunu-gecemediler",
    "https://spor.haber7.com/galatasaray/haber/3681334-galatasaray-yillarca-unutulmayacak-skandal-demisti-federasyon-ceza-verdi",
-   "https://www.haber7.com/seyahat/haber/3681335-kis-geldi-cankirinin-keloglan-corbasina-ilgi-artti-tam-bir-sifa-deposudur"
+   "https://www.haber7.com/seyahat/haber/3681335-kis-geldi-cankirinin-keloglan-corbasina-ilgi-artti-tam-bir-sifa-deposudur",
+   "https://www.haber7.com/guncel/haber/3681336-bakan-fidan-yarin-nato-disisleri-bakanlari-toplantisina-katilacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1927,7 +1927,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-2-fragman-izle-tadinda-bitmeli-130100608053"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261124/fon-sorusturmasi-4-supheli-hakkinda-tutuklama-talebi-1110542168.html",
    "https://anlatilaninotesi.com.tr/20261123/libya-uluslararasi-adalet-divaninda-ukraynaya-dava-acmaya-hazirlaniyor-1110542045.html",
    "https://anlatilaninotesi.com.tr/20261123/ankara-buyuksehir-belediyesinin-2027-butcesi-278-milyar-lira-olarak-kabul-edildi-1110541914.html",
    "https://anlatilaninotesi.com.tr/20261123/bertug-yildirim-mac-sonrasi-aslan-itirafinda-bulundu-ben-jandarmalarla-konustum-1110541434.html",
@@ -2426,7 +2425,8 @@
    "https://anlatilaninotesi.com.tr/20261201/bartholomeosun-birlik-girisimi-sonucsuz-kaldi--kudus-ve-antakya-patrikleri-ortak-ayine-katilmadi-1110717776.html",
    "https://anlatilaninotesi.com.tr/20261201/bm-israil-mart-2026dan-bu-yana-lubnanda-savas-sucu-ve-insanliga-karsi-suc-islemis-olabilir-1110719045.html",
    "https://anlatilaninotesi.com.tr/20261201/trump-ve-aliyev-beyaz-sarayda-bulusuyor-yeni-anlasma-masada-1110719142.html",
-   "https://anlatilaninotesi.com.tr/20261201/kremlin-italya-basbakani-meloninin-rusya-ile-gorusmelere-hazir-olduguna-dair-aciklamalarini-1110719615.html"
+   "https://anlatilaninotesi.com.tr/20261201/kremlin-italya-basbakani-meloninin-rusya-ile-gorusmelere-hazir-olduguna-dair-aciklamalarini-1110719615.html",
+   "https://anlatilaninotesi.com.tr/20261201/rusya-savunma-bakanligi-sumi-bolgesinde-bir-yerlesim-birimi-daha-kontrol-altina-alindi-1110720000.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2471,11 +2471,6 @@
   ]
  },
  "recent_titles": [
-  "manchester united fenerbahçenin yıldızını gözüne kestirdi 23 milyon euro detayı",
-  "ağzınıza sürerken bir daha düşünün diş kaybına davetiye çıkarıyor",
-  "gözyaşları içinde kale direklerini öptü galatasarayın eski kalecisi muslera futbolu bıraktı",
-  "emine erdoğan filistinin yanında olmaya devam edeceğiz",
-  "budo seferleri olumsuz hava koşulları nedeniyle iptal edildi",
   "diyarbakırda yolda kalan sürücünün imdadına trafik polisi yetişti",
   "burdurda tavayla darbettiler parasını aldılar",
   "düzcede geniş çaplı huzur uygulaması",
@@ -3970,6 +3965,11 @@
   "istanbul şişlide trafik kazasına karışan sürücü polise mukavemette bulundu gözaltına alındı",
   "kış geldi çankırının keloğlan çorbasına ilgi arttı tam bir şifa deposudur",
   "fransada 47 yıl önce ölü bulunan eski bakanın mezarı açıldı",
-  "balıkesirde koruma altındaki sahile moloz döken firmaya 46 milyon lira ceza"
+  "balıkesirde koruma altındaki sahile moloz döken firmaya 46 milyon lira ceza",
+  "bakan fidan yarın nato dışişleri bakanları toplantısına katılacak",
+  "5 barajda tahliye başladı dicle nehrinin su seviyesi yükseldi",
+  "yusuf ibiş belçikadan hediye bir diploma hikayesine daha hazır mısınız",
+  "rusya ukraynanın sumi bölgesinde bir yerleşim birimini ele geçirdi",
+  "rusya savunma bakanlığı sumi bölgesinde bir yerleşim birimi daha kontrol altına alındı"
  ]
 }
