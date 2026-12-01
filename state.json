@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abdnin-son-yaptirimlarinin-ardindan-iranda-dolar-rekor-kirdi-h1586750",
    "https://www.ensonhaber.com/iran-iaea-saldirilari-kinamadan-nukleer-tesislerde-denetim-talep-edemez-h1586751",
    "https://www.ensonhaber.com/tayvandaki-referandumda-halk-nukleer-enerjiye-evet-dedi-h1586752",
    "https://www.ensonhaber.com/antalyada-siparis-getiren-motokuryenin-saldirisina-ugrayan-kadin-o-anlari-anlatti-h1586753",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/alperen-sengun-yine-en-skorer-isim-rockets-lakersi-devirdi-h1587244",
    "https://www.ensonhaber.com/istanbulda-zorunlu-kis-lastigi-uygulamasi-basladi-h1587245",
    "https://www.ensonhaber.com/ozbekistandan-turk-dunyasiyla-alfabe-birligi-icin-kapsamli-gecis-plani-h1587246",
-   "https://www.ensonhaber.com/turkiyede-steam-sayfasi-erisime-engellenen-oyun-sayisi-1281e-yukseldi-h1587247"
+   "https://www.ensonhaber.com/turkiyede-steam-sayfasi-erisime-engellenen-oyun-sayisi-1281e-yukseldi-h1587247",
+   "https://www.ensonhaber.com/israilde-hukumet-kurma-calismalarini-surduren-eisenkot-trump-ile-ilk-kez-gorustu-h1587248"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3680851-altin-ne-zaman-yukselecek-2027de-8-bin-tlyi-asabilir-iste-dikkat-ceken-senaryo",
-   "https://www.haber7.com/dunya/haber/3680852-komsuda-doviz-yangini-para-birimi-tarihi-dibi-gordu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3680853-acun-ilicalinin-takimi-hull-city-premier-ligde-alev-aldi-gol-duellosunu-kazandi",
    "https://spor.haber7.com/super-lig/haber/3680842-fenerbahce-erzurumspor-canli",
    "https://www.haber7.com/dunya/haber/3680855-rumlardan-beklenmedik-turkiye-itirafi-resmen-kabul-ettiler-avrupanin-ihtiyaci-var",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/otomobil/haber/3681294-yakit-cimrisi-hibrit-suv-model-satisa-cikacak-100-kmde-462-litre-tuketti-fiyati-goren-inanamiyor",
    "https://www.haber7.com/mardin/3681289-mardinde-pes-dedirten-duzenek-disaridan-tamirhane-iceriden-kripto-para-fabrikasi",
    "https://spor.haber7.com/basketbol/haber/3681295-alperen-sengunun-doncice-meydan-okudugu-macta-kazanan-houston",
-   "https://www.haber7.com/guncel/haber/3681296-istanbulu-da-listesine-almisti-hoogerbeetsin-deprem-uyarisina-uzmanlardan-yanit"
+   "https://www.haber7.com/guncel/haber/3681296-istanbulu-da-listesine-almisti-hoogerbeetsin-deprem-uyarisina-uzmanlardan-yanit",
+   "https://www.haber7.com/teknoloji/haber/3681298-turkiyede-steam-sayfasi-erisime-engellenen-oyun-sayisi-1281e-yukseldi",
+   "https://www.haber7.com/dunya/haber/3681297-abdden-karayiplerde-uyusturucu-tasiyan-tekneye-saldiri-6-olu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2468,8 +2468,6 @@
   ]
  },
  "recent_titles": [
-  "kayseri büyükşehir hayvanat bahçesine yeni üyeler katıldı",
-  "sanchez giderse ne olacak",
   "israilin gazzeye saldırılarında can kayıpları artıyor",
   "beach boysun kurucu üyesi mike love hayatını kaybetti",
   "abdde yapay zeka yatırımları ithalatı rekor seviyeye taşıdı",
@@ -3967,6 +3965,8 @@
   "özbekistandan türk dünyasıyla alfabe birliği için kapsamlı geçiş planı",
   "istanbulu da listesine almıştı hoogerbeetsin deprem uyarısına uzmanlardan yanıt",
   "türkiyede steam sayfası erişime engellenen oyun sayısı 1281e yükseldi",
-  "abdden karayiplerde uyuşturucu taşıyan tekneye saldırı 6 ölü"
+  "abdden karayiplerde uyuşturucu taşıyan tekneye saldırı 6 ölü",
+  "israilde hükümet kurma çalışmalarını sürdüren eisenkot trump ile ilk kez görüştü",
+  "birikmiş kart puanları silinecek mi 31 aralıka kadar"
  ]
 }
