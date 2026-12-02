@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iraktan-opec-iddialarina-yalanlama-orgutten-ayrilma-gundemimizde-yok-h1587112",
    "https://www.ensonhaber.com/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-h1587113",
    "https://www.ensonhaber.com/besiktastan-galatasaray-derbisinde-penalti-beklentisi-h1587114",
    "https://www.ensonhaber.com/elazigda-minibus-ile-otomobil-carpisti-10-kisi-yaralandi-h1587115",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/zerenspor-cev-kupasinda-8li-finallere-yukseldi-h1587606",
    "https://www.ensonhaber.com/susuz-yazin-bahari-lizge-comertin-degisimi-eski-hali-ortaya-cikti-h1587607",
    "https://www.ensonhaber.com/trabzonspor-savunmada-guven-veriyor-h1587608",
-   "https://www.ensonhaber.com/istanbulda-gizli-buzlanma-nedeniyle-4-arac-kaza-yapti-h1587609"
+   "https://www.ensonhaber.com/istanbulda-gizli-buzlanma-nedeniyle-4-arac-kaza-yapti-h1587609",
+   "https://www.ensonhaber.com/serkan-kalemciler-yazdi-yeni-partiye-cok-bile-h1587610"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681179-netanyahudan-ispanya-aciklamasi-tel-avivde-sanchez-sevinci-yeni-lidere-mesaji-verdi",
-   "https://spor.haber7.com/futbol/haber/3681180-elif-elmastan-filistine-destek-ouattaranin-hareketini-yapti",
    "https://www.haber7.com/dunya/haber/3681179-israilden-ispanyaya-bomba-mesaj-pedro-sanchez-devrildi-tel-aviv-harekete-gecti",
    "https://spor.haber7.com/besiktas/haber/3681181-besiktasin-yildizlarinin-derbi-uzuntusu-biz-hak-etmistik",
    "https://spor.haber7.com/besiktas/haber/3681167-derbinin-onune-gecen-pozisyonlar-iki-kez-penalti-beklediler",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681647-erdogandan-kobilere-yeni-kredi-paketi-vergi-borclari-ve-enerji-destegi-aciklamasi",
    "https://spor.haber7.com/trabzonspor/haber/3681649-trabzonspordan-temiz-futbol-vurgusu",
    "https://www.haber7.com/yasam/haber/3681648-her-sabah-yiyin-beyni-inanilmaz-kuvvetlendiriyor-aninda-etki-ediyor",
-   "https://www.haber7.com/ulkede-bugun/haber/3681650-elazigda-ayni-hastalik-iki-kardesi-13-yil-arayla-hayattan-kopardi"
+   "https://www.haber7.com/ulkede-bugun/haber/3681650-elazigda-ayni-hastalik-iki-kardesi-13-yil-arayla-hayattan-kopardi",
+   "https://www.haber7.com/elazig/3681650-elazigda-ayni-hastalik-iki-kardesi-13-yil-arayla-hayattan-kopardi",
+   "https://www.haber7.com/medya/haber/3681653-kalbim-sana-emanette-raninin-cezasi-belli-oldu-ikbal-nasil-cozum-bulacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1951,7 +1951,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-bornozuyla-yatagindan-paylasti-begeni-yagdi-130100608146"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/6-subat-depremlerinde-41-kisinin-hayatini-kaybettigi-pinar-apartmanina-iliskin-davada-karar-cikti-1110592261.html",
    "https://anlatilaninotesi.com.tr/20261125/bmden-israile-yonelik-agir-suc-uyarisi-filistinlilere-yonelik-soykirim-riski-genisliyor-1110589365.html",
    "https://anlatilaninotesi.com.tr/20261125/besiktasin-batum-yolculugunda-hava-engeli-ucak-rizeye-indi-1110592723.html",
    "https://anlatilaninotesi.com.tr/20261125/rusya-disisleri-guvenlik-mimarisine-iliskin-yaklasimimizi-abd-ve-ukraynaya-ilettik-1110592859.html",
@@ -2450,7 +2449,8 @@
    "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dunya-ekonomisi-buyuk-bir-turbulansa-girdi-1110743524.html",
    "https://anlatilaninotesi.com.tr/20261202/abd-nufusu-tarihinde-ilk-kez-azaliyor-1110746024.html",
    "https://anlatilaninotesi.com.tr/20261202/bakan-uraloglu-duyurdu-istanbul-bogazinda-39-gemi-bekliyor-1110746677.html",
-   "https://anlatilaninotesi.com.tr/20261202/kremlin-moskova-avrupada-militarizasyon-surecinin-hizlandigina-dikkat-cekiyor-1110746810.html"
+   "https://anlatilaninotesi.com.tr/20261202/kremlin-moskova-avrupada-militarizasyon-surecinin-hizlandigina-dikkat-cekiyor-1110746810.html",
+   "https://anlatilaninotesi.com.tr/20261202/ispanyada-radikal-sagin-yukselisi-yeni-donemin-habercisi-goc-ve-filistin-politikasi-degisebilir-mi-1110746993.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2498,14 +2498,6 @@
   ]
  },
  "recent_titles": [
-  "nevşehirde soba faciası bir çocuk öldü 2si çocuk 3 kişi yaşam savaşı veriyor",
-  "kocaeli gebzede mezarlıklar dijital ortama taşındı",
-  "manisada iki ev alevlere teslim oldu 1 yaralı",
-  "kars beyaz örtüsünü giydi",
-  "asgari ücrette gözler geçen yıl görüşmelere katılmayan türkişte",
-  "abdnin venezuela ve iraka opecten çıkın baskısı yaptığı iddia edildi",
-  "aymden konkordato kararı borçlu ve alacaklıları ilgilendiriyor",
-  "gelinde cihan hançeri kıskanıyor hayatında biri olduğundan şüpheleniyor",
   "savaş ve krizlere rağmen durmadı ihracat rekorla 4134 milyar dolara koşuyor",
   "lapa lapa kar bekleniyor tarih verildi",
   "türkiyenin büyüme rakamları yarın açıklanacak",
@@ -3997,6 +3989,14 @@
   "elazığda aynı hastalık iki kardeşi 13 yıl arayla hayattan kopardı",
   "trabzonspor savunmada güven veriyor",
   "istanbulda gizli buzlanma nedeniyle 4 araç kaza yaptı",
-  "serenay sarıkaya bornozuyla yatağından paylaştı beğeni yağdı"
+  "serenay sarıkaya bornozuyla yatağından paylaştı beğeni yağdı",
+  "kalbim sana emanette raninin cezası belli oldu ikbal nasıl çözüm bulacak",
+  "aksarayda asırlık kervansaray beyaza büründü turistler sevinçten dans etti",
+  "son dakika erdoğan dem parti heyetini kabul edecek",
+  "serkan kalemciler yazdı yeni partiye çok bile",
+  "cumhurbaşkanı erdoğan dem parti imralı heyetiyle görüşecek",
+  "yapay zeka pazarı medya ve eğlencede 47 kat büyüyecek",
+  "afyonkarahisarda barınağa girip sokak köpeklerini salan 2 kişi gözaltında",
+  "ispanyada radikal sağın yükselişi yeni dönemin habercisi göç ve filistin politikası değişebilir mi"
  ]
 }
