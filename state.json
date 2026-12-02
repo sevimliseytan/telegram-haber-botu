@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/altin-piyasasinda-gozler-abd-istihdam-raporunda-h1587180",
-   "https://www.ensonhaber.com/tarkan-abu-dabide-konser-verdi-hangi-dilde-konusacagini-sasirdi-h1587181",
-   "https://www.ensonhaber.com/gazzede-evladini-kaybeden-babanin-feryadi-10706-h1587182",
-   "https://www.ensonhaber.com/besiktas-galatasaray-derbisinin-sonunda-ozlenen-goruntuler-h1587183",
    "https://www.ensonhaber.com/vergi-borclarina-72-ay-taksit-imkani-faiz-yuzde-18e-dusuyor-h1587184",
    "https://www.ensonhaber.com/annelerinden-7-bin-yillik-miras-kaldi-basinda-nobet-tutuyorlar-h1587185",
    "https://www.ensonhaber.com/app-storeda-6-ay-boyunca-casus-yazilim-barindiran-uygulama-ortaya-cikti-h1587186",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/volvo-carsin-kuresel-satislari-3-ayda-yuzde-17-geriledi-h1587674",
    "https://www.ensonhaber.com/asgari-ucretle-degisecek-odemeler-h1587675",
    "https://www.ensonhaber.com/milasta-19-adrese-uyusturucu-operasyonu-h1587676",
-   "https://www.ensonhaber.com/antalyada-motosikletin-carptigi-bebek-arabasindaki-cocuk-yaralandi-h1587677"
+   "https://www.ensonhaber.com/antalyada-motosikletin-carptigi-bebek-arabasindaki-cocuk-yaralandi-h1587677",
+   "https://www.ensonhaber.com/erzurumspor-fk-kahramanmaras-istiklalsporu-kupanin-disina-itti-h1587678",
+   "https://www.ensonhaber.com/elektrikli-mercedes-benz-gla-200-amg-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1587679",
+   "https://www.ensonhaber.com/galatasaray-rizespor-macinin-hazirliklarina-basladi-70900-h1587680",
+   "https://www.ensonhaber.com/antalyada-otelden-4-milyon-liralik-malzeme-calindi-guvenlik-gorevlisi-ile-arkadasi-tutukla-h1587681"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/afyonkarahisar/3681238-afyonkarahisardan-aci-haber-1i-cocuk-2-olu-2-yarali",
    "https://www.haber7.com/dunya/haber/3681240-irakta-neler-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681239-dolar-ve-euro-gune-kac-tlden-basladi-iste-guncel-fiyatlar",
    "https://www.haber7.com/dunya/haber/3681241-ziyaretten-5-gun-sonra-devreye-girdi-libya-turkiye-iliskilerinde-kritik-adim",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3681715-m7-metro-hattinda-su-sizintisi-krizi-8-ayda-3-rayi-yenileyemediler",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681716-turkiye-kupasinda-9-gollu-cilgin-mac",
    "https://www.haber7.com/guncel/haber/3681655-son-dakika-erdogan-ile-dem-parti-heyetinin-gorusmesi-sona-erdi",
-   "https://www.haber7.com/guncel/haber/3681717-feto-uyeliginden-araniyordu-kiskivrak-yakalandi"
+   "https://www.haber7.com/guncel/haber/3681717-feto-uyeliginden-araniyordu-kiskivrak-yakalandi",
+   "https://www.haber7.com/guncel/haber/3681718-iletisim-baskani-durandan-bati-seriadaki-kilise-saldirilarina-tepki"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1958,7 +1958,6 @@
    "https://www.mynet.com/magazin/anne-yarisi-11-bolum-1-fragman-izle-ben-hamileyim-130100608167"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/nato-genel-sekreteri-rutte-rusya-ittifaka-hicbir-zaman-saldirmadi-1110594894.html",
    "https://anlatilaninotesi.com.tr/20261126/fenerbahce-sampiyonlar-liginde-shakhtar-donetsk-galibiyetiyle-puanini-8e-yukseltti-1110594840.html",
    "https://anlatilaninotesi.com.tr/20261126/kayseride-uyusturucu-operasyonu-yakalanan-20-supheliden-19u-tutuklandi-1110595426.html",
    "https://anlatilaninotesi.com.tr/20261126/meteorolojiden-yeni-tahmin-sicakliklar-artiyor-sis-geliyor-1110595631.html",
@@ -2457,7 +2456,8 @@
    "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
    "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html",
    "https://anlatilaninotesi.com.tr/20261202/mit-95-yillik-gizli-belgeyi-acikladi-sabik-yunan-atesesini-izleyin-1110756646.html",
-   "https://anlatilaninotesi.com.tr/20261202/rubio-abd-ukraynanin-catismanin-cografyasini-genisleten-saldirilarindan-endiseli-1110757461.html"
+   "https://anlatilaninotesi.com.tr/20261202/rubio-abd-ukraynanin-catismanin-cografyasini-genisleten-saldirilarindan-endiseli-1110757461.html",
+   "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1110757769.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2505,11 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "türk dünyasında siber güvenlik alanında ortak kurumsal yapı oluşturulacak",
-  "arnavutköy belediyesinden öğrencilere 90 milyon tllik burs desteği",
-  "tek irak türkiye açısından daha kıymetli suriye modeli doğru bir benzetme değil",
-  "bakan kurum müjdeyi verdi istanbulda yıllardır beklenen imar sorunu çözüldü",
-  "uzmanı uyardı kar yağışı 3 gün sürebilir okullar tatil olabilir",
   "emre belözoğlunun yüzünü güldüren gelişme yıldız isim aylar sonra antrenmana çıktı",
   "türkiyenin ham çelik üretimi 332 milyon tona ulaştı",
   "ricky gervaisin servetindeki dudak uçuklatan artış kazancının sırrı ortaya çıktı",
@@ -4004,6 +3999,11 @@
   "elektrikli mercedesbenz gla 200 amg türkiyede satışa çıktı işte fiyatı ve özellikleri",
   "galatasaray rizespor maçının hazırlıklarına başladı",
   "anne yarısı 11 bölüm 1 fragman izle ben hamileyim",
-  "rubio abd ukraynanın çatışmanın coğrafyasını genişleten saldırılarından endişeli"
+  "rubio abd ukraynanın çatışmanın coğrafyasını genişleten saldırılarından endişeli",
+  "iletişim başkanı durandan batı şeriadaki kilise saldırılarına tepki",
+  "antalyada otelden 4 milyon liralık malzeme çalındı güvenlik görevlisi ile arkadaşı tutuklandı",
+  "aydında beynine pıhtı atan 14 yaşındaki çocuk hayatını kaybetti",
+  "giresun sanayispor çıkışa geçmeyi hedefliyor",
+  "cumhurbaşkanı erdoğan dem parti heyetini kabul etti"
  ]
 }
