@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-1-milyon-dolarlik-tarihi-eser-operasyonu-900-yillik-el-yazmasi-ele-gecirildi-h1587033",
-   "https://www.ensonhaber.com/ceren-ayruk-onsuz-asla-dedi-iste-yanindan-ayirmadigi-parca-h1587034",
    "https://www.ensonhaber.com/artvinde-su-cekilince-koy-gun-yuzune-cikti-koy-evleri-goruntulendi-h1587035",
    "https://www.ensonhaber.com/tesla-fsd-v15in-en-dikkat-cekici-ozelligi-avrupaya-gelmeyebilir-h1587036",
    "https://www.ensonhaber.com/yayin-ihalesini-bein-kazandi-o-anlarda-yapilan-pazarlik-dikkat-cekti-h1587037",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/donald-trump-ve-marco-rubio-hakkinda-ucmye-suc-duyurusu-h1587527",
    "https://www.ensonhaber.com/ertugrul-dogandan-thomas-reisa-ovgu-h1587528",
    "https://www.ensonhaber.com/kayseride-down-sendromlu-fatmanurun-gelinlik-hayali-gercek-oldu-h1587529",
-   "https://www.ensonhaber.com/yazarlar/serkan-kalemciler/yeni-partiye-cok-bile"
+   "https://www.ensonhaber.com/yazarlar/serkan-kalemciler/yeni-partiye-cok-bile",
+   "https://www.ensonhaber.com/madonna-kendini-anlatti-ben-cinsel-biriyim-h1587530",
+   "https://www.ensonhaber.com/warren-buffettin-para-kazanmak-icin-10-tavsiyesi-h1587531"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
-   "https://spor.haber7.com/futbol/haber/3681125-joao-felixten-super-lig-devlerinin-istahini-kabartacak-aciklama",
    "https://www.haber7.com/3sayfa/haber/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
    "https://www.haber7.com/istanbul/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
    "https://www.haber7.com/guncel/haber/3681126-msu-rektorunden-yerli-silah-vurgusu-daha-ilkel-olsun-daha-zayif-olsun-ama-bizim-olsun",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681575-kuranda-adi-gecen-peygamberler-iste-mekkeden-kuduse-uzanan-peygamber-kabirleri",
    "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-aviv-gaspi-dur-durak-bilmiyor",
    "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-avivin-gasbi-dur-durak-bilmiyor",
-   "https://www.haber7.com/3sayfa/haber/3681578-bilecikte-damperi-acik-unutulan-tir-yol-kenarina-savruldu"
+   "https://www.haber7.com/3sayfa/haber/3681578-bilecikte-damperi-acik-unutulan-tir-yol-kenarina-savruldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681577-arac-sahiplerini-ilgilendiren-degisiklik-sigorta-eksperlerine-sure-siniri-getirildi",
+   "https://www.haber7.com/guncel/haber/3681579-devegecidi-barajinda-su-tahliyesi-dronla-goruntulendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1941,7 +1941,8 @@
    "https://www.mynet.com/magazin/sonunda-bu-da-oldu-gelin-evi-nde-robot-gelin-130100608113",
    "https://www.mynet.com/magazin/madonna-68-yasinda-curetkar-pozlariyla-gundemde-ben-cinsel-biriyim-130100608116",
    "https://www.mynet.com/magazin/anne-yarisi-ve-tuzu-kahve-yi-golgede-birakti-iste-susuz-yaz-1-bolum-reytingleri-130100608125",
-   "https://www.mynet.com/magazin/ilyas-ilbey-mustakbel-damadi-sayesinde-hayata-tutundu-hastaneden-ilk-fotograf-130100608131"
+   "https://www.mynet.com/magazin/ilyas-ilbey-mustakbel-damadi-sayesinde-hayata-tutundu-hastaneden-ilk-fotograf-130100608131",
+   "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/usakov-avrupalilardan-moskova-ziyaretine-iliskin-resmi-bir-ret-gelmedi-1110586578.html",
@@ -2490,11 +2491,6 @@
   ]
  },
  "recent_titles": [
-  "milyonları sevindirecek yeni hat yolculuk süresi 4 saatten 15 saate iniyor",
-  "hamas israilin ihlalleri devam ederse ateşkesten çekiliriz",
-  "beşiktaşta galatasaray derbisi için prim kararı",
-  "hatayda 48 alkollü işletme denetlendi",
-  "hatayda patlamaların yaşandığı yangında atölyenin kapısını kırabilmek için zamanla yarıştılar",
   "dünyanın en değerli otomotiv şirketleri belli oldu listede 2 türk şirketi var",
   "iyi partili rıdvan uz 13 madde yatırımcıyı korumuyor",
   "fon soruşturmasında yeni gelişme 14 şüpheli daha gözaltına alındı",
@@ -3989,6 +3985,11 @@
   "bilecikte damperi açık unutulan tır yol kenarına savruldu",
   "araç sahiplerini ilgilendiren değişiklik sigorta eksperlerine süre sınırı getirildi",
   "yeni partiye çok bile",
-  "madonna kendini anlattı ben cinsel biriyim"
+  "madonna kendini anlattı ben cinsel biriyim",
+  "devegeçidi barajında su tahliyesi dronla görüntülendi",
+  "survivora rekor ödül geliyor bir ilk olacak acun ilıcalı bombayı patlattı",
+  "warren buffettın para kazanmak için 10 tavsiyesi",
+  "hakkaride bir aile üzeri naylon brandayla kapalı bir odada yaşıyor",
+  "arzum onan ile orkan özkan neden ayrıldı ayrılığın perde arkasını ilk kez anlattı"
  ]
 }
