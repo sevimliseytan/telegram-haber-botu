@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/artvinde-su-cekilince-koy-gun-yuzune-cikti-koy-evleri-goruntulendi-h1587035",
-   "https://www.ensonhaber.com/tesla-fsd-v15in-en-dikkat-cekici-ozelligi-avrupaya-gelmeyebilir-h1587036",
    "https://www.ensonhaber.com/yayin-ihalesini-bein-kazandi-o-anlarda-yapilan-pazarlik-dikkat-cekti-h1587037",
    "https://www.ensonhaber.com/guvenli-odeme-sistemi-istege-bagli-basliyor-h1587038",
    "https://www.ensonhaber.com/afyonkarahisar-merkezli-yasa-disi-bahis-operasyonunda-11-tutuklama-h1587039",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kayseride-down-sendromlu-fatmanurun-gelinlik-hayali-gercek-oldu-h1587529",
    "https://www.ensonhaber.com/yazarlar/serkan-kalemciler/yeni-partiye-cok-bile",
    "https://www.ensonhaber.com/madonna-kendini-anlatti-ben-cinsel-biriyim-h1587530",
-   "https://www.ensonhaber.com/warren-buffettin-para-kazanmak-icin-10-tavsiyesi-h1587531"
+   "https://www.ensonhaber.com/warren-buffettin-para-kazanmak-icin-10-tavsiyesi-h1587531",
+   "https://www.ensonhaber.com/hakkaride-bir-aile-uzeri-naylon-brandayla-kapali-bir-odada-yasiyor-h1587532",
+   "https://www.ensonhaber.com/a-milli-erkek-voleybol-takiminin-dunya-kupasindaki-rakipleri-belirlenecek-h1587533"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
-   "https://www.haber7.com/istanbul/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
    "https://www.haber7.com/guncel/haber/3681126-msu-rektorunden-yerli-silah-vurgusu-daha-ilkel-olsun-daha-zayif-olsun-ama-bizim-olsun",
    "https://ekonomi.haber7.com/ekonomi/haber/3680380-dunyada-145-ulke-arasinda-turkiye-ruzgari-turkiyeden-kiskandiran-hamle",
    "https://www.haber7.com/medya/haber/3681128-gelin-alma-merasiminde-gelenekler-ve-ailelerin-beklentilerinin-ciftler-uzerindeki-baskilari-ulkede-hayatta",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-avivin-gasbi-dur-durak-bilmiyor",
    "https://www.haber7.com/3sayfa/haber/3681578-bilecikte-damperi-acik-unutulan-tir-yol-kenarina-savruldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681577-arac-sahiplerini-ilgilendiren-degisiklik-sigorta-eksperlerine-sure-siniri-getirildi",
-   "https://www.haber7.com/guncel/haber/3681579-devegecidi-barajinda-su-tahliyesi-dronla-goruntulendi"
+   "https://www.haber7.com/guncel/haber/3681579-devegecidi-barajinda-su-tahliyesi-dronla-goruntulendi",
+   "https://www.haber7.com/yasam/haber/3681574-survivora-rekor-odul-geliyor-bir-ilk-olacak-acun-ilicali-bombayi-patlatti",
+   "https://www.haber7.com/dunya/haber/3681581-aliyevin-hediyesi-trumpi-mest-etti-ovguler-yagdirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2491,12 +2491,6 @@
   ]
  },
  "recent_titles": [
-  "dünyanın en değerli otomotiv şirketleri belli oldu listede 2 türk şirketi var",
-  "iyi partili rıdvan uz 13 madde yatırımcıyı korumuyor",
-  "fon soruşturmasında yeni gelişme 14 şüpheli daha gözaltına alındı",
-  "dolar ve euro haftaya nasıl başladı işte güncel fiyatlar",
-  "irandan yeni tehdit yüzyılın en büyük krizini yaşatacağız",
-  "14 ile son dakika kar uyarısı fırtına ile birlikte gelecek tüm hafta etkili olacak",
   "son dakika tüik ekim ayına ait işsizlik verisini açıkladı",
   "imamoğlunun belçikadan yeni diploma belgesi ortaya çıktı sahtecilik soruşturması başlatıldı",
   "uzak durun vücudu zehirliyor ölümcül tehlikeye yol açıyor",
@@ -3990,6 +3984,12 @@
   "survivora rekor ödül geliyor bir ilk olacak acun ilıcalı bombayı patlattı",
   "warren buffettın para kazanmak için 10 tavsiyesi",
   "hakkaride bir aile üzeri naylon brandayla kapalı bir odada yaşıyor",
-  "arzum onan ile orkan özkan neden ayrıldı ayrılığın perde arkasını ilk kez anlattı"
+  "arzum onan ile orkan özkan neden ayrıldı ayrılığın perde arkasını ilk kez anlattı",
+  "aliyevin hediyesi trumpı mest etti övgüler yağdırdı",
+  "küçükçekmece bir genç sosyal medyada beğeni uğruna marmarayın arkasına tutunup gitti",
+  "aym kamulaştırmasız el atmada idare mallarının haczedilemeyeceği düzenlemesini iptal etti",
+  "a milli erkek voleybol takımının dünya kupasındaki rakipleri belirlenecek",
+  "doğu perinçekten imamoğluna tepki hediye diplomayla ab kendi adayını atamaya çalışıyor",
+  "googlea okullarda yapay zeka kullanımı nedeniyle toplu dava"
  ]
 }
