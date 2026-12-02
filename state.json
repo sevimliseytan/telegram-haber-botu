@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyenin-ham-celik-uretimi-332-milyon-tona-ulasti-h1587012",
-   "https://www.ensonhaber.com/ispartada-hapis-cezasiyla-aranan-sahis-yakalandi-h1587013",
    "https://www.ensonhaber.com/mardinde-esini-pencereden-attigi-iddiasiyla-yargilanan-saniga-20-yil-hapis-cezasi-h1587014",
    "https://www.ensonhaber.com/233-nufuslu-koy-yeni-sakinlerini-ariyor-iste-sartlari-h1587015",
    "https://www.ensonhaber.com/ozgur-ozel-ekrem-imamoglunun-belcikadan-aldigi-diplomayi-gosterdi-h1587016",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/susuz-yaz-2-bolum-1-fragmani-hasanin-ahlaksiz-teklifi-bahar-ve-osmani-yikti-h1587505",
    "https://www.ensonhaber.com/asgari-ucrette-ilk-toplanti-9-aralikta-h1587506",
    "https://www.ensonhaber.com/dirk-kuyttan-romelu-lukaku-itirafi-h1587507",
-   "https://www.ensonhaber.com/istanbul-galatada-turk-bayragini-soken-yabanci-uyruklu-3-kisi-tutuklandi-hediye-goturmek-i-h1587508"
+   "https://www.ensonhaber.com/istanbul-galatada-turk-bayragini-soken-yabanci-uyruklu-3-kisi-tutuklandi-hediye-goturmek-i-h1587508",
+   "https://www.ensonhaber.com/euroleaguede-15-hafta-heyecani-baslayacak-h1587509",
+   "https://www.ensonhaber.com/var-misin-yok-musun-neslisah-ne-kadar-kazandi-kutusundan-bakin-ne-cikti-h1587510"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681109-bakan-kacir-2027de-uretici-ve-ihracatcilara-destek-artacak",
-   "https://www.haber7.com/guncel/haber/3681110-yasam-mucadelesi-3-gunlukken-baslamisti-berfin-bebekten-sevindiren-haber",
-   "https://www.haber7.com/guncel/haber/3681112-istanbulda-firtina-alarmi-tekneler-batti-kopuk-yagdi",
    "https://www.haber7.com/ulkede-bugun/haber/3681107-izmirde-otizmli-cocuklara-yonelik-siddetin-goruntuleri-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3681111-arnavutkoy-belediyesinden-ogrencilere-90-milyon-tllik-burs-destegi",
    "https://www.haber7.com/guncel/haber/3681113-besiktasta-10-katli-binada-yangin-cok-sayida-ekip-bolgede",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3681558-563-cete-uyesi-14-bin-suctan-toplu-bir-sekilde-yargilaniyor",
    "https://www.haber7.com/guncel/haber/3681559-odtuden-dikkat-ceken-karar-imamogluna-diploma-vermislerdi",
    "https://www.haber7.com/yasam/haber/3681560-tuvaletini-halka-acanlara-her-ay-para-odenecek-basvurularin-sayisi-katlandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681561-asgari-ucret-icin-onemli-gelisme-tarih-belli-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681561-asgari-ucret-icin-onemli-gelisme-tarih-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3681563-kayseri-valisi-gokmen-cicek-gozyaslariyla-ugurlandi",
+   "https://www.haber7.com/guncel/haber/3681562-istanbulda-sehir-hatlarinda-seferler-iptal-edildi",
+   "https://www.haber7.com/yasam/haber/3681565-koyun-nufusu-artsin-diye-bedavaya-arsa-veriyorlar-bin-metrekarelik-arsa-sadece-5-euro"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2489,11 +2489,6 @@
   ]
  },
  "recent_titles": [
-  "rusya savunma bakanlığı ukraynadaki askeri hedefler ve hava savunma unsurları ihalarla vuruldu",
-  "emeklilikte prim günü yetmeyenlere toplu para iadesi kimler alabilir",
-  "denizlerde kurulan bağımsızlık türkiyenin yüzer enerji mimarisi",
-  "yeni bmw i3 uzun şasi tanıtıldı işte fiyatı ve özellikleri",
-  "galatasarayda victor osimhenle ilgili son karar verildi",
   "8 trt humanitarian film festival ödülleri sahiplerini buldu",
   "bağcılarda akılalmaz hırsızlık 10 dairenin kombisini söktü",
   "süper ligde derbi günü beşiktaşgalatasaray muhtemel 11ler",
@@ -3988,6 +3983,11 @@
   "kayseri valisi gökmen çiçek gözyaşlarıyla uğurlandı",
   "istanbul galatada türk bayrağını söken yabancı uyruklu 3 kişi tutuklandı hediye götürmek istedik",
   "euroleaguede 15 hafta heyecanı başlayacak",
-  "asgari ücrette takvim belli oldu ilk toplantı 9 aralıkta"
+  "asgari ücrette takvim belli oldu ilk toplantı 9 aralıkta",
+  "köyün nüfusu artsın diye bedavaya arsa veriyorlar bin metrekarelik arsa sadece 5 euro",
+  "batı şeriada kilise hedef almışlardı ömer çelikten israile tepki",
+  "var mısın yok musun neslişah ne kadar kazandı kutusundan bakın ne çıktı",
+  "adanada mangal ocağının üzerinden kebapçıya girerek hırsızlık yaptı",
+  "sinem dedetaş kararını verdi yeni parti defteri kapandı"
  ]
 }
