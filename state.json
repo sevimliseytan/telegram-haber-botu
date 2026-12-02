@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/denizlide-atil-okul-binasi-dron-uretim-ve-egitim-merkezine-donusturuldu-h1587208",
-   "https://www.ensonhaber.com/aksarayda-eski-sevgilisini-olduren-caninin-cansiz-bedenle-arabada-25-kilometre-dolastigi-o-h1587209",
    "https://www.ensonhaber.com/mehmet-nuri-ersoy-duyurdu-pergede-bin-800-yillik-kadin-heykeli-gun-yuzune-cikti-h1587210",
    "https://www.ensonhaber.com/italyan-sporcu-altin-madalyasini-ozgur-filistin-tisortuyle-aldi-h1587211",
    "https://www.ensonhaber.com/tapuda-guvenli-odeme-sistemi-basladi-islem-basina-600-lira-kesilecek-h1587212",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/50-fidanla-basladi-15-bin-bitkiye-ulasti-simdi-hasadi-da-satisi-da-durmuyor-h1587702",
    "https://www.ensonhaber.com/abdulkadir-uraloglu-malatya-cevre-yolu-ile-yillik-29-milyar-lira-tasarruf-saglanacak-h1587703",
    "https://www.ensonhaber.com/sivas-kar-yagisiyla-beyaza-burundu-h1587704",
-   "https://www.ensonhaber.com/yilin-11-ayinda-turkiyede-en-cok-satilan-otomobiller-belli-oldu-h1587705"
+   "https://www.ensonhaber.com/yilin-11-ayinda-turkiyede-en-cok-satilan-otomobiller-belli-oldu-h1587705",
+   "https://www.ensonhaber.com/sinopta-57-koy-yolu-ulasima-acildi-h1587706",
+   "https://www.ensonhaber.com/standart-altinin-kilogram-fiyati-geriledi-h1587707"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681260-milyonlarca-calisani-ilgilendiriyor-aymden-kidem-tazminati-karari",
    "https://www.haber7.com/guncel/haber/3681262-398-internet-sitesine-erisim-engellendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681265-e-ihracat-desteklerinde-yeni-donem-bakanlik-sartlari-degistirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681264-aralikta-ekonomi-gundemi-yogun-asgari-ucret-emekli-zammi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3681738-dem-partiden-cumhurbaskani-erdogan-ile-gorusmeye-dair-aciklama",
    "https://www.haber7.com/guncel/haber/3681739-mecidiyekoyde-otobus-ile-otomobil-carpisti-yaralilar-var",
    "https://spor.haber7.com/futbol/haber/3681740-mesut-ozilden-mourinhoya-arda-guler-mesaji-en-verimli-mevkiyi-isaret-etti",
-   "https://www.haber7.com/dunya/haber/3681741-israil-ordusunda-intihar-krizi"
+   "https://www.haber7.com/dunya/haber/3681741-israil-ordusunda-intihar-krizi",
+   "https://www.haber7.com/guncel/haber/3681739-mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2505,10 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "ceren ayruk onsuz asla dedi işte yanından ayırmadığı parça",
-  "artvinde su çekilince köy gün yüzüne çıktı köy evleri görüntülendi",
-  "tesla fsd v15in en dikkat çekici özelliği avrupaya gelmeyebilir",
-  "yayın ihalesini bein kazandı o anlarda yapılan pazarlık dikkat çekti",
   "istanbulda fırtına alarmı tekneler battı köpük yağdı",
   "beşiktaşta 10 katlı binada yangın çok sayıda ekip bölgede",
   "güvenli ödeme sistemi isteğe bağlı başlıyor",
@@ -4004,6 +4000,10 @@
   "israil ordusunda intihar krizi",
   "yılın 11 ayında türkiyede en çok satılan otomobiller belli oldu",
   "sinopta 57 köy yolu ulaşıma açıldı",
-  "papa 14 leo batı şeriadaki kiliselere yönelik israil saldırılarını ırkçı olarak niteledi"
+  "papa 14 leo batı şeriadaki kiliselere yönelik israil saldırılarını ırkçı olarak niteledi",
+  "mecidiyeköyde iett otobüsü ile otomobil çarpıştı",
+  "standart altının kilogram fiyatı geriledi",
+  "emin pazarcı yeni adresini duyurdu habertürke geçti",
+  "dmmden türkiye ile israil arasındaki ticaretin devam ettiği iddialarına yalanlama"
  ]
 }
