@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyede-uretilecek-dacia-strikerin-fiyati-belli-oldu-h1587202",
-   "https://www.ensonhaber.com/vergi-borcu-yapilandirma-2026-e-devlet-basvurusu-nasil-yapilacak-son-gun-ne-zaman-h1587203",
-   "https://www.ensonhaber.com/olumsuz-hava-deniz-ulasimini-vurdu-iste-1-aralik-iptal-edilen-vapur-seferleri-h1587204",
    "https://www.ensonhaber.com/kisin-arabaya-bir-kalip-sabun-koyuyorlar-iste-sebebi-h1587205",
    "https://www.ensonhaber.com/kamu-mali-raporlamasinda-yeni-donem-h1587206",
    "https://www.ensonhaber.com/karsta-kar-ve-tipi-etkili-oluyor-h1587207",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/basmati-baldo-siyah-en-saglikli-pirinc-bakin-hangisiymis-h1587696",
    "https://www.ensonhaber.com/taylandli-genc-babasini-bulmak-icin-turkiyeye-geldi-malatya-akcadag-suphesi-h1587697",
    "https://www.ensonhaber.com/antalyaspor-kupada-turladi-bursa-yildirim-spor-kulubunu-yendiler-h1587698",
-   "https://www.ensonhaber.com/eskisehirspor-turkiye-kupasinda-bodrum-fkyi-eledi-h1587699"
+   "https://www.ensonhaber.com/eskisehirspor-turkiye-kupasinda-bodrum-fkyi-eledi-h1587699",
+   "https://www.ensonhaber.com/denizlide-umreden-yeni-donen-aile-evinde-olu-bulundu-h1587700",
+   "https://www.ensonhaber.com/besiktas-dodi-lukebakio-ile-gorusme-gerceklestirdi-h1587701",
+   "https://www.ensonhaber.com/50-fidanla-basladi-15-bin-bitkiye-ulasti-simdi-hasadi-da-satisi-da-durmuyor-h1587702"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681253-istanbulda-yasayan-vatandas-aydindan-gelen-cezayi-gorunce-sasti-kaldi",
    "https://www.haber7.com/dunya/haber/3681255-hindistanda-korkunc-olay-tamir-edilen-yakit-tankeri-patladi-2-kisi-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681254-brent-petrolun-varili-9224-dolardan-islem-goruyor",
    "https://www.haber7.com/dunya/haber/3681256-oxford-2026nin-kelimesini-acikladi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681729-abd-ekonomisinden-kritik-istihdam-sinyali-ozel-sektorde-beklenen-artis-gelmedi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681731-euro-bolgesinde-issizlik-ekimde-yuzde-66ya-yukseldi",
    "https://www.haber7.com/dunya/haber/3681732-trumpin-goc-politikalari-nufusu-vurdu-tarihinde-ilki-yasayacak",
-   "https://www.haber7.com/guncel/haber/3681733-bmde-filistin-karari-tasariya-karsi-cikan-ulkeler-belli-oldu"
+   "https://www.haber7.com/guncel/haber/3681733-bmde-filistin-karari-tasariya-karsi-cikan-ulkeler-belli-oldu",
+   "https://www.haber7.com/seyahat/haber/3681734-palandoken-yeni-sezona-merhaba-dedi-pistler-kayak-tutkunlari-ile-doldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1958,8 +1958,6 @@
    "https://www.mynet.com/magazin/anne-yarisi-11-bolum-1-fragman-izle-ben-hamileyim-130100608167"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/yilin-son-mgk-toplantisi-bugun-masada-hangi-konular-var-1110596221.html",
-   "https://anlatilaninotesi.com.tr/20261126/altin-yeniden-3-bin-600-dolari-asti-yukselisin-onunde-uc-engel-1110596402.html",
    "https://anlatilaninotesi.com.tr/20261126/sampiyonlar-liginde-dort-galibiyet-uefa-ulke-puani-degisti-turkiye-kacinci-sirada-1110596658.html",
    "https://anlatilaninotesi.com.tr/20261126/spacexin-uzayda-veri-merkezi-kurmasina-onay-verildi-1-milyon-yapay-zekali-uydu-yorungeye-1110597643.html",
    "https://anlatilaninotesi.com.tr/20261126/fon-sorusturmasinda-kritik-gun-uc-isim-saat-1900da-konusacak-1110598193.html",
@@ -2457,7 +2455,9 @@
    "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1110757769.html",
    "https://anlatilaninotesi.com.tr/20261202/abdde-iki-camide-kundaklama-suphesi-faillerin-bulunmasi-icin-10-bin-dolar-odul-1110751894.html",
    "https://anlatilaninotesi.com.tr/20261202/ayda-tarim-icin-yeni-kesif-ay-topragi-benzeri-ortamda-patates-yetistirildi-1110752874.html",
-   "https://anlatilaninotesi.com.tr/20261202/super-kupanin-oynanacagi-statlar-aciklandi-1110758421.html"
+   "https://anlatilaninotesi.com.tr/20261202/super-kupanin-oynanacagi-statlar-aciklandi-1110758421.html",
+   "https://anlatilaninotesi.com.tr/20261202/soygu-nato-varolusunun-anlamini-yitirdi-1110758553.html",
+   "https://anlatilaninotesi.com.tr/20261202/uyku-apnesi-ve-horlama-tedavisinde-robotik-cerrahi-donemi-yeni-da-vinci-modeliyle-neler-degisiyor-1110758664.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2505,12 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "özgür özel sahte diplomalı adayını açıkladı ekrem imamoğlu",
-  "tügiadda yeni başkan aykut çakmaklı oldu iş dünyasına finansman mesajı",
-  "edirne sarayındaki dev restorasyonda son düzlüğe girildi",
-  "son dakika süper ligde yeni yayıncı belli oldu yayın hakkı 5 yıl daha bein sportsta",
-  "asra damga vuran tilavet onu gibisi gelmedi",
-  "yunanistan cumhurbaşkanı tasulas fener rum patrikhanesini ziyaret etti",
   "sahte gülümseme ters etki yaratabilir mutluluğu azaltıp öfkeyi artırıyor",
   "izmirde vicdan sızlatan olay otizmli çocuklara yönelik şiddetin görüntüleri ortaya çıktı",
   "yeşil altın vitamin deposu çıktı limona 60 kat birden fark attı",
@@ -4004,6 +3998,12 @@
   "denizlide umreden yeni dönen aile evinde ölü bulundu",
   "beşiktaş dodi lukebakio ile görüşme gerçekleştirdi",
   "süper kupanın oynanacağı statlar açıklandı",
-  "şoygu nato varoluşunun anlamını yitirdi"
+  "şoygu nato varoluşunun anlamını yitirdi",
+  "palandöken yeni sezona merhaba dedi pistler kayak tutkunları ile doldu",
+  "yüzlerce bozuk pekmezi vatandaşa yedireceklerdi hepsi imha edildi",
+  "fenerbahçede başakşehir maçı hazırlıkları bugün de sürdü",
+  "suriyenin ankara büyükelçiliği 14 yıl aradan sonra yeniden açıldı",
+  "50 fidanla başladı 15 bin bitkiye ulaştı şimdi hasadı da satışı da durmuyor",
+  "uyku apnesi ve horlama tedavisinde robotik cerrahi dönemi yeni da vinci modeliyle neler değişiyor"
  ]
 }
