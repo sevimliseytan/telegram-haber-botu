@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vergi-borclarina-72-ay-taksit-imkani-faiz-yuzde-18e-dusuyor-h1587184",
-   "https://www.ensonhaber.com/annelerinden-7-bin-yillik-miras-kaldi-basinda-nobet-tutuyorlar-h1587185",
-   "https://www.ensonhaber.com/app-storeda-6-ay-boyunca-casus-yazilim-barindiran-uygulama-ortaya-cikti-h1587186",
    "https://www.ensonhaber.com/hatayda-su-dolu-kuyuya-dusen-4-yasindaki-nefesin-beyin-olumu-gerceklesti-h1587187",
    "https://www.ensonhaber.com/samsunda-apartmanin-altindan-gecen-sokak-manzarasindan-deniz-gorunuyor-h1587188",
    "https://www.ensonhaber.com/demet-akalina-okan-kurt-seninle-evlenmez-demisti-alisandan-aciklama-geldi-h1587189",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/erzurumspor-fk-kahramanmaras-istiklalsporu-kupanin-disina-itti-h1587678",
    "https://www.ensonhaber.com/elektrikli-mercedes-benz-gla-200-amg-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1587679",
    "https://www.ensonhaber.com/galatasaray-rizespor-macinin-hazirliklarina-basladi-70900-h1587680",
-   "https://www.ensonhaber.com/antalyada-otelden-4-milyon-liralik-malzeme-calindi-guvenlik-gorevlisi-ile-arkadasi-tutukla-h1587681"
+   "https://www.ensonhaber.com/antalyada-otelden-4-milyon-liralik-malzeme-calindi-guvenlik-gorevlisi-ile-arkadasi-tutukla-h1587681",
+   "https://www.ensonhaber.com/aydinda-beynine-pihti-atan-14-yasindaki-cocuk-hayatini-kaybetti-h1587682",
+   "https://www.ensonhaber.com/giresun-sanayispor-cikisa-gecmeyi-hedefliyor-h1587683",
+   "https://www.ensonhaber.com/super-kupa-maclarinin-stadyumlari-belli-oldu-h1587684"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681240-irakta-neler-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681239-dolar-ve-euro-gune-kac-tlden-basladi-iste-guncel-fiyatlar",
    "https://www.haber7.com/dunya/haber/3681241-ziyaretten-5-gun-sonra-devreye-girdi-libya-turkiye-iliskilerinde-kritik-adim",
    "https://www.haber7.com/dunya/haber/3681244-tarihe-gecen-anlasma-trump-ve-aliyev-imzalayacak-abdden-bir-ilk",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/turkiye-kupasi/haber/3681716-turkiye-kupasinda-9-gollu-cilgin-mac",
    "https://www.haber7.com/guncel/haber/3681655-son-dakika-erdogan-ile-dem-parti-heyetinin-gorusmesi-sona-erdi",
    "https://www.haber7.com/guncel/haber/3681717-feto-uyeliginden-araniyordu-kiskivrak-yakalandi",
-   "https://www.haber7.com/guncel/haber/3681718-iletisim-baskani-durandan-bati-seriadaki-kilise-saldirilarina-tepki"
+   "https://www.haber7.com/guncel/haber/3681718-iletisim-baskani-durandan-bati-seriadaki-kilise-saldirilarina-tepki",
+   "https://www.haber7.com/guncel/haber/3681720-15-yil-kesinlesmis-cezasi-bulunan-sahis-polisten-kacamadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2505,9 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "emre belözoğlunun yüzünü güldüren gelişme yıldız isim aylar sonra antrenmana çıktı",
-  "türkiyenin ham çelik üretimi 332 milyon tona ulaştı",
-  "ricky gervaisin servetindeki dudak uçuklatan artış kazancının sırrı ortaya çıktı",
   "türkiş açıkladı açlık sınırı 39 bin 508 liraya yoksulluk sınırı 128 bin 690 liraya yükseldi",
   "kades ile 2026 yılında yaklaşık 2 bin 400 ihbar",
   "gaziantepte amatör maçta hakemlere saldırı o anlar kamerada",
@@ -4004,6 +4001,9 @@
   "antalyada otelden 4 milyon liralık malzeme çalındı güvenlik görevlisi ile arkadaşı tutuklandı",
   "aydında beynine pıhtı atan 14 yaşındaki çocuk hayatını kaybetti",
   "giresun sanayispor çıkışa geçmeyi hedefliyor",
-  "cumhurbaşkanı erdoğan dem parti heyetini kabul etti"
+  "cumhurbaşkanı erdoğan dem parti heyetini kabul etti",
+  "15 yıl kesinleşmiş cezası bulunan şahıs polisten kaçamadı",
+  "iki ili birbirine bağlayan kara yolu ulaşıma kapatıldı",
+  "süper kupa maçlarının stadyumları belli oldu"
  ]
 }
