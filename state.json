@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abden-417-urune-karbon-duzenlemesi-h1587234",
-   "https://www.ensonhaber.com/huawei-watch-airin-turkiye-satis-tarihi-belli-oldu-h1587235",
    "https://www.ensonhaber.com/turk-dunyasi-edebiyat-odulleri-3-aralikta-ankarada-h1587236",
    "https://www.ensonhaber.com/melek-mosso-ispanyol-sevgilisiyle-poz-verdi-h1587237",
    "https://www.ensonhaber.com/kizilcik-serbetinin-firazii-bakin-hangi-diziden-cikti-imajiyla-dikkat-cekti-h1587238",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbul-valiliginden-karaya-oturan-gemideki-calismalarla-ilgili-aciklama-h1587728",
    "https://www.ensonhaber.com/alparslan-bayraktar-turkiye-dogalgazda-avrupanin-en-ucuz-3uncu-ulkesi-h1587729",
    "https://www.ensonhaber.com/real-madrid-deplasmanda-real-sociedadi-farkli-gecti-arda-guler-sov-yapti-h1587730",
-   "https://www.ensonhaber.com/sakaryada-kacak-ve-sahte-alkol-operasyonu-5-gozalti-h1587731"
+   "https://www.ensonhaber.com/sakaryada-kacak-ve-sahte-alkol-operasyonu-5-gozalti-h1587731",
+   "https://www.ensonhaber.com/budoda-12-sefer-iptal-edildi-h1587732",
+   "https://www.ensonhaber.com/abdde-silahli-saldiri-2-cocuk-ve-1-polis-oldu-h1587733"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -1960,7 +1960,6 @@
    "https://www.mynet.com/magazin/gulse-birsel-sozunu-sakinmadi-avrupa-yakasi-ndan-ornek-verdi-130100608173"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/istanbula-sibirya-soguklari-geliyor-akom-tarih-verdi-sicaklik-2-dereceye-dusecek-1110605833.html",
    "https://anlatilaninotesi.com.tr/20261126/kongo-demokratik-cumhuriyetinde-ebola-salgini-buyuyor-can-kaybi-6-bine-yaklasti-1110605498.html",
    "https://anlatilaninotesi.com.tr/20261126/aymden-ekrem-imamoglunun-basvurusuna-ret-1110606310.html",
    "https://anlatilaninotesi.com.tr/20261126/trumptan-jensen-huanga-af-sinyali-abdnin-nvidiaya-ortak-olmasi-gundemde-1110606513.html",
@@ -2459,7 +2458,8 @@
    "https://anlatilaninotesi.com.tr/20261202/zaharovadan-macron-burnham-gorusmesinin-dokumune-tepki-sinirlari-asan-sovenizm-1110768385.html",
    "https://anlatilaninotesi.com.tr/20261202/spkden-fon-sorusturmasi-kapsaminda-dolandiricilik-uyarisi-1110768504.html",
    "https://anlatilaninotesi.com.tr/20261202/macron-burnham-gorusmesine-atfedilen-dokumde-orbana-yonelik-operasyon-sozleri-1110768651.html",
-   "https://anlatilaninotesi.com.tr/20261202/vali-gulden-sariyerde-karaya-oturan-gemiyle-ilgili-aciklama-hava-sartlari-kurtarmaya-cok-elverisli-1110768788.html"
+   "https://anlatilaninotesi.com.tr/20261202/vali-gulden-sariyerde-karaya-oturan-gemiyle-ilgili-aciklama-hava-sartlari-kurtarmaya-cok-elverisli-1110768788.html",
+   "https://anlatilaninotesi.com.tr/20261202/fransada-siber-saldiri-bankada-veri-sizintisi-yasandi-1110769103.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2507,7 +2507,6 @@
   ]
  },
  "recent_titles": [
-  "neolokalde uluslararası gastronomi buluşması",
   "profesörü yapay zeka ile taklit ettiler sahte reklamda oynattılar",
   "teskten esnaf borçları için ödenebilir yapılandırma talebi",
   "egm telefon dolandırıcılığına karşı uyarı yayınladı",
@@ -4006,6 +4005,7 @@
   "real madrid deplasmanda real sociedadı farklı geçti arda güler şov yaptı",
   "sakaryada kaçak ve sahte alkol operasyonu 5 gözaltı",
   "abdde silahlı saldırı 2 çocuk ve 1 polis öldü",
-  "vali gülden sarıyerde karaya oturan gemiyle ilgili açıklama hava şartları kurtarmaya çok elverişli değil"
+  "vali gülden sarıyerde karaya oturan gemiyle ilgili açıklama hava şartları kurtarmaya çok elverişli değil",
+  "fransada siber saldırı bankada veri sızıntısı yaşandı"
  ]
 }
