@@ -253,12 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-beyoglunda-metruk-binada-yangin-cikti-h1587148",
-   "https://www.ensonhaber.com/istanbul-beykozda-trafikte-kavga-eden-suruculere-360-bin-lira-ceza-kesildi-h1587149",
-   "https://www.ensonhaber.com/750-bin-tlye-estetik-yaptiran-survivor-nagihandan-gecim-sikintisi-itirafi-h1587150",
-   "https://www.ensonhaber.com/gaziantepte-park-halindeki-tira-carpan-tirin-surucusu-oldu-h1587151",
-   "https://www.ensonhaber.com/demet-senerin-gurur-gozyaslari-oglu-omere-sarilip-agladi-h1587152",
-   "https://www.ensonhaber.com/derya-ulug-ve-asil-gok-dugun-fotograflarini-paylasti-cok-mutluyuz-h1587153",
    "https://www.ensonhaber.com/istanbul-uskudarda-trafikte-saldirgan-davranislarda-bulunan-surucuye-ceza-h1587154",
    "https://www.ensonhaber.com/fenomen-danla-bilicin-evine-izinsiz-girmeye-calistilar-sizi-rezil-etmekle-kalmam-h1587155",
    "https://www.ensonhaber.com/borsa-istanbulda-yuzde-5-yukselise-devre-kesici-karari-h1587156",
@@ -752,7 +746,13 @@
    "https://www.ensonhaber.com/demet-akalin-yillar-sonra-gelen-itiraf-hande-ile-aramizi-sinan-bozdu-h1587642",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-takiyyuddin-rasid-sempozyumuna-video-mesaj-gonderdi-h1587643",
    "https://www.ensonhaber.com/ford-almanyadaki-100-yillik-fabrikasini-kapatiyor-elektrikli-capri-ve-explorer-uretimi-son-h1587644",
-   "https://www.ensonhaber.com/2-ay-cukura-gomduler-simdi-tezgaha-doktuler-kilosu-200-tl-h1587645"
+   "https://www.ensonhaber.com/2-ay-cukura-gomduler-simdi-tezgaha-doktuler-kilosu-200-tl-h1587645",
+   "https://www.ensonhaber.com/rusya-butcesinde-savunma-ve-guvenlige-yuzde-44-pay-h1587646",
+   "https://www.ensonhaber.com/adanada-husumetlilerinin-evini-kursunladi-h1587647",
+   "https://www.ensonhaber.com/cumartesi-gunlerinin-favori-dizisi-ekranlara-veda-ediyor-iste-final-tarihi-h1587648",
+   "https://www.ensonhaber.com/mesut-ozilden-arda-gulere-ovguler-h1587649",
+   "https://www.ensonhaber.com/gazzede-hayatini-kaybedenlerin-sayisi-74-bin-808e-yukseldi-h1587650",
+   "https://www.ensonhaber.com/kanser-teshisi-aldi-evde-sabun-uretmeye-basladi-simdi-siparislere-yetisemiyor-h1587651"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681201-sanliurfada-kanli-pusu-kursun-yagdirdilar-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3681202-vali-tulaya-huzunlu-veda-halk-gozyaslari-ve-alkislarla-ugurladi",
-   "https://www.haber7.com/dunya/haber/3681203-israilliler-kiliseyi-atese-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681204-son-dakika-haberi-benzin-ve-motorine-otv-zammi-yeni-fiyatlar-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681205-egitime-yogun-kar-engeli-1-ilde-ve-3-ilcede-okullar-tatil-edildi",
    "https://www.haber7.com/guncel/haber/3681206-ziraat-bankasi-ambleminin-tasarimcisi-vefat-etti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/denizli/3681684-denizlide-bir-kadin-16-yasindaki-oglunu-bogarak-oldurdu",
    "https://spor.haber7.com/fenerbahce/haber/3681685-uefadan-fenerbahceye-sampiyonlar-ligi-faturasi-taraftarlara-uyari",
    "https://www.haber7.com/dunya/haber/3681686-gkry-lideri-hristodulidis-ingiliz-usleri-kibristan-cekilmeli-natoya-katilmaya-haziriz",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681687-turkcelle-cdpden-cifte-a-notu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681687-turkcelle-cdpden-cifte-a-notu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681688-market-posetlerine-zam-geliyor-iste-konusulan-rakamlar",
+   "https://www.haber7.com/guncel/haber/3681689-giresunda-ayi-panigi-vatandaslarin-arasindan-kosarak-gecti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681691-emekli-maaslarinda-yeni-model-masada-kok-ayliklar-nasil-degisecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2501,9 +2501,6 @@
   ]
  },
  "recent_titles": [
-  "ahmet türk ömrümün sonlarındayım diyerek tek arzusunu açıkladı",
-  "kırmızı bültenle ve ulusal seviyede aranan 8 suçlu türkiyeye getirildi",
-  "samsunda trafikte çıkan tartışmada iki sürücü yaralandı",
   "kassoum ouattaranın hareketi yayılmaya başladı",
   "tuncelide 21 köy yolu ulaşıma kapandı",
   "nevşehirde sobadan sızan gazdan zehirlendiler 1 kişi öldü 3 kişi hastaneye kaldırıldı",
@@ -4000,6 +3997,9 @@
   "2 ay çukura gömdüler şimdi tezgaha döktüler kilosu 200 tl",
   "adanada husumetlilerinin evini kurşunladı",
   "mesut özilden arda gülere övgüler",
-  "gazzede hayatını kaybedenlerin sayısı 74 bin 808e yükseldi"
+  "gazzede hayatını kaybedenlerin sayısı 74 bin 808e yükseldi",
+  "emekli maaşlarında yeni model masada kök aylıklar nasıl değişecek",
+  "türk telekom mekanların sesi oluyor kültürel mirasa erişimde engelleri kaldırıyor",
+  "kanser teşhisi aldı evde sabun üretmeye başladı şimdi siparişlere yetişemiyor"
  ]
 }
