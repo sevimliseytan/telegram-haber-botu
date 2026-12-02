@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-insaat-firmasinin-kapattigi-sokaktaki-yangina-itfaiye-yuruyerek-ulasti-h1587102",
-   "https://www.ensonhaber.com/sanliurfada-evinin-onunde-silahla-saldiriya-ugrayan-adam-hayatini-kaybetti-h1587103",
-   "https://www.ensonhaber.com/ernest-muci-takim-olarak-gelistigimizi-dusunuyorum-h1587104",
    "https://www.ensonhaber.com/melih-kabasakal-cok-iyi-mucadele-ettik-ve-kazandik-h1587105",
    "https://www.ensonhaber.com/milli-egitim-akademisine-450-sozlesmeli-egitim-personeli-alinacak-h1587106",
    "https://www.ensonhaber.com/fabinho-zor-bir-mac-olacagini-biliyorduk-h1587107",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/abdde-groka-cocuk-istismari-davasi-h1587597",
    "https://www.ensonhaber.com/palandokende-kayak-sezonu-basladi-ilk-gun-teleferik-ucretsiz-h1587598",
    "https://www.ensonhaber.com/trakya-soguk-havanin-etkisi-altinda-h1587599",
-   "https://www.ensonhaber.com/esref-tekten-ilk-fragman-esref-ile-kadirin-hikayesi-en-basa-donuyor-h1587600"
+   "https://www.ensonhaber.com/esref-tekten-ilk-fragman-esref-ile-kadirin-hikayesi-en-basa-donuyor-h1587600",
+   "https://www.ensonhaber.com/yapay-zeka-yardimiyla-riemann-hipotezi-cozuldu-milyon-dolarlik-odul-tartismasi-basladi-h1587601",
+   "https://www.ensonhaber.com/balikesirde-yasli-vatandas-yanarak-can-verdi-h1587596",
+   "https://www.ensonhaber.com/ruttede-rusyaya-nato-mesaji-kirmizi-cizgilerimizi-biliyorlar-h1587602"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3681173-thomas-reistan-galibiyet-yorumu",
-   "https://spor.haber7.com/besiktas/haber/3681167-derbide-tartismali-pozisyonlar-besiktastan-iki-penalti-itirazi",
    "https://www.haber7.com/guncel/haber/3681174-ceza-ve-tevkifevleri-genel-mudurlugunden-imamoglu-aciklamasi",
    "https://www.haber7.com/dunya/haber/3681175-son-dakika-iranin-iki-bolgesinde-pes-pese-patlama-meydana-geldi",
    "https://www.haber7.com/guncel/haber/3681176-milli-egitim-akademisine-450-sozlesmeli-personeli-alinacak",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681641-fitchten-enflasyon-ve-rezerv-uyarisi",
    "https://www.haber7.com/guncel/haber/3681643-silifke-belediyesine-yonelik-iddianamede-gelisme-mustafa-turguta-229-yil-hapis-talebi",
    "https://www.haber7.com/guncel/haber/3681642-turan-taskin-ozerin-imamoglunun-vub-diplomasi-oncesinde-tbmmde-kurdugu-tezgah",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681644-turkiye-lngde-bolgesel-merkez-olmaya-hazirlaniyor-depolama-kapasitesinde-dev-hedef"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681644-turkiye-lngde-bolgesel-merkez-olmaya-hazirlaniyor-depolama-kapasitesinde-dev-hedef",
+   "https://spor.haber7.com/spor/haber/3681645-pat-nevinden-yillar-sonra-soke-eden-adnan-polat-iddiasi-hakem-bizde-sozu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681647-baskan-erdogandan-vergi-borclari-ve-enerji-destegi-aciklamasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2496,12 +2496,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda masaj salonlarına fuhuş operasyonu 21 gözaltı",
-  "dirk kuytın yeni takımı resmen açıklandı",
-  "tamirci dükkanında kaçak elektrikle kripto para üretildiği ortaya çıktı olağan dışı elektrik tüketimi ele verdi",
-  "damla ersubaşının eski eşi paylaşımıyla gündem oldu darısı eski eşimin başına",
-  "hakişten türkiş ve diske asgari ücrette bir olma çağrısı",
-  "japon prensten emeklilik yaşı çıkışı hanedan için de olmalı",
   "dirk kuyttan sürpriz tercih işte yeni takımı",
   "kemer ve şarj kablosuyla şiddete uğramıştı davada gerekçeli karar açıklandı",
   "zeynep mestan yönetimindeki turgutluspor ilk maçında farka koştu",
@@ -3995,6 +3989,12 @@
   "eşref tekten ilk fragman eşref ile kadirin hikayesi en başa dönüyor",
   "yapay zeka yardımıyla riemann hipotezi çözüldü milyon dolarlık ödül tartışması başladı",
   "yasemin ergeneyi kızları ela ve emine yalnız bırakmadı sosyal medya onları konuşuyor",
-  "kremlin moskova avrupada militarizasyon sürecinin hızlandığına dikkat çekiyor"
+  "kremlin moskova avrupada militarizasyon sürecinin hızlandığına dikkat çekiyor",
+  "başkan erdoğandan vergi borçları ve enerji desteği açıklaması",
+  "ruttede rusyaya nato mesajı kırmızı çizgilerimizi biliyorlar",
+  "gana merkez bankası paraya yanlış portre bastı",
+  "uğur mumcu sukastı davasında mossad ve fetö izi",
+  "cumhurbaşkanı erdoğandan muhalefete diploma tepkisi bu milleti asla kandıramazsınız",
+  "zerenspor cev kupasında 8li finallere yükseldi"
  ]
 }
