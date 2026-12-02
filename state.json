@@ -253,13 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/samsunda-trafikte-cikan-tartismada-iki-surucu-yaralandi-h1586980",
-   "https://www.ensonhaber.com/kassoum-ouattaranin-hareketi-yayilmaya-basladi-h1586981",
-   "https://www.ensonhaber.com/tuncelide-21-koy-yolu-ulasima-kapandi-h1586982",
-   "https://www.ensonhaber.com/nevsehirde-sobadan-sizan-gazdan-zehirlendiler-1-kisi-oldu-3-kisi-hastaneye-kaldirildi-h1586983",
-   "https://www.ensonhaber.com/trump-yeni-hukumet-kurulmadan-israil-irana-saldiri-baslatmamali-h1586984",
-   "https://www.ensonhaber.com/kutahyada-kacak-kazi-yapan-11-supheli-yakalandi-h1586985",
-   "https://www.ensonhaber.com/aziz-yildirim-sezon-sonunda-cocuklar-mutlu-olacak-h1586986",
    "https://www.ensonhaber.com/sivasta-13-yasindaki-cocuk-15-basibos-kopegin-saldirisina-ugrayarak-agir-yaralandi-h1586987",
    "https://www.ensonhaber.com/danilo-zannadan-aciklama-geldi-eski-esimle-bir-sorunum-yok-h1586989",
    "https://www.ensonhaber.com/mustafa-armagan-sivas-kongresinin-sultah-vahdettine-telgrafini-anlatti-h1586988",
@@ -752,7 +745,14 @@
    "https://www.ensonhaber.com/istanbul-bogazinda-17-donum-denizin-sahipleri-araniyor-son-6-ay-h1587473",
    "https://www.ensonhaber.com/panda-diplomasisi-cin-fransaya-iki-tane-gonderecek-h1587474",
    "https://www.ensonhaber.com/ahmet-cakar-besiktaslilarin-kendisine-yaptigi-tezahurat-hakkinda-konustu-h1587475",
-   "https://www.ensonhaber.com/ankarada-kar-esareti-yavasin-tum-yollar-acik-paylasimina-tepki-yagdi-h1587477"
+   "https://www.ensonhaber.com/ankarada-kar-esareti-yavasin-tum-yollar-acik-paylasimina-tepki-yagdi-h1587477",
+   "https://www.ensonhaber.com/hatayda-sahte-etiketli-7-bucuk-milyon-tllik-vurgunu-polis-ortaya-cikardi-h1587476",
+   "https://www.ensonhaber.com/tuzlu-kahvede-feryalden-veda-nebahat-cehre-diziden-ayrildi-mi-h1587478",
+   "https://www.ensonhaber.com/turkiye-kupasinda-4-tur-ilk-gununde-8-mac-oynandi-h1587479",
+   "https://www.ensonhaber.com/ankarada-kar-yagisi-etkisini-surduruyor-h1587480",
+   "https://www.ensonhaber.com/soguk-havalar-komur-satislarini-hareketlendirdi-h1587481",
+   "https://www.ensonhaber.com/istanbulda-kar-yagisi-etkisini-gosterdi-h1587482",
+   "https://www.ensonhaber.com/bursada-dondurucu-soguga-aldiris-etmeden-denize-girdi-h1587483"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681086-islami-secen-abdli-sporcu-keyen-lage-ilk-kez-turkiyede-tanistim",
-   "https://www.haber7.com/ulkede-bugun/haber/3681035-siparisini-goturdugu-kadini-yumruklayan-kuryenin-ifadesi-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3681087-los-angeles-depreminin-ardindan-frank-hoogerbeetstan-turkiye-uyarisi-3-sehir-siraladi",
    "https://www.haber7.com/guncel/haber/3681088-ormanlik-alanda-korkunc-olay-27-yasindaki-genc-olu-bulundu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681089-manchester-citynin-yildizi-hocasina-tepki-gosterdi-arsenal-macinda-kadro-disi-kaldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3681526-kazakistanda-lokomotif-otobuse-carpti-gozunu-telefondan-ayirmadi-raylara-daldi",
    "https://www.haber7.com/guncel/haber/3681528-engelli-haklari-ve-erisilebilirlik-bakanligi",
    "https://www.haber7.com/dunya/haber/3681529-japonya-gec-kalmasinin-bedelini-pahali-odeyecek",
-   "https://spor.haber7.com/galatasaray/haber/3681530-bilinmezlik-sona-erdi-victor-osimhenin-donus-maci-belli-oldu"
+   "https://spor.haber7.com/galatasaray/haber/3681530-bilinmezlik-sona-erdi-victor-osimhenin-donus-maci-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3681531-prof-dr-saffet-kose-kaliteli-bir-hayatin-bes-kriteri-vardir",
+   "https://www.haber7.com/guncel/haber/3681533-istanbul-dahil-19-ilde-yasayanlar-dikkat-meteoroloji-tek-tek-uyardi-kuvvetli-geliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1942,7 +1942,6 @@
    "https://www.mynet.com/magazin/madonna-68-yasinda-curetkar-pozlariyla-gundemde-ben-cinsel-biriyim-130100608116"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/avrupa-havacilik-sektorunde-agir-kayiplar-hisseler-ve-karlar-sert-dustu-1110580667.html",
    "https://anlatilaninotesi.com.tr/20261125/abdden-vatandaslarina-iran-uyarisi-ulkeyi-derhal-terk-edin-1110582681.html",
    "https://anlatilaninotesi.com.tr/20261125/cumhurbaskani-erdogan-halife-hafteri-kabul-etti-1110584942.html",
    "https://anlatilaninotesi.com.tr/20261125/putin-rusya-enerji-teknolojilerini-brunei-ile-paylasmaya-hazir-1110585741.html",
@@ -2441,7 +2440,8 @@
    "https://anlatilaninotesi.com.tr/20261202/canakkale-bogazinda-dev-tanker-operasyonu-gemi-kurtarildi-1110739589.html",
    "https://anlatilaninotesi.com.tr/20261202/medvedcuk-fransa-almanyayi-moskovayi-kiskirtmakla-suclarken-rusyaya-yonelik-saldirilara-dogrudan-1110738724.html",
    "https://anlatilaninotesi.com.tr/20261202/antik-cagdan-gunumuze-koleligin-tarihi-ve-modern-kolelik-gercegi-kolelik-tarihe-karisti-mi--1110720178.html",
-   "https://anlatilaninotesi.com.tr/20261202/mhpli-yildizdan-dokunulmazlik-mesaji-demokratik-temsilin-hayata-gecirilmesinde-oldukca-onemli-1110739766.html"
+   "https://anlatilaninotesi.com.tr/20261202/mhpli-yildizdan-dokunulmazlik-mesaji-demokratik-temsilin-hayata-gecirilmesinde-oldukca-onemli-1110739766.html",
+   "https://anlatilaninotesi.com.tr/20261202/kar-tatili-haberleri-pes-pese-geldi-2-aralik-carsamba-hangi-illerde-okullar-tatil-1110740354.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2488,17 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "sanchez dönemi bitti başbakan olması beklenen feijoonun hürjet ve kaan çıkışı gündem oldu",
-  "motosiklet kazasında 2 çocuk hayatını kaybetti",
-  "kim jongun çini ziyaret edecek",
-  "meteorolojinin haritası sarıya döndü türkiyeyi sert bir gün bekliyor istanbul dahil 14 şehirde risk var",
-  "iranın güvenlik yönetiminde kritik atama safaviye yeni görev verildi",
-  "yeni partiden teklif gitti imamoğlu varsa ben yokum diyerek reddetti",
-  "alskada art arda 75 ve 72 büyüklüğünde depremler tsunami uyarısı",
-  "sıla ve ilker kaleli neden ayrıldı önce evleri ayırdılar",
-  "şanlıurfada patlamalar yaşanan trafo alev aldı",
-  "istanbulda fırtına deniz ulaşımını vurdu bazı seferler iptal",
-  "peker açıkalından olay gülse birsel açıklaması sarı bir yılan vardı",
   "29 kasım masterchefte elenen isim şadi oldu sosyal medya karıştı",
   "danilo zanna eski eşiyle kavga etti mi iddiaları yalanladı",
   "lavrovdan abye ukrayna tepkisi yıllarca krizi körüklediler şimdi barış masasında yer istiyorlar",
@@ -3987,6 +3976,17 @@
   "türkiye kupasında 4 tur ilk gününde 8 maç oynandı",
   "ankarada kar yağışı etkisini sürdürüyor",
   "soğuk havalar kömür satışlarını hareketlendirdi",
-  "istanbulda kar yağışı etkisini gösterdi"
+  "istanbulda kar yağışı etkisini gösterdi",
+  "istanbul dahil 19 ilde yaşayanlar dikkat meteoroloji tek tek uyardı kuvvetli geliyor",
+  "sıfır motosikleti hasarlı alan vatandaş duruma isyan etti",
+  "bakanlıktan kritik uyarı senedin üzerinde o yazı yoksa kesinlikle imza atmayın",
+  "sarıyerde kargo gemisi karaya oturdu tahliye ediliyorlar",
+  "yüzde 90 yerli sar6 türk mühendislerden enkaz altında hayat kurtaracak teknoloji",
+  "oscar ödüllü ingiliz aktör michael caine hayatını kaybetti",
+  "bursada dondurucu soğuğa aldırış etmeden denize girdi",
+  "mehmet şimşek msci heyetiyle görüştü sermaye piyasası kanununda cezalar artırılacak",
+  "fenerbahçe ve trabzonspor taraftar gruplarından ortak çağrı",
+  "fbidan siber tehditlere karşı countershift kampanyası",
+  "kar tatili haberleri peş peşe geldi 2 aralık çarşamba hangi illerde okullar tatil"
  ]
 }
