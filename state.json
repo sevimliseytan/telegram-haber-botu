@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-h1587113",
-   "https://www.ensonhaber.com/besiktastan-galatasaray-derbisinde-penalti-beklentisi-h1587114",
-   "https://www.ensonhaber.com/elazigda-minibus-ile-otomobil-carpisti-10-kisi-yaralandi-h1587115",
-   "https://www.ensonhaber.com/kirklarelinde-3-ilcede-kar-tatili-h1587116",
    "https://www.ensonhaber.com/diyarbakirda-panelvanin-carptigi-inek-telef-oldu-h1587117",
    "https://www.ensonhaber.com/istanbulda-3-cocugun-supheli-olumune-iliskin-1-kisi-tutuklandi-h1587118",
    "https://www.ensonhaber.com/13-hafta-sona-erdi-super-ligde-gorunum-h1587119",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/susuz-yazin-bahari-lizge-comertin-degisimi-eski-hali-ortaya-cikti-h1587607",
    "https://www.ensonhaber.com/trabzonspor-savunmada-guven-veriyor-h1587608",
    "https://www.ensonhaber.com/istanbulda-gizli-buzlanma-nedeniyle-4-arac-kaza-yapti-h1587609",
-   "https://www.ensonhaber.com/serkan-kalemciler-yazdi-yeni-partiye-cok-bile-h1587610"
+   "https://www.ensonhaber.com/serkan-kalemciler-yazdi-yeni-partiye-cok-bile-h1587610",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-dem-parti-imrali-heyetiyle-gorusecek-h1587611",
+   "https://www.ensonhaber.com/yapay-zeka-pazari-medya-ve-eglencede-47-kat-buyuyecek-h1587612",
+   "https://www.ensonhaber.com/afyonkarahisarda-barinaga-girip-sokak-kopeklerini-salan-2-kisi-gozaltinda-h1587613",
+   "https://www.ensonhaber.com/androidin-aralik-guncellemesi-yayinda-tap-to-share-yeni-telefonlara-geliyor-h1587614"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681179-israilden-ispanyaya-bomba-mesaj-pedro-sanchez-devrildi-tel-aviv-harekete-gecti",
    "https://spor.haber7.com/besiktas/haber/3681181-besiktasin-yildizlarinin-derbi-uzuntusu-biz-hak-etmistik",
    "https://spor.haber7.com/besiktas/haber/3681167-derbinin-onune-gecen-pozisyonlar-iki-kez-penalti-beklediler",
    "https://www.haber7.com/guncel/haber/3681183-radyo-7nin-aci-gunu-kaan-ozdemir-hayatini-kaybetti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3681648-her-sabah-yiyin-beyni-inanilmaz-kuvvetlendiriyor-aninda-etki-ediyor",
    "https://www.haber7.com/ulkede-bugun/haber/3681650-elazigda-ayni-hastalik-iki-kardesi-13-yil-arayla-hayattan-kopardi",
    "https://www.haber7.com/elazig/3681650-elazigda-ayni-hastalik-iki-kardesi-13-yil-arayla-hayattan-kopardi",
-   "https://www.haber7.com/medya/haber/3681653-kalbim-sana-emanette-raninin-cezasi-belli-oldu-ikbal-nasil-cozum-bulacak"
+   "https://www.haber7.com/medya/haber/3681653-kalbim-sana-emanette-raninin-cezasi-belli-oldu-ikbal-nasil-cozum-bulacak",
+   "https://spor.haber7.com/spor/haber/3681645-iskoc-efsaneden-yillar-sonra-buyuk-iddia-adnan-polat-hakem-bizden-dedi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2498,12 +2498,6 @@
   ]
  },
  "recent_titles": [
-  "savaş ve krizlere rağmen durmadı ihracat rekorla 4134 milyar dolara koşuyor",
-  "lapa lapa kar bekleniyor tarih verildi",
-  "türkiyenin büyüme rakamları yarın açıklanacak",
-  "antalyada suyun ıslattığı yolda kontrolden çıkan motosiklet sürücüsü yaralandı",
-  "ekrem imamoğlunun diploma skandalına soruşturma başlatıldı",
-  "eski eşe mesajları ifşalanmıştı danilo zanna olayı anlattı",
   "israilde idam yasası ilk kez uygulanacak bir filistinli için idam talebi",
   "tekirdağda halıya sarılı erkek cesedi bulundu 2 gözaltı",
   "istanbul trafiğine nefes aldıracak dev tünel türkiyenin en uzun 4 tüneli olacak",
@@ -3997,6 +3991,12 @@
   "cumhurbaşkanı erdoğan dem parti imralı heyetiyle görüşecek",
   "yapay zeka pazarı medya ve eğlencede 47 kat büyüyecek",
   "afyonkarahisarda barınağa girip sokak köpeklerini salan 2 kişi gözaltında",
-  "ispanyada radikal sağın yükselişi yeni dönemin habercisi göç ve filistin politikası değişebilir mi"
+  "ispanyada radikal sağın yükselişi yeni dönemin habercisi göç ve filistin politikası değişebilir mi",
+  "iskoç efsaneden yıllar sonra büyük iddia adnan polat hakem bizden dedi",
+  "sel sularına kapılan otomobil 9 gün sonra bulundu",
+  "bilmezler ki kalbimdesinde yıllardır biriken öfke ikiliye neler yaptıracak",
+  "nvidia ceosu huangın 12 saatlik ifadesinde çin itirafı",
+  "paraya yanlış portre bastılar kendisinden çok kardeşine benziyor",
+  "androidin aralık güncellemesi yayında tap to share yeni telefonlara geliyor"
  ]
 }
