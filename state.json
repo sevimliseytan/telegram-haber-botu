@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mehmet-simsekin-londra-gundeminde-msci-var-h1586946",
-   "https://www.ensonhaber.com/kocaeli-gebzede-mezarliklar-dijital-ortama-tasindi-h1586947",
-   "https://www.ensonhaber.com/manisada-iki-ev-alevlere-teslim-oldu-1-yarali-h1586948",
-   "https://www.ensonhaber.com/kars-beyaz-ortusunu-giydi-h1586949",
-   "https://www.ensonhaber.com/asgari-ucrette-gozler-gecen-yil-gorusmelere-katilmayan-turk-iste-h1586950",
    "https://www.ensonhaber.com/lapa-lapa-kar-bekleniyor-tarih-verildi-h1586951",
    "https://www.ensonhaber.com/turkiyenin-buyume-rakamlari-yarin-aciklanacak-64307-h1586952",
    "https://www.ensonhaber.com/eski-ese-mesajlari-ifsalanmisti-danilo-zanna-olayi-anlatti-h1586953",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/erzurumun-tarihi-yapilari-kar-altinda-h1587440",
    "https://www.ensonhaber.com/kanada-disisleri-bakanligi-sistemine-siber-saldiri-125-bin-dosya-calindi-h1587441",
    "https://www.ensonhaber.com/karsta-690-ogrenciye-akran-zorbaligi-egitimi-verildi-h1587442",
-   "https://www.ensonhaber.com/dolar-160-yeni-asti-h1587443"
+   "https://www.ensonhaber.com/dolar-160-yeni-asti-h1587443",
+   "https://www.ensonhaber.com/pantone-2027-yilinin-rengini-acikladi-aqua-splash-h1587444",
+   "https://www.ensonhaber.com/abd-cin-uzayda-silah-testi-yapti-h1587445",
+   "https://www.ensonhaber.com/kayseride-ekiplerin-dur-ihtarina-uymayan-alkollu-surucu-kaza-yapti-h1587446",
+   "https://www.ensonhaber.com/hakan-calhanoglunun-mac-tarzi-dikkat-cekti-h1587447",
+   "https://www.ensonhaber.com/yazarlar/adem-metan/bein-sportstan-neler-bekliyoruz"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3681077-aziz-yildirimdan-camiaya-umut-dolu-sozler",
    "https://spor.haber7.com/ikinci-lig/haber/3681078-besiktasli-futbolcu-outtara-ornek-oldu-5-1lik-macta-filistin-ve-gazzeye-selam",
    "https://www.haber7.com/dunya/haber/3681079-47-yillik-suphe-fransiz-bakanin-mezari-acildi",
    "https://www.haber7.com/dunya/haber/3681055-yunan-basini-sasti-kaldi-ankaradan-f-35-icin-stratejik-s-400-formulu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3681511-tekirdagda-haliya-sarili-bulunan-cesedin-sirri-cozuldu",
    "https://www.haber7.com/seyahat/haber/3681516-sular-cekildi-batik-koy-goruldu-ispartanin-su-altindaki-koyu-gun-yuzune-cikti",
    "https://spor.haber7.com/besiktas/haber/3681514-avrupa-donusu-besiktasa-yaramiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681518-altin-fiyatlarinda-sert-dusus-nedeni-belli-oldu-iste-fiyatlari-baskilayan-3-gelisme"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681518-altin-fiyatlarinda-sert-dusus-nedeni-belli-oldu-iste-fiyatlari-baskilayan-3-gelisme",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681521-yuzde-75-indirim-kampanyasi-basina-dert-oldu-kozmetik-firmasina-1-milyonluk-ceza"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2486,15 +2486,6 @@
   ]
  },
  "recent_titles": [
-  "antalyada alzheimer hastası kadın yangında hayatını kaybetti",
-  "gülistan doku soruşturmasında masak raporu 100 milyon liralık kirli trafik ifşa oldu",
-  "dünyaca ünlü fransız yıldız müslüman oldu sadio mane yanından ayrılmadı",
-  "bodrumda kaybolan yaşlı kadın 6 saat sonra bulundu",
-  "son dakika kırklarelinde okullar 1 gün tatil edildi",
-  "istanbul anadolu 57 iş mahkemesi hakimliği",
-  "isparta 2 sulh hukuk mah satış memurluğu",
-  "kemalpaşa 2 asliye hukuk mahkemesi hakimliği",
-  "küçükçekmece icra dairesi",
   "istanbul anadolu gayrimenkul satış icra dairesi",
   "şile sulh hukuk mahkemesi satış memurluğu",
   "tc gölcük 1 sulh hukuk mah satış memurluğu",
@@ -3985,6 +3976,15 @@
   "pantone 2027 yılının rengini açıkladı aqua splash",
   "abd çin uzayda silah testi yaptı",
   "kayseride ekiplerin dur ihtarına uymayan alkollü sürücü kaza yaptı",
-  "hakan çalhanoğlunun maç tarzı dikkat çekti"
+  "hakan çalhanoğlunun maç tarzı dikkat çekti",
+  "yüzde 75 indirim kampanyası başına dert oldu kozmetik firmasına 1 milyonluk ceza",
+  "akaryakıtta tabela değişiyor gece yarısı yansıyacak bir zam bir indirim",
+  "bein sportstan neler bekliyoruz",
+  "113 yıllık dev marka pradanın adı değişti",
+  "istanbulda topuklu ayakkabısı mazgala sıkıştı",
+  "donald trumptan ankaraya yeşil ışık israil ve yunanistanda f35 paniği",
+  "yeni chery tiggo 8 plus tanıtıldı daha büyük gövde ve hibrit motor seçeneği",
+  "istanbul üsküdarda yolun çökmesi sonucu hasar gören ev tahliye edildi",
+  "dışişleri bakanlığı batı şeriada kiliselere yönelik saldırıları kınadı"
  ]
 }
