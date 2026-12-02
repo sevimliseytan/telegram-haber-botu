@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kizilcik-serbetinin-firazii-bakin-hangi-diziden-cikti-imajiyla-dikkat-cekti-h1587238",
    "https://www.ensonhaber.com/mike-tysonin-tuzlu-kahvedeki-guvercin-meraki-gercek-cikti-cocukluk-hikayesi-var-h1587239",
    "https://www.ensonhaber.com/samsunda-skuter-surucusunun-olumden-dondugu-anlar-h1587240",
    "https://www.ensonhaber.com/sakaryada-cig-kofteciler-birbirine-girdi-7-yarali-h1587241",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/budoda-12-sefer-iptal-edildi-h1587732",
    "https://www.ensonhaber.com/abdde-silahli-saldiri-2-cocuk-ve-1-polis-oldu-h1587733",
    "https://www.ensonhaber.com/istanbul-bahcelievlerde-ilkokulun-istinat-duvari-coktu-h1587734",
-   "https://www.ensonhaber.com/elazigda-cati-yangini-45687-h1587735"
+   "https://www.ensonhaber.com/elazigda-cati-yangini-45687-h1587735",
+   "https://www.ensonhaber.com/iran-abd-uluslararasi-hukuku-ihlal-ediyor-h1587736"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681308-dunyada-bir-ilk-turkiyede-hayata-gecti-basketbolun-silikon-vadisi",
-   "https://www.haber7.com/antalya/3681309-turkiye-hapa-nineyi-olen-ineginin-ardindan-yaktigi-agitla-tanimisti-artik-yuzu-guluyor",
-   "https://www.haber7.com/guncel/haber/3681310-devam-zorunlulugu-olan-universiteye-gitmeden-mezun-olmus-operasyonda-ozgur-ozel-de-var",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681311-borsa-istanbulda-yukari-yonde-devre-kesici-6-yil-sonra-geri-dondu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681312-asgari-ucrette-gozler-ilk-toplantida",
    "https://www.haber7.com/guncel/haber/3681232-sibirya-soguklari-turkiyeyi-sardi-18-ilde-alarm-akomdan-istanbula-kar-uyarisi",
    "https://www.haber7.com/guncel/haber/3681313-fon-sorusturmasi-kapsaminda-gozaltina-alinan-13-supheli-adliyeye-sevk-edildi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3681787-arda-guler-resitaline-mourinhodan-ilginc-yorum-konusmak-istemiyorum",
    "https://www.haber7.com/guncel/haber/3681788-maltepede-istinat-duvari-yagisa-dayanamadi-otomobil-gocuk-altinda-kaldi",
    "https://www.haber7.com/guncel/haber/3681789-edirnede-kar-yagisi-kazayi-beraberinde-getirdi-iki-otomobil-carpisti",
-   "https://www.haber7.com/3sayfa/haber/3681790-luleburgazda-narkotik-ve-komdan-ortak-operasyon-1-zanli-tutuklandi"
+   "https://www.haber7.com/3sayfa/haber/3681790-luleburgazda-narkotik-ve-komdan-ortak-operasyon-1-zanli-tutuklandi",
+   "https://www.haber7.com/dunya/haber/3681791-bakan-asif-duyurdu-suudi-gucleriyle-omuz-omuza-verecegiz",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681076-ertugrulgazi-milli-emlak-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681414-bagcilar-belediye-baskanligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681419-bakirkoy-6-sulh-hukuk-mahkemesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2507,19 +2507,6 @@
   ]
  },
  "recent_titles": [
-  "israil kaynıyor netanyahunun talepleri ortaya çıktı çıkmaza girdik diyerek duyurdu",
-  "neymar kariyerinde 500 gol barajını aştı santos formasıyla 501 golünü attı",
-  "halk tv soruşturması 6 kişi için tutuklama talebi",
-  "spor şehri gaziantep 10 bin başarı hedefine yaklaştı",
-  "vefatının 90 yılında mehmet akif ersoyu anma programı konya paneli düzenlendi",
-  "9 ülkeden 100 milyar euroluk savunma hamlesi türkiye kurucu ortak oldu",
-  "serkan kalemcilerden dürüstlük ve hesaplaşma çağrısı toparlanın gitmiyoruz",
-  "dev derbi için geri sayım galatasaray taraftarı stada geldi",
-  "dev derbi için geri sayım takımlar stada geldi",
-  "koç holdingde üst düzey görev değişimi şirkete yeni ceo atandı",
-  "mardinde takla atan motosikletin sürücüsü yaralandı",
-  "dev derbi için geri sayım osimhen kararı verildi",
-  "istanbulda derbi öncesi trafik yoğunluğu yüzde 85e ulaştı",
   "trabzonspora kötü haber stefan savic çorum fk maçında yok",
   "esadın sağ kolu yakalandı suriyeye teslim edilecek",
   "beşiktaşgalatasaray ilk 11ler belli oldu",
@@ -4006,6 +3993,19 @@
   "istanbul bahçelievlerde ilkokulun istinat duvarı çöktü",
   "elazığda çatı yangını",
   "real madrid 40 kazandı gollerden biri maçın oyuncusu seçilen arda gülerden geldi",
-  "lüleburgazda narkotik ve komdan ortak operasyon 1 zanlı tutuklandı"
+  "lüleburgazda narkotik ve komdan ortak operasyon 1 zanlı tutuklandı",
+  "bakırköy 6 sulh hukuk mahkemesi",
+  "erzincan 1 sulh hukuk mahkemesi hakimliği",
+  "tekirdağ 2 asliye hukuk mahkemesi",
+  "istanbul anadolu 45 asliye ceza mahkemesi hakimliği",
+  "denizli 8 asliye hukuk mahkemesi hakimliği",
+  "tavas sulh hukuk mahkemesi",
+  "istanbul 1 asliye hukuk mahkemesi",
+  "ordu 1 sulh hukuk mahkemesi",
+  "bartın 3 asliye hukuk mahkemesi",
+  "kayseri sulh hukuk mahkemeleri satış memurluğu",
+  "develi sulh hukuk mah satış memurluğu",
+  "bünyan sulh hukuk mahkemesi",
+  "iran abd uluslararası hukuku ihlal ediyor"
  ]
 }
