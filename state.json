@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-3-cocugun-supheli-olumune-iliskin-1-kisi-tutuklandi-h1587118",
-   "https://www.ensonhaber.com/13-hafta-sona-erdi-super-ligde-gorunum-h1587119",
    "https://www.ensonhaber.com/emirhan-topcu-macin-hakki-bizimdi-h1587120",
    "https://www.ensonhaber.com/siirtte-otomobil-devrildi-3-polis-yaralandi-h1587121",
    "https://www.ensonhaber.com/yunus-akgun-lider-geldik-lider-donuyoruz-h1587122",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yapay-zeka-pazari-medya-ve-eglencede-47-kat-buyuyecek-h1587612",
    "https://www.ensonhaber.com/afyonkarahisarda-barinaga-girip-sokak-kopeklerini-salan-2-kisi-gozaltinda-h1587613",
    "https://www.ensonhaber.com/androidin-aralik-guncellemesi-yayinda-tap-to-share-yeni-telefonlara-geliyor-h1587614",
-   "https://www.ensonhaber.com/ios-273-ile-turkce-siri-ai-geliyor-iste-iphonelara-gelecek-tum-yenilikler-h1587615"
+   "https://www.ensonhaber.com/ios-273-ile-turkce-siri-ai-geliyor-iste-iphonelara-gelecek-tum-yenilikler-h1587615",
+   "https://www.ensonhaber.com/kacak-ve-sahte-alkol-operasyonunda-351-kisi-gozaltinda-h1587616",
+   "https://www.ensonhaber.com/avro-bolgesinde-issizlik-ekimde-yuzde-66ya-yukseldi-h1587617"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3680249-kozan-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3680013-sereflikochisar-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/dunya/haber/3681189-husiler-suudi-arabistanda-iki-kritik-sehri-fuzelerle-hedef-aldi-sirenler-caliyor",
    "https://spor.haber7.com/spor/haber/3681188-jakobsa-tukurdugu-tespit-edilen-taraftara-islem",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681662-ugur-mumcu-suikastiyla-ilgili-flas-iddia-mossad-ajanlarinin-cikisi-icin-feto",
    "https://www.haber7.com/guncel/haber/3681661-fotograf-icin-10-gun-igloda-kaldi-dagcinin-sira-disi-mucadelesi-sonuc-verdi",
    "https://spor.haber7.com/basketbol/haber/3681660-euroleaguede-15-hafta-basliyor-iste-mac-programi",
-   "https://www.haber7.com/medya/haber/3681664-gelinde-cihani-sarsan-olay-hanceri-baska-bir-adamla-bas-basa-goruyor"
+   "https://www.haber7.com/medya/haber/3681664-gelinde-cihani-sarsan-olay-hanceri-baska-bir-adamla-bas-basa-goruyor",
+   "https://www.haber7.com/dunya/haber/3681666-ukraynada-otobus-terminali-vuruldu-cok-sayida-olu-ve-yarali-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2498,7 +2498,6 @@
   ]
  },
  "recent_titles": [
-  "mason greenwood fenerbahçede rakamları altüst etti",
   "anayasa mahkemesi başkanlığı seçimi 9 aralıkta yapılacak",
   "anayasa mahkemesinde seçim günü belli oldu",
   "akomdan istanbula ani hava değişimi uyarısı fırtına ve kuvvetli sağanak geliyor",
@@ -3997,6 +3996,7 @@
   "ukraynada otobüs terminali vuruldu çok sayıda ölü ve yaralı var",
   "ios 273 ile türkçe siri ai geliyor işte iphonelara gelecek tüm yenilikler",
   "kaçak ve sahte alkol operasyonunda 351 kişi gözaltında",
-  "asgari ücretin alım gücü 10 ayda ne kadar eridi işte zam senaryoları"
+  "asgari ücretin alım gücü 10 ayda ne kadar eridi işte zam senaryoları",
+  "avro bölgesinde işsizlik ekimde yüzde 66ya yükseldi"
  ]
 }
