@@ -253,12 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ispanyada-cocuk-oyun-parkinin-altinda-gizli-kenevir-uretim-tesisi-ortaya-cikarildi-h1587174",
-   "https://www.ensonhaber.com/aralik-2026-hacamat-takvimi-yilin-son-hacamat-gunleri-h1587175",
-   "https://www.ensonhaber.com/aslihan-dogan-turandan-800-bin-tllik-cantasini-ozellestirdi-esini-ve-ogullarini-cizdirdi-h1587176",
-   "https://www.ensonhaber.com/hatay-iskenderunda-yagma-ve-yaralama-olayinin-3-suphelisi-tutuklandi-h1587177",
-   "https://www.ensonhaber.com/hakkaride-kumeste-yangin-cikti-40-guvercin-telef-oldu-h1587178",
-   "https://www.ensonhaber.com/yilin-oxford-kelimesi-belli-oldu-slopaganda-h1587179",
    "https://www.ensonhaber.com/altin-piyasasinda-gozler-abd-istihdam-raporunda-h1587180",
    "https://www.ensonhaber.com/tarkan-abu-dabide-konser-verdi-hangi-dilde-konusacagini-sasirdi-h1587181",
    "https://www.ensonhaber.com/gazzede-evladini-kaybeden-babanin-feryadi-10706-h1587182",
@@ -752,7 +746,13 @@
    "https://www.ensonhaber.com/sapanca-belediye-baskani-nihat-arda-sahin-chpden-istifa-etti-h1587668",
    "https://www.ensonhaber.com/silahlanma-yarisi-uzaya-sicradi-cinin-saldiri-silahi-denedigi-iddia-edildi-h1587669",
    "https://www.ensonhaber.com/samsunspor-eskisehir-anadolu-spor-faaliyetlerini-3-golle-eledi-h1587670",
-   "https://www.ensonhaber.com/abd-disisleri-bakani-trump-su-asamada-irana-askeri-harekata-gerek-gormuyor-h1587671"
+   "https://www.ensonhaber.com/abd-disisleri-bakani-trump-su-asamada-irana-askeri-harekata-gerek-gormuyor-h1587671",
+   "https://www.ensonhaber.com/eskisehirde-kucuk-cocuk-4kattan-beton-zemine-dustu-h1587672",
+   "https://www.ensonhaber.com/sarkici-jose-chameleone-hayatini-kaybetti-h1587673",
+   "https://www.ensonhaber.com/volvo-carsin-kuresel-satislari-3-ayda-yuzde-17-geriledi-h1587674",
+   "https://www.ensonhaber.com/asgari-ucretle-degisecek-odemeler-h1587675",
+   "https://www.ensonhaber.com/milasta-19-adrese-uyusturucu-operasyonu-h1587676",
+   "https://www.ensonhaber.com/antalyada-motosikletin-carptigi-bebek-arabasindaki-cocuk-yaralandi-h1587677"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3681238-afyonkarahisardan-aci-haber-1i-cocuk-2-olu-2-yarali",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681178-turkiye-ekonomisinin-buyume-rakamlari-bugun-aciklanacak",
    "https://www.haber7.com/afyonkarahisar/3681238-afyonkarahisardan-aci-haber-1i-cocuk-2-olu-2-yarali",
    "https://www.haber7.com/dunya/haber/3681240-irakta-neler-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681239-dolar-ve-euro-gune-kac-tlden-basladi-iste-guncel-fiyatlar",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681714-denizlide-soba-faciasi-bir-aileyi-yok-etti-2-gun-once-umreden-donmuslerdi",
    "https://www.haber7.com/dunya/haber/3681713-iran-enerji-altyapimiza-saldirilirsa-bolgedeki-tum-enerji-altyapilarini-imha-ederiz",
    "https://www.haber7.com/siyaset/haber/3681715-m7-metro-hattinda-su-sizintisi-krizi-8-ayda-3-rayi-yenileyemediler",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3681716-turkiye-kupasinda-9-gollu-cilgin-mac"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3681716-turkiye-kupasinda-9-gollu-cilgin-mac",
+   "https://www.haber7.com/guncel/haber/3681655-son-dakika-erdogan-ile-dem-parti-heyetinin-gorusmesi-sona-erdi",
+   "https://www.haber7.com/guncel/haber/3681717-feto-uyeliginden-araniyordu-kiskivrak-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1954,10 +1954,10 @@
    "https://www.mynet.com/magazin/susuz-yaz-ilk-bolumuyle-konusuldu-reyting-birincisi-oldu-130100608086",
    "https://www.mynet.com/magazin/arnold-schwarzenegger-in-oglu-christopher-113-kilo-vererek-bambaska-biri-oldu-130100608158",
    "https://www.mynet.com/magazin/baskalarinin-hayati-icin-erken-final-karari-star-tv-fisini-cekti-130100608161",
-   "https://www.mynet.com/magazin/mukemmel-anneler-sete-cikti-mukemmel-anneler-ne-zaman-baslayacak-130100608164"
+   "https://www.mynet.com/magazin/mukemmel-anneler-sete-cikti-mukemmel-anneler-ne-zaman-baslayacak-130100608164",
+   "https://www.mynet.com/magazin/anne-yarisi-11-bolum-1-fragman-izle-ben-hamileyim-130100608167"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/izmirde-kendisini-mehdi-olarak-tanitip-aileyi-3-milyon-lira-dolandirdi-4-kisi-tutuklandi-1110594689.html",
    "https://anlatilaninotesi.com.tr/20261126/nato-genel-sekreteri-rutte-rusya-ittifaka-hicbir-zaman-saldirmadi-1110594894.html",
    "https://anlatilaninotesi.com.tr/20261126/fenerbahce-sampiyonlar-liginde-shakhtar-donetsk-galibiyetiyle-puanini-8e-yukseltti-1110594840.html",
    "https://anlatilaninotesi.com.tr/20261126/kayseride-uyusturucu-operasyonu-yakalanan-20-supheliden-19u-tutuklandi-1110595426.html",
@@ -2456,7 +2456,8 @@
    "https://anlatilaninotesi.com.tr/20261202/soba-faciasi-anne-baba-ve-kizlari-hayatini-kaybetti-1110754299.html",
    "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
    "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html",
-   "https://anlatilaninotesi.com.tr/20261202/mit-95-yillik-gizli-belgeyi-acikladi-sabik-yunan-atesesini-izleyin-1110756646.html"
+   "https://anlatilaninotesi.com.tr/20261202/mit-95-yillik-gizli-belgeyi-acikladi-sabik-yunan-atesesini-izleyin-1110756646.html",
+   "https://anlatilaninotesi.com.tr/20261202/rubio-abd-ukraynanin-catismanin-cografyasini-genisleten-saldirilarindan-endiseli-1110757461.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2504,13 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "ormanlık alanda korkunç olay 27 yaşındaki genç ölü bulundu",
-  "4 aylık süre başladı bu kebabı yiyen antibiyotik içmiyor",
-  "ispanyadaki seçim depremi euroyu vurdu",
-  "özgür özel imamoğlu diplomasını belçikadan aldı",
-  "taner ölmezin yeni dizisi belli oldu demet özdemir ve kerem bürsinle aynı projede buluşacak",
-  "manchester citynin yıldızı hocasına tepki gösterdi arsenal maçında kadro dışı kaldı",
-  "asiyede gerçekler asiyeye ulaşacak mı gelen kadın herkesi korkutuyor",
   "türk dünyasında siber güvenlik alanında ortak kurumsal yapı oluşturulacak",
   "arnavutköy belediyesinden öğrencilere 90 milyon tllik burs desteği",
   "tek irak türkiye açısından daha kıymetli suriye modeli doğru bir benzetme değil",
@@ -4003,6 +3997,13 @@
   "şarkıcı jose chameleone hayatını kaybetti",
   "volvo carsın küresel satışları 3 ayda yüzde 17 geriledi",
   "asgari ücretle değişecek ödemeler",
-  "milasta 19 adrese uyuşturucu operasyonu"
+  "milasta 19 adrese uyuşturucu operasyonu",
+  "fetö üyeliğinden aranıyordu kıskıvrak yakalandı",
+  "antalyada motosikletin çarptığı bebek arabasındaki çocuk yaralandı",
+  "erzurumspor fk kahramanmaraş istiklalsporu kupanın dışına itti",
+  "elektrikli mercedesbenz gla 200 amg türkiyede satışa çıktı işte fiyatı ve özellikleri",
+  "galatasaray rizespor maçının hazırlıklarına başladı",
+  "anne yarısı 11 bölüm 1 fragman izle ben hamileyim",
+  "rubio abd ukraynanın çatışmanın coğrafyasını genişleten saldırılarından endişeli"
  ]
 }
