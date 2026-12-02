@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktas-galatasaray-derbisi-avrupa-basininin-gundeminde-h1587200",
-   "https://www.ensonhaber.com/kultur-harcamalari-5484-milyar-liraya-yukseldi-h1587201",
    "https://www.ensonhaber.com/turkiyede-uretilecek-dacia-strikerin-fiyati-belli-oldu-h1587202",
    "https://www.ensonhaber.com/vergi-borcu-yapilandirma-2026-e-devlet-basvurusu-nasil-yapilacak-son-gun-ne-zaman-h1587203",
    "https://www.ensonhaber.com/olumsuz-hava-deniz-ulasimini-vurdu-iste-1-aralik-iptal-edilen-vapur-seferleri-h1587204",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israil-ordusundaki-intihar-vakalari-son-16-yilin-en-yuksek-seviyesinde-h1587694",
    "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-silivri-ve-catalcada-goruldu-h1587695",
    "https://www.ensonhaber.com/basmati-baldo-siyah-en-saglikli-pirinc-bakin-hangisiymis-h1587696",
-   "https://www.ensonhaber.com/taylandli-genc-babasini-bulmak-icin-turkiyeye-geldi-malatya-akcadag-suphesi-h1587697"
+   "https://www.ensonhaber.com/taylandli-genc-babasini-bulmak-icin-turkiyeye-geldi-malatya-akcadag-suphesi-h1587697",
+   "https://www.ensonhaber.com/antalyaspor-kupada-turladi-bursa-yildirim-spor-kulubunu-yendiler-h1587698",
+   "https://www.ensonhaber.com/eskisehirspor-turkiye-kupasinda-bodrum-fkyi-eledi-h1587699"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -1958,7 +1958,6 @@
    "https://www.mynet.com/magazin/anne-yarisi-11-bolum-1-fragman-izle-ben-hamileyim-130100608167"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/meteorolojiden-yeni-tahmin-sicakliklar-artiyor-sis-geliyor-1110595631.html",
    "https://anlatilaninotesi.com.tr/20261126/yilin-son-mgk-toplantisi-bugun-masada-hangi-konular-var-1110596221.html",
    "https://anlatilaninotesi.com.tr/20261126/altin-yeniden-3-bin-600-dolari-asti-yukselisin-onunde-uc-engel-1110596402.html",
    "https://anlatilaninotesi.com.tr/20261126/sampiyonlar-liginde-dort-galibiyet-uefa-ulke-puani-degisti-turkiye-kacinci-sirada-1110596658.html",
@@ -2457,7 +2456,8 @@
    "https://anlatilaninotesi.com.tr/20261202/rubio-abd-ukraynanin-catismanin-cografyasini-genisleten-saldirilarindan-endiseli-1110757461.html",
    "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1110757769.html",
    "https://anlatilaninotesi.com.tr/20261202/abdde-iki-camide-kundaklama-suphesi-faillerin-bulunmasi-icin-10-bin-dolar-odul-1110751894.html",
-   "https://anlatilaninotesi.com.tr/20261202/ayda-tarim-icin-yeni-kesif-ay-topragi-benzeri-ortamda-patates-yetistirildi-1110752874.html"
+   "https://anlatilaninotesi.com.tr/20261202/ayda-tarim-icin-yeni-kesif-ay-topragi-benzeri-ortamda-patates-yetistirildi-1110752874.html",
+   "https://anlatilaninotesi.com.tr/20261202/super-kupanin-oynanacagi-statlar-aciklandi-1110758421.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2505,11 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "izmirde 3 ayda 98 göçmen kaçakçılığı olayı ortaya çıkarıldı",
-  "geleneksel tıpta türkiyegüney kore iş birliği için ilk adım",
-  "2027 sinema destek bütçesi yüzde 36 artırıldı",
-  "ekrem imamoğlunun belçikadan aldığı iddia edilen diploma sosyal medyanın gündeminde",
-  "uyuşturucu kaçakçısı naci yılmaz portekizda kaza yapması sonucu yakalandı hastanede gözetim altında",
   "özgür özel sahte diplomalı adayını açıkladı ekrem imamoğlu",
   "tügiadda yeni başkan aykut çakmaklı oldu iş dünyasına finansman mesajı",
   "edirne sarayındaki dev restorasyonda son düzlüğe girildi",
@@ -4004,6 +3999,11 @@
   "bmde filistin kararı tasarıya karşı çıkan ülkeler belli oldu",
   "basmati baldo siyah en sağlıklı pirinç bakın hangisiymiş",
   "taylandlı genç babasını bulmak için türkiyeye geldi malatya akçadağ şüphesi",
-  "antalyaspor kupada turladı bursa yıldırım spor kulübünü yendiler"
+  "antalyaspor kupada turladı bursa yıldırım spor kulübünü yendiler",
+  "eskişehirspor türkiye kupasında bodrum fkyı eledi",
+  "denizlide umreden yeni dönen aile evinde ölü bulundu",
+  "beşiktaş dodi lukebakio ile görüşme gerçekleştirdi",
+  "süper kupanın oynanacağı statlar açıklandı",
+  "şoygu nato varoluşunun anlamını yitirdi"
  ]
 }
