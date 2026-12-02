@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nasa-dev-bir-gezegenin-yedi-yil-boyunca-kaybolusunu-gozlemledi-h1587049",
-   "https://www.ensonhaber.com/zonguldakta-copler-sahile-vurdu-h1587050",
    "https://www.ensonhaber.com/ak-parti-izleme-komisyonu-uyelerini-belirledi-h1587051",
    "https://www.ensonhaber.com/imamoglunun-diploma-aldigi-vubun-bulundugu-flaman-bolgesinin-egitim-bakani-zuhal-demir-ban-h1587052",
    "https://www.ensonhaber.com/istanbulda-esi-tarafindan-oldurulen-kadinin-agabeyi-konustu-h1587053",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/nevsehirde-sis-ve-buzlanma-kazaya-neden-oldu-3-cocuk-yaralandi-h1587543",
    "https://www.ensonhaber.com/ruyada-cam-kirilmasi-yorumu-ruyada-camayna-kirildigini-gormek-h1587544",
    "https://www.ensonhaber.com/tubitakin-turkce-yapay-zeka-modelleri-11-aralikta-erisime-acilacak-h1587545",
-   "https://www.ensonhaber.com/istanbulda-yil-boyunca-yapilan-26-ayri-operasyonda-1286-egzotik-hayvan-ele-gecirildi-h1587546"
+   "https://www.ensonhaber.com/istanbulda-yil-boyunca-yapilan-26-ayri-operasyonda-1286-egzotik-hayvan-ele-gecirildi-h1587546",
+   "https://www.ensonhaber.com/abdde-maduro-ve-esinin-dokunulmazlik-talebi-reddedildi-h1587547",
+   "https://www.ensonhaber.com/metanin-yapay-zeka-gozlukleri-mercedes-benz-otomobillerle-entegre-calisacak-h1587548"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3681138-yeni-takimi-ses-getirecek-galatasarayda-1-maca-cikmisti-fransiz-devine-gidiyor",
    "https://www.haber7.com/dunya/haber/3681139-meksikada-68-buyuklugunde-siddetli-deprem",
    "https://ekonomi.haber7.com/ekonomi/haber/3681140-borsa-gunu-dususle-tamamladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681141-turkiyenin-de-yer-aldigi-9-ulke-savunma-bankasinin-kurulus-anlasmasina-imza-atti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681594-dev-operasyon-duyuruldu-396-kisi-yakalandi",
    "https://www.haber7.com/dunya/haber/3681596-endonezyada-feribottan-inen-kamyon-denize-dustu",
    "https://www.haber7.com/3sayfa/haber/3681595-boluda-kontrolden-cikan-otomobil-sarampole-uctu-3-kisi-yaralandi",
-   "https://www.haber7.com/yasam/haber/3681597-programda-robot-gelin-gobek-atti-izleyenlere-yok-artik-dedirtti"
+   "https://www.haber7.com/yasam/haber/3681597-programda-robot-gelin-gobek-atti-izleyenlere-yok-artik-dedirtti",
+   "https://spor.haber7.com/galatasaray/haber/3681598-psgde-sakatlik-krizi-transferi-tetikledi-galatasarayin-yildizi-listede"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1942,7 +1942,8 @@
    "https://www.mynet.com/magazin/madonna-68-yasinda-curetkar-pozlariyla-gundemde-ben-cinsel-biriyim-130100608116",
    "https://www.mynet.com/magazin/anne-yarisi-ve-tuzu-kahve-yi-golgede-birakti-iste-susuz-yaz-1-bolum-reytingleri-130100608125",
    "https://www.mynet.com/magazin/ilyas-ilbey-mustakbel-damadi-sayesinde-hayata-tutundu-hastaneden-ilk-fotograf-130100608131",
-   "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134"
+   "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134",
+   "https://www.mynet.com/magazin/emma-corrin-ozel-tasarim-chanel-elbisesi-dikkat-cekti-her-detayi-iddiali-130100608137"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/trabzonda-saganak-yagis-sel-ve-heyelana-neden-oldu-kara-yolu-kapandi-evler-yikildi--1110587890.html",
@@ -2491,16 +2492,6 @@
   ]
  },
  "recent_titles": [
-  "kırklarelinde bir fabrikada patlama yaralılar var",
-  "new yorktan milyarderlere lüks konut vergisi trump bezos ve taylor swift de listede",
-  "istanbulda motosikletli kuryelerin bıçaklı kavgası kamerada",
-  "japonya veliaht prensi imparatorluk üyeleri için de emeklilik yaşı olmalı",
-  "tüik duyurdu işsizlik yüzde 83e düştü istihdamda 131 bin kişilik artış",
-  "dünyayı izliyor olabilirler hep aynı noktada fark ediliyor 25 sinyal tespit edildi",
-  "hamastan israile ateşkes uyarısı çekilme seçeneği masada",
-  "rusyada bir ibadethane ile iki eğitim kurumuna yönelik saldırılar son anda önlendi",
-  "irandan abdye uyarı yüzyılın en büyük ekonomik krizini başlatırız",
-  "vanda uçurumda mahsur kalan hayvan kurtarıldı",
   "msb duyurdu 51 kilo uyuşturucu ele geçirildi",
   "sinemaya adanmış bir ömür ahmet uluçay",
   "almanyanın ithalat fiyatları ekimde yüzde 122 arttı",
@@ -3990,6 +3981,16 @@
   "programda robot gelin göbek attı izleyenlere yok artık dedirtti",
   "istanbulda yıl boyunca yapılan 26 ayrı operasyonda 1286 egzotik hayvan ele geçirildi",
   "abdde maduro ve eşinin dokunulmazlık talebi reddedildi",
-  "istanbulda bin 286 egzotik hayvan ele geçirildi sakallı ejder de var tarantula da"
+  "istanbulda bin 286 egzotik hayvan ele geçirildi sakallı ejder de var tarantula da",
+  "psgde sakatlık krizi transferi tetikledi galatasarayın yıldızı listede",
+  "istanbulda fiyatı en çok artan ve azalan ürünler belirlendi",
+  "metanın yapay zeka gözlükleri mercedesbenz otomobillerle entegre çalışacak",
+  "istanbulda park halindeki otomobile art arda 2 kere çarpıp kaçtılar",
+  "burdurda baba ile kızı arasında milyonlarca liralık çek krizi şikayetçi oldu",
+  "dünyanın en yeni ülkesi olacaklardı bougainvillein bağımsızlık hayali parlamentoya takıldı",
+  "şanlıurfada ekiplerden kaçan aday sürücüye şok ehliyeti iptal edildi",
+  "kırıkkalede kış manzaraları ekiplerin karla mücadelesi başladı",
+  "tcmb 6 milyar dolarlık döviz ve 4 tonluk altın swap ihalesi açtı",
+  "emma corrin özel tasarım chanel elbisesi dikkat çekti her detayı iddialı"
  ]
 }
