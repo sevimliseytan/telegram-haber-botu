@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-bosanma-asamasindaki-esini-katletti-h1587002",
-   "https://www.ensonhaber.com/batmanda-market-alevlere-teslim-oldu-h1587003",
    "https://www.ensonhaber.com/bankalarin-aktif-buyuklugu-575-trilyon-lirayi-asti-h1587004",
    "https://www.ensonhaber.com/telegramdan-iphone-kullanicilarina-acil-uyari-hemen-guncelleyin-h1587005",
    "https://www.ensonhaber.com/acun-ilicali-ile-aziz-yildirim-arasindaki-loca-cekismesinde-kazanan-belli-oldu-h1587006",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/alperen-sengunden-toronto-raptors-karsisinda-double-double-h1587495",
    "https://www.ensonhaber.com/adanada-kebapcidan-3-bin-lira-calan-supheli-tutuklandi-dukkanin-cami-acikti-dayanamadim-h1587496",
    "https://www.ensonhaber.com/antalyada-haberleri-ihbar-sayan-jasat-carsi-faresini-yakaladi-h1587497",
-   "https://www.ensonhaber.com/malatyada-balik-tezgahlarina-bolluk-h1587498"
+   "https://www.ensonhaber.com/malatyada-balik-tezgahlarina-bolluk-h1587498",
+   "https://www.ensonhaber.com/applein-yeni-red-urunleri-turkiyede-satisa-cikti-iste-fiyatlari-h1587499",
+   "https://www.ensonhaber.com/taksit-gecikmesinde-kalan-borcun-tamami-icin-en-az-30-gun-sure-taninmali-h1587500"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3680965-son-dakika-super-ligde-yeni-yayinci-belli-oldu-yayin-hakki-5-yil-daha-bein-sportsta",
    "https://www.haber7.com/guncel/haber/3681105-asra-damga-vuran-tilavet-onu-gibisi-gelmedi",
    "https://www.haber7.com/ulkede-bugun/haber/3681107-izmirde-vicdan-sizlatan-olay-otizmli-cocuklara-yonelik-siddetin-goruntuleri-ortaya-cikti",
    "https://www.haber7.com/kultur/haber/3681104-edirne-sarayindaki-dev-restorasyonda-son-duzluge-girildi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681553-borsa-gune-yukselisle-basladi",
    "https://www.haber7.com/dunya/haber/3681552-meksikada-feci-kaza-park-halindeki-araca-carpan-motosiklet-surucusu-havaya-uctu",
    "https://www.haber7.com/guncel/haber/3681554-kahramanmarastaki-okul-saldirisinda-yeni-gelisme-2-polise-hapis-istemi",
-   "https://www.haber7.com/guncel/haber/3681555-son-dakika-bircok-ilde-egitime-ara-verildi-egitime-kar-molasi"
+   "https://www.haber7.com/guncel/haber/3681555-son-dakika-bircok-ilde-egitime-ara-verildi-egitime-kar-molasi",
+   "https://www.haber7.com/guncel/haber/3681554-isa-aras-mersinlinin-okul-saldirisindan-onceki-raporu-ortaya-cikti-2-polise-dava"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2488,11 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "donald trump ispanyada sanchezin seçimleri kaybetmesi çok güzel bir şey",
-  "tcmb kira enflasyonundaki yavaşlama eğilimi belirginleşti",
-  "ebru polattan beşiktaş taraftarlarına destek batumdaki konserini iptal etti",
-  "hamas ateşkes anlaşmasından çekilme seçeneği masada",
-  "kgm açıkladı karayollarında son durum",
   "gülistan doku soruşturması tuncay sonelin mal varlığı ortaya çıktı",
   "kızılcık şerbetinin kadrosuna bir isim daha salkım için gelecek",
   "ikinci el araç alacaklar dikkat bakanlıktan yeni dolandırıcılık uyarısı",
@@ -3987,6 +3982,11 @@
   "çorumda acı hadise üşüdüm diyerek komşusundan balta isteyen adam evinde ölü bulundu",
   "25 yıllık müktesebatımız",
   "malatyada balık tezgahlarına bolluk",
-  "appleın yeni red ürünleri türkiyede satışa çıktı işte fiyatları"
+  "appleın yeni red ürünleri türkiyede satışa çıktı işte fiyatları",
+  "isa aras mersinlinin okul saldırısından önceki raporu ortaya çıktı 2 polise dava",
+  "563 çete üyesi 14 bin suçtan toplu bir şekilde yargılanıyor",
+  "taksit gecikmesinde kalan borcun tamamı için en az 30 gün süre tanınmalı",
+  "bursada iş yerinin yandığını görünce sinir krizi geçirdi",
+  "istanbulda akomdan 7 ilçeye uyarı"
  ]
 }
