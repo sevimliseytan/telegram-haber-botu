@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dirk-kuytin-yeni-takimi-resmen-aciklandi-h1586942",
-   "https://www.ensonhaber.com/damla-ersubasinin-eski-esi-paylasimiyla-gundem-oldu-darisi-eski-esimin-basina-h1586943",
-   "https://www.ensonhaber.com/hak-isten-turk-is-ve-diske-asgari-ucrette-bir-olma-cagrisi-h1586944",
-   "https://www.ensonhaber.com/zeynep-mestan-yonetimindeki-turgutluspor-ilk-macinda-farka-kostu-h1586945",
    "https://www.ensonhaber.com/mehmet-simsekin-londra-gundeminde-msci-var-h1586946",
    "https://www.ensonhaber.com/kocaeli-gebzede-mezarliklar-dijital-ortama-tasindi-h1586947",
    "https://www.ensonhaber.com/manisada-iki-ev-alevlere-teslim-oldu-1-yarali-h1586948",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/mhpli-feti-yildizdan-dokunulmazlik-mesaji-demokratik-temsil-icin-onemli-h1587437",
    "https://www.ensonhaber.com/arnavutlukta-protestolarda-viral-an-gaz-bombasini-tenis-raketiyle-geri-gonderdi-h1587436",
    "https://www.ensonhaber.com/senegalli-gocmenleri-tasiyan-tekne-moritanya-aciklarinda-alabora-oldu-224-olu-h1587438",
-   "https://www.ensonhaber.com/tuba-unsaldan-saglik-aciklamasi-vucudum-cam-kiriklariyla-dolu-gibi-h1587439"
+   "https://www.ensonhaber.com/tuba-unsaldan-saglik-aciklamasi-vucudum-cam-kiriklariyla-dolu-gibi-h1587439",
+   "https://www.ensonhaber.com/erzurumun-tarihi-yapilari-kar-altinda-h1587440",
+   "https://www.ensonhaber.com/kanada-disisleri-bakanligi-sistemine-siber-saldiri-125-bin-dosya-calindi-h1587441",
+   "https://www.ensonhaber.com/karsta-690-ogrenciye-akran-zorbaligi-egitimi-verildi-h1587442",
+   "https://www.ensonhaber.com/dolar-160-yeni-asti-h1587443"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/saglik/haber/3681073-kanser-tedavisinde-dogru-yol-haritasi-hayati-oneme-sahip-uzman-isim-anlatti",
-   "https://www.haber7.com/saglik/haber/3681074-evde-saglik-hizmetlerinde-yeni-donem-27-ilde-pilot-uygulama-basladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681075-is-dunyasiyla-kritik-ekonomi-zirvesi-bakan-bolat-toplantinin-detaylarini-paylasti",
    "https://spor.haber7.com/fenerbahce/haber/3681077-aziz-yildirimdan-camiaya-umut-dolu-sozler",
    "https://spor.haber7.com/ikinci-lig/haber/3681078-besiktasli-futbolcu-outtara-ornek-oldu-5-1lik-macta-filistin-ve-gazzeye-selam",
    "https://www.haber7.com/dunya/haber/3681079-47-yillik-suphe-fransiz-bakanin-mezari-acildi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681505-finans-dunyasinin-efsanesi-warren-buffett-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3681507-trumptan-turkiyeye-yesil-isik-israil-ve-yunanistanda-f-35-alarmi",
    "https://www.haber7.com/guncel/haber/3681506-pendikte-hareketli-gece-istinat-duvari-coktu-2-gecekondu-tahliye-edildi",
-   "https://www.haber7.com/3sayfa/haber/3681511-tekirdagda-haliya-sarili-bulunan-cesedin-sirri-cozuldu"
+   "https://www.haber7.com/3sayfa/haber/3681511-tekirdagda-haliya-sarili-bulunan-cesedin-sirri-cozuldu",
+   "https://www.haber7.com/seyahat/haber/3681516-sular-cekildi-batik-koy-goruldu-ispartanin-su-altindaki-koyu-gun-yuzune-cikti",
+   "https://spor.haber7.com/besiktas/haber/3681514-avrupa-donusu-besiktasa-yaramiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681518-altin-fiyatlarinda-sert-dusus-nedeni-belli-oldu-iste-fiyatlari-baskilayan-3-gelisme"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1940,7 +1940,6 @@
    "https://www.mynet.com/magazin/50-milyonluk-zina-davasi-aydin-erdem-ve-dolunay-soysert-in-otel-kayitlari-ortaya-cikti-130100608107"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/yapay-zeka-animasyon-sanatcisinin-yaraticiligina-alan-aciyor-1110584265.html",
    "https://anlatilaninotesi.com.tr/20261125/ogretmenler-gunu-yemeginde-91-kisi-hastanelik-oldu--1110584386.html",
    "https://anlatilaninotesi.com.tr/20261125/son-dakika-haberleri-abdden-cin-ve-ab-dahil-14-ticaret-ortagina-yeni-gumruk-vergileri-1110584501.html",
    "https://anlatilaninotesi.com.tr/20261125/avrupa-havacilik-sektorunde-agir-kayiplar-hisseler-ve-karlar-sert-dustu-1110580667.html",
@@ -2439,7 +2438,8 @@
    "https://anlatilaninotesi.com.tr/20261202/adli-tip-uzmani-prof-dr-sevki-sozen-dis-muayenede-hicbir-iz-yoktu-cinayeti-otopsi-ortaya-cikardi-1110738214.html",
    "https://anlatilaninotesi.com.tr/20261202/ayin-milyarlarca-yildir-sakladigi-sir-ortaya-cikti-bilim-insanlari-devasa-bir-gizemli-yapiya-dair-1110738383.html",
    "https://anlatilaninotesi.com.tr/20261202/akaryakitta-indirim-bekleniyor-lpgde-tabelalar-degisebilir-1110738953.html",
-   "https://anlatilaninotesi.com.tr/20261202/canakkale-bogazinda-dev-tanker-operasyonu-gemi-kurtarildi-1110739589.html"
+   "https://anlatilaninotesi.com.tr/20261202/canakkale-bogazinda-dev-tanker-operasyonu-gemi-kurtarildi-1110739589.html",
+   "https://anlatilaninotesi.com.tr/20261202/medvedcuk-fransa-almanyayi-moskovayi-kiskirtmakla-suclarken-rusyaya-yonelik-saldirilara-dogrudan-1110738724.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2486,11 +2486,6 @@
   ]
  },
  "recent_titles": [
-  "bursada edebiyat buluşması yazar tarık tufan okurlarıyla bir araya geldi",
-  "mhpden açıklama geldi devlet bahçeliden özgür özel talimatı",
-  "derbide oynayacak mı galatasarayda osimhen için son karar verildi",
-  "uşakta gölete düşen paramotorun pilotu yaralandı",
-  "komşu ülkede yeni kriz patlak verdi durum kontrolden çıktı diyerek duyurdular",
   "antalyada alzheimer hastası kadın yangında hayatını kaybetti",
   "gülistan doku soruşturmasında masak raporu 100 milyon liralık kirli trafik ifşa oldu",
   "dünyaca ünlü fransız yıldız müslüman oldu sadio mane yanından ayrılmadı",
@@ -3985,6 +3980,11 @@
   "karsta 690 öğrenciye akran zorbalığı eğitimi verildi",
   "dolar 160 yeni aştı",
   "çanakkale boğazında dev tanker operasyonu gemi kurtarıldı",
-  "medvedçuk fransa almanyayı moskovayı kışkırtmakla suçlarken rusyaya yönelik saldırılara doğrudan katılıyor"
+  "medvedçuk fransa almanyayı moskovayı kışkırtmakla suçlarken rusyaya yönelik saldırılara doğrudan katılıyor",
+  "dolar japon 160 yenini aştı",
+  "pantone 2027 yılının rengini açıkladı aqua splash",
+  "abd çin uzayda silah testi yaptı",
+  "kayseride ekiplerin dur ihtarına uymayan alkollü sürücü kaza yaptı",
+  "hakan çalhanoğlunun maç tarzı dikkat çekti"
  ]
 }
