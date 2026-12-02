@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/esini-kokladi-hastaligini-anladi-doktorlari-soke-eden-yetenek-h1587078",
-   "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-46801-h1587079",
-   "https://www.ensonhaber.com/egm-telefon-dolandiriciligina-karsi-uyari-yayinladi-h1587080",
    "https://www.ensonhaber.com/esh-spor-besiktas-galatasaray-derbisi-oncesi-taraftarlara-skor-tahmini-sordu-h1587081",
    "https://www.ensonhaber.com/ali-ekber-duzgun-genclerbirligi-sportif-direktorlugune-geri-dondu-h1587082",
    "https://www.ensonhaber.com/ece-uner-hakkinda-ev-hapsi-ve-yurt-disina-cikis-yasagi-talebi-h1587083",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/abd-nufusunda-1790dan-bu-yana-ilk-kez-dusus-bekleniyor-h1587572",
    "https://www.ensonhaber.com/trabzonda-balik-tezgahlarindaki-cesitlilik-sevindiriyor-h1587573",
    "https://www.ensonhaber.com/aksarayda-kasatura-ile-saldiri-h1587574",
-   "https://www.ensonhaber.com/elazigda-aci-olay-ayni-hastaliktan-iki-evlat-kaybettiler-h1587575"
+   "https://www.ensonhaber.com/elazigda-aci-olay-ayni-hastaliktan-iki-evlat-kaybettiler-h1587575",
+   "https://www.ensonhaber.com/cevdet-yilmazdan-emekli-aciklamasi-yilbasindan-once-bu-isi-tamamlamayi-hedefliyoruz-h1587576",
+   "https://www.ensonhaber.com/turkiye-kupasinda-16-yil-sonra-baskent-derbisi-h1587577",
+   "https://www.ensonhaber.com/a-milli-kadin-hentbol-takimi-avrupa-sampiyonasinda-ikinci-kez-yer-alacak-h1587578"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681153-esadin-sag-kolu-yakalandi-suriyeye-teslim-edilecek",
-   "https://spor.haber7.com/super-lig/haber/3681154-besiktas-galatasaray-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681156-halk-tv-sorusturmasinda-6-kisiye-tutuklama-talebi-ece-unere-ev-hapsi",
    "https://spor.haber7.com/spor/haber/3681155-spor-yaptirimlarinda-cifte-standart-rusyaya-yaptirim-israile-muafiyet",
    "https://www.haber7.com/dunya/haber/3681157-sinir-tanimayan-doktorlar-surekli-hedefte",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681614-aralik-2026-emekli-promosyonlari-iste-banka-banka-guncel-rakamlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681617-96-yasinda-hayatini-kaybetti-160-milyar-dolarlik-servet-kimin-olacak",
    "https://www.haber7.com/guncel/haber/3681620-burnuyla-3-kitap-yazdi-yuksek-lisansini-tamamladi",
-   "https://www.haber7.com/guncel/haber/3681616-bahceliden-f-35-ve-s-400-aciklamasi-abdye-6-ucak-ve-caatsa-cagrisi"
+   "https://www.haber7.com/guncel/haber/3681616-bahceliden-f-35-ve-s-400-aciklamasi-abdye-6-ucak-ve-caatsa-cagrisi",
+   "https://www.haber7.com/guncel/haber/3681620-burnuyla-2-kitap-yazdi-yuksek-lisansini-tamamladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681627-emekliler-icin-yilin-son-kampanyasi-iste-guncel-oranlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1948,7 +1948,6 @@
    "https://www.mynet.com/magazin/sevdigim-sensin-27-bolum-fragmani-yayinlandi-erkan-ve-dicle-yi-bekleyen-buyuk-tehlike-130100608143"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/ramazan-basaktan-vurgun-paralari-ulke-icinde-diyen-bakan-simseke-yanit-paralar-yurtdisina-ucaklarla-1110590568.html",
    "https://anlatilaninotesi.com.tr/20261125/polonya-nato-ukrayna-semalarinda-fuze-dusurulmesine-kesinlikle-karsi-1110591111.html",
    "https://anlatilaninotesi.com.tr/20261125/957-hakim-ve-savcinin-gorev-yeri-degisti-1110591485.html",
    "https://anlatilaninotesi.com.tr/20261125/ryabkov-rusya-abu-dabide-gerceklestigi-formatta-muzakerelere-devam-etmeye-hazir-1110591780.html",
@@ -2447,7 +2446,8 @@
    "https://anlatilaninotesi.com.tr/20261202/yunanistan-israilden-fuze-satin-aldi-turkiyenin-stratejik-tesisleri-icin-tehdit-olusturuyor-1110742622.html",
    "https://anlatilaninotesi.com.tr/20261202/adalet-pesinde-aileleri-platformu-sozcusu-celal-gezer-ocak-ayinda-deprem-bolgesinden-ankaraya-1110744649.html",
    "https://anlatilaninotesi.com.tr/20261202/knesset-onunde-arap-partileri-protestosu-netanyahu-yahudi-devletinin-sonu-olur-1110744846.html",
-   "https://anlatilaninotesi.com.tr/20261202/bugun-icin-bir-an-once-eve-gitmekte-fayda-var-diyen-prof-dr-sen-istanbul-icin-tarih-verdi-esas-kar-1110745052.html"
+   "https://anlatilaninotesi.com.tr/20261202/bugun-icin-bir-an-once-eve-gitmekte-fayda-var-diyen-prof-dr-sen-istanbul-icin-tarih-verdi-esas-kar-1110745052.html",
+   "https://anlatilaninotesi.com.tr/20261202/yilmazdan-emeklileri-heyecanlandiran-haber--emekli-duzenlemesiyle-ilgili-calismayi-yilbasindan-once-1110745301.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2494,13 +2494,6 @@
   ]
  },
  "recent_titles": [
-  "bilge yönetmene büyük vefa",
-  "milyonerde ömer halis demir sorusu yarışmacı bakın ne yaptı",
-  "ukrayna özel yolsuzlukla mücadele savcılığı kiev yönetimi en üst düzeyde yolsuzlukla mücadele etmek istemiyor",
-  "istanbulda 35 dakikalık yol 5 dakikaya inecek sarıyerkilyos tüneli ne zaman açılacak",
-  "türk futbolunun yayın hedefi 500 milyon dolar",
-  "hizmet sektöründe ekim ayı karnesi açıklandı işte düşüşte ve yükselişte olan hizmetler",
-  "yediği pizza 14 yaşındaki çocuğu canından etti",
   "ankarada belediye otobüsü park halindeki tıra çarptı 9 yaralı",
   "abdulkadir uraloğlu duyurdu sarıyerkilyos tünelinin açılacağı tarih belli oldu",
   "istanbulda hırsızlar 10 daireden kombi çaldı",
@@ -3993,6 +3986,13 @@
   "aksarayda kasatura ile saldırı",
   "elazığda acı olay aynı hastalıktan iki evlat kaybettiler",
   "cevdet yılmazdan emekli açıklaması yılbaşından önce bu işi tamamlamayı hedefliyoruz",
-  "türkiye kupasında 16 yıl sonra başkent derbisi"
+  "türkiye kupasında 16 yıl sonra başkent derbisi",
+  "emekliler için yılın son kampanyası işte güncel oranlar",
+  "son dakika cevdet yılmazdan emekli açıklaması",
+  "a milli kadın hentbol takımı avrupa şampiyonasında ikinci kez yer alacak",
+  "ekrem imamoğlunun eski danışmanına 13 yıl hapis",
+  "yapay zeka destekli sistem kalp krizi riskini 10 yıl önceden belirleyebilecek",
+  "luigi datome türk basketbolu avrupanın zirvesinde yer almayı sürdürecek",
+  "yılmazdan emeklileri heyecanlandıran haber emekli düzenlemesiyle ilgili çalışmayı yılbaşından önce tamamlayacağız"
  ]
 }
