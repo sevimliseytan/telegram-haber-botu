@@ -253,13 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/lapa-lapa-kar-bekleniyor-tarih-verildi-h1586951",
-   "https://www.ensonhaber.com/turkiyenin-buyume-rakamlari-yarin-aciklanacak-64307-h1586952",
-   "https://www.ensonhaber.com/eski-ese-mesajlari-ifsalanmisti-danilo-zanna-olayi-anlatti-h1586953",
-   "https://www.ensonhaber.com/israilde-idam-yasasi-ilk-kez-uygulanacak-bir-filistinli-icin-idam-talebi-h1586954",
-   "https://www.ensonhaber.com/tekirdagda-haliya-sarili-erkek-cesedi-bulundu-2-gozalti-h1586955",
-   "https://www.ensonhaber.com/kredi-karti-faizlerinde-yeni-donem-yarin-basliyor-h1586956",
-   "https://www.ensonhaber.com/ahmet-turk-omrumun-sonlarindayim-tek-arzum-baris-h1586957",
    "https://www.ensonhaber.com/samsung-galaxy-s25-icin-abdde-satis-yasagi-riski-60-gunluk-surec-basladi-h1586958",
    "https://www.ensonhaber.com/anayasa-mahkemesinde-secim-gunu-belli-oldu-h1586959",
    "https://www.ensonhaber.com/akomdan-istanbula-ani-hava-degisimi-uyarisi-h1586960",
@@ -752,7 +745,14 @@
    "https://www.ensonhaber.com/abd-cin-uzayda-silah-testi-yapti-h1587445",
    "https://www.ensonhaber.com/kayseride-ekiplerin-dur-ihtarina-uymayan-alkollu-surucu-kaza-yapti-h1587446",
    "https://www.ensonhaber.com/hakan-calhanoglunun-mac-tarzi-dikkat-cekti-h1587447",
-   "https://www.ensonhaber.com/yazarlar/adem-metan/bein-sportstan-neler-bekliyoruz"
+   "https://www.ensonhaber.com/yazarlar/adem-metan/bein-sportstan-neler-bekliyoruz",
+   "https://www.ensonhaber.com/113-yillik-dev-marka-pradanin-adi-degisti-h1587448",
+   "https://www.ensonhaber.com/istanbulda-topuklu-ayakkabisi-mazgala-sikisti-h1587449",
+   "https://www.ensonhaber.com/donald-trumptan-ankaraya-yesil-isik-israil-ve-yunanistanda-f-35-panigi-h1587450",
+   "https://www.ensonhaber.com/yeni-chery-tiggo-8-plus-tanitildi-daha-buyuk-govde-ve-hibrit-motor-secenegi-h1587451",
+   "https://www.ensonhaber.com/istanbul-uskudarda-yolun-cokmesi-sonucu-hasar-goren-ev-tahliye-edildi-h1587452",
+   "https://www.ensonhaber.com/disisleri-bakanligi-bati-seriada-kiliselere-yonelik-saldirilari-kinadi-h1587453",
+   "https://www.ensonhaber.com/piyasalarin-gundeminde-abd-istihdam-verileri-var-h1587454"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3681078-besiktasli-futbolcu-outtara-ornek-oldu-5-1lik-macta-filistin-ve-gazzeye-selam",
-   "https://www.haber7.com/dunya/haber/3681079-47-yillik-suphe-fransiz-bakanin-mezari-acildi",
    "https://www.haber7.com/dunya/haber/3681055-yunan-basini-sasti-kaldi-ankaradan-f-35-icin-stratejik-s-400-formulu",
    "https://www.haber7.com/mardin/3681080-bedriye-5inci-kattan-duserek-olmustu-esine-haksiz-tahrik-indirimiyle-20-yil-hapis",
    "https://www.haber7.com/dunya/haber/3681081-japon-itfaiyeci-celik-burunlu-botla-meslektasina-saldirdi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3681516-sular-cekildi-batik-koy-goruldu-ispartanin-su-altindaki-koyu-gun-yuzune-cikti",
    "https://spor.haber7.com/besiktas/haber/3681514-avrupa-donusu-besiktasa-yaramiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681518-altin-fiyatlarinda-sert-dusus-nedeni-belli-oldu-iste-fiyatlari-baskilayan-3-gelisme",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681521-yuzde-75-indirim-kampanyasi-basina-dert-oldu-kozmetik-firmasina-1-milyonluk-ceza"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681521-yuzde-75-indirim-kampanyasi-basina-dert-oldu-kozmetik-firmasina-1-milyonluk-ceza",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681520-akaryakitta-tabela-degisiyor-gece-yarisi-yansiyacak-bir-zam-bir-indirim",
+   "https://www.haber7.com/guncel/haber/3681522-ogretmenlerin-rezil-whatsapp-yazismalari-ortaya-cikti-meb-sorusturma-baslatti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2486,9 +2486,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul anadolu gayrimenkul satış icra dairesi",
-  "şile sulh hukuk mahkemesi satış memurluğu",
-  "tc gölcük 1 sulh hukuk mah satış memurluğu",
   "pakistanda silahlı saldırganlar 11 madenciyi öldürdü",
   "3 petrol tankeri hürmüz boğazında alev aldı",
   "iranlı tenisçiden israile protesto maça çıkmadı",
@@ -3985,6 +3982,9 @@
   "donald trumptan ankaraya yeşil ışık israil ve yunanistanda f35 paniği",
   "yeni chery tiggo 8 plus tanıtıldı daha büyük gövde ve hibrit motor seçeneği",
   "istanbul üsküdarda yolun çökmesi sonucu hasar gören ev tahliye edildi",
-  "dışişleri bakanlığı batı şeriada kiliselere yönelik saldırıları kınadı"
+  "dışişleri bakanlığı batı şeriada kiliselere yönelik saldırıları kınadı",
+  "öğretmenlerin rezil whatsapp yazışmaları ortaya çıktı meb soruşturma başlattı",
+  "piyasaların gündeminde abd istihdam verileri var",
+  "adanada silahlı saldırıya operasyon 12 gözaltı"
  ]
 }
