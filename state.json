@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mardinde-esini-pencereden-attigi-iddiasiyla-yargilanan-saniga-20-yil-hapis-cezasi-h1587014",
-   "https://www.ensonhaber.com/233-nufuslu-koy-yeni-sakinlerini-ariyor-iste-sartlari-h1587015",
-   "https://www.ensonhaber.com/ozgur-ozel-ekrem-imamoglunun-belcikadan-aldigi-diplomayi-gosterdi-h1587016",
    "https://www.ensonhaber.com/karsta-kar-ve-karla-karisik-yagmur-etkili-olacak-soguk-hava-hafta-boyunca-surecek-h1587017",
    "https://www.ensonhaber.com/teknoloji-hisseleri-kuresel-borsalari-sarsti-h1587018",
    "https://www.ensonhaber.com/hadise-mustafa-sarigulun-evinde-konakladi-iddialarini-yalanladi-h1587019",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/dirk-kuyttan-romelu-lukaku-itirafi-h1587507",
    "https://www.ensonhaber.com/istanbul-galatada-turk-bayragini-soken-yabanci-uyruklu-3-kisi-tutuklandi-hediye-goturmek-i-h1587508",
    "https://www.ensonhaber.com/euroleaguede-15-hafta-heyecani-baslayacak-h1587509",
-   "https://www.ensonhaber.com/var-misin-yok-musun-neslisah-ne-kadar-kazandi-kutusundan-bakin-ne-cikti-h1587510"
+   "https://www.ensonhaber.com/var-misin-yok-musun-neslisah-ne-kadar-kazandi-kutusundan-bakin-ne-cikti-h1587510",
+   "https://www.ensonhaber.com/adanada-mangal-ocaginin-uzerinden-kebapciya-girerek-hirsizlik-yapti-h1587511",
+   "https://www.ensonhaber.com/sinem-dedetas-kararini-verdi-yeni-parti-defteri-kapandi-h1587512",
+   "https://www.ensonhaber.com/abdde-tepki-ceken-goruntu-kucuk-kizinin-gozu-onunde-gozaltina-alindi-h1587513"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3681107-izmirde-otizmli-cocuklara-yonelik-siddetin-goruntuleri-ortaya-cikti",
-   "https://www.haber7.com/guncel/haber/3681111-arnavutkoy-belediyesinden-ogrencilere-90-milyon-tllik-burs-destegi",
    "https://www.haber7.com/guncel/haber/3681113-besiktasta-10-katli-binada-yangin-cok-sayida-ekip-bolgede",
    "https://www.haber7.com/dunya/haber/3681114-kremlinden-3lu-zirve-sinyali",
    "https://www.haber7.com/guncel/haber/3681116-terorsuz-turkiye-surecinde-ak-partinin-komisyon-kadrosu-belli-oldu",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681561-asgari-ucret-icin-onemli-gelisme-tarih-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681563-kayseri-valisi-gokmen-cicek-gozyaslariyla-ugurlandi",
    "https://www.haber7.com/guncel/haber/3681562-istanbulda-sehir-hatlarinda-seferler-iptal-edildi",
-   "https://www.haber7.com/yasam/haber/3681565-koyun-nufusu-artsin-diye-bedavaya-arsa-veriyorlar-bin-metrekarelik-arsa-sadece-5-euro"
+   "https://www.haber7.com/yasam/haber/3681565-koyun-nufusu-artsin-diye-bedavaya-arsa-veriyorlar-bin-metrekarelik-arsa-sadece-5-euro",
+   "https://www.haber7.com/guncel/haber/3681564-bati-seriada-kilise-hedef-almislardi-omer-celikten-israile-tepki",
+   "https://www.haber7.com/dunya/haber/3681567-abdde-2-cami-kundaklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2489,11 +2489,6 @@
   ]
  },
  "recent_titles": [
-  "8 trt humanitarian film festival ödülleri sahiplerini buldu",
-  "bağcılarda akılalmaz hırsızlık 10 dairenin kombisini söktü",
-  "süper ligde derbi günü beşiktaşgalatasaray muhtemel 11ler",
-  "yunan basını yazdı türkiyeden suudi arabistana s400 teklifi",
-  "japonyada bakır değerlendi tapınaklara hırsızlar dadandı",
   "hatayda konteynerlerden 31 kapıyı çalan hırsızlardan pes dedirten savunma",
   "gümüşhanede 35 yaşından sonra hayalini gerçekleştirdi",
   "küresel piyasalar haftaya pozitif başladı",
@@ -3988,6 +3983,11 @@
   "batı şeriada kilise hedef almışlardı ömer çelikten israile tepki",
   "var mısın yok musun neslişah ne kadar kazandı kutusundan bakın ne çıktı",
   "adanada mangal ocağının üzerinden kebapçıya girerek hırsızlık yaptı",
-  "sinem dedetaş kararını verdi yeni parti defteri kapandı"
+  "sinem dedetaş kararını verdi yeni parti defteri kapandı",
+  "abdde 2 cami kundaklandı",
+  "trabzonsporun yıldızı kenanla takım arkadaşı olabilir birçok kulüp sıraya girdi",
+  "abdde tepki çeken görüntü küçük kızının gözü önünde gözaltına alındı",
+  "otomobil ve hafif ticari araç satışları 11 ayda 977 bin 818e geriledi",
+  "avustralyayı sıcak hava dalgası vurdu 40 derecenin üzerine çıkacak"
  ]
 }
