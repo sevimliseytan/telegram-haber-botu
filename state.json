@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/2027-sinema-destek-butcesi-yuzde-36-artirildi-h1587027",
-   "https://www.ensonhaber.com/ekrem-imamoglunun-belcikadan-aldigi-iddia-edilen-diploma-sosyal-medyanin-gundeminde-h1587028",
    "https://www.ensonhaber.com/uyusturucu-kacakcisi-naci-yilmaz-portekizda-kaza-yapmasi-sonucu-yakalandi-hastanede-gozeti-h1587029",
    "https://www.ensonhaber.com/yunanistan-cumhurbaskani-tasulas-fener-rum-patrikhanesini-ziyaret-etti-h1587030",
    "https://www.ensonhaber.com/istanbulda-25-yillik-siddetten-kacti-kiziyla-birlikte-bicaklandi-h1587031",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/aydinda-telef-olan-deniz-kaplumbagalari-kiyiya-vurdu-h1587521",
    "https://www.ensonhaber.com/otomobilinizi-kisa-hazirlayin-iste-arac-bakimi-ve-guvenli-surus-rehberi-h1587522",
    "https://www.ensonhaber.com/ardahanda-ataturk-bustundeki-karlari-temizledi-selam-durdu-h1587523",
-   "https://www.ensonhaber.com/aydinda-binlerce-sahte-parfum-ele-gecirildi-h1587524"
+   "https://www.ensonhaber.com/aydinda-binlerce-sahte-parfum-ele-gecirildi-h1587524",
+   "https://www.ensonhaber.com/izmirde-buca-metrosunda-calismalar-gece-gunduz-suruyor-h1587525",
+   "https://www.ensonhaber.com/brent-petrol-9559-dolara-yukseldi-h1587526"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3681117-adanada-trafikte-kadinli-erkekli-kavga-o-anlar-kamerada",
-   "https://ekonomi.haber7.com/ekonomi/haber/3678422-evini-satip-1-kilo-altin-almisti-iki-cocuk-babasinin-zarari-dudak-ucuklatti",
-   "https://www.haber7.com/dunya/haber/3681119-bakan-fidan-arap-ligini-agirladi",
-   "https://www.haber7.com/guncel/haber/3681120-21-koye-ulasim-saglanamiyor-saatler-suren-kar-yagisi",
-   "https://www.haber7.com/guncel/haber/3681068-imamoglu-diplomayi-masondan-almis-teranin-yoneticisi-de-ayni-yerden-mezun",
-   "https://www.haber7.com/3sayfa/haber/3681121-boluda-kiz-meselesi-ortaligi-karistirdi-cadde-ortasinda-tekme-ve-yumruklu-kavga",
    "https://www.haber7.com/guncel/haber/3681122-firtina-sonrasi-sahile-vuranlar-soke-etti-resmen-copluge-dondu",
    "https://www.haber7.com/ulkede-bugun/haber/3681123-istanbulda-tarihi-eser-operasyonu-degeri-1-milyon-dolar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/dunya/haber/3681569-elon-musk-er-ya-da-gec-birileri-yapay-zekaya-tapacak",
    "https://spor.haber7.com/besiktas/haber/3681568-buyuk-dusan-vlahovic-pismanligi",
    "https://www.haber7.com/siyaset/haber/3681572-chp-mi-yeni-parti-mi-sinem-dedetas-kararini-verdi",
-   "https://www.haber7.com/guncel/haber/3681554-isa-aras-mersinlinin-okul-saldirisindan-onceki-adli-raporu-isleme-konulmadi2-polise-dava"
+   "https://www.haber7.com/guncel/haber/3681554-isa-aras-mersinlinin-okul-saldirisindan-onceki-adli-raporu-isleme-konulmadi2-polise-dava",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681571-sifir-atik-vakfi-milleyha-sulak-alani-icin-harekete-gecti-5-maddelik-koruma-seferberligi",
+   "https://www.haber7.com/ulkede-bugun/haber/3681570-kasatura-ile-saldirdilar-iki-magandaya-600-bin-lira-ceza-kesildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681573-otomobil-ve-hafif-ticari-arac-pazari-daraldi",
+   "https://www.haber7.com/yasam/haber/3681574-10-milyon-tl-oldu-survivorun-rekor-odulunu-2-isim-alamayacak",
+   "https://www.haber7.com/guncel/haber/3681575-kuranda-adi-gecen-peygamberler-iste-mekkeden-kuduse-uzanan-peygamber-kabirleri",
+   "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-aviv-gaspi-dur-durak-bilmiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2490,11 +2490,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyenin nükleer enerji hamlesi",
-  "yeni irak ve suriye ve değişen ortadoğu",
-  "halk tvyi fonlama soruşturmasında 9 şüpheli adliyeye gönderildi",
-  "beşiktaş maçı öncesi galatasarayda osimhenin talebine ret",
-  "çin imalatında daralma sürdü",
   "son 10 derbide galatasarayın üstünlüğü var",
   "abdde yılın en yoğun seyahat gününde uçuşlarda aksama yaşandı",
   "halk tvyi fonlama soruşturması ece üner ve deniz bayramoğlu dahil 9 kişi adliyede",
@@ -3989,6 +3984,11 @@
   "kuranda adı geçen peygamberler işte mekkeden kudüse uzanan peygamber kabirleri",
   "aydında binlerce sahte parfüm ele geçirildi",
   "izmirde buca metrosunda çalışmalar gece gündüz sürüyor",
-  "down sendromlu genç kızın gelinlik giyme hayali gerçek oldu"
+  "down sendromlu genç kızın gelinlik giyme hayali gerçek oldu",
+  "yıkan israil fatura filistine tel aviv gaspı dur durak bilmiyor",
+  "brent petrol 9559 dolara yükseldi",
+  "donald trump ve marco rubio hakkında ucmye suç duyurusu",
+  "ertuğrul doğandan thomas reisa övgü",
+  "kayseride down sendromlu fatmanurun gelinlik hayali gerçek oldu"
  ]
 }
