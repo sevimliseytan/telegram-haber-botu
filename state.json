@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/direnis-kulturu-filistinin-sesi-belgeseli-gazzede-izleyiciyle-bulustu-h1587047",
    "https://www.ensonhaber.com/m7-mecidiyekoy-metrosu-aralikta-acilacak-mi-beklenen-tarih-h1587048",
    "https://www.ensonhaber.com/nasa-dev-bir-gezegenin-yedi-yil-boyunca-kaybolusunu-gozlemledi-h1587049",
    "https://www.ensonhaber.com/zonguldakta-copler-sahile-vurdu-h1587050",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/petrol-fiyatlarindaki-dusus-seker-yatirimcisinin-tadini-kacirdi-h1587541",
    "https://www.ensonhaber.com/aydinda-klavyenin-tuslarina-burnuyla-basarak-iki-kitap-yazdi-yuksek-lisansini-tamamladi-h1587542",
    "https://www.ensonhaber.com/nevsehirde-sis-ve-buzlanma-kazaya-neden-oldu-3-cocuk-yaralandi-h1587543",
-   "https://www.ensonhaber.com/ruyada-cam-kirilmasi-yorumu-ruyada-camayna-kirildigini-gormek-h1587544"
+   "https://www.ensonhaber.com/ruyada-cam-kirilmasi-yorumu-ruyada-camayna-kirildigini-gormek-h1587544",
+   "https://www.ensonhaber.com/tubitakin-turkce-yapay-zeka-modelleri-11-aralikta-erisime-acilacak-h1587545"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/diger-branslar/haber/3681135-dunya-ikincisi-cagdas-kayaya-coskulu-karsilama",
-   "https://spor.haber7.com/dunya-ligleri/haber/3681134-al-nassrda-buyuk-surpriz-ronaldo-ve-oglu-ayni-sahada",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681136-chp-kurultayi-davasinda-gerekceli-karar-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681136-chp-kurultay-davasinda-gerekceli-karar-aciklandi",
    "https://spor.haber7.com/spor/haber/3681137-arda-gulerin-hayali-25-yil-sonra-gercek-oldu",
    "https://spor.haber7.com/galatasaray/haber/3681138-yeni-takimi-ses-getirecek-galatasarayda-1-maca-cikmisti-fransiz-devine-gidiyor",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3681590-ispanyada-gundem-olan-arda-guler-itirafi-sebebi-helal-hassasiyetiymis",
    "https://www.haber7.com/guncel/haber/3681588-kagida-bakarak-bile-okuyamiyordu-ekrem-imamoglu-toefldan-nasil-79-puan-aldi",
    "https://www.haber7.com/guncel/haber/3681591-istanbulda-egzotik-hayvan-operasyonu-makak-maymunundan-tarantulaya",
-   "https://www.haber7.com/dunya/haber/3681593-siyasi-irade-ve-milli-guc-birlesti-dogu-akdenizden-kafkaslara-tam-hakimiyet"
+   "https://www.haber7.com/dunya/haber/3681593-siyasi-irade-ve-milli-guc-birlesti-dogu-akdenizden-kafkaslara-tam-hakimiyet",
+   "https://spor.haber7.com/fenerbahce/haber/3681592-alperen-sengun-double-double-yapti-houston-rockets-galibiyet-serisini-5-maca-cikardi",
+   "https://www.haber7.com/guncel/haber/3681594-dev-operasyon-duyuruldu-396-kisi-yakalandi",
+   "https://www.haber7.com/dunya/haber/3681596-endonezyada-feribottan-inen-kamyon-denize-dustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2491,9 +2491,6 @@
   ]
  },
  "recent_titles": [
-  "kuzey kore lideri kim çine gidiyor xi jinping ile görüşecek",
-  "dilmen fenerbahçe maçının ardından hayretler içerisindeyim diyerek şaşkınlığını açıkladı",
-  "bist 100 güne yüzde 071 artışla başladı",
   "fenerbahçe taraftarı voleybolcuları tribüne çekmek istedi ortaya ilginç görüntüler çıktı",
   "isviçre katı silah ihracatı kurallarını gevşetme kararı aldı",
   "arnavutköyde kanlı hesaplaşma motosikletli kuryeyi defalarca bıçakladı",
@@ -3990,6 +3987,9 @@
   "rüyada cam kırılması yorumu  rüyada camayna kırıldığını görmek",
   "siyasi irade ve milli güç birleşti doğu akdenizden kafkaslara tam hakimiyet",
   "alperen şengün doubledouble yaptı houston rockets galibiyet serisini 5 maça çıkardı",
-  "dev operasyon duyuruldu 396 kişi yakalandı"
+  "dev operasyon duyuruldu 396 kişi yakalandı",
+  "endonezyada feribottan inen kamyon denize düştü",
+  "boluda kontrolden çıkan otomobil şarampole uçtu 3 kişi yaralandı",
+  "tübitakın türkçe yapay zeka modelleri 11 aralıkta erişime açılacak"
  ]
 }
