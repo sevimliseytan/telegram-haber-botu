@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994",
-   "https://www.ensonhaber.com/aydindaki-operasyonda-34-aranan-sahis-yakalandi-h1586995",
    "https://www.ensonhaber.com/gazzede-hayatini-kaybedenlerin-sayisi-74-bin-795e-yukseldi-h1586996",
    "https://www.ensonhaber.com/kirmizi-kayalarda-buldu-degeri-altini-unutturdu-h1586997",
    "https://www.ensonhaber.com/cevdet-yilmaz-is-dunyasi-temsilcileriyle-bulustu-h1586998",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bursada-iki-arac-kafa-kafaya-carpisti-1i-agir-2-yarali-h1587487",
    "https://www.ensonhaber.com/hatayda-polisten-yilbasi-oncesi-operasyon-6-bin-744-litre-sahte-alkol-ele-gecirildi-h1587488",
    "https://www.ensonhaber.com/ryan-goslingli-star-wars-starfighter-ilk-fragmani-turkce-alt-yazili-h1587489",
-   "https://www.ensonhaber.com/sukru-ozyildizdan-dikkat-ceken-aciklama-kuran-i-birkac-kez-okudum-h1587490"
+   "https://www.ensonhaber.com/sukru-ozyildizdan-dikkat-ceken-aciklama-kuran-i-birkac-kez-okudum-h1587490",
+   "https://www.ensonhaber.com/turkiyenin-en-buyuk-kuantum-bilgisayari-icin-anlasma-imzalandi-54-kubitlik-sistem-2027de-d-h1587491",
+   "https://www.ensonhaber.com/samsunda-kum-torbalarina-fotografini-yapistirip-netanyahuyu-yumrukladilar-h1587492"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3681096-ozgur-ozel-cumhurbaskani-adayini-acikladi",
-   "https://www.haber7.com/dunya/haber/3681054-feci-kaza-hong-kong-musluman-toplumunun-lideri-hayatini-kaybetti",
    "https://spor.haber7.com/futbol/haber/3681098-galatasarayin-gencleri-besiktasi-devirdi",
    "https://www.haber7.com/ulkede-bugun/haber/3681097-eskisehirde-yurekler-agza-geldi-kadin-ve-cocuklar-olumden-dondu",
    "https://spor.haber7.com/spor/haber/3681100-penaltiya-sinirlendi-hakeme-kafa-atti-mac-tatil-edildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/biyografi/haber/3681542-warren-buffett-serveti-ve-hayati-warren-buffett-kimdir",
    "https://spor.haber7.com/fenerbahce/haber/3681541-avrupa-fenerbahceyi-konusabilir-canli-yayinda-virgil-van-dijk-iddiasi",
    "https://www.haber7.com/guncel/haber/3681543-bruksel-cikolatasi",
-   "https://www.haber7.com/guncel/haber/3681544-maarif-idealinin-oncu-sahsiyeti-mahmut-celalettin-okten"
+   "https://www.haber7.com/guncel/haber/3681544-maarif-idealinin-oncu-sahsiyeti-mahmut-celalettin-okten",
+   "https://www.haber7.com/guncel/haber/3681545-istanbul-bogazinda-sasirtan-tapu-davasi-hazine-harekete-gecti-36-mirasci-araniyor",
+   "https://www.haber7.com/dunya/haber/3681546-hurmuz-bogazinda-pes-pese-patlamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2488,12 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "ilk pakistanlı astronot dünyaya döndü",
-  "kayseride otomobille çarpışan motosikletin sürücüsü öldü",
-  "kamerunda turistlerin doğa yürüyüşü faciaya dönüştü fil saldırısı sonlarını getirdi",
-  "piyasalar hareketli altın fiyatlarında sıçrama 1980den beri bir ilk",
-  "dört türk kadın fizikçi dünyanın en iyi 100 kadın bilim insanı 2027 listesinde",
-  "tuğçe tayfurun çocuklarının babası cezaevinde",
   "istanbulda trafik yoğunluğu yüzde 76ya çıktı",
   "petrol fiyatlarında beş ay sonra ilk yüzde 20lik kayıp",
   "ankarada hafta ortasından itibaren kar yağışı bekleniyor",
@@ -3987,6 +3981,12 @@
   "maarif idealinin öncü şahsiyeti mahmut celâlettin ökten",
   "istanbul boğazında şaşırtan tapu davası hazine harekete geçti 36 mirasçı aranıyor",
   "şükrü özyıldızdan dikkat çeken açıklama kuranı birkaç kez okudum",
-  "türkiyenin en büyük kuantum bilgisayarı için anlaşma imzalandı 54 kübitlik sistem 2027de devrede"
+  "türkiyenin en büyük kuantum bilgisayarı için anlaşma imzalandı 54 kübitlik sistem 2027de devrede",
+  "hürmüz boğazında peş peşe patlamalar",
+  "katar ve suudi arabistan savunma işbirliği için imza attı",
+  "samsunda kum torbalarına fotoğrafını yapıştırıp netanyahuyu yumrukladılar",
+  "izleme komisyonu ilk toplantısını cuma günü yapacak",
+  "odtü ekrem imamoğluna diploma veren üniversite ile ilişkilerini asıya aldı",
+  "alperen şengünden toronto raptors karşısında double double"
  ]
 }
