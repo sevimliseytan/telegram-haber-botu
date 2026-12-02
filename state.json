@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sungurlu-belediyespor-basantrenor-okan-demirbas-ile-vedalasti-h1587095",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-akdeniz-universitesi-rektoru-ozlenen-ozkani-kabul-etti-h1587096",
-   "https://www.ensonhaber.com/istanbul-ve-kocaelinde-silahli-saldiri-ile-kundaklama-olayina-iliskin-2-gozalti-h1587097",
    "https://www.ensonhaber.com/besiktastan-galatasaray-maci-oncesi-filistine-destek-h1587098",
    "https://www.ensonhaber.com/istanbulda-etkili-olan-firtina-agaci-devirdi-h1587099",
    "https://www.ensonhaber.com/sergen-yalcin-aylar-sonra-yeniden-dolmabahcede-h1587100",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/turkiye-yumurta-ureticiliginde-avrupada-ikinci-h1587589",
    "https://www.ensonhaber.com/baran-oguzun-hayati-sporla-degisti-h1587590",
    "https://www.ensonhaber.com/ulastirma-bakani-uraloglu-istanbul-bogazinda-39-gemi-hava-kosullari-nedeniyle-bekliyor-h1587591",
-   "https://www.ensonhaber.com/istanbul-barajlarinda-son-10-yilin-en-yuksek-doluluk-orani-h1587592"
+   "https://www.ensonhaber.com/istanbul-barajlarinda-son-10-yilin-en-yuksek-doluluk-orani-h1587592",
+   "https://www.ensonhaber.com/baklava-ve-geleneksel-kece-yapimi-unesco-kulturel-miras-listesinde-h1587593",
+   "https://www.ensonhaber.com/silifke-belediyesine-yonelik-rusvet-sorusturmasinda-383-sayfalik-iddianame-kabul-edildi-h1587594",
+   "https://www.ensonhaber.com/kizini-kaybetmisti-zor-gunler-geciren-atilla-tas-konustu-h1587595"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681169-ece-unerin-savcilik-ifadesi-ortaya-cikti-aylik-geliri-dudak-ucuklatti-poset-poset",
    "https://www.haber7.com/guncel/haber/3681170-istanbuldaki-operasyonda-3-tutuklama-trump-detayi-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3681171-fon-sorusturmasinda-2-tutuklama-daha",
    "https://ekonomi.haber7.com/ekonomi/haber/3681172-ev-alip-satacaklar-dikkat-10-soruda-guvenli-odeme-sistemi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681638-altinda-kritik-esik-belli-oldu-uzman-isimden-4-bin-dolar-uyarisi",
    "https://www.haber7.com/burdur/3681634-burdurda-20-yillik-emegi-hic-oldu-emekli-maasini-bile-alamiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681639-togg-otomobil-pazarinda-zirveyi-birakmiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681640-havalar-sogudu-faturalar-isindi-tarifeler-cebi-zorluyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681640-havalar-sogudu-faturalar-isindi-tarifeler-cebi-zorluyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681641-fitchten-enflasyon-ve-rezerv-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1949,7 +1949,6 @@
    "https://www.mynet.com/magazin/ersin-korkut-istanbul-u-terk-edip-mugla-ya-yerlesti-7-donumluk-arazide-ciftlik-kurdu-130100608110"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/sumer-varlik-yonetim-asye-tmsf-kayyim-olarak-atandi-1110591979.html",
    "https://anlatilaninotesi.com.tr/20261125/israil-meclisi-basbakanlik-gorev-suresini-sinirlayan-yasa-tasarisini-on-oylamada-kabul-etti-1110592106.html",
    "https://anlatilaninotesi.com.tr/20261125/6-subat-depremlerinde-41-kisinin-hayatini-kaybettigi-pinar-apartmanina-iliskin-davada-karar-cikti-1110592261.html",
    "https://anlatilaninotesi.com.tr/20261125/bmden-israile-yonelik-agir-suc-uyarisi-filistinlilere-yonelik-soykirim-riski-genisliyor-1110589365.html",
@@ -2448,7 +2447,8 @@
    "https://anlatilaninotesi.com.tr/20261202/yilmazdan-emeklileri-heyecanlandiran-haber--emekli-duzenlemesiyle-ilgili-calismayi-yilbasindan-once-1110745301.html",
    "https://anlatilaninotesi.com.tr/20261202/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1145-askerini-kaybetti-1110745711.html",
    "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dunya-ekonomisi-buyuk-bir-turbulansa-girdi-1110743524.html",
-   "https://anlatilaninotesi.com.tr/20261202/abd-nufusu-tarihinde-ilk-kez-azaliyor-1110746024.html"
+   "https://anlatilaninotesi.com.tr/20261202/abd-nufusu-tarihinde-ilk-kez-azaliyor-1110746024.html",
+   "https://anlatilaninotesi.com.tr/20261202/bakan-uraloglu-duyurdu-istanbul-bogazinda-39-gemi-bekliyor-1110746677.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2495,15 +2495,6 @@
   ]
  },
  "recent_titles": [
-  "hristiyan dünyasında gerginlik istanbula geldi ayine girmedi",
-  "son dakika beşiktaş  galatasaray derbisine yabancı var hakemi",
-  "kredi kartı borcu olanlara müjde 37 ay sonra bir ilk 1 aralıktan itibaren değişiyor",
-  "beşiktaşgalatasaray derbisinin var hakemi belli oldu",
-  "tekirdağda kan donduran olay halıya sarılı erkek cesedi bulundu",
-  "guterresin görev süresi doluyor kıbrısta müzakere zemini oluşmadı",
-  "iddia iran abdyi starlinki kullanarak vurdu",
-  "sana değer neden yok bitti mi uğur arslan ve songül karlıdan kötü haber",
-  "vanlı kara haydar soruşturmasında el konan para meblağı 25 milyar liraya ulaştı iddianameler bekleniyor",
   "yalovada 30 milyon tlye köy evi aldı iddiası sefo fiyatı duyunca",
   "benzin ve motorine yeni zam beklentisi litre fiyatı ne kadar olacak",
   "eski güney kore başbakanına 3 yıl hapis cezası",
@@ -3994,6 +3985,15 @@
   "havalar soğudu faturalar ısındı tarifeler cebi zorluyor",
   "istanbul barajlarında son 10 yılın rekoru doluluk yüzde 6896ya yükseldi",
   "baklava ve geleneksel keçe yapımı unesco kültürel miras listesinde",
-  "silifke belediyesine yönelik rüşvet soruşturmasında 383 sayfalık iddianame kabul edildi"
+  "silifke belediyesine yönelik rüşvet soruşturmasında 383 sayfalık iddianame kabul edildi",
+  "fitchten enflasyon ve rezerv uyarısı",
+  "silifke belediyesine yönelik iddianamede gelişme mustafa turguta 229 yıl hapis talebi",
+  "turan taşkın özerin imamoğlunun vub diploması öncesinde tbmmde kurduğu tezgah",
+  "kızını kaybetmişti zor günler geçiren atilla taş konuştu",
+  "abdde groka çocuk istismarı davası",
+  "balıkesirde yaşlı vatandaş yanarak can verdi",
+  "palandökende kayak sezonu başladı ilk gün teleferik ücretsiz",
+  "trakya soğuk havanın etkisi altında",
+  "bakan uraloğlu duyurdu istanbul boğazında 39 gemi bekliyor"
  ]
 }
