@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/apple-intelligencea-kullanim-siniri-geliyor-siri-ai-icin-token-donemi-h1586991",
-   "https://www.ensonhaber.com/mert-basaran-fenomenler-kirasini-odeyemiyor-h1586992",
    "https://www.ensonhaber.com/izmirde-otizmli-cocuklara-siddet-goruntuler-ortaya-cikti-h1586993",
    "https://www.ensonhaber.com/denizlide-torununa-vurdugu-terlik-silah-sayilan-kadina-para-cezasi-h1586994",
    "https://www.ensonhaber.com/aydindaki-operasyonda-34-aranan-sahis-yakalandi-h1586995",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mehmet-simsek-msci-heyetiyle-gorustu-sermaye-piyasasi-kanununda-cezalar-artirilacak-h1587484",
    "https://www.ensonhaber.com/fenerbahce-ve-trabzonspor-taraftar-gruplarindan-ortak-cagri-h1587485",
    "https://www.ensonhaber.com/fbidan-siber-tehditlere-karsi-countershift-kampanyasi-h1587486",
-   "https://www.ensonhaber.com/bursada-iki-arac-kafa-kafaya-carpisti-1i-agir-2-yarali-h1587487"
+   "https://www.ensonhaber.com/bursada-iki-arac-kafa-kafaya-carpisti-1i-agir-2-yarali-h1587487",
+   "https://www.ensonhaber.com/hatayda-polisten-yilbasi-oncesi-operasyon-6-bin-744-litre-sahte-alkol-ele-gecirildi-h1587488",
+   "https://www.ensonhaber.com/ryan-goslingli-star-wars-starfighter-ilk-fragmani-turkce-alt-yazili-h1587489"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3681092-emre-belozoglunun-yuzunu-gulduren-gelisme-yildiz-isim-aylar-sonra-antrenmana-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681091-bakan-kurum-mujdeyi-verdi-yillardir-beklenen-imar-sorunu-cozuldu",
-   "https://spor.haber7.com/spor/haber/3681093-gaziantepte-amator-macta-hakemlere-saldiri-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3681068-1-yilda-universiteden-mezun-olmustu-diplomayi-masondan-almis",
    "https://www.haber7.com/yasam/haber/3681094-kutahyali-ressam-abdullah-taktakin-ibretlik-hikayesi",
    "https://www.haber7.com/dunya/haber/3681095-sahada-zafer-gonullerde-filistin-gazzeden-besiktasa-direnis-mesaji",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3681534-sariyerde-kargo-gemisi-karaya-oturdu-tahliye-ediliyorlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681537-yuzde-90-yerli-sar-6-turk-muhendislerden-enkaz-altinda-hayat-kurtaracak-teknoloji",
    "https://www.haber7.com/dunya/haber/3681536-oscar-odullu-ingiliz-aktor-michael-caine-hayatini-kaybetti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681538-serbest-piyasada-doviz-acilis-fiyatlari"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681538-serbest-piyasada-doviz-acilis-fiyatlari",
+   "https://www.haber7.com/saglik/haber/3681539-uzman-isim-uyardi-cocuklarda-bilincsiz-vitamin-tavsiyesi-riski",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681540-brent-petrolun-varili-9549-dolardan-islem-goruyor",
+   "https://www.haber7.com/biyografi/haber/3681542-warren-buffett-serveti-ve-hayati-warren-buffett-kimdir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2488,10 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "kasım ayı enflasyonu için geri sayım gözler tüike çevrildi",
-  "yavuz bingölün eşi sağlık durumunu açıkladı ameliyat olamadı",
-  "trumptan sanchezin seçim yenilgisine yorum hak etti",
-  "abdnin alaska açıklarında 74 büyüklüğünde deprem tsunami uyarısı yapıldı",
   "ekrem imamoğlundan yeni diploma skandalı cezaevinde mezun oldu soruşturma başlatıldı",
   "altın 3 bin 700 dolar sınırında dev banka stratejisini değiştirdi",
   "istanbulda yağış nedeniyle uzun araç kuyruğu oluştu",
@@ -3987,6 +3983,10 @@
   "serbest piyasada döviz açılış fiyatları",
   "uzman isim uyardı çocuklarda bilinçsiz vitamin tavsiyesi riski",
   "bursada iki araç kafa kafaya çarpıştı 1i ağır 2 yaralı",
-  "hatayda polisten yılbaşı öncesi operasyon 6 bin 744 litre sahte alkol ele geçirildi"
+  "hatayda polisten yılbaşı öncesi operasyon 6 bin 744 litre sahte alkol ele geçirildi",
+  "warren buffett serveti ve hayatı warren buffett kimdir",
+  "avrupa fenerbahçeyi konuşabilir canlı yayında virgil van dijk iddiası",
+  "brüksel çikolatası",
+  "ryan goslingli star wars starfighter ilk fragmanı  türkçe alt yazılı"
  ]
 }
