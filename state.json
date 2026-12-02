@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nigdede-sehit-aileleri-sevgi-evlerindeki-cocuklar-icin-kislik-kiyafet-ordu-h1587061",
-   "https://www.ensonhaber.com/milyarder-aile-evlatlik-almisti-oz-ailesi-de-multimilyoner-cikti-h1587062",
    "https://www.ensonhaber.com/goztepe-trabzonspor-macinin-ilk-11leri-45838-h1587063",
    "https://www.ensonhaber.com/diyarbakirda-88-kilo-esrar-ele-gecirildi-h1587064",
    "https://www.ensonhaber.com/nicolas-sarkozyye-libya-davasinda-5-yil-hapis-ve-100-bin-avro-para-cezasi-h1587065",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/samsunda-derede-mahsur-kalan-minibusteki-2-kisinin-kurtarildigi-anlar-kamerada-h1587555",
    "https://www.ensonhaber.com/asgari-ucrette-pazarliklar-basliyor-iste-partilerin-talepleri-h1587556",
    "https://www.ensonhaber.com/yusuf-tekin-imamoglunun-belcikadan-aldigi-diplomanin-gecerliligi-yok-h1587557",
-   "https://www.ensonhaber.com/muglada-uyusturucu-operasyonunda-8-tutuklama-h1587558"
+   "https://www.ensonhaber.com/muglada-uyusturucu-operasyonunda-8-tutuklama-h1587558",
+   "https://www.ensonhaber.com/ali-koc-ingiliz-ekibi-evertoni-satin-aliyor-h1587559",
+   "https://www.ensonhaber.com/izmir-merkezli-5-ilde-yilbasi-oncesi-sahte-ve-kacak-icki-operasyonu-28-gozalti-h1587560"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681147-israil-kayniyor-netanyahunun-talepleri-ortaya-cikti-cikmaza-girdik-diyerek-duyurdu",
-   "https://spor.haber7.com/spor/haber/3681148-spor-sehri-gaziantep-10-bin-basari-hedefine-yaklasti",
    "https://www.haber7.com/guncel/haber/3681149-vefatinin-90-yilinda-mehmet-akif-ersoyu-anma-programi-konya-paneli-duzenlendi",
    "https://spor.haber7.com/spor/haber/3680625-batumdaki-olaylar-fitili-atesledi-filistin-destegi-tum-statlara-yayiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681141-9-ulkeden-100-milyar-euroluk-savunma-hamlesi-turkiye-kurucu-ortak-oldu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/futbol/haber/3681603-super-lige-2-takim-cikaran-teknik-direktor-huseyin-eroglunun-aci-gunu",
    "https://www.haber7.com/dunya/haber/3681604-fbii-aradi-camiyi-havaya-ucuracagim",
    "https://www.haber7.com/guncel/haber/3681605-imamoglunun-diplomasi-hakkinda-bakan-tekinden-aciklama-denklik-almak-zorunda",
-   "https://www.haber7.com/guncel/haber/3681607-yilbasi-oncesinde-5-ilde-sahte-icki-operasyonu-piyasa-degeri-30-milyon-tl"
+   "https://www.haber7.com/guncel/haber/3681607-yilbasi-oncesinde-5-ilde-sahte-icki-operasyonu-piyasa-degeri-30-milyon-tl",
+   "https://www.haber7.com/dunya/haber/3681606-dunyanin-en-yeni-ulkesi-icin-kritik-hamle-parlamentodan-beklenmedik-sonuc",
+   "https://www.haber7.com/guncel/haber/3681608-her-sehrin-kahvalti-gelenegi-baska-iste-istah-acan-ilimiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1947,7 +1947,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-3-fragman-izle-opusme-sahnesi-tt-oldu-130100608140"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/mossad-eski-baskani-barnea-almanya-federal-meclisinde-protesto-edildi-savas-suclususun-1110588305.html",
    "https://anlatilaninotesi.com.tr/20261125/rusya-savunma-bakanligi-ukraynanin-enerji-ve-lojistik-altyapisi-vuruldu-1110588489.html",
    "https://anlatilaninotesi.com.tr/20261125/abd-ordusundan-kontrollu-patlama-iki-eyalette-zehirli-bulut-endisesi-1110588608.html",
    "https://anlatilaninotesi.com.tr/20261125/cop31de-uzlasma-cikmadi-antalya-pakti-neden-kabul-edilmedi-zirveler-neden-tikaniyor-1110560400.html",
@@ -2446,7 +2445,8 @@
    "https://anlatilaninotesi.com.tr/20261202/moskovada-yarim-tonluk-uyusturucu-operasyonu-ukraynali-orgut-uyesi-sucustu-yakalandi-1110742377.html",
    "https://anlatilaninotesi.com.tr/20261202/bakanlik-harekete-gecti-istanbul-bogazinin-ortasindaki-tapulu-deniz-alani-icin-dava-acti-1110742487.html",
    "https://anlatilaninotesi.com.tr/20261202/istanbulda-bin-286-egzotik-hayvan-ele-gecirildi-sakalli-ejder-de-var-tarantula-da--1110743386.html",
-   "https://anlatilaninotesi.com.tr/20261202/sariyerde-firtina-nedeniyle-gemi-karaya-oturdu-10-murettebat-kurtarilmaya-calisiliyor-1110743791.html"
+   "https://anlatilaninotesi.com.tr/20261202/sariyerde-firtina-nedeniyle-gemi-karaya-oturdu-10-murettebat-kurtarilmaya-calisiliyor-1110743791.html",
+   "https://anlatilaninotesi.com.tr/20261202/milli-egitim-bakani-yusuf-tekin-ekrem-imamoglunun-diplomasinin-gecerliligi-yok-1110744013.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2493,9 +2493,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaş ve galatasaray derbiyi nasıl kazanır",
-  "ispanyada yeni hükümet kurulacak alberto nunez feijoo kimdir hangi politikaları savunuyor",
-  "fon soruşturmasında vakkas altınbaşın oğlu ve eski bddk başmurakıbı dahil 14 gözaltı",
   "araba kullananlar dikkat 94e yükseliyor herkesi ilgilendiriyor",
   "adanada ilginç vasiyet annesinden kaldı",
   "ankarada ego otobüsü tıra çarptı 9 yaralı",
@@ -3992,6 +3989,9 @@
   "yılbaşı öncesinde 5 ilde sahte içki operasyonu piyasa değeri 30 milyon tl",
   "dünyanın en yeni ülkesi için kritik hamle parlamentodan beklenmedik sonuç",
   "muğlada uyuşturucu operasyonunda 8 tutuklama",
-  "ali koç ingiliz ekibi evertonı satın alıyor"
+  "ali koç ingiliz ekibi evertonı satın alıyor",
+  "her şehrin kahvaltı geleneği başka işte iştah açan ilimiz",
+  "izmir merkezli 5 ilde yılbaşı öncesi sahte ve kaçak içki operasyonu 28 gözaltı",
+  "milli eğitim bakanı yusuf tekin ekrem imamoğlunun diplomasının geçerliliği yok"
  ]
 }
