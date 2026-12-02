@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yerebatan-sarnicinda-ibbnin-soktugu-havalandirma-sistemi-yeniden-devrede-h1586928",
-   "https://www.ensonhaber.com/melis-sezen-formula-1de-basortulu-kombini-sosyal-medyada-konusuldu-h1586929",
-   "https://www.ensonhaber.com/erzurum-gune-beyaz-ortuyle-uyandi-h1586930",
-   "https://www.ensonhaber.com/makarnalar-neden-farkli-sekillerde-uretiliyor-her-birinin-tabakta-ayri-bir-gorevi-var-h1586931",
-   "https://www.ensonhaber.com/masterchefin-ironik-karakteriydi-eleme-gecesini-gecemedi-h1586932",
    "https://www.ensonhaber.com/adanada-1-kisiyi-oldurup-1-kisiyi-yaralayan-saniga-verilen-cezanin-gerekcesi-aciklandi-h1586933",
    "https://www.ensonhaber.com/galatasaraya-derbiye-saatler-kala-gozler-forvet-hattinda-kimin-oynayacagina-cevrildi-h1586934",
    "https://www.ensonhaber.com/besiktas-galatasaray-derbisinin-var-hakemi-belli-oldu-95393-h1586935",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-75e-ulasti-98186-h1587422",
    "https://www.ensonhaber.com/istanbul-bogazinin-ortasinda-17-donum-alanin-sahipleri-araniyor-h1587423",
    "https://www.ensonhaber.com/ford-yaklasik-100-yilin-ardindan-almanyada-otomobil-uretimini-durdurma-karari-aldi-h1587424",
-   "https://www.ensonhaber.com/vanda-ogrencilere-trafik-ve-guvenli-internet-egitimi-h1587425"
+   "https://www.ensonhaber.com/vanda-ogrencilere-trafik-ve-guvenli-internet-egitimi-h1587425",
+   "https://www.ensonhaber.com/tekirdagda-iki-ilcede-egitime-kar-engeli-h1587426",
+   "https://www.ensonhaber.com/altin-fiyatlari-uc-kritik-aciklamaya-odaklandi-h1587427",
+   "https://www.ensonhaber.com/derbide-ilginc-olay-besiktas-galatasaray-derbisinde-kamera-sokuldu-h1587428",
+   "https://www.ensonhaber.com/erzincanda-domuz-surusu-goruntulendi-h1587429",
+   "https://www.ensonhaber.com/istanbulda-otomobilin-park-halindeki-3-araca-carptigi-kazada-2-kisi-yaralandi-h1587430"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681070-ruzgari-gorunce-fiyati-10a-katlaniyor-25-liraya-aliniyor-300-liraya-satiliyor",
    "https://www.haber7.com/siyaset/haber/3681072-huda-par-lideri-yapicioglu-polemik-siyasetinin-hicbir-zaman-parcasi-olmadik",
    "https://www.haber7.com/saglik/haber/3681073-kanser-tedavisinde-dogru-yol-haritasi-hayati-oneme-sahip-uzman-isim-anlatti",
    "https://www.haber7.com/saglik/haber/3681074-evde-saglik-hizmetlerinde-yeni-donem-27-ilde-pilot-uygulama-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681503-yok-kaynaklarindan-imamoglu-aciklamasi-ikinci-sahte-diploma-tartismasinda-flas-gelisme",
    "https://ekonomi.haber7.com/ekonomi/haber/3681504-teklif-yapildi-koc-holding-alman-devini-satin-aliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681505-finans-dunyasinin-efsanesi-warren-buffett-hayatini-kaybetti",
-   "https://www.haber7.com/dunya/haber/3681507-trumptan-turkiyeye-yesil-isik-israil-ve-yunanistanda-f-35-alarmi"
+   "https://www.haber7.com/dunya/haber/3681507-trumptan-turkiyeye-yesil-isik-israil-ve-yunanistanda-f-35-alarmi",
+   "https://www.haber7.com/guncel/haber/3681506-pendikte-hareketli-gece-istinat-duvari-coktu-2-gecekondu-tahliye-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2486,8 +2486,6 @@
   ]
  },
  "recent_titles": [
-  "hidayet türkoğlundan izlanda maçı değerlendirmesi",
-  "ispanyada sıcak saatler seçimde oy verme işlemi sona erdi gözler pedro sanchezde",
   "ispanyada erken genel seçim sandıklar kapandı oy sayımı başlıyor",
   "5 ton hamsi saatler içerisinde tüketildi",
   "kar yağışı etkisini artırdı sınır kapısında 1 kilometrelik kuyruk",
@@ -3985,6 +3983,8 @@
   "altın fiyatları üç kritik açıklamaya odaklandı",
   "derbide ilginç olay beşiktaş  galatasaray derbisinde kamera söküldü",
   "erzincanda domuz sürüsü görüntülendi",
-  "50 milyonluk zina davası aydın erdem ve dolunay soysertin otel kayıtları ortaya çıktı"
+  "50 milyonluk zina davası aydın erdem ve dolunay soysertin otel kayıtları ortaya çıktı",
+  "istanbulda otomobilin park halindeki 3 araca çarptığı kazada 2 kişi yaralandı",
+  "motorin fiyatlarına zam geliyor 90 lirayı geçecek"
  ]
 }
