@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aydina-hic-gitmedi-kokorec-satmaktan-ceza-yedi-h1587191",
    "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
    "https://www.ensonhaber.com/mavi-yakalilar-daha-sik-is-degistiriyor-h1587193",
    "https://www.ensonhaber.com/usakta-mahsur-kalan-kopegin-imdadina-afad-yetisti-h1587194",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/suriyenin-ankara-buyukelciligi-14-yilin-ardindan-faaliyetlerine-basladi-h1587685",
    "https://www.ensonhaber.com/kasim-ayinin-en-guclu-android-telefonlari-belli-oldu-68027-h1587686",
    "https://www.ensonhaber.com/istanbulda-aksam-trafigi-erken-basladi-h1587687",
-   "https://www.ensonhaber.com/gumushanede-bir-surucunun-ehliyetine-2095e-kadar-el-kondu-h1587688"
+   "https://www.ensonhaber.com/gumushanede-bir-surucunun-ehliyetine-2095e-kadar-el-kondu-h1587688",
+   "https://www.ensonhaber.com/gurcistanda-saldiriya-ugrayan-besiktasli-taraftar-konustu-h1587689"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681244-tarihe-gecen-anlasma-trump-ve-aliyev-imzalayacak-abdden-bir-ilk",
-   "https://spor.haber7.com/besiktas/haber/3681243-besiktas-galatasaray-savunmasini-gecti-ama-kalede-ugurcana-takildi",
-   "https://www.haber7.com/yasam/haber/3681242-bu-telefonlarda-whatsapp-donemi-sona-eriyor-artik-acilmayacak",
    "https://www.haber7.com/guncel/haber/3681245-bu-cukur-kapatilmali",
    "https://www.haber7.com/otomobil/haber/3681246-bursada-uretilecek-dacia-strikerin-fiyati-belli-oldu-otv-muafiyeti-kapsaminda",
    "https://www.haber7.com/guncel/haber/3681247-deniz-bayramoglunun-ifadesi-ortaya-cikti-250-bin-tl-detayi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3681718-iletisim-baskani-durandan-bati-seriadaki-kilise-saldirilarina-tepki",
    "https://www.haber7.com/guncel/haber/3681720-15-yil-kesinlesmis-cezasi-bulunan-sahis-polisten-kacamadi",
    "https://www.haber7.com/guncel/haber/3681719-iki-ili-birbirine-baglayan-kara-yolu-ulasima-kapatildi",
-   "https://www.haber7.com/guncel/haber/3681722-ihhdan-togoya-kalici-eser-destegi-8-cami-ve-158-aileye-yardim"
+   "https://www.haber7.com/guncel/haber/3681722-ihhdan-togoya-kalici-eser-destegi-8-cami-ve-158-aileye-yardim",
+   "https://spor.haber7.com/super-lig/haber/3681721-super-kupa-maclarinin-oynanacaklari-stadyumlar-aciklandi",
+   "https://www.haber7.com/dunya/haber/3681723-washingtondan-iran-itirafi-rubionun-cevabi-merak-konusuydu",
+   "https://spor.haber7.com/fenerbahce/haber/3681724-omer-urundulden-fenerbahcelileri-kizdiracak-sampiyonluk-iddiasi-havlu-attigi-kesin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2505,9 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "1 yılda üniversiteden mezun olmuştu diplomayı masondan almış",
-  "sahada zafer gönüllerde filistin gazzeden beşiktaşa direniş mesajı",
-  "özgür özel cumhurbaşkanı adayını açıkladı",
   "karsta kar ve karla karışık yağmur etkili olacak soğuk hava hafta boyunca sürecek",
   "teknoloji hisseleri küresel borsaları sarstı",
   "hadise mustafa sarıgülün evinde konakladı iddialarını yalanladı",
@@ -4004,6 +4001,9 @@
   "ihhdan togoya kalıcı eser desteği 8 cami ve 158 aileye yardım",
   "süper kupa maçlarının oynanacakları stadyumları açıklandı",
   "washingtondan iran itirafı rubionun cevabı merak konusuydu",
-  "gümüşhanede bir sürücünün ehliyetine 2095e kadar el kondu"
+  "gümüşhanede bir sürücünün ehliyetine 2095e kadar el kondu",
+  "ömer üründülden fenerbahçelileri kızdıracak şampiyonluk iddiası havlu attığı kesin",
+  "gürcistanda saldırıya uğrayan beşiktaşlı taraftar konuştu",
+  "thomas reis futbolda her şey çok hızlı değişiyor"
  ]
 }
