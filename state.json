@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681201-sanliurfada-kanli-pusu-kursun-yagdirilan-adam-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3681235-istanbulda-ido-ve-sehir-hatlarinda-bazi-seferler-iptal-edildi",
    "https://www.haber7.com/teknoloji/haber/3681236-milyonlari-ilgilendiriyor-korkulan-oldu-guvenli-sifreleme-sistemi-cozuldu",
    "https://www.haber7.com/3sayfa/haber/3681238-afyonkarahisardan-aci-haber-1i-cocuk-2-olu-2-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3681178-turkiye-ekonomisinin-buyume-rakamlari-bugun-aciklanacak",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3681665-soykirimin-bir-numarali-suc-ortagini-besliyoruz-turkiyeden-baska-ceza-kesen-ulke-yok",
    "https://ekonomi.haber7.com/ekonomi/haber/3681711-zambiya-2030a-kadar-5-milyon-turist-agirlamayi-hedefliyor",
    "https://www.haber7.com/guncel/haber/3681712-semaver-ocagindan-sicrayan-kozler-calisanlari-yakti",
-   "https://www.haber7.com/guncel/haber/3681714-denizlide-soba-faciasi-bir-aileyi-yok-etti-2-gun-once-umreden-donmuslerdi"
+   "https://www.haber7.com/guncel/haber/3681714-denizlide-soba-faciasi-bir-aileyi-yok-etti-2-gun-once-umreden-donmuslerdi",
+   "https://www.haber7.com/dunya/haber/3681713-iran-enerji-altyapimiza-saldirilirsa-bolgedeki-tum-enerji-altyapilarini-imha-ederiz",
+   "https://www.haber7.com/siyaset/haber/3681715-m7-metro-hattinda-su-sizintisi-krizi-8-ayda-3-rayi-yenileyemediler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1957,7 +1957,6 @@
    "https://www.mynet.com/magazin/mukemmel-anneler-sete-cikti-mukemmel-anneler-ne-zaman-baslayacak-130100608164"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/rusyanin-kisinev-buyukelciligi-provokasyon-hazirligina-iliskin-bilgi-aldik-1110594534.html",
    "https://anlatilaninotesi.com.tr/20261126/izmirde-kendisini-mehdi-olarak-tanitip-aileyi-3-milyon-lira-dolandirdi-4-kisi-tutuklandi-1110594689.html",
    "https://anlatilaninotesi.com.tr/20261126/nato-genel-sekreteri-rutte-rusya-ittifaka-hicbir-zaman-saldirmadi-1110594894.html",
    "https://anlatilaninotesi.com.tr/20261126/fenerbahce-sampiyonlar-liginde-shakhtar-donetsk-galibiyetiyle-puanini-8e-yukseltti-1110594840.html",
@@ -2456,7 +2455,8 @@
    "https://anlatilaninotesi.com.tr/20261202/rus-basmuzakereci-medinskiy-rusya-esir-takasi-icin-ukraynadan-rus-askerlerinin-listelerini-hala-1110753924.html",
    "https://anlatilaninotesi.com.tr/20261202/soba-faciasi-anne-baba-ve-kizlari-hayatini-kaybetti-1110754299.html",
    "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
-   "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html"
+   "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html",
+   "https://anlatilaninotesi.com.tr/20261202/mit-95-yillik-gizli-belgeyi-acikladi-sabik-yunan-atesesini-izleyin-1110756646.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2504,7 +2504,6 @@
   ]
  },
  "recent_titles": [
-  "batmanda market alevlere teslim oldu",
   "aymden milyonları ilgilendiren kıdem tazminatı tavan kararı",
   "ümraniyede yıllardır beklenen müjde geldi cumhurbaşkanı erdoğan imzaladı",
   "bankaların aktif büyüklüğü 575 trilyon lirayı aştı",
@@ -4003,6 +4002,7 @@
   "denizlide soba faciası bir aileyi yok etti 2 gün önce umreden dönmüşlerdi",
   "iran enerji altyapımıza saldırılırsa bölgedeki tüm enerji altyapılarını imha ederiz",
   "m7 metro hattında su sızıntısı krizi 8 ayda 3 rayı yenileyemediler",
-  "samsunspor eskişehir anadolu spor faaliyetlerini 3 golle eledi"
+  "samsunspor eskişehir anadolu spor faaliyetlerini 3 golle eledi",
+  "mit 95 yıllık gizli belgeyi açıkladı sabık yunan ateşesini izleyin"
  ]
 }
