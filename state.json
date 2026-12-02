@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/benzin-ve-motorinin-fiyati-artti-90-lira-yine-asildi-h1587162",
-   "https://www.ensonhaber.com/cafer-mahirogluna-yonelik-sorusturmada-6-tutuklama-h1587163",
    "https://www.ensonhaber.com/istanbulda-cezaevlerine-uyusturucu-sokmaya-calisan-14-supheli-yakalandi-h1587164",
    "https://www.ensonhaber.com/eljif-elmas-kassoum-ouattaranin-hareketini-yapti-h1587165",
    "https://www.ensonhaber.com/israilliler-bati-seriada-bir-kiliseyi-atese-verdi-h1587166",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/antalyada-elektrik-kesintisini-firsat-bilip-kuyumcuyu-soydular-h1587656",
    "https://www.ensonhaber.com/ece-uner-ben-vergi-kacirmadim-h1587657",
    "https://www.ensonhaber.com/balikesirde-sel-sularina-kapilan-otomobil-9-gun-sonra-bulundu-h1587658",
-   "https://www.ensonhaber.com/deprem-konutlarinda-pesin-odeme-indiriminin-ayrintilari-h1587659"
+   "https://www.ensonhaber.com/deprem-konutlarinda-pesin-odeme-indiriminin-ayrintilari-h1587659",
+   "https://www.ensonhaber.com/2026-yerli-mali-haftasi-ne-zaman-yerli-mali-haftasi-etkinlikleri-h1587660",
+   "https://www.ensonhaber.com/muglasporu-elediler-sivasspor-kupada-5inci-tura-yukseldi-h1587661"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681209-halk-tv-sorusturmasi-ece-uner-ve-deniz-bayramoglu-hakkinda-karar",
    "https://www.haber7.com/guncel/haber/3681221-meksikada-feci-kaza-hatali-sollama-yapan-kamyon-karsi-seritten-gelen-tir-ile-carpisti",
    "https://www.haber7.com/guncel/haber/3681222-bir-diploma-verilmis-olmakla-hukuken-ve-akademik-olarak-gecerli-hale-gelir-mi",
    "https://www.haber7.com/seyahat/haber/3681223-avrupada-baska-hicbir-yerde-yok-golfculerin-yeni-gozdesi-antalya-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681694-daha-14-yasindaydi-azizeden-15-gun-sonra-kahreden-haber",
    "https://www.haber7.com/siyaset/haber/3681695-cumhurbaskani-erdogan-takiyyuddin-rasid-sempozyumuna-video-mesaj-gonderdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681696-4-milyon-467-bin-liralik-daire-484-bin-liraya-dustu-31-aralika-kadar-odeyecekler-dikkat",
-   "https://spor.haber7.com/milli-takim/haber/3681697-euro-2028-torbalari-netlesti-israil-ile-eslesebiliriz"
+   "https://spor.haber7.com/milli-takim/haber/3681697-euro-2028-torbalari-netlesti-israil-ile-eslesebiliriz",
+   "https://www.haber7.com/dunya/haber/3681631-nato-disisleri-bakanlari-brukselde-bir-araya-geldi-bakan-fidandan-diplomasi-trafigi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2503,11 +2503,6 @@
   ]
  },
  "recent_titles": [
-  "rum bakandan türk bayrağı ile mücadele sözü çanlar çalana dek",
-  "istanbul çatalcada sel sularına kapılan araç traktörle çıkarıldı bu kez çamura saplandı",
-  "müslümanların evleri ve camileri yıkılıyor hint yönetimi bayram temizliği yapıyoruz",
-  "bakan ersoy duyurdu kapadokyaya üç uluslararası ödül",
-  "rüzgarı görünce fiyatı 10a katlanıyor 25 liraya alınıyor 300 liraya satılıyor",
   "apple intelligencea kullanım sınırı geliyor siri ai için token dönemi",
   "bingazi limanına saldırı libyadan ukraynaya yönelik uluslararası soruşturma ve tazminat talebi",
   "hüda par lideri yapıcıoğlu polemik siyasetinin hiçbir zaman parçası olmadık",
@@ -4002,6 +3997,11 @@
   "antalyada elektrik kesintisini fırsat bilip kuyumcuyu soydular",
   "ece üner ben vergi kaçırmadım",
   "deprem konutlarında peşin ödeme indiriminin ayrıntıları",
-  "2026 yerli malı haftası ne zaman yerli malı haftası etkinlikleri"
+  "2026 yerli malı haftası ne zaman yerli malı haftası etkinlikleri",
+  "nato dışişleri bakanları brükselde bir araya geldi bakan fidandan diplomasi trafiği",
+  "türkiye kupasında 120 dakikalık nefes kesen mücadele erzurumspor turu uzatmalarda aldı",
+  "kritik veriler atlasla korunacak",
+  "bakan fidan hollandalı mevkidaşı ile bir araya geldi",
+  "muğlasporu elediler sivasspor kupada 5inci tura yükseldi"
  ]
 }
