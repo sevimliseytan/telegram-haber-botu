@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kisin-arabaya-bir-kalip-sabun-koyuyorlar-iste-sebebi-h1587205",
    "https://www.ensonhaber.com/kamu-mali-raporlamasinda-yeni-donem-h1587206",
    "https://www.ensonhaber.com/karsta-kar-ve-tipi-etkili-oluyor-h1587207",
    "https://www.ensonhaber.com/denizlide-atil-okul-binasi-dron-uretim-ve-egitim-merkezine-donusturuldu-h1587208",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eskisehirspor-turkiye-kupasinda-bodrum-fkyi-eledi-h1587699",
    "https://www.ensonhaber.com/denizlide-umreden-yeni-donen-aile-evinde-olu-bulundu-h1587700",
    "https://www.ensonhaber.com/besiktas-dodi-lukebakio-ile-gorusme-gerceklestirdi-h1587701",
-   "https://www.ensonhaber.com/50-fidanla-basladi-15-bin-bitkiye-ulasti-simdi-hasadi-da-satisi-da-durmuyor-h1587702"
+   "https://www.ensonhaber.com/50-fidanla-basladi-15-bin-bitkiye-ulasti-simdi-hasadi-da-satisi-da-durmuyor-h1587702",
+   "https://www.ensonhaber.com/abdulkadir-uraloglu-malatya-cevre-yolu-ile-yillik-29-milyar-lira-tasarruf-saglanacak-h1587703"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681255-hindistanda-korkunc-olay-tamir-edilen-yakit-tankeri-patladi-2-kisi-hayatini-kaybetti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681254-brent-petrolun-varili-9224-dolardan-islem-goruyor",
-   "https://www.haber7.com/dunya/haber/3681256-oxford-2026nin-kelimesini-acikladi",
    "https://www.haber7.com/guncel/haber/3681257-naneli-sakiz-21-kisiyi-canindan-ediyordu-yolcu-otobusundekiler-olumden-kil-payi-kurtuldu",
    "https://www.haber7.com/siyaset/haber/3681258-imamoglunun-aldigi-ikinci-diplomanin-tedarikcisi-turk-olmaktan-utanan-zuhal-demir-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681259-spkdan-5-hisseye-inceleme-ve-2-yil-islem-yasagi-lisanslar-da-iptal-edildi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681731-euro-bolgesinde-issizlik-ekimde-yuzde-66ya-yukseldi",
    "https://www.haber7.com/dunya/haber/3681732-trumpin-goc-politikalari-nufusu-vurdu-tarihinde-ilki-yasayacak",
    "https://www.haber7.com/guncel/haber/3681733-bmde-filistin-karari-tasariya-karsi-cikan-ulkeler-belli-oldu",
-   "https://www.haber7.com/seyahat/haber/3681734-palandoken-yeni-sezona-merhaba-dedi-pistler-kayak-tutkunlari-ile-doldu"
+   "https://www.haber7.com/seyahat/haber/3681734-palandoken-yeni-sezona-merhaba-dedi-pistler-kayak-tutkunlari-ile-doldu",
+   "https://www.haber7.com/guncel/haber/3681735-yuzlerce-bozuk-pekmezi-vatandasa-yedireceklerdi-hepsi-imha-edildi",
+   "https://spor.haber7.com/fenerbahce/haber/3681737-fenerbahcede-basaksehir-maci-hazirliklari-bugun-de-surdu",
+   "https://www.haber7.com/guncel/haber/3681736-suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-yeniden-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2505,8 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "sahte gülümseme ters etki yaratabilir mutluluğu azaltıp öfkeyi artırıyor",
-  "izmirde vicdan sızlatan olay otizmli çocuklara yönelik şiddetin görüntüleri ortaya çıktı",
   "yeşil altın vitamin deposu çıktı limona 60 kat birden fark attı",
   "istanbulda 25 yıllık şiddetten kaçtı kızıyla birlikte bıçaklandı",
   "süper ligin yayın hakkı 5 yıl daha bein medyada kulüplerin beklentisi karşılanmadı",
@@ -4004,6 +4002,8 @@
   "fenerbahçede başakşehir maçı hazırlıkları bugün de sürdü",
   "suriyenin ankara büyükelçiliği 14 yıl aradan sonra yeniden açıldı",
   "50 fidanla başladı 15 bin bitkiye ulaştı şimdi hasadı da satışı da durmuyor",
-  "uyku apnesi ve horlama tedavisinde robotik cerrahi dönemi yeni da vinci modeliyle neler değişiyor"
+  "uyku apnesi ve horlama tedavisinde robotik cerrahi dönemi yeni da vinci modeliyle neler değişiyor",
+  "abdulkadir uraloğlu malatya çevre yolu ile yıllık 29 milyar lira tasarruf sağlanacak",
+  "sivas kar yağışıyla beyaza büründü"
  ]
 }
