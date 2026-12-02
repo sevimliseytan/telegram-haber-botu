@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ozlem-denizmen-damat-alirken-kredi-notuna-bakin-h1587000",
-   "https://www.ensonhaber.com/bosanma-iddialari-vardi-selahattin-pasali-ve-ailesinden-yeni-kare-geldi-h1587001",
    "https://www.ensonhaber.com/istanbulda-bosanma-asamasindaki-esini-katletti-h1587002",
    "https://www.ensonhaber.com/batmanda-market-alevlere-teslim-oldu-h1587003",
    "https://www.ensonhaber.com/bankalarin-aktif-buyuklugu-575-trilyon-lirayi-asti-h1587004",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/izleme-komisyonu-ilk-toplantisini-cuma-gunu-yapacak-h1587493",
    "https://www.ensonhaber.com/odtu-ekrem-imamogluna-diploma-veren-universite-ile-iliskilerini-asiya-aldi-h1587494",
    "https://www.ensonhaber.com/alperen-sengunden-toronto-raptors-karsisinda-double-double-h1587495",
-   "https://www.ensonhaber.com/adanada-kebapcidan-3-bin-lira-calan-supheli-tutuklandi-dukkanin-cami-acikti-dayanamadim-h1587496"
+   "https://www.ensonhaber.com/adanada-kebapcidan-3-bin-lira-calan-supheli-tutuklandi-dukkanin-cami-acikti-dayanamadim-h1587496",
+   "https://www.ensonhaber.com/antalyada-haberleri-ihbar-sayan-jasat-carsi-faresini-yakaladi-h1587497",
+   "https://www.ensonhaber.com/malatyada-balik-tezgahlarina-bolluk-h1587498"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3681100-penaltiya-sinirlendi-hakeme-kafa-atti-mac-tatil-edildi",
-   "https://www.haber7.com/guncel/haber/3681099-istanbulda-tarihi-eser-operasyonu-900-yillik-el-yazmalari-ele-gecirildi",
-   "https://www.haber7.com/siyaset/haber/3681101-ozgur-ozel-silivride-tutuklu-imamoglunun-ikinci-sahte-diplomasini-da-savundu",
-   "https://www.haber7.com/saglik/haber/3681102-geleneksel-tipta-turkiye-guney-kore-is-birligi-icin-ilk-adim",
-   "https://www.haber7.com/siyaset/haber/3681096-ozgur-ozel-sahte-diplomali-adayini-acikladi-ekrem-imamoglu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681103-tugiadda-yeni-baskan-aykut-cakmakli-oldu-is-dunyasina-finansman-mesaji",
-   "https://www.haber7.com/seyahat/haber/3681104-edirne-sarayindaki-dev-restorasyonda-son-duzluge-girildi",
    "https://spor.haber7.com/super-lig/haber/3680965-son-dakika-super-ligde-yeni-yayinci-belli-oldu-yayin-hakki-5-yil-daha-bein-sportsta",
    "https://www.haber7.com/guncel/haber/3681105-asra-damga-vuran-tilavet-onu-gibisi-gelmedi",
    "https://www.haber7.com/ulkede-bugun/haber/3681107-izmirde-vicdan-sizlatan-olay-otizmli-cocuklara-yonelik-siddetin-goruntuleri-ortaya-cikti",
@@ -1391,7 +1384,14 @@
    "https://www.haber7.com/guncel/haber/3681545-istanbul-bogazinda-sasirtan-tapu-davasi-hazine-harekete-gecti-36-mirasci-araniyor",
    "https://www.haber7.com/dunya/haber/3681546-hurmuz-bogazinda-pes-pese-patlamalar",
    "https://www.haber7.com/dunya/haber/3681547-katar-ve-suudi-arabistan-savunma-isbirligi-icin-imza-atti",
-   "https://www.haber7.com/yasam/haber/3681548-masterchefte-olamayacak-juriden-beklenmedik-haber-yerine-geldi"
+   "https://www.haber7.com/yasam/haber/3681548-masterchefte-olamayacak-juriden-beklenmedik-haber-yerine-geldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681550-msci-ile-kritik-gorusme-bakan-simsek-yeni-yol-haritasini-acikladi",
+   "https://www.haber7.com/siyaset/haber/3681549-diploma-sahte-ittifak-kirli-ozel-ve-imamoglu-ikilisinin-tezgahinda-15-temmuz-detayi",
+   "https://spor.haber7.com/galatasaray/haber/3681551-aleksey-batrakov-galatasaraya-soz-verdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681553-borsa-gune-yukselisle-basladi",
+   "https://www.haber7.com/dunya/haber/3681552-meksikada-feci-kaza-park-halindeki-araca-carpan-motosiklet-surucusu-havaya-uctu",
+   "https://www.haber7.com/guncel/haber/3681554-kahramanmarastaki-okul-saldirisinda-yeni-gelisme-2-polise-hapis-istemi",
+   "https://www.haber7.com/guncel/haber/3681555-son-dakika-bircok-ilde-egitime-ara-verildi-egitime-kar-molasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2488,11 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul üsküdarda korna çaldın tartışmasında sürücüye saldırı kamerada",
-  "altın yeni haftaya yükselişle başladı",
-  "israilin gazzeye saldırısında 5 filistinli yaralandı",
-  "babası şirketin idaresini kızına verdi miras için babasını öldürttüğü suçlamasıyla tutuklu",
-  "ispanyada 8 yıllık pedro sanchez dönemi sona erdi",
   "donald trump ispanyada sanchezin seçimleri kaybetmesi çok güzel bir şey",
   "tcmb kira enflasyonundaki yavaşlama eğilimi belirginleşti",
   "ebru polattan beşiktaş taraftarlarına destek batumdaki konserini iptal etti",
@@ -3987,6 +3982,11 @@
   "kahramanmaraştaki okul saldırısında yeni gelişme 2 polise hapis istemi",
   "adanada kebapçıdan 3 bin lira çalan şüpheli tutuklandı dükkanın camı açıktı dayanamadım",
   "antalyada haberleri ihbar sayan jasat çarşı faresini yakaladı",
-  "izleme komisyonu 4 aralıkta toplanacak"
+  "izleme komisyonu 4 aralıkta toplanacak",
+  "son dakika birçok ilde eğitime ara verildi eğitime kar molası",
+  "çorumda acı hadise üşüdüm diyerek komşusundan balta isteyen adam evinde ölü bulundu",
+  "25 yıllık müktesebatımız",
+  "malatyada balık tezgahlarına bolluk",
+  "appleın yeni red ürünleri türkiyede satışa çıktı işte fiyatları"
  ]
 }
