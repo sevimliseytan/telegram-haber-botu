@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gta-6-satis-rekoru-kirdi-ilk-haftada-53-milyon-kopyayi-asti-h1587040",
-   "https://www.ensonhaber.com/yazarlar/sevda-turkusev/haddini-bil-lvbel-c5",
-   "https://www.ensonhaber.com/istanbulda-10-katli-binanin-catisinda-yangin-h1587041",
-   "https://www.ensonhaber.com/yayin-ihalesinde-rekor-bekleniyordu-arada-158-milyon-dolarlik-fark-kaldi-h1587042",
    "https://www.ensonhaber.com/belcikadan-diploma-alan-ekrem-imamoglunun-ingilizcesi-tartisma-konusu-oldu-h1587043",
    "https://www.ensonhaber.com/sanliurfada-seyir-halindeki-otomobil-kule-dondu-h1587044",
    "https://www.ensonhaber.com/izmirde-nefes-kesen-firari-kovalamacasi-kamerada-h1587045",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/a-milli-erkek-voleybol-takiminin-dunya-kupasindaki-rakipleri-belirlenecek-h1587533",
    "https://www.ensonhaber.com/perincekten-imamogluna-tepki-hediye-diplomayla-ab-kendi-adayini-atamaya-calisiyor-h1587534",
    "https://www.ensonhaber.com/googlea-okullarda-yapay-zeka-kullanimi-nedeniyle-toplu-dava-h1587535",
-   "https://www.ensonhaber.com/istanbulda-hirsizlik-olaylari-isyan-ettirdi-h1587536"
+   "https://www.ensonhaber.com/istanbulda-hirsizlik-olaylari-isyan-ettirdi-h1587536",
+   "https://www.ensonhaber.com/22-ilde-300-milyon-tllik-dolandiricilik-operasyonu-250-tutuklama-h1587538",
+   "https://www.ensonhaber.com/kar-haritasi-degisti-iste-2-aralik-kar-yagisi-beklenen-iller-h1587539",
+   "https://www.ensonhaber.com/asi-nehrinde-balik-soleni-haberi-alan-tarihi-kopruye-kostu-h1587537",
+   "https://www.ensonhaber.com/el-salvadorda-563-barrio-18-cetesi-uyesi-toplu-yargilaniyor-h1587540"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681129-yerli-ve-milli-gucten-govde-gosterisi",
    "https://www.haber7.com/siyaset/haber/3681106-bagdat-erbil-hattinda-kritik-hesaplasma-gozler-yarinki-toplantida",
    "https://www.haber7.com/guncel/haber/3681127-bakan-goktastan-diploma-tartismasina-sert-yanit",
    "https://www.haber7.com/dunya/haber/3681130-seriften-rusyaya-resmi-ziyaret",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3681581-aliyevin-hediyesi-trumpi-mest-etti-ovguler-yagdirdi",
    "https://www.haber7.com/guncel/haber/3681580-kucukcekmece-bir-genc-sosyal-medyada-begeni-ugruna-marmarayin-arkasina-tutunup-gitti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681582-aym-kamulastirmasiz-el-atmada-idare-mallarinin-haczedilemeyecegi-duzenlemesini-iptal-etti",
-   "https://www.haber7.com/dunya/haber/3681583-bagdat-erbil-hattinda-kritik-gelisme-kriz-masasinda-3-dugum-cozuldu"
+   "https://www.haber7.com/dunya/haber/3681583-bagdat-erbil-hattinda-kritik-gelisme-kriz-masasinda-3-dugum-cozuldu",
+   "https://www.haber7.com/guncel/haber/3681584-istanbulda-ilk-kar-goruntusu-geldi-beyaza-burundu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1945,7 +1945,6 @@
    "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/usakov-avrupalilardan-moskova-ziyaretine-iliskin-resmi-bir-ret-gelmedi-1110586578.html",
    "https://anlatilaninotesi.com.tr/20261125/zeytinyagi-fabrikalarinda-yogunluk-ureticilerden-hasada-ara-vermeleri-istendi-1110586693.html",
    "https://anlatilaninotesi.com.tr/20261125/terorsuz-turkiye-surecine-secim-atmosferi-uyarisi-1110586801.html",
    "https://anlatilaninotesi.com.tr/20261125/trabzonda-saganak-yagis-sel-ve-heyelana-neden-oldu-kara-yolu-kapandi-evler-yikildi--1110587890.html",
@@ -2444,7 +2443,8 @@
    "https://anlatilaninotesi.com.tr/20261202/odtu-ekrem-imamogluna-diploma-veren-belcikadaki-universiteyle-iliskilerini-askiya-aldi-1110740851.html",
    "https://anlatilaninotesi.com.tr/20261202/asgari-ucrette-takvim-belli-oldu-ilk-toplanti-9-aralikta-1110740992.html",
    "https://anlatilaninotesi.com.tr/20261202/abd-temsilciler-meclisinden-epstein-dosyalari-icin-yeni-adim-adalet-bakanligina-dava-yolu-aciliyor-1110741323.html",
-   "https://anlatilaninotesi.com.tr/20261202/down-sendromlu-genc-kizin-gelinlik-giyme-hayali-gercek-oldu-1110742247.html"
+   "https://anlatilaninotesi.com.tr/20261202/down-sendromlu-genc-kizin-gelinlik-giyme-hayali-gercek-oldu-1110742247.html",
+   "https://anlatilaninotesi.com.tr/20261202/moskovada-yarim-tonluk-uyusturucu-operasyonu-ukraynali-orgut-uyesi-sucustu-yakalandi-1110742377.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2491,16 +2491,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika dış ticaret açığı ekim ayında yüzde 113 azaldı",
-  "kaçak tütün mamulleri üreten iki fabrikaya operasyon",
-  "yerebatan sarnıcında 5 aylık sorun çözüldü ibbnin söktüğü havalandırma yeniden devrede",
-  "ece üner ve deniz bayramoğlu dahil 9 kişi adliyede",
-  "23 yıl önce işlenen cinayetin faili jasatın çalışmasıyla yakalandı",
-  "doğurmak için gün saymaya devam alina bozdan hamilelik kareleri",
-  "kırklarelinde fabrikada patlama",
-  "türk futbolunda kritik gün yayın ihalesi yapılacak işte paketler ve yayıncı adayları",
-  "borsa güne yükselişle başladı",
-  "sosyal medyada viral oldu bir kilo portakaldan alınacak c vitamini bir bardaktan alınıyor",
   "izmirde 23 yıl önce işlenen cinayetin firari hükümlüsü şanlıurfada yakalandı",
   "selda bağcan vasiyetini açıkladı tüm mal varlığını vakfına bırakacak",
   "22 yaşındaki teknik direktör zeynep mestan turgutluspordaki ilk maçında fark attı",
@@ -3990,6 +3980,16 @@
   "istanbulda hırsızlık olayları isyan ettirdi",
   "22 ilde 300 milyon tllik dolandırıcılık operasyonu 250 tutuklama",
   "kar haritası değişti işte 2 aralık kar yağışı beklenen iller",
-  "asi nehrinde balık şöleni haberi alan tarihi köprüye koştu"
+  "asi nehrinde balık şöleni haberi alan tarihi köprüye koştu",
+  "istanbulda ilk kar görüntüsü geldi beyaza büründü",
+  "beyoğlunda türk bayrağını söktüler 3 turist tutuklandı akılalmaz ifadeleri ortaya çıktı",
+  "abdde kötü hava koşulları alarmı new jerseyde ohal los angelesta sel",
+  "görevden alınan devlet başkanının eşine de haksız zenginleşme soruşturması",
+  "el salvadorda 563 barrio 18 çetesi üyesi toplu yargılanıyor",
+  "petrol fiyatlarındaki düşüş şeker yatırımcısının tadını kaçırdı",
+  "aydında klavyenin tuşlarına burnuyla basarak iki kitap yazdı yüksek lisansını tamamladı",
+  "nevşehirde sis ve buzlanma kazaya neden oldu 3 çocuk yaralandı",
+  "moskovada yarım tonluk uyuşturucu operasyonu ukraynalı örgüt üyesi suçüstü yakalandı",
+  "bakanlık harekete geçti istanbul boğazının ortasındaki tapulu deniz alanı için dava açtı"
  ]
 }
