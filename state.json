@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kastamonuda-yagmur-nedeniyle-yollar-gole-dondu-h1586976",
-   "https://www.ensonhaber.com/gunduz-kusaklarinda-pes-pese-final-iki-program-birden-bitirildi-h1586977",
-   "https://www.ensonhaber.com/esnaf-vergi-yapilandirmasindan-memnun-h1586978",
-   "https://www.ensonhaber.com/kirmizi-bultenle-aranan-6-suclu-dahil-8-kisi-gurcistandan-iade-edildi-h1586979",
    "https://www.ensonhaber.com/samsunda-trafikte-cikan-tartismada-iki-surucu-yaralandi-h1586980",
    "https://www.ensonhaber.com/kassoum-ouattaranin-hareketi-yayilmaya-basladi-h1586981",
    "https://www.ensonhaber.com/tuncelide-21-koy-yolu-ulasima-kapandi-h1586982",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/abd-mahkemesinden-maduro-ve-esinin-dokunulmazlik-talebine-ret-h1587469",
    "https://www.ensonhaber.com/amazonda-yapilanma-insan-kaynaklari-ve-magazalar-etkilenecek-h1587470",
    "https://www.ensonhaber.com/istanbulda-casperlar-operasyonu-7-gozalti-h1587471",
-   "https://www.ensonhaber.com/hakkaride-yogun-kar-yagisi-kazalari-beraberinde-getirdi-h1587472"
+   "https://www.ensonhaber.com/hakkaride-yogun-kar-yagisi-kazalari-beraberinde-getirdi-h1587472",
+   "https://www.ensonhaber.com/istanbul-bogazinda-17-donum-denizin-sahipleri-araniyor-son-6-ay-h1587473",
+   "https://www.ensonhaber.com/panda-diplomasisi-cin-fransaya-iki-tane-gonderecek-h1587474",
+   "https://www.ensonhaber.com/ahmet-cakar-besiktaslilarin-kendisine-yaptigi-tezahurat-hakkinda-konustu-h1587475",
+   "https://www.ensonhaber.com/ankarada-kar-esareti-yavasin-tum-yollar-acik-paylasimina-tepki-yagdi-h1587477"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681085-umraniyede-yillardir-beklenen-mujde-geldi-cumhurbaskani-erdogan-imzaladi",
    "https://www.haber7.com/dunya/haber/3681086-islami-secen-abdli-sporcu-keyen-lage-ilk-kez-turkiyede-tanistim",
    "https://www.haber7.com/ulkede-bugun/haber/3681035-siparisini-goturdugu-kadini-yumruklayan-kuryenin-ifadesi-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3681087-los-angeles-depreminin-ardindan-frank-hoogerbeetstan-turkiye-uyarisi-3-sehir-siraladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681525-kuralsizligi-yasam-bicimi-yapmis-zat-kurnazligin-sinirlarini-zorluyor",
    "https://www.haber7.com/dunya/haber/3681526-kazakistanda-lokomotif-otobuse-carpti-gozunu-telefondan-ayirmadi-raylara-daldi",
    "https://www.haber7.com/guncel/haber/3681528-engelli-haklari-ve-erisilebilirlik-bakanligi",
-   "https://www.haber7.com/dunya/haber/3681529-japonya-gec-kalmasinin-bedelini-pahali-odeyecek"
+   "https://www.haber7.com/dunya/haber/3681529-japonya-gec-kalmasinin-bedelini-pahali-odeyecek",
+   "https://spor.haber7.com/galatasaray/haber/3681530-bilinmezlik-sona-erdi-victor-osimhenin-donus-maci-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2488,15 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "mansur yavaştan cumhurbaşkanı adaylığı açıklaması",
-  "izmirde damadını av tüfeğiyle öldüren şahıs yakalandı",
-  "sinopta toprak kayması 5 katlı apartman boşaltıldı",
-  "benzin ve motorine vergi zammı mazotun litresi 90 lirayı aşacak",
-  "e5te yoldaki yağlanma kazaya neden oldu 10 araç birbirine girdi",
-  "milyarlarca liralık borca indirim geliyor araç muayenesinde yeni düzenleme",
-  "sinopta bıçaklı kavgada 1 kişi yaralandı",
-  "abd başkanı trump sanchez kaybetmeyi hak etti",
-  "istanbul küçükçekmecede 10 araç birbirine girdi",
   "sanchez dönemi bitti başbakan olması beklenen feijoonun hürjet ve kaan çıkışı gündem oldu",
   "motosiklet kazasında 2 çocuk hayatını kaybetti",
   "kim jongun çini ziyaret edecek",
@@ -3987,6 +3978,15 @@
   "hakkaride yoğun kar yağışı kazaları beraberinde getirdi",
   "istanbul boğazında 17 dönüm denizin sahipleri aranıyor işte konumu",
   "panda diplomasisi çin fransaya iki tane gönderecek",
-  "ahmet çakar beşiktaşlıların kendisine yaptığı tezahürat hakkında konuştu"
+  "ahmet çakar beşiktaşlıların kendisine yaptığı tezahürat hakkında konuştu",
+  "bilinmezlik sona erdi victor osimhenin dönüş maçı belli oldu",
+  "prof dr saffet köse kaliteli bir hayatın beş kriteri vardır",
+  "ankarada kar esareti yavaşın tüm yollar açık paylaşımına tepki yağdı",
+  "hatayda sahte etiketli 7 buçuk milyon tllik vurgunu polis ortaya çıkardı",
+  "tuzlu kahvede feryalden veda nebahat çehre diziden ayrıldı mı",
+  "türkiye kupasında 4 tur ilk gününde 8 maç oynandı",
+  "ankarada kar yağışı etkisini sürdürüyor",
+  "soğuk havalar kömür satışlarını hareketlendirdi",
+  "istanbulda kar yağışı etkisini gösterdi"
  ]
 }
