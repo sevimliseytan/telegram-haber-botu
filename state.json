@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/otogaza-indirim-geliyor-litresi-420-tl-ucuzlayacak-h1587192",
-   "https://www.ensonhaber.com/mavi-yakalilar-daha-sik-is-degistiriyor-h1587193",
    "https://www.ensonhaber.com/usakta-mahsur-kalan-kopegin-imdadina-afad-yetisti-h1587194",
    "https://www.ensonhaber.com/eskisehirde-dur-ihtarina-uymayan-surucu-ehliyetsiz-cikti-286-bin-lira-ceza-h1587195",
    "https://www.ensonhaber.com/son-dakika-turkiye-2026nin-ucuncu-ceyreginde-yuzde-3-buyudu-h1587196",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kasim-ayinin-en-guclu-android-telefonlari-belli-oldu-68027-h1587686",
    "https://www.ensonhaber.com/istanbulda-aksam-trafigi-erken-basladi-h1587687",
    "https://www.ensonhaber.com/gumushanede-bir-surucunun-ehliyetine-2095e-kadar-el-kondu-h1587688",
-   "https://www.ensonhaber.com/gurcistanda-saldiriya-ugrayan-besiktasli-taraftar-konustu-h1587689"
+   "https://www.ensonhaber.com/gurcistanda-saldiriya-ugrayan-besiktasli-taraftar-konustu-h1587689",
+   "https://www.ensonhaber.com/thomas-reis-futbolda-her-sey-cok-hizli-degisiyor-h1587690",
+   "https://www.ensonhaber.com/kuyruk-sokumu-agrisi-nasil-gecer-resimli-egzersiz-hareketleri-h1587691"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681245-bu-cukur-kapatilmali",
    "https://www.haber7.com/otomobil/haber/3681246-bursada-uretilecek-dacia-strikerin-fiyati-belli-oldu-otv-muafiyeti-kapsaminda",
    "https://www.haber7.com/guncel/haber/3681247-deniz-bayramoglunun-ifadesi-ortaya-cikti-250-bin-tl-detayi",
    "https://www.haber7.com/3sayfa/haber/3681249-istanbulda-trafikte-dehset-sacan-suruculere-agir-ceza",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681722-ihhdan-togoya-kalici-eser-destegi-8-cami-ve-158-aileye-yardim",
    "https://spor.haber7.com/super-lig/haber/3681721-super-kupa-maclarinin-oynanacaklari-stadyumlar-aciklandi",
    "https://www.haber7.com/dunya/haber/3681723-washingtondan-iran-itirafi-rubionun-cevabi-merak-konusuydu",
-   "https://spor.haber7.com/fenerbahce/haber/3681724-omer-urundulden-fenerbahcelileri-kizdiracak-sampiyonluk-iddiasi-havlu-attigi-kesin"
+   "https://spor.haber7.com/fenerbahce/haber/3681724-omer-urundulden-fenerbahcelileri-kizdiracak-sampiyonluk-iddiasi-havlu-attigi-kesin",
+   "https://www.haber7.com/3sayfa/haber/3681725-havuzda-hareketsiz-bulunan-kadin-son-yolculuguna-ugurlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2505,10 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "karsta kar ve karla karışık yağmur etkili olacak soğuk hava hafta boyunca sürecek",
-  "teknoloji hisseleri küresel borsaları sarstı",
-  "hadise mustafa sarıgülün evinde konakladı iddialarını yalanladı",
-  "arabalı vapur kuyruğuna yeni alternatif yıllardır kullanılan rota değişiyor",
   "feci kaza hong kong müslüman toplumunun lideri hayatını kaybetti",
   "galatasarayın gençleri beşiktaşı devirdi",
   "eskişehirde yürekler ağza geldi kadın ve çocuklar ölümden döndü",
@@ -4004,6 +4000,10 @@
   "gümüşhanede bir sürücünün ehliyetine 2095e kadar el kondu",
   "ömer üründülden fenerbahçelileri kızdıracak şampiyonluk iddiası havlu attığı kesin",
   "gürcistanda saldırıya uğrayan beşiktaşlı taraftar konuştu",
-  "thomas reis futbolda her şey çok hızlı değişiyor"
+  "thomas reis futbolda her şey çok hızlı değişiyor",
+  "havuzda hareketsiz bulunan kadın son yolculuğuna uğurlandı",
+  "kuyruk sokumu ağrısı nasıl geçer resimli egzersiz hareketleri",
+  "süper lig yeni yayın geliriyle avrupada 6 sırada yer aldı",
+  "tekirdağda daire alev aldı"
  ]
 }
