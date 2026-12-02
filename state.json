@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/uyusturucu-kacakcisi-naci-yilmaz-portekizda-kaza-yapmasi-sonucu-yakalandi-hastanede-gozeti-h1587029",
-   "https://www.ensonhaber.com/yunanistan-cumhurbaskani-tasulas-fener-rum-patrikhanesini-ziyaret-etti-h1587030",
-   "https://www.ensonhaber.com/istanbulda-25-yillik-siddetten-kacti-kiziyla-birlikte-bicaklandi-h1587031",
-   "https://www.ensonhaber.com/gazze-seridine-3-yil-aradan-sonra-ilk-kez-sinirli-sayida-grip-asisi-ulastirildi-h1587032",
    "https://www.ensonhaber.com/istanbulda-1-milyon-dolarlik-tarihi-eser-operasyonu-900-yillik-el-yazmasi-ele-gecirildi-h1587033",
    "https://www.ensonhaber.com/ceren-ayruk-onsuz-asla-dedi-iste-yanindan-ayirmadigi-parca-h1587034",
    "https://www.ensonhaber.com/artvinde-su-cekilince-koy-gun-yuzune-cikti-koy-evleri-goruntulendi-h1587035",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/ardahanda-ataturk-bustundeki-karlari-temizledi-selam-durdu-h1587523",
    "https://www.ensonhaber.com/aydinda-binlerce-sahte-parfum-ele-gecirildi-h1587524",
    "https://www.ensonhaber.com/izmirde-buca-metrosunda-calismalar-gece-gunduz-suruyor-h1587525",
-   "https://www.ensonhaber.com/brent-petrol-9559-dolara-yukseldi-h1587526"
+   "https://www.ensonhaber.com/brent-petrol-9559-dolara-yukseldi-h1587526",
+   "https://www.ensonhaber.com/donald-trump-ve-marco-rubio-hakkinda-ucmye-suc-duyurusu-h1587527",
+   "https://www.ensonhaber.com/ertugrul-dogandan-thomas-reisa-ovgu-h1587528",
+   "https://www.ensonhaber.com/kayseride-down-sendromlu-fatmanurun-gelinlik-hayali-gercek-oldu-h1587529",
+   "https://www.ensonhaber.com/yazarlar/serkan-kalemciler/yeni-partiye-cok-bile"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681122-firtina-sonrasi-sahile-vuranlar-soke-etti-resmen-copluge-dondu",
-   "https://www.haber7.com/ulkede-bugun/haber/3681123-istanbulda-tarihi-eser-operasyonu-degeri-1-milyon-dolar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681124-akaryakitta-tabela-degisiyor-gece-yarisindan-sonra-pompaya-yansiyacak",
    "https://spor.haber7.com/futbol/haber/3681125-joao-felixten-super-lig-devlerinin-istahini-kabartacak-aciklama",
    "https://www.haber7.com/3sayfa/haber/3681123-pendikte-cinayet-arkadasini-silahla-olduren-supheli-yakalandi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681573-otomobil-ve-hafif-ticari-arac-pazari-daraldi",
    "https://www.haber7.com/yasam/haber/3681574-10-milyon-tl-oldu-survivorun-rekor-odulunu-2-isim-alamayacak",
    "https://www.haber7.com/guncel/haber/3681575-kuranda-adi-gecen-peygamberler-iste-mekkeden-kuduse-uzanan-peygamber-kabirleri",
-   "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-aviv-gaspi-dur-durak-bilmiyor"
+   "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-aviv-gaspi-dur-durak-bilmiyor",
+   "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-avivin-gasbi-dur-durak-bilmiyor",
+   "https://www.haber7.com/3sayfa/haber/3681578-bilecikte-damperi-acik-unutulan-tir-yol-kenarina-savruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2490,10 +2490,6 @@
   ]
  },
  "recent_titles": [
-  "son 10 derbide galatasarayın üstünlüğü var",
-  "abdde yılın en yoğun seyahat gününde uçuşlarda aksama yaşandı",
-  "halk tvyi fonlama soruşturması ece üner ve deniz bayramoğlu dahil 9 kişi adliyede",
-  "yeni rahşan dilek imamoğlu mu olacak",
   "milyonları sevindirecek yeni hat yolculuk süresi 4 saatten 15 saate iniyor",
   "hamas israilin ihlalleri devam ederse ateşkesten çekiliriz",
   "beşiktaşta galatasaray derbisi için prim kararı",
@@ -3989,6 +3985,10 @@
   "brent petrol 9559 dolara yükseldi",
   "donald trump ve marco rubio hakkında ucmye suç duyurusu",
   "ertuğrul doğandan thomas reisa övgü",
-  "kayseride down sendromlu fatmanurun gelinlik hayali gerçek oldu"
+  "kayseride down sendromlu fatmanurun gelinlik hayali gerçek oldu",
+  "bilecikte damperi açık unutulan tır yol kenarına savruldu",
+  "araç sahiplerini ilgilendiren değişiklik sigorta eksperlerine süre sınırı getirildi",
+  "yeni partiye çok bile",
+  "madonna kendini anlattı ben cinsel biriyim"
  ]
 }
