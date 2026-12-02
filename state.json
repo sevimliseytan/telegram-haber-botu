@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-kadin-musteriyi-darbeden-motokuryenin-ifadesi-ilaclarimi-icmedigim-icin-sinirlen-h1586972",
-   "https://www.ensonhaber.com/vedat-isikhan-is-gucu-istatistiklerini-degerlendirdi-h1586973",
-   "https://www.ensonhaber.com/kastamonuda-uyusturucu-maddeyle-yakalanan-cifte-hapis-cezasi-cocuklarimi-bakanlik-alacak-h1586974",
-   "https://www.ensonhaber.com/pedro-sanchez-isci-partisi-uyeliginden-istifa-etti-h1586975",
    "https://www.ensonhaber.com/kastamonuda-yagmur-nedeniyle-yollar-gole-dondu-h1586976",
    "https://www.ensonhaber.com/gunduz-kusaklarinda-pes-pese-final-iki-program-birden-bitirildi-h1586977",
    "https://www.ensonhaber.com/esnaf-vergi-yapilandirmasindan-memnun-h1586978",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/uzay-veri-merkezleri-gece-gokyuzunu-tehdit-ediyor-h1587465",
    "https://www.ensonhaber.com/konyada-kar-yagisi-etkili-oluyor-h1587466",
    "https://www.ensonhaber.com/corumda-kavgada-pompali-tufekle-ates-acti-sacmalar-2-araca-isabet-etti-h1587467",
-   "https://www.ensonhaber.com/sila-turkoglundan-romantik-paylasim-nisanlisina-ata-ayyildiza-askini-haykirdi-h1587468"
+   "https://www.ensonhaber.com/sila-turkoglundan-romantik-paylasim-nisanlisina-ata-ayyildiza-askini-haykirdi-h1587468",
+   "https://www.ensonhaber.com/abd-mahkemesinden-maduro-ve-esinin-dokunulmazlik-talebine-ret-h1587469",
+   "https://www.ensonhaber.com/amazonda-yapilanma-insan-kaynaklari-ve-magazalar-etkilenecek-h1587470",
+   "https://www.ensonhaber.com/istanbulda-casperlar-operasyonu-7-gozalti-h1587471",
+   "https://www.ensonhaber.com/hakkaride-yogun-kar-yagisi-kazalari-beraberinde-getirdi-h1587472"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681082-2050-raporunda-dikkat-ceken-detay-turkiye-dunya-devlerini-geride-birakacak",
-   "https://www.haber7.com/dunya/haber/3681084-myanmarda-ordu-katliam-yapmisti-goruntuler-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3681085-umraniyede-yillardir-beklenen-mujde-geldi-cumhurbaskani-erdogan-imzaladi",
    "https://www.haber7.com/dunya/haber/3681086-islami-secen-abdli-sporcu-keyen-lage-ilk-kez-turkiyede-tanistim",
    "https://www.haber7.com/ulkede-bugun/haber/3681035-siparisini-goturdugu-kadini-yumruklayan-kuryenin-ifadesi-ortaya-cikti",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/fenerbahce/haber/3681524-fenerbahce-gozunu-super-lig-ekiplerinin-forvetlerine-dikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681523-zimem-defteri",
    "https://www.haber7.com/guncel/haber/3681525-kuralsizligi-yasam-bicimi-yapmis-zat-kurnazligin-sinirlarini-zorluyor",
-   "https://www.haber7.com/dunya/haber/3681526-kazakistanda-lokomotif-otobuse-carpti-gozunu-telefondan-ayirmadi-raylara-daldi"
+   "https://www.haber7.com/dunya/haber/3681526-kazakistanda-lokomotif-otobuse-carpti-gozunu-telefondan-ayirmadi-raylara-daldi",
+   "https://www.haber7.com/guncel/haber/3681528-engelli-haklari-ve-erisilebilirlik-bakanligi",
+   "https://www.haber7.com/dunya/haber/3681529-japonya-gec-kalmasinin-bedelini-pahali-odeyecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2488,11 +2488,6 @@
   ]
  },
  "recent_titles": [
-  "izmirde ambulans şoförüne saldıran şüpheli yakalandı",
-  "israilden gazze kararı geri adım attılar",
-  "4 isim ak partiye katıldı ibb meclisinde sandalye dağılımı değişti",
-  "imamoğlunun diplomasının iptali kesinleşti danıştay son sözü söyledi",
-  "candan yüceerin makamında erdoğan fotoğrafı",
   "mansur yavaştan cumhurbaşkanı adaylığı açıklaması",
   "izmirde damadını av tüfeğiyle öldüren şahıs yakalandı",
   "sinopta toprak kayması 5 katlı apartman boşaltıldı",
@@ -3987,6 +3982,11 @@
   "abd mahkemesinden maduro ve eşinin dokunulmazlık talebine ret",
   "amazonda yapılanma insan kaynakları ve mağazalar etkilenecek",
   "istanbulda casperlar operasyonu 7 gözaltı",
-  "madonna 68 yaşında cüretkar pozlarıyla gündemde ben cinsel biriyim"
+  "madonna 68 yaşında cüretkar pozlarıyla gündemde ben cinsel biriyim",
+  "japonya geç kalmasının bedelini pahalı ödeyecek",
+  "hakkaride yoğun kar yağışı kazaları beraberinde getirdi",
+  "istanbul boğazında 17 dönüm denizin sahipleri aranıyor işte konumu",
+  "panda diplomasisi çin fransaya iki tane gönderecek",
+  "ahmet çakar beşiktaşlıların kendisine yaptığı tezahürat hakkında konuştu"
  ]
 }
