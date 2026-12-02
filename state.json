@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzincanda-isletmelere-gida-denetimi-h1587157",
-   "https://www.ensonhaber.com/wilfred-ndidi-derbilerdeki-hatalarina-bir-yenisini-ekledi-h1587158",
    "https://www.ensonhaber.com/israilin-gazzeye-saldirilarinda-2-filistinli-hayatini-kaybetti-h1587159",
    "https://www.ensonhaber.com/hazine-ic-borclanma-stratejisini-acikladi-h1587160",
    "https://www.ensonhaber.com/meb-450-sozlesmeli-egitim-personeli-alimi-iste-basvuru-sartlari-ve-kontenjanlar-h1587161",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kanser-teshisi-aldi-evde-sabun-uretmeye-basladi-simdi-siparislere-yetisemiyor-h1587651",
    "https://www.ensonhaber.com/umit-yenisehirli-yazdi-somurge-valisi-yetistiren-universite-h1587652",
    "https://www.ensonhaber.com/kasim-enflasyonu-yarin-aciklaniyor-h1587653",
-   "https://www.ensonhaber.com/112-ekiplerinden-bir-yilda-7-milyonu-askin-vakaya-mudahale-h1587654"
+   "https://www.ensonhaber.com/112-ekiplerinden-bir-yilda-7-milyonu-askin-vakaya-mudahale-h1587654",
+   "https://www.ensonhaber.com/virgil-van-dijk-icin-fenerbahce-ve-trabzonspor-iddiasi-h1587655",
+   "https://www.ensonhaber.com/antalyada-elektrik-kesintisini-firsat-bilip-kuyumcuyu-soydular-h1587656"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681219-altin-fiyatlarinda-yeni-hedef-3-aylik-tablo-degismedi-6-bankanin-2027-tahmini-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681209-halk-tv-sorusturmasi-ece-uner-ve-deniz-bayramoglu-hakkinda-karar",
    "https://www.haber7.com/guncel/haber/3681221-meksikada-feci-kaza-hatali-sollama-yapan-kamyon-karsi-seritten-gelen-tir-ile-carpisti",
    "https://www.haber7.com/guncel/haber/3681222-bir-diploma-verilmis-olmakla-hukuken-ve-akademik-olarak-gecerli-hale-gelir-mi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3681693-galatasarayin-ugochukwu-talebine-burnleyden-soke-eden-cevap",
    "https://www.haber7.com/guncel/haber/3681694-daha-14-yasindaydi-azizeden-15-gun-sonra-kahreden-haber",
    "https://www.haber7.com/siyaset/haber/3681695-cumhurbaskani-erdogan-takiyyuddin-rasid-sempozyumuna-video-mesaj-gonderdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681696-4-milyon-467-bin-liralik-daire-484-bin-liraya-dustu-31-aralika-kadar-odeyecekler-dikkat"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681696-4-milyon-467-bin-liralik-daire-484-bin-liraya-dustu-31-aralika-kadar-odeyecekler-dikkat",
+   "https://spor.haber7.com/milli-takim/haber/3681697-euro-2028-torbalari-netlesti-israil-ile-eslesebiliriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2503,9 +2503,6 @@
   ]
  },
  "recent_titles": [
-  "mas güreşinde tarihi başarı ilk katılışımızda dünya üçüncüsü olduk",
-  "aziz yıldırım sezon sonunda çocuklar mutlu olacak",
-  "sivasta 13 yaşındaki çocuk 15 başıboş köpeğin saldırısına uğrayarak ağır yaralandı",
   "danilo zannadan açıklama geldi eski eşimle bir sorunum yok",
   "mustafa armağan sivas kongresinin sultah vahdettine telgrafını anlattı",
   "rum bakandan türk bayrağı ile mücadele sözü çanlar çalana dek",
@@ -4002,6 +3999,9 @@
   "4 milyon 467 bin liralık daire 484 bin liraya düştü 31 aralıka kadar ödeyecekler dikkat",
   "112 ekiplerinden bir yılda 7 milyonu aşkın vakaya müdahale",
   "virgil van dijk için fenerbahçe ve trabzonspor iddiası",
-  "başkalarının hayatı için erken final kararı star tv fişini çekti"
+  "başkalarının hayatı için erken final kararı star tv fişini çekti",
+  "euro 2028 torbaları netleşti israil ile eşleşebiliriz",
+  "antalyada elektrik kesintisini fırsat bilip kuyumcuyu soydular",
+  "ece üner ben vergi kaçırmadım"
  ]
 }
