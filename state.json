@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/goztepe-trabzonspor-macinin-ilk-11leri-45838-h1587063",
    "https://www.ensonhaber.com/diyarbakirda-88-kilo-esrar-ele-gecirildi-h1587064",
    "https://www.ensonhaber.com/nicolas-sarkozyye-libya-davasinda-5-yil-hapis-ve-100-bin-avro-para-cezasi-h1587065",
    "https://www.ensonhaber.com/119-yilik-tarihinde-ilk-isvec-liginde-sampiyon-sirius-h1587066",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/yusuf-tekin-imamoglunun-belcikadan-aldigi-diplomanin-gecerliligi-yok-h1587557",
    "https://www.ensonhaber.com/muglada-uyusturucu-operasyonunda-8-tutuklama-h1587558",
    "https://www.ensonhaber.com/ali-koc-ingiliz-ekibi-evertoni-satin-aliyor-h1587559",
-   "https://www.ensonhaber.com/izmir-merkezli-5-ilde-yilbasi-oncesi-sahte-ve-kacak-icki-operasyonu-28-gozalti-h1587560"
+   "https://www.ensonhaber.com/izmir-merkezli-5-ilde-yilbasi-oncesi-sahte-ve-kacak-icki-operasyonu-28-gozalti-h1587560",
+   "https://www.ensonhaber.com/akin-gurlekten-imamoglunun-diplomasina-iliskin-aciklama-basvurusu-yok-h1587562"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681149-vefatinin-90-yilinda-mehmet-akif-ersoyu-anma-programi-konya-paneli-duzenlendi",
    "https://spor.haber7.com/spor/haber/3680625-batumdaki-olaylar-fitili-atesledi-filistin-destegi-tum-statlara-yayiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681141-9-ulkeden-100-milyar-euroluk-savunma-hamlesi-turkiye-kurucu-ortak-oldu",
    "https://www.haber7.com/guncel/haber/3681136-chp-kurultay-davasinda-gerekceli-karar-aciklandi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681605-imamoglunun-diplomasi-hakkinda-bakan-tekinden-aciklama-denklik-almak-zorunda",
    "https://www.haber7.com/guncel/haber/3681607-yilbasi-oncesinde-5-ilde-sahte-icki-operasyonu-piyasa-degeri-30-milyon-tl",
    "https://www.haber7.com/dunya/haber/3681606-dunyanin-en-yeni-ulkesi-icin-kritik-hamle-parlamentodan-beklenmedik-sonuc",
-   "https://www.haber7.com/guncel/haber/3681608-her-sehrin-kahvalti-gelenegi-baska-iste-istah-acan-ilimiz"
+   "https://www.haber7.com/guncel/haber/3681608-her-sehrin-kahvalti-gelenegi-baska-iste-istah-acan-ilimiz",
+   "https://www.haber7.com/guncel/haber/3681605-imamoglunun-diploma-krizinde-iki-bakandan-pes-pese-aciklama-gecerliligi-yok"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1944,10 +1944,10 @@
    "https://www.mynet.com/magazin/ilyas-ilbey-mustakbel-damadi-sayesinde-hayata-tutundu-hastaneden-ilk-fotograf-130100608131",
    "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134",
    "https://www.mynet.com/magazin/emma-corrin-ozel-tasarim-chanel-elbisesi-dikkat-cekti-her-detayi-iddiali-130100608137",
-   "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-3-fragman-izle-opusme-sahnesi-tt-oldu-130100608140"
+   "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-3-fragman-izle-opusme-sahnesi-tt-oldu-130100608140",
+   "https://www.mynet.com/magazin/sevdigim-sensin-27-bolum-fragmani-yayinlandi-erkan-ve-dicle-yi-bekleyen-buyuk-tehlike-130100608143"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261125/rusya-savunma-bakanligi-ukraynanin-enerji-ve-lojistik-altyapisi-vuruldu-1110588489.html",
    "https://anlatilaninotesi.com.tr/20261125/abd-ordusundan-kontrollu-patlama-iki-eyalette-zehirli-bulut-endisesi-1110588608.html",
    "https://anlatilaninotesi.com.tr/20261125/cop31de-uzlasma-cikmadi-antalya-pakti-neden-kabul-edilmedi-zirveler-neden-tikaniyor-1110560400.html",
    "https://anlatilaninotesi.com.tr/20261125/25-kasim-kadina-yonelik-siddete-karsi-uluslararasi-mucadele-gununde-kadinlar-taksim-tunelde-yuruyor-1110589584.html",
@@ -2446,7 +2446,8 @@
    "https://anlatilaninotesi.com.tr/20261202/bakanlik-harekete-gecti-istanbul-bogazinin-ortasindaki-tapulu-deniz-alani-icin-dava-acti-1110742487.html",
    "https://anlatilaninotesi.com.tr/20261202/istanbulda-bin-286-egzotik-hayvan-ele-gecirildi-sakalli-ejder-de-var-tarantula-da--1110743386.html",
    "https://anlatilaninotesi.com.tr/20261202/sariyerde-firtina-nedeniyle-gemi-karaya-oturdu-10-murettebat-kurtarilmaya-calisiliyor-1110743791.html",
-   "https://anlatilaninotesi.com.tr/20261202/milli-egitim-bakani-yusuf-tekin-ekrem-imamoglunun-diplomasinin-gecerliligi-yok-1110744013.html"
+   "https://anlatilaninotesi.com.tr/20261202/milli-egitim-bakani-yusuf-tekin-ekrem-imamoglunun-diplomasinin-gecerliligi-yok-1110744013.html",
+   "https://anlatilaninotesi.com.tr/20261202/yunanistan-israilden-fuze-satin-aldi-turkiyenin-stratejik-tesisleri-icin-tehdit-olusturuyor-1110742622.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2493,19 +2494,6 @@
   ]
  },
  "recent_titles": [
-  "araba kullananlar dikkat 94e yükseliyor herkesi ilgilendiriyor",
-  "adanada ilginç vasiyet annesinden kaldı",
-  "ankarada ego otobüsü tıra çarptı 9 yaralı",
-  "beşiktaştan derbi öncesi ilk paylaşım geldi",
-  "beşiktaşgalatasaray derbisi canlı yayın bilgileri osimhen ve leao oynayacak mı",
-  "gabarda petrol üretimi 75 milyon varili aştı 2027 hedefi günlük 160 bin varil",
-  "harry styles konserinde korkunç kaza fotoğraf çektirirken balkondan aşağı düştü",
-  "selda bağcan vasiyetini açıkladı miras kavgalarının ardından kararını verdi",
-  "ankarada ego otobüsü tıra çarparak tarlaya uçtu 9 kişi yaralandı",
-  "yılda sadece 5 kilo üretiliyor kilosu 60 bin lira türkiyede sadece tek bir yerde var",
-  "gabarda petrol üretimi 75 milyon varili aştı cari açığa 6 milyar dolarlık katkı",
-  "sosyal medya dolandırıcılarının yeni tuzağı yaş doğrulaması",
-  "enerji ithalatında yüzde 721lik artış",
   "yazar fatih yüksel bir şehri anlamak için görünmeyen yüzünü incelemek gerekir",
   "119 yıl sonra gelen şampiyonluk coşkusu",
   "türkiyenin petrol haritası genişliyor üretimde çifte hamle işte günlük güncel rakamlar",
@@ -3992,6 +3980,19 @@
   "ali koç ingiliz ekibi evertonı satın alıyor",
   "her şehrin kahvaltı geleneği başka işte iştah açan ilimiz",
   "izmir merkezli 5 ilde yılbaşı öncesi sahte ve kaçak içki operasyonu 28 gözaltı",
-  "milli eğitim bakanı yusuf tekin ekrem imamoğlunun diplomasının geçerliliği yok"
+  "milli eğitim bakanı yusuf tekin ekrem imamoğlunun diplomasının geçerliliği yok",
+  "imamoğlunun diploma krizinde iki bakandan peş peşe açıklama geçerliliği yok",
+  "mason greenwood fenerbahçe tarihine geçebilir",
+  "5 yıllık arayı tek telefonla bozdu 40 yaşındaki milli sporcu dünya üçüncüsü oldu",
+  "fordun köln kararının ardından almanyada sanayisizleşme tartışması büyüyor",
+  "bu yaz bizi zorlayacak uzmanlardan rekor sıcaklık uyarısı",
+  "akın gürlekten imamoğlunun diplomasına ilişkin açıklama başvurusu yok",
+  "wsj rus uzmanlar iranın kıtalararası füze kapasitesini yükseltebilir",
+  "sarıyerde karaya oturan gemide tahliye çalışmaları başladı",
+  "mit 95 yıllık belgeyi yayımladı fevzi çakmakın eski yunan ataşesi hakkında bilgi talebi",
+  "hastaneye gitmeden rapor dönemi 995 bin kişi faydalandı",
+  "vincenzo montellaya mısırdan talip çıktı",
+  "sevdiğim sensin 27 bölüm fragmanı yayınlandı erkan ve dicleyi bekleyen büyük tehlike",
+  "yunanistan israilden füze satın aldı türkiyenin stratejik tesisleri için tehdit oluşturuyor"
  ]
 }
