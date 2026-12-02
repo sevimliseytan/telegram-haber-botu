@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/usakta-mahsur-kalan-kopegin-imdadina-afad-yetisti-h1587194",
-   "https://www.ensonhaber.com/eskisehirde-dur-ihtarina-uymayan-surucu-ehliyetsiz-cikti-286-bin-lira-ceza-h1587195",
-   "https://www.ensonhaber.com/son-dakika-turkiye-2026nin-ucuncu-ceyreginde-yuzde-3-buyudu-h1587196",
    "https://www.ensonhaber.com/erzincanda-agir-tonajli-araclarin-gecisine-kar-engeli-h1587197",
    "https://www.ensonhaber.com/aziz-yildirimin-160-milyon-dolarlik-gemileri-libya-donanmasina-katildi-h1587198",
    "https://www.ensonhaber.com/nefes-darliginin-nedeni-kopan-kalp-kapagi-lifleri-cikti-sorun-ameliyatla-giderildi-h1587199",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/gumushanede-bir-surucunun-ehliyetine-2095e-kadar-el-kondu-h1587688",
    "https://www.ensonhaber.com/gurcistanda-saldiriya-ugrayan-besiktasli-taraftar-konustu-h1587689",
    "https://www.ensonhaber.com/thomas-reis-futbolda-her-sey-cok-hizli-degisiyor-h1587690",
-   "https://www.ensonhaber.com/kuyruk-sokumu-agrisi-nasil-gecer-resimli-egzersiz-hareketleri-h1587691"
+   "https://www.ensonhaber.com/kuyruk-sokumu-agrisi-nasil-gecer-resimli-egzersiz-hareketleri-h1587691",
+   "https://www.ensonhaber.com/super-lig-yeni-yayin-geliriyle-avrupada-6-sirada-yer-aldi-h1587692",
+   "https://www.ensonhaber.com/tekirdagda-daire-alev-aldi-h1587693",
+   "https://www.ensonhaber.com/israil-ordusundaki-intihar-vakalari-son-16-yilin-en-yuksek-seviyesinde-h1587694"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3681246-bursada-uretilecek-dacia-strikerin-fiyati-belli-oldu-otv-muafiyeti-kapsaminda",
    "https://www.haber7.com/guncel/haber/3681247-deniz-bayramoglunun-ifadesi-ortaya-cikti-250-bin-tl-detayi",
    "https://www.haber7.com/3sayfa/haber/3681249-istanbulda-trafikte-dehset-sacan-suruculere-agir-ceza",
    "https://spor.haber7.com/super-lig/haber/3681248-super-lig-ekibi-kocaelisporda-flas-ayrilik-oyuncu-sozlesmesini-feshetti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3681721-super-kupa-maclarinin-oynanacaklari-stadyumlar-aciklandi",
    "https://www.haber7.com/dunya/haber/3681723-washingtondan-iran-itirafi-rubionun-cevabi-merak-konusuydu",
    "https://spor.haber7.com/fenerbahce/haber/3681724-omer-urundulden-fenerbahcelileri-kizdiracak-sampiyonluk-iddiasi-havlu-attigi-kesin",
-   "https://www.haber7.com/3sayfa/haber/3681725-havuzda-hareketsiz-bulunan-kadin-son-yolculuguna-ugurlandi"
+   "https://www.haber7.com/3sayfa/haber/3681725-havuzda-hareketsiz-bulunan-kadin-son-yolculuguna-ugurlandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681726-malatya-cevre-yolu-hizmete-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2505,9 +2505,6 @@
   ]
  },
  "recent_titles": [
-  "feci kaza hong kong müslüman toplumunun lideri hayatını kaybetti",
-  "galatasarayın gençleri beşiktaşı devirdi",
-  "eskişehirde yürekler ağza geldi kadın ve çocuklar ölümden döndü",
   "kocaelide tramvay durağında kadına saldıran zihinsel engelliye ev hapsi",
   "deprem kahini frank hoogerbeetstan istanbul paylaşımı yakında çok büyük",
   "istanbulda tekneler battı denizden köpük yağdı",
@@ -4004,6 +4001,9 @@
   "havuzda hareketsiz bulunan kadın son yolculuğuna uğurlandı",
   "kuyruk sokumu ağrısı nasıl geçer resimli egzersiz hareketleri",
   "süper lig yeni yayın geliriyle avrupada 6 sırada yer aldı",
-  "tekirdağda daire alev aldı"
+  "tekirdağda daire alev aldı",
+  "malatya çevre yolu hizmete açıldı",
+  "bursada 29 ton zeytini çaldı kaçarken üreticiyi tirla ezdi",
+  "israil ordusundaki intihar vakaları son 16 yılın en yüksek seviyesinde"
  ]
 }
