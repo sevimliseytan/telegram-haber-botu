@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dusan-vlahovicten-galatasaray-derbisinde-sik-gol-h1587111",
    "https://www.ensonhaber.com/iraktan-opec-iddialarina-yalanlama-orgutten-ayrilma-gundemimizde-yok-h1587112",
    "https://www.ensonhaber.com/ceza-ve-tevkifevleri-genel-mudurlugunden-ekrem-imamoglu-aciklamasi-h1587113",
    "https://www.ensonhaber.com/besiktastan-galatasaray-derbisinde-penalti-beklentisi-h1587114",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-diploma-tepkisi-bu-milleti-asla-kandiramazsiniz-h1587605",
    "https://www.ensonhaber.com/zerenspor-cev-kupasinda-8li-finallere-yukseldi-h1587606",
    "https://www.ensonhaber.com/susuz-yazin-bahari-lizge-comertin-degisimi-eski-hali-ortaya-cikti-h1587607",
-   "https://www.ensonhaber.com/trabzonspor-savunmada-guven-veriyor-h1587608"
+   "https://www.ensonhaber.com/trabzonspor-savunmada-guven-veriyor-h1587608",
+   "https://www.ensonhaber.com/istanbulda-gizli-buzlanma-nedeniyle-4-arac-kaza-yapti-h1587609"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681176-milli-egitim-akademisine-450-sozlesmeli-personeli-alinacak",
-   "https://spor.haber7.com/super-lig/haber/3681154-devlerin-kapismasinda-goller-var-kazanan-yok",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681177-opecte-irak-krizi-suudi-arabistandan-ayrilik-iddialarina-cevap-geldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681178-turkiye-ekonomisinin-buyume-rakamlari-yarin-aciklanacak",
    "https://www.haber7.com/dunya/haber/3681179-netanyahudan-ispanya-aciklamasi-tel-avivde-sanchez-sevinci-yeni-lidere-mesaji-verdi",
    "https://spor.haber7.com/futbol/haber/3681180-elif-elmastan-filistine-destek-ouattaranin-hareketini-yapti",
    "https://www.haber7.com/dunya/haber/3681179-israilden-ispanyaya-bomba-mesaj-pedro-sanchez-devrildi-tel-aviv-harekete-gecti",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/spor/haber/3681645-pat-nevinden-yillar-sonra-soke-eden-adnan-polat-iddiasi-hakem-bizde-sozu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681647-baskan-erdogandan-vergi-borclari-ve-enerji-destegi-aciklamasi",
    "https://www.haber7.com/dunya/haber/3681646-yunan-onu-da-calmisti-turkiyeden-unesco-hamlesi-2-degerimiz-tescillendi",
-   "https://www.haber7.com/guncel/haber/3681628-erdogan-soygunculari-bu-millete-okutamazsiniz"
+   "https://www.haber7.com/guncel/haber/3681628-erdogan-soygunculari-bu-millete-okutamazsiniz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681647-erdogandan-kobilere-yeni-kredi-paketi-vergi-borclari-ve-enerji-destegi-aciklamasi",
+   "https://spor.haber7.com/trabzonspor/haber/3681649-trabzonspordan-temiz-futbol-vurgusu",
+   "https://www.haber7.com/yasam/haber/3681648-her-sabah-yiyin-beyni-inanilmaz-kuvvetlendiriyor-aninda-etki-ediyor",
+   "https://www.haber7.com/ulkede-bugun/haber/3681650-elazigda-ayni-hastalik-iki-kardesi-13-yil-arayla-hayattan-kopardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1947,7 +1947,8 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-3-fragman-izle-opusme-sahnesi-tt-oldu-130100608140",
    "https://www.mynet.com/magazin/sevdigim-sensin-27-bolum-fragmani-yayinlandi-erkan-ve-dicle-yi-bekleyen-buyuk-tehlike-130100608143",
    "https://www.mynet.com/magazin/ersin-korkut-istanbul-u-terk-edip-mugla-ya-yerlesti-7-donumluk-arazide-ciftlik-kurdu-130100608110",
-   "https://www.mynet.com/magazin/yasemin-ergene-yi-kizlari-ela-ve-emine-yalniz-birakmadi-sosyal-medya-onlari-konusuyor-130100608119"
+   "https://www.mynet.com/magazin/yasemin-ergene-yi-kizlari-ela-ve-emine-yalniz-birakmadi-sosyal-medya-onlari-konusuyor-130100608119",
+   "https://www.mynet.com/magazin/serenay-sarikaya-bornozuyla-yatagindan-paylasti-begeni-yagdi-130100608146"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261125/6-subat-depremlerinde-41-kisinin-hayatini-kaybettigi-pinar-apartmanina-iliskin-davada-karar-cikti-1110592261.html",
@@ -2497,8 +2498,6 @@
   ]
  },
  "recent_titles": [
-  "bilmezler ki kalbimdesinde hisler yalan söylemez yeniden bir araya gelecekler mi",
-  "borsa devlerinden piyasaya güçlü mesaj 66 şirketten 3 milyar liralık güven hamlesi",
   "nevşehirde soba faciası bir çocuk öldü 2si çocuk 3 kişi yaşam savaşı veriyor",
   "kocaeli gebzede mezarlıklar dijital ortama taşındı",
   "manisada iki ev alevlere teslim oldu 1 yaralı",
@@ -3996,6 +3995,8 @@
   "trabzonspordan temiz futbol vurgusu",
   "her sabah yiyin beyni inanılmaz kuvvetlendiriyor anında etki ediyor",
   "elazığda aynı hastalık iki kardeşi 13 yıl arayla hayattan kopardı",
-  "trabzonspor savunmada güven veriyor"
+  "trabzonspor savunmada güven veriyor",
+  "istanbulda gizli buzlanma nedeniyle 4 araç kaza yaptı",
+  "serenay sarıkaya bornozuyla yatağından paylaştı beğeni yağdı"
  ]
 }
