@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/alperen-sengunden-toronto-raptors-karsisinda-double-double-h1587495",
    "https://www.ensonhaber.com/adanada-kebapcidan-3-bin-lira-calan-supheli-tutuklandi-dukkanin-cami-acikti-dayanamadim-h1587496",
    "https://www.ensonhaber.com/antalyada-haberleri-ihbar-sayan-jasat-carsi-faresini-yakaladi-h1587497",
    "https://www.ensonhaber.com/malatyada-balik-tezgahlarina-bolluk-h1587498",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdoganin-duygusal-anlari-h1587989",
    "https://www.ensonhaber.com/hatay-aciklarinda-pes-pese-olusan-11-hortum-panik-yaratti-h1587990",
    "https://www.ensonhaber.com/yok-ekrem-imamoglunun-denklik-basvurusu-yapmadigini-bildirdi-h1587991",
-   "https://www.ensonhaber.com/turkiyenin-maden-ihracatinda-7-milyar-dolar-beklentisi-h1587992"
+   "https://www.ensonhaber.com/turkiyenin-maden-ihracatinda-7-milyar-dolar-beklentisi-h1587992",
+   "https://www.ensonhaber.com/nevsehirdeki-trafik-kazasinda-uzman-cavus-ali-kandemir-sehit-oldu-h1587993"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681529-japonya-gec-kalmasinin-bedelini-pahali-odeyecek",
-   "https://spor.haber7.com/galatasaray/haber/3681530-bilinmezlik-sona-erdi-victor-osimhenin-donus-maci-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681531-prof-dr-saffet-kose-kaliteli-bir-hayatin-bes-kriteri-vardir",
    "https://www.haber7.com/guncel/haber/3681533-istanbul-dahil-19-ilde-yasayanlar-dikkat-meteoroloji-tek-tek-uyardi-kuvvetli-geliyor",
    "https://www.haber7.com/guncel/haber/3681532-sifir-motosikleti-hasarli-alan-vatandas-duruma-isyan-etti",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681999-84-milyon-ton-yukle-turkiye-ikincisi-sehrin-ulke-ekonomisindeki-payi-dikkat-cekti",
    "https://www.haber7.com/guncel/haber/3682000-alzheimer-kadin-is-yeri-zannettigi-spor-salonuyla-tekrar-hayata-baglandi",
    "https://www.haber7.com/guncel/haber/3682001-gaziantep-buyuksehir-belediyesinden-41-noktada-corba-ikrami",
-   "https://www.haber7.com/dunya/haber/3681957-suudi-arabistandaki-tatbikatta-olumcul-hata-suriye-deniz-kuvvetleri-komutani-dahil-4-olu"
+   "https://www.haber7.com/dunya/haber/3681957-suudi-arabistandaki-tatbikatta-olumcul-hata-suriye-deniz-kuvvetleri-komutani-dahil-4-olu",
+   "https://spor.haber7.com/ikinci-lig/haber/3682002-sivassporda-futbolcular-3-gun-sonra-antrenmana-ciktilar",
+   "https://www.haber7.com/seyahat/haber/3682003-unlu-doga-harikasinda-buyuleyici-manzaralar-golcuk-tabiat-parki-gorsel-solen-sunuyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2529,13 +2529,11 @@
    "https://www.turkiyehaberajansi.com/sedec-2026-kapilarini-ziyaretcilere-acti/131963/",
    "https://www.turkiyehaberajansi.com/murat-tuzel-den-turkiye-romanya-dostluguna-kultur-ve-turizm-koprusu/131964/",
    "https://www.turkiyehaberajansi.com/dedektif-dergi-deki-yazim-epeyce-guldurecek/131966/",
-   "https://www.turkiyehaberajansi.com/2027-de-memur-emeklileri-magdur-edilmesin/131967/"
+   "https://www.turkiyehaberajansi.com/2027-de-memur-emeklileri-magdur-edilmesin/131967/",
+   "https://www.turkiyehaberajansi.com/emeklilere-cagri-12-aralik-ta-ankara-tandogan-meydani-ndayiz/131965/"
   ]
  },
  "recent_titles": [
-  "afaddan ankaralılara uyarı",
-  "irem sak ekrana dönüyor ilk kez böyle bir rolde",
-  "boluda 10 çocuk ile 3 personelin mahsur kaldığı yolun tabelasının söküldüğü görüldü",
   "yunan ve rumdan türk kıbrısı hazımsızlığı libyanın haritası rahatsız etti",
   "gaziantepte yolun karşısına geçmeye çalışan yaşlı kadın öldü",
   "inşaat için kazıya başladılar içi altın dolu kap buldular",
@@ -4032,6 +4030,9 @@
   "eğitimden istihdama engellilerin çözüm bekleyen sorunları",
   "fonlara devre kesici sistem geliyor anormal artış ya da azalışlarda sistem kapanacak",
   "suudi arabistandaki tatbikatta ölümcül hata suriye deniz kuvvetleri komutanı dahil 4 ölü",
-  "maden ihracatında 7 milyar dolar hedefi"
+  "maden ihracatında 7 milyar dolar hedefi",
+  "ünlü doğa harikasında büyüleyici manzaralar gölcük tabiat parkı görsel şölen sunuyor",
+  "nevşehirdeki trafik kazasında uzman çavuş ali kandemir şehit oldu",
+  "emeklilere çağrı   12 aralıkta ankara tandoğan meydanındayız"
  ]
 }
