@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/budonun-12-seferi-iptal-edildi-87652-h1587401",
-   "https://www.ensonhaber.com/kirklarelinde-3-ilcede-egitime-kar-engeli-h1587402",
-   "https://www.ensonhaber.com/trump-azerbaycana-yonelik-35-yillik-kisitlamalari-kaldirdi-h1587403",
    "https://www.ensonhaber.com/adiyamanda-havalandirma-bosluguna-dusen-kediyi-itfaiye-kurtardi-h1587404",
    "https://www.ensonhaber.com/kocaelide-hijyen-kurallarina-uymayan-tursu-imalathanesi-muhurlendi-h1587405",
    "https://www.ensonhaber.com/istanbulda-gece-saatlerinde-kar-yagisi-basladi-h1587406",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/turkiyenin-yillik-kulturel-hizmet-ihracati-24-milyar-dolara-yaklasti-h1587895",
    "https://www.ensonhaber.com/eskisehirde-kayganlasan-yol-kazaya-neden-oldu-h1587896",
    "https://www.ensonhaber.com/hyundai-neira-ortaya-cikti-tucsondan-kucuk-7-koltuklu-elektrikli-suv-h1587897",
-   "https://www.ensonhaber.com/abdde-saglik-masraflari-tedaviye-erisimi-engelliyor-her-3-yetiskinden-1i-doktora-gidemedi-h1587898"
+   "https://www.ensonhaber.com/abdde-saglik-masraflari-tedaviye-erisimi-engelliyor-her-3-yetiskinden-1i-doktora-gidemedi-h1587898",
+   "https://www.ensonhaber.com/istanbulda-arizalanan-minibusu-yolcular-itti-h1587899",
+   "https://www.ensonhaber.com/samsunsporda-gozler-besiktas-macina-dondu-h1587900",
+   "https://www.ensonhaber.com/ozgur-ozelden-mansur-yavas-aciklamasi-kimsenin-yedegi-degil-h1587901"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681436-bmden-israil-aciklamasi-savas-sucu-suphesi-var",
    "https://www.haber7.com/siyaset/haber/3681375-uzman-isimden-caatsa-yorumu-bir-ay-icinde-halledilebilir",
    "https://www.haber7.com/medya/haber/3681437-dugun-hazirliginda-ailelerin-beklentileri-ve-ciftlerin-hayalleri-ulkede-hayatta",
    "https://www.haber7.com/3sayfa/haber/3681438-samsunda-barda-silahli-saldiri-2-kisinin-yaralandigi-anlar-kamerada",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681901-demiryollarinda-113-milyon-engelli-yolcu-ucretsiz-seyahat-etti",
    "https://www.haber7.com/medya/haber/3681902-kalbim-sana-emanette-raninin-basi-belada-kazadan-cikabilecek-mi",
    "https://www.haber7.com/dunya/haber/3681903-markalarin-calismaya-korktugu-manken-bella-hadid-gazze-icin-yeni-cagri-yapti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681904-macaristandan-turkiyeye-dogal-gaz-hamlesi-yeni-sozlesme-icin-tarih-verildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681904-macaristandan-turkiyeye-dogal-gaz-hamlesi-yeni-sozlesme-icin-tarih-verildi",
+   "https://www.haber7.com/dunya/haber/3681906-yunan-basinindan-s-400-iddiasi-ankara-putini-ikna-etti-gozler-f-35-surecinde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2522,9 +2522,6 @@
   ]
  },
  "recent_titles": [
-  "17 il merkezli siber suç operasyonu 233 kişi tutuklandı",
-  "emine erdoğan anadolunun çeyiz mirasını dohada sanatseverlerle buluşturdu",
-  "mardinde pes dedirten düzenek dışarıdan tamirhane içeriden kripto para fabrikası",
   "abden 417 ürüne karbon düzenlemesi",
   "huawei watch air türkiye satış tarihi belli oldu",
   "türk dünyası edebiyat ödülleri 3 aralıkta ankarada",
@@ -4021,6 +4018,9 @@
   "abdde sağlık masrafları tedaviye erişimi engelliyor her 3 yetişkinden 1i doktora gidemedi",
   "istanbulda arızalanan minibüsü yolcular itti",
   "samsunsporda gözler beşiktaş maçına döndü",
-  "harekat devam ediyor donetskte bir yerleşim birimi daha rus güçlerinin kontrolüne geçti"
+  "harekat devam ediyor donetskte bir yerleşim birimi daha rus güçlerinin kontrolüne geçti",
+  "unescodan bir müjdeli haber daha köklü türk geleneği listeye eklendi",
+  "bilmezler ki kalbimdesinde cheeninin yeni görevi başarılı olabilecek mi",
+  "özgür özelden mansur yavaş açıklaması kimsenin yedeği değil"
  ]
 }
