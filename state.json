@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/panda-diplomasisi-cin-fransaya-iki-tane-gonderecek-h1587474",
-   "https://www.ensonhaber.com/ahmet-cakar-besiktaslilarin-kendisine-yaptigi-tezahurat-hakkinda-konustu-h1587475",
    "https://www.ensonhaber.com/ankarada-kar-esareti-yavasin-tum-yollar-acik-paylasimina-tepki-yagdi-h1587477",
    "https://www.ensonhaber.com/hatayda-sahte-etiketli-7-bucuk-milyon-tllik-vurgunu-polis-ortaya-cikardi-h1587476",
    "https://www.ensonhaber.com/tuzlu-kahvede-feryalden-veda-nebahat-cehre-diziden-ayrildi-mi-h1587478",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/altin-rezervi-73125-tona-geriledi-h1587968",
    "https://www.ensonhaber.com/harika-akkaya-ece-uner-cafer-mahiroglunun-askeri-gibidir-h1587969",
    "https://www.ensonhaber.com/guney-korede-eski-first-ladynin-5-yil-hapis-cezasi-onandi-h1587970",
-   "https://www.ensonhaber.com/izmirde-sokak-ortasinda-bicaklanan-19-yasindaki-genc-hayatini-kaybetti-h1587971"
+   "https://www.ensonhaber.com/izmirde-sokak-ortasinda-bicaklanan-19-yasindaki-genc-hayatini-kaybetti-h1587971",
+   "https://www.ensonhaber.com/denizlide-silah-ticareti-yapan-2-kisi-tutuklandi-h1587972",
+   "https://www.ensonhaber.com/berkay-sengelin-olumune-neden-olan-firari-surucuye-5-yil-4-ay-hapis-h1587973"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681481-son-dakika-4-ilimizde-okullar-tatil-edildi-valilikler-pes-pese-duyurdu",
    "https://www.haber7.com/dunya/haber/3681501-nicolas-maduro-olduruldu-mu-oglu-acikladi",
    "https://www.haber7.com/dunya/haber/3681502-abdde-sel-felaketi-bir-sehir-sular-altinda-kaldi",
    "https://www.haber7.com/dunya/haber/3681501-nicolas-maduro-olduruldu-mu-oglu-guerra-acikladi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681977-turkiyeden-afrikada-tarihi-hamle-bakan-bayraktar-bu-ay-icerisinde-gerceklesecek",
    "https://spor.haber7.com/diger-branslar/haber/3681980-bakan-kurumdan-ozel-sporculara-anlamli-destek-soz-verdi",
    "https://www.haber7.com/guncel/haber/3681981-konyanin-el-emegi-goz-nuru-eserleri-gorucuye-cikiyor-18-altin-dokunuslar-basliyor",
-   "https://www.haber7.com/3sayfa/haber/3681982-12-gundur-kayip-olan-emineden-haber-geldi"
+   "https://www.haber7.com/3sayfa/haber/3681982-12-gundur-kayip-olan-emineden-haber-geldi",
+   "https://www.haber7.com/yasam/haber/3681856-1-kasik-yiyin-kolesterolu-etkili-dusuruyor-ldl-yuksekligine-iyi-geliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2532,7 +2532,6 @@
   ]
  },
  "recent_titles": [
-  "trump gözünü bu plana dikti nvidia ceosu kongre yolunda",
   "şanlıurfaya atanan vali çiçek gözyaşlarıyla uğurlandı",
   "yılbaşında yurt dışına çıkacaklar için 6 vizesiz rota",
   "ernest muçi atıyor trabzonspor kazanıyor",
@@ -4031,6 +4030,7 @@
   "1 kaşık yiyin kolesterolü etkili düşürüyor ldl yüksekliğine iyi geliyor",
   "izmirde sokak ortasında bıçaklanan 19 yaşındaki genç hayatını kaybetti",
   "denizlide silah ticareti yapan 2 kişi tutuklandı",
-  "merkez bankası revervleri bir önceki haftaya göre 5 milyar 315 milyon dolar geriledi"
+  "merkez bankası revervleri bir önceki haftaya göre 5 milyar 315 milyon dolar geriledi",
+  "berkay şengelin ölümüne neden olan firari sürücüye 5 yıl 4 ay hapis"
  ]
 }
