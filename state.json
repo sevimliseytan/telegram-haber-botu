@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/arnavutlukta-protestolarda-viral-an-gaz-bombasini-tenis-raketiyle-geri-gonderdi-h1587436",
    "https://www.ensonhaber.com/senegalli-gocmenleri-tasiyan-tekne-moritanya-aciklarinda-alabora-oldu-224-olu-h1587438",
    "https://www.ensonhaber.com/tuba-unsaldan-saglik-aciklamasi-vucudum-cam-kiriklariyla-dolu-gibi-h1587439",
    "https://www.ensonhaber.com/erzurumun-tarihi-yapilari-kar-altinda-h1587440",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/rusyada-aranan-cete-uyesi-nauruz-temirbulatov-antalyada-yakalandi-h1587930",
    "https://www.ensonhaber.com/mike-tyson-istanbul-sokaklarinda-gorduklerine-inanamadi-h1587931",
    "https://www.ensonhaber.com/zendaya-galada-elbisesiyle-sasirtti-tum-bakislari-uzerine-topladi-h1587932",
-   "https://www.ensonhaber.com/kemal-kilicdaroglu-yargitay-karar-vermeli-ben-de-kurultayin-yapilmasini-istiyorum-h1587933"
+   "https://www.ensonhaber.com/kemal-kilicdaroglu-yargitay-karar-vermeli-ben-de-kurultayin-yapilmasini-istiyorum-h1587933",
+   "https://www.ensonhaber.com/elazigda-trafik-kazasi-2-yarali-50222-h1587934"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681462-ankarada-yesil-pasaport-dolandiriciligi-11-kisi-gozaltinda",
-   "https://www.haber7.com/dunya/haber/3681464-mardinde-yurekleri-agza-getiren-goruntuler-faciadan-kil-payi-boyle-kurtuldu",
    "https://www.haber7.com/dunya/haber/3681463-trump-turkiyeye-f-35-verecegiz",
    "https://www.haber7.com/guncel/haber/3681465-sinavsiz-95-ayda-diploma-katir-muhurdar-olmus-esek-defterdar",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681466-premier-ligin-dibine-demir-atmislardi-beklenen-istifa-geldi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681930-havelsanin-asya-pasifik-plani-buyuyor-cakartada-yeni-donem-basladi",
    "https://www.haber7.com/dunya/haber/3681932-guney-kafkasyada-yeni-sayfa-rus-askerleri-2029a-kadar-cekilecek",
    "https://www.haber7.com/kultur/haber/3681933-4-milli-sinema-gunleri-basliyor-iste-programda-yer-alan-filmler-ve-oturumlar",
-   "https://spor.haber7.com/fenerbahce/haber/3681935-fenerbahceden-oppong-ake-ve-oosterwolde-icin-resmi-aciklama"
+   "https://spor.haber7.com/fenerbahce/haber/3681935-fenerbahceden-oppong-ake-ve-oosterwolde-icin-resmi-aciklama",
+   "https://www.haber7.com/guncel/haber/3681934-osman-bektastan-karadeniz-uyarisi-trabzonda-deprem-dalgalari-hapsoluyor-olabilir",
+   "https://spor.haber7.com/trabzonspor/haber/3681936-paul-onuachu-3-aydir-gol-orucunda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2526,11 +2526,6 @@
   ]
  },
  "recent_titles": [
-  "ahu yağtu ve küçük sevgilisi cem yılmaz ile pişti oldu",
-  "kızılcık şerbeti 149 bölüm 2 fragman izle tadında bitmeli",
-  "kalbim sana emanette ayşe hastalanıyor durumu ne olacak",
-  "cumhuriyet savcısının boğazını keserek öldüren sanığa müebbet hapis cezası",
-  "çöken yolu incelediler yüzyıllardır saklı kalan sır ortaya çıktı",
   "ito açıkladı istanbulun kasım ayı enflasyonu belli oldu",
   "bakan gülerden s400 açıklaması çıkmaya hazırız",
   "bilmezler ki kalbimdesinde yıllar sonra ilk karşılaşma ne hissedecekler",
@@ -4025,6 +4020,11 @@
   "kemal kılıçdaroğlu yargıtay karar vermeli ben de kurultayın yapılmasını istiyorum",
   "fenerbahçeden oppong ake ve oosterwolde için resmi açıklama",
   "osman bektaştan karadeniz uyarısı trabzonda deprem dalgaları hapsoluyor olabilir",
-  "kremlin macronburnham görüşmesinin içeriği rusya ile nükleer savaş planladıklarını gösteriyor"
+  "kremlin macronburnham görüşmesinin içeriği rusya ile nükleer savaş planladıklarını gösteriyor",
+  "paul onuachu 3 aydır gol orucunda",
+  "bu hataya düşmeyin kanseri ilerletiyor ölümcül riski 2 katına çıkarıyor",
+  "elazığda trafik kazası 2 yaralı",
+  "galatasaray üniversitesi ekrem imamoğluna diploma veren üniversiteyle ilişkilerini askıya aldı",
+  "ece üner bayramoğlunun para aldığı siyah poşetin fotoğrafı ortaya çıktı"
  ]
 }
