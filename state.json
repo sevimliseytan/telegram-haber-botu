@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/15-yillik-subay-torunlarina-ornek-olmak-icin-yeniden-ogrenci-oldu-h1587356",
-   "https://www.ensonhaber.com/cafer-mahiroglundan-ece-unerin-maas-tartismasina-yanit-tercihin-sorumlulugu-bana-ait-h1587357",
    "https://www.ensonhaber.com/sivasta-okula-gitmek-icin-dereyi-babasinin-sirtinda-gecen-mustafa-kemal-icin-kopru-yapildi-h1587358",
    "https://www.ensonhaber.com/kibris-girnedeki-gemi-kazasinda-olen-ozgur-gonul-ve-mahmut-demirin-mezarlari-acildi-h1587359",
    "https://www.ensonhaber.com/karadenizde-alabora-olan-gemi-catalca-sahiline-vurdu-h1587360",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kapi-kolu-bile-tutamaz-denilen-minik-mirac-azmiyle-herkesi-sasirtti-h1587850",
    "https://www.ensonhaber.com/yusuf-tekin-imamoglu-acik-ogretim-basvurusu-yapabilirdi-h1587851",
    "https://www.ensonhaber.com/gazzede-5-yasindaki-bir-cocuk-hayatini-kaybetti-h1587852",
-   "https://www.ensonhaber.com/nepaldaki-selde-kaybolan-4-bine-yakin-kisi-olu-ilan-edildi-h1587853"
+   "https://www.ensonhaber.com/nepaldaki-selde-kaybolan-4-bine-yakin-kisi-olu-ilan-edildi-h1587853",
+   "https://www.ensonhaber.com/nakliye-konteynerini-birlestirip-villaya-cevirdiler-havuzu-bile-var-h1587854",
+   "https://www.ensonhaber.com/eskisehirde-sahte-plakali-arac-surucuye-140-bin-lira-ceza-h1587855"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3681386-boluda-10-cocuk-ile-3-personelin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
    "https://www.haber7.com/bolu/3681386-boluda-13-kisinin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
    "https://www.haber7.com/ulkede-bugun/haber/3681386-boluda-13-kisinin-mahsur-kaldigi-yolun-tabelasinin-sokuldugu-goruldu",
    "https://www.haber7.com/dunya/haber/3681385-yunan-ve-rumdan-turk-kibrisi-hazimsizligi-libyanin-haritasi-rahatsiz-etti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681868-edirnede-motokuryelere-kar-engeli-trafige-cikislari-yasaklandi",
    "https://www.haber7.com/dunya/haber/3681869-eisenkot-onculugunde-soykirim-kabinesi-sekilleniyor-iste-israilin-yeni-isgal-hukumeti",
    "https://www.haber7.com/seyahat/haber/3681871-mars-degil-sivas-essiz-dogal-olusum-beyaz-ortuyle-kaplandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681870-bakan-bolat-cumhuriyet-tarihinin-rekoru-kirildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681870-bakan-bolat-cumhuriyet-tarihinin-rekoru-kirildi",
+   "https://www.haber7.com/guncel/haber/3681873-5-ilde-uyusturucu-operasyonu-164-supheli-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1969,7 +1969,6 @@
    "https://www.mynet.com/magazin/busra-develi-siyahlar-icinde-turkiye-nin-en-guzel-kizi-130100608224"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/lavrov-abd-yaptirimlara-ragmen-rusya-ile-diyaloga-acik-1110615406.html",
    "https://anlatilaninotesi.com.tr/20261126/abdde-ulusal-borc-sistemi-cokertiyor-mu-1110615883.html",
    "https://anlatilaninotesi.com.tr/20261126/son-dakika-haberleri-gerard-depardieu-cinsel-saldiri-suclamasiyla-hakim-karsisina-cikacak-1110616128.html",
    "https://anlatilaninotesi.com.tr/20261126/antrenmanlara-cikmamisti-amedspordan-mbaye-diagne-karari-1110616442.html",
@@ -2468,7 +2467,8 @@
    "https://anlatilaninotesi.com.tr/20261203/memur-ve-emekli-zamminda-5-aylik-tablo-ortaya-cikti-1110777305.html",
    "https://anlatilaninotesi.com.tr/20261203/halk-tv-sorusturmasinda-sicak-gelisme-ebru-baki-ve-gozde-seker-ifadeye-cagrildi-1110778409.html",
    "https://anlatilaninotesi.com.tr/20261203/abdde-orduya-guven-tarihi-dip-seviyede-1110779196.html",
-   "https://anlatilaninotesi.com.tr/20261203/sahte-toki-internet-sitesi-kurup-yuzlerce-kisiyi-milyonlarca-lira-dolandirdilar-parayi-eglencede-1110779499.html"
+   "https://anlatilaninotesi.com.tr/20261203/sahte-toki-internet-sitesi-kurup-yuzlerce-kisiyi-milyonlarca-lira-dolandirdilar-parayi-eglencede-1110779499.html",
+   "https://anlatilaninotesi.com.tr/20261203/el-ninoda-kritik-doneme-giriliyor-2027de-de-etkisini-gosterecek-1110779670.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2517,12 +2517,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye ekonomisinin büyüme rakamları bugün açıklanacak",
-  "ziyaretten 5 gün sonra devreye girdi libyatürkiye ilişkilerinde kritik adım",
-  "tarihe geçen anlaşma trump ve aliyev imzalayacak abdden bir ilk",
-  "beşiktaş galatasaray savunmasını geçti ama kalede uğurcana takıldı",
-  "bu telefonlarda whatsapp dönemi sona eriyor artık açılmayacak",
-  "bu çukur kapatılmalı",
   "bursada üretilecek dacia strikerın fiyatı belli oldu ötv muafiyeti kapsamında",
   "deniz bayramoğlunun ifadesi ortaya çıktı 250 bin tl detayı",
   "istanbulda trafikte dehşet saçan sürücülere ağır ceza",
@@ -4016,6 +4010,12 @@
   "nepaldaki selde kaybolan 4 bine yakın kişi ölü ilan edildi",
   "nakliye konteynerini birleştirip villaya çevirdiler havuzu bile var",
   "sahte toki internet sitesi kurup yüzlerce kişiyi milyonlarca lira dolandırdılar parayı eğlencede harcadılar",
-  "el ninoda kritik döneme giriliyor 2027de de etkisini gösterecek"
+  "el ninoda kritik döneme giriliyor 2027de de etkisini gösterecek",
+  "5 ilde uyuşturucu operasyonu 164 şüpheli yakalandı",
+  "stopaj müjdesi gelebilir tl mevduatlarının cazibesi artırılabilir",
+  "siyah domatese talep yağıyor bağışıklığı kökünden güçlendiriyor",
+  "eskişehirde sahte plakalı araç sürücüye 140 bin lira ceza",
+  "burak özçivit traktöre bindi f1cileri bekleriz",
+  "arda gülerin frikik golü farklı dillerde coşkuyla anlatıldı"
  ]
 }
