@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mercedesten-elektrikli-otomobillere-sahte-egzoz-alev-efekti-ve-patlama-sesi-geliyor-h1587282",
-   "https://www.ensonhaber.com/corumda-kupelerle-alinan-asirlik-ucagin-hatirasi-bulundu-simdi-gozler-yozgat-tayyaresinde-h1587283",
-   "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-dustu-74858-h1587281",
-   "https://www.ensonhaber.com/tapuda-yeni-doneme-ait-soru-ve-cevaplar-h1587284",
-   "https://www.ensonhaber.com/istanbul-sislide-trafik-kazasina-karisan-surucu-polise-mukavemette-bulundu-gozaltina-alind-h1587285",
    "https://www.ensonhaber.com/fransada-47-yil-once-olu-bulunan-eski-bakanin-mezari-acildi-h1587286",
    "https://www.ensonhaber.com/balikesirde-koruma-altindaki-sahile-moloz-doken-firmaya-46-milyon-lira-ceza-h1587287",
    "https://www.ensonhaber.com/yusuf-ibis-belcikadan-hediye-bir-diploma-hikayesine-daha-hazir-misiniz-h1587288",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/yozgatta-egitime-ara-verildi-h1587775",
    "https://www.ensonhaber.com/jose-mourinhodan-arda-guler-sorusuna-olay-cevap-h1587776",
    "https://www.ensonhaber.com/enflasyon-verisi-oncesi-piyasalar-h1587777",
-   "https://www.ensonhaber.com/amazon-yapay-zeka-ciplerinde-nvidiaya-alternatif-gelistiriyor-h1587778"
+   "https://www.ensonhaber.com/amazon-yapay-zeka-ciplerinde-nvidiaya-alternatif-gelistiriyor-h1587778",
+   "https://www.ensonhaber.com/istanbulda-iett-otobusu-servis-araci-ile-carpisti-7-kisi-yaralandi-h1587779",
+   "https://www.ensonhaber.com/ukrayna-rusyanin-saldirilarinda-24-kisi-hayatini-kaybetti-47586-h1587780",
+   "https://www.ensonhaber.com/fazil-say-yapay-zeka-muzikleri-yasaklanmali-h1587781",
+   "https://www.ensonhaber.com/lastikciden-sonra-bir-servis-skandali-daha-20-dakikalik-bakima-2-saatlik-fatura-h1587782",
+   "https://www.ensonhaber.com/arda-guler-ispanyada-mansetlerde-real-madridin-yolunu-aydinlatan-isim-h1587783"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681342-abd-polisinin-sert-mudahalesi-tepki-cekti",
-   "https://www.haber7.com/guncel/haber/3681343-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari-duzenlemeyi-iptal-etti",
    "https://spor.haber7.com/besiktas/haber/3681344-vlahovicin-galatasaraya-golu-avrupayi-salladi-derbiyi-mercek-altina-aldilar",
    "https://www.haber7.com/yasam/haber/3679088-hafizayi-demir-gibi-guclendiriyor-4-balik-yaslanmanizi-yavaslatiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681345-bakan-uraloglu-duyurdu-eskisehire-yerli-lokomotif-fabrikasi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3681806-turkiye-s-400leri-kime-satacak-yunan-basini-3-ulkenin-adini-verdi",
    "https://www.haber7.com/guncel/haber/3681807-sahte-diploma-olayinda-carpici-itiraf-ben-tasidim",
    "https://www.haber7.com/guncel/haber/3681819-ikinci-diploma-degil-ikinci-diploma-skandali",
-   "https://www.haber7.com/guncel/haber/3681822-18-yas-alti-yapay-zeka-kullanma-ehliyeti-almali-mi"
+   "https://www.haber7.com/guncel/haber/3681822-18-yas-alti-yapay-zeka-kullanma-ehliyeti-almali-mi",
+   "https://www.haber7.com/guncel/haber/3681821-ozel-iki-forvetini-de-mac-oncesi-antrenman-sirasinda-sakatliyor-farkinda-misiniz",
+   "https://www.haber7.com/seyahat/haber/3681820-antalyada-sasirtan-manzara-bir-yanda-kar-bir-yanda-deniz-keyfi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2514,11 +2514,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaraydan victor osimhen açıklaması eski gücünde gelecek",
-  "gökçeada ve bozcaada feribot seferlerine fırtına engeli",
-  "derbi zirveyi karıştırdı puan farklı düştü",
-  "galatasaray cephesi sonuçtan memnun 1 puanla dönmek önemliydi",
-  "uğurcan çakır biraz kötüyüm",
   "kadıköy belediye bşk yazı işleri müdürlüğü",
   "kozan icra dairesi müdürlüğü",
   "şereflikoçhisar sulh hukuk mahkemesi",
@@ -4013,6 +4008,11 @@
   "antalyada şaşırtan manzara bir yanda kar bir yanda deniz keyfi",
   "amazon yapay zeka çiplerinde nvidiaya alternatif geliştiriyor",
   "istanbulda iett otobüsü servis aracı ile çarpıştı 7 kişi yaralandı",
-  "başkalarının hayatı 10 bölüm 2 tanıtım final yakışmadı"
+  "başkalarının hayatı 10 bölüm 2 tanıtım final yakışmadı",
+  "arda güler ispanyada manşetlerde real madridin yolunu aydınlatan isim",
+  "yurt genelinde sıcaklıklar normallerin altında iç ve doğu kesimlerde kar bekleniyor",
+  "oyuncu selin şekerciden para itirafı geldi borçlanacak hale geliyorum",
+  "lübnanda protestolar hizbullah destekçileri güvenlik güçlerine taş ve havai fişek attı",
+  "baeden türkiyeye 92 milyar dolarlık yatırım geldi"
  ]
 }
