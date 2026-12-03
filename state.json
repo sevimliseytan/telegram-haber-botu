@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681489-konyaya-yilin-ilk-kari-dustu-beysehir-beyaza-burundu",
    "https://www.haber7.com/guncel/haber/3681490-1-milyon-150-bin-tl-kazanan-ece-unerden-ilginc-siyah-poset-savunmasi",
    "https://www.haber7.com/dunya/haber/3681491-libyada-askeri-ucak-pistten-cikti-can-kayiplari-var-ucuslar-iptal-edildi",
    "https://www.haber7.com/saglik/haber/3681492-bakan-memisoglu-duyurdu-3-uluslararasi-ayder-forumu-icin-hazirliklar-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681962-istanbulda-uyusturucu-operasyonu-1-ayda-2-ton-uyusturucu-ele-gecirildi",
    "https://spor.haber7.com/spor/haber/3681964-bakan-bak-down-futsal-milli-takimi-ile-farkindalik-macinda-sahaya-cikti",
    "https://spor.haber7.com/fenerbahce/haber/3681966-alex-de-souza-fenerbahceden-ayrilik-surecini-acikladi-her-sey-3-dakikada-oldu",
-   "https://www.haber7.com/yasam/haber/3681874-rengi-komur-gibi-bagisikligi-guclendiriyor-gorunce-curuk-sanmayin"
+   "https://www.haber7.com/yasam/haber/3681874-rengi-komur-gibi-bagisikligi-guclendiriyor-gorunce-curuk-sanmayin",
+   "https://www.haber7.com/egitim/haber/3681967-esenlerde-ozel-ogrencilerle-anlamli-bulusma"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1977,10 +1977,10 @@
    "https://www.mynet.com/magazin/ataturk-sozleri-tepki-cekmisti-hakan-bilgin-den-ozur-gecikmedi-130100608257",
    "https://www.mynet.com/magazin/konusanlar-a-konuk-olan-gemici-kan-dondurdu-olen-arkadaslarini-buzluga-koyup-130100608251",
    "https://www.mynet.com/magazin/mika-can-raun-sevgilisinden-ayrildi-cok-sukur-askimiz-bitti-130100608260",
-   "https://www.mynet.com/magazin/artik-buyuk-beden-model-degil-hayley-hasselhoff-resmen-eridi-130100608263"
+   "https://www.mynet.com/magazin/artik-buyuk-beden-model-degil-hayley-hasselhoff-resmen-eridi-130100608263",
+   "https://www.mynet.com/magazin/esra-erol-un-oglu-idris-ali-gundem-oldu-babasinin-kopyasi-130100608266"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/gurcistan-icisleri-bakanligi-filistin-bayragi-actiklari-icin-taraftara-mudahale-edildigine-dair-1110625781.html",
    "https://anlatilaninotesi.com.tr/20261127/filistin-bayragi-acan-besiktasli-taraftarlar-acar-acmaz-bir-bes-dakika-sonra-bir-anda-ustumuze-1110626347.html",
    "https://anlatilaninotesi.com.tr/20261127/yargitay-uyeliklerine-secilen-5-yeni-isim-resmi-gazetede-1110626497.html",
    "https://anlatilaninotesi.com.tr/20261127/meteoroloji-son-tahminlerini-duyurdu-ogleden-sonraya-dikkat-gok-gurultulu-saganak-geliyor-1110626693.html",
@@ -2479,7 +2479,8 @@
    "https://anlatilaninotesi.com.tr/20261203/kutle-cekimi-entropiden-mi-doguyor-einstein-ile-kuantum-fizigini-bulusturan-yeni-teori-1110788773.html",
    "https://anlatilaninotesi.com.tr/20261203/filistinli-uzman-sizdirilan-macron-burnham-gorusmesi-avrupanin-ukraynadaki-savasi-uzatma-arzusunu-1110789013.html",
    "https://anlatilaninotesi.com.tr/20261203/galatasaray-universitesi-de-vrije-universiteit-brussel-ile-isbirligini-askiya-aldigini-duyurdu-1110789472.html",
-   "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html"
+   "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
+   "https://anlatilaninotesi.com.tr/20261203/abd-basini-nato-ulkeleri-ukrayna-semalarindaki-fuzeleri-vurma-konusunda-fikir-ayriligina-dustu-1110789811.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2530,9 +2531,6 @@
   ]
  },
  "recent_titles": [
-  "batı şeriada unrwa hastanesinin kapanmaması için 10 aydır eylem yapılıyor",
-  "sıladan açıklama geldi ilkerle ayrıldık",
-  "kievde dinyeper üzerindeki köprüler kapatıldı iki yaka arasında ulaşım tamamen durdu",
   "istanbulda sıcaklıkların düşmesiyle birlikte aydosta kar yağışı başladı",
   "imamoğluna diploma veren üniversite skandala imza atmış siyonist sansür uygulamışlar",
   "otomotiv sektörünü sarsan karar 95 yıllık fabrikadaki araç üretimini sonlandıracak",
@@ -4029,6 +4027,9 @@
   "galatasaray üniversitesi de vrije universiteit brussel ile işbirliğini askıya aldığını duyurdu",
   "tarlasını sürerken tesadüfen buldu değeri 2 milyon dolar",
   "ingiltere başbakanı burnhamdan yapay zeka ve şifreleme uyarısı cihazlarınızı güncel tutun",
-  "2027de memur emeklileri mağdur edilmesin"
+  "2027de memur emeklileri mağdur edilmesin",
+  "esenlerde özel öğrencilerle anlamlı buluşma",
+  "esra erolun oğlu idris ali gündem oldu babasının kopyası",
+  "abd basını nato ülkeleri ukrayna semalarındaki füzeleri vurma konusunda fikir ayrılığına düştü"
  ]
 }
