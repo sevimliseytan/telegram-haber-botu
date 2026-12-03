@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-bogazinin-ortasinda-17-donum-alanin-sahipleri-araniyor-h1587423",
-   "https://www.ensonhaber.com/ford-yaklasik-100-yilin-ardindan-almanyada-otomobil-uretimini-durdurma-karari-aldi-h1587424",
    "https://www.ensonhaber.com/vanda-ogrencilere-trafik-ve-guvenli-internet-egitimi-h1587425",
    "https://www.ensonhaber.com/tekirdagda-iki-ilcede-egitime-kar-engeli-h1587426",
    "https://www.ensonhaber.com/altin-fiyatlari-uc-kritik-aciklamaya-odaklandi-h1587427",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/emily-ratajkowski-fit-kalma-sirri-sasirtti-h1587916",
    "https://www.ensonhaber.com/gram-altin-degeri-6-in-lirayi-gecti-h1587917",
    "https://www.ensonhaber.com/amasyayada-strafor-kopuk-yuklu-tir-devrildi-1-yarali-h1587918",
-   "https://www.ensonhaber.com/antalyada-cip-ile-motosikletin-carpistigi-anlar-kamerada-motosikletli-agir-yaralandi-h1587919"
+   "https://www.ensonhaber.com/antalyada-cip-ile-motosikletin-carpistigi-anlar-kamerada-motosikletli-agir-yaralandi-h1587919",
+   "https://www.ensonhaber.com/prens-4-sezon-ilk-fragman-hashariayi-gorenler-sasirdi-h1587920",
+   "https://www.ensonhaber.com/adalet-bakanligi-belcika-ile-temasa-gecerek-belge-isteyecek-h1587921"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681448-abden-bekleme-surelerini-azaltacak-hamle-sinir-gecislerinde-dijital-kolaylik",
    "https://www.haber7.com/3sayfa/haber/3681449-eski-esini-olduren-sanik-icin-istenen-ceza-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681447-fon-sorusturmasinda-son-dakika-kararlari",
    "https://www.haber7.com/guncel/haber/3681450-13-ilde-dev-estetik-operasyonu-cok-sayida-gozalti-var",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3681915-kuzey-egeyi-dunyaya-tanitacak-go-turkiye-mini-dizisi-tell-me-troy-izleyiciyle-bulustu",
    "https://spor.haber7.com/basketbol/haber/3681916-adem-bonadan-double-double-76ers-16-sayi-farkla-kazandi",
    "https://spor.haber7.com/spor/haber/3681917-emre-belozoglunun-eyupsultandaki-sabah-namazi-sonrasi-gelenegi",
-   "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-sakin-yapmayin-kanseri-ilerletiyor-olumcul-risk-saciyor"
+   "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-sakin-yapmayin-kanseri-ilerletiyor-olumcul-risk-saciyor",
+   "https://spor.haber7.com/fenerbahce/haber/3681919-fenerbahcenin-yildizi-protestolara-onlem-aldi-adimi-anons-etmeyin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1975,7 +1975,6 @@
    "https://www.mynet.com/magazin/dune-part-three-galasinda-tum-gozler-zendaya-nin-uzerindeydi-iste-gecenin-en-cok-konusulan-iki-kombini-130100608242"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/son-dakika-haberleri-altin-yine-dususte-fedin-faiz-artirimi-beklentisiyle-3-bin-572-dolara-indi-1110619025.html",
    "https://anlatilaninotesi.com.tr/20261126/trump-rutteyi-putinle-yaptigim-gorusmesinin-sonuclari-hakkinda-bilgilendirdim-1110619888.html",
    "https://anlatilaninotesi.com.tr/20261126/rusya-disisleri-azerbaycani-nahcivana-baglayacak-trump-rotasinin-ayrintilari-belirsiz-1110621069.html",
    "https://anlatilaninotesi.com.tr/20261126/sozcu-sorusturmasinda-sicak-gelisme-patron-basvurdu-1110621234.html",
@@ -2474,7 +2473,8 @@
    "https://anlatilaninotesi.com.tr/20261203/harekat-devam-ediyor-donetskte-bir-yerlesim-birimi-daha-rus-guclerinin-kontrolune-gecti-1110782999.html",
    "https://anlatilaninotesi.com.tr/20261203/samanyolunun-en-ayrintili-haritasi-yayimlandi-23-uyuyan-kara-delik-binlerce-olasi-yeni-gezegen-1110783300.html",
    "https://anlatilaninotesi.com.tr/20261203/asgari-ucrette-kritik-gun-belli-oldu-turk-is-kararini-verecek-1110784124.html",
-   "https://anlatilaninotesi.com.tr/20261203/teknoloji-sirketlerinden-uyari-interneti-koruyan-sifreleme-tehlikede-olabilir-bu-artik-tatbikat-1110784504.html"
+   "https://anlatilaninotesi.com.tr/20261203/teknoloji-sirketlerinden-uyari-interneti-koruyan-sifreleme-tehlikede-olabilir-bu-artik-tatbikat-1110784504.html",
+   "https://anlatilaninotesi.com.tr/20261203/savunma-bakanligi-avrupa-ve-kiev-kaliningradi-izole-etmek-istiyor-1110784831.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2523,9 +2523,6 @@
   ]
  },
  "recent_titles": [
-  "ece ünerin siyah poşetle aldığı paralar muhalif gazetecileri isyan ettirdi",
-  "istanbul dondu sibirya soğukları sürecek",
-  "gümüşhanede taşımalı eğitime yarın için ara verildi",
   "arda turanın takımı yine kazanamadı maç sonu fenerbahçe itirafı dikkat çekti",
   "türk dünyasından dilde birlik hamlesi ilk adımı kardeş ülke attı",
   "dağ mı köpek mi ilk gördüğünüz şey çok önemli",
@@ -4022,6 +4019,9 @@
   "antalyada cip ile motosikletin çarpıştığı anlar kamerada motosikletli ağır yaralandı",
   "prens 4 sezon ilk fragman hashariayı görenler şaşırdı",
   "adalet bakanlığı belçika ile temasa geçerek belge isteyecek",
-  "teknoloji şirketlerinden uyarı interneti koruyan şifreleme tehlikede olabilir bu artık tatbikat değil"
+  "teknoloji şirketlerinden uyarı interneti koruyan şifreleme tehlikede olabilir bu artık tatbikat değil",
+  "fenerbahçenin yıldızı protestolara önlem aldı adımı anons etmeyin",
+  "savunma bakanlığı avrupa ve kiev kaliningradı izole etmek istiyor",
+  "kaja kallas ab rusya ile ukrayna konulu görüşmeleri tarafsız bir yerde yapmak istiyor"
  ]
 }
