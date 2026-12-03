@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/altin-yatirimcisinin-yuzu-uc-aydir-gulmuyor-h1587250",
    "https://www.ensonhaber.com/denizanasina-benzeyen-sekil-goruntulendi-sadece-tek-karede-var-h1587251",
    "https://www.ensonhaber.com/abdli-yargic-fort-hood-saldirganinin-infazini-durdurdu-h1587252",
    "https://www.ensonhaber.com/ece-unerin-siyah-posetle-aldigi-paralar-muhalif-gazetecileri-isyan-ettirdi-h1587253",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/suriye-devrik-esed-rejiminin-iran-ve-rusyaya-olan-borclarini-tanimiyoruz-h1587744",
    "https://www.ensonhaber.com/ispartada-kaldirima-cikan-surucunun-ehliyetine-el-konuldu-h1587745",
    "https://www.ensonhaber.com/cafer-mahiroglu-sorusturmasi-1-supheli-gozaltina-alindi-h1587746",
-   "https://www.ensonhaber.com/mersinde-devrilen-sut-tankerinin-surucusu-oldu-h1587747"
+   "https://www.ensonhaber.com/mersinde-devrilen-sut-tankerinin-surucusu-oldu-h1587747",
+   "https://www.ensonhaber.com/kirikkalede-fuhus-sucundan-aranan-hukumlu-yakalandi-h1587748"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681333-ciftcinin-alternatif-urun-hamlesi-kazandirdi-mersinli-uretici-bile-hayran-kaldi",
    "https://www.haber7.com/teknoloji/haber/3681332-tum-zamanlarin-en-cok-uretilen-savas-ucaklari-aciklandi-rekorunu-gecemediler",
    "https://spor.haber7.com/galatasaray/haber/3681334-galatasaray-yillarca-unutulmayacak-skandal-demisti-federasyon-ceza-verdi",
    "https://www.haber7.com/seyahat/haber/3681335-kis-geldi-cankirinin-keloglan-corbasina-ilgi-artti-tam-bir-sifa-deposudur",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/birinci-lig/haber/3681796-sivassporda-kriz-buyuyor-baskan-ve-yonetim-istifa-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681797-bakan-bolattan-bae-mesaji-40-milyar-dolarlik-ticaret-hedefliyoruz",
    "https://www.haber7.com/guncel/haber/3681798-engelsiz-turkiye-icin-yeni-donem-karar-resmi-gazetede",
-   "https://www.haber7.com/dunya/haber/3681799-yunanistanda-f-35-korkusu-dendiastan-abdye-mesaj"
+   "https://www.haber7.com/dunya/haber/3681799-yunanistanda-f-35-korkusu-dendiastan-abdye-mesaj",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681800-barcelona-atletico-madridi-2-golle-gecti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2508,9 +2508,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyenin ham çelik üretimi 10 ayda yüzde 6 yükselişle 332 milyon tona çıktı",
-  "beşiktaştan galatasaray maçı öncesi filistine destek",
-  "borsada temettü takvimi 26 şirketin ödeme tarihi belli oldu",
   "salah  muci iş birliği fırtına izmirde esti",
   "kripto para borsasına siber saldırı 190 bin kullanıcının bilgileri çalındı",
   "istanbulda etkili olan fırtına ağacı devirdi",
@@ -4007,6 +4004,9 @@
   "cafer mahiroğlu soruşturması 1 şüpheli gözaltına alındı",
   "mersinde devrilen süt tankerinin sürücüsü öldü",
   "yunanistanda f35 korkusu dendiastan abdye mesaj",
-  "halk tvnin sahibi cafer mahiroğluna yönelik soruşturmada kürşad oğuz gözaltına alındı"
+  "halk tvnin sahibi cafer mahiroğluna yönelik soruşturmada kürşad oğuz gözaltına alındı",
+  "barcelona atletico madridi 2 golle geçti",
+  "kırıkkalede fuhuş suçundan aranan hükümlü yakalandı",
+  "çorumda otomobiller kafa kafaya çarpıştı 3 yaralı"
  ]
 }
