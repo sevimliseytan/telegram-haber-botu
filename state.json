@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/euro-bolgesinde-yillik-enflasyon-kasimda-yuzde-37-oldu-h1587318",
-   "https://www.ensonhaber.com/akin-gurlek-hicbir-guc-yargimizin-bagimsizligina-etki-edemez-h1587319",
    "https://www.ensonhaber.com/81-ilde-sahte-tibbi-urun-operasyonu-168-sahis-hakkinda-adli-ve-idari-islem-yapildi-h1587320",
    "https://www.ensonhaber.com/igdirda-ihbar-ettin-kavgasi-kanli-bitti-6-yarali-3-tutuklama-h1587321",
    "https://www.ensonhaber.com/istanbulun-kasim-enflasyonu-yuzde-124-artti-h1587322",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/rojin-tufandan-esi-ozan-tufanin-muciyi-tebrik-ettigi-kareye-esprili-yorum-h1587812",
    "https://www.ensonhaber.com/halk-tv-sorusturmasi-ebru-baki-ve-gozde-seker-ifadeye-cagrildi-h1587813",
    "https://www.ensonhaber.com/bitliste-pancar-hasadi-devam-ediyor-h1587814",
-   "https://www.ensonhaber.com/bilecikte-46-yillik-hukumet-konaginin-yikimina-baslandi-h1587815"
+   "https://www.ensonhaber.com/bilecikte-46-yillik-hukumet-konaginin-yikimina-baslandi-h1587815",
+   "https://www.ensonhaber.com/ensonhaber-sordu-yakisikli-erkek-mi-zengin-erkek-mi-h1587816",
+   "https://www.ensonhaber.com/gaziantepte-kontrolden-cikan-otomobil-tarlaya-uctu-h1587817"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681358-cumhurbaskanligi-ahlat-kulliyesinin-kapilari-ogrencilere-acildi",
    "https://spor.haber7.com/dunya-ligleri/haber/3681360-vincenzo-montella-icin-surpriz-talip-teklife-evet-derse-kita-degistirecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3681359-goldman-sachs-heyeti-kulliyede-cevdet-yilmaz-ile-kritik-ekonomi-gorusmesi",
    "https://www.haber7.com/siyaset/haber/3681361-dem-partiden-ozgur-ozele-tepki-simdi-ne-degisti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681839-irakta-kamu-malini-yagmalayanlar-teshir-edilecek",
    "https://www.haber7.com/siyaset/haber/3681840-seytanin-bile-aklina-gelmez",
    "https://ekonomi.haber7.com/ekonomi/haber/3681841-brent-petrol-95-dolarin-altinda",
-   "https://www.haber7.com/guncel/haber/3681842-istanbula-kar-geliyor-tarih-netlesti-18-ile-pes-pese-uyari"
+   "https://www.haber7.com/guncel/haber/3681842-istanbula-kar-geliyor-tarih-netlesti-18-ile-pes-pese-uyari",
+   "https://www.haber7.com/dunya/haber/3681843-abd-basinindan-carpici-iddia-trump-hegsethin-fisini-cekiyor-mu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2515,12 +2515,6 @@
   ]
  },
  "recent_titles": [
-  "derya uluğ ve asil gök düğün fotoğraflarını paylaştı çok mutluyuz",
-  "istanbul üsküdarda trafikte saldırgan davranışlarda bulunan sürücüye ceza",
-  "akaryakıta ötv kaynaklı çifte zam pompada tabelalar değişti",
-  "nvidiadan israile dev yatırım",
-  "fenomen danla bilicin evine izinsiz girmeye çalıştılar sizi rezil etmekle kalmam",
-  "rus kadından büyük fedakârlık 15 yıldır yatalak sevgilisi ibrahime bakıyor",
   "fenomen program apar topar final yaptı uğur arslan nedenini açıkladı",
   "limite dayandı abdnin kamu borcunda yeni rekor",
   "borsa istanbulda 6 yıl sonra bir ilk yeni dönem başladı",
@@ -4014,6 +4008,12 @@
   "istanbul boğazı donar mı uzmanı açıkladı akomdan yeni uyarı geldi fırtına ile kuvvetli kar yağışı geliyor",
   "istanbula kar geliyor tarih netleşti 18 ile peş peşe uyarı",
   "bilecikte 46 yıllık hükümet konağının yıkımına başlandı",
-  "ensonhaber sordu yakışıklı erkek mi zengin erkek mi"
+  "ensonhaber sordu yakışıklı erkek mi zengin erkek mi",
+  "abd basınından çarpıcı iddia trump hegsethin fişini çekiyor mu",
+  "gaziantepte kontrolden çıkan otomobil tarlaya uçtu",
+  "spkden yatırımcılara ödeme yapmayın kişisel bilgilerinizi paylaşmayın",
+  "google gemini tasksı 190 ülkede ücretsiz yaptı yapay zeka işlerinizi arka planda halledecek",
+  "58 yaşında 12 üniversite diploması aldı 7 bölümde daha eğitim görüyor",
+  "var mısın yok musunda sedanın kaderini kendi kutusu belirledi bakın ne kazandı"
  ]
 }
