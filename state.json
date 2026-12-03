@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emekliye-bir-odeme-de-bankalardan-iste-aralik-2026-promosyonlari-h1587328",
-   "https://www.ensonhaber.com/ersan-sen-yorumladi-imamoglu-aday-olabilir-mi-h1587329",
-   "https://www.ensonhaber.com/irem-sak-ekrana-donuyor-ilk-kez-boyle-bir-rolde-h1587330",
-   "https://www.ensonhaber.com/gaziantepte-yolun-karsisina-gecmeye-calisan-yasli-kadin-oldu-h1587332",
-   "https://www.ensonhaber.com/insaat-icin-kaziya-basladilar-ici-altin-dolu-kap-buldular-h1587331",
    "https://www.ensonhaber.com/kirsehirde-binlerce-hap-ele-gecirildi-h1587333",
    "https://www.ensonhaber.com/msb-somali-turk-gorev-kuvveti-komutanligi-tarafindan-warsheikh-okulu-acildi-h1587334",
    "https://www.ensonhaber.com/ford-almanyada-100-yillik-otomobil-uretimine-son-veriyor-h1587335",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/okan-buruk-rizespor-macinda-kulubeye-donecek-h1587822",
    "https://www.ensonhaber.com/ingilterede-siber-saldirilara-karsi-ikinci-banka-hesabi-onerisi-h1587823",
    "https://www.ensonhaber.com/ankarada-avci-kiz-dolandiriciligi-flort-uygulamasindan-tanisip-anlasmali-restoranlara-gotu-h1587824",
-   "https://www.ensonhaber.com/son-dakika-tuik-kasim-ayi-enflasyonunu-acikladi-h1587825"
+   "https://www.ensonhaber.com/son-dakika-tuik-kasim-ayi-enflasyonunu-acikladi-h1587825",
+   "https://www.ensonhaber.com/bitliste-annesinin-fedakarligiyla-engelleri-asti-h1587826",
+   "https://www.ensonhaber.com/tuik-enflasyon-verilerini-acikladi-kira-artis-orani-belli-oldu-59948-h1587827",
+   "https://www.ensonhaber.com/ankarada-arac-tamir-eden-genc-buzdolabindan-sizan-gazdan-zehirlenerek-hayatini-kaybetti-h1587828",
+   "https://www.ensonhaber.com/bursada-motosikletle-tehlikeli-sova-46-bin-lira-ceza-h1587829",
+   "https://www.ensonhaber.com/afra-saracoglu-dogum-gununu-afrikada-kutladi-h1587830"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681367-gozu-donmus-israilin-daragaci-politikasi-ilk-filistinli-esir-icin-idam-talebi",
-   "https://spor.haber7.com/super-lig/haber/3681368-super-ligde-yayin-geliri-dagilimi-belli-oldu-iste-kuluplere-dagitilacak-paralar",
    "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogan-yanki-odalarindan-adalet-cikmaz",
    "https://www.haber7.com/3sayfa/haber/3681369-bilecikte-damperi-acilan-kum-yuklu-tir-otoparka-savruldu",
    "https://www.haber7.com/dunya/haber/3681371-son-dakika-israilde-koalisyon-donemi-eisenkot-bennet-ve-lapid-ile-anlasti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3681847-2-unlu-spiker-ebru-baki-ve-gozde-seker-ifadeye-cagrildi",
    "https://www.haber7.com/guncel/haber/3681849-egitime-kar-engeli-okullar-1-gun-tatil-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681850-serbest-piyasada-doviz-acilis-fiyatlari",
-   "https://spor.haber7.com/fenerbahce/haber/3681851-fenerbahce-golcusunu-serie-bde-buldu"
+   "https://spor.haber7.com/fenerbahce/haber/3681851-fenerbahce-golcusunu-serie-bde-buldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681827-enflasyon-rakamlari-aciklandi",
+   "https://www.haber7.com/dunya/haber/3681852-isvicrede-510-tonluk-tarihi-bina-tek-parca-tasindi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1968,7 +1968,6 @@
    "https://www.mynet.com/magazin/netflix-ten-the-body-2-sezon-karari-the-body-2-sezon-ne-zaman-130100608221"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/irakta-yeni-sinir-duzenlemesi-resmi-olmayan-tum-gecisler-kapatiliyor-1110611871.html",
    "https://anlatilaninotesi.com.tr/20261126/israilden-gazzeye-yeni-saldiri-tehdidi-bir-milyon-filistinli-yerinden-edilebilir-1110613592.html",
    "https://anlatilaninotesi.com.tr/20261126/yalnizligin-saglik-uzerindeki-agir-etkileri-erken-olum-riskini-yuzde-30-artirabiliyor-1110614322.html",
    "https://anlatilaninotesi.com.tr/20261126/sile-belediyesindeki-yolsuzluk-davasinda-5-saniga-tahliye-karari-1110615015.html",
@@ -2467,7 +2466,8 @@
    "https://anlatilaninotesi.com.tr/20261203/enag-enflasyon-rakamlarini-acikladi-1110775902.html",
    "https://anlatilaninotesi.com.tr/20261203/arjantinli-tarihci-kleimans-avrupali-liderler-rusya-konusunda-tarihten-ders-almiyor-1110776161.html",
    "https://anlatilaninotesi.com.tr/20261203/istanbul-bogazi-donar-mi-uzmani-acikladi-akomdan-yeni-uyari-geldi-firtina-ile-kuvvetli-kar-yagisi-1110777024.html",
-   "https://anlatilaninotesi.com.tr/20261203/kasim-ayi-enflasyonu-belli-oldu-1110776053.html"
+   "https://anlatilaninotesi.com.tr/20261203/kasim-ayi-enflasyonu-belli-oldu-1110776053.html",
+   "https://anlatilaninotesi.com.tr/20261203/milyonlarin-gozu-bu-veride-aralik-ayi-kira-artis-orani-belli-oldu-1110776669.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2516,16 +2516,6 @@
   ]
  },
  "recent_titles": [
-  "cafer mahiroğluna yönelik soruşturma ece üner ve deniz bayramoğluna adli kontrol",
-  "eljif elmas kassoum ouattaranın hareketini yaptı",
-  "israilliler batı şeriada bir kiliseyi ateşe verdi",
-  "altın fiyatlarında yeni hedef 3 aylık tablo değişmedi 6 bankanın 2027 tahmini belli oldu",
-  "londradaki yatırım konferansında türkiyedeki fırsatlar anlatıldı",
-  "bebek nnin hikayesi 2 yıl önce doğdu doğuran kaçtı hastanede personel tarafından büyütülüyor",
-  "diyarbakırda tefecilik operasyonu 4 tutuklama",
-  "70 yıllık zeytinlikte ücretsiz yaşayabilirsiniz işte şartları",
-  "uğurcan çakır derbiye kurtarışlarıyla damga vurdu",
-  "meksikada feci kaza hatalı sollama yapan kamyon karşı şeritten gelen tir ile çarpıştı",
   "bir diploma verilmiş olmakla hukuken ve akademik olarak geçerli hâle gelir mi",
   "anayasa mahkemesinden kıdem tazminatı kararı",
   "deniz bayramoğlunun ifadesi ortaya çıktı",
@@ -4015,6 +4005,16 @@
   "bitliste annesinin fedakarlığıyla engelleri aştı",
   "tüik enflasyon verilerini açıkladı kira artış oranı belli oldu",
   "ankarada araç tamir eden genç buzdolabından sızan gazdan zehirlenerek hayatını kaybetti",
-  "bursada motosikletle tehlikeli şova 46 bin lira ceza"
+  "bursada motosikletle tehlikeli şova 46 bin lira ceza",
+  "isviçrede 510 tonluk tarihi bina tek parça taşındı",
+  "tüik enflasyon rakamlarını açıkladı kiralara yapılabilecek azami zam oranı netleşti",
+  "borsa güne yükselişle başladı",
+  "adanadaki sarmaşık kaplı cami kızıla büründü renk cümbüşü mest etti",
+  "tüketenler dikkat 8 büyük tehlikesi çıktı vücudunuza zarar veriyor",
+  "afra saraçoğlu doğum gününü afrikada kutladı",
+  "erzurumda araç buzdolabına uyuşturucu zulaladılar",
+  "emekli ve memurun beş aylık zam oranı belli oldu",
+  "wsj trump yakın çevresine hegsethin yerine kimin geçebileceğini sordu",
+  "milyonların gözü bu verideydi aralık ayı kira artış oranı belli oldu"
  ]
 }
