@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/113-yillik-dev-marka-pradanin-adi-degisti-h1587448",
    "https://www.ensonhaber.com/istanbulda-topuklu-ayakkabisi-mazgala-sikisti-h1587449",
    "https://www.ensonhaber.com/donald-trumptan-ankaraya-yesil-isik-israil-ve-yunanistanda-f-35-panigi-h1587450",
    "https://www.ensonhaber.com/yeni-chery-tiggo-8-plus-tanitildi-daha-buyuk-govde-ve-hibrit-motor-secenegi-h1587451",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/asgari-ucret-nasil-belirleniyor-adim-adim-surec-takvimi-h1587942",
    "https://www.ensonhaber.com/tipi-nedeniyle-beyaza-burunen-uludagin-manzarasi-mest-etti-h1587943",
    "https://www.ensonhaber.com/mclaren-750snin-yerini-alacak-mcl-820-duyuruldu-v8-gidiyor-hibrit-v6-geliyor-h1587944",
-   "https://www.ensonhaber.com/plastik-posetlerden-canta-ve-cuzdan-uretmeye-basladi-simdi-siparislere-yetisemiyor-h1587945"
+   "https://www.ensonhaber.com/plastik-posetlerden-canta-ve-cuzdan-uretmeye-basladi-simdi-siparislere-yetisemiyor-h1587945",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-3-aralik-dunya-engelliler-gunu-programinda-konusuyor-h1587946"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3681471-bakan-kurum-serdal-adali-ile-gorustu",
-   "https://www.haber7.com/3sayfa/haber/3681472-mine-tepe-cinayetinin-goruntuleri-ortaya-cikti-saklandigi-yerden-cikip-saldirdi",
-   "https://www.haber7.com/siyaset/haber/3681473-turkiyeden-yunanistana-siyah-maskeliler-uyarisi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681466-premier-lig-devinde-beklenen-istifa-geldi",
    "https://www.haber7.com/dunya/haber/3681461-ingiltere-ve-rusya-birbirine-girdi-ortaligi-karistiran-olay-bakanlik-harekete-gecti",
    "https://www.haber7.com/dunya/haber/3681474-gazzedeki-yikimin-arkasindan-3-yapay-zeka-sistemi-cikti-iste-kan-donduran-detaylar",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3681938-tekirdagda-endiselendiren-manzara-deniz-metrelerce-geri-cekildi",
    "https://spor.haber7.com/spor/haber/3681939-erzurumun-gulen-yuzu-dadas-mamonun-hayalini-bakan-ciftci-gerceklestirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681940-bakan-yumaklidan-406-kisilik-alim-mujdesi-personel-hangi-teskilatlarda-gorev-yapacak",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681941-manchester-united-taninmaz-halde-11-mactir-galibiyetleri-yok-dusme-hattindalar"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681941-manchester-united-taninmaz-halde-11-mactir-galibiyetleri-yok-dusme-hattindalar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681942-cevdet-yilmazdan-dis-ticaret-rakamlari-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3681943-cumhurbaskani-erdogan-ak-parti-3-aralik-dunya-engelliler-gunu-programinda-konusuyor",
+   "https://spor.haber7.com/ikinci-lig/haber/3681944-1-ligde-haftanin-hakemleri-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2527,9 +2527,6 @@
   ]
  },
  "recent_titles": [
-  "israil gazzede sarı hat boyunca hendek ve bariyer kurdu",
-  "istanbula mevsimin ilk karı düştü",
-  "mercedesten elektrikli otomobillere sahte egzoz alev efekti ve patlama sesi geliyor",
   "çorumda küpelerle alınan asırlık uçağın hatırası bulundu şimdi gözler yozgat tayyaresinde",
   "trafik ihlalini ihbar etti gereği yapılmayınca şikayetçi oldu",
   "çiftçinin alternatif ürün hamlesi kazandırdı mersinli üretici bile hayran kaldı",
@@ -4026,6 +4023,9 @@
   "manchester united tanınmaz halde 11 maçtır galibiyetleri yok düşme hattındalar",
   "cevdet yılmazdan dış ticaret rakamları açıklaması",
   "cumhurbaşkanı erdoğan ak parti 3 aralık dünya engelliler günü programında konuşuyor",
-  "plastik poşetlerden çanta ve cüzdan üretmeye başladı şimdi siparişlere yetişemiyor"
+  "plastik poşetlerden çanta ve cüzdan üretmeye başladı şimdi siparişlere yetişemiyor",
+  "1 ligde haftanın hakemleri açıklandı",
+  "tüm dünyada şifre alarmı yapay zeka neyi keşfetti kimse tam açıklamıyor tek cümle hafife almayın",
+  "işte ece ünerin siyah poşeti muhasebeciden çarpıcı itiraf mahiroğlunun askeri gibidir"
  ]
 }
