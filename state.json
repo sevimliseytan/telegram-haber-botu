@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-uskudarda-yolun-cokmesi-sonucu-hasar-goren-ev-tahliye-edildi-h1587452",
-   "https://www.ensonhaber.com/disisleri-bakanligi-bati-seriada-kiliselere-yonelik-saldirilari-kinadi-h1587453",
    "https://www.ensonhaber.com/piyasalarin-gundeminde-abd-istihdam-verileri-var-h1587454",
    "https://www.ensonhaber.com/adanada-silahli-saldiriya-operasyon-12-gozalti-h1587455",
    "https://www.ensonhaber.com/abdde-camiyi-havaya-ucurmakla-ve-muslumanlari-oldurmekle-tehdit-eden-kisi-tutuklandi-h1587456",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-3-aralik-dunya-engelliler-gunu-programinda-konusuyor-h1587946",
    "https://www.ensonhaber.com/hamilelik-sorulari-kizdirdi-derya-sonsoydan-kilo-aciklamasi-h1587947",
    "https://www.ensonhaber.com/doga-koruma-ve-milli-parklar-genel-mudurlugune-406-personel-alinacak-h1587948",
-   "https://www.ensonhaber.com/istanbulda-yangina-uykuda-yakalandi-h1587949"
+   "https://www.ensonhaber.com/istanbulda-yangina-uykuda-yakalandi-h1587949",
+   "https://www.ensonhaber.com/savunma-ve-havacilik-ihracatinda-kasim-artisi-yuzde-66-h1587950",
+   "https://www.ensonhaber.com/cevdet-yilmazdan-kasim-ayi-dis-ticaret-verilerine-iliskin-aciklama-h1587951"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3681475-super-ligden-9-takima-ceza-yolda",
    "https://spor.haber7.com/super-lig/haber/3679021-gol-kralligi-yarisinda-2-isim-makasi-aciyor-zirvede-kiyasiya-rekabet",
    "https://ekonomi.haber7.com/ekonomi/haber/3681477-emekli-zamminda-surpriz-hazirlik-maas-hesabinda-dengeler-degisiyor",
    "https://www.haber7.com/dunya/haber/3681478-trumptan-azerbaycan-karari-imzayi-atti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3681945-tum-dunyada-sifre-alarmi-yapay-zeka-neyi-kesfetti-kimse-tam-aciklamiyor-tek-cumle-hafife-almayin",
    "https://www.haber7.com/guncel/haber/3681946-iste-ece-unerin-siyah-poseti-muhasebeciden-carpici-itiraf-mahiroglunun-askeri-gibidir",
    "https://www.haber7.com/yasam/haber/3656672-evde-bu-ilaclardan-varsa-hemen-cope-atin-ustune-basa-basa-uyardilar",
-   "https://www.haber7.com/guncel/haber/3681943-cumhurbaskani-erdogandan-3-aralik-dunya-engelliler-gununde-onemli-mesajlar"
+   "https://www.haber7.com/guncel/haber/3681943-cumhurbaskani-erdogandan-3-aralik-dunya-engelliler-gununde-onemli-mesajlar",
+   "https://www.haber7.com/dunya/haber/3681949-israilli-bakan-duyurdu-5ten-fazla-yeni-ulkeyle-gizli-is-birligi-kurduk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1978,7 +1978,6 @@
    "https://www.mynet.com/magazin/konusanlar-a-konuk-olan-gemici-kan-dondurdu-olen-arkadaslarini-buzluga-koyup-130100608251"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/macron-ab-zirvesinde-butce-uzlasmasi-zor-gorunuyor-1110624203.html",
    "https://anlatilaninotesi.com.tr/20261127/bagdat-erbil-krizi-ikby-kontrolundeki-iki-sinir-kapisi-kapatildi-1110624329.html",
    "https://anlatilaninotesi.com.tr/20261127/bakanlik-istanbuldaki-7-kisilik-aile-icin-harekete-gecti-1110624694.html",
    "https://anlatilaninotesi.com.tr/20261127/trabzonspor-cska-sofyaya-karsi-2-1-kazandi-1110624988.html",
@@ -2477,7 +2476,8 @@
    "https://anlatilaninotesi.com.tr/20261203/almanyadan-uzayda-kullanilacak-silahlar-icin-67-milyar-euroluk-yatirim-hazirligi-1110787849.html",
    "https://anlatilaninotesi.com.tr/20261203/yunanistan-tarih-verdi-iltica-basvurusu-reddedilen-gocmenler-ruandaya-gonderilecek-1110784271.html",
    "https://anlatilaninotesi.com.tr/20261203/bmden-afrika-icin-kitlik-uyarisi-uc-ulkeye-28-milyar-dolarlik-yardim-cagrisi-1110785514.html",
-   "https://anlatilaninotesi.com.tr/20261203/abdde-camiye-saldiri-kuran-i-kerim-yakildi-girise-olu-domuzlar-birakildi-1110788076.html"
+   "https://anlatilaninotesi.com.tr/20261203/abdde-camiye-saldiri-kuran-i-kerim-yakildi-girise-olu-domuzlar-birakildi-1110788076.html",
+   "https://anlatilaninotesi.com.tr/20261203/erdogan-engellilerin-hicbir-ayrimciliga-ugramadan-sosyal-hayata-katilmasi-icin-ne-gerekiyorsa-1110788017.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2527,9 +2527,6 @@
   ]
  },
  "recent_titles": [
-  "bakan fidan yarın nato dışişleri bakanları toplantısına katılacak",
-  "5 barajda tahliye başladı dicle nehrinin su seviyesi yükseldi",
-  "yusuf ibiş belçikadan hediye bir diploma hikayesine daha hazır mısınız",
   "rusya ukraynanın sumi bölgesinde bir yerleşim birimini ele geçirdi",
   "rusya savunma bakanlığı sumi bölgesinde bir yerleşim birimi daha kontrol altına alındı",
   "büyüme rakamları açıklandı piyasaları şimdi ne bekliyor",
@@ -4026,6 +4023,9 @@
   "cumhurbaşkanı erdoğandan 3 aralık dünya engelliler gününde önemli mesajlar",
   "istanbulda yangına uykuda yakalandı",
   "savunma ve havacılık ihracatında kasım artışı yüzde 66",
-  "cevdet yılmazdan kasım ayı dış ticaret verilerine ilişkin açıklama"
+  "cevdet yılmazdan kasım ayı dış ticaret verilerine ilişkin açıklama",
+  "israilli bakan duyurdu 5ten fazla yeni ülkeyle gizli iş birliği kurduk",
+  "fenerbahçenin kasasından 35 milyon euro çıktı şimdi gözler transferlerde işte adaylar",
+  "erdoğan engellilerin hiçbir ayrımcılığa uğramadan sosyal hayata katılması için ne gerekiyorsa yapıyoruz"
  ]
 }
