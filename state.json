@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-aralik-ayinin-ilk-gunu-deniz-keyfi-h1587351",
    "https://www.ensonhaber.com/whatsapp-kullananlar-dikkat-bu-telefonlarda-artik-calismayacak-h1587352",
    "https://www.ensonhaber.com/ankarada-fetonun-guncel-finans-yapilanmasina-operasyon-5-gozalti-h1587353",
    "https://www.ensonhaber.com/turk-sarkuteri-devi-rakibini-satin-aldi-3-marka-birlesiyor-h1587354",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/adem-bonanin-yildizlastigi-macta-76ers-nuggetsi-yendi-h1587845",
    "https://www.ensonhaber.com/diyarbakirda-firin-ustalari-tisortle-calisiyor-h1587846",
    "https://www.ensonhaber.com/cinli-teknoloji-devleri-butcelerini-nvidia-yerine-yerli-ciplere-kaydiriyor-h1587847",
-   "https://www.ensonhaber.com/kasim-ayi-ihracat-rekoru-kirildi-h1587848"
+   "https://www.ensonhaber.com/kasim-ayi-ihracat-rekoru-kirildi-h1587848",
+   "https://www.ensonhaber.com/abdde-butce-pazarliginda-iran-operasyonlarina-odenek-sinirlamasi-gundemde-h1587849"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681381-hindistanda-kamyon-ile-yolcu-otobusu-carpisti-26-olu-12-yarali",
    "https://www.haber7.com/guncel/haber/3681380-kura-toreninde-erdogandan-dikkat-ceken-hareket-bir-anda-sahneye-cagirdi",
    "https://www.haber7.com/guncel/haber/3681383-ak-partili-belediye-baskani-hayatini-kaybetmisti-yeni-belediye-baskani-belli-oldu",
    "https://www.haber7.com/guncel/haber/3681384-afaddan-ankaralilara-uyari",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681865-denizi-olmayan-sehirden-dunyaya-ihracat-rusya-japonya-ve-abdye-somon-satiyor",
    "https://www.haber7.com/dunya/haber/3681867-tdvden-gazzeye-kis-seferberligi-5-bin-aileye-barinma-malzemesi",
    "https://www.haber7.com/guncel/haber/3681866-bayburtta-facianin-esiginden-donuldu-apartmana-kaya-dustu-1-yarali",
-   "https://www.haber7.com/guncel/haber/3681555-son-dakika-10-ilde-okullar-tatil-edildi-egitime-kar-engeli"
+   "https://www.haber7.com/guncel/haber/3681555-son-dakika-10-ilde-okullar-tatil-edildi-egitime-kar-engeli",
+   "https://www.haber7.com/guncel/haber/3681868-edirnede-motokuryelere-kar-engeli-trafige-cikislari-yasaklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2517,14 +2517,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda su dolu kuyuya düşen 4 yaşındaki nefesin beyin ölümü gerçekleşti",
-  "samsunda apartmanın altından geçen sokak manzarasından deniz görünüyor",
-  "cem yılmaz ile eski eşi ahu yağtu pişti oldu sevgilisini alıp hemen gitti",
-  "nefes darlığı şikayetiyle hastaneye gitti kalp kapağı liflerinin koptuğunu öğrendi",
-  "istanbulda ido ve şehir hatlarında bazı seferler iptal edildi",
-  "milyonları ilgilendiriyor korkulan oldu güvenli şifreleme sistemi çözüldü",
-  "demet akalına okan kurt seninle evlenmez demişti alişandan açıklama geldi",
-  "netanyahudan muhalefetin arap partileriyle hükümet kurma ihtimaline karşı meclis önünde eylem çağrısı",
   "afyonkarahisardan acı haber 1i çocuk 2 ölü 2 yaralı",
   "irakta neler oluyor",
   "dolar ve euro güne kaç tlden başladı işte güncel fiyatlar",
@@ -4016,6 +4008,14 @@
   "bayburtta facianın eşiğinden dönüldü apartmana kaya düştü 1 yaralı",
   "çinli teknoloji devleri bütçelerini nvidia yerine yerli çiplere kaydırıyor",
   "kasım ayı ihracat rekoru kırıldı",
-  "abdde orduya güven tarihi dip seviyede"
+  "abdde orduya güven tarihi dip seviyede",
+  "edirnede motokuryelere kar engeli trafiğe çıkışları yasaklandı",
+  "bakan bolattan önemli açıklamalar",
+  "eisenkot öncülüğünde soykırım kabinesi şekilleniyor işte israilin yeni işgal hükümeti",
+  "mars değil sivas eşsiz doğal oluşum beyaz örtüyle kaplandı",
+  "abdde bütçe pazarlığında iran operasyonlarına ödenek sınırlaması gündemde",
+  "kapı kolu bile tutamaz denilen minik miraç azmiyle herkesi şaşırttı",
+  "yusuf tekin imamoğlu açık öğretim başvurusu yapabilirdi",
+  "gazzede 5 yaşındaki bir çocuk hayatını kaybetti"
  ]
 }
