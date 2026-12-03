@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kirsehirde-binlerce-hap-ele-gecirildi-h1587333",
-   "https://www.ensonhaber.com/msb-somali-turk-gorev-kuvveti-komutanligi-tarafindan-warsheikh-okulu-acildi-h1587334",
-   "https://www.ensonhaber.com/ford-almanyada-100-yillik-otomobil-uretimine-son-veriyor-h1587335",
    "https://www.ensonhaber.com/ibrahim-yumakli-ceyreklik-bazda-son-24-yilin-en-yuksek-tarimsal-buyumesini-yakaladik-h1587336",
    "https://www.ensonhaber.com/mma-dunyasinin-aci-kaybi-nakavt-sonrasi-hayatini-kaybetti-h1587337",
    "https://www.ensonhaber.com/corumda-komsusuna-usudugunu-soyleyen-adam-evinde-olu-bulundu-h1587338",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/tuik-enflasyon-verilerini-acikladi-kira-artis-orani-belli-oldu-59948-h1587827",
    "https://www.ensonhaber.com/ankarada-arac-tamir-eden-genc-buzdolabindan-sizan-gazdan-zehirlenerek-hayatini-kaybetti-h1587828",
    "https://www.ensonhaber.com/bursada-motosikletle-tehlikeli-sova-46-bin-lira-ceza-h1587829",
-   "https://www.ensonhaber.com/afra-saracoglu-dogum-gununu-afrikada-kutladi-h1587830"
+   "https://www.ensonhaber.com/afra-saracoglu-dogum-gununu-afrikada-kutladi-h1587830",
+   "https://www.ensonhaber.com/erzurumda-arac-buzdolabina-uyusturucu-zulaladilar-h1587831",
+   "https://www.ensonhaber.com/emekli-ve-memurun-bes-aylik-zam-orani-belli-oldu-h1587832",
+   "https://www.ensonhaber.com/wsj-trump-yakin-cevresine-hegsethin-yerine-kimin-gecebilecegini-sordu-h1587833"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogan-yanki-odalarindan-adalet-cikmaz",
-   "https://www.haber7.com/3sayfa/haber/3681369-bilecikte-damperi-acilan-kum-yuklu-tir-otoparka-savruldu",
-   "https://www.haber7.com/dunya/haber/3681371-son-dakika-israilde-koalisyon-donemi-eisenkot-bennet-ve-lapid-ile-anlasti",
-   "https://www.haber7.com/dunya/haber/3681370-seker-kamisi-calmakla-suclanan-2-medrese-ogrencisinin-dovulerek-olduruldugu-iddia-edildi",
-   "https://www.haber7.com/dunya/haber/3680966-trumpa-randevu-vermeyen-kuzey-kore-lideri-kim-pekinde-xi-jinping-ile-gorustu",
    "https://www.haber7.com/guncel/haber/3681299-gumushanede-tasimali-egitime-ara-verildi",
    "https://www.haber7.com/yasam/haber/3681373-113-yillik-luks-italyan-markanin-adi-degisti-miras-yeni-isimle-yasayacak",
    "https://www.haber7.com/otomobil/haber/3681352-otomotiv-sektorunu-sarsan-karar-100-yillik-uretimini-sonlandiriyor-turkiye-vurgusu",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681850-serbest-piyasada-doviz-acilis-fiyatlari",
    "https://spor.haber7.com/fenerbahce/haber/3681851-fenerbahce-golcusunu-serie-bde-buldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681827-enflasyon-rakamlari-aciklandi",
-   "https://www.haber7.com/dunya/haber/3681852-isvicrede-510-tonluk-tarihi-bina-tek-parca-tasindi"
+   "https://www.haber7.com/dunya/haber/3681852-isvicrede-510-tonluk-tarihi-bina-tek-parca-tasindi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681853-tuik-enflasyon-rakamlarini-acikladi-kiralara-yapilabilecek-azami-zam-orani-netlesti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681855-borsa-gune-yukselisle-basladi",
+   "https://www.haber7.com/seyahat/haber/3681854-adanadaki-sarmasik-kapli-cami-kizila-burundu-renk-cumbusu-mest-etti",
+   "https://www.haber7.com/yasam/haber/3681836-tuketenler-dikkat-8-buyuk-tehlikesi-cikti-vucudunuza-zarar-veriyor",
+   "https://www.haber7.com/yasam/haber/3681856-1-kasik-yiyin-kolesterolu-etkili-dusuruyor-hizlica-sokup-atiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1968,7 +1968,6 @@
    "https://www.mynet.com/magazin/netflix-ten-the-body-2-sezon-karari-the-body-2-sezon-ne-zaman-130100608221"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/israilden-gazzeye-yeni-saldiri-tehdidi-bir-milyon-filistinli-yerinden-edilebilir-1110613592.html",
    "https://anlatilaninotesi.com.tr/20261126/yalnizligin-saglik-uzerindeki-agir-etkileri-erken-olum-riskini-yuzde-30-artirabiliyor-1110614322.html",
    "https://anlatilaninotesi.com.tr/20261126/sile-belediyesindeki-yolsuzluk-davasinda-5-saniga-tahliye-karari-1110615015.html",
    "https://anlatilaninotesi.com.tr/20261126/zaharovadan-abye-sert-suclama-muzakere-soylemleri-rusyaya-yonelik-saldirganligi-gizleme-amaci-1110615160.html",
@@ -2467,7 +2466,8 @@
    "https://anlatilaninotesi.com.tr/20261203/arjantinli-tarihci-kleimans-avrupali-liderler-rusya-konusunda-tarihten-ders-almiyor-1110776161.html",
    "https://anlatilaninotesi.com.tr/20261203/istanbul-bogazi-donar-mi-uzmani-acikladi-akomdan-yeni-uyari-geldi-firtina-ile-kuvvetli-kar-yagisi-1110777024.html",
    "https://anlatilaninotesi.com.tr/20261203/kasim-ayi-enflasyonu-belli-oldu-1110776053.html",
-   "https://anlatilaninotesi.com.tr/20261203/milyonlarin-gozu-bu-veride-aralik-ayi-kira-artis-orani-belli-oldu-1110776669.html"
+   "https://anlatilaninotesi.com.tr/20261203/milyonlarin-gozu-bu-veride-aralik-ayi-kira-artis-orani-belli-oldu-1110776669.html",
+   "https://anlatilaninotesi.com.tr/20261203/memur-ve-emekli-zamminda-5-aylik-tablo-ortaya-cikti-1110777305.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2516,12 +2516,6 @@
   ]
  },
  "recent_titles": [
-  "bir diploma verilmiş olmakla hukuken ve akademik olarak geçerli hâle gelir mi",
-  "anayasa mahkemesinden kıdem tazminatı kararı",
-  "deniz bayramoğlunun ifadesi ortaya çıktı",
-  "ispanyada çocuk oyun parkının altında gizli kenevir üretim tesisi ortaya çıkarıldı",
-  "avrupada başka hiçbir yerde yok golfçülerin yeni gözdesi antalya oldu",
-  "eihracat yapan firmalara yüzde 70 destek ticaret bakanlığı yeni düzenlemeyi duyurdu",
   "imamoğlunun brüksel diplomasının yök sınavı ödevle mezuniyet denklik getirir mi",
   "aralık 2026 hacamat takvimi yılın son hacamat günleri",
   "aslıhan doğan turandan 800 bin tllik çantasını özelleştirdi eşini ve oğullarını çizdirdi",
@@ -4015,6 +4009,12 @@
   "erzurumda araç buzdolabına uyuşturucu zulaladılar",
   "emekli ve memurun beş aylık zam oranı belli oldu",
   "wsj trump yakın çevresine hegsethin yerine kimin geçebileceğini sordu",
-  "milyonların gözü bu verideydi aralık ayı kira artış oranı belli oldu"
+  "milyonların gözü bu verideydi aralık ayı kira artış oranı belli oldu",
+  "1 kaşık yiyin kolesterolü etkili düşürüyor hızlıca söküp atıyor",
+  "okan buruk kulübeye geri dönüyor rizespor maçında 2 yıldız yok 4 isim sınırda",
+  "wsj trump hegsethin yerine savunma bakanı arıyor",
+  "süper ligde 14 hafta heyecanı yaşanacak",
+  "sarıyerde gemide mahsur kalan mürettebatı tahliye çalışmaları devam ediyor",
+  "memur ve emekli zammında 5 aylık tablo ortaya çıktı kim ne kadar maaş alacak"
  ]
 }
