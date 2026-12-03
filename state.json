@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/karsta-690-ogrenciye-akran-zorbaligi-egitimi-verildi-h1587442",
-   "https://www.ensonhaber.com/dolar-160-yeni-asti-h1587443",
    "https://www.ensonhaber.com/pantone-2027-yilinin-rengini-acikladi-aqua-splash-h1587444",
    "https://www.ensonhaber.com/abd-cin-uzayda-silah-testi-yapti-h1587445",
    "https://www.ensonhaber.com/kayseride-ekiplerin-dur-ihtarina-uymayan-alkollu-surucu-kaza-yapti-h1587446",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/galatasaray-universitesi-ekrem-imamogluna-diploma-veren-universiteyle-iliskilerini-askiya-h1587935",
    "https://www.ensonhaber.com/ece-uner-bayramoglunun-para-aldigi-siyah-posetin-fotografi-ortaya-cikti-h1587936",
    "https://www.ensonhaber.com/adanada-hatali-sollama-yapan-15-yasindaki-surucu-kazaya-sebebiyet-verdi-h1587937",
-   "https://www.ensonhaber.com/sevda-turkusev-gulse-birselin-x-degerlendirmesini-yorumladi-kibir-abidesi-h1587938"
+   "https://www.ensonhaber.com/sevda-turkusev-gulse-birselin-x-degerlendirmesini-yorumladi-kibir-abidesi-h1587938",
+   "https://www.ensonhaber.com/dolar-endeksi-21-ayin-zirvesine-cikti-h1587939",
+   "https://www.ensonhaber.com/mehmet-simsek-ihracat-11-ayda-yuzde-59-artti-h1587940"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3681467-nazi-selami-sonrasi-taraftarlar-birbirine-girmisti-uefa-cezayi-acikladi",
-   "https://spor.haber7.com/spor/haber/3681468-bakan-ciftci-dadas-mamo-ile-bir-araya-geldi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681469-super-lig-ekibi-kupada-2-golle-turladi",
    "https://www.haber7.com/siyaset/haber/3681470-turkiye-ve-yunanistan-mutabakata-vardi-yeni-donem-basliyor",
    "https://spor.haber7.com/besiktas/haber/3681471-bakan-kurum-serdal-adali-ile-gorustu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/trabzonspor/haber/3681936-paul-onuachu-3-aydir-gol-orucunda",
    "https://www.haber7.com/yasam/haber/3681918-bu-hataya-dusmeyin-kanseri-ilerletiyor-olumcul-riski-2-katina-cikariyor",
    "https://www.haber7.com/yasam/haber/3681836-tuketenler-dikkat-8-buyuk-tehlike-birden-cikti-vucuda-zarar-veriyor",
-   "https://www.haber7.com/guncel/haber/3681937-odtu-ve-bogazicinin-ardindan-galatasaray-universitesinden-vub-hamlesi"
+   "https://www.haber7.com/guncel/haber/3681937-odtu-ve-bogazicinin-ardindan-galatasaray-universitesinden-vub-hamlesi",
+   "https://www.haber7.com/guncel/haber/3681938-tekirdagda-endiselendiren-manzara-deniz-metrelerce-geri-cekildi",
+   "https://spor.haber7.com/spor/haber/3681939-erzurumun-gulen-yuzu-dadas-mamonun-hayalini-bakan-ciftci-gerceklestirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1974,11 +1974,10 @@
    "https://www.mynet.com/magazin/yeralti-25-bolumde-sultan-in-hamilelik-haberi-ortaligi-karistirdi-seyirci-ikiye-bolundu-130100608218",
    "https://www.mynet.com/magazin/dune-part-three-galasinda-tum-gozler-zendaya-nin-uzerindeydi-iste-gecenin-en-cok-konusulan-iki-kombini-130100608242",
    "https://www.mynet.com/magazin/haysiyet-12-bolum-2-fragman-izle-final-olmasin-130100608254",
-   "https://www.mynet.com/magazin/ataturk-sozleri-tepki-cekmisti-hakan-bilgin-den-ozur-gecikmedi-130100608257"
+   "https://www.mynet.com/magazin/ataturk-sozleri-tepki-cekmisti-hakan-bilgin-den-ozur-gecikmedi-130100608257",
+   "https://www.mynet.com/magazin/konusanlar-a-konuk-olan-gemici-kan-dondurdu-olen-arkadaslarini-buzluga-koyup-130100608251"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/disisleri-bakani-fidan-gurcistan-disisleri-bakani-botchorishvili-ile-telefon-gorusmesi-1110623087.html",
-   "https://anlatilaninotesi.com.tr/20261126/tcmbden-iki-onemli-karar-repo-ihaleleri-durduruldu-zorunlu-karsilik-faizi-yukseltildi-1110623294.html",
    "https://anlatilaninotesi.com.tr/20261126/ukraynada-17-60-yas-arasindaki-erkeklerin-askerlik-kayitlari-kontrol-edilecek-1110623462.html",
    "https://anlatilaninotesi.com.tr/20261126/tffden-besiktas-hapoel-beer-sheva-macindaki-polis-siddetine-yonelik-aciklama-sessiz-kalinmasi-soz-1110623565.html",
    "https://anlatilaninotesi.com.tr/20261126/zeytinburnunda-toprak-kaymasi-4-katli-bina-bosaltildi-1110624003.html",
@@ -2476,7 +2475,9 @@
    "https://anlatilaninotesi.com.tr/20261203/son-dakika-haberleri-arjantinde-kimyasal-urun-tesisinde-buyuk-capli-yangin--1110787014.html",
    "https://anlatilaninotesi.com.tr/20261203/kremlin-macron-burnham-gorusmesinin-icerigi-rusya-ile-nukleer-savas-planladiklarini-gosteriyor-1110787150.html",
    "https://anlatilaninotesi.com.tr/20261203/bati-seriada-kiliselere-yonelik-saldirilar-israilli-yerlesimcilerin-eylemlerinde-bardagi-tasiran-1110787441.html",
-   "https://anlatilaninotesi.com.tr/20261203/ingiliz-basini-ukraynanin-gizli-birimleri-libyada-operasyon-yurutuyor-1110787578.html"
+   "https://anlatilaninotesi.com.tr/20261203/ingiliz-basini-ukraynanin-gizli-birimleri-libyada-operasyon-yurutuyor-1110787578.html",
+   "https://anlatilaninotesi.com.tr/20261203/son-dakika-ekonomi-haberleri-bitcoin-iki-yilin-en-dusuk-seviyesine-geriledi-sifreleme-uyarisi-piyasayi-sarsti-1110787698.html",
+   "https://anlatilaninotesi.com.tr/20261203/almanyadan-uzayda-kullanilacak-silahlar-icin-67-milyar-euroluk-yatirim-hazirligi-1110787849.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2526,11 +2527,6 @@
   ]
  },
  "recent_titles": [
-  "yapay zeka ile gıdanın tarladan sofraya yolculuğu izlenecek",
-  "güney korede yangın felaketi 53 futbol sahası büyüklüğünde alan yandı",
-  "gelinde cihan geri adım atacak mı çok özlediğini fark ediyor",
-  "derbide hatası pahalıya patlamıştı mario leminadan olay paylaşım",
-  "güney kore lideri leeden ağır suçlara şartlı tahliyesiz müebbet hapis önerisi",
   "istanbul merkezli 6 ilde uyuşturucu operasyonu 26 gözaltı",
   "bursada boşanma aşamasındaki eşinin bulunduğu eve satırla saldırdı tutuklandı",
   "istanbula karla karışık yağmur geliyor",
@@ -4025,6 +4021,11 @@
   "sevda türküsev gülse birselin x değerlendirmesini yorumladı kibir abidesi",
   "dolar endeksi 21 ayın zirvesine çıktı",
   "ingiliz basını ukraynanın gizli birimleri libyada operasyon yürütüyor",
-  "bitcoin iki yılın en düşük seviyesine geriledi şifreleme uyarısı piyasayı sarstı"
+  "bitcoin iki yılın en düşük seviyesine geriledi şifreleme uyarısı piyasayı sarstı",
+  "erzurumun gülen yüzü dadaş mamonun hayalini bakan çiftçi gerçekleştirdi",
+  "mehmet şimşek ihracat 11 ayda yüzde 59 arttı",
+  "brezilyada buram buram şike kokan maç biri paslaştı diğeri 30 dakika boyunca topa dokunmadı",
+  "konuşanlara konuk olan gemici kan dondurdu ölen arkadaşlarını buzluğa koyup",
+  "almanyadan uzayda kullanılacak silahlar için 67 milyar euroluk yatırım hazırlığı"
  ]
 }
