@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abdde-camiyi-havaya-ucurmakla-ve-muslumanlari-oldurmekle-tehdit-eden-kisi-tutuklandi-h1587456",
-   "https://www.ensonhaber.com/diyarbakir-sise-teslim-trafik-aksadi-bazi-ucak-seferleri-iptal-edildi-h1587457",
-   "https://www.ensonhaber.com/adiyamanda-kuytulcularin-izinsiz-yuruyusune-polis-mudahalesi-8-gozalti-h1587458",
    "https://www.ensonhaber.com/warren-buffettin-160-milyar-dolarlik-serveti-vakiflara-aktarilacak-h1587459",
    "https://www.ensonhaber.com/deniz-otobusu-seferlerine-hava-engeli-iste-2-aralik-iptal-listesi-h1587460",
    "https://www.ensonhaber.com/openaiin-yapay-zeka-modeli-ingilterenin-en-zorlu-siber-guvenlik-testini-5-saatte-tamamladi-h1587461",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/savunma-ve-havacilik-ihracatinda-kasim-artisi-yuzde-66-h1587950",
    "https://www.ensonhaber.com/cevdet-yilmazdan-kasim-ayi-dis-ticaret-verilerine-iliskin-aciklama-h1587951",
    "https://www.ensonhaber.com/ankarada-hissedilen-bir-deprem-meydana-geldi-h1587952",
-   "https://www.ensonhaber.com/konyada-karli-yolda-mahsur-kalan-alman-turist-kurtarildi-h1587953"
+   "https://www.ensonhaber.com/konyada-karli-yolda-mahsur-kalan-alman-turist-kurtarildi-h1587953",
+   "https://www.ensonhaber.com/evinde-bir-barinak-kurdu-yardim-icin-kapisini-caliyorlar-h1587954",
+   "https://www.ensonhaber.com/elektrikli-volvo-ex60in-turkiye-fiyati-aciklandi-h1587955",
+   "https://www.ensonhaber.com/sivassporda-futbolcular-3-gun-sonra-idmana-cikti-h1587956"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/milli-takim/haber/3681479-milli-takim-kameruna-tek-golle-kaybetti",
-   "https://www.haber7.com/dunya/haber/3681480-iraktan-altin-ve-cep-telefonu-yasagi-ulkede-genelge-yayimlandi",
-   "https://www.haber7.com/guncel/haber/3681481-kirklarelinin-bir-ilcesinde-okullar-tatil-edildi",
-   "https://spor.haber7.com/besiktas/haber/3681471-serdal-adalidan-bakan-kurum-ve-bakan-uralogluna-ziyaret",
-   "https://www.haber7.com/dunya/haber/3681482-dunyaca-unlu-aktor-sir-michael-caine-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3681483-israilde-sicak-gelisme-eisenkot-yeni-karari-duyuracak-netanyahu-icin-geri-sayim-basladi",
    "https://www.haber7.com/guncel/haber/3681457-atki-ve-bereleri-cikarin-istanbulda-kar-icin-bu-geceye-dikkat-valilik-devreye-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681484-spkdan-26-fon-icin-yeni-karar-yeniden-alim-satima-acildi",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/dunya/haber/3681949-israilli-bakan-duyurdu-5ten-fazla-yeni-ulkeyle-gizli-is-birligi-kurduk",
    "https://spor.haber7.com/fenerbahce/haber/3681951-fenerbahcenin-kasasindan-35-milyon-euro-cikti-simdi-gozler-transferlerde-iste-adaylar",
    "https://www.haber7.com/kultur/haber/3681953-oturum-icin-ingilizlere-yalvaran-gulse-birsel-agir-baskilar-altinda-yeni-filmini-cekti",
-   "https://spor.haber7.com/fenerbahce/haber/3681951-ara-transfer-donemi-oncesi-fenerbahcenin-kasasindan-35-milyon-euro-cikti"
+   "https://spor.haber7.com/fenerbahce/haber/3681951-ara-transfer-donemi-oncesi-fenerbahcenin-kasasindan-35-milyon-euro-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681954-isitme-engelli-yolcular-icin-havacilikta-yeni-adim-ajetten-dikkat-ceken-uygulama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681956-turk-telekom-surdurulebilirlik-alanindaki-kuresel-liderligini-pekistirdi",
+   "https://www.haber7.com/dunya/haber/3681957-suudi-arabistanda-tatbikatta-kaza-olu-ve-yaralilar-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681960-merkez-bankasi-rezervleri-1367-milyar-dolar-oldu",
+   "https://www.haber7.com/guncel/haber/3681959-ankara-ve-cevre-illerde-hissedilen-deprem-meydana-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1975,7 +1975,8 @@
    "https://www.mynet.com/magazin/dune-part-three-galasinda-tum-gozler-zendaya-nin-uzerindeydi-iste-gecenin-en-cok-konusulan-iki-kombini-130100608242",
    "https://www.mynet.com/magazin/haysiyet-12-bolum-2-fragman-izle-final-olmasin-130100608254",
    "https://www.mynet.com/magazin/ataturk-sozleri-tepki-cekmisti-hakan-bilgin-den-ozur-gecikmedi-130100608257",
-   "https://www.mynet.com/magazin/konusanlar-a-konuk-olan-gemici-kan-dondurdu-olen-arkadaslarini-buzluga-koyup-130100608251"
+   "https://www.mynet.com/magazin/konusanlar-a-konuk-olan-gemici-kan-dondurdu-olen-arkadaslarini-buzluga-koyup-130100608251",
+   "https://www.mynet.com/magazin/mika-can-raun-sevgilisinden-ayrildi-cok-sukur-askimiz-bitti-130100608260"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261127/trabzonspor-cska-sofyaya-karsi-2-1-kazandi-1110624988.html",
@@ -2527,11 +2528,6 @@
   ]
  },
  "recent_titles": [
-  "aymden milyonları ilgilendiren hisseli arazi kararı düzenlemeyi iptal etti",
-  "vlahovicin galatasaraya golü avrupayı salladı derbiyi mercek altına aldılar",
-  "hafızayı demir gibi güçlendiriyor 4 balık yaşlanmanızı yavaşlatıyor",
-  "emniyet özel güvenlik denetleme başkanlığından duyuru",
-  "bakan uraloğlu duyurdu eskişehire yerli lokomotif fabrikası",
   "eihracat desteğine yüzde 50 sınırı",
   "hakan bilgin atatürkle ilgili sözlerine açıklık getirdi yanlış anlaşıldı",
   "dokunulmazlık dosyaları ne zaman görüşülecek",
@@ -4026,6 +4022,11 @@
   "bariyere çarptı raylara düştü mucize kurtuluş kamerada",
   "konyada karlı yolda mahsur kalan alman turist kurtarıldı",
   "evinde bir barınak kurdu yardım için kapısını çalıyorlar",
-  "elektrikli volvo ex60ın türkiye fiyatı açıklandı"
+  "elektrikli volvo ex60ın türkiye fiyatı açıklandı",
+  "ankara ve çevre illerde hissedilen deprem meydana geldi",
+  "istanbulda uyuşturucu operasyonu 1 ayda 2 ton uyuşturucu ele geçirildi",
+  "sivassporda futbolcular 3 gün sonra idmana çıktı",
+  "mika can raun sevgilisinden ayrıldı çok şükür aşkımız bitti",
+  "artık büyük beden model değil hayley hasselhoff resmen eridi"
  ]
 }
