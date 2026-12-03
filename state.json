@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatayda-sahte-etiketli-7-bucuk-milyon-tllik-vurgunu-polis-ortaya-cikardi-h1587476",
    "https://www.ensonhaber.com/tuzlu-kahvede-feryalden-veda-nebahat-cehre-diziden-ayrildi-mi-h1587478",
    "https://www.ensonhaber.com/turkiye-kupasinda-4-tur-ilk-gununde-8-mac-oynandi-h1587479",
    "https://www.ensonhaber.com/ankarada-kar-yagisi-etkisini-surduruyor-h1587480",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/izmirde-sokak-ortasinda-bicaklanan-19-yasindaki-genc-hayatini-kaybetti-h1587971",
    "https://www.ensonhaber.com/denizlide-silah-ticareti-yapan-2-kisi-tutuklandi-h1587972",
    "https://www.ensonhaber.com/berkay-sengelin-olumune-neden-olan-firari-surucuye-5-yil-4-ay-hapis-h1587973",
-   "https://www.ensonhaber.com/kocaelide-gorme-engelli-vatandasin-yardimina-kosan-otobus-soforu-kamerada-h1587974"
+   "https://www.ensonhaber.com/kocaelide-gorme-engelli-vatandasin-yardimina-kosan-otobus-soforu-kamerada-h1587974",
+   "https://www.ensonhaber.com/besiktasin-gundemindeydi-fares-ghedjemisin-menajeri-derbiyi-izledi-h1587975"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681502-abdde-sel-felaketi-bir-sehir-sular-altinda-kaldi",
-   "https://www.haber7.com/dunya/haber/3681501-nicolas-maduro-olduruldu-mu-oglu-guerra-acikladi",
-   "https://www.haber7.com/guncel/haber/3681503-yok-kaynaklarindan-imamoglu-aciklamasi-ikinci-sahte-diploma-tartismasinda-flas-gelisme",
    "https://ekonomi.haber7.com/ekonomi/haber/3681504-teklif-yapildi-koc-holding-alman-devini-satin-aliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681505-finans-dunyasinin-efsanesi-warren-buffett-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3681507-trumptan-turkiyeye-yesil-isik-israil-ve-yunanistanda-f-35-alarmi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3681981-konyanin-el-emegi-goz-nuru-eserleri-gorucuye-cikiyor-18-altin-dokunuslar-basliyor",
    "https://www.haber7.com/3sayfa/haber/3681982-12-gundur-kayip-olan-emineden-haber-geldi",
    "https://www.haber7.com/yasam/haber/3681856-1-kasik-yiyin-kolesterolu-etkili-dusuruyor-ldl-yuksekligine-iyi-geliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681984-ab-sentetik-havacilik-yakiti-uretimine-21-milyar-avroluk-destegi-onayladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681984-ab-sentetik-havacilik-yakiti-uretimine-21-milyar-avroluk-destegi-onayladi",
+   "https://www.haber7.com/dunya/haber/3681986-ispanyada-kus-gribi-alarmi",
+   "https://spor.haber7.com/futbol/haber/3681985-afrika-futbolunda-salahtan-sonra-bir-ilk-hakimi-tarihe-gecti",
+   "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-yapmayin-kanseri-ilerletiyor-olumcul-riske-kapi-araliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2532,7 +2532,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğan yargı mensubu bağımsız ve tarafsız kalabilme dirayetini gösterebilmelidir",
   "dmm nüfus verilerinin değiştirildiği iddialarını yalanladı",
   "euro bölgesinde yıllık enflasyon kasımda yüzde 37 oldu",
   "gözü dönmüş israilin darağacı politikası ilk filistinli esir için idam talebi",
@@ -4031,6 +4030,7 @@
   "ab sentetik havacılık yakıtı üretimine 21 milyar avroluk desteği onayladı",
   "ispanyada kuş gribi alarmı",
   "afrika futbolunda salahtan sonra bir ilk hakimi tarihe geçti",
-  "kocaelide görme engelli vatandaşın yardımına koşan otobüs şoförü kamerada"
+  "kocaelide görme engelli vatandaşın yardımına koşan otobüs şoförü kamerada",
+  "beşiktaşın gündemindeydi fares ghedjemisin menajeri derbiyi izledi"
  ]
 }
