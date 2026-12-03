@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-otomobilin-park-halindeki-3-araca-carptigi-kazada-2-kisi-yaralandi-h1587430",
-   "https://www.ensonhaber.com/motorin-fiyatlarina-zam-geliyor-90-lirayi-gececek-h1587431",
-   "https://www.ensonhaber.com/antarktikadaki-ozon-deligi-2026da-273-milyon-kilometrekareye-ulasti-h1587432",
-   "https://www.ensonhaber.com/dso-gazzede-yakit-kitligi-hayati-onem-tasiyan-saglik-hizmetlerinin-durmasina-yol-acti-h1587433",
    "https://www.ensonhaber.com/istanbul-merkezli-5-ilde-sokak-cetelerine-operasyon-24-supheli-gozaltinda-h1587434",
    "https://www.ensonhaber.com/tribunlere-hayran-kaldi-muhammed-salah-goztepe-macindaki-goruntusu-gundem-oldu-h1587435",
    "https://www.ensonhaber.com/mhpli-feti-yildizdan-dokunulmazlik-mesaji-demokratik-temsil-icin-onemli-h1587437",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/kasim-ayinda-fiyati-en-cok-artan-urunler-h1587923",
    "https://www.ensonhaber.com/istanbulda-ikamet-izni-olmayan-senegallinin-polisten-kacarken-bina-bosluguna-dustugu-gorun-h1587924",
    "https://www.ensonhaber.com/hatayda-hastanede-doktora-tehdit-sen-diyarbakirliysan-ne-olmus-ben-de-sanliurfaliyim-h1587925",
-   "https://www.ensonhaber.com/belcikali-bakan-zuhal-demir-burada-diploma-hak-ederek-alinir-h1587926"
+   "https://www.ensonhaber.com/belcikali-bakan-zuhal-demir-burada-diploma-hak-ederek-alinir-h1587926",
+   "https://www.ensonhaber.com/fenerbahcede-loca-krizi-son-buldu-acun-ilicali-bir-odeme-daha-yapti-h1587927",
+   "https://www.ensonhaber.com/kisa-videolar-cocuklarin-dikkatini-ve-dil-gelisimini-olumsuz-etkiliyor-h1587928",
+   "https://www.ensonhaber.com/edirnede-silahli-ve-levyeli-tartisma-kamerada-h1587929",
+   "https://www.ensonhaber.com/rusyada-aranan-cete-uyesi-nauruz-temirbulatov-antalyada-yakalandi-h1587930"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681454-13-ilde-kacak-botoks-operasyonu-43-gozalti",
-   "https://www.haber7.com/guncel/haber/3681455-emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu",
    "https://www.haber7.com/guncel/haber/3681423-1915-canakkale-koprusunde-tehlikeli-anlar-petrol-tankeri-kopru-ayagina-surttu",
    "https://www.haber7.com/guncel/haber/3681456-112yi-arayip-korkunc-plani-anlatti-poh-operasyonla-aldi",
    "https://www.haber7.com/guncel/haber/3681457-atki-ve-bereleri-cikarin-istanbulda-kar-icin-bu-geceye-dikkat",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/otomobil/haber/3681922-2026da-en-cok-satan-10-otomobil-belli-oldu-11-aylik-rakamlar-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681923-87-milyondan-1-milyar-261-milyona-firladi-disa-bagimliligi-azaltacak-onemli-hamle",
    "https://ekonomi.haber7.com/ekonomi/haber/3681924-bank-of-americanin-2027-icin-favori-para-birimi-belli-oldu",
-   "https://spor.haber7.com/galatasaray/haber/3681926-lucas-torreira-gheorghe-hagiyi-gececek"
+   "https://spor.haber7.com/galatasaray/haber/3681926-lucas-torreira-gheorghe-hagiyi-gececek",
+   "https://www.haber7.com/otomobil/haber/3681925-renault-abden-elektrikli-otomobiller-icin-made-in-eu-sartlarinda-esneklik-istedi",
+   "https://www.haber7.com/guncel/haber/3681927-rusyanin-aradigi-nauruz-temirbulatov-antalyada-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2520,13 +2520,11 @@
    "https://www.turkiyehaberajansi.com/ozel-guvenlik-denetleme-baskanligi-ndan-duyuru/131961/",
    "https://www.turkiyehaberajansi.com/trafik-mufetisi-nden-karayollarinda-olusan-buzlanma-icin-uyari/131962/",
    "https://www.turkiyehaberajansi.com/sedec-2026-kapilarini-ziyaretcilere-acti/131963/",
-   "https://www.turkiyehaberajansi.com/murat-tuzel-den-turkiye-romanya-dostluguna-kultur-ve-turizm-koprusu/131964/"
+   "https://www.turkiyehaberajansi.com/murat-tuzel-den-turkiye-romanya-dostluguna-kultur-ve-turizm-koprusu/131964/",
+   "https://www.turkiyehaberajansi.com/dedektif-dergi-deki-yazim-epeyce-guldurecek/131966/"
   ]
  },
  "recent_titles": [
-  "trump ve aliyev beyaz sarayda buluşuyor yeni anlaşma masada",
-  "devam zorunluluğu olan üniversiteye gitmeden mezun olmuş operasyonda özgür özel de var",
-  "borsa istanbulda yukarı yönde devre kesici 6 yıl sonra geri döndü",
   "asgari ücrette gözler ilk toplantıda",
   "sibirya soğukları türkiyeyi sardı 18 ilde alarm akomdan istanbula kar uyarısı",
   "fon soruşturması kapsamında gözaltına alınan 13 şüpheli adliyeye sevk edildi",
@@ -4023,6 +4021,9 @@
   "belçikalı bakan zuhal demir burada diploma hak ederek alınır",
   "fenerbahçede loca krizi son buldu acun ilıcalı bir ödeme daha yaptı",
   "kısa videolar çocukların dikkatini ve dil gelişimini olumsuz etkiliyor",
-  "edirnede silahlı ve levyeli tartışma kamerada"
+  "edirnede silahlı ve levyeli tartışma kamerada",
+  "rusyanın aradığı nauruz temirbulatov antalyada yakalandı",
+  "rusyada aranan çete üyesi nauruz temirbulatov antalyada yakalandı",
+  "dedektif dergideki yazım epeyce güldürecek"
  ]
 }
