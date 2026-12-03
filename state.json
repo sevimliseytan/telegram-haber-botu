@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/duzcede-kanala-ucan-aracta-2si-cocuk-4-kisi-yaralandi-h1587407",
-   "https://www.ensonhaber.com/mourinhodan-arda-guler-aciklamasi-dokunulmaz-degil-h1587408",
-   "https://www.ensonhaber.com/iraktan-ikby-havalimanlarina-altin-ve-telefon-yasagi-h1587409",
    "https://www.ensonhaber.com/nvidia-ceosu-huang-gizli-bilgi-paylastigima-inanmiyorum-h1587410",
    "https://www.ensonhaber.com/aselsan-ve-siliden-ortak-hamle-insansiz-su-ustu-araci-kaux-tanitildi-h1587411",
    "https://www.ensonhaber.com/milyarder-yatirimci-warren-buffett-96-yasinda-yasamini-yitirdi-h1587412",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/ozgur-ozelden-mansur-yavas-aciklamasi-kimsenin-yedegi-degil-h1587901",
    "https://www.ensonhaber.com/super-ligde-14-haftanin-hakemleri-belli-oldu-h1587902",
    "https://www.ensonhaber.com/usakta-seyir-halindeki-kargo-kamyonu-alevlere-teslim-oldu-h1587903",
-   "https://www.ensonhaber.com/turk-is-9-aralikta-toplanacak-h1587904"
+   "https://www.ensonhaber.com/turk-is-9-aralikta-toplanacak-h1587904",
+   "https://www.ensonhaber.com/brezilyada-flamengo-sampiyonlugu-aldi-botafogo-kume-dustu-h1587906",
+   "https://www.ensonhaber.com/yasemin-ergeneden-estetik-aciklamasi-sadece-dudaklarimi-yaptirdim-h1587907",
+   "https://www.ensonhaber.com/yazarlar/uhud-tekin/uyku-apnesi-tehlikesi"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3681441-super-ligde-8-mactir-yenilen-takim-turkiye-kupasinda-patladi-6-0-kazandilar",
    "https://spor.haber7.com/futbol/haber/3681443-ali-koc-premier-ligin-9-sampiyonlugu-olan-takimini-satin-aliyor-iddiasi",
    "https://www.haber7.com/3sayfa/haber/3681442-begum-filin-olumune-neden-olan-surucu-tahliye-edildi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681444-turkiye-kupasinda-7-gollu-cilgin-mac-rakibi-gole-bogdular",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681908-cumhurbaskani-yardimcisi-yilmazdan-enflasyon-aciklamasi",
    "https://www.haber7.com/medya/haber/3681909-gelinde-cihanin-kiskanclik-krizleri-hic-beklemedigi-seyler-duyuyor",
    "https://spor.haber7.com/futbol/haber/3681911-fbahcenin-eski-yildizina-kabus-yasattilar-esi-ve-cocuklarinin-onunde-silahli-saldiri",
-   "https://spor.haber7.com/super-lig/haber/3681910-super-ligde-haftanin-hakemleri-belli-oldu"
+   "https://spor.haber7.com/super-lig/haber/3681910-super-ligde-haftanin-hakemleri-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3679097-suyunu-sikip-icin-damar-sertligini-engelliyor-tansiyona-iyi-geliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1975,7 +1975,6 @@
    "https://www.mynet.com/magazin/dune-part-three-galasinda-tum-gozler-zendaya-nin-uzerindeydi-iste-gecenin-en-cok-konusulan-iki-kombini-130100608242"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/ortak-fon-aciklamasi-basladi-cumhurbaskani-yardimcisi-yilmaz-konusuyor-1110618013.html",
    "https://anlatilaninotesi.com.tr/20261126/iktisatci-bilge-emekliye-zam-icin-kamu-kaynaklarinin-kullanilmasi-enflasyonu-korukleyebilir-1110618115.html",
    "https://anlatilaninotesi.com.tr/20261126/son-dakika-haberleri-altin-yine-dususte-fedin-faiz-artirimi-beklentisiyle-3-bin-572-dolara-indi-1110619025.html",
    "https://anlatilaninotesi.com.tr/20261126/trump-rutteyi-putinle-yaptigim-gorusmesinin-sonuclari-hakkinda-bilgilendirdim-1110619888.html",
@@ -2474,7 +2473,8 @@
    "https://anlatilaninotesi.com.tr/20261203/sgk-basuzmani-isa-karakas-2027-asgari-ucretinin-36-bin-500-tl-civarinda-olmasini-bekliyorum-1110781785.html",
    "https://anlatilaninotesi.com.tr/20261203/netanyahu-iktidarinin-son-gunlerinde-bati-seriada-kiliselere-eszamanli-saldiri-1110782535.html",
    "https://anlatilaninotesi.com.tr/20261203/harekat-devam-ediyor-donetskte-bir-yerlesim-birimi-daha-rus-guclerinin-kontrolune-gecti-1110782999.html",
-   "https://anlatilaninotesi.com.tr/20261203/samanyolunun-en-ayrintili-haritasi-yayimlandi-23-uyuyan-kara-delik-binlerce-olasi-yeni-gezegen-1110783300.html"
+   "https://anlatilaninotesi.com.tr/20261203/samanyolunun-en-ayrintili-haritasi-yayimlandi-23-uyuyan-kara-delik-binlerce-olasi-yeni-gezegen-1110783300.html",
+   "https://anlatilaninotesi.com.tr/20261203/asgari-ucrette-kritik-gun-belli-oldu-turk-is-kararini-verecek-1110784124.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2523,15 +2523,6 @@
   ]
  },
  "recent_titles": [
-  "samsunda skuter sürücüsünün ölümden döndüğü anlar",
-  "sakaryada çiğ köfteciler birbirine girdi 7 yaralı",
-  "bartının yüksek kesimlerine kar yağdı",
-  "yakıt cimrisi hibrit suv model satışa çıkacak 100 kmde 462 litre tüketti fiyatı gören inanamıyor",
-  "mehmet şimşek yıllıklandırılmış milli gelirimiz yaklaşık 18 trilyon dolara yükseldi",
-  "alperen şengün yine en skorer isim rockets lakersı devirdi",
-  "alperen şengünün doncice meydan okuduğu maçta kazanan houston",
-  "istanbulda zorunlu kış lastiği uygulaması başladı",
-  "özbekistandan türk dünyasıyla alfabe birliği için kapsamlı geçiş planı",
   "istanbulu da listesine almıştı hoogerbeetsin deprem uyarısına uzmanlardan yanıt",
   "türkiyede steam sayfası erişime engellenen oyun sayısı 1281e yükseldi",
   "abdden karayiplerde uyuşturucu taşıyan tekneye saldırı 6 ölü",
@@ -4022,6 +4013,15 @@
   "türkiş 9 aralıkta asgari ücret toplantısı öncesinde toplanacak",
   "istanbulda sahte siteyle 191 kişiyi 76 milyon dolandırdılar eğlence mekanı görüntüleri ortaya çıktı",
   "brezilyada flamengo şampiyonluğu aldı botafogo küme düştü",
-  "yasemin ergeneden estetik açıklaması sadece dudaklarımı yaptırdım"
+  "yasemin ergeneden estetik açıklaması sadece dudaklarımı yaptırdım",
+  "suyunu sıkıp için damar sertliğini engelliyor tansiyona iyi geliyor",
+  "kerem kazazın türkiye ralli şampiyonasındaki üst üste üçüncü zaferi kutlandı",
+  "gökyüzünün ötesinde yeni cephe devletler yörüngede silahlanıyor",
+  "uyku apnesi tehlikesi",
+  "şanlıurfa merkezli dolandırıcılık operasyonuna 11 tutuklama",
+  "istanbulun barajları son 10 yılın zirvesinde",
+  "edirnede 500e yakın mühendisin yetişmesine katkı sağladı",
+  "istanbulu dinliyoruz programının 8inci buluşması kağıthanede gerçekleşti",
+  "asgari ücrette kritik gün belli oldu türkiş kararını verecek"
  ]
 }
