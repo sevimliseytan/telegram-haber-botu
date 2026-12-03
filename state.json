@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/altinin-kilogram-fiyati-6-milyon-87-bin-liraya-yukseldi-h1587348",
-   "https://www.ensonhaber.com/agac-gibi-dallanan-bina-yaptilar-klimaya-daha-az-is-dusecek-h1587349",
    "https://www.ensonhaber.com/aydinda-tefecilik-operasyonu-h1587350",
    "https://www.ensonhaber.com/antalyada-aralik-ayinin-ilk-gunu-deniz-keyfi-h1587351",
    "https://www.ensonhaber.com/whatsapp-kullananlar-dikkat-bu-telefonlarda-artik-calismayacak-h1587352",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/denizlide-annesi-tarafindan-bogularak-oldurulen-emirin-son-goruntuleri-yurek-burktu-h1587842",
    "https://www.ensonhaber.com/ahmet-cakar-fenerbahce-taraftari-yapi-diyemiyor-h1587843",
    "https://www.ensonhaber.com/edirnede-sevgi-engel-tanimadi-12-yillik-ask-ile-birbirlerine-hayat-oldular-h1587844",
-   "https://www.ensonhaber.com/adem-bonanin-yildizlastigi-macta-76ers-nuggetsi-yendi-h1587845"
+   "https://www.ensonhaber.com/adem-bonanin-yildizlastigi-macta-76ers-nuggetsi-yendi-h1587845",
+   "https://www.ensonhaber.com/diyarbakirda-firin-ustalari-tisortle-calisiyor-h1587846",
+   "https://www.ensonhaber.com/cinli-teknoloji-devleri-butcelerini-nvidia-yerine-yerli-ciplere-kaydiriyor-h1587847"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681299-kar-yagisi-yurdu-sardi-iste-okullarin-tatil-oldugu-iller",
-   "https://www.haber7.com/dunya/haber/3681378-polonya-natoyu-devreye-sokmak-istedi-rutte-olmaz-dedi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681379-tarimda-24-yilin-rekoru-kirildi-bakan-yumakli-yuzde-19luk-buyumeyi-acikladi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681382-ouattaranin-viral-hareketi-avrupaya-yayildi-fbahceli-eski-yildizdan-filistine-destek",
    "https://www.haber7.com/dunya/haber/3681381-hindistanda-kamyon-ile-yolcu-otobusu-carpisti-26-olu-12-yarali",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3681860-isgalcilerin-mufredati-tarihe-karisti-koloni-degil-isgal-kasif-degil-casus",
    "https://ekonomi.haber7.com/ekonomi/haber/3681862-ssk-ve-bag-kur-emeklileri-zam-tablosu-liste-sil-bastan-degisti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681863-kasimda-fiyati-en-cok-artan-ve-azalan-urunler-belli-oldu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681864-arda-guler-ispanyayi-yakti-butun-mansetlerde-o-var"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681864-arda-guler-ispanyayi-yakti-butun-mansetlerde-o-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681865-denizi-olmayan-sehirden-dunyaya-ihracat-rusya-japonya-ve-abdye-somon-satiyor",
+   "https://www.haber7.com/dunya/haber/3681867-tdvden-gazzeye-kis-seferberligi-5-bin-aileye-barinma-malzemesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2517,9 +2517,6 @@
   ]
  },
  "recent_titles": [
-  "annelerinden 7 bin yıllık miras kaldı başında nöbet tutuyorlar",
-  "app storeda 6 ay boyunca casus yazılım barındıran uygulama ortaya çıktı",
-  "2 bin 500 yıl ile yargılanan şahıs savunma yapmak yerine ingilizce ödev yapmış tabi yersek",
   "fırtına ve kar kapıda hızı 90 kilometreye çıkacak meteorolojiden 18 il için sarı alarm",
   "araç sahiplerine müjde lpgye indirim geliyor",
   "hatayda su dolu kuyuya düşen 4 yaşındaki nefesin beyin ölümü gerçekleşti",
@@ -4016,6 +4013,9 @@
   "arda güler ispanyayı yaktı bütün manşetlerde o var",
   "denizi olmayan şehirden dünyaya ihracat rusya japonya ve abdye somon satıyor",
   "adem bonanın yıldızlaştığı maçta 76ers nuggetsı yendi",
-  "diyarbakırda fırın ustaları tişörtle çalışıyor"
+  "diyarbakırda fırın ustaları tişörtle çalışıyor",
+  "tdvden gazzeye kış seferberliği 5 bin aileye barınma malzemesi",
+  "bayburtta facianın eşiğinden dönüldü apartmana kaya düştü 1 yaralı",
+  "çinli teknoloji devleri bütçelerini nvidia yerine yerli çiplere kaydırıyor"
  ]
 }
