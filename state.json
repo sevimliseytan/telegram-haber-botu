@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbula-karla-karisik-yagmur-geliyor-h1587279",
-   "https://www.ensonhaber.com/israil-gazzede-sari-hat-boyunca-hendek-ve-bariyer-kurdu-h1587280",
    "https://www.ensonhaber.com/mercedesten-elektrikli-otomobillere-sahte-egzoz-alev-efekti-ve-patlama-sesi-geliyor-h1587282",
    "https://www.ensonhaber.com/corumda-kupelerle-alinan-asirlik-ucagin-hatirasi-bulundu-simdi-gozler-yozgat-tayyaresinde-h1587283",
    "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-dustu-74858-h1587281",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/abdde-saldiri-tipi-silah-yasaklari-kalkabilir-h1587773",
    "https://www.ensonhaber.com/edirnede-otomobil-karda-oynayanlarin-arasina-daldi-h1587774",
    "https://www.ensonhaber.com/yozgatta-egitime-ara-verildi-h1587775",
-   "https://www.ensonhaber.com/jose-mourinhodan-arda-guler-sorusuna-olay-cevap-h1587776"
+   "https://www.ensonhaber.com/jose-mourinhodan-arda-guler-sorusuna-olay-cevap-h1587776",
+   "https://www.ensonhaber.com/enflasyon-verisi-oncesi-piyasalar-h1587777",
+   "https://www.ensonhaber.com/amazon-yapay-zeka-ciplerinde-nvidiaya-alternatif-gelistiriyor-h1587778"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681341-bakan-yumakli-acikladitohum-ureticilerine-yeni-destek-geliyor",
    "https://www.haber7.com/dunya/haber/3681342-abd-polisinin-sert-mudahalesi-tepki-cekti",
    "https://www.haber7.com/guncel/haber/3681343-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari-duzenlemeyi-iptal-etti",
    "https://spor.haber7.com/besiktas/haber/3681344-vlahovicin-galatasaraya-golu-avrupayi-salladi-derbiyi-mercek-altina-aldilar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681805-kursad-oguz-havalimaninda-gozaltina-alindi",
    "https://www.haber7.com/dunya/haber/3681806-turkiye-s-400leri-kime-satacak-yunan-basini-3-ulkenin-adini-verdi",
    "https://www.haber7.com/guncel/haber/3681807-sahte-diploma-olayinda-carpici-itiraf-ben-tasidim",
-   "https://www.haber7.com/guncel/haber/3681819-ikinci-diploma-degil-ikinci-diploma-skandali"
+   "https://www.haber7.com/guncel/haber/3681819-ikinci-diploma-degil-ikinci-diploma-skandali",
+   "https://www.haber7.com/guncel/haber/3681822-18-yas-alti-yapay-zeka-kullanma-ehliyeti-almali-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1962,7 +1962,8 @@
    "https://www.mynet.com/magazin/yasemin-ergene-den-estetik-itirafi-eski-esim-dedi-ki-130100608188",
    "https://www.mynet.com/magazin/emily-ratajkowski-nin-fit-kalma-sirri-ortaya-cikti-kahvaltida-kruvasan-yerine-bakin-ne-yiyor-130100608194",
    "https://www.mynet.com/magazin/iddiali-sahneleri-gundem-olmustu-rivals-3-sezonuyla-geri-donecek-mi-130100608197",
-   "https://www.mynet.com/magazin/unlu-rapci-eypio-15-kilo-verdi-son-hali-ortaya-cikti-130100608203"
+   "https://www.mynet.com/magazin/unlu-rapci-eypio-15-kilo-verdi-son-hali-ortaya-cikti-130100608203",
+   "https://www.mynet.com/magazin/baskalarinin-hayati-10-bolum-2-tanitim-final-yakismadi-130100608206"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261126/milli-guvenlik-kurulu-toplandi-1110613479.html",
@@ -2513,12 +2514,6 @@
   ]
  },
  "recent_titles": [
-  "vincenzo italiano hatadan sonra ölebilirdik",
-  "güney korede yapay zeka üretimi şarkı birincilik elde etti",
-  "radyo 7nin acı günü kaan özdemir hayatını kaybetti",
-  "galatasarayın yıldızları skordan memnun 1 puan ideal",
-  "irandan açıklama meşru hedef sayılacak",
-  "istanbul fatihte yıkımı süren binada ceset bulundu",
   "galatasaraydan victor osimhen açıklaması eski gücünde gelecek",
   "gökçeada ve bozcaada feribot seferlerine fırtına engeli",
   "derbi zirveyi karıştırdı puan farklı düştü",
@@ -4012,6 +4007,12 @@
   "yozgatta eğitime ara verildi",
   "ikinci diploma değil ikinci diploma skandalı",
   "jose mourinhodan arda güler sorusuna olay cevap",
-  "enflasyon verisi öncesi piyasalar"
+  "enflasyon verisi öncesi piyasalar",
+  "18 yaş altı yapay zekâ kullanma ehliyeti almalı mı",
+  "özel iki forvetini de maç öncesi antrenman sırasında sakatlıyor farkında mısınız",
+  "antalyada şaşırtan manzara bir yanda kar bir yanda deniz keyfi",
+  "amazon yapay zeka çiplerinde nvidiaya alternatif geliştiriyor",
+  "istanbulda iett otobüsü servis aracı ile çarpıştı 7 kişi yaralandı",
+  "başkalarının hayatı 10 bölüm 2 tanıtım final yakışmadı"
  ]
 }
