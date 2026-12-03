@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/duzcede-otomobil-kanala-uctu-2si-cocuk-4-yarali-h1587520",
    "https://www.ensonhaber.com/aydinda-telef-olan-deniz-kaplumbagalari-kiyiya-vurdu-h1587521",
    "https://www.ensonhaber.com/otomobilinizi-kisa-hazirlayin-iste-arac-bakimi-ve-guvenli-surus-rehberi-h1587522",
    "https://www.ensonhaber.com/ardahanda-ataturk-bustundeki-karlari-temizledi-selam-durdu-h1587523",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bursada-cikan-tartismada-oglunu-olduren-baba-tutuklandi-h1588014",
    "https://www.ensonhaber.com/batmanda-insaatin-7nci-katindan-dusen-isci-yasamini-yitirdi-h1588015",
    "https://www.ensonhaber.com/bakan-mustafa-ciftci-116-kaymakamla-terorsuz-turkiye-gundemiyle-bir-araya-gelecek-h1588016",
-   "https://www.ensonhaber.com/bmden-sel-ile-mucadele-eden-gazzeye-yardimlarin-onunu-acmasi-icin-israile-cagri-h1588017"
+   "https://www.ensonhaber.com/bmden-sel-ile-mucadele-eden-gazzeye-yardimlarin-onunu-acmasi-icin-israile-cagri-h1588017",
+   "https://www.ensonhaber.com/corumun-iskilip-ilcesinde-deprem-nedeniyle-okullarda-egitime-1-gun-ara-verildi-h1588018"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681574-10-milyon-tl-oldu-survivorun-rekor-odulunu-2-isim-alamayacak",
    "https://www.haber7.com/guncel/haber/3681575-kuranda-adi-gecen-peygamberler-iste-mekkeden-kuduse-uzanan-peygamber-kabirleri",
    "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-aviv-gaspi-dur-durak-bilmiyor",
    "https://www.haber7.com/dunya/haber/3681576-yikan-israil-fatura-filistine-tel-avivin-gasbi-dur-durak-bilmiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682037-meclis-onayladi-eski-gss-prim-borclari-siliniyor-cirak-ve-istihdam-destekleri-uzatildi",
    "https://spor.haber7.com/besiktas/haber/3682042-vlahovicten-samimi-aciklamalar-en-sevdigi-turk-yemegi-herkesi-sasirtti",
    "https://www.haber7.com/guncel/haber/3682043-oglunu-oldurmustu-baba-hakkinda-yeni-gelisme",
-   "https://www.haber7.com/guncel/haber/3682044-55-buyuklugundeki-deprem-sonrasi-iskilipte-okullar-1-gun-tatil-edildi"
+   "https://www.haber7.com/guncel/haber/3682044-55-buyuklugundeki-deprem-sonrasi-iskilipte-okullar-1-gun-tatil-edildi",
+   "https://spor.haber7.com/galatasaray/haber/3682045-galatasarayda-caykur-rizespor-mesaisi-sona-erdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2534,8 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "mma sprocusu nakavt sonrasında hayatını kaybetti",
-  "süper ligde 8 maçtır yenilen takım türkiye kupasında patladı 60 kazandılar",
   "antalyada bir binanın 7nci katındaki yangın panik yarattı",
   "sarp sınır kapısında yoğunluk çıkış işlemi için 1470 giriş için 959 tir bekliyor",
   "ali koç premier ligin 9 şampiyonluğu olan takımını satın alıyor iddiası",
@@ -4033,6 +4031,8 @@
   "türkiye kupasında sürpriz sonuç 2 lig ekibi süper lig temsilcisini kupanın dışına itti",
   "oğlunu öldürmüştü baba hakkında yeni gelişme",
   "bmden sel ile mücadele eden gazzeye yardımların önünü açması için israile çağrı",
-  "55 büyüklüğündeki deprem sonrası iskilipte okullar 1 gün tatil edildi"
+  "55 büyüklüğündeki deprem sonrası iskilipte okullar 1 gün tatil edildi",
+  "galatasarayda çaykur rizespor mesaisi sona erdi",
+  "çorumun iskilip ilçesinde deprem nedeniyle okullarda eğitime 1 gün ara verildi"
  ]
 }
