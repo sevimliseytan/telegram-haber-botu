@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681556-25-yillik-muktesebatimiz",
    "https://www.haber7.com/dunya/haber/3681558-563-cete-uyesi-14-bin-suctan-toplu-bir-sekilde-yargilaniyor",
    "https://www.haber7.com/guncel/haber/3681559-odtuden-dikkat-ceken-karar-imamogluna-diploma-vermislerdi",
    "https://www.haber7.com/yasam/haber/3681560-tuvaletini-halka-acanlara-her-ay-para-odenecek-basvurularin-sayisi-katlandi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682028-enerjide-yerli-teknoloji-devrimi-tpao-23-kritik-projeyi-millilestirdi",
    "https://www.haber7.com/guncel/haber/3682026-halk-tv-sunucusu-ebru-bakinin-ifadesi-cikti-sozcu-gazetesini-yere-atmaliydin",
    "https://www.haber7.com/guncel/haber/3682016-hatay-aciklarinda-pes-pese-meydana-gelen-11-hortum-korkuttu",
-   "https://www.haber7.com/dunya/haber/3682029-askeri-tatbikatta-facia-turkiyeden-suudi-arabistan-ve-suriyeye-taziye-mesaji"
+   "https://www.haber7.com/dunya/haber/3682029-askeri-tatbikatta-facia-turkiyeden-suudi-arabistan-ve-suriyeye-taziye-mesaji",
+   "https://www.haber7.com/guncel/haber/3682030-kilyostan-sevindiren-haber-karaya-oturan-gemide-10-denizci-sag-salim-kurtarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1983,7 +1983,6 @@
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/15-bin-ogretmen-adayi-icin-kontenjanlar-ve-basvuru-takvimi-aciklandi-1110633487.html",
    "https://anlatilaninotesi.com.tr/20261127/yeni-zelandada-hukumeti-kurmak-icin-cogunluk-saglanamadi-gozler-7-sandalye-kazanan-partide-1110634228.html",
    "https://anlatilaninotesi.com.tr/20261127/akom-tarih-verdi-istanbula-sibirya-soguklari-geliyor-sicakliklar-10-derece-birden-dusecek-1110634544.html",
    "https://anlatilaninotesi.com.tr/20261127/gurcistan-icisleri-bakanligindan-skandal-mudahaleye-savunma-aciklamasi-besiktas-taraftarini-1110634780.html",
@@ -2482,7 +2481,8 @@
    "https://anlatilaninotesi.com.tr/20261203/nvidia-ceosu-huang-abd-senatosunda-ciplerimizin-bulundugu-bilgisayarlarin-kacirildigina-inaniyorum-1110796358.html",
    "https://anlatilaninotesi.com.tr/20261203/serhat-ayan-kuantum-bilgisayarlar-sifreleri-kirabileceklerini-gosterdi-1110796609.html",
    "https://anlatilaninotesi.com.tr/20261203/egzersizin-beyin-uzerindeki-etkisi-20-dakikada-beyin-aktivitesini-degistiriyor-1110794766.html",
-   "https://anlatilaninotesi.com.tr/20261203/meb-duyurdu-509-ogrenciye-yurt-disi-firsati-1110796847.html"
+   "https://anlatilaninotesi.com.tr/20261203/meb-duyurdu-509-ogrenciye-yurt-disi-firsati-1110796847.html",
+   "https://anlatilaninotesi.com.tr/20261203/maas-zamlari-oncesi-imfden-sikilasma-cagrisi-gerceklesen-enflasyonu-degil-hedefi-esas-alin-1110797381.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2534,8 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "ankarada fetönün güncel finans yapılanmasına operasyon 5 gözaltı",
-  "türk şarküteri devi rakibini satın aldı 3 marka birleşiyor",
   "fazıl say yapay zeka müzikleri komple yasaklanmalıdır",
   "zincirleme kazadan kahreden haber 1 kişi öldü 2 kişi yaralandı",
   "dünyaca ünlü televizyon markası izleyici verilerini israile satıyormuş",
@@ -4033,6 +4031,8 @@
   "hatay açıklarında peş peşe meydana gelen 11 hortum korkuttu",
   "askeri tatbikatta facia türkiyeden suudi arabistan ve suriyeye taziye mesajı",
   "istanbulda karaya oturan gemide mahsur kalan mürettebat kurtarıldı",
-  "burhanettin duran suriye türkmen meclisi başkanı bir araya geldi"
+  "burhanettin duran suriye türkmen meclisi başkanı bir araya geldi",
+  "kilyostan sevindiren haber karaya oturan gemide 10 denizci sağ salim kurtarıldı",
+  "maaş zamları öncesi imfden sıkılaşma çağrısı gerçekleşen enflasyonu değil hedefi esas alın"
  ]
 }
