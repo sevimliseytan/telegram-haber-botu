@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/anadolu-grubu-turkiyede-motosiklet-uretecek-ilk-model-2027de-geliyor-h1587341",
    "https://www.ensonhaber.com/susuz-yazin-senaristi-tanidik-cikti-bakin-kimin-kaleminden-akiyor-h1587342",
    "https://www.ensonhaber.com/milli-guresci-mehmet-atak-almanyada-silahli-saldirida-olduruldu-h1587343",
    "https://www.ensonhaber.com/fenerbahcede-archie-browna-4-talip-var-menajeri-istanbula-geldi-h1587344",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sariyerde-gemide-mahsur-kalan-murettebati-tahliye-calismalari-devam-ediyor-h1587835",
    "https://www.ensonhaber.com/ispanyada-asiri-sagin-hedefi-musluman-gocmenler-koalisyon-icin-toplu-sinir-disi-sarti-h1587836",
    "https://www.ensonhaber.com/atlantik-akintisinin-cokusu-icin-felaket-senaryosu-avrupa-ve-abd-hazirliksiz-h1587837",
-   "https://www.ensonhaber.com/teknoloji-devlerinden-sifreleme-uyarisi-kuantum-sonrasi-guvenlige-gecis-hizlanmali-h1587838"
+   "https://www.ensonhaber.com/teknoloji-devlerinden-sifreleme-uyarisi-kuantum-sonrasi-guvenlige-gecis-hizlanmali-h1587838",
+   "https://www.ensonhaber.com/kar-tanesi-tabelasini-yanlis-okuyan-ceza-yiyor-iste-anlami-h1587839"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681373-113-yillik-luks-italyan-markasinin-adi-degisti-miras-yeni-isimle-yasayacak",
    "https://www.haber7.com/guncel/haber/3681372-sanliurfada-yagisin-ardindan-korkutan-olay-istinat-duvari-coktu",
    "https://www.haber7.com/ulkede-bugun/haber/3681374-antalyada-yurek-hoplatan-kaza-bebek-arabasina-motosiklet-carpti-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3681376-ankarada-yol-coktu-cok-sayida-ekip-bolgede",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3681856-1-kasik-yiyin-kolesterolu-etkili-dusuruyor-hizlica-sokup-atiyor",
    "https://www.haber7.com/dunya/haber/3681858-rusya-kievi-ates-altina-aldi-almanya-buyukelciligi-de-vuruldu-8-olu",
    "https://spor.haber7.com/galatasaray/haber/3681857-okan-buruk-kulubeye-geri-donuyor-rizespor-macinda-2-yildiz-yok-3-isim-sinirda",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681859-memur-ve-memur-emeklisini-ilgilendiren-tablo-netlesiyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681859-memur-ve-memur-emeklisini-ilgilendiren-tablo-netlesiyor",
+   "https://www.haber7.com/3sayfa/haber/3681861-cocuklarin-bicakli-kavgasi-1-olu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2516,10 +2516,6 @@
   ]
  },
  "recent_titles": [
-  "komşuya siber şok hedefte dışişleri ve adalet bakanlığı vardı",
-  "hakkaride kümeste yangın çıktı 40 güvercin telef oldu",
-  "yılın oxford kelimesi belli oldu slopaganda",
-  "altın piyasasında gözler abd istihdam raporunda",
   "37 ay sonra ilk kez düştü kredi kartı faizlerinde yeni dönem resmen başladı",
   "ev ve arsa satışında yeni dönem güvenli ödeme sistemi devrede",
   "tarkan abu dabide konser verdi hangi dilde konuşacağını şaşırdı",
@@ -4015,6 +4011,10 @@
   "ispanyada aşırı sağın hedefi müslüman göçmenler koalisyon için toplu sınır dışı şartı",
   "atlantik akıntısının çöküşü için felaket senaryosu avrupa ve abd hazırlıksız",
   "teknoloji devlerinden şifreleme uyarısı kuantum sonrası güvenliğe geçiş hızlanmalı",
-  "memur ve memur emeklisini ilgilendiren tablo netleşiyor"
+  "memur ve memur emeklisini ilgilendiren tablo netleşiyor",
+  "çocukların bıçaklı kavgası 1 ölü",
+  "işgalcilerin müfredatı tarihe karıştı koloni değil işgal kaşif değil casus",
+  "kar tanesi tabelasını yanlış okuyan ceza yiyor işte anlamı",
+  "karamanda kar yağışı kazaları beraberinde getirdi 1 yaralı"
  ]
 }
