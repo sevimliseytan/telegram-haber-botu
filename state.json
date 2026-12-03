@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/derbide-ilginc-olay-besiktas-galatasaray-derbisinde-kamera-sokuldu-h1587428",
    "https://www.ensonhaber.com/erzincanda-domuz-surusu-goruntulendi-h1587429",
    "https://www.ensonhaber.com/istanbulda-otomobilin-park-halindeki-3-araca-carptigi-kazada-2-kisi-yaralandi-h1587430",
    "https://www.ensonhaber.com/motorin-fiyatlarina-zam-geliyor-90-lirayi-gececek-h1587431",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/adalet-bakanligi-belcika-ile-temasa-gecerek-belge-isteyecek-h1587921",
    "https://www.ensonhaber.com/hondanin-hindistanda-uretilen-ilk-elektrikli-otomobili-tanitildi-avrupaya-da-gelecek-h1587922",
    "https://www.ensonhaber.com/kasim-ayinda-fiyati-en-cok-artan-urunler-h1587923",
-   "https://www.ensonhaber.com/istanbulda-ikamet-izni-olmayan-senegallinin-polisten-kacarken-bina-bosluguna-dustugu-gorun-h1587924"
+   "https://www.ensonhaber.com/istanbulda-ikamet-izni-olmayan-senegallinin-polisten-kacarken-bina-bosluguna-dustugu-gorun-h1587924",
+   "https://www.ensonhaber.com/hatayda-hastanede-doktora-tehdit-sen-diyarbakirliysan-ne-olmus-ben-de-sanliurfaliyim-h1587925"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681451-turk-ve-balkan-medyasi-izmirde-bulusuyor-suranin-tarihi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3681452-isparta-heyetinden-ticaret-bakani-omer-bolata-ziyaret",
    "https://ekonomi.haber7.com/ekonomi/haber/3681453-bakan-bolat-isonun-yeni-yonetimi-ile-bir-araya-geldi",
    "https://www.haber7.com/guncel/haber/3681454-13-ilde-kacak-botoks-operasyonu-43-gozalti",
    "https://www.haber7.com/guncel/haber/3681455-emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/fenerbahce/haber/3681919-fenerbahcenin-yildizi-protestolara-onlem-aldi-adimi-anons-etmeyin",
    "https://www.haber7.com/dunya/haber/3681920-magazada-kilik-degistirip-hirsizlik-yapiyorlar-basortusu-ve-carsafi-alet-ediyorlar",
    "https://www.haber7.com/guncel/haber/3681921-imamogluna-2-diploma-sorusturmasi-belcikaya-19-soru-sorulacak",
-   "https://www.haber7.com/otomobil/haber/3681922-2026da-en-cok-satan-10-otomobil-belli-oldu-11-aylik-rakamlar-aciklandi"
+   "https://www.haber7.com/otomobil/haber/3681922-2026da-en-cok-satan-10-otomobil-belli-oldu-11-aylik-rakamlar-aciklandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681923-87-milyondan-1-milyar-261-milyona-firladi-disa-bagimliligi-azaltacak-onemli-hamle",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681924-bank-of-americanin-2027-icin-favori-para-birimi-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2524,8 +2524,6 @@
   ]
  },
  "recent_titles": [
-  "apartman ve sitelerde ev tipi prizle araç şarjına yasak geliyor",
-  "abd ordusu karayiplerde bir tekneyi vurdu 6 ölü",
   "bartholomeosun birlik girişimi sonuçsuz kaldı kudüs ve antakya patrikleri ortak ayine katılmadı",
   "türkiye yapay zekada vites yükseltiyor 10 bin uzman yetiştirilecek",
   "dünyada bir ilk türkiyede hayata geçti basketbolun silikon vadisi",
@@ -4023,6 +4021,8 @@
   "imamoğlunun belçika diplomasında yeni gelişme bakanlıktan vuba 19 soru",
   "2026da en çok satan 10 otomobil belli oldu 11 aylık rakamlar açıklandı",
   "87 milyondan 1 milyar 261 milyona fırladı dışa bağımlılığı azaltacak önemli hamle",
-  "haysiyet 12 bölüm 2 fragman izle final olmasın"
+  "haysiyet 12 bölüm 2 fragman izle final olmasın",
+  "bank of americanın 2027 için favori para birimi belli oldu",
+  "hatayda hastanede doktora tehdit sen diyarbakırlıysan ne olmuş ben de şanlıurfalıyım"
  ]
 }
