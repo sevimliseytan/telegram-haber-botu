@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681590-ispanyada-gundem-olan-arda-guler-itirafi-sebebi-helal-hassasiyetiymis",
-   "https://www.haber7.com/guncel/haber/3681588-kagida-bakarak-bile-okuyamiyordu-ekrem-imamoglu-toefldan-nasil-79-puan-aldi",
-   "https://www.haber7.com/guncel/haber/3681591-istanbulda-egzotik-hayvan-operasyonu-makak-maymunundan-tarantulaya",
-   "https://www.haber7.com/dunya/haber/3681593-siyasi-irade-ve-milli-guc-birlesti-dogu-akdenizden-kafkaslara-tam-hakimiyet",
    "https://spor.haber7.com/fenerbahce/haber/3681592-alperen-sengun-double-double-yapti-houston-rockets-galibiyet-serisini-5-maca-cikardi",
    "https://www.haber7.com/guncel/haber/3681594-dev-operasyon-duyuruldu-396-kisi-yakalandi",
    "https://www.haber7.com/dunya/haber/3681596-endonezyada-feribottan-inen-kamyon-denize-dustu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3682057-komsuda-panik-havasi-olumcul-bir-tehlike-diyerek-duyurdular",
    "https://spor.haber7.com/voleybol/haber/3682058-erkekler-voleybol-dunya-kupasinda-kuralar-cekildi-milli-takimin-rakipleri-belli-oldu",
    "https://www.haber7.com/dunya/haber/3682059-abd-ordusu-duyurdu-urdunde-2-abd-askeri-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682060-vakifbank-kalkinma-odakli-deger-bankaciligi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682060-vakifbank-kalkinma-odakli-deger-bankaciligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681424-kepez-belediye-bsk",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681709-istanbul-buyuksehir-belediye-baskanligi-encumen-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681680-iu-istanbul-tip-fakultesi-dekanligi-capa",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681705-istanbul-anadolu-gayrimenkul-satis-icra-dairesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2534,15 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "112yi arayıp korkunç planı anlattı pöh operasyonla aldı",
-  "atkı ve bereleri çıkarın istanbulda kar için bu geceye dikkat",
-  "kocaelide otoyolda ters yönde ilerleyen alkollü sürücüye 140 bin tl ceza",
-  "88 milyon kişilik araştırma ultra işlenmiş gıdalar sekiz sağlık riskiyle ilişkilendirildi",
-  "çingeneler sizi diyerek işçilerine hakaret etmişti tekstil patronu hakkında karar",
-  "bakan murat kurum beşiktaş başkanı serdal adalıyı kabul etti",
-  "doç dr dürre kievde yaşananlar ukrayna yönetiminin adına ciddi bir hesap hatası",
-  "ekonomist oğuz demirden merkez bankası rezervleri uyarısı bir bakmışsınız altınızdaki sandalyeyi çekip götürmüşler",
-  "kardeş ülkede türkiye hazırlığı başkan erdoğan heyecanı her yeri donattılar",
   "alkollü çekici kuzey marmarayı karıştırdı ters yönde giden sürücüye ceza",
   "ingiltere ve rusya birbirine girdi ortalığı karıştıran olay bakanlığa çağrıldı",
   "sıfır atık vakfından milleyha için 5 başlıkta koruma çağrısı",
@@ -4033,6 +4024,15 @@
   "antalyada yasa dışı av denetiminde saldırıya uğrayan 2 görevli yaralandı",
   "hatayda yaşlı adamı polis sırtında taşıyarak kurtardı",
   "abd ordusu duyurdu ürdünde 2 abd askeri öldü",
-  "vakıfbank kalkınma odaklı değer bankacılığı"
+  "vakıfbank kalkınma odaklı değer bankacılığı",
+  "istanbul anadolu gayrimenkul satış icra dairesi",
+  "milas 1 aile mahkemesi",
+  "ödemiş icra dairesi müdürlüğü",
+  "çanakkale 1 asliye hukuk mahkemesi",
+  "bursa cumhuriyet başsavcılığı",
+  "didim sulh hukuk mahkemesi",
+  "çatalca 3 asliye hukuk mahkemesi hakimliği",
+  "malatya 2 tüketici mahkemesi",
+  "karacabey sulh hukuk mahkemesi"
  ]
 }
