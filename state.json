@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/asgari-ucret-kararlarinda-isci-temsilcilerinin-tutumu-h1587326",
-   "https://www.ensonhaber.com/turasasin-eskisehirdeki-yeni-lokomotif-fabrikasinin-insaati-basladi-h1587327",
    "https://www.ensonhaber.com/emekliye-bir-odeme-de-bankalardan-iste-aralik-2026-promosyonlari-h1587328",
    "https://www.ensonhaber.com/ersan-sen-yorumladi-imamoglu-aday-olabilir-mi-h1587329",
    "https://www.ensonhaber.com/irem-sak-ekrana-donuyor-ilk-kez-boyle-bir-rolde-h1587330",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/58-yasinda-12-universite-diplomasi-aldi-7-bolumde-daha-egitim-goruyor-h1587820",
    "https://www.ensonhaber.com/var-misin-yok-musunda-sedanin-kaderini-kendi-kutusu-belirledi-bakin-ne-kazandi-h1587821",
    "https://www.ensonhaber.com/okan-buruk-rizespor-macinda-kulubeye-donecek-h1587822",
-   "https://www.ensonhaber.com/ingilterede-siber-saldirilara-karsi-ikinci-banka-hesabi-onerisi-h1587823"
+   "https://www.ensonhaber.com/ingilterede-siber-saldirilara-karsi-ikinci-banka-hesabi-onerisi-h1587823",
+   "https://www.ensonhaber.com/ankarada-avci-kiz-dolandiriciligi-flort-uygulamasindan-tanisip-anlasmali-restoranlara-gotu-h1587824",
+   "https://www.ensonhaber.com/son-dakika-tuik-kasim-ayi-enflasyonunu-acikladi-h1587825"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681362-kobilere-100-milyar-liralik-yeni-nefes-kredisi-hazirligi",
-   "https://www.haber7.com/kitap/haber/3681363-bir-kitapla-hayatlari-degisti-bagcilarda-kadinlarin-hayatlarina-dokunan-proje",
-   "https://www.haber7.com/teknoloji/haber/3681364-trump-gozunu-bu-plana-dikti-nvidia-ceosu-kongre-yolunda",
-   "https://www.haber7.com/kayseri/3681365-sanliurfaya-atanan-vali-cicek-gozyaslariyla-ugurlandi",
-   "https://www.haber7.com/guncel/haber/3681366-dmm-nufus-verilerinin-degistirildigi-iddialarini-yalanladi",
    "https://www.haber7.com/dunya/haber/3681367-gozu-donmus-israilin-daragaci-politikasi-ilk-filistinli-esir-icin-idam-talebi",
    "https://spor.haber7.com/super-lig/haber/3681368-super-ligde-yayin-geliri-dagilimi-belli-oldu-iste-kuluplere-dagitilacak-paralar",
    "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogan-yanki-odalarindan-adalet-cikmaz",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/dunya/haber/3681843-abd-basinindan-carpici-iddia-trump-hegsethin-fisini-cekiyor-mu",
    "https://spor.haber7.com/spor/haber/3681844-20-dakika-baskisiz-paslastilar-brezilyayi-sarsan-kume-dusme-gecesi",
    "https://spor.haber7.com/fenerbahce/haber/3681845-greenwoodun-yanina-yeni-yildiz-atletico-madridden-emre-belozoglu-cok-istiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681846-fonlara-vatandaslarin-ilgisi-artti-23-bin-yatirimci-piyasaya-katildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681846-fonlara-vatandaslarin-ilgisi-artti-23-bin-yatirimci-piyasaya-katildi",
+   "https://www.haber7.com/dunya/haber/3681848-abdde-okul-otobusu-ile-otomobil-kafa-kafaya-carpisti",
+   "https://www.haber7.com/guncel/haber/3681847-2-unlu-spiker-ebru-baki-ve-gozde-seker-ifadeye-cagrildi",
+   "https://www.haber7.com/guncel/haber/3681849-egitime-kar-engeli-okullar-1-gun-tatil-edildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681850-serbest-piyasada-doviz-acilis-fiyatlari",
+   "https://spor.haber7.com/fenerbahce/haber/3681851-fenerbahce-golcusunu-serie-bde-buldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2516,12 +2516,6 @@
   ]
  },
  "recent_titles": [
-  "hazine iç borçlanma stratejisini açıkladı",
-  "meb 450 sözleşmeli eğitim personeli alımı işte başvuru şartları ve kontenjanlar",
-  "benzin ve motorinin fiyatı arttı 90 lira yine aşıldı",
-  "melek mosso ispanyol sevgilisiyle galada aşk yaramış",
-  "sahte diploma tartışması yeni partiyi karıştırdı",
-  "altın fiyatlarında sert düşüş 2027 için 6 dev bankanın tahmini belli oldu",
   "cafer mahiroğluna yönelik soruşturma ece üner ve deniz bayramoğluna adli kontrol",
   "eljif elmas kassoum ouattaranın hareketini yaptı",
   "israilliler batı şeriada bir kiliseyi ateşe verdi",
@@ -4015,6 +4009,12 @@
   "ingilterede siber saldırılara karşı ikinci banka hesabı önerisi",
   "ankarada avcı kız dolandırıcılığı flört uygulamasından tanışıp anlaşmalı restoranlara götürüyorlar",
   "netflixten the body 2 sezon kararı the body 2 sezon ne zaman",
-  "kasım ayı enflasyonu belli oldu"
+  "kasım ayı enflasyonu belli oldu",
+  "fenerbahçe golcüsünü serie bde buldu",
+  "son dakika tüik kasım ayı enflasyonunu açıkladı",
+  "bitliste annesinin fedakarlığıyla engelleri aştı",
+  "tüik enflasyon verilerini açıkladı kira artış oranı belli oldu",
+  "ankarada araç tamir eden genç buzdolabından sızan gazdan zehirlenerek hayatını kaybetti",
+  "bursada motosikletle tehlikeli şova 46 bin lira ceza"
  ]
 }
