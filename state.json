@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yeni-nesil-suc-orgutlerine-yonelik-infaz-duzenlemesi-h1587305",
-   "https://www.ensonhaber.com/filipinlerde-heyelan-felaketi-4-olu-4-yarali-h1587306",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-onemli-aciklamalar-72037-h1587307",
    "https://www.ensonhaber.com/koc-holdingin-yeni-ceosu-ozgur-burak-akkol-h1587308",
    "https://www.ensonhaber.com/konya-buyuksehirden-11-milyar-liralik-dev-cevre-yatirimi-h1587309",
    "https://www.ensonhaber.com/istanbulda-uyusturucuyu-yere-atip-kacmaya-calisti-polis-tarafindan-yakalandi-h1587310",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/imfden-suriye-icin-cift-haneli-buyume-beklentisi-h1587799",
    "https://www.ensonhaber.com/ispanyada-siginma-basvurulari-reddedilen-gocmenlere-yonelik-polis-operasyonu-onlarca-kisi-h1587800",
    "https://www.ensonhaber.com/sakaryada-kar-kalinligi-15-santimetreye-ulasti-h1587801",
-   "https://www.ensonhaber.com/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-h1587802"
+   "https://www.ensonhaber.com/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-h1587802",
+   "https://www.ensonhaber.com/bursada-otomobil-takla-atti-2-yarali-81161-h1587803",
+   "https://www.ensonhaber.com/marketlerden-posetlere-zam-talebi-fiyati-yuzde-200-artsin-h1587804",
+   "https://www.ensonhaber.com/eyupspordan-besiktas-ve-galatasaray-maclari-icin-talep-h1587805"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681354-ucreti-aciklandi-ev-alip-satacaklar-dikkat-islem-icin-odemek-zorunlu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681353-merkez-bankalari-yilin-son-faiz-kararina-hazirlaniyor",
-   "https://www.haber7.com/siyaset/haber/3681355-cumhurbaskani-erdogandan-onemli-aciklamalar",
    "https://www.haber7.com/dunya/haber/3681000-ortodoks-dunyasi-karisti-patrikler-istanbulda-birbirine-girdi",
    "https://www.haber7.com/guncel/haber/3681356-81-ilde-sahte-tibbi-urunler-operasyonu-2-bin-549-is-yeri-denetlendi",
    "https://www.haber7.com/guncel/haber/3681357-otomobilin-uzerinde-dev-kayalar-panik-yaratti-gercek-bambaska-cikti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3681834-istanbulda-iett-otobusu-ile-servis-araci-carpisti-cok-sayida-yarali-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3681833-altinda-dip-goruldu-mu-uzman-isim-uyardi",
    "https://spor.haber7.com/galatasaray/haber/3681835-galatasarayda-2-veda-ayriliklar-kesinlesti",
-   "https://www.haber7.com/yasam/haber/3681836-tuketiyorsaniz-birakin-8-buyuk-tehlike-cikti-vucuda-zarar-veriyor"
+   "https://www.haber7.com/yasam/haber/3681836-tuketiyorsaniz-birakin-8-buyuk-tehlike-cikti-vucuda-zarar-veriyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681837-turkiye-suriye-ve-urdun-arasinda-demiryolu-mutabakati",
+   "https://www.haber7.com/yasam/haber/3681838-kombiyi-acmadi-esine-harclik-vermedi-yargitay-cimri-kocayi-tam-kusurlu-buldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681839-irakta-kamu-malini-yagmalayanlar-teshir-edilecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2514,8 +2514,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul beyoğlunda metruk binada yangın çıktı",
-  "iddia türkler halkidikide altın vize köyü kuruyor",
   "şanlıurfada kanlı pusu kurşun yağdırdılar hayatını kaybetti",
   "istanbul beykozda trafikte kavga eden sürücülere 360 bin lira ceza kesildi",
   "vali tülaya hüzünlü veda halk gözyaşları ve alkışlarla uğurladı",
@@ -4013,6 +4011,8 @@
   "antik mısır şehrinin altında gizemli bir yapı tespit edildi",
   "bursada otomobil takla attı  2 yaralı",
   "marketlerden poşetlere zam talebi fiyatı yüzde 200 artsın",
-  "arjantinli tarihçi kleimans avrupalı liderler rusya konusunda tarihten ders almıyor"
+  "arjantinli tarihçi kleimans avrupalı liderler rusya konusunda tarihten ders almıyor",
+  "irakta kamu malını yağmalayanlar teşhir edilecek",
+  "eyüpspordan beşiktaş ve galatasaray maçları için talep"
  ]
 }
