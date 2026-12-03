@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hakkaride-yogun-kar-yagisi-kazalari-beraberinde-getirdi-h1587472",
-   "https://www.ensonhaber.com/istanbul-bogazinda-17-donum-denizin-sahipleri-araniyor-son-6-ay-h1587473",
    "https://www.ensonhaber.com/panda-diplomasisi-cin-fransaya-iki-tane-gonderecek-h1587474",
    "https://www.ensonhaber.com/ahmet-cakar-besiktaslilarin-kendisine-yaptigi-tezahurat-hakkinda-konustu-h1587475",
    "https://www.ensonhaber.com/ankarada-kar-esareti-yavasin-tum-yollar-acik-paylasimina-tepki-yagdi-h1587477",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/naci-gorurun-yillar-onceki-corum-ve-ankara-uyarisi-gundem-oldu-h1587966",
    "https://www.ensonhaber.com/yeni-ford-ranger-raptor-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1587967",
    "https://www.ensonhaber.com/altin-rezervi-73125-tona-geriledi-h1587968",
-   "https://www.ensonhaber.com/harika-akkaya-ece-uner-cafer-mahiroglunun-askeri-gibidir-h1587969"
+   "https://www.ensonhaber.com/harika-akkaya-ece-uner-cafer-mahiroglunun-askeri-gibidir-h1587969",
+   "https://www.ensonhaber.com/guney-korede-eski-first-ladynin-5-yil-hapis-cezasi-onandi-h1587970",
+   "https://www.ensonhaber.com/izmirde-sokak-ortasinda-bicaklanan-19-yasindaki-genc-hayatini-kaybetti-h1587971"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681071-arakli-1-asliye-ceza-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3680326-kozan-3-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/guncel/haber/3681481-son-dakika-2-ilimizde-okullar-tatil-edildi",
-   "https://spor.haber7.com/futbol/haber/3681497-var-sistemine-yeni-alternatif-2027de-kullanilacak",
-   "https://spor.haber7.com/spor/haber/3681498-sosyal-medyada-gundem-olan-animasyon-super-lig-yildizlari-gazzeli-cocuklari-korudu",
-   "https://www.haber7.com/guncel/haber/3681499-istanbulda-yol-coktu-gecekondu-muhurlendi-8-kisi-tahliye-edildi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681500-mac-golle-baslayip-golle-bitti-bayern-6-1le-turladi",
    "https://www.haber7.com/guncel/haber/3681481-son-dakika-4-ilimizde-okullar-tatil-edildi-valilikler-pes-pese-duyurdu",
    "https://www.haber7.com/dunya/haber/3681501-nicolas-maduro-olduruldu-mu-oglu-acikladi",
    "https://www.haber7.com/dunya/haber/3681502-abdde-sel-felaketi-bir-sehir-sular-altinda-kaldi",
@@ -1391,7 +1384,14 @@
    "https://www.haber7.com/dunya/haber/3681970-sam-kahire-hattinda-14-yil-sonra-bir-ilk",
    "https://ekonomi.haber7.com/ekonomi/haber/3681972-ziraat-bankasindan-sifir-atikta-onemli-basari",
    "https://ekonomi.haber7.com/ekonomi/haber/3681974-bitcoinde-guvenlik-endiseleri-sert-dusus-getirdi",
-   "https://www.haber7.com/guncel/haber/3681943-bakim-hizmetinde-tarih-yazdik-diyen-erdogan-20-yilda-314-milyar-lira-odeme-yapildi"
+   "https://www.haber7.com/guncel/haber/3681943-bakim-hizmetinde-tarih-yazdik-diyen-erdogan-20-yilda-314-milyar-lira-odeme-yapildi",
+   "https://www.haber7.com/guncel/haber/3681973-asla-oturmam-dedigi-sandalyeden-ilham-veriyor-sahada-engel-kalmiyor",
+   "https://www.haber7.com/guncel/haber/3681979-soba-gazindan-zehirlenen-aile-son-yolculuguna-ugurlandi",
+   "https://spor.haber7.com/super-lig/haber/3681978-basaksehirde-fenerbahce-oncesi-buyuk-bir-sikinti-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681977-turkiyeden-afrikada-tarihi-hamle-bakan-bayraktar-bu-ay-icerisinde-gerceklesecek",
+   "https://spor.haber7.com/diger-branslar/haber/3681980-bakan-kurumdan-ozel-sporculara-anlamli-destek-soz-verdi",
+   "https://www.haber7.com/guncel/haber/3681981-konyanin-el-emegi-goz-nuru-eserleri-gorucuye-cikiyor-18-altin-dokunuslar-basliyor",
+   "https://www.haber7.com/3sayfa/haber/3681982-12-gundur-kayip-olan-emineden-haber-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1982,7 +1982,6 @@
    "https://www.mynet.com/magazin/cahide-de-yildiz-tilbe-ve-cem-belevi-den-surpriz-duet-130100608245"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/meteoroloji-son-tahminlerini-duyurdu-ogleden-sonraya-dikkat-gok-gurultulu-saganak-geliyor-1110626693.html",
    "https://anlatilaninotesi.com.tr/20261127/izmir-gune-depremle-uyandi-ege-denizi-41-buyuklugunde-sallandi-1110627320.html",
    "https://anlatilaninotesi.com.tr/20261127/4-turk-takimindan-4-buyuk-zafer-uefa-ulke-puaninda-son-durum-guncellendi-1110627906.html",
    "https://anlatilaninotesi.com.tr/20261127/fransiz-haber-ajansi-afpye-siber-saldiri-platform-kapatildi-1110628602.html",
@@ -2481,7 +2480,8 @@
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
    "https://anlatilaninotesi.com.tr/20261203/abd-basini-nato-ulkeleri-ukrayna-semalarindaki-fuzeleri-vurma-konusunda-fikir-ayriligina-dustu-1110789811.html",
    "https://anlatilaninotesi.com.tr/20261203/corum-depremi-sonrasi-ankara-uyarisi-prof-dr-pampal-aktif-faylari-tek-tek-siraladi-1110790072.html",
-   "https://anlatilaninotesi.com.tr/20261203/fedin-faiz-artirimi-beklentisi-dolari-21-ayin-zirvesine-tasidi-1110790394.html"
+   "https://anlatilaninotesi.com.tr/20261203/fedin-faiz-artirimi-beklentisi-dolari-21-ayin-zirvesine-tasidi-1110790394.html",
+   "https://anlatilaninotesi.com.tr/20261203/merkez-bankasi-revervleri-bir-onceki-haftaya-gore-5-milyar-315-milyon-dolar-geriledi-1110791018.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2532,11 +2532,6 @@
   ]
  },
  "recent_titles": [
-  "bilecikte damperi açılan tırın otoparka savrulduğu anlar kamerada",
-  "dem partiden özgür özele tepki şimdi ne değişti",
-  "aleksandar jovanovic kocaelispor ile sözleşmesini tek taraflı feshetti",
-  "kobilere 100 milyar liralık yeni nefes kredisi hazırlığı",
-  "bir kitapla hayatları değişti bağcılarda kadınların hayatlarına dokunan proje",
   "trump gözünü bu plana dikti nvidia ceosu kongre yolunda",
   "şanlıurfaya atanan vali çiçek gözyaşlarıyla uğurlandı",
   "yılbaşında yurt dışına çıkacaklar için 6 vizesiz rota",
@@ -4031,6 +4026,11 @@
   "bakan kurumdan özel sporculara anlamlı destek söz verdi",
   "konyanın el emeği göz nuru eserleri görücüye çıkıyor 18 altın dokunuşlar başlıyor",
   "harika akkaya ece üner cafer mahiroğlunun askeri gibidir",
-  "güney korede eski first ladynin 5 yıl hapis cezası onandı"
+  "güney korede eski first ladynin 5 yıl hapis cezası onandı",
+  "12 gündür kayıp olan emineden haber geldi",
+  "1 kaşık yiyin kolesterolü etkili düşürüyor ldl yüksekliğine iyi geliyor",
+  "izmirde sokak ortasında bıçaklanan 19 yaşındaki genç hayatını kaybetti",
+  "denizlide silah ticareti yapan 2 kişi tutuklandı",
+  "merkez bankası revervleri bir önceki haftaya göre 5 milyar 315 milyon dolar geriledi"
  ]
 }
