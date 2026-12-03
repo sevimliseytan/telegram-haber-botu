@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sevda-turkusev-lvbel-c5in-rap-sozlerini-yorumladi-saygisizlik-h1587300",
-   "https://www.ensonhaber.com/time-2026nin-100-fotografini-secti-gazze-fotograflari-dikkat-cekti-h1587301",
    "https://www.ensonhaber.com/istanbulda-bu-gece-basliyor-patlamis-misir-gibi-yagacak-h1587302",
    "https://www.ensonhaber.com/istanbulda-baldizini-oldurup-polislere-ates-acan-saldirganin-goruntuleri-ortaya-cikti-h1587303",
    "https://www.ensonhaber.com/dunyanin-en-uzun-boylu-kadini-hayaline-kavustu-h1587304",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/suudi-arabistanda-isler-iyi-gitmiyor-petrol-gelirleri-azaldi-h1587794",
    "https://www.ensonhaber.com/istanbulda-kacak-gecis-icin-estetik-iddiasi-3-kisi-gozaltinda-h1587795",
    "https://www.ensonhaber.com/bmw-aralik-2026-fiyat-listesi-aciklandi-5-serisine-zam-geldi-h1587796",
-   "https://www.ensonhaber.com/super-kupa-2026-mac-takvimi-maclar-ne-zaman-nerede-oynanacak-h1587797"
+   "https://www.ensonhaber.com/super-kupa-2026-mac-takvimi-maclar-ne-zaman-nerede-oynanacak-h1587797",
+   "https://www.ensonhaber.com/nobel-baris-odulu-komitesinde-torene-gunler-kala-dikkat-ceken-degisiklik-h1587798",
+   "https://www.ensonhaber.com/imfden-suriye-icin-cift-haneli-buyume-beklentisi-h1587799"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681348-macrondan-trumpa-sakin-karisayim-deme",
    "https://www.haber7.com/yasam/haber/3678086-yumurtayi-bile-solladi-kendisi-b12-vitamini-zengini-zirveyi-kapti",
    "https://www.haber7.com/guncel/haber/3681349-istanbulda-sicakliklarin-dusmesiyle-birlikte-aydosta-kar-yagisi-basladi",
    "https://www.haber7.com/guncel/haber/3681350-imamogluna-diploma-veren-universite-skandala-imza-atmis-siyonist-sansur-uygulamislar",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681826-petrol-fiyatlarinda-hurmuz-etkisi-motorine-zam-lpgye-indirim-kesinlesti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681827-enflasyon-rakamlari-bugun-aciklaniyor",
    "https://www.haber7.com/guncel/haber/3681828-ne-olacak-bu-ev-genclerinin-halleri",
-   "https://www.haber7.com/dunya/haber/3681829-yunanistanda-turkiye-panigi-apar-topar-suudi-arabistani-aradi"
+   "https://www.haber7.com/dunya/haber/3681829-yunanistanda-turkiye-panigi-apar-topar-suudi-arabistani-aradi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681831-altin-madenciliginde-maliyet-rekoru-ons-basina-1930-dolar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1966,7 +1966,6 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-10-bolum-2-tanitim-final-yakismadi-130100608206"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/rusya-basbakan-yardimcisi-novak-turkiyede-petrokimya-fabrikasinin-acilisina-katildi-1110613343.html",
    "https://anlatilaninotesi.com.tr/20261126/avrupada-hazir-ol-donemi-acil-durum-cantasi-artik-herkesin-gundeminde-1110613972.html",
    "https://anlatilaninotesi.com.tr/20261126/yok-duyurdu-ogrenci-affi-icin-yeni-karar--1110614550.html",
    "https://anlatilaninotesi.com.tr/20261126/fransada-polisler-greve-gitti-ulke-genelinde-protestolar-basladi-1110606130.html",
@@ -2465,7 +2464,8 @@
    "https://anlatilaninotesi.com.tr/20261203/edirnede-kar-engeli-motosikletlerin-trafige-cikisi-yasaklandi-1110774861.html",
    "https://anlatilaninotesi.com.tr/20261203/rubio-ukraynaya-hava-savunma-fuzesi-sevkiyati-icin-avrupayla-temas-halindeyiz-1110775040.html",
    "https://anlatilaninotesi.com.tr/20261203/abdde-rus-gazeteci-gozaltina-alindi-abd-disisleri-bakanligina-nota-gonderildi-1110775159.html",
-   "https://anlatilaninotesi.com.tr/20261203/gorme-engelliler--yasadigi-sorunlara-kalici-cozum-bekliyor-biz-ise-3-aralikta-konusuyor-4-aralikta-1110643115.html"
+   "https://anlatilaninotesi.com.tr/20261203/gorme-engelliler--yasadigi-sorunlara-kalici-cozum-bekliyor-biz-ise-3-aralikta-konusuyor-4-aralikta-1110643115.html",
+   "https://anlatilaninotesi.com.tr/20261203/enag-enflasyon-rakamlarini-acikladi-1110775902.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2514,15 +2514,6 @@
   ]
  },
  "recent_titles": [
-  "pentagonda sıcak saatler abd ve türkiyeden son dakika görüşmesi f35 için kritik mesaj",
-  "bu ürünler raflardan kaldırıldı zincir marketlerde satılıyordu",
-  "milli savunma bakanı güler abdli mevkidaşı hegseth ile pentagonda bir araya geldi",
-  "los angelesta şiddetli fırtına öncesi acil durum ilan edildi",
-  "kolombiyada askeri üsse iha saldırısı 1 ölü 6 yaralı",
-  "restorasyonu tamamlanan kilise ayinle açıldı",
-  "kâğıthane turan sokak tematikleştiriliyor",
-  "gazzede 3 yıl aradan sonra bir ilk",
-  "çindeki amerikan şirketlerine artan risklere karşı uyarı",
   "iran farklı yöntemler var abdnin uyguladığı kuşatma kesinlikle kırılacak",
   "türkiyeye ortaklık teklifi ulusal para birimi çağrısı",
   "çalışanlarına çingeneler sizi diyen patron gözaltına alındı",
@@ -4013,6 +4004,15 @@
   "bmw aralık 2026 fiyat listesi açıklandı 5 serisine zam geldi",
   "yunanistanda türkiye paniği apar topar suudi arabistanı aradı",
   "süper kupa 2026 maç takvimi maçlar ne zaman nerede oynanacak",
-  "nobel barış ödülü komitesinde törene günler kala dikkat çeken değişiklik"
+  "nobel barış ödülü komitesinde törene günler kala dikkat çeken değişiklik",
+  "altın madenciliğinde maliyet rekoru ons başına 1930 dolar",
+  "ankarada flört uygulaması tuzağı 80 bin liralık hesap çıkarıp otomobilini çektirdiler",
+  "umre anıları 1 kâbenin gölgesinde kalanlar",
+  "istanbulda iett otobüsü servis aracına çarptı çok sayıda yaralı var",
+  "altında dip görüldü mü uzman isim uyardı",
+  "galatasarayda 2 veda ayrılıklar kesinleşti",
+  "imfden suriye için çift haneli büyüme beklentisi",
+  "ispanyada sığınma başvuruları reddedilen göçmenlere yönelik polis operasyonu onlarca kişi kaçtı",
+  "enag enflasyon rakamlarını açıkladı"
  ]
 }
