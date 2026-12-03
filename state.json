@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/samsunda-kum-torbalarina-fotografini-yapistirip-netanyahuyu-yumrukladilar-h1587492",
    "https://www.ensonhaber.com/izleme-komisyonu-ilk-toplantisini-cuma-gunu-yapacak-h1587493",
    "https://www.ensonhaber.com/odtu-ekrem-imamogluna-diploma-veren-universite-ile-iliskilerini-asiya-aldi-h1587494",
    "https://www.ensonhaber.com/alperen-sengunden-toronto-raptors-karsisinda-double-double-h1587495",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sariyerde-gemide-mahsur-kalan-personeller-tahliye-ediliyor-h1587986",
    "https://www.ensonhaber.com/kizilay-bangladesteki-kamplarda-arakanli-ailelere-yardim-ulastiriyor-h1587987",
    "https://www.ensonhaber.com/vatandaslarin-tuketici-kredileri-yuzde-2-artti-h1587988",
-   "https://www.ensonhaber.com/cumhurbaskani-erdoganin-duygusal-anlari-h1587989"
+   "https://www.ensonhaber.com/cumhurbaskani-erdoganin-duygusal-anlari-h1587989",
+   "https://www.ensonhaber.com/hatay-aciklarinda-pes-pese-olusan-11-hortum-panik-yaratti-h1587990"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3681524-fenerbahce-gozunu-super-lig-ekiplerinin-forvetlerine-dikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681523-zimem-defteri",
-   "https://www.haber7.com/guncel/haber/3681525-kuralsizligi-yasam-bicimi-yapmis-zat-kurnazligin-sinirlarini-zorluyor",
-   "https://www.haber7.com/dunya/haber/3681526-kazakistanda-lokomotif-otobuse-carpti-gozunu-telefondan-ayirmadi-raylara-daldi",
    "https://www.haber7.com/guncel/haber/3681528-engelli-haklari-ve-erisilebilirlik-bakanligi",
    "https://www.haber7.com/dunya/haber/3681529-japonya-gec-kalmasinin-bedelini-pahali-odeyecek",
    "https://spor.haber7.com/galatasaray/haber/3681530-bilinmezlik-sona-erdi-victor-osimhenin-donus-maci-belli-oldu",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681996-ihracatta-tarihi-rekor-kirildi-kasim-ayinda-246-milyar-dolara-ulasti",
    "https://spor.haber7.com/fenerbahce/haber/3681995-deplasman-yasagi-kalkti-fenerbahce-trabzonspor-macinda-15-yillik-hasret-bitecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3681997-bakan-kacir-yillik-mal-ihracatinda-2877-milyar-dolara-ulasarak-rekor-kirdik",
-   "https://www.haber7.com/guncel/haber/3681992-son-dakika-ak-parti-sozcusu-omer-celikten-son-dakika-aciklamalar"
+   "https://www.haber7.com/guncel/haber/3681992-son-dakika-ak-parti-sozcusu-omer-celikten-son-dakika-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3681998-3-kilo-altin-calan-kaskli-soyguncular-konyada-yakalandi-goruntuler-ortaya-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681999-84-milyon-ton-yukle-turkiye-ikincisi-sehrin-ulke-ekonomisindeki-payi-dikkat-cekti",
+   "https://www.haber7.com/guncel/haber/3682000-alzheimer-kadin-is-yeri-zannettigi-spor-salonuyla-tekrar-hayata-baglandi",
+   "https://www.haber7.com/guncel/haber/3682001-gaziantep-buyuksehir-belediyesinden-41-noktada-corba-ikrami"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1983,7 +1983,6 @@
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/turkiyeden-karadaga-vize-hamlesi-muafiyet-sona-eriyor-1110629190.html",
    "https://anlatilaninotesi.com.tr/20261127/altinda-sert-dusus-sonrasi-dev-bankadan-yil-sonu-tahmini-1110629364.html",
    "https://anlatilaninotesi.com.tr/20261127/kasim-indirimindeki-alisveris-sepeti-aliskanliklari-degisti-yeni-trend-ne-1110629806.html",
    "https://anlatilaninotesi.com.tr/20261127/rusya-savunma-bakanligi-ukraynada-vurulan-hedefleri-acikladi-1110630224.html",
@@ -2482,7 +2481,8 @@
    "https://anlatilaninotesi.com.tr/20261203/abdli-yetkililer-ay-artik-bir-ulusal-guvenlik-onceligi-1110791298.html",
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-ve-fransanin-catismayi-uzatmak-istemesi-avrupa-emperyalizminin-cokusunun-bir-tezahurudur-1110791480.html",
    "https://anlatilaninotesi.com.tr/20261203/karaya-oturan-gemide-mahsur-kalan-personel-kurtariliyor-35-saat-sonra-karaya-cikti--1110792549.html",
-   "https://anlatilaninotesi.com.tr/20261203/bmden-yunanistan-ve-avrupaya-cagri-girite-ulasan-gocmenlere-destek-verin-1110792658.html"
+   "https://anlatilaninotesi.com.tr/20261203/bmden-yunanistan-ve-avrupaya-cagri-girite-ulasan-gocmenlere-destek-verin-1110792658.html",
+   "https://anlatilaninotesi.com.tr/20261203/egitimden-istihdama-engellilerin-cozum-bekleyen-sorunlari-1110792924.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2533,10 +2533,6 @@
   ]
  },
  "recent_titles": [
-  "israilde eisenkot koalisyon hükümeti için bennett ve lapid ile anlaştı",
-  "ouattaranın viral hareketi avrupaya yayıldı fbahçeli eski yıldızdan filistine destek",
-  "hindistanda kamyon ile yolcu otobüsü çarpıştı 26 ölü 12 yaralı",
-  "kura töreninde erdoğandan dikkat çeken hareket bir anda sahneye çağırdı",
   "ak partili belediye başkanı hayatını kaybetmişti yeni belediye başkanı belli oldu",
   "ersan şen yorumladı imamoğlu aday olabilir mi",
   "afaddan ankaralılara uyarı",
@@ -4032,6 +4028,10 @@
   "karaya oturan gemide mahsur kalan personel kurtarılıyor 35 saat sonra karaya çıktı",
   "bmden yunanistan ve avrupaya çağrı girite ulaşan göçmenlere destek verin",
   "son dakika ak parti sözcüsü ömer çelikten son dakika açıklamalar",
-  "alzheimer kadın iş yeri zannettiği spor salonuyla tekrar hayata bağlandı"
+  "alzheimer kadın iş yeri zannettiği spor salonuyla tekrar hayata bağlandı",
+  "gaziantep büyükşehir belediyesinden 41 noktada çorba ikramı",
+  "hatay açıklarında peş peşe oluşan 11 hortum panik yarattı",
+  "eğitimden istihdama engellilerin çözüm bekleyen sorunları",
+  "fonlara devre kesici sistem geliyor anormal artış ya da azalışlarda sistem kapanacak"
  ]
 }
