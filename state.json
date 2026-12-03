@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/warren-buffettin-160-milyar-dolarlik-serveti-vakiflara-aktarilacak-h1587459",
    "https://www.ensonhaber.com/deniz-otobusu-seferlerine-hava-engeli-iste-2-aralik-iptal-listesi-h1587460",
    "https://www.ensonhaber.com/openaiin-yapay-zeka-modeli-ingilterenin-en-zorlu-siber-guvenlik-testini-5-saatte-tamamladi-h1587461",
    "https://www.ensonhaber.com/omer-celik-bati-seriadaki-kilise-saldirilarini-kinadi-h1587462",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/konyada-karli-yolda-mahsur-kalan-alman-turist-kurtarildi-h1587953",
    "https://www.ensonhaber.com/evinde-bir-barinak-kurdu-yardim-icin-kapisini-caliyorlar-h1587954",
    "https://www.ensonhaber.com/elektrikli-volvo-ex60in-turkiye-fiyati-aciklandi-h1587955",
-   "https://www.ensonhaber.com/sivassporda-futbolcular-3-gun-sonra-idmana-cikti-h1587956"
+   "https://www.ensonhaber.com/sivassporda-futbolcular-3-gun-sonra-idmana-cikti-h1587956",
+   "https://www.ensonhaber.com/le-penden-filistin-karari-iktidara-gelirse-tanimayi-geri-cekecek-h1587957"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681483-israilde-sicak-gelisme-eisenkot-yeni-karari-duyuracak-netanyahu-icin-geri-sayim-basladi",
    "https://www.haber7.com/guncel/haber/3681457-atki-ve-bereleri-cikarin-istanbulda-kar-icin-bu-geceye-dikkat-valilik-devreye-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681484-spkdan-26-fon-icin-yeni-karar-yeniden-alim-satima-acildi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681485-super-lig-ekibi-kupada-golculeriyle-turladi-son-bolumde-acildilar",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681956-turk-telekom-surdurulebilirlik-alanindaki-kuresel-liderligini-pekistirdi",
    "https://www.haber7.com/dunya/haber/3681957-suudi-arabistanda-tatbikatta-kaza-olu-ve-yaralilar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3681960-merkez-bankasi-rezervleri-1367-milyar-dolar-oldu",
-   "https://www.haber7.com/guncel/haber/3681959-ankara-ve-cevre-illerde-hissedilen-deprem-meydana-geldi"
+   "https://www.haber7.com/guncel/haber/3681959-ankara-ve-cevre-illerde-hissedilen-deprem-meydana-geldi",
+   "https://www.haber7.com/guncel/haber/3681959-son-dakika-corumda-55-buyuklugunde-deprem-cevre-illerden-de-hissedildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1976,10 +1976,10 @@
    "https://www.mynet.com/magazin/haysiyet-12-bolum-2-fragman-izle-final-olmasin-130100608254",
    "https://www.mynet.com/magazin/ataturk-sozleri-tepki-cekmisti-hakan-bilgin-den-ozur-gecikmedi-130100608257",
    "https://www.mynet.com/magazin/konusanlar-a-konuk-olan-gemici-kan-dondurdu-olen-arkadaslarini-buzluga-koyup-130100608251",
-   "https://www.mynet.com/magazin/mika-can-raun-sevgilisinden-ayrildi-cok-sukur-askimiz-bitti-130100608260"
+   "https://www.mynet.com/magazin/mika-can-raun-sevgilisinden-ayrildi-cok-sukur-askimiz-bitti-130100608260",
+   "https://www.mynet.com/magazin/artik-buyuk-beden-model-degil-hayley-hasselhoff-resmen-eridi-130100608263"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/trabzonspor-cska-sofyaya-karsi-2-1-kazandi-1110624988.html",
    "https://anlatilaninotesi.com.tr/20261127/serdal-adali-gurcistan-polisinin-cok-dengesiz-ve-suursuzca-orantisizca-bir-mudahalesi-vardi-1110625087.html",
    "https://anlatilaninotesi.com.tr/20261127/dmitriyev-biden-yonetimi-sosyal-medyayi-silah-olarak-kullandi-1110625440.html",
    "https://anlatilaninotesi.com.tr/20261127/bddk-baskanligina-yusuf-kenan-bagir-atandi-1110625622.html",
@@ -2478,7 +2478,8 @@
    "https://anlatilaninotesi.com.tr/20261203/abdde-camiye-saldiri-kuran-i-kerim-yakildi-girise-olu-domuzlar-birakildi-1110788076.html",
    "https://anlatilaninotesi.com.tr/20261203/erdogan-engellilerin-hicbir-ayrimciliga-ugramadan-sosyal-hayata-katilmasi-icin-ne-gerekiyorsa-1110788017.html",
    "https://anlatilaninotesi.com.tr/20261203/abd-kurdistan-bolgesini-feda-ediyor-irakta-yaptiklarini-suriyede-de-yaptilar-1110788419.html",
-   "https://anlatilaninotesi.com.tr/20261203/ankarada-hissedilen-deprem-meydana-geldi-1110788639.html"
+   "https://anlatilaninotesi.com.tr/20261203/ankarada-hissedilen-deprem-meydana-geldi-1110788639.html",
+   "https://anlatilaninotesi.com.tr/20261203/kutle-cekimi-entropiden-mi-doguyor-einstein-ile-kuantum-fizigini-bulusturan-yeni-teori-1110788773.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2528,11 +2529,6 @@
   ]
  },
  "recent_titles": [
-  "eihracat desteğine yüzde 50 sınırı",
-  "hakan bilgin atatürkle ilgili sözlerine açıklık getirdi yanlış anlaşıldı",
-  "dokunulmazlık dosyaları ne zaman görüşülecek",
-  "toyotanın çin için hazırladığı ilk menzil uzatıcılı suv highlander 9x",
-  "sedec 2026 başladı türkiye savunma sanayisinde seri üretim dönemine girdi",
   "zeytinburnunda 6 katlı binanın çatısında yangın",
   "yasemin yalçının eşi ilyas ilbey için uygun donör bulundu nakil gerçekleşti",
   "milli eğitim akademisine sözleşmeli eğitim personeli alımı için kılavuz yayımlandı",
@@ -4027,6 +4023,11 @@
   "istanbulda uyuşturucu operasyonu 1 ayda 2 ton uyuşturucu ele geçirildi",
   "sivassporda futbolcular 3 gün sonra idmana çıktı",
   "mika can raun sevgilisinden ayrıldı çok şükür aşkımız bitti",
-  "artık büyük beden model değil hayley hasselhoff resmen eridi"
+  "artık büyük beden model değil hayley hasselhoff resmen eridi",
+  "son dakika çorumda 55 büyüklüğünde deprem çevre illerden de hissedildi",
+  "bakan bak down futsal milli takımı ile farkındalık maçında sahaya çıktı",
+  "le penden filistin kararı iktidara gelirse tanımayı geri çekecek",
+  "beşiktaşta samsunspor maçı hazırlıkları başladı",
+  "kütle çekimi entropiden mi doğuyor einstein ile kuantum fiziğini buluşturan yeni teori"
  ]
 }
