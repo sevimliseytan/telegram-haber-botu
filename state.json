@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/guney-korede-yangin-felaketi-53-futbol-sahasi-buyuklugunde-alan-yandi-h1587275",
-   "https://www.ensonhaber.com/guney-kore-lideri-leeden-agir-suclara-sartli-tahliyesiz-muebbet-hapis-onerisi-h1587277",
-   "https://www.ensonhaber.com/istanbul-merkezli-6-ilde-uyusturucu-operasyonu-26-gozalti-h1587278",
-   "https://www.ensonhaber.com/bursada-bosanma-asamasindaki-esinin-bulundugu-eve-satirla-saldiran-h1587276",
    "https://www.ensonhaber.com/istanbula-karla-karisik-yagmur-geliyor-h1587279",
    "https://www.ensonhaber.com/israil-gazzede-sari-hat-boyunca-hendek-ve-bariyer-kurdu-h1587280",
    "https://www.ensonhaber.com/mercedesten-elektrikli-otomobillere-sahte-egzoz-alev-efekti-ve-patlama-sesi-geliyor-h1587282",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/trafik-cezalarinda-taksit-donemi-genisletildi-72-aya-kadar-vade-h1587769",
    "https://www.ensonhaber.com/abdde-yeni-covid-19-varyanti-vakalari-artiriyor-h1587770",
    "https://www.ensonhaber.com/mason-greenwood-emre-belozoglunun-tarzi-bana-daha-uygun-h1587771",
-   "https://www.ensonhaber.com/netanyahudan-eisenkota-uzattigim-elim-hala-havada-h1587772"
+   "https://www.ensonhaber.com/netanyahudan-eisenkota-uzattigim-elim-hala-havada-h1587772",
+   "https://www.ensonhaber.com/abdde-saldiri-tipi-silah-yasaklari-kalkabilir-h1587773",
+   "https://www.ensonhaber.com/edirnede-otomobil-karda-oynayanlarin-arasina-daldi-h1587774",
+   "https://www.ensonhaber.com/yozgatta-egitime-ara-verildi-h1587775",
+   "https://www.ensonhaber.com/jose-mourinhodan-arda-guler-sorusuna-olay-cevap-h1587776"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681340-fed-oncesi-piyasalar-icin-dikkat-ceken-tahmin",
    "https://ekonomi.haber7.com/ekonomi/haber/3681341-bakan-yumakli-acikladitohum-ureticilerine-yeni-destek-geliyor",
    "https://www.haber7.com/dunya/haber/3681342-abd-polisinin-sert-mudahalesi-tepki-cekti",
    "https://www.haber7.com/guncel/haber/3681343-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari-duzenlemeyi-iptal-etti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3681804-son-soz-trumpta-100-senator-de-evet-dedi-senatodan-epstein-karari",
    "https://www.haber7.com/guncel/haber/3681805-kursad-oguz-havalimaninda-gozaltina-alindi",
    "https://www.haber7.com/dunya/haber/3681806-turkiye-s-400leri-kime-satacak-yunan-basini-3-ulkenin-adini-verdi",
-   "https://www.haber7.com/guncel/haber/3681807-sahte-diploma-olayinda-carpici-itiraf-ben-tasidim"
+   "https://www.haber7.com/guncel/haber/3681807-sahte-diploma-olayinda-carpici-itiraf-ben-tasidim",
+   "https://www.haber7.com/guncel/haber/3681819-ikinci-diploma-degil-ikinci-diploma-skandali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2513,9 +2513,6 @@
   ]
  },
  "recent_titles": [
-  "barış alper yılmaz hedefimiz hep şampiyonluk",
-  "dusan vlahovic gollerim 3 puanı getirsin istiyorum",
-  "derbinin önüne geçen pozisyonlar iki kez penaltı beklediler",
   "vincenzo italiano hatadan sonra ölebilirdik",
   "güney korede yapay zeka üretimi şarkı birincilik elde etti",
   "radyo 7nin acı günü kaan özdemir hayatını kaybetti",
@@ -4012,6 +4009,9 @@
   "netanyahudan eisenkota uzattığım elim hala havada",
   "abdde saldırı tipi silah yasakları kalkabilir",
   "edirnede otomobil karda oynayanların arasına daldı",
-  "yozgatta eğitime ara verildi"
+  "yozgatta eğitime ara verildi",
+  "ikinci diploma değil ikinci diploma skandalı",
+  "jose mourinhodan arda güler sorusuna olay cevap",
+  "enflasyon verisi öncesi piyasalar"
  ]
 }
