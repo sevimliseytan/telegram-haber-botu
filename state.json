@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/koc-holdingin-yeni-ceosu-ozgur-burak-akkol-h1587308",
    "https://www.ensonhaber.com/konya-buyuksehirden-11-milyar-liralik-dev-cevre-yatirimi-h1587309",
    "https://www.ensonhaber.com/istanbulda-uyusturucuyu-yere-atip-kacmaya-calisti-polis-tarafindan-yakalandi-h1587310",
    "https://www.ensonhaber.com/goztepe-ic-sahada-kazanmakta-zorlaniyor-h1587311",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-h1587802",
    "https://www.ensonhaber.com/bursada-otomobil-takla-atti-2-yarali-81161-h1587803",
    "https://www.ensonhaber.com/marketlerden-posetlere-zam-talebi-fiyati-yuzde-200-artsin-h1587804",
-   "https://www.ensonhaber.com/eyupspordan-besiktas-ve-galatasaray-maclari-icin-talep-h1587805"
+   "https://www.ensonhaber.com/eyupspordan-besiktas-ve-galatasaray-maclari-icin-talep-h1587805",
+   "https://www.ensonhaber.com/bursada-doner-bicakli-kavga-kamerada-h1587806"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681000-ortodoks-dunyasi-karisti-patrikler-istanbulda-birbirine-girdi",
    "https://www.haber7.com/guncel/haber/3681356-81-ilde-sahte-tibbi-urunler-operasyonu-2-bin-549-is-yeri-denetlendi",
    "https://www.haber7.com/guncel/haber/3681357-otomobilin-uzerinde-dev-kayalar-panik-yaratti-gercek-bambaska-cikti",
    "https://www.haber7.com/guncel/haber/3681358-cumhurbaskanligi-ahlat-kulliyesinin-kapilari-ogrencilere-acildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3681836-tuketiyorsaniz-birakin-8-buyuk-tehlike-cikti-vucuda-zarar-veriyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681837-turkiye-suriye-ve-urdun-arasinda-demiryolu-mutabakati",
    "https://www.haber7.com/yasam/haber/3681838-kombiyi-acmadi-esine-harclik-vermedi-yargitay-cimri-kocayi-tam-kusurlu-buldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681839-irakta-kamu-malini-yagmalayanlar-teshir-edilecek"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681839-irakta-kamu-malini-yagmalayanlar-teshir-edilecek",
+   "https://www.haber7.com/siyaset/haber/3681840-seytanin-bile-aklina-gelmez"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1963,10 +1963,10 @@
    "https://www.mynet.com/magazin/emily-ratajkowski-nin-fit-kalma-sirri-ortaya-cikti-kahvaltida-kruvasan-yerine-bakin-ne-yiyor-130100608194",
    "https://www.mynet.com/magazin/iddiali-sahneleri-gundem-olmustu-rivals-3-sezonuyla-geri-donecek-mi-130100608197",
    "https://www.mynet.com/magazin/unlu-rapci-eypio-15-kilo-verdi-son-hali-ortaya-cikti-130100608203",
-   "https://www.mynet.com/magazin/baskalarinin-hayati-10-bolum-2-tanitim-final-yakismadi-130100608206"
+   "https://www.mynet.com/magazin/baskalarinin-hayati-10-bolum-2-tanitim-final-yakismadi-130100608206",
+   "https://www.mynet.com/magazin/ulkeyi-terk-edip-dubai-ye-yerlesmisti-engin-altan-duzyatan-o-teklife-hayir-diyemedi-130100608215"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/yok-duyurdu-ogrenci-affi-icin-yeni-karar--1110614550.html",
    "https://anlatilaninotesi.com.tr/20261126/fransada-polisler-greve-gitti-ulke-genelinde-protestolar-basladi-1110606130.html",
    "https://anlatilaninotesi.com.tr/20261126/irakta-yeni-sinir-duzenlemesi-resmi-olmayan-tum-gecisler-kapatiliyor-1110611871.html",
    "https://anlatilaninotesi.com.tr/20261126/israilden-gazzeye-yeni-saldiri-tehdidi-bir-milyon-filistinli-yerinden-edilebilir-1110613592.html",
@@ -2465,7 +2465,8 @@
    "https://anlatilaninotesi.com.tr/20261203/abdde-rus-gazeteci-gozaltina-alindi-abd-disisleri-bakanligina-nota-gonderildi-1110775159.html",
    "https://anlatilaninotesi.com.tr/20261203/gorme-engelliler--yasadigi-sorunlara-kalici-cozum-bekliyor-biz-ise-3-aralikta-konusuyor-4-aralikta-1110643115.html",
    "https://anlatilaninotesi.com.tr/20261203/enag-enflasyon-rakamlarini-acikladi-1110775902.html",
-   "https://anlatilaninotesi.com.tr/20261203/arjantinli-tarihci-kleimans-avrupali-liderler-rusya-konusunda-tarihten-ders-almiyor-1110776161.html"
+   "https://anlatilaninotesi.com.tr/20261203/arjantinli-tarihci-kleimans-avrupali-liderler-rusya-konusunda-tarihten-ders-almiyor-1110776161.html",
+   "https://anlatilaninotesi.com.tr/20261203/istanbul-bogazi-donar-mi-uzmani-acikladi-akomdan-yeni-uyari-geldi-firtina-ile-kuvvetli-kar-yagisi-1110777024.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2514,19 +2515,6 @@
   ]
  },
  "recent_titles": [
-  "şanlıurfada kanlı pusu kurşun yağdırdılar hayatını kaybetti",
-  "istanbul beykozda trafikte kavga eden sürücülere 360 bin lira ceza kesildi",
-  "vali tülaya hüzünlü veda halk gözyaşları ve alkışlarla uğurladı",
-  "kışın sert yüzü ortaya çıktı 18 il için alarm verildi",
-  "karşıya geçecekler dikkat istanbulda iptal edilen vapur seferleri açıklandı",
-  "israilliler kiliseyi ateşe verdi",
-  "galada talihsiz anlar su kutlunun elbisesi koptu",
-  "gaziantepte park halindeki tıra çarpan tırın sürücüsü öldü",
-  "son dakika haberi benzin ve motorine ötv zammı yeni fiyatlar belli oldu",
-  "tapuda yeni dönem bugün başlıyor para transferi değişiyor",
-  "türkiye ekonomisinde gözler saat 1000a çevrildi büyüme verileri açıklanacak",
-  "eğitime yoğun kar engeli 1 ilde ve 3 ilçede okullar tatil edildi",
-  "demet şenerin gurur gözyaşları oğlu ömere sarılıp ağladı",
   "evinin güvenliğine kadar geldiler danla bilicin evine izinsiz girmeye çalıştılar",
   "ziraat bankası ambleminin tasarımcısı vefat etti",
   "kurtulmuştan izleme komisyonu için kritik takvim açıklaması",
@@ -4013,6 +4001,19 @@
   "marketlerden poşetlere zam talebi fiyatı yüzde 200 artsın",
   "arjantinli tarihçi kleimans avrupalı liderler rusya konusunda tarihten ders almıyor",
   "irakta kamu malını yağmalayanlar teşhir edilecek",
-  "eyüpspordan beşiktaş ve galatasaray maçları için talep"
+  "eyüpspordan beşiktaş ve galatasaray maçları için talep",
+  "şeytanın bile aklına gelmez",
+  "brent petrol 95 doların altında",
+  "bursada döner bıçaklı kavga kamerada",
+  "batmanda iki grup arasında çıkan kavga ölümle bitti",
+  "bursada yanan araçtan canını zor kurtardı gözyaşlarına boğuldu",
+  "ibb yöneticisi erhan karaalın kaçırılmasında zanlılar hakim karşısında",
+  "instagramda yeni dönem yapay zeka etiketi koymayan hesapların erişimi kısılacak",
+  "aydında 25 düzensiz göçmen ile 3 organizatör yakalandı",
+  "rojin tufandan eşi ozan tufanın muçiyi tebrik ettiği kareye esprili yorum",
+  "halk tv soruşturması ebru baki ve gözde şeker ifadeye çağrıldı",
+  "bitliste pancar hasadı devam ediyor",
+  "ülkeyi terk edip dubaiye yerleşmişti engin altan düzyatan o teklife hayır diyemedi",
+  "istanbul boğazı donar mı uzmanı açıkladı akomdan yeni uyarı geldi fırtına ile kuvvetli kar yağışı geliyor"
  ]
 }
