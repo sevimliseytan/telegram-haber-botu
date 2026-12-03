@@ -253,12 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ilham-aliyevden-donald-trumpa-portreli-hali-hediyesi-h1587387",
-   "https://www.ensonhaber.com/sivasta-kar-yagisi-etkili-oldu-30960-h1587388",
-   "https://www.ensonhaber.com/karsta-otomobilin-arkasina-bagli-halatla-snowboard-yapti-h1587389",
-   "https://www.ensonhaber.com/mardinde-kaldirimda-yuruyen-2-kisi-darbedildi-h1587390",
-   "https://www.ensonhaber.com/donald-trumptan-1-milyon-dolari-askin-avukatlik-masrafi-talep-edildi-h1587391",
-   "https://www.ensonhaber.com/beyaz-ortu-ankarada-baskentte-kar-yagisi-basladi-h1587392",
    "https://www.ensonhaber.com/istanbulda-bin-95-evsiz-vatandas-otellere-yerlestirildi-h1587393",
    "https://www.ensonhaber.com/ece-unerden-siyah-poset-aciklamasi-muhasebenin-kabaligi-h1587394",
    "https://www.ensonhaber.com/spk-26-yatirim-fonunun-yeniden-alim-ve-satima-acildigini-duyurdu-h1587395",
@@ -752,7 +746,13 @@
    "https://www.ensonhaber.com/mehmet-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-h1587881",
    "https://www.ensonhaber.com/antalyada-silahli-kuyumcu-soygunu-guvenlik-kamerasina-yansidi-h1587882",
    "https://www.ensonhaber.com/msb-haftalik-basin-bilgilendirme-toplantisi-duzenledi-19766-h1587883",
-   "https://www.ensonhaber.com/abdde-camiye-saldiri-kuran-i-kerim-yakip-girisine-domuz-lesleri-biraktilar-h1587884"
+   "https://www.ensonhaber.com/abdde-camiye-saldiri-kuran-i-kerim-yakip-girisine-domuz-lesleri-biraktilar-h1587884",
+   "https://www.ensonhaber.com/mekke-ve-medineyi-3-ayda-130-milyon-musluman-ziyaret-etti-h1587885",
+   "https://www.ensonhaber.com/burdurda-esini-bicaklayan-kadin-gozaltinda-h1587886",
+   "https://www.ensonhaber.com/nevsehirde-buzlanma-kazaya-neden-oldu-h1587887",
+   "https://www.ensonhaber.com/bitcoin-ve-ethereum-kasimda-degerlerinin-dortte-birini-kaybetti-h1587888",
+   "https://www.ensonhaber.com/busra-develinin-davet-tarzi-begeni-topladi-h1587889",
+   "https://www.ensonhaber.com/antalyada-okul-binasi-icin-sahte-deprem-raporu-hazirlayan-muhendis-tutuklandi-h1587890"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681422-antalyada-ayni-gun-iki-mevsim-zirvede-kar-sahilde-deniz-keyfi",
    "https://www.haber7.com/guncel/haber/3681426-canakkalede-feribot-seferlerine-firtina-engeli",
    "https://www.haber7.com/teknoloji/haber/3681427-vodafone-business-odeabankin-dijital-altyapisini-guclendirdi",
    "https://www.haber7.com/guncel/haber/3681429-zincirleme-kazadan-kahreden-haber-1-kisi-oldu-2-kisi-yaralandi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3681892-gsaray-ali-sansalanin-pesini-birakmiyor-dursun-ozbek-isyan-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681893-savunma-bankasinin-sektorun-finansman-ihtiyacina-cozum-sunmasi-bekleniyor",
    "https://www.haber7.com/guncel/haber/3681894-msbden-bakan-gulerin-abd-temaslarina-iliskin-aciklama-s-400-f-35-ve-f-16-mesaji",
-   "https://www.haber7.com/guncel/haber/3681895-marketten-aldigi-maydanoz-bir-ailenin-sonu-oluyordu-yedikleri-an-konusamadilar"
+   "https://www.haber7.com/guncel/haber/3681895-marketten-aldigi-maydanoz-bir-ailenin-sonu-oluyordu-yedikleri-an-konusamadilar",
+   "https://www.haber7.com/guncel/haber/3681896-suc-orgutu-elebasi-alaettin-onur-cavusoglu-sirbistanda-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2522,10 +2522,6 @@
   ]
  },
  "recent_titles": [
-  "amasyada okul çıkışı yola savrulan öğrenci ölümden döndü",
-  "gram gümüş 7120 seviyesine fırladı işte yeni alış ve satış rakamları",
-  "erzurumda kar nedeniyle 583 köyün yolu kapandı",
-  "bitcoin yeniden yükselişe geçti riskler devam ediyor",
   "googledan yeni gizlilik ayarı arama geçmişiniz yapay zeka eğitiminde kullanılmayacak",
   "otogaza indirim geliyor",
   "kanada değil kastamonu dünyanın en derin ikinci kanyonuna komşu doğa harikası loç vadisi",
@@ -4021,6 +4017,10 @@
   "burdurda eşini bıçaklayan kadın gözaltında",
   "nevşehirde buzlanma kazaya neden oldu",
   "büşra develinin davet tarzı beğeni topladı",
-  "yeraltı 25 bölümde sultanın hamilelik haberi ortalığı karıştırdı seyirci ikiye bölündü"
+  "yeraltı 25 bölümde sultanın hamilelik haberi ortalığı karıştırdı seyirci ikiye bölündü",
+  "suç örgütü elebaşı alaettin onur çavuşoğlu sırbistanda yakalandı",
+  "engelsiz şehir için tek başına rampa yetmiyor uzman isim eksikleri sıraladı",
+  "antalyada okul binası için sahte deprem raporu hazırlayan mühendis tutuklandı",
+  "hürmüz boğazında bir petrol tankeri daha mayına çarptı"
  ]
 }
