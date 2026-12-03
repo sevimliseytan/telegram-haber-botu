@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/applein-yeni-red-urunleri-turkiyede-satisa-cikti-iste-fiyatlari-h1587499",
-   "https://www.ensonhaber.com/taksit-gecikmesinde-kalan-borcun-tamami-icin-en-az-30-gun-sure-taninmali-h1587500",
    "https://www.ensonhaber.com/bursada-is-yerinin-yandigini-gorunce-sinir-krizi-gecirdi-h1587501",
    "https://www.ensonhaber.com/istanbulda-akomdan-7b-ilceye-uyari-h1587502",
    "https://www.ensonhaber.com/2027-uefa-uluslar-ligi-finallerinin-ev-sahibi-belirlenecek-h1587503",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/nevsehirdeki-trafik-kazasinda-uzman-cavus-ali-kandemir-sehit-oldu-h1587993",
    "https://www.ensonhaber.com/bursada-bulduklari-cuzdani-kameraya-gosterip-sahibine-ulasmasini-saglayan-gencler-odullend-h1587994",
    "https://www.ensonhaber.com/corumdaki-deprem-kastamonuda-panige-neden-oldu-h1587995",
-   "https://www.ensonhaber.com/corumda-55lik-depremin-siddeti-kamerada-h1587996"
+   "https://www.ensonhaber.com/corumda-55lik-depremin-siddeti-kamerada-h1587996",
+   "https://www.ensonhaber.com/emin-pazarci-ve-kizinin-ensonhaber-rahatsizligi-cakarlariyla-gundeme-gelmislerdi-h1587997",
+   "https://www.ensonhaber.com/edirnede-6-kilo-800-gram-skunk-ele-gecirdi-bulgar-supheli-tutuklandi-h1587998"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681537-yuzde-90-yerli-sar-6-turk-muhendislerden-enkaz-altinda-hayat-kurtaracak-teknoloji",
    "https://www.haber7.com/dunya/haber/3681536-oscar-odullu-ingiliz-aktor-michael-caine-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681538-serbest-piyasada-doviz-acilis-fiyatlari",
    "https://www.haber7.com/saglik/haber/3681539-uzman-isim-uyardi-cocuklarda-bilincsiz-vitamin-tavsiyesi-riski",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682005-abdde-issizlik-maasi-basvurulari-azaldi",
    "https://www.haber7.com/siyaset/haber/3681983-sirbistanda-yeni-yonetimin-onundeki-iki-kritik-sinav-turkiye-ve-israil",
    "https://spor.haber7.com/turkiye-kupasi/haber/3682006-son-dakika-turkiye-kupasinda-surpriz-sonuc-2-lig-lideri-super-lig-ekibini-eledi",
-   "https://www.haber7.com/dunya/haber/3682008-taylandda-avmye-saldiri-hamile-kadin-hayatini-kaybetti"
+   "https://www.haber7.com/dunya/haber/3682008-taylandda-avmye-saldiri-hamile-kadin-hayatini-kaybetti",
+   "https://www.haber7.com/guncel/haber/3682010-vali-abdullah-koklu-tokata-gozyaslariyla-veda-etti-beni-unutmayin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2534,10 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "rıdvan dilmenden fenerbahçe için olay tahmin emre belözoğluna açık açık söyledi",
-  "mma dünyasının acı kaybı nakavt sonrası hayatını kaybetti",
-  "çorumda komşusuna üşüdüğünü söyleyen adam evinde ölü bulundu",
-  "susuz yaz kimin eseri konusu nedir susuz yazın uyarlandığı hikaye",
   "ücreti açıklandı ev alıp satacaklar dikkat herkes için zorunlu oldu",
   "filo jet faciasından aylar sonra mezar açıldı cenazelerin karıştığı iddiası",
   "konya büyükşehir belediyespor durdurulamıyor 12 maçta 12 galibiyet",
@@ -4033,6 +4029,10 @@
   "abdnin karşısına kafkasyada kim çıkacak",
   "taylandda avmye saldırı hamile kadın hayatını kaybetti",
   "çorumda 55lik depremin şiddeti kamerada",
-  "emin pazarcı ve kızının ensonhaber rahatsızlığı çakarlarıyla gündeme gelmişlerdi"
+  "emin pazarcı ve kızının ensonhaber rahatsızlığı çakarlarıyla gündeme gelmişlerdi",
+  "vali abdullah köklü tokata gözyaşlarıyla veda etti beni unutmayın",
+  "ilahiyatçı prof dr yusuf ziya kavakçı vefat etti",
+  "uşakta uyuşturucu operasyonunda 13 şüpheli tutuklandı",
+  "edirnede 6 kilo 800 gram skunk ele geçirdi bulgar şüpheli tutuklandı"
  ]
 }
