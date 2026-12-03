@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kirikkalede-alev-alan-otomobil-demir-yiginina-dondu-h1587416",
-   "https://www.ensonhaber.com/boluda-park-halindeki-araca-silahli-saldiri-h1587417",
-   "https://www.ensonhaber.com/katar-ile-suudi-arabistan-arasinda-savunma-isbirligi-anlasmasi-imzalandi-h1587418",
-   "https://www.ensonhaber.com/danla-bilicin-evine-not-birakan-kisi-belli-oldu-sen-rezil-oldun-h1587419",
    "https://www.ensonhaber.com/canakkale-bogazinda-karaya-oturan-tanker-kurtarildi-h1587420",
    "https://www.ensonhaber.com/ilker-aksum-55-yasinda-ailesiyle-kutladi-h1587421",
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-75e-ulasti-98186-h1587422",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/edirnede-500e-yakin-muhendisin-yetismesine-katki-sagladi-h1587910",
    "https://www.ensonhaber.com/istanbulu-dinliyoruz-programinin-8inci-bulusmasi-kagithanede-gerceklesti-h1587911",
    "https://www.ensonhaber.com/istanbulda-sahte-siteyle-191-kisiyi-76-milyon-dolandirdilar-eglence-mekani-goruntuleri-ort-h1587905",
-   "https://www.ensonhaber.com/kuresel-havacilikta-kriz-maliyetinin-104-milyar-dolari-bulacak-h1587912"
+   "https://www.ensonhaber.com/kuresel-havacilikta-kriz-maliyetinin-104-milyar-dolari-bulacak-h1587912",
+   "https://www.ensonhaber.com/ozbekistan-cumhurbaskani-mirziyoyevden-turan-onerisi-h1587913",
+   "https://www.ensonhaber.com/ormanin-icine-galeri-gibi-garaj-yaptirdi-catisina-cikan-da-alt-katina-inen-de-sasiriyor-h1587914",
+   "https://www.ensonhaber.com/emre-belozoglu-sabah-namazi-sonrasi-goruntulendi-h1587915",
+   "https://www.ensonhaber.com/emily-ratajkowski-fit-kalma-sirri-sasirtti-h1587916"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681445-jose-mourinhodan-taraftarlara-tepki-arda-guler-dokunulmaz-degil",
-   "https://spor.haber7.com/futbol/haber/3681443-ali-koc-premier-ligde-9-sampiyonlugu-olan-takimi-satin-aliyor-iddiasi",
    "https://www.haber7.com/dunya/haber/3681446-irak-basbakani-ali-ez-zeydi-ile-trump-arasinda-kritik-gorusme",
    "https://ekonomi.haber7.com/ekonomi/haber/3681447-fon-krizinde-son-dakika-gelismesi-13-kisi-mahkemeye-sevk-edildi",
    "https://www.haber7.com/dunya/haber/3681448-abden-bekleme-surelerini-azaltacak-hamle-sinir-gecislerinde-dijital-kolaylik",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3679097-suyunu-sikip-icin-damar-sertligini-engelliyor-tansiyona-iyi-geliyor",
    "https://spor.haber7.com/diger-branslar/haber/3681912-kerem-kazazin-turkiye-ralli-sampiyonasindaki-ust-uste-ucuncu-zaferi-kutlandi",
    "https://www.haber7.com/dunya/haber/3681913-gokyuzunun-otesinde-yeni-cephe-devletler-yorungede-silahlaniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681914-turk-is-asgari-ucret-icin-toplaniyor-gorusmelere-katilacaklar-mi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681914-turk-is-asgari-ucret-icin-toplaniyor-gorusmelere-katilacaklar-mi",
+   "https://www.haber7.com/kultur/haber/3681915-kuzey-egeyi-dunyaya-tanitacak-go-turkiye-mini-dizisi-tell-me-troy-izleyiciyle-bulustu",
+   "https://spor.haber7.com/basketbol/haber/3681916-adem-bonadan-double-double-76ers-16-sayi-farkla-kazandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2523,11 +2523,6 @@
   ]
  },
  "recent_titles": [
-  "belçikadan kritik tavsiye evde nakit bulundurun",
-  "toprak gaspçılarının işkencesi kamerada filistinli olsaydık bizi kesin öldürmüşlerdi",
-  "rıdvan dilmen en fazla 25 dakika oynar dedi ve osimhenin döneceği maçı açıkladı",
-  "25 çeyrektir kesintisiz büyüme bakan bolattan 1 trilyon 762 milyar dolar açıklaması",
-  "altın yatırımcısının yüzü üç aydır gülmüyor",
   "vatandaşlar bisiklet ve patenleriyle sokaklara çıktı",
   "nvidiadan israile yapay zeka fabrikası kurma kararı",
   "italyan sporcu kürsüde filistin için yaptığı hareketle gönülleri kazandı",
@@ -4022,6 +4017,11 @@
   "küresel havacılıkta kriz maliyetinin 104 milyar doları bulacak",
   "özbekistan cumhurbaşkanı mirziyoyevden turan önerisi",
   "ormanın içine galeri gibi garaj yaptırdı çatısına çıkan da alt katına inen de şaşırıyor",
-  "emre belözoğlu sabah namazı sonrası görüntülendi"
+  "emre belözoğlu sabah namazı sonrası görüntülendi",
+  "adem bonadan doubledouble 76ers 16 sayı farkla kazandı",
+  "emre belözoğlunun eyüpsultandaki sabah namazı sonrası geleneği",
+  "emily ratajkowski fit kalma sırrı şaşırttı",
+  "gram altın değeri 6 bin lirayı geçti",
+  "amasyada strafor köpük yüklü tır devrildi 1 yaralı"
  ]
 }
