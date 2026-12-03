@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-90-milyon-liralik-3-ayri-dolandiricilik-olayinda-9-tutuklama-h1587517",
    "https://www.ensonhaber.com/biri-ela-biri-emine-yasemin-ergenenin-kizlari-son-halleriyle-gundemde-h1587518",
    "https://www.ensonhaber.com/denizlide-ucurumdan-yuvarlanan-kepcenin-operatoru-yaralandi-h1587519",
    "https://www.ensonhaber.com/duzcede-otomobil-kanala-uctu-2si-cocuk-4-yarali-h1587520",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/turkiyeden-suudi-arabistandaki-kazada-olen-suriyeli-askeri-personel-icin-bassagligi-h1588011",
    "https://www.ensonhaber.com/gss-borclarinin-silinmesini-ongoren-kanun-teklifi-tbmmde-kabul-edildi-h1588012",
    "https://www.ensonhaber.com/anthony-taylor-besiktas-galatasaray-derbisindeki-tartismali-pozisyonlari-degerlendirdi-h1588013",
-   "https://www.ensonhaber.com/bursada-cikan-tartismada-oglunu-olduren-baba-tutuklandi-h1588014"
+   "https://www.ensonhaber.com/bursada-cikan-tartismada-oglunu-olduren-baba-tutuklandi-h1588014",
+   "https://www.ensonhaber.com/batmanda-insaatin-7nci-katindan-dusen-isci-yasamini-yitirdi-h1588015"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3681566-trabzonsporun-yildizi-kenanla-takim-arkadasi-olabilir-bircok-kulup-siraya-girdi",
    "https://www.haber7.com/dunya/haber/3681569-elon-musk-er-ya-da-gec-birileri-yapay-zekaya-tapacak",
    "https://spor.haber7.com/besiktas/haber/3681568-buyuk-dusan-vlahovic-pismanligi",
    "https://www.haber7.com/siyaset/haber/3681572-chp-mi-yeni-parti-mi-sinem-dedetas-kararini-verdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682035-el-salvador-askerleriyle-beraber-haitide-cetelere-buyuk-darbe-daha-yeni-basliyoruz",
    "https://www.haber7.com/guncel/haber/3682036-mim-akademinin-lansman-programi-gerceklestirildi",
    "https://www.haber7.com/guncel/haber/3682037-enerjiye-iliskin-duzenlemeleri-iceren-kanun-teklifi-meclisten-gecti",
-   "https://www.haber7.com/otomobil/haber/3682038-togg-turkiye-varlik-fonuna-devredildi-en-buyuk-hissedari-oldu"
+   "https://www.haber7.com/otomobil/haber/3682038-togg-turkiye-varlik-fonuna-devredildi-en-buyuk-hissedari-oldu",
+   "https://www.haber7.com/guncel/haber/3682037-meclis-onayladi-eski-gss-prim-borclari-silindi-cirak-ve-istihdam-destekleri-uzatildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2534,8 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "batı şeriada hristiyanların dini mekanlarına ekim 2023ten bu yana 18 saldırı düzenlendi",
-  "samsunda barda silahlı saldırı 2 kişinin yaralandığı anlar kamerada",
   "başakşehirde ambulansa yol vermeyen sürücüye 46 bin lira ceza",
   "moritanya açıklarında göçmen teknesi alabora oldu en az 50 ölü",
   "dünyanın en iyi sucukları açıklandı türkiye ilk sırada",
@@ -4033,6 +4031,8 @@
   "bursada çıkan tartışmada oğlunu öldüren baba tutuklandı",
   "petrolü artık yapay zeka mı bulacak",
   "togg türkiye varlık fonuna devredildi en büyük hissedarı oldu",
-  "istanbul havalimanı yolcu trafiğiyle avrupanın zirvesinde"
+  "istanbul havalimanı yolcu trafiğiyle avrupanın zirvesinde",
+  "meclis onayladı eski gss prim borçları silindi çırak ve istihdam destekleri uzatıldı",
+  "batmanda inşaatın 7nci katından düşen işçi yaşamını yitirdi"
  ]
 }
