@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-bin-95-evsiz-vatandas-otellere-yerlestirildi-h1587393",
-   "https://www.ensonhaber.com/ece-unerden-siyah-poset-aciklamasi-muhasebenin-kabaligi-h1587394",
    "https://www.ensonhaber.com/spk-26-yatirim-fonunun-yeniden-alim-ve-satima-acildigini-duyurdu-h1587395",
    "https://www.ensonhaber.com/adiyamanda-bicakli-kavgada-2-kisi-yaralandi-h1587396",
    "https://www.ensonhaber.com/los-angelesta-siddetli-firtina-sonrasi-sel-h1587397",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/nevsehirde-buzlanma-kazaya-neden-oldu-h1587887",
    "https://www.ensonhaber.com/bitcoin-ve-ethereum-kasimda-degerlerinin-dortte-birini-kaybetti-h1587888",
    "https://www.ensonhaber.com/busra-develinin-davet-tarzi-begeni-topladi-h1587889",
-   "https://www.ensonhaber.com/antalyada-okul-binasi-icin-sahte-deprem-raporu-hazirlayan-muhendis-tutuklandi-h1587890"
+   "https://www.ensonhaber.com/antalyada-okul-binasi-icin-sahte-deprem-raporu-hazirlayan-muhendis-tutuklandi-h1587890",
+   "https://www.ensonhaber.com/hurmuz-bogazinda-bir-petrol-tankeri-daha-mayina-carpti-h1587891",
+   "https://www.ensonhaber.com/dursun-ozbekten-ali-sansalana-kart-tepkisi-h1587892"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681426-canakkalede-feribot-seferlerine-firtina-engeli",
    "https://www.haber7.com/teknoloji/haber/3681427-vodafone-business-odeabankin-dijital-altyapisini-guclendirdi",
    "https://www.haber7.com/guncel/haber/3681429-zincirleme-kazadan-kahreden-haber-1-kisi-oldu-2-kisi-yaralandi",
    "https://www.haber7.com/teknoloji/haber/3681428-dunyaca-unlu-televizyon-markasi-izleyici-verilerini-israile-satiyormus",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681893-savunma-bankasinin-sektorun-finansman-ihtiyacina-cozum-sunmasi-bekleniyor",
    "https://www.haber7.com/guncel/haber/3681894-msbden-bakan-gulerin-abd-temaslarina-iliskin-aciklama-s-400-f-35-ve-f-16-mesaji",
    "https://www.haber7.com/guncel/haber/3681895-marketten-aldigi-maydanoz-bir-ailenin-sonu-oluyordu-yedikleri-an-konusamadilar",
-   "https://www.haber7.com/guncel/haber/3681896-suc-orgutu-elebasi-alaettin-onur-cavusoglu-sirbistanda-yakalandi"
+   "https://www.haber7.com/guncel/haber/3681896-suc-orgutu-elebasi-alaettin-onur-cavusoglu-sirbistanda-yakalandi",
+   "https://www.haber7.com/guncel/haber/3681897-engelsiz-sehir-icin-tek-basina-rampa-yetmiyor-uzman-isim-eksikleri-siraladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1974,7 +1974,6 @@
    "https://www.mynet.com/magazin/yeralti-25-bolumde-sultan-in-hamilelik-haberi-ortaligi-karistirdi-seyirci-ikiye-bolundu-130100608218"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/rus-ordusu-ukraynada-askeri-sanayi-isletmelerine-elektrik-saglayan-trafo-merkezlerini-vurdu-1110616652.html",
    "https://anlatilaninotesi.com.tr/20261126/onumuzdeki-iki-yilda-yapay-zekyi-fiziksel-hayatin-bir-parcasi-olarak-gorecegiz-1110616804.html",
    "https://anlatilaninotesi.com.tr/20261126/irak-basbakani-zeydiden-ikby-aciklamasi-ordu-sinirlarda-konuslanacak-1110617055.html",
    "https://anlatilaninotesi.com.tr/20261126/sakaryada-hayvan-toplama-istasyonunda-20-kopek-oldu-barinak-tahliye-ediliyor-1110617409.html",
@@ -2473,7 +2472,8 @@
    "https://anlatilaninotesi.com.tr/20261203/yunan-asilli-abd-temsilciler-meclisi-uyesi-bilirakisten-trumpa-cagri-turkiyeye-f-35-vermeyin-1110779918.html",
    "https://anlatilaninotesi.com.tr/20261203/maydanozun-arasindan-baldiran-otu-cikti-ailece-yogun-bakima-kaldirildilar-1110779887.html",
    "https://anlatilaninotesi.com.tr/20261203/hazine-ve-maliye-bakani-mehmet-simsek-kasim-ayi-enflasyon-verilerini-degerlendirdi-1110780493.html",
-   "https://anlatilaninotesi.com.tr/20261203/istanbula-su-saglayan-barajlardaki-ortalama-doluluk-orani-yuzde-70i-gecti-1110780608.html"
+   "https://anlatilaninotesi.com.tr/20261203/istanbula-su-saglayan-barajlardaki-ortalama-doluluk-orani-yuzde-70i-gecti-1110780608.html",
+   "https://anlatilaninotesi.com.tr/20261203/rusyada-buro-1440-sirketine-ait-uydu-grubu-basariyla-yorungeye-yerlestirildi-1110781969.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2522,12 +2522,6 @@
   ]
  },
  "recent_titles": [
-  "googledan yeni gizlilik ayarı arama geçmişiniz yapay zeka eğitiminde kullanılmayacak",
-  "otogaza indirim geliyor",
-  "kanada değil kastamonu dünyanın en derin ikinci kanyonuna komşu doğa harikası loç vadisi",
-  "emekli maaşlarında yeni dönem",
-  "trump media borçlarını azaltmak için bitcoin varlıklarının bir kısmını sattı",
-  "rusyada demir yollarına yönelik terör saldırıları son anda önlendi",
   "nihat kahveci beşiktaşlı yıldızı hedef aldı galatasaray maçlarında kadroya alınmasın",
   "israilin savunma sanayisi şirketlerine borcu 6 milyar doları aştı",
   "güney kore ihracatı 1 trilyon doları aşan dördüncü ülke oldu",
@@ -4021,6 +4015,12 @@
   "suç örgütü elebaşı alaettin onur çavuşoğlu sırbistanda yakalandı",
   "engelsiz şehir için tek başına rampa yetmiyor uzman isim eksikleri sıraladı",
   "antalyada okul binası için sahte deprem raporu hazırlayan mühendis tutuklandı",
-  "hürmüz boğazında bir petrol tankeri daha mayına çarptı"
+  "hürmüz boğazında bir petrol tankeri daha mayına çarptı",
+  "dursun özbekten ali şansalana kırmızı kart tepkisi",
+  "valve steam next festi iptal etti sebep oyun başvurularındaki patlama",
+  "türkiyenin yıllık kültürel hizmet ihracatı 24 milyar dolara yaklaştı",
+  "rusyada büro 1440 şirketine ait uydu grubu başarıyla yörüngeye yerleştirildi",
+  "avrupa ilk kez maçtan çekilmiş durumda brüksele biat eden sol kaybeden tarafta",
+  "sgk başuzmanı isa karakaş 2027 asgari ücretinin 36 bin 500 tl civarında olmasını bekliyorum"
  ]
 }
