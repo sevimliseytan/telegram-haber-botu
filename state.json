@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzincanda-domuz-surusu-goruntulendi-h1587429",
    "https://www.ensonhaber.com/istanbulda-otomobilin-park-halindeki-3-araca-carptigi-kazada-2-kisi-yaralandi-h1587430",
    "https://www.ensonhaber.com/motorin-fiyatlarina-zam-geliyor-90-lirayi-gececek-h1587431",
    "https://www.ensonhaber.com/antarktikadaki-ozon-deligi-2026da-273-milyon-kilometrekareye-ulasti-h1587432",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/hondanin-hindistanda-uretilen-ilk-elektrikli-otomobili-tanitildi-avrupaya-da-gelecek-h1587922",
    "https://www.ensonhaber.com/kasim-ayinda-fiyati-en-cok-artan-urunler-h1587923",
    "https://www.ensonhaber.com/istanbulda-ikamet-izni-olmayan-senegallinin-polisten-kacarken-bina-bosluguna-dustugu-gorun-h1587924",
-   "https://www.ensonhaber.com/hatayda-hastanede-doktora-tehdit-sen-diyarbakirliysan-ne-olmus-ben-de-sanliurfaliyim-h1587925"
+   "https://www.ensonhaber.com/hatayda-hastanede-doktora-tehdit-sen-diyarbakirliysan-ne-olmus-ben-de-sanliurfaliyim-h1587925",
+   "https://www.ensonhaber.com/belcikali-bakan-zuhal-demir-burada-diploma-hak-ederek-alinir-h1587926"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681453-bakan-bolat-isonun-yeni-yonetimi-ile-bir-araya-geldi",
    "https://www.haber7.com/guncel/haber/3681454-13-ilde-kacak-botoks-operasyonu-43-gozalti",
    "https://www.haber7.com/guncel/haber/3681455-emine-erdogan-seyha-fatima-bint-mubarak-ile-gorustu",
    "https://www.haber7.com/guncel/haber/3681423-1915-canakkale-koprusunde-tehlikeli-anlar-petrol-tankeri-kopru-ayagina-surttu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3681921-imamogluna-2-diploma-sorusturmasi-belcikaya-19-soru-sorulacak",
    "https://www.haber7.com/otomobil/haber/3681922-2026da-en-cok-satan-10-otomobil-belli-oldu-11-aylik-rakamlar-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681923-87-milyondan-1-milyar-261-milyona-firladi-disa-bagimliligi-azaltacak-onemli-hamle",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681924-bank-of-americanin-2027-icin-favori-para-birimi-belli-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681924-bank-of-americanin-2027-icin-favori-para-birimi-belli-oldu",
+   "https://spor.haber7.com/galatasaray/haber/3681926-lucas-torreira-gheorghe-hagiyi-gececek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2524,12 +2524,6 @@
   ]
  },
  "recent_titles": [
-  "bartholomeosun birlik girişimi sonuçsuz kaldı kudüs ve antakya patrikleri ortak ayine katılmadı",
-  "türkiye yapay zekada vites yükseltiyor 10 bin uzman yetiştirilecek",
-  "dünyada bir ilk türkiyede hayata geçti basketbolun silikon vadisi",
-  "türkiye hapa nineyi ölen ineğinin ardından yaktığı ağıtla tanımıştı artık yüzü gülüyor",
-  "istanbulda küfürle başlayan tekmeli yumruklu kavga kamerada",
-  "bm israil mart 2026dan bu yana lübnanda savaş suçu ve insanlığa karşı suç işlemiş olabilir",
   "trump ve aliyev beyaz sarayda buluşuyor yeni anlaşma masada",
   "devam zorunluluğu olan üniversiteye gitmeden mezun olmuş operasyonda özgür özel de var",
   "borsa istanbulda yukarı yönde devre kesici 6 yıl sonra geri döndü",
@@ -4023,6 +4017,12 @@
   "87 milyondan 1 milyar 261 milyona fırladı dışa bağımlılığı azaltacak önemli hamle",
   "haysiyet 12 bölüm 2 fragman izle final olmasın",
   "bank of americanın 2027 için favori para birimi belli oldu",
-  "hatayda hastanede doktora tehdit sen diyarbakırlıysan ne olmuş ben de şanlıurfalıyım"
+  "hatayda hastanede doktora tehdit sen diyarbakırlıysan ne olmuş ben de şanlıurfalıyım",
+  "lucas torreira gheorghe hagiyi geçecek",
+  "renault abden elektrikli otomobiller için made in eu şartlarında esneklik istedi",
+  "belçikalı bakan zuhal demir burada diploma hak ederek alınır",
+  "fenerbahçede loca krizi son buldu acun ilıcalı bir ödeme daha yaptı",
+  "kısa videolar çocukların dikkatini ve dil gelişimini olumsuz etkiliyor",
+  "edirnede silahlı ve levyeli tartışma kamerada"
  ]
 }
