@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/konyada-kar-yagisi-etkili-oluyor-h1587466",
    "https://www.ensonhaber.com/corumda-kavgada-pompali-tufekle-ates-acti-sacmalar-2-araca-isabet-etti-h1587467",
    "https://www.ensonhaber.com/sila-turkoglundan-romantik-paylasim-nisanlisina-ata-ayyildiza-askini-haykirdi-h1587468",
    "https://www.ensonhaber.com/abd-mahkemesinden-maduro-ve-esinin-dokunulmazlik-talebine-ret-h1587469",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/turkiyede-en-cok-satilan-suv-modelleri-belli-oldu-h1587960",
    "https://www.ensonhaber.com/otomotiv-endustrisi-kasimda-ihracatla-ilk-sirada-h1587961",
    "https://www.ensonhaber.com/sanliurfada-traktor-romorkunda-kacak-akaryakit-istasyonu-h1587962",
-   "https://www.ensonhaber.com/bakan-murat-kurum-engelli-sporculari-kabul-etti-h1587963"
+   "https://www.ensonhaber.com/bakan-murat-kurum-engelli-sporculari-kabul-etti-h1587963",
+   "https://www.ensonhaber.com/kahire-sam-ucuslari-14-yilin-ardindan-yeniden-basladi-h1587964"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/birinci-lig/haber/3681493-1-lig-ekibinde-mac-oncesi-dev-odeme",
-   "https://spor.haber7.com/voleybol/haber/3681494-vakifbank-sampiyonlar-liginde-fransizlara-set-vermedi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681495-turkiye-kupasinda-gunun-sonuclari-iste-tur-atlayan-takimlar",
    "https://www.haber7.com/siyaset/haber/3681496-mhpden-gazetecilerin-maas-sorununa-ece-unerli-tepki-hak-ettikleri-ucreti-alamiyorlar",
    "https://www.haber7.com/resmi-ilanlar/haber/3681071-arakli-1-asliye-ceza-mahkemesi-hakimligi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/egitim/haber/3681967-esenlerde-ozel-ogrencilerle-anlamli-bulusma",
    "https://www.haber7.com/guncel/haber/3681968-nevsehirden-aci-haber-1-asker-sehit-oldu",
    "https://www.haber7.com/guncel/haber/3681969-corumdaki-55lik-deprem-sonrasi-okan-tuysuzden-uyari-sismik-acidan-tehlikeli",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3681971-kasimpasa-turkiye-kupasinda-fisi-ilk-yarida-cekti"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3681971-kasimpasa-turkiye-kupasinda-fisi-ilk-yarida-cekti",
+   "https://www.haber7.com/dunya/haber/3681970-sam-kahire-hattinda-14-yil-sonra-bir-ilk",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681972-ziraat-bankasindan-sifir-atikta-onemli-basari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2531,10 +2531,6 @@
   ]
  },
  "recent_titles": [
-  "ücreti açıklandı ev alıp satacaklar dikkat işlem için ödemek zorunlu",
-  "dünyanın en uzun boylu kadını hayaline kavuştu",
-  "merkez bankaları yılın son faiz kararına hazırlanıyor",
-  "yeni nesil suç örgütlerine yönelik infaz düzenlemesi",
   "filipinlerde heyelan felaketi 4 ölü 4 yaralı",
   "cumhurbaşkanı erdoğandan önemli açıklamalar",
   "güller ve günahlar 44 bölüm fragmanı izle yeter artık",
@@ -4030,6 +4026,10 @@
   "şanlıurfada traktör römorkunda kaçak akaryakıt istasyonu",
   "bakan murat kurum engelli sporcuları kabul etti",
   "kasımpaşa türkiye kupasında fişi ilk yarıda çekti",
-  "şamkahire hattında 14 yıl sonra bir ilk"
+  "şamkahire hattında 14 yıl sonra bir ilk",
+  "ziraat bankasından sıfır atıkta önemli başarı",
+  "kahireşam uçuşları 14 yılın ardından yeniden başladı",
+  "12 milyarlık yasa dışı bahis trafiğinde 7 tutuklama",
+  "naci görürün yıllar önceki çorum ve ankara uyarısı gündem oldu"
  ]
 }
