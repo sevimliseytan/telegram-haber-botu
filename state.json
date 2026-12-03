@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3681549-diploma-sahte-ittifak-kirli-ozel-ve-imamoglu-ikilisinin-tezgahinda-15-temmuz-detayi",
    "https://spor.haber7.com/galatasaray/haber/3681551-aleksey-batrakov-galatasaraya-soz-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681553-borsa-gune-yukselisle-basladi",
    "https://www.haber7.com/dunya/haber/3681552-meksikada-feci-kaza-park-halindeki-araca-carpan-motosiklet-surucusu-havaya-uctu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682018-abden-suriye-karari-milyonlarca-avroluk-yardim-yapacaklar",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682019-sakatlanan-lamine-yamal-kabusu-yasadi-kaciracagi-maclar-belli-oldu",
    "https://www.haber7.com/guncel/haber/3682020-baskan-altay-buyuksehir-sorumlulugundaki-tum-yollari-acik-tutmak-icin-calisiyoruz",
-   "https://www.haber7.com/siyaset/haber/3682021-cumhurbaskani-erdoganin-duygusal-anlari-gozyaslarina-hakim-olamadi"
+   "https://www.haber7.com/siyaset/haber/3682021-cumhurbaskani-erdoganin-duygusal-anlari-gozyaslarina-hakim-olamadi",
+   "https://spor.haber7.com/galatasaray/haber/3682022-galatasarayda-surpriz-ayrilik-ocakta-veda-edilebilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1983,7 +1983,6 @@
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/mahiroglu-sorusturmasinda-yeni-dalga-operasyon-spiker-ece-unerin-de-aralarinda-oldugu-12-kisi-1110633044.html",
    "https://anlatilaninotesi.com.tr/20261127/bakan-gurlek-acikladi-istanbulda-2004-ve-2005te-3-cocugun-olumune-iliskin-sorusturmada-7-gozalti-1110632259.html",
    "https://anlatilaninotesi.com.tr/20261127/fsb-donetskte-ust-duzey-rus-askeri-yetkilisine-yonelik-suikast-girisimi-engellendi-1110633270.html",
    "https://anlatilaninotesi.com.tr/20261127/cildir-golu-hayalinden-cop31-klibine-kamera-arkasinda-neler-yasandi-suya-belki-50-kez-atladim-1110607031.html",
@@ -2482,7 +2481,8 @@
    "https://anlatilaninotesi.com.tr/20261203/abdde-icein-sosyal-medya-planina-tepki-tum-platformlar-gercek-zamanli-izlenecek-1110794943.html",
    "https://anlatilaninotesi.com.tr/20261203/hatayda-hortum-buyuk-zarar-verdi--1110795673.html",
    "https://anlatilaninotesi.com.tr/20261203/fransiz-uzman-burnham-ve-macron-kendi-halklarini-nukleer-catisma-riskiyle-karsi-karsiya-1110796078.html",
-   "https://anlatilaninotesi.com.tr/20261203/15-yil-sonra-bir-ilk-fenerbahce---trabzonspor-arasindaki-yasak-bitti-1110796230.html"
+   "https://anlatilaninotesi.com.tr/20261203/15-yil-sonra-bir-ilk-fenerbahce---trabzonspor-arasindaki-yasak-bitti-1110796230.html",
+   "https://anlatilaninotesi.com.tr/20261203/nvidia-ceosu-huang-abd-senatosunda-ciplerimizin-bulundugu-bilgisayarlarin-kacirildigina-inaniyorum-1110796358.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2534,10 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "türk gazeteci canlı yayında anlattı israil askerleri bebek kuvözlerinin fişini çekiyor",
-  "kievdeki ingiliz büyükelçinin konutuna şarapnel isabet etti",
-  "cumhurbaşkanı erdoğan büyükelçilerin güven mektuplarını kabul etti",
-  "altının kilogram fiyatı 6 milyon 87 bin liraya yükseldi",
   "ağaç gibi dallanan bina yaptılar klimaya daha az iş düşecek",
   "evlatları için yıllarca sırtını köprü yaptı babanın isteği gerçek oldu",
   "karadenizde alabora olan gemi çatalca sahiline vurdu",
@@ -4033,6 +4029,10 @@
   "başkan altay büyükşehir sorumluluğundaki tüm yolları açık tutmak için çalışıyoruz",
   "cumhurbaşkanı erdoğanın duygusal anları gözyaşlarına hakim olamadı",
   "trump hegsethin yerine savunma bakanı aradığı iddialarını yalanladı",
-  "15 yıl sonra bir ilk fenerbahçe ve trabzonspor arasındaki yasak bitti"
+  "15 yıl sonra bir ilk fenerbahçe ve trabzonspor arasındaki yasak bitti",
+  "galatasarayda sürpriz ayrılık ocakta veda edilebilir",
+  "rusya resmen duyurdu avrupada alarm iki ülkede tarihi gelişme",
+  "nvidia ceosu huang abd senatosunda çiplerimizin bulunduğu bilgisayarların kaçırıldığına inanıyorum",
+  "serhat ayan kuantum bilgisayarlar şifreleri kırabileceklerini gösterdi"
  ]
 }
