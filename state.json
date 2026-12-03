@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bakan-murat-kurum-besiktas-baskani-serdal-adaliyi-kabul-etti-h1587378",
-   "https://www.ensonhaber.com/sifir-atik-vakfindan-milleyha-icin-5-baslikta-koruma-cagrisi-h1587379",
-   "https://www.ensonhaber.com/ankara-merkezli-sahte-belgelerle-yesil-pasaport-sorusturmasi-11-supheli-gozaltinda-h1587380",
    "https://www.ensonhaber.com/abd-baskani-trump-turkiyeye-f-35leri-temin-edecegiz-h1587381",
    "https://www.ensonhaber.com/emine-erdogan-bae-devlet-baskaninin-annesi-seyha-fatima-bint-mubarak-ile-bir-araya-geldi-h1587382",
    "https://www.ensonhaber.com/bursada-iscilere-cingeneler-diyen-umit-basaran-adli-kontrolle-serbest-birakildi-h1587383",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/kuresel-istihdamda-89-milyonluk-artis-beklentisi-h1587872",
    "https://www.ensonhaber.com/cevdet-yilmaz-kasim-ayi-enflasyon-verisini-degerlendirdi-h1587873",
    "https://www.ensonhaber.com/manuchar-markoishvilinin-hedefi-galatasarayi-agresif-oynatmak-h1587874",
-   "https://www.ensonhaber.com/turkiyenin-yaylacilik-gelenegi-unesco-kulturel-miras-listesine-girdi-h1587875"
+   "https://www.ensonhaber.com/turkiyenin-yaylacilik-gelenegi-unesco-kulturel-miras-listesine-girdi-h1587875",
+   "https://www.ensonhaber.com/ebru-baki-ifade-vermek-uzere-istanbul-adliyesinde-h1587876",
+   "https://www.ensonhaber.com/fabinhodan-muhammed-salah-sozleri-en-iyisi-olmak-istiyor-h1587877",
+   "https://www.ensonhaber.com/dursun-ozbekten-istifalar-sonrasi-ilk-aciklama-tamamen-kisisel-h1587878"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681411-uluslararasi-af-orgutunden-ebuya-cagri-israil-eurovisiondan-cikarilsin",
    "https://www.haber7.com/kultur/haber/3681412-esenler-film-festivalinde-finalistler-aciklandi-600-bin-tl-odul-dagitilacak",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681413-rizespor-gsaray-maci-oncesi-turkiye-kupasinda-hata-yapmadi-turu-ilk-yarida-kopardi",
    "https://www.haber7.com/3sayfa/haber/3681416-mardinde-onlerini-kestikleri-2-kisiyi-dovduler-olay-kamerada",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681885-vodafone-turkiyenin-yeni-ceosu-hana-jalel-milesi-oldu",
    "https://www.haber7.com/guncel/haber/3681847-3-unlu-spiker-ebru-baki-ve-gozde-seker-ifadeye-cagrildi",
    "https://spor.haber7.com/spor/haber/3681886-arda-guler-performansiyla-ispanyayi-sallamaya-devam-ediyor",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681887-aek-galatasaray-maci-oncesi-flas-karar-erteleme-aciklandi"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681887-aek-galatasaray-maci-oncesi-flas-karar-erteleme-aciklandi",
+   "https://www.haber7.com/guncel/haber/3681847-3-unlu-spiker-ebru-baki-gozde-seker-ve-seda-selek-ifadeye-cagrildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2521,17 +2521,6 @@
   ]
  },
  "recent_titles": [
-  "bugün başlıyor ücretsiz oldu toplam fiyatı 3 bin tlyi aşıyordu",
-  "emine erdoğan gelin hazineleri sergisinin açılışını dohada yaptı",
-  "trafik sigortasında yeni fiyatlar açıklandı aralık ayında ödenecek tutarlar değişti",
-  "aksarayda eski sevgilisini öldüren caninin cansız bedenle arabada 25 kilometre dolaştığı ortaya çıktı",
-  "italyan sporcu altın madalyasını özgür filistin tişörtüyle aldı",
-  "tapuda güvenli ödeme sistemi başladı işlem başına 600 lira kesilecek",
-  "aziz yıldırımın gemileri bingazide hafter teması sonrası libya donanmasına katıldı",
-  "15 üye bir araya geliyor izleme komisyonunun ilk toplantı tarihi belli oldu",
-  "2 çocuk annesi rabia sevgilisi tarafından katledilmişti cinayette kan donduran detay",
-  "yapay zeka iletişim forumu başladı bakan kacırdan önemli açıklamalar",
-  "whatsapp sahipleri dikkat bu telefonlarda artık kullanılamayacak",
   "filistini savundu hapis cezasına çarptırıldı hassanın seçilme hakkı elinden alınabilir",
   "spkdan 101 kişi hakkında suç duyurusu",
   "ingilterede gıda fiyatları uçtu",
@@ -4020,6 +4009,17 @@
   "aekgalatasaray maçı öncesi flaş karar erteleme açıklandı",
   "türkiyenin yaylacılık geleneği unesco kültürel miras listesine girdi",
   "ebru baki ifade vermek üzere istanbul adliyesinde",
-  "fabinhodan muhammed salah sözleri en iyisi olmak istiyor"
+  "fabinhodan muhammed salah sözleri en iyisi olmak istiyor",
+  "3 ünlü spiker ebru baki gözde şeker ve seda selek ifadeye çağrıldı",
+  "enflasyon rakamları açıklandı bakan şimşekten ilk mesaj",
+  "çöp poşetindeki bebek cenazesi dünyayı ayağa kaldırdı",
+  "tti izmir 20nci kez kapılarını açtı türsab 300ün üzerinde katılımcıyla buluştu",
+  "yayınları tepki çekmişti bbcnin soykırım sansürü mercek altında",
+  "mecidiyeköydeki iett kazasının ardından ortaya çıktı işte yaralıların görüntüleri",
+  "gsaray ali şansalanın peşini bırakmıyor dursun özbek isyan etti",
+  "dursun özbekten istifalar sonrası ilk açıklama tamamen kişisel",
+  "bursada tartışma sonrası şüpheli ölüm baba gözaltında",
+  "bursada tekstil fabrikasında yangın",
+  "mehmet şimşek kira enflasyonu son 30 aydır kesintisiz geriliyor"
  ]
 }
