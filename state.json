@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-89a-kadar-yukseldi-60441-h1587375",
-   "https://www.ensonhaber.com/susuz-yazin-baharini-63-yil-once-oynadi-iste-1963-setinden-kareler-h1587376",
-   "https://www.ensonhaber.com/kocaelide-otoyolda-ters-yonde-ilerleyen-alkollu-surucuye-140-bin-tl-ceza-h1587377",
    "https://www.ensonhaber.com/bakan-murat-kurum-besiktas-baskani-serdal-adaliyi-kabul-etti-h1587378",
    "https://www.ensonhaber.com/sifir-atik-vakfindan-milleyha-icin-5-baslikta-koruma-cagrisi-h1587379",
    "https://www.ensonhaber.com/ankara-merkezli-sahte-belgelerle-yesil-pasaport-sorusturmasi-11-supheli-gozaltinda-h1587380",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/galatasaray-ile-rizespor-ligde-49-randevuda-h1587869",
    "https://www.ensonhaber.com/5-ilde-uyusturucu-operasyon-164-supheli-gozaltinda-h1587870",
    "https://www.ensonhaber.com/mario-lemina-galatasarayda-dalya-diyecek-h1587871",
-   "https://www.ensonhaber.com/kuresel-istihdamda-89-milyonluk-artis-beklentisi-h1587872"
+   "https://www.ensonhaber.com/kuresel-istihdamda-89-milyonluk-artis-beklentisi-h1587872",
+   "https://www.ensonhaber.com/cevdet-yilmaz-kasim-ayi-enflasyon-verisini-degerlendirdi-h1587873",
+   "https://www.ensonhaber.com/manuchar-markoishvilinin-hedefi-galatasarayi-agresif-oynatmak-h1587874",
+   "https://www.ensonhaber.com/turkiyenin-yaylacilik-gelenegi-unesco-kulturel-miras-listesine-girdi-h1587875"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3681409-barisin-kaleminden-gazze-hikayeleri-okuruyla-bulustu",
    "https://www.haber7.com/dunya/haber/3681411-uluslararasi-af-orgutunden-ebuya-cagri-israil-eurovisiondan-cikarilsin",
    "https://www.haber7.com/kultur/haber/3681412-esenler-film-festivalinde-finalistler-aciklandi-600-bin-tl-odul-dagitilacak",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681413-rizespor-gsaray-maci-oncesi-turkiye-kupasinda-hata-yapmadi-turu-ilk-yarida-kopardi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/saglik/haber/3681884-tipta-cigir-acan-teknolojiyle-engeller-asiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681885-vodafone-turkiyenin-yeni-ceosu-hana-jalel-milesi-oldu",
    "https://www.haber7.com/guncel/haber/3681847-3-unlu-spiker-ebru-baki-ve-gozde-seker-ifadeye-cagrildi",
-   "https://spor.haber7.com/spor/haber/3681886-arda-guler-performansiyla-ispanyayi-sallamaya-devam-ediyor"
+   "https://spor.haber7.com/spor/haber/3681886-arda-guler-performansiyla-ispanyayi-sallamaya-devam-ediyor",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3681887-aek-galatasaray-maci-oncesi-flas-karar-erteleme-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2521,10 +2521,6 @@
   ]
  },
  "recent_titles": [
-  "kamu mali raporlamasında yeni dönem",
-  "karsta kar ve tipi etkili oluyor",
-  "denizlide atıl okul binası dron üretim ve eğitim merkezine dönüştürüldü",
-  "spkdan 5 hissedeki işlemlere ilişkin 101 kişi hakkında suç duyurusu",
   "bugün başlıyor ücretsiz oldu toplam fiyatı 3 bin tlyi aşıyordu",
   "emine erdoğan gelin hazineleri sergisinin açılışını dohada yaptı",
   "trafik sigortasında yeni fiyatlar açıklandı aralık ayında ödenecek tutarlar değişti",
@@ -4020,6 +4016,10 @@
   "arda güler performansıyla ispanyayı sallamaya devam ediyor",
   "küresel istihdamda 89 milyonluk artış beklentisi",
   "cevdet yılmaz kasım ayı enflasyon verisini değerlendirdi",
-  "manuchar markoishvilinin hedefi galatasarayı agresif oynatmak"
+  "manuchar markoishvilinin hedefi galatasarayı agresif oynatmak",
+  "aekgalatasaray maçı öncesi flaş karar erteleme açıklandı",
+  "türkiyenin yaylacılık geleneği unesco kültürel miras listesine girdi",
+  "ebru baki ifade vermek üzere istanbul adliyesinde",
+  "fabinhodan muhammed salah sözleri en iyisi olmak istiyor"
  ]
 }
