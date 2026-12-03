@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/81-ilde-sahte-tibbi-urun-operasyonu-168-sahis-hakkinda-adli-ve-idari-islem-yapildi-h1587320",
-   "https://www.ensonhaber.com/igdirda-ihbar-ettin-kavgasi-kanli-bitti-6-yarali-3-tutuklama-h1587321",
-   "https://www.ensonhaber.com/istanbulun-kasim-enflasyonu-yuzde-124-artti-h1587322",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-hakim-ve-savcilara-seslendi-adalet-sosyal-medyada-tecelli-etmez-h1587323",
-   "https://www.ensonhaber.com/samda-esed-rejiminin-ust-duzey-askeri-ve-istihbarat-yetkililerin-durusmasi-gerceklesti-h1587324",
    "https://www.ensonhaber.com/israilde-netanyahu-donemi-sona-eriyor-eisenkot-lapid-ve-bennett-ile-anlasti-h1587325",
    "https://www.ensonhaber.com/asgari-ucret-kararlarinda-isci-temsilcilerinin-tutumu-h1587326",
    "https://www.ensonhaber.com/turasasin-eskisehirdeki-yeni-lokomotif-fabrikasinin-insaati-basladi-h1587327",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/bitliste-pancar-hasadi-devam-ediyor-h1587814",
    "https://www.ensonhaber.com/bilecikte-46-yillik-hukumet-konaginin-yikimina-baslandi-h1587815",
    "https://www.ensonhaber.com/ensonhaber-sordu-yakisikli-erkek-mi-zengin-erkek-mi-h1587816",
-   "https://www.ensonhaber.com/gaziantepte-kontrolden-cikan-otomobil-tarlaya-uctu-h1587817"
+   "https://www.ensonhaber.com/gaziantepte-kontrolden-cikan-otomobil-tarlaya-uctu-h1587817",
+   "https://www.ensonhaber.com/spkden-yatirimcilara-odeme-yapmayin-kisisel-bilgilerinizi-paylasmayin-h1587818",
+   "https://www.ensonhaber.com/google-gemini-tasksi-190-ulkede-ucretsiz-yapti-yapay-zeka-islerinizi-arka-planda-halledece-h1587819",
+   "https://www.ensonhaber.com/58-yasinda-12-universite-diplomasi-aldi-7-bolumde-daha-egitim-goruyor-h1587820",
+   "https://www.ensonhaber.com/var-misin-yok-musunda-sedanin-kaderini-kendi-kutusu-belirledi-bakin-ne-kazandi-h1587821",
+   "https://www.ensonhaber.com/okan-buruk-rizespor-macinda-kulubeye-donecek-h1587822"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/dunya-ligleri/haber/3681360-vincenzo-montella-icin-surpriz-talip-teklife-evet-derse-kita-degistirecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3681359-goldman-sachs-heyeti-kulliyede-cevdet-yilmaz-ile-kritik-ekonomi-gorusmesi",
    "https://www.haber7.com/siyaset/haber/3681361-dem-partiden-ozgur-ozele-tepki-simdi-ne-degisti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681362-kobilere-100-milyar-liralik-yeni-nefes-kredisi-hazirligi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3681840-seytanin-bile-aklina-gelmez",
    "https://ekonomi.haber7.com/ekonomi/haber/3681841-brent-petrol-95-dolarin-altinda",
    "https://www.haber7.com/guncel/haber/3681842-istanbula-kar-geliyor-tarih-netlesti-18-ile-pes-pese-uyari",
-   "https://www.haber7.com/dunya/haber/3681843-abd-basinindan-carpici-iddia-trump-hegsethin-fisini-cekiyor-mu"
+   "https://www.haber7.com/dunya/haber/3681843-abd-basinindan-carpici-iddia-trump-hegsethin-fisini-cekiyor-mu",
+   "https://spor.haber7.com/spor/haber/3681844-20-dakika-baskisiz-paslastilar-brezilyayi-sarsan-kume-dusme-gecesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2515,9 +2515,6 @@
   ]
  },
  "recent_titles": [
-  "fenomen program apar topar final yaptı uğur arslan nedenini açıkladı",
-  "limite dayandı abdnin kamu borcunda yeni rekor",
-  "borsa istanbulda 6 yıl sonra bir ilk yeni dönem başladı",
   "halk tv soruşturmasında yeni gelişme ece üner ve eşi deniz bayramoğlu hakkında karar",
   "halk tvnin sahibi cafer mahiroğlu soruşturmasında 6 kişi hakkında tutuklama",
   "istanbulda cezaevlerine uyuşturucu sokmaya çalışan şüpheliler yakalandı",
@@ -4014,6 +4011,9 @@
   "spkden yatırımcılara ödeme yapmayın kişisel bilgilerinizi paylaşmayın",
   "google gemini tasksı 190 ülkede ücretsiz yaptı yapay zeka işlerinizi arka planda halledecek",
   "58 yaşında 12 üniversite diploması aldı 7 bölümde daha eğitim görüyor",
-  "var mısın yok musunda sedanın kaderini kendi kutusu belirledi bakın ne kazandı"
+  "var mısın yok musunda sedanın kaderini kendi kutusu belirledi bakın ne kazandı",
+  "20 dakika baskısız paslaştılar brezilyayı sarsan küme düşme gecesi",
+  "greenwoodun yanına yeni yıldız atletico madridden emre belözoğlu çok istiyor",
+  "okan buruk rizespor maçında kulübeye dönecek"
  ]
 }
