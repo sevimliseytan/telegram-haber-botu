@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/var-misin-yok-musun-neslisah-ne-kadar-kazandi-kutusundan-bakin-ne-cikti-h1587510",
    "https://www.ensonhaber.com/adanada-mangal-ocaginin-uzerinden-kebapciya-girerek-hirsizlik-yapti-h1587511",
    "https://www.ensonhaber.com/sinem-dedetas-kararini-verdi-yeni-parti-defteri-kapandi-h1587512",
    "https://www.ensonhaber.com/abdde-tepki-ceken-goruntu-kucuk-kizinin-gozu-onunde-gozaltina-alindi-h1587513",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/55-tlye-aldiklari-evi-yenilediler-simdi-11-milyon-tl-istiyorlar-h1588004",
    "https://www.ensonhaber.com/trump-hegsethin-yerine-savunma-bakani-aradigi-iddialarini-yalanladi-h1588005",
    "https://www.ensonhaber.com/samsundaki-alacak-verecek-kavgasinda-ablasini-yaraladi-h1588006",
-   "https://www.ensonhaber.com/adanada-15-yasindaki-surucunun-karistigi-kazada-6-aylik-bebek-vefat-etti-h1588007"
+   "https://www.ensonhaber.com/adanada-15-yasindaki-surucunun-karistigi-kazada-6-aylik-bebek-vefat-etti-h1588007",
+   "https://www.ensonhaber.com/istanbulda-karaya-oturan-gemide-mahsur-kalan-murettebat-kurtarildi-h1588008"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681555-son-dakika-bircok-ilde-egitime-ara-verildi-egitime-kar-molasi",
-   "https://www.haber7.com/guncel/haber/3681554-isa-aras-mersinlinin-okul-saldirisindan-onceki-raporu-ortaya-cikti-2-polise-dava",
-   "https://www.haber7.com/guncel/haber/3681555-son-dakika-7-ilde-okullar-tatil-edildi-egitime-kar-engeli",
    "https://www.haber7.com/3sayfa/haber/3681557-corumda-aci-hadise-usudum-diyerek-komsusundan-balta-isteyen-adam-evinde-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3681556-25-yillik-muktesebatimiz",
    "https://www.haber7.com/dunya/haber/3681558-563-cete-uyesi-14-bin-suctan-toplu-bir-sekilde-yargilaniyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3682023-rusya-resmen-duyurdu-avrupada-alarm-iki-ulkede-tarihi-gelisme",
    "https://www.haber7.com/dunya/haber/3682024-abdde-kontrolden-cikan-ucak-evin-uzerine-cakildi-korkunc-kaza-ani-kamerada",
    "https://www.haber7.com/guncel/haber/3682025-istanbulda-trafik-mesaisi-yogun-yuzde-81e-ulasti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682027-bakan-bolatin-katilacagi-turk-devletleri-toplantisinda-isbirligi-firsatlari-masada-olacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682027-bakan-bolatin-katilacagi-turk-devletleri-toplantisinda-isbirligi-firsatlari-masada-olacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682028-enerjide-yerli-teknoloji-devrimi-tpao-23-kritik-projeyi-millilestirdi",
+   "https://www.haber7.com/guncel/haber/3682026-halk-tv-sunucusu-ebru-bakinin-ifadesi-cikti-sozcu-gazetesini-yere-atmaliydin",
+   "https://www.haber7.com/guncel/haber/3682016-hatay-aciklarinda-pes-pese-meydana-gelen-11-hortum-korkuttu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2534,10 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "antalyada aralık ayının ilk günü deniz keyfi",
-  "çanakkalede feribot seferlerine fırtına engeli",
-  "vodafone business odeabankın dijital altyapısını güçlendirdi",
-  "whatsapp kullananlar dikkat bu telefonlarda artık çalışmayacak",
   "ankarada fetönün güncel finans yapılanmasına operasyon 5 gözaltı",
   "türk şarküteri devi rakibini satın aldı 3 marka birleşiyor",
   "fazıl say yapay zeka müzikleri komple yasaklanmalıdır",
@@ -4033,6 +4029,10 @@
   "halk tv sunucusu ebru bakinin ifadesi çıktı sözcü gazetesini yere atmalıydın",
   "enerjide yerli teknoloji devrimi tpao 23 kritik projeyi millileştirdi",
   "adanada 15 yaşındaki sürücünün karıştığı kazada 6 aylık bebek vefat etti",
-  "meb duyurdu 509 öğrenciye yurt dışı fırsatı"
+  "meb duyurdu 509 öğrenciye yurt dışı fırsatı",
+  "hatay açıklarında peş peşe meydana gelen 11 hortum korkuttu",
+  "askeri tatbikatta facia türkiyeden suudi arabistan ve suriyeye taziye mesajı",
+  "istanbulda karaya oturan gemide mahsur kalan mürettebat kurtarıldı",
+  "burhanettin duran suriye türkmen meclisi başkanı bir araya geldi"
  ]
 }
