@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/openaiin-yapay-zeka-modeli-ingilterenin-en-zorlu-siber-guvenlik-testini-5-saatte-tamamladi-h1587461",
    "https://www.ensonhaber.com/omer-celik-bati-seriadaki-kilise-saldirilarini-kinadi-h1587462",
    "https://www.ensonhaber.com/besiktaslilarin-tepki-gosterdigi-pozisyon-galatasarayin-eski-maciyla-karsilastirildi-h1587463",
    "https://www.ensonhaber.com/istanbul-sariyerde-kargo-gemisi-karaya-oturdu-h1587464",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/elektrikli-volvo-ex60in-turkiye-fiyati-aciklandi-h1587955",
    "https://www.ensonhaber.com/sivassporda-futbolcular-3-gun-sonra-idmana-cikti-h1587956",
    "https://www.ensonhaber.com/le-penden-filistin-karari-iktidara-gelirse-tanimayi-geri-cekecek-h1587957",
-   "https://www.ensonhaber.com/besiktasta-samsunspor-maci-hazirliklari-basladi-76162-h1587958"
+   "https://www.ensonhaber.com/besiktasta-samsunspor-maci-hazirliklari-basladi-76162-h1587958",
+   "https://www.ensonhaber.com/tarlasini-surerken-tesadufen-buldu-degeri-2-milyon-dolar-h1587959"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681484-spkdan-26-fon-icin-yeni-karar-yeniden-alim-satima-acildi",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3681485-super-lig-ekibi-kupada-golculeriyle-turladi-son-bolumde-acildilar",
-   "https://spor.haber7.com/spor/haber/3681486-gazzeden-mesaj-var-tesekkurler-turkiye",
-   "https://www.haber7.com/siyaset/haber/3681487-imamoglunun-diplomasi-uzerinden-ozele-tepki-genel-baskanlik-diploma-ofisi-degil",
-   "https://www.haber7.com/teknoloji/haber/3681488-aselsan-yeni-silahi-tanitti-silide-tarihi-anlasmayi-imzaladilar",
    "https://www.haber7.com/guncel/haber/3681489-konyaya-yilin-ilk-kari-dustu-beysehir-beyaza-burundu",
    "https://www.haber7.com/guncel/haber/3681490-1-milyon-150-bin-tl-kazanan-ece-unerden-ilginc-siyah-poset-savunmasi",
    "https://www.haber7.com/dunya/haber/3681491-libyada-askeri-ucak-pistten-cikti-can-kayiplari-var-ucuslar-iptal-edildi",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681960-merkez-bankasi-rezervleri-1367-milyar-dolar-oldu",
    "https://www.haber7.com/guncel/haber/3681959-ankara-ve-cevre-illerde-hissedilen-deprem-meydana-geldi",
    "https://www.haber7.com/guncel/haber/3681959-son-dakika-corumda-55-buyuklugunde-deprem-cevre-illerden-de-hissedildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681942-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681942-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi",
+   "https://www.haber7.com/dunya/haber/3681961-bariyere-carpti-raylara-dustu-mucize-kurtulus-kamerada",
+   "https://www.haber7.com/guncel/haber/3681962-istanbulda-uyusturucu-operasyonu-1-ayda-2-ton-uyusturucu-ele-gecirildi",
+   "https://spor.haber7.com/spor/haber/3681964-bakan-bak-down-futsal-milli-takimi-ile-farkindalik-macinda-sahaya-cikti",
+   "https://spor.haber7.com/fenerbahce/haber/3681966-alex-de-souza-fenerbahceden-ayrilik-surecini-acikladi-her-sey-3-dakikada-oldu",
+   "https://www.haber7.com/yasam/haber/3681874-rengi-komur-gibi-bagisikligi-guclendiriyor-gorunce-curuk-sanmayin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1980,8 +1980,6 @@
    "https://www.mynet.com/magazin/artik-buyuk-beden-model-degil-hayley-hasselhoff-resmen-eridi-130100608263"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/dmitriyev-biden-yonetimi-sosyal-medyayi-silah-olarak-kullandi-1110625440.html",
-   "https://anlatilaninotesi.com.tr/20261127/bddk-baskanligina-yusuf-kenan-bagir-atandi-1110625622.html",
    "https://anlatilaninotesi.com.tr/20261127/gurcistan-icisleri-bakanligi-filistin-bayragi-actiklari-icin-taraftara-mudahale-edildigine-dair-1110625781.html",
    "https://anlatilaninotesi.com.tr/20261127/filistin-bayragi-acan-besiktasli-taraftarlar-acar-acmaz-bir-bes-dakika-sonra-bir-anda-ustumuze-1110626347.html",
    "https://anlatilaninotesi.com.tr/20261127/yargitay-uyeliklerine-secilen-5-yeni-isim-resmi-gazetede-1110626497.html",
@@ -2479,7 +2477,9 @@
    "https://anlatilaninotesi.com.tr/20261203/abd-kurdistan-bolgesini-feda-ediyor-irakta-yaptiklarini-suriyede-de-yaptilar-1110788419.html",
    "https://anlatilaninotesi.com.tr/20261203/ankarada-hissedilen-deprem-meydana-geldi-1110788639.html",
    "https://anlatilaninotesi.com.tr/20261203/kutle-cekimi-entropiden-mi-doguyor-einstein-ile-kuantum-fizigini-bulusturan-yeni-teori-1110788773.html",
-   "https://anlatilaninotesi.com.tr/20261203/filistinli-uzman-sizdirilan-macron-burnham-gorusmesi-avrupanin-ukraynadaki-savasi-uzatma-arzusunu-1110789013.html"
+   "https://anlatilaninotesi.com.tr/20261203/filistinli-uzman-sizdirilan-macron-burnham-gorusmesi-avrupanin-ukraynadaki-savasi-uzatma-arzusunu-1110789013.html",
+   "https://anlatilaninotesi.com.tr/20261203/galatasaray-universitesi-de-vrije-universiteit-brussel-ile-isbirligini-askiya-aldigini-duyurdu-1110789472.html",
+   "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2525,13 +2525,11 @@
    "https://www.turkiyehaberajansi.com/trafik-mufetisi-nden-karayollarinda-olusan-buzlanma-icin-uyari/131962/",
    "https://www.turkiyehaberajansi.com/sedec-2026-kapilarini-ziyaretcilere-acti/131963/",
    "https://www.turkiyehaberajansi.com/murat-tuzel-den-turkiye-romanya-dostluguna-kultur-ve-turizm-koprusu/131964/",
-   "https://www.turkiyehaberajansi.com/dedektif-dergi-deki-yazim-epeyce-guldurecek/131966/"
+   "https://www.turkiyehaberajansi.com/dedektif-dergi-deki-yazim-epeyce-guldurecek/131966/",
+   "https://www.turkiyehaberajansi.com/2027-de-memur-emeklileri-magdur-edilmesin/131967/"
   ]
  },
  "recent_titles": [
-  "balıkesirde sahile moloz döken firmaya 46 milyon lira ceza inşaat atıkları da geri toplatıldı",
-  "macrondan trumpa sakın karışayım deme",
-  "yumurtayı bile solladı kendisi b12 vitamini zengini zirveyi kaptı",
   "batı şeriada unrwa hastanesinin kapanmaması için 10 aydır eylem yapılıyor",
   "sıladan açıklama geldi ilkerle ayrıldık",
   "kievde dinyeper üzerindeki köprüler kapatıldı iki yaka arasında ulaşım tamamen durdu",
@@ -4028,6 +4026,9 @@
   "alex de souza fenerbahçeden ayrılık sürecini açıkladı her şey 3 dakikada oldu",
   "rengi kömür gibi bağışıklığı güçlendiriyor görünce çürük sanmayın",
   "filistinli uzman sızdırılan macronburnham görüşmesi avrupanın ukraynadaki savaşı uzatma arzusunu ortaya koyuyor",
-  "galatasaray üniversitesi de vrije universiteit brussel ile işbirliğini askıya aldığını duyurdu"
+  "galatasaray üniversitesi de vrije universiteit brussel ile işbirliğini askıya aldığını duyurdu",
+  "tarlasını sürerken tesadüfen buldu değeri 2 milyon dolar",
+  "ingiltere başbakanı burnhamdan yapay zeka ve şifreleme uyarısı cihazlarınızı güncel tutun",
+  "2027de memur emeklileri mağdur edilmesin"
  ]
 }
