@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mehmet-simsek-msci-heyetiyle-gorustu-sermaye-piyasasi-kanununda-cezalar-artirilacak-h1587484",
-   "https://www.ensonhaber.com/fenerbahce-ve-trabzonspor-taraftar-gruplarindan-ortak-cagri-h1587485",
    "https://www.ensonhaber.com/fbidan-siber-tehditlere-karsi-countershift-kampanyasi-h1587486",
    "https://www.ensonhaber.com/bursada-iki-arac-kafa-kafaya-carpisti-1i-agir-2-yarali-h1587487",
    "https://www.ensonhaber.com/hatayda-polisten-yilbasi-oncesi-operasyon-6-bin-744-litre-sahte-alkol-ele-gecirildi-h1587488",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/batmandaki-uyusturucu-operasyonunda-10-kisi-tutuklandi-h1587978",
    "https://www.ensonhaber.com/kocaeli-merkezli-yasa-disi-bahis-operasyonu-7-tutuklama-h1587979",
    "https://www.ensonhaber.com/abden-metaya-dolandiricilik-reklamlari-uyarisi-h1587980",
-   "https://www.ensonhaber.com/bankalarin-kredi-hacmi-296-trilyon-liraya-yaklasti-h1587981"
+   "https://www.ensonhaber.com/bankalarin-kredi-hacmi-296-trilyon-liraya-yaklasti-h1587981",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-partisinin-kadin-uyeleri-ile-bulustu-h1587982",
+   "https://www.ensonhaber.com/nevsehirde-kaza-jandarma-uzman-cavus-sehit-oldu-h1587983"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681506-pendikte-hareketli-gece-istinat-duvari-coktu-2-gecekondu-tahliye-edildi",
    "https://www.haber7.com/3sayfa/haber/3681511-tekirdagda-haliya-sarili-bulunan-cesedin-sirri-cozuldu",
    "https://www.haber7.com/seyahat/haber/3681516-sular-cekildi-batik-koy-goruldu-ispartanin-su-altindaki-koyu-gun-yuzune-cikti",
    "https://spor.haber7.com/besiktas/haber/3681514-avrupa-donusu-besiktasa-yaramiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-yapmayin-kanseri-ilerletiyor-olumcul-riske-kapi-araliyor",
    "https://www.haber7.com/teknoloji/haber/3681987-saglik-reklam-ajanslari-mercek-altinda-turkiyeden-ve-dunyadan-6-ajans-one-cikiyor",
    "https://www.haber7.com/guncel/haber/3681989-corumdaki-55lik-depremde-panik-kamerada-calisanlar-boyle-kacti",
-   "https://www.haber7.com/guncel/haber/3681990-adananin-geleneksel-iki-lezzeti-cografi-isaret-tescili-aldi"
+   "https://www.haber7.com/guncel/haber/3681990-adananin-geleneksel-iki-lezzeti-cografi-isaret-tescili-aldi",
+   "https://spor.haber7.com/besiktas/haber/3681991-besiktas-samsunspor-maci-hazirliklarina-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2533,9 +2533,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulun kasım enflasyonu yüzde 124 arttı",
-  "cumhurbaşkanı erdoğan hakim ve savcılara seslendi adalet sosyal medyada tecelli etmez",
-  "113 yıllık lüks italyan markanın adı değişti miras yeni isimle yaşayacak",
   "şanlıurfada yağışın ardından korkutan olay istinat duvarı çöktü",
   "macrondan trumpa seçim uyarısı fransanın iç siyasetine müdahale etmeyin",
   "otomotiv sektörünü sarsan karar 100 yıllık üretimini sonlandırıyor türkiye vurgusu",
@@ -4032,6 +4029,9 @@
   "abden metaya dolandırıcılık reklamları uyarısı",
   "ingiltere ve fransanın çatışmayı uzatmak istemesi avrupa emperyalizminin çöküşünün bir tezahürüdür",
   "bankaların kredi hacmi 296 trilyon liraya yaklaştı",
-  "cumhurbaşkanı erdoğan partisinin kadın üyeleri ile buluştu"
+  "cumhurbaşkanı erdoğan partisinin kadın üyeleri ile buluştu",
+  "nevşehirde kaza jandarma uzman çavuş şehit oldu",
+  "trabzonspor taraftarları kadıköyde olacak",
+  "ömer çelik mkyk toplantısının ardından açıklamalarda bulunuyor"
  ]
 }
