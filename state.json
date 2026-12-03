@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/adiyamanda-havalandirma-bosluguna-dusen-kediyi-itfaiye-kurtardi-h1587404",
-   "https://www.ensonhaber.com/kocaelide-hijyen-kurallarina-uymayan-tursu-imalathanesi-muhurlendi-h1587405",
    "https://www.ensonhaber.com/istanbulda-gece-saatlerinde-kar-yagisi-basladi-h1587406",
    "https://www.ensonhaber.com/duzcede-kanala-ucan-aracta-2si-cocuk-4-kisi-yaralandi-h1587407",
    "https://www.ensonhaber.com/mourinhodan-arda-guler-aciklamasi-dokunulmaz-degil-h1587408",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/abdde-saglik-masraflari-tedaviye-erisimi-engelliyor-her-3-yetiskinden-1i-doktora-gidemedi-h1587898",
    "https://www.ensonhaber.com/istanbulda-arizalanan-minibusu-yolcular-itti-h1587899",
    "https://www.ensonhaber.com/samsunsporda-gozler-besiktas-macina-dondu-h1587900",
-   "https://www.ensonhaber.com/ozgur-ozelden-mansur-yavas-aciklamasi-kimsenin-yedegi-degil-h1587901"
+   "https://www.ensonhaber.com/ozgur-ozelden-mansur-yavas-aciklamasi-kimsenin-yedegi-degil-h1587901",
+   "https://www.ensonhaber.com/super-ligde-14-haftanin-hakemleri-belli-oldu-h1587902",
+   "https://www.ensonhaber.com/usakta-seyir-halindeki-kargo-kamyonu-alevlere-teslim-oldu-h1587903"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681439-ak-partili-vekil-abdurrahman-babacan-izleme-komisyonunun-yol-haritasini-anlatti",
    "https://spor.haber7.com/spor/haber/3681440-mma-sprocusu-nakavt-sonrasinda-hayatini-kaybetti",
    "https://spor.haber7.com/spor/haber/3681440-mma-sporcusu-nakavt-sonrasinda-hayatini-kaybetti",
    "https://spor.haber7.com/super-lig/haber/3681441-super-ligde-8-mactir-yenilen-takim-turkiye-kupasinda-patladi-6-0-kazandilar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3681906-yunan-basinindan-s-400-iddiasi-ankara-putini-ikna-etti-gozler-f-35-surecinde",
    "https://www.haber7.com/kultur/haber/3681905-unescodan-bir-mujdeli-haber-daha-koklu-turk-gelenegi-listeye-eklendi",
    "https://www.haber7.com/medya/haber/3681907-bilmezler-ki-kalbimdesinde-cheeninin-yeni-gorevi-basarili-olabilecek-mi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681908-cumhurbaskani-yardimcisi-yilmazdan-enflasyon-aciklamasi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3681908-cumhurbaskani-yardimcisi-yilmazdan-enflasyon-aciklamasi",
+   "https://www.haber7.com/medya/haber/3681909-gelinde-cihanin-kiskanclik-krizleri-hic-beklemedigi-seyler-duyuyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1971,7 +1971,8 @@
    "https://www.mynet.com/magazin/afra-saracoglu-29-yasini-afrika-da-kutladi-kabile-uyeleri-ile-dans-etti-130100608227",
    "https://www.mynet.com/magazin/prens-4-sezondan-ilk-tanitim-geldi-hasharia-yasiyor-mu-130100608233",
    "https://www.mynet.com/magazin/cem-yilmaz-garajini-acip-araba-koleksiyonunu-gosterdi-serveti-merak-edildi-130100608239",
-   "https://www.mynet.com/magazin/yeralti-25-bolumde-sultan-in-hamilelik-haberi-ortaligi-karistirdi-seyirci-ikiye-bolundu-130100608218"
+   "https://www.mynet.com/magazin/yeralti-25-bolumde-sultan-in-hamilelik-haberi-ortaligi-karistirdi-seyirci-ikiye-bolundu-130100608218",
+   "https://www.mynet.com/magazin/dune-part-three-galasinda-tum-gozler-zendaya-nin-uzerindeydi-iste-gecenin-en-cok-konusulan-iki-kombini-130100608242"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261126/ortak-fon-aciklamasi-basladi-cumhurbaskani-yardimcisi-yilmaz-konusuyor-1110618013.html",
@@ -2522,12 +2523,6 @@
   ]
  },
  "recent_titles": [
-  "türk dünyası edebiyat ödülleri 3 aralıkta ankarada",
-  "melek mosso ispanyol sevgilisiyle poz verdi",
-  "kızılcık şerbetinin firazıı bakın hangi diziden çıktı imajıyla dikkat çekti",
-  "ne iğne ne de sıkı bir diyet deniz seki zayıflama sırrını verdi",
-  "pergede heyecanlandıran keşif 1800 yıllık 174 santimetre uzunluğunda kadın heykeli bulundu",
-  "varsa çöpe atın telefona zarar veriyor kullanmayı acilen bırakın",
   "antep baklavasının tarihi kitaplaştırıldı",
   "avrupa bisiklet başkenti konyada düzenlenen bisiklet turları ilgi gördü",
   "türkiyeden büyük enerji hamlesi rüzgar ve güneş 44 bin 778 megavata fırladı",
@@ -4021,6 +4016,12 @@
   "bilmezler ki kalbimdesinde cheeninin yeni görevi başarılı olabilecek mi",
   "özgür özelden mansur yavaş açıklaması kimsenin yedeği değil",
   "cumhurbaşkanı yardımcısı yılmazdan enflasyon açıklaması",
-  "samanyolunun en ayrıntılı haritası yayımlandı 23 uyuyan kara delik binlerce olası yeni gezegen"
+  "samanyolunun en ayrıntılı haritası yayımlandı 23 uyuyan kara delik binlerce olası yeni gezegen",
+  "gelinde cihanın kıskançlık krizleri hiç beklemediği şeyler duyuyor",
+  "fbahçenin eski yıldızına kabus yaşattılar eşi ve çocuklarının önünde silahlı saldırı",
+  "süper ligde haftanın hakemleri belli oldu",
+  "uşakta seyir halindeki kargo kamyonu alevlere teslim oldu",
+  "türkiş 9 aralıkta toplanacak",
+  "dune part three galasında tüm gözler zendayanın üzerindeydi işte gecenin en çok konuşulan iki kombini"
  ]
 }
