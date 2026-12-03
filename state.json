@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-haberleri-ihbar-sayan-jasat-carsi-faresini-yakaladi-h1587497",
-   "https://www.ensonhaber.com/malatyada-balik-tezgahlarina-bolluk-h1587498",
    "https://www.ensonhaber.com/applein-yeni-red-urunleri-turkiyede-satisa-cikti-iste-fiyatlari-h1587499",
    "https://www.ensonhaber.com/taksit-gecikmesinde-kalan-borcun-tamami-icin-en-az-30-gun-sure-taninmali-h1587500",
    "https://www.ensonhaber.com/bursada-is-yerinin-yandigini-gorunce-sinir-krizi-gecirdi-h1587501",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yok-ekrem-imamoglunun-denklik-basvurusu-yapmadigini-bildirdi-h1587991",
    "https://www.ensonhaber.com/turkiyenin-maden-ihracatinda-7-milyar-dolar-beklentisi-h1587992",
    "https://www.ensonhaber.com/nevsehirdeki-trafik-kazasinda-uzman-cavus-ali-kandemir-sehit-oldu-h1587993",
-   "https://www.ensonhaber.com/bursada-bulduklari-cuzdani-kameraya-gosterip-sahibine-ulasmasini-saglayan-gencler-odullend-h1587994"
+   "https://www.ensonhaber.com/bursada-bulduklari-cuzdani-kameraya-gosterip-sahibine-ulasmasini-saglayan-gencler-odullend-h1587994",
+   "https://www.ensonhaber.com/corumdaki-deprem-kastamonuda-panige-neden-oldu-h1587995",
+   "https://www.ensonhaber.com/corumda-55lik-depremin-siddeti-kamerada-h1587996"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681533-istanbul-dahil-19-ilde-yasayanlar-dikkat-meteoroloji-tek-tek-uyardi-kuvvetli-geliyor",
-   "https://www.haber7.com/guncel/haber/3681532-sifir-motosikleti-hasarli-alan-vatandas-duruma-isyan-etti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681535-bakanliktan-kritik-uyari-senedin-uzerinde-o-yazi-yoksa-kesinlikle-imza-atmayin",
-   "https://www.haber7.com/guncel/haber/3681534-sariyerde-kargo-gemisi-karaya-oturdu-tahliye-ediliyorlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681537-yuzde-90-yerli-sar-6-turk-muhendislerden-enkaz-altinda-hayat-kurtaracak-teknoloji",
    "https://www.haber7.com/dunya/haber/3681536-oscar-odullu-ingiliz-aktor-michael-caine-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681538-serbest-piyasada-doviz-acilis-fiyatlari",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3681957-suudi-arabistandaki-tatbikatta-olumcul-hata-suriye-deniz-kuvvetleri-komutani-dahil-4-olu",
    "https://spor.haber7.com/ikinci-lig/haber/3682002-sivassporda-futbolcular-3-gun-sonra-antrenmana-ciktilar",
    "https://www.haber7.com/seyahat/haber/3682003-unlu-doga-harikasinda-buyuleyici-manzaralar-golcuk-tabiat-parki-gorsel-solen-sunuyor",
-   "https://www.haber7.com/guncel/haber/3681992-ak-partiden-fon-aciklamasi-fon-dolandiricilari-bedel-odeyecek"
+   "https://www.haber7.com/guncel/haber/3681992-ak-partiden-fon-aciklamasi-fon-dolandiricilari-bedel-odeyecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682005-abdde-issizlik-maasi-basvurulari-azaldi",
+   "https://www.haber7.com/siyaset/haber/3681983-sirbistanda-yeni-yonetimin-onundeki-iki-kritik-sinav-turkiye-ve-israil",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3682006-son-dakika-turkiye-kupasinda-surpriz-sonuc-2-lig-lideri-super-lig-ekibini-eledi",
+   "https://www.haber7.com/dunya/haber/3682008-taylandda-avmye-saldiri-hamile-kadin-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1983,7 +1983,6 @@
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/rusya-savunma-bakanligi-ukraynada-vurulan-hedefleri-acikladi-1110630224.html",
    "https://anlatilaninotesi.com.tr/20261127/lpgli-arac-sahipleri-dikkat-resmi-gazetede-yayimlandi-avm-otoparklarina-6-kritik-sart-geldi-1110630379.html",
    "https://anlatilaninotesi.com.tr/20261127/kamu-borclarinda-yeni-donem-gecikme-zammi-ve-tecil-faizi-dusuruldu-mevcut-borclarda-yeni-oran-nasil-1110630654.html",
    "https://anlatilaninotesi.com.tr/20261127/unlulere-yonelik-uyusturucu-sorusturmasinda-3-isim-tutuklandi-1110630958.html",
@@ -2482,7 +2481,8 @@
    "https://anlatilaninotesi.com.tr/20261203/bmden-yunanistan-ve-avrupaya-cagri-girite-ulasan-gocmenlere-destek-verin-1110792658.html",
    "https://anlatilaninotesi.com.tr/20261203/egitimden-istihdama-engellilerin-cozum-bekleyen-sorunlari-1110792924.html",
    "https://anlatilaninotesi.com.tr/20261203/fonlara-devre-kesici-sistem-geliyor-anormal-artis-ya-da-azalislarda-sistem-kapanacak-1110789921.html",
-   "https://anlatilaninotesi.com.tr/20261203/suriye-suudi-arabistandaki-askeri-tatbikatta-yasanan-kazada-subaylarimiz-hayatini-kaybetti-1110793619.html"
+   "https://anlatilaninotesi.com.tr/20261203/suriye-suudi-arabistandaki-askeri-tatbikatta-yasanan-kazada-subaylarimiz-hayatini-kaybetti-1110793619.html",
+   "https://anlatilaninotesi.com.tr/20261203/abdnin-karsisina-kafkasyada-kim-cikacak-1110793872.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2534,9 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "ford almanyada 100 yıllık otomobil üretimine son veriyor",
-  "ibrahim yumaklı çeyreklik bazda son 24 yılın en yüksek tarımsal büyümesini yakaladık",
-  "cumhurbaşkanı erdoğana 5 büyükelçiden güven mektubu",
   "rıdvan dilmenden fenerbahçe için olay tahmin emre belözoğluna açık açık söyledi",
   "mma dünyasının acı kaybı nakavt sonrası hayatını kaybetti",
   "çorumda komşusuna üşüdüğünü söyleyen adam evinde ölü bulundu",
@@ -4033,6 +4030,9 @@
   "son dakika türkiye kupasında sürpriz sonuç 2 lig takımı süper lig ekibini eledi",
   "çorumdaki deprem kastamonuda paniğe neden oldu",
   "suriye suudi arabistandaki askeri tatbikatta yaşanan kazada subaylarımız hayatını kaybetti",
-  "abdnin karşısına kafkasyada kim çıkacak"
+  "abdnin karşısına kafkasyada kim çıkacak",
+  "taylandda avmye saldırı hamile kadın hayatını kaybetti",
+  "çorumda 55lik depremin şiddeti kamerada",
+  "emin pazarcı ve kızının ensonhaber rahatsızlığı çakarlarıyla gündeme gelmişlerdi"
  ]
 }
