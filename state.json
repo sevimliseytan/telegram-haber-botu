@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israilde-netanyahu-donemi-sona-eriyor-eisenkot-lapid-ve-bennett-ile-anlasti-h1587325",
    "https://www.ensonhaber.com/asgari-ucret-kararlarinda-isci-temsilcilerinin-tutumu-h1587326",
    "https://www.ensonhaber.com/turasasin-eskisehirdeki-yeni-lokomotif-fabrikasinin-insaati-basladi-h1587327",
    "https://www.ensonhaber.com/emekliye-bir-odeme-de-bankalardan-iste-aralik-2026-promosyonlari-h1587328",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/google-gemini-tasksi-190-ulkede-ucretsiz-yapti-yapay-zeka-islerinizi-arka-planda-halledece-h1587819",
    "https://www.ensonhaber.com/58-yasinda-12-universite-diplomasi-aldi-7-bolumde-daha-egitim-goruyor-h1587820",
    "https://www.ensonhaber.com/var-misin-yok-musunda-sedanin-kaderini-kendi-kutusu-belirledi-bakin-ne-kazandi-h1587821",
-   "https://www.ensonhaber.com/okan-buruk-rizespor-macinda-kulubeye-donecek-h1587822"
+   "https://www.ensonhaber.com/okan-buruk-rizespor-macinda-kulubeye-donecek-h1587822",
+   "https://www.ensonhaber.com/ingilterede-siber-saldirilara-karsi-ikinci-banka-hesabi-onerisi-h1587823"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681359-goldman-sachs-heyeti-kulliyede-cevdet-yilmaz-ile-kritik-ekonomi-gorusmesi",
-   "https://www.haber7.com/siyaset/haber/3681361-dem-partiden-ozgur-ozele-tepki-simdi-ne-degisti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681362-kobilere-100-milyar-liralik-yeni-nefes-kredisi-hazirligi",
    "https://www.haber7.com/kitap/haber/3681363-bir-kitapla-hayatlari-degisti-bagcilarda-kadinlarin-hayatlarina-dokunan-proje",
    "https://www.haber7.com/teknoloji/haber/3681364-trump-gozunu-bu-plana-dikti-nvidia-ceosu-kongre-yolunda",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3681841-brent-petrol-95-dolarin-altinda",
    "https://www.haber7.com/guncel/haber/3681842-istanbula-kar-geliyor-tarih-netlesti-18-ile-pes-pese-uyari",
    "https://www.haber7.com/dunya/haber/3681843-abd-basinindan-carpici-iddia-trump-hegsethin-fisini-cekiyor-mu",
-   "https://spor.haber7.com/spor/haber/3681844-20-dakika-baskisiz-paslastilar-brezilyayi-sarsan-kume-dusme-gecesi"
+   "https://spor.haber7.com/spor/haber/3681844-20-dakika-baskisiz-paslastilar-brezilyayi-sarsan-kume-dusme-gecesi",
+   "https://spor.haber7.com/fenerbahce/haber/3681845-greenwoodun-yanina-yeni-yildiz-atletico-madridden-emre-belozoglu-cok-istiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681846-fonlara-vatandaslarin-ilgisi-artti-23-bin-yatirimci-piyasaya-katildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1964,10 +1964,10 @@
    "https://www.mynet.com/magazin/iddiali-sahneleri-gundem-olmustu-rivals-3-sezonuyla-geri-donecek-mi-130100608197",
    "https://www.mynet.com/magazin/unlu-rapci-eypio-15-kilo-verdi-son-hali-ortaya-cikti-130100608203",
    "https://www.mynet.com/magazin/baskalarinin-hayati-10-bolum-2-tanitim-final-yakismadi-130100608206",
-   "https://www.mynet.com/magazin/ulkeyi-terk-edip-dubai-ye-yerlesmisti-engin-altan-duzyatan-o-teklife-hayir-diyemedi-130100608215"
+   "https://www.mynet.com/magazin/ulkeyi-terk-edip-dubai-ye-yerlesmisti-engin-altan-duzyatan-o-teklife-hayir-diyemedi-130100608215",
+   "https://www.mynet.com/magazin/netflix-ten-the-body-2-sezon-karari-the-body-2-sezon-ne-zaman-130100608221"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261126/fransada-polisler-greve-gitti-ulke-genelinde-protestolar-basladi-1110606130.html",
    "https://anlatilaninotesi.com.tr/20261126/irakta-yeni-sinir-duzenlemesi-resmi-olmayan-tum-gecisler-kapatiliyor-1110611871.html",
    "https://anlatilaninotesi.com.tr/20261126/israilden-gazzeye-yeni-saldiri-tehdidi-bir-milyon-filistinli-yerinden-edilebilir-1110613592.html",
    "https://anlatilaninotesi.com.tr/20261126/yalnizligin-saglik-uzerindeki-agir-etkileri-erken-olum-riskini-yuzde-30-artirabiliyor-1110614322.html",
@@ -2466,7 +2466,8 @@
    "https://anlatilaninotesi.com.tr/20261203/gorme-engelliler--yasadigi-sorunlara-kalici-cozum-bekliyor-biz-ise-3-aralikta-konusuyor-4-aralikta-1110643115.html",
    "https://anlatilaninotesi.com.tr/20261203/enag-enflasyon-rakamlarini-acikladi-1110775902.html",
    "https://anlatilaninotesi.com.tr/20261203/arjantinli-tarihci-kleimans-avrupali-liderler-rusya-konusunda-tarihten-ders-almiyor-1110776161.html",
-   "https://anlatilaninotesi.com.tr/20261203/istanbul-bogazi-donar-mi-uzmani-acikladi-akomdan-yeni-uyari-geldi-firtina-ile-kuvvetli-kar-yagisi-1110777024.html"
+   "https://anlatilaninotesi.com.tr/20261203/istanbul-bogazi-donar-mi-uzmani-acikladi-akomdan-yeni-uyari-geldi-firtina-ile-kuvvetli-kar-yagisi-1110777024.html",
+   "https://anlatilaninotesi.com.tr/20261203/kasim-ayi-enflasyonu-belli-oldu-1110776053.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2515,14 +2516,6 @@
   ]
  },
  "recent_titles": [
-  "halk tv soruşturmasında yeni gelişme ece üner ve eşi deniz bayramoğlu hakkında karar",
-  "halk tvnin sahibi cafer mahiroğlu soruşturmasında 6 kişi hakkında tutuklama",
-  "istanbulda cezaevlerine uyuşturucu sokmaya çalışan şüpheliler yakalandı",
-  "rus ordusu ukraynada askeri amaçla kullanılan enerji ve ulaşım altyapısını hedef aldı",
-  "borsa istanbulda yüzde 5 yükselişe devre kesici kararı",
-  "erzincanda işletmelere gıda denetimi",
-  "wilfred ndidi derbilerdeki hatalarına bir yenisini ekledi",
-  "israilin gazzeye saldırılarında 2 filistinli hayatını kaybetti",
   "hazine iç borçlanma stratejisini açıkladı",
   "meb 450 sözleşmeli eğitim personeli alımı işte başvuru şartları ve kontenjanlar",
   "benzin ve motorinin fiyatı arttı 90 lira yine aşıldı",
@@ -4014,6 +4007,14 @@
   "var mısın yok musunda sedanın kaderini kendi kutusu belirledi bakın ne kazandı",
   "20 dakika baskısız paslaştılar brezilyayı sarsan küme düşme gecesi",
   "greenwoodun yanına yeni yıldız atletico madridden emre belözoğlu çok istiyor",
-  "okan buruk rizespor maçında kulübeye dönecek"
+  "okan buruk rizespor maçında kulübeye dönecek",
+  "fonlara vatandaşların ilgisi arttı 23 bin yatırımcı piyasaya katıldı",
+  "abdde okul otobüsü ile otomobil kafa kafaya çarpıştı",
+  "2 ünlü spiker ebru baki ve gözde şeker ifadeye çağrıldı",
+  "eğitime kar engeli okullar bir gün tatil edildi",
+  "ingilterede siber saldırılara karşı ikinci banka hesabı önerisi",
+  "ankarada avcı kız dolandırıcılığı flört uygulamasından tanışıp anlaşmalı restoranlara götürüyorlar",
+  "netflixten the body 2 sezon kararı the body 2 sezon ne zaman",
+  "kasım ayı enflasyonu belli oldu"
  ]
 }
