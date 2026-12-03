@@ -253,12 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nvidia-ceosu-huang-gizli-bilgi-paylastigima-inanmiyorum-h1587410",
-   "https://www.ensonhaber.com/aselsan-ve-siliden-ortak-hamle-insansiz-su-ustu-araci-kaux-tanitildi-h1587411",
-   "https://www.ensonhaber.com/milyarder-yatirimci-warren-buffett-96-yasinda-yasamini-yitirdi-h1587412",
-   "https://www.ensonhaber.com/bursada-kereste-fabrikasi-alev-alev-yandi-h1587413",
-   "https://www.ensonhaber.com/eskisehirde-kar-yagisi-etkili-oldu-h1587414",
-   "https://www.ensonhaber.com/meteorolojiden-21-il-icin-sari-kodlu-uyari-kar-ve-kuvvetli-saganak-etkili-olacak-h1587415",
    "https://www.ensonhaber.com/kirikkalede-alev-alan-otomobil-demir-yiginina-dondu-h1587416",
    "https://www.ensonhaber.com/boluda-park-halindeki-araca-silahli-saldiri-h1587417",
    "https://www.ensonhaber.com/katar-ile-suudi-arabistan-arasinda-savunma-isbirligi-anlasmasi-imzalandi-h1587418",
@@ -752,7 +746,13 @@
    "https://www.ensonhaber.com/turk-is-9-aralikta-toplanacak-h1587904",
    "https://www.ensonhaber.com/brezilyada-flamengo-sampiyonlugu-aldi-botafogo-kume-dustu-h1587906",
    "https://www.ensonhaber.com/yasemin-ergeneden-estetik-aciklamasi-sadece-dudaklarimi-yaptirdim-h1587907",
-   "https://www.ensonhaber.com/yazarlar/uhud-tekin/uyku-apnesi-tehlikesi"
+   "https://www.ensonhaber.com/yazarlar/uhud-tekin/uyku-apnesi-tehlikesi",
+   "https://www.ensonhaber.com/sanliurfa-merkezli-dolandiricilik-operasyonuna-11-tutuklama-h1587908",
+   "https://www.ensonhaber.com/istanbulun-barajlari-son-10-yilin-zirvesinde-h1587909",
+   "https://www.ensonhaber.com/edirnede-500e-yakin-muhendisin-yetismesine-katki-sagladi-h1587910",
+   "https://www.ensonhaber.com/istanbulu-dinliyoruz-programinin-8inci-bulusmasi-kagithanede-gerceklesti-h1587911",
+   "https://www.ensonhaber.com/istanbulda-sahte-siteyle-191-kisiyi-76-milyon-dolandirdilar-eglence-mekani-goruntuleri-ort-h1587905",
+   "https://www.ensonhaber.com/kuresel-havacilikta-kriz-maliyetinin-104-milyar-dolari-bulacak-h1587912"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3681443-ali-koc-premier-ligin-9-sampiyonlugu-olan-takimini-satin-aliyor-iddiasi",
-   "https://www.haber7.com/3sayfa/haber/3681442-begum-filin-olumune-neden-olan-surucu-tahliye-edildi",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3681444-turkiye-kupasinda-7-gollu-cilgin-mac-rakibi-gole-bogdular",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681445-jose-mourinhodan-taraftarlara-tepki-arda-guler-dokunulmaz-degil",
    "https://spor.haber7.com/futbol/haber/3681443-ali-koc-premier-ligde-9-sampiyonlugu-olan-takimi-satin-aliyor-iddiasi",
    "https://www.haber7.com/dunya/haber/3681446-irak-basbakani-ali-ez-zeydi-ile-trump-arasinda-kritik-gorusme",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/medya/haber/3681909-gelinde-cihanin-kiskanclik-krizleri-hic-beklemedigi-seyler-duyuyor",
    "https://spor.haber7.com/futbol/haber/3681911-fbahcenin-eski-yildizina-kabus-yasattilar-esi-ve-cocuklarinin-onunde-silahli-saldiri",
    "https://spor.haber7.com/super-lig/haber/3681910-super-ligde-haftanin-hakemleri-belli-oldu",
-   "https://www.haber7.com/yasam/haber/3679097-suyunu-sikip-icin-damar-sertligini-engelliyor-tansiyona-iyi-geliyor"
+   "https://www.haber7.com/yasam/haber/3679097-suyunu-sikip-icin-damar-sertligini-engelliyor-tansiyona-iyi-geliyor",
+   "https://spor.haber7.com/diger-branslar/haber/3681912-kerem-kazazin-turkiye-ralli-sampiyonasindaki-ust-uste-ucuncu-zaferi-kutlandi",
+   "https://www.haber7.com/dunya/haber/3681913-gokyuzunun-otesinde-yeni-cephe-devletler-yorungede-silahlaniyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3681914-turk-is-asgari-ucret-icin-toplaniyor-gorusmelere-katilacaklar-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2523,12 +2523,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulu da listesine almıştı hoogerbeetsin deprem uyarısına uzmanlardan yanıt",
-  "türkiyede steam sayfası erişime engellenen oyun sayısı 1281e yükseldi",
-  "abdden karayiplerde uyuşturucu taşıyan tekneye saldırı 6 ölü",
-  "israilde hükümet kurma çalışmalarını sürdüren eisenkot trump ile ilk kez görüştü",
-  "birikmiş kart puanları silinecek mi 31 aralıka kadar",
-  "bir ilde taşımalı eğitime yarın için ara verildi",
   "belçikadan kritik tavsiye evde nakit bulundurun",
   "toprak gaspçılarının işkencesi kamerada filistinli olsaydık bizi kesin öldürmüşlerdi",
   "rıdvan dilmen en fazla 25 dakika oynar dedi ve osimhenin döneceği maçı açıkladı",
@@ -4022,6 +4016,12 @@
   "istanbulun barajları son 10 yılın zirvesinde",
   "edirnede 500e yakın mühendisin yetişmesine katkı sağladı",
   "istanbulu dinliyoruz programının 8inci buluşması kağıthanede gerçekleşti",
-  "asgari ücrette kritik gün belli oldu türkiş kararını verecek"
+  "asgari ücrette kritik gün belli oldu türkiş kararını verecek",
+  "türkiş asgari ücret için toplanıyor görüşmelere katılacaklar mı",
+  "kuzey egeyi dünyaya tanıtacak go türkiye mini dizisi tell me troy izleyiciyle buluştu",
+  "küresel havacılıkta kriz maliyetinin 104 milyar doları bulacak",
+  "özbekistan cumhurbaşkanı mirziyoyevden turan önerisi",
+  "ormanın içine galeri gibi garaj yaptırdı çatısına çıkan da alt katına inen de şaşırıyor",
+  "emre belözoğlu sabah namazı sonrası görüntülendi"
  ]
 }
