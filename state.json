@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nicolas-maduronun-oglu-cezaevi-kosullarini-anlatti-h1587504",
-   "https://www.ensonhaber.com/susuz-yaz-2-bolum-1-fragmani-hasanin-ahlaksiz-teklifi-bahar-ve-osmani-yikti-h1587505",
    "https://www.ensonhaber.com/asgari-ucrette-ilk-toplanti-9-aralikta-h1587506",
    "https://www.ensonhaber.com/dirk-kuyttan-romelu-lukaku-itirafi-h1587507",
    "https://www.ensonhaber.com/istanbul-galatada-turk-bayragini-soken-yabanci-uyruklu-3-kisi-tutuklandi-hediye-goturmek-i-h1587508",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/edirnede-6-kilo-800-gram-skunk-ele-gecirdi-bulgar-supheli-tutuklandi-h1587998",
    "https://www.ensonhaber.com/istanbulda-evinin-altinda-kanal-acan-kisi-toprak-altinda-kaldi-h1587999",
    "https://www.ensonhaber.com/iphone-duoda-yeni-sorunlar-mentese-sismesi-ve-kasa-gevsemesi-sikayetleri-artiyor-h1588000",
-   "https://www.ensonhaber.com/hollandada-22-evi-bulunan-turk-ciftin-25-yildir-yasadigi-konuttan-tahliyesine-karar-verild-h1588001"
+   "https://www.ensonhaber.com/hollandada-22-evi-bulunan-turk-ciftin-25-yildir-yasadigi-konuttan-tahliyesine-karar-verild-h1588001",
+   "https://www.ensonhaber.com/halk-tv-spikeri-ebru-bakinin-ifadesi-ortaya-cikti-h1588002",
+   "https://www.ensonhaber.com/omer-celikten-imamoglunun-diplomasina-iliskin-aciklama-h1588003"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681544-maarif-idealinin-oncu-sahsiyeti-mahmut-celalettin-okten",
    "https://www.haber7.com/guncel/haber/3681545-istanbul-bogazinda-sasirtan-tapu-davasi-hazine-harekete-gecti-36-mirasci-araniyor",
    "https://www.haber7.com/dunya/haber/3681546-hurmuz-bogazinda-pes-pese-patlamalar",
    "https://www.haber7.com/dunya/haber/3681547-katar-ve-suudi-arabistan-savunma-isbirligi-icin-imza-atti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/fenerbahce/haber/3681995-resmi-aciklama-geldi-fenerbahce-trabzonspor-macinda-15-yillik-yasak-bitecek",
    "https://spor.haber7.com/turkiye-kupasi/haber/3682006-turkiye-kupasinda-surpriz-sonuc-2-lig-lideri-super-lig-ekibini-eledi",
    "https://www.haber7.com/guncel/haber/3682013-marketten-maydanoz-diye-aldigi-ot-hayatini-karartti",
-   "https://www.haber7.com/siyaset/haber/3682014-imamoglunun-diploma-sorusturmasinda-yok-detayi-denklik-basvurusu-yapmadi"
+   "https://www.haber7.com/siyaset/haber/3682014-imamoglunun-diploma-sorusturmasinda-yok-detayi-denklik-basvurusu-yapmadi",
+   "https://spor.haber7.com/diger-branslar/haber/3682015-milli-sporcu-dunya-ikincisi-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1983,7 +1983,6 @@
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/bakan-kurum-tarih-verdi-10-bin-liradan-baslayan-kiralik-sosyal-konutlar-hizmete-sunuluyor-1110631232.html",
    "https://anlatilaninotesi.com.tr/20261127/husiler-suudi-arabistandaki-petrol-tesislerini-hedef-aldi-karsilikli-saldirilar-tirmaniyor-1110632032.html",
    "https://anlatilaninotesi.com.tr/20261127/oldugu-ilan-edilen-kadin-hastane-morgunda-gozlerini-acti-1110632343.html",
    "https://anlatilaninotesi.com.tr/20261127/ankarada-iki-bozayi-oldurulmustu-milli-park-muduru-gorevden-alindi-1110632808.html",
@@ -2482,7 +2481,8 @@
    "https://anlatilaninotesi.com.tr/20261203/abdnin-karsisina-kafkasyada-kim-cikacak-1110793872.html",
    "https://anlatilaninotesi.com.tr/20261203/nanoplastiklere-karsi-dogal-yontem-fermente-gidalardaki-bakteriler-1110794141.html",
    "https://anlatilaninotesi.com.tr/20261203/ak-parti-sozcusu-celik-uc-ana-noktayi-takip-ediyoruz-1110794348.html",
-   "https://anlatilaninotesi.com.tr/20261203/prof-dr-gorurden-iskilip-depremi-sonrasi-kritik-uyari-fayin-deprem-uretme-kapasitesi-daha-fazla--1110794622.html"
+   "https://anlatilaninotesi.com.tr/20261203/prof-dr-gorurden-iskilip-depremi-sonrasi-kritik-uyari-fayin-deprem-uretme-kapasitesi-daha-fazla--1110794622.html",
+   "https://anlatilaninotesi.com.tr/20261203/abdde-icein-sosyal-medya-planina-tepki-tum-platformlar-gercek-zamanli-izlenecek-1110794943.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2534,9 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "uluslararası af örgütünden ebuya çağrı israil eurovisiondan çıkarılsın",
-  "susuz yazın senaristi tanıdık çıktı bakın kimin kaleminden akıyor",
-  "milli güreşçi mehmet atak almanyada silahlı saldırıda öldürüldü",
   "fenerbahçede archie browna 4 talip var menajeri istanbula geldi",
   "çanakkale boğazında gemi trafiği arızalanan gemi nedeniyle çift yönlü askıya alındı",
   "tmo aralıkta 4 milyon ton hububat satacak",
@@ -4033,6 +4030,9 @@
   "iphone duoda yeni sorunlar menteşe şişmesi ve kasa gevşemesi şikayetleri artıyor",
   "imamoğlunun diploma soruşturmasında yök detayı denklik başvurusu yapmadı",
   "hollandada 22 evi bulunan türk çiftin 25 yıldır yaşadığı sosyal konuttan tahliyesine karar verildi",
-  "halk tv spikeri ebru bakinin ifadesi ortaya çıktı"
+  "halk tv spikeri ebru bakinin ifadesi ortaya çıktı",
+  "ömer çelikten imamoğlunun diplomasına ilişkin açıklama",
+  "abdde iceın sosyal medya planına tepki tüm platformlar gerçek zamanlı izlenecek",
+  "hatayda hortum dehşeti çevreye büyük zarar verdi"
  ]
 }
