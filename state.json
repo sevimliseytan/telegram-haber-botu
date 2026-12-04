@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sivas-kar-yagisiyla-beyaza-burundu-h1587704",
-   "https://www.ensonhaber.com/yilin-11-ayinda-turkiyede-en-cok-satilan-otomobiller-belli-oldu-h1587705",
    "https://www.ensonhaber.com/sinopta-57-koy-yolu-ulasima-acildi-h1587706",
    "https://www.ensonhaber.com/standart-altinin-kilogram-fiyati-geriledi-h1587707",
    "https://www.ensonhaber.com/emin-pazarci-yeni-adresini-duyurdu-haberturke-gecti-h1587708",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/aydinda-ev-yangini-h1588198",
    "https://www.ensonhaber.com/denizin-dibini-tararken-fark-ettiler-dalgiclar-inince-isin-rengi-degisti-h1588199",
    "https://www.ensonhaber.com/rekabet-kurumu-vize-sirketi-vfs-hakkinda-sorusturma-baslatti-h1588200",
-   "https://www.ensonhaber.com/kocaelide-kaldirim-coktu-3-kisi-cukura-duserek-yaralandi-h1588201"
+   "https://www.ensonhaber.com/kocaelide-kaldirim-coktu-3-kisi-cukura-duserek-yaralandi-h1588201",
+   "https://www.ensonhaber.com/bir-dizi-daha-ekranlara-veda-ediyor-final-takvimi-belli-oldu-h1588202",
+   "https://www.ensonhaber.com/kirgiz-kimliginin-hafizasi-500-bin-misralik-manas-destani-h1588203"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681783-frikik-golu-ve-2-asist-real-madridin-farkli-zaferinde-arda-guler-resitali",
-   "https://www.haber7.com/guncel/haber/3681784-bakan-ersoy-icisleri-bakani-ciftci-ve-konya-heyetini-agirladi",
    "https://www.haber7.com/guncel/haber/3681785-dunyaca-unlu-piyanist-lang-lang-turk-genc-muzisyenlerle-ayni-sahneyi-paylasti",
    "https://www.haber7.com/3sayfa/haber/3681786-kocaelide-eski-sendika-baskani-evinde-silahla-vurulmus-halde-bulundu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681787-arda-guler-resitaline-mourinhodan-ilginc-yorum-konusmak-istemiyorum",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3679359-yumurtayi-tahtindan-etti-tam-bir-protein-deposu-muhakkak-tercih-edin",
    "https://www.haber7.com/seyahat/haber/3682224-70-yil-sonra-evine-dondu-kinaliadaya-tasinan-caminin-mermerleri-tekrardan-karakoyde",
    "https://ekonomi.haber7.com/ekonomi/haber/3682226-turk-devletleri-arasinda-37-milyar-dolarlik-ticaret-yeni-hedef-yuzde-10",
-   "https://spor.haber7.com/besiktas/haber/3682230-besiktasta-samsunspor-hazirliklari-devam-ediyor"
+   "https://spor.haber7.com/besiktas/haber/3682230-besiktasta-samsunspor-hazirliklari-devam-ediyor",
+   "https://www.haber7.com/guncel/haber/3682229-bu-kadarini-kimse-beklemiyordu-istanbulda-hayatin-durdugu-kis",
+   "https://www.haber7.com/guncel/haber/3682231-can-holding-sorusturmasi-tamamlandi-iste-istenen-cezalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2548,7 +2548,6 @@
   ]
  },
  "recent_titles": [
-  "hastaneye gitmeden rapor dönemi 995 bin kişi faydalandı",
   "vincenzo montellaya mısırdan talip çıktı",
   "sevdiğim sensin 27 bölüm fragmanı yayınlandı erkan ve dicleyi bekleyen büyük tehlike",
   "yunanistan israilden füze satın aldı türkiyenin stratejik tesisleri için tehdit oluşturuyor",
@@ -4047,6 +4046,7 @@
   "bu kadarını kimse beklemiyordu istanbulda hayatın durduğu kış",
   "can holding soruşturması tamamlandı işte istenen cezalar",
   "kocaelide kaldırım çöktü 3 kişi çukura düşerek yaralandı",
-  "bir dizi daha ekranlara veda ediyor final takvimi belli oldu"
+  "bir dizi daha ekranlara veda ediyor final takvimi belli oldu",
+  "kırgız kimliğinin hafızası 500 bin mısralık manas destanı"
  ]
 }
