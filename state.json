@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/112-ekiplerinden-bir-yilda-7-milyonu-askin-vakaya-mudahale-h1587654",
    "https://www.ensonhaber.com/virgil-van-dijk-icin-fenerbahce-ve-trabzonspor-iddiasi-h1587655",
    "https://www.ensonhaber.com/antalyada-elektrik-kesintisini-firsat-bilip-kuyumcuyu-soydular-h1587656",
    "https://www.ensonhaber.com/ece-uner-ben-vergi-kacirmadim-h1587657",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ertugrul-dogan-tribunlerin-dolu-olmasi-icin-daha-ne-yapmamiz-lazim-h1588147",
    "https://www.ensonhaber.com/istanbul-merterde-yapilan-insaat-calismasi-sirasinda-vinc-devrildi-h1588148",
    "https://www.ensonhaber.com/corumda-is-yerinde-cikan-yangin-sonduruldu-h1588149",
-   "https://www.ensonhaber.com/makyajli-hyundai-santa-feden-ilk-resmi-gorseller-geldi-h1588150"
+   "https://www.ensonhaber.com/makyajli-hyundai-santa-feden-ilk-resmi-gorseller-geldi-h1588150",
+   "https://www.ensonhaber.com/emine-erdogandan-4-aralik-dunya-su-kayiplari-gunu-paylasimi-h1588151"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3681727-bursada-29-ton-zeytini-caldi-kacarken-ureticiyi-tirla-ezdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681728-turkiyeye-dev-yatirim-cinli-sirket-bir-ilimizde-uretime-basladi",
-   "https://www.haber7.com/bursa/3681727-bursada-29-ton-zeytini-caldi-kacarken-ureticiyi-tirla-ezdi",
    "https://www.haber7.com/guncel/haber/3681730-ece-unerden-siyah-poset-yaniti-vergi-kacirmadim",
    "https://ekonomi.haber7.com/ekonomi/haber/3681729-abd-ekonomisinden-kritik-istihdam-sinyali-ozel-sektorde-beklenen-artis-gelmedi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681731-euro-bolgesinde-issizlik-ekimde-yuzde-66ya-yukseldi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-cok-sayida-ekip-sevk-edildi",
    "https://spor.haber7.com/super-lig/haber/3682173-galatasaray-caykur-rizespor-macinin-var-hakemi-belli-oldu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682174-muradina-ermisti-arda-gulerden-real-madrid-tesislerinde-bir-ilk",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682171-kodeco-kurucusu-odabasi-asilamaz-denilen-surlara-gedik-actik-artik-oncuyuz"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682171-kodeco-kurucusu-odabasi-asilamaz-denilen-surlara-gedik-actik-artik-oncuyuz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682176-beslerin-safer-projesinde-patatesin-hasat-oncesi-verim-tahmin-dogrulugu-yuzde-95i-asti",
+   "https://www.haber7.com/seyahat/haber/3682175-diyarbakirin-sisler-arasindaki-esrarengiz-italyan-koyu-turizme-kazandiriliyor",
+   "https://www.haber7.com/guncel/haber/3682177-okulda-10-kisiyi-olduren-saldirganin-annesi-asosyaldi-ama-sorunlu-degildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2538,16 +2538,11 @@
    "https://www.turkiyehaberajansi.com/murat-tuzel-den-turkiye-romanya-dostluguna-kultur-ve-turizm-koprusu/131964/",
    "https://www.turkiyehaberajansi.com/dedektif-dergi-deki-yazim-epeyce-guldurecek/131966/",
    "https://www.turkiyehaberajansi.com/2027-de-memur-emeklileri-magdur-edilmesin/131967/",
-   "https://www.turkiyehaberajansi.com/emeklilere-cagri-12-aralik-ta-ankara-tandogan-meydani-ndayiz/131965/"
+   "https://www.turkiyehaberajansi.com/emeklilere-cagri-12-aralik-ta-ankara-tandogan-meydani-ndayiz/131965/",
+   "https://www.turkiyehaberajansi.com/emsav-dan-vefa-ve-emege-tesekkur/131968/"
   ]
  },
  "recent_titles": [
-  "2027 uefa uluslar ligi finallerinin ev sahibi belirlenecek",
-  "nicolas maduronun oğlu cezaevi koşullarını anlattı",
-  "susuz yaz 2 bölüm 1 fragmanı hasanın ahlaksız teklifi bahar ve osmanı yıktı",
-  "asgari ücrette ilk toplantı 9 aralıkta yapılacak",
-  "dirk kuyttan romelu lukaku itirafı",
-  "anne yarısı ve tuzu kahveyi gölgede bıraktı işte susuz yaz 1 bölüm reytingleri",
   "rusyadan polonya başbakanı tuskın baltık denizi sözlerine tepki doktorluk bir durum",
   "asgari ücret için önemli gelişme tarih belli oldu",
   "kayseri valisi gökmen çiçek gözyaşlarıyla uğurlandı",
@@ -4041,6 +4036,12 @@
   "beslerin safer projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95i aştı",
   "diyarbakırın sisler arasındaki esrarengiz italyan köyü turizme kazandırılıyor",
   "kodeco kurucusu odabaşı aşılamaz denilen surlara gedik açtık artık öncüyüz",
-  "makyajlı hyundai santa feden ilk resmi görseller geldi"
+  "makyajlı hyundai santa feden ilk resmi görseller geldi",
+  "okulda 10 kişiyi öldüren saldırganın annesi asosyaldi ama sorunlu değildi",
+  "ertuğrul doğandan canlı yayında taraftara sitem daha ne yapmamız lazım",
+  "nükleer araştırma merkezinde patlama rusyada 5 can kaybı",
+  "emine erdoğandan 4 aralık dünya su kayıpları günü paylaşımı",
+  "istanbul merkezli 3 ilde uyuşturucu operasyonu 73 gözaltı",
+  "emşavdan vefa ve emeğe teşekkür"
  ]
 }
