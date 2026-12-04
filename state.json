@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hastaneye-gitmeden-rapor-donemi-995-bin-kisi-faydalandi-h1587565",
-   "https://www.ensonhaber.com/vincenzo-montellaya-misirdan-talip-cikti-h1587566",
    "https://www.ensonhaber.com/nvidia-ve-spacex-yapay-zeka-veri-merkezlerini-uzaya-tasimaya-hazirlaniyor-h1587567",
    "https://www.ensonhaber.com/devlet-bahceliden-f-35-aciklamasi-meselenin-cozulmesi-her-iki-ulkenin-de-menfaatine-h1587568",
    "https://www.ensonhaber.com/uzun-zamandir-ortalarda-yoktu-turabi-camkiran-istanbulda-h1587569",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bursada-yagislar-nedeniyle-tarim-arazileri-sular-altinda-kaldi-h1588057",
    "https://www.ensonhaber.com/halk-tv-sorusturmasinda-eski-spikerlerin-ifadesi-ortaya-cikti-h1588058",
    "https://www.ensonhaber.com/murat-dalkilictan-dikkat-ceken-sevgili-itirafi-acik-giyinmesinden-hoslanmam-h1588059",
-   "https://www.ensonhaber.com/bursada-yol-verme-tartismasi-polis-merkezinin-onunde-yumruklu-kavgaya-dondu-h1588060"
+   "https://www.ensonhaber.com/bursada-yol-verme-tartismasi-polis-merkezinin-onunde-yumruklu-kavgaya-dondu-h1588060",
+   "https://www.ensonhaber.com/agri-gurbulak-gumruk-kapisinda-395-kilo-metamfetamin-ele-gecirildi-h1588061",
+   "https://www.ensonhaber.com/arda-guler-ehliyetini-aldi-kulube-ilk-kez-arabasiyla-geldi-h1588062"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681640-havalar-sogudu-faturalar-isindi-tarifeler-cebi-zorluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681641-fitchten-enflasyon-ve-rezerv-uyarisi",
    "https://www.haber7.com/guncel/haber/3681643-silifke-belediyesine-yonelik-iddianamede-gelisme-mustafa-turguta-229-yil-hapis-talebi",
    "https://www.haber7.com/guncel/haber/3681642-turan-taskin-ozerin-imamoglunun-vub-diplomasi-oncesinde-tbmmde-kurdugu-tezgah",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682088-ordu-bile-giremiyordu-binlerce-mahkumun-firar-ettigi-cezaevi-cetelerden-geri-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682089-cikarilmayi-bekleyen-tonlarca-altin-var-turkiyenin-yeralti-zenginligi-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682094-abden-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama",
-   "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-9-gozalti-daha"
+   "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-9-gozalti-daha",
+   "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-cok-sayida-gozalti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2537,9 +2537,6 @@
   ]
  },
  "recent_titles": [
-  "kırklarelinde 3 ilçede eğitime kar engeli",
-  "ece ünerden maaş açıklaması hepsi belgelidir",
-  "trump azerbaycana yönelik 35 yıllık kısıtlamaları kaldırdı",
   "kallas ab askerleri rusyayla bağlantılı olduğu tahmin edilen tankere çıktı",
   "var sistemine yeni alternatif 2027de kullanılacak",
   "sosyal medyada gündem olan animasyon süper lig yıldızları gazzeli çocukları korudu",
@@ -4036,6 +4033,9 @@
   "son dakika sarıgül soruşturmasında 9 gözaltı daha",
   "bursada yol verme tartışması polis merkezinin önünde yumruklu kavgaya döndü",
   "ağrı gürbulak gümrük kapısında 395 kilo metamfetamin ele geçirildi",
-  "arda güler ehliyetini aldı kulübe ilk kez arabasıyla geldi"
+  "arda güler ehliyetini aldı kulübe ilk kez arabasıyla geldi",
+  "son dakika sarıgül soruşturmasında çok sayıda gözaltı",
+  "ağrıgürbulak gümrük kapısında 395 kg uyuşturucu ele geçirildi",
+  "yeni skandal mesajlaşmalar ortaya çıktı bunlar nasıl öğretmen"
  ]
 }
