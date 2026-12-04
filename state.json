@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/denizlide-umreden-yeni-donen-aile-evinde-olu-bulundu-h1587700",
-   "https://www.ensonhaber.com/besiktas-dodi-lukebakio-ile-gorusme-gerceklestirdi-h1587701",
    "https://www.ensonhaber.com/50-fidanla-basladi-15-bin-bitkiye-ulasti-simdi-hasadi-da-satisi-da-durmuyor-h1587702",
    "https://www.ensonhaber.com/abdulkadir-uraloglu-malatya-cevre-yolu-ile-yillik-29-milyar-lira-tasarruf-saglanacak-h1587703",
    "https://www.ensonhaber.com/sivas-kar-yagisiyla-beyaza-burundu-h1587704",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/cansevgililer-suc-orgutu-cokertildi-75-supheli-yakalandi-h1588193",
    "https://www.ensonhaber.com/31-milyon-istanbullu-marmaraya-baglanacak-h1588194",
    "https://www.ensonhaber.com/turkiye-kupasi-5-tur-kuralari-cekildi-h1588195",
-   "https://www.ensonhaber.com/yas-sebze-ve-meyve-piyasasindaki-fahis-fiyat-sorusturmasinda-iddianame-hazirlandi-h1588197"
+   "https://www.ensonhaber.com/yas-sebze-ve-meyve-piyasasindaki-fahis-fiyat-sorusturmasinda-iddianame-hazirlandi-h1588197",
+   "https://www.ensonhaber.com/aydinda-ev-yangini-h1588198",
+   "https://www.ensonhaber.com/denizin-dibini-tararken-fark-ettiler-dalgiclar-inince-isin-rengi-degisti-h1588199"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681778-vali-gul-sariyerde-karaya-oturan-gemide-arama-calismalarina-ara-verildi",
-   "https://spor.haber7.com/trabzonspor/haber/3681779-thomas-reis-insanlar-memnun-olmuyor-diyerek-acikladi-ama-beni-gururlandiriyor",
-   "https://www.haber7.com/guncel/haber/3681739-mecidiyekoyde-iett-otobusu-ile-otomobilin-carpistigi-kaza-kamerada",
-   "https://www.haber7.com/dunya/haber/3681780-mark-rutteden-ucuncu-dunya-savasi-aciklamasi-endiseye-gerek-yok",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681781-3-gol-1-kirmizi-kart-amedspor-tur-biletini-kapti",
    "https://spor.haber7.com/spor/haber/3681782-hamza-yerlikayadan-2028-los-angeles-mesaji-hedef-iki-kat-madalya",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681783-frikik-golu-ve-2-asist-real-madridin-farkli-zaferinde-arda-guler-resitali",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/yasam/haber/3682113-kefir-ve-yogurda-rakip-cikti-probiyotik-zengini-secildi-zirveye-oturdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682220-istanbulda-uc-bolge-marmaraya-baglaniyor-bakan-uraloglu-acikladi",
    "https://www.haber7.com/3sayfa/haber/3682221-motosiklet-sulama-kanalina-uctu-1-olu-1-kayip",
-   "https://www.haber7.com/guncel/haber/3682222-antalyada-kar-esareti-cok-sayida-arac-yolda-mahsur-kaldi"
+   "https://www.haber7.com/guncel/haber/3682222-antalyada-kar-esareti-cok-sayida-arac-yolda-mahsur-kaldi",
+   "https://www.haber7.com/otomobil/haber/3682189-2-araba-birden-veda-ediyor-bir-donem-sona-erecek-artik-kaldiriliyor",
+   "https://www.haber7.com/dunya/haber/3682223-suudi-arabistana-asker-yolladilar-husilere-mudahale-sinyali",
+   "https://www.haber7.com/yasam/haber/3679359-yumurtayi-tahtindan-etti-tam-bir-protein-deposu-muhakkak-tercih-edin",
+   "https://www.haber7.com/seyahat/haber/3682224-70-yil-sonra-evine-dondu-kinaliadaya-tasinan-caminin-mermerleri-tekrardan-karakoyde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1995,7 +1995,6 @@
    "https://www.mynet.com/magazin/cuneyt-ozdemir-kadin-spikerleri-elestirdi-etekler-her-yil-kisalmaya-basladi-130100608320"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/spkden-553-milyon-liralik-idari-para-cezasi-1110653684.html",
    "https://anlatilaninotesi.com.tr/20261128/merkez-bankasindan-elektronik-para-kurulusuna-faaliyet-yasagi-1110653820.html",
    "https://anlatilaninotesi.com.tr/20261128/yunus-akgunun-mutlu-gunu-nikahina-futbol-dunyasi-akin-etti-1110654204.html",
    "https://anlatilaninotesi.com.tr/20261128/meteorolojiden-kuvvetli-yagis-ve-firtina-uyarisi-marmarada-ruzgarin-hizi-90-kilometreye-ulasacak-1110654400.html",
@@ -2494,7 +2493,8 @@
    "https://anlatilaninotesi.com.tr/20261204/trump-ukrayna-semalarindaki-fuzelerin-dusurulmesi-karari-polonyaya-ait-1110815680.html",
    "https://anlatilaninotesi.com.tr/20261204/rekabet-kurumundan-vize-sirketi-vfs-hakkinda-sorusturma-hakim-durumunu-kotuye-kullanma-iddiasi--1110815988.html",
    "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-yunanistanda-devlet-bilgi-sistemlerine-siber-saldiri-1110815811.html",
-   "https://anlatilaninotesi.com.tr/20261204/rusya-disisleri-bakanligi-macron-burnham-gorusmesine-iliskin-net-bir-yalanlama-gelmedi-1110816200.html"
+   "https://anlatilaninotesi.com.tr/20261204/rusya-disisleri-bakanligi-macron-burnham-gorusmesine-iliskin-net-bir-yalanlama-gelmedi-1110816200.html",
+   "https://anlatilaninotesi.com.tr/20261204/lubnanda-kimse-ic-savas-istemiyor-hizbullahin-silahsizlandirilmasi-isgale-davetiye-cikarir-1110816399.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2548,8 +2548,6 @@
   ]
  },
  "recent_titles": [
-  "milli eğitim bakanı yusuf tekin ekrem imamoğlunun diplomasının geçerliliği yok",
-  "imamoğlunun diploma krizinde iki bakandan peş peşe açıklama geçerliliği yok",
   "mason greenwood fenerbahçe tarihine geçebilir",
   "5 yıllık arayı tek telefonla bozdu 40 yaşındaki milli sporcu dünya üçüncüsü oldu",
   "fordun köln kararının ardından almanyada sanayisizleşme tartışması büyüyor",
@@ -4047,6 +4045,8 @@
   "yaş sebze ve meyve piyasasındaki fahiş fiyat soruşturmasında iddianame hazırlandı",
   "aydında ev yangını",
   "rusya dışişleri bakanlığı macronburnham görüşmesine ilişkin net bir yalanlama gelmedi",
-  "lübnanda kimse iç savaş istemiyor hizbullahın silahsızlandırılması işgale davetiye çıkarır"
+  "lübnanda kimse iç savaş istemiyor hizbullahın silahsızlandırılması işgale davetiye çıkarır",
+  "70 yıl sonra evine döndü kınalıadaya taşınan caminin mermerleri tekrardan karaköyde",
+  "denizin dibini tararken fark ettiler dalgıçlar inince işin rengi değişti"
  ]
 }
