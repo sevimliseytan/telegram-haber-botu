@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israil-ordusu-9-filistinliyi-gozaltina-aldi-h1587791",
-   "https://www.ensonhaber.com/isvicrede-eriyen-buzul-70-yillik-gizemi-gun-yuzune-cikardi-h1587792",
    "https://www.ensonhaber.com/yine-kaybettiler-manchester-united-kume-dusme-hattina-h1587793",
    "https://www.ensonhaber.com/suudi-arabistanda-isler-iyi-gitmiyor-petrol-gelirleri-azaldi-h1587794",
    "https://www.ensonhaber.com/istanbulda-kacak-gecis-icin-estetik-iddiasi-3-kisi-gozaltinda-h1587795",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/baris-alper-yilmazdan-rizespor-karsisinda-duble-h1588285",
    "https://www.ensonhaber.com/muhittin-bocek-hakkinda-4-ayri-suctan-hapis-ve-siyasi-yasak-talebi-h1588286",
    "https://www.ensonhaber.com/zonguldakta-75-yasindaki-adam-evinde-olu-bulundu-h1588287",
-   "https://www.ensonhaber.com/davinson-sanchez-eyupspor-macinda-cezali-h1588288"
+   "https://www.ensonhaber.com/davinson-sanchez-eyupspor-macinda-cezali-h1588288",
+   "https://www.ensonhaber.com/besiktas-panathinaikosa-yenildi-h1588289",
+   "https://www.ensonhaber.com/deniz-gul-bu-sezonki-3-golunu-kaydetti-h1588290"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681856-1-kasik-yiyin-kolesterolu-etkili-dusuruyor-hizlica-sokup-atiyor",
    "https://www.haber7.com/dunya/haber/3681858-rusya-kievi-ates-altina-aldi-almanya-buyukelciligi-de-vuruldu-8-olu",
    "https://spor.haber7.com/galatasaray/haber/3681857-okan-buruk-kulubeye-geri-donuyor-rizespor-macinda-2-yildiz-yok-3-isim-sinirda",
    "https://ekonomi.haber7.com/ekonomi/haber/3681859-memur-ve-memur-emeklisini-ilgilendiren-tablo-netlesiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682310-golan-tepelerinde-catisma-cikti-israil-hava-araci-dusuruldu-2-ulkeden-pes-pese-aciklama",
    "https://spor.haber7.com/galatasaray/haber/3682294-rams-parkta-gol-duellosu-son-sozu-aslan-sozledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682312-bakan-yumakli-acikladi-ciftcilere-781-milyon-liralik-odeme-yapilacak",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682313-hamsinin-kilosu-500-liraya-ulasti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682313-hamsinin-kilosu-500-liraya-ulasti",
+   "https://spor.haber7.com/galatasaray/haber/3682305-macin-onune-gecen-pozisyonlar-iki-penalti-itirazi-bir-penalti-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye kupasında 120 dakikalık nefes kesen mücadele erzurumspor turu uzatmalarda aldı",
-  "kritik veriler atlasla korunacak",
-  "bakan fidan hollandalı mevkidaşı ile bir araya geldi",
   "muğlasporu elediler sivasspor kupada 5inci tura yükseldi",
   "167 yıldır çözülmeyi bekliyordu matematik problemine türk imzası",
   "2027 ramazan ayı ne zaman başlıyor ilk sahur ve ramazan bayramı tarihi",
@@ -4049,6 +4046,9 @@
   "zonguldakta 75 yaşındaki adam evinde ölü bulundu",
   "iran katar saldırmamamız için bize 1 milyar dolar ödedi",
   "davinson sanchez eyüpspor maçında cezalı",
-  "beşiktaş panathinaikosa yenildi"
+  "beşiktaş panathinaikosa yenildi",
+  "maçın önüne geçen pozisyonlar iki penaltı itirazı bir penaltı kararı",
+  "beşiktaş panathinaikosa mağlup",
+  "deniz gül bu sezonki 3 golünü kaydetti"
  ]
 }
