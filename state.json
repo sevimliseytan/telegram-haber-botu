@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/silahlanma-yarisi-uzaya-sicradi-cinin-saldiri-silahi-denedigi-iddia-edildi-h1587669",
    "https://www.ensonhaber.com/samsunspor-eskisehir-anadolu-spor-faaliyetlerini-3-golle-eledi-h1587670",
    "https://www.ensonhaber.com/abd-disisleri-bakani-trump-su-asamada-irana-askeri-harekata-gerek-gormuyor-h1587671",
    "https://www.ensonhaber.com/eskisehirde-kucuk-cocuk-4kattan-beton-zemine-dustu-h1587672",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/osmaniyede-universite-ogrencileri-camilerde-sabah-namazi-kiliyor-h1588162",
    "https://www.ensonhaber.com/istanbul-besiktasta-yaya-gecidine-agac-devrildi-4-yarali-h1588163",
    "https://www.ensonhaber.com/ege-denizinin-guneyinde-firtina-bekleniyor-h1588164",
-   "https://www.ensonhaber.com/sarigulun-soforunun-ek-ifadesi-ortaya-cikti-ozgur-ozele-40-bin-liralik-alkoller-gonderilir-h1588165"
+   "https://www.ensonhaber.com/sarigulun-soforunun-ek-ifadesi-ortaya-cikti-ozgur-ozele-40-bin-liralik-alkoller-gonderilir-h1588165",
+   "https://www.ensonhaber.com/rusyadaki-nukleer-merkezde-yangin-5-kisi-hayatini-kaybetti-h1588166"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3681746-super-lig-ekibi-2-devden-stat-talep-etti-teklif-iletildi",
-   "https://www.haber7.com/guncel/haber/3681747-sapanca-belediye-baskani-nihat-arda-sahin-chpden-istifa-etti",
-   "https://www.haber7.com/dunya/haber/3681748-emekli-yunan-amiral-engolfopoulostan-turkiyeye-yonelik-kustah-tehditler",
    "https://spor.haber7.com/futbol/haber/3681749-adi-super-lig-devleriyle-aniliyordu-4-yil-futboldan-men-edildi",
    "https://www.haber7.com/guncel/haber/3681739-mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti-5-yarali",
    "https://www.haber7.com/medya/haber/3681750-ozelin-izleyin-izlettirin-dedigi-kanaldan-ece-unerin-maasi-icin-dikkat-ceken-tepki",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/otomobil/haber/3682189-2-araba-birden-veda-ediyor-bir-donem-sona-eriyor-artik-olmayacaklar",
    "https://www.haber7.com/guncel/haber/3682190-istanbulda-yilbasi-oncesi-sahte-icki-operasyonu",
    "https://www.haber7.com/guncel/haber/3682191-mukaddes-uc-aylar-10-aralikta-baslayacak",
-   "https://www.haber7.com/dunya/haber/3682192-yolcu-ucagi-kalkista-tailstrike-yasadi-korku-dolu-anlar"
+   "https://www.haber7.com/dunya/haber/3682192-yolcu-ucagi-kalkista-tailstrike-yasadi-korku-dolu-anlar",
+   "https://www.haber7.com/guncel/haber/3682193-prof-dr-yusuf-ziya-kavakciya-veda-erdogan-cenaze-toreninde",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682194-kendi-gemimizden-kendi-fuzemizle-tam-isabet-siper-1-dden-kritik-basari",
+   "https://www.haber7.com/guncel/haber/3682195-huda-par-milletvekili-dinc-suresiz-nafaka-duzenlemesi-daha-fazla-ertelenmemelidir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2545,11 +2545,6 @@
   ]
  },
  "recent_titles": [
-  "down sendromlu genç kızın gelinlik giyme hayali gerçek oldu",
-  "yıkan israil fatura filistine tel aviv gaspı dur durak bilmiyor",
-  "brent petrol 9559 dolara yükseldi",
-  "donald trump ve marco rubio hakkında ucmye suç duyurusu",
-  "ertuğrul doğandan thomas reisa övgü",
   "kayseride down sendromlu fatmanurun gelinlik hayali gerçek oldu",
   "bilecikte damperi açık unutulan tır yol kenarına savruldu",
   "araç sahiplerini ilgilendiren değişiklik sigorta eksperlerine süre sınırı getirildi",
@@ -4044,6 +4039,11 @@
   "yolcu uçağı kalkışta tailstrike yaşadı korku dolu anlar",
   "prof dr yusuf ziya kavakçıya veda erdoğan cenaze töreninde",
   "kendi gemimizden kendi füzemizle tam isabet siper 1dden kritik başarı",
-  "show tv fişini çekti muhtemel aşk final yapıyor"
+  "show tv fişini çekti muhtemel aşk final yapıyor",
+  "hüda par milletvekili dinç süresiz nafaka düzenlemesi daha fazla ertelenmemelidir",
+  "beşiktaşta ağaç devrildi 3 kişi yaralandı o anlar kamerada",
+  "avrupadan 3 lige küme düşmesi kesinleşti adana demirsporda tarihi çöküş",
+  "rusyadaki nükleer merkezde yangın 5 kişi hayatını kaybetti",
+  "sosyal medyada paylaşılan görüntülerdeki hayvanın anadolu parsı olduğu değerlendirildi"
  ]
 }
