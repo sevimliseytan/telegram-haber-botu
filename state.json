@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-silivri-ve-catalcada-goruldu-h1587695",
    "https://www.ensonhaber.com/basmati-baldo-siyah-en-saglikli-pirinc-bakin-hangisiymis-h1587696",
    "https://www.ensonhaber.com/taylandli-genc-babasini-bulmak-icin-turkiyeye-geldi-malatya-akcadag-suphesi-h1587697",
    "https://www.ensonhaber.com/antalyaspor-kupada-turladi-bursa-yildirim-spor-kulubunu-yendiler-h1587698",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/elvin-levinler-detoks-kampinda-yediklerini-paylasti-h1588188",
    "https://www.ensonhaber.com/kazi-yaparken-ortaya-cikti-bir-parcasi-bile-iki-metreyi-asiyor-h1588189",
    "https://www.ensonhaber.com/galip-ozturkun-kizinin-sirketine-spkdan-2-yillik-mola-onayi-h1588190",
-   "https://www.ensonhaber.com/gungorende-devrilen-vinc-4-araca-zarar-verdi-h1588191"
+   "https://www.ensonhaber.com/gungorende-devrilen-vinc-4-araca-zarar-verdi-h1588191",
+   "https://www.ensonhaber.com/kocaelide-oldurdugu-is-arkadasinin-cesedi-bagajdayken-kizlariyla-yemek-yedi-508-bin-tl-har-h1588192"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3681767-5-0lik-galibiyetin-ardindan-selcuk-inandan-aciklama",
-   "https://www.haber7.com/dunya/haber/3681768-otomobil-havaya-uctu-hindistanda-17-yasindaki-gencin-oldugu-kaza-kamerada",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681769-satilamayip-tarlada-kalan-urunleri-don-vurdu",
-   "https://www.haber7.com/siyaset/haber/3681770-ypde-imamoglu-catlagi-ozelden-diploma-itirafi-parti-kurmaylarina-bile-guvenmemis",
-   "https://spor.haber7.com/fenerbahce/haber/3681771-sezonu-kapatti-mi-asensionun-son-durumu-belli-oldu",
    "https://www.haber7.com/dunya/haber/3681772-fransada-dev-bankaya-siber-saldiri-musterilerin-islemleri-durduruldu",
    "https://www.haber7.com/dunya/haber/3681772-fransiz-bankaya-siber-saldiri-musterilerin-islemleri-durduruldu",
    "https://www.haber7.com/guncel/haber/3681773-ayni-daireyi-defalarca-sattilar",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682211-oecd-turkiyede-buyumenin-2027de-hizlanmasini-bekliyor",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682212-40-yasindaki-ramos-avrupaya-geri-donuyor-transferi-ses-getirecek",
    "https://www.haber7.com/dunya/haber/3682215-abdde-carpici-israil-anketi-halkin-yuzde-32si-hemfikir",
-   "https://www.haber7.com/guncel/haber/3682214-53-ilde-operasyon-280-aranan-sahis-yakalandi"
+   "https://www.haber7.com/guncel/haber/3682214-53-ilde-operasyon-280-aranan-sahis-yakalandi",
+   "https://spor.haber7.com/spor/haber/3682213-formula-1-pilotu-lewis-hamiltondan-dunyaya-gazze-cagrisi",
+   "https://www.haber7.com/teknoloji/haber/3682216-turk-telekomdan-81-ilde-gonulluluk-seferberligi",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3682142-ziraat-turkiye-kupasinda-5-eleme-turu-eslesmeleri-belli-oluyor",
+   "https://www.haber7.com/yasam/haber/3669618-bobrek-ve-karacigerin-gizli-dusmani-cikti-fazlasi-tehlikeye-sokuyor",
+   "https://www.haber7.com/guncel/haber/3682217-aralik-ayinin-one-cikan-yapimlari-tivibuda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1995,7 +1995,6 @@
    "https://www.mynet.com/magazin/cuneyt-ozdemir-kadin-spikerleri-elestirdi-etekler-her-yil-kisalmaya-basladi-130100608320"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/fransada-cumhurbaskani-adayi-melenchondan-almanyaya-cagri-rusyaya-karsi-tonu-yumusatin-1110653367.html",
    "https://anlatilaninotesi.com.tr/20261128/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasi-18-kisi-tutuklandi-1110653507.html",
    "https://anlatilaninotesi.com.tr/20261128/spkden-553-milyon-liralik-idari-para-cezasi-1110653684.html",
    "https://anlatilaninotesi.com.tr/20261128/merkez-bankasindan-elektronik-para-kurulusuna-faaliyet-yasagi-1110653820.html",
@@ -2494,7 +2493,8 @@
    "https://anlatilaninotesi.com.tr/20261204/besiktasta-dev-cinar-agaci-devrildi-3-kisi-yaralandi-1110815304.html",
    "https://anlatilaninotesi.com.tr/20261204/milyarderlerin-serveti-yuzde-25-artisla-rekor-seviyeye-ulasti-1110814781.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-ukrayna-semalarindaki-fuzelerin-dusurulmesi-karari-polonyaya-ait-1110815680.html",
-   "https://anlatilaninotesi.com.tr/20261204/rekabet-kurumundan-vize-sirketi-vfs-hakkinda-sorusturma-hakim-durumunu-kotuye-kullanma-iddiasi--1110815988.html"
+   "https://anlatilaninotesi.com.tr/20261204/rekabet-kurumundan-vize-sirketi-vfs-hakkinda-sorusturma-hakim-durumunu-kotuye-kullanma-iddiasi--1110815988.html",
+   "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-yunanistanda-devlet-bilgi-sistemlerine-siber-saldiri-1110815811.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
