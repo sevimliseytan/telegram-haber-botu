@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/giresun-sanayispor-cikisa-gecmeyi-hedefliyor-h1587683",
    "https://www.ensonhaber.com/super-kupa-maclarinin-stadyumlari-belli-oldu-h1587684",
    "https://www.ensonhaber.com/suriyenin-ankara-buyukelciligi-14-yilin-ardindan-faaliyetlerine-basladi-h1587685",
    "https://www.ensonhaber.com/kasim-ayinin-en-guclu-android-telefonlari-belli-oldu-68027-h1587686",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/mukaddes-uc-aylar-10-aralikta-basliyor-h1588177",
    "https://www.ensonhaber.com/muharrem-ince-sahalara-geri-donecegim-h1588176",
    "https://www.ensonhaber.com/amedspordan-gift-orban-haberlerine-yalanlama-geldi-h1588178",
-   "https://www.ensonhaber.com/tekirdagda-deniz-30-metre-cekildi-h1588179"
+   "https://www.ensonhaber.com/tekirdagda-deniz-30-metre-cekildi-h1588179",
+   "https://www.ensonhaber.com/icisleri-bakanligi-53-ilde-280-aranan-sahis-yakalandi-h1588180"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681757-spkdan-yatirimcilara-dolandiricilik-uyarisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681758-bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akil-esas-alinacak",
    "https://spor.haber7.com/super-lig/haber/3681721-super-kupa-maclarinin-oynanacagi-stadyumlar-aciklandi",
    "https://www.haber7.com/guncel/haber/3681759-emine-erdogandan-baede-onemli-bulusma-seyha-fatima-bint-mubarak-ile-bir-araya-geldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-faciadan-donuldu",
    "https://www.haber7.com/guncel/haber/3682200-numan-kurtulmustan-komisyona-katilmayan-partilere-cagri-467-sadece-bir-sayi-degil",
    "https://ekonomi.haber7.com/ekonomi/haber/3682203-milli-elektrikli-hizli-trende-geri-sayim-225-kilometre-hizla-gelecek-yil-raylarda",
-   "https://www.haber7.com/guncel/haber/3682204-tekirdagda-deniz-30-metre-cekildi"
+   "https://www.haber7.com/guncel/haber/3682204-tekirdagda-deniz-30-metre-cekildi",
+   "https://spor.haber7.com/fenerbahce/haber/3682122-fenerbahce-orban-icin-gorustu-mu-amedspordan-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2542,16 +2542,11 @@
    "https://www.turkiyehaberajansi.com/dedektif-dergi-deki-yazim-epeyce-guldurecek/131966/",
    "https://www.turkiyehaberajansi.com/2027-de-memur-emeklileri-magdur-edilmesin/131967/",
    "https://www.turkiyehaberajansi.com/emeklilere-cagri-12-aralik-ta-ankara-tandogan-meydani-ndayiz/131965/",
-   "https://www.turkiyehaberajansi.com/emsav-dan-vefa-ve-emege-tesekkur/131968/"
+   "https://www.turkiyehaberajansi.com/emsav-dan-vefa-ve-emege-tesekkur/131968/",
+   "https://www.turkiyehaberajansi.com/bayrampasa-belediyesi-sorumluluk-alanlarini-bilmiyor-mu/131969/"
   ]
  },
  "recent_titles": [
-  "görevden alınan devlet başkanının eşine de haksız zenginleşme soruşturması",
-  "el salvadorda 563 barrio 18 çetesi üyesi toplu yargılanıyor",
-  "petrol fiyatlarındaki düşüş şeker yatırımcısının tadını kaçırdı",
-  "aydında klavyenin tuşlarına burnuyla basarak iki kitap yazdı yüksek lisansını tamamladı",
-  "nevşehirde sis ve buzlanma kazaya neden oldu 3 çocuk yaralandı",
-  "moskovada yarım tonluk uyuşturucu operasyonu ukraynalı örgüt üyesi suçüstü yakalandı",
   "bakanlık harekete geçti istanbul boğazının ortasındaki tapulu deniz alanı için dava açtı",
   "ispanyada gündem olan arda güler itirafı sebebi helal hassasiyetiymiş",
   "kağıda bakarak bile okuyamıyordu ekrem imamoğlu toefldan nasıl 79 puan aldı",
@@ -4045,6 +4040,12 @@
   "tekirdağda deniz 30 metre çekildi",
   "beşiktaşta derbi öncesi kendilerini uyaran kadına torpil attılar",
   "uzun zamandır ortalarda yoktu peker açıkalın artık ekrana dönmek istiyor",
-  "macron ve burnham görüşmesindeki gizli detay uçak gemileri değil nükleer silahlar konuşulmuş"
+  "macron ve burnham görüşmesindeki gizli detay uçak gemileri değil nükleer silahlar konuşulmuş",
+  "fenerbahçe orban için görüştü mü amedspordan açıklama",
+  "faturalardaki gerçek net olarak açıklandı yüzde 55 ve yüzde 65 destek",
+  "içişleri bakanlığı 53 ilde 280 aranan şahıs yakalandı",
+  "londraya gitti yağmur atacan aylar sonra kızına kavuştu",
+  "küresel ısınmayla yıldırım düşmeleri yüzyıl sonunda yüzde 140 artabilir",
+  "bayrampaşa belediyesi sorumluluk alanlarını bilmiyor mu"
  ]
 }
