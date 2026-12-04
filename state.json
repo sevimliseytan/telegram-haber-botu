@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681881-sahte-toki-sitesi-kurarak-vurgun-yaptilar-parayi-boyle-yediler",
-   "https://www.haber7.com/dunya/haber/3681883-senatodan-netanyahuya-kotu-haber-saldiri-odenegine-fren",
    "https://www.haber7.com/saglik/haber/3681884-tipta-cigir-acan-teknolojiyle-engeller-asiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681885-vodafone-turkiyenin-yeni-ceosu-hana-jalel-milesi-oldu",
    "https://www.haber7.com/guncel/haber/3681847-3-unlu-spiker-ebru-baki-ve-gozde-seker-ifadeye-cagrildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682327-tartistigi-esini-ve-iki-oglunu-benzin-dokerek-atese-verdi",
    "https://www.haber7.com/dunya/haber/3682328-irak-ikbyye-askeri-operasyon-soz-konusu-degil",
    "https://www.haber7.com/guncel/haber/3682329-kafe-ve-restoranlarda-yeni-donem-hepsi-yasaklaniyor",
-   "https://www.haber7.com/dunya/haber/3682331-avrupada-savas-sesleri-saldiriya-ugrarsak-kendimizi-savunuruz"
+   "https://www.haber7.com/dunya/haber/3682331-avrupada-savas-sesleri-saldiriya-ugrarsak-kendimizi-savunuruz",
+   "https://www.haber7.com/guncel/haber/3682330-4-katli-binada-patlama-1-agir-yarali",
+   "https://www.haber7.com/guncel/haber/3682329-kafe-ve-restoranlarda-yeni-donem-hepsi-yasaklaniyor-resmi-gazetede-yayimlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,7 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/meteoroloji-uyardi-hava-sicakligi-dusecek-firtina-ve-yagis-geliyor-hangi-illerde-kar-beklentisi-var-1110665523.html",
    "https://anlatilaninotesi.com.tr/20261129/beach-boysun-kurucu-uyesi-mike-love-hayatini-kaybetti-1110666643.html",
    "https://anlatilaninotesi.com.tr/20261129/bakan-ciftci-dolunay-projesini-anlatti-butun-birimler-bir-masa-etrafinda-olacak-18-20-dakikada-1110666911.html",
    "https://anlatilaninotesi.com.tr/20261129/ispanya-sandik-basinda-vox-francodan-sonra-bir-ilk-olabilir-1110667371.html",
@@ -2495,7 +2494,8 @@
    "https://anlatilaninotesi.com.tr/20261204/bitcoin-50-bin-dolarin-altina-geriledi-kripto-piyasasinda-sert-satis-dalgasi-1110826037.html",
    "https://anlatilaninotesi.com.tr/20261204/ibb-meclisinde-siyasi-dengeler-degisti-2-uye-ak-partiye-gecti-1110826245.html",
    "https://anlatilaninotesi.com.tr/20261205/kushner-avrupali-muttefikler-ve-ukrayna-ile-sonraki-adimlari-belirledik-1110826370.html",
-   "https://anlatilaninotesi.com.tr/20261205/bursada-apartman-dairesinde-patlama-1-agir-yarali-1110826661.html"
+   "https://anlatilaninotesi.com.tr/20261205/bursada-apartman-dairesinde-patlama-1-agir-yarali-1110826661.html",
+   "https://anlatilaninotesi.com.tr/20261205/manisada-apartman-yangini-3-kisi-hayatini-kaybetti-1110827002.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2551,7 +2551,6 @@
   ]
  },
  "recent_titles": [
-  "15 yıl kesinleşmiş cezası bulunan şahıs polisten kaçamadı",
   "iki ili birbirine bağlayan kara yolu ulaşıma kapatıldı",
   "süper kupa maçlarının stadyumları belli oldu",
   "suriyenin ankara büyükelçiliği 14 yılın ardından faaliyetlerine başladı",
@@ -4050,6 +4049,7 @@
   "kafe ve restoranlarda yeni dönem hepsi yasaklanıyor",
   "avrupada savaş sesleri saldırıya uğrarsak kendimizi savunuruz",
   "4 katlı binada patlama 1 ağır yaralı",
-  "kafe ve restoranlarda yeni dönem hepsi yasaklanıyor resmi gazetede yayımlandı"
+  "kafe ve restoranlarda yeni dönem hepsi yasaklanıyor resmi gazetede yayımlandı",
+  "manisada apartman yangını 3 kişi hayatını kaybetti"
  ]
 }
