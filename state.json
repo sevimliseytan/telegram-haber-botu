@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/akin-gurlekten-imamoglunun-diplomasina-iliskin-aciklama-basvurusu-yok-h1587562",
-   "https://www.ensonhaber.com/wsj-rus-uzmanlar-iranin-kitalararasi-fuze-kapasitesini-yukseltebilir-h1587563",
-   "https://www.ensonhaber.com/sariyerde-karaya-oturan-gemide-tahliye-calismalari-basladi-h1587564",
-   "https://www.ensonhaber.com/mit-95-yillik-belgeyi-yayimladi-fevzi-cakmakin-eski-yunan-atasesi-hakkinda-bilgi-talebi-h1587561",
    "https://www.ensonhaber.com/hastaneye-gitmeden-rapor-donemi-995-bin-kisi-faydalandi-h1587565",
    "https://www.ensonhaber.com/vincenzo-montellaya-misirdan-talip-cikti-h1587566",
    "https://www.ensonhaber.com/nvidia-ve-spacex-yapay-zeka-veri-merkezlerini-uzaya-tasimaya-hazirlaniyor-h1587567",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/sarigul-sorusturmasinda-yeni-dalga-h1588053",
    "https://www.ensonhaber.com/galatasaray-rizespor-muhtemel-11ler-74493-h1588054",
    "https://www.ensonhaber.com/47-milyon-genc-bosta-fabrikalar-isci-bulamiyor-yabanci-calisan-sayisi-522-bini-asti-h1588055",
-   "https://www.ensonhaber.com/aksarayda-cocuk-ve-ogrencilerin-gece-yarisi-kar-topu-eglencesi-h1588056"
+   "https://www.ensonhaber.com/aksarayda-cocuk-ve-ogrencilerin-gece-yarisi-kar-topu-eglencesi-h1588056",
+   "https://www.ensonhaber.com/bursada-yagislar-nedeniyle-tarim-arazileri-sular-altinda-kaldi-h1588057",
+   "https://www.ensonhaber.com/halk-tv-sorusturmasinda-eski-spikerlerin-ifadesi-ortaya-cikti-h1588058",
+   "https://www.ensonhaber.com/murat-dalkilictan-dikkat-ceken-sevgili-itirafi-acik-giyinmesinden-hoslanmam-h1588059",
+   "https://www.ensonhaber.com/bursada-yol-verme-tartismasi-polis-merkezinin-onunde-yumruklu-kavgaya-dondu-h1588060"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681639-togg-otomobil-pazarinda-zirveyi-birakmiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681640-havalar-sogudu-faturalar-isindi-tarifeler-cebi-zorluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681641-fitchten-enflasyon-ve-rezerv-uyarisi",
    "https://www.haber7.com/guncel/haber/3681643-silifke-belediyesine-yonelik-iddianamede-gelisme-mustafa-turguta-229-yil-hapis-talebi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3682086-paralar-izmirden-talimat-ozgur-ozelden-arabanin-bagaj-ve-arka-koltuk-para-ile-doldu",
    "https://www.haber7.com/dunya/haber/3682088-ordu-bile-giremiyordu-binlerce-mahkumun-firar-ettigi-cezaevi-cetelerden-geri-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682089-cikarilmayi-bekleyen-tonlarca-altin-var-turkiyenin-yeralti-zenginligi-aciklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682094-abden-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682094-abden-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama",
+   "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-9-gozalti-daha"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2537,10 +2537,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye kupasında günün sonuçları işte tur atlayan takımlar",
-  "mhpden gazetecilerin maaş sorununa ece ünerli tepki hak ettikleri ücreti alamıyorlar",
-  "araklı 1 asliye ceza mahkemesi hakimliği",
-  "son dakika 2 ilimizde okullar tatil edildi",
   "kırklarelinde 3 ilçede eğitime kar engeli",
   "ece ünerden maaş açıklaması hepsi belgelidir",
   "trump azerbaycana yönelik 35 yıllık kısıtlamaları kaldırdı",
@@ -4036,6 +4032,10 @@
   "bursada yağışlar nedeniyle tarım arazileri sular altında kaldı",
   "halk tv soruşturmasında eski spikerlerin ifadesi ortaya çıktı",
   "murat dalkılıçtan dikkat çeken sevgili itirafı açık giyinmesinden hoşlanmam",
-  "mısırlı milletvekili bakriden ingiltere ve fransaya sömürgecilik ve savaşı kışkırtma suçlaması"
+  "mısırlı milletvekili bakriden ingiltere ve fransaya sömürgecilik ve savaşı kışkırtma suçlaması",
+  "son dakika sarıgül soruşturmasında 9 gözaltı daha",
+  "bursada yol verme tartışması polis merkezinin önünde yumruklu kavgaya döndü",
+  "ağrı gürbulak gümrük kapısında 395 kilo metamfetamin ele geçirildi",
+  "arda güler ehliyetini aldı kulübe ilk kez arabasıyla geldi"
  ]
 }
