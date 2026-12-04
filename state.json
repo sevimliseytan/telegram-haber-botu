@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kuyruk-sokumu-agrisi-nasil-gecer-resimli-egzersiz-hareketleri-h1587691",
-   "https://www.ensonhaber.com/super-lig-yeni-yayin-geliriyle-avrupada-6-sirada-yer-aldi-h1587692",
-   "https://www.ensonhaber.com/tekirdagda-daire-alev-aldi-h1587693",
-   "https://www.ensonhaber.com/israil-ordusundaki-intihar-vakalari-son-16-yilin-en-yuksek-seviyesinde-h1587694",
    "https://www.ensonhaber.com/istanbula-mevsimin-ilk-kari-silivri-ve-catalcada-goruldu-h1587695",
    "https://www.ensonhaber.com/basmati-baldo-siyah-en-saglikli-pirinc-bakin-hangisiymis-h1587696",
    "https://www.ensonhaber.com/taylandli-genc-babasini-bulmak-icin-turkiyeye-geldi-malatya-akcadag-suphesi-h1587697",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/abdli-sirketten-dalga-enerjisiyle-calisan-yuzer-veri-merkezi-h1588184",
    "https://www.ensonhaber.com/motosikletlerde-yillardir-uygulanan-sigorta-muafiyeti-sona-eriyor-h1588185",
    "https://www.ensonhaber.com/suudi-arabistandan-para-tarihinde-sira-disi-hamle-mor-altin-kullanilacak-h1588186",
-   "https://www.ensonhaber.com/ingilterede-kriz-hazirligi-yapanlarin-sayisi-artiyor-h1588187"
+   "https://www.ensonhaber.com/ingilterede-kriz-hazirligi-yapanlarin-sayisi-artiyor-h1588187",
+   "https://www.ensonhaber.com/elvin-levinler-detoks-kampinda-yediklerini-paylasti-h1588188",
+   "https://www.ensonhaber.com/kazi-yaparken-ortaya-cikti-bir-parcasi-bile-iki-metreyi-asiyor-h1588189",
+   "https://www.ensonhaber.com/galip-ozturkun-kizinin-sirketine-spkdan-2-yillik-mola-onayi-h1588190",
+   "https://www.ensonhaber.com/gungorende-devrilen-vinc-4-araca-zarar-verdi-h1588191"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681766-abdullah-ozdemir-ak-partiye-katilacak-ilceler-olabilir",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681767-5-0lik-galibiyetin-ardindan-selcuk-inandan-aciklama",
    "https://www.haber7.com/dunya/haber/3681768-otomobil-havaya-uctu-hindistanda-17-yasindaki-gencin-oldugu-kaza-kamerada",
    "https://ekonomi.haber7.com/ekonomi/haber/3681769-satilamayip-tarlada-kalan-urunleri-don-vurdu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3682210-kocaelide-kaldirim-coktu-acilan-cukura-dusen-3-kisi-yaralandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682211-oecd-turkiyede-buyumenin-2027de-hizlanmasini-bekliyor",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682212-40-yasindaki-ramos-avrupaya-geri-donuyor-transferi-ses-getirecek",
-   "https://www.haber7.com/dunya/haber/3682215-abdde-carpici-israil-anketi-halkin-yuzde-32si-hemfikir"
+   "https://www.haber7.com/dunya/haber/3682215-abdde-carpici-israil-anketi-halkin-yuzde-32si-hemfikir",
+   "https://www.haber7.com/guncel/haber/3682214-53-ilde-operasyon-280-aranan-sahis-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1995,7 +1995,6 @@
    "https://www.mynet.com/magazin/cuneyt-ozdemir-kadin-spikerleri-elestirdi-etekler-her-yil-kisalmaya-basladi-130100608320"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/boluda-10-cocuk-ve-3-personeli-tasiyan-aracla-irtibat-kesildi-1110652544.html",
    "https://anlatilaninotesi.com.tr/20261128/fransada-cumhurbaskani-adayi-melenchondan-almanyaya-cagri-rusyaya-karsi-tonu-yumusatin-1110653367.html",
    "https://anlatilaninotesi.com.tr/20261128/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasi-18-kisi-tutuklandi-1110653507.html",
    "https://anlatilaninotesi.com.tr/20261128/spkden-553-milyon-liralik-idari-para-cezasi-1110653684.html",
@@ -2494,7 +2493,8 @@
    "https://anlatilaninotesi.com.tr/20261204/macron-ve-burnham-gorusmesindeki-gizli-detay-ucak-gemileri-degil-nukleer-silahlar-konusulmus-1110814433.html",
    "https://anlatilaninotesi.com.tr/20261204/besiktasta-dev-cinar-agaci-devrildi-3-kisi-yaralandi-1110815304.html",
    "https://anlatilaninotesi.com.tr/20261204/milyarderlerin-serveti-yuzde-25-artisla-rekor-seviyeye-ulasti-1110814781.html",
-   "https://anlatilaninotesi.com.tr/20261204/trump-ukrayna-semalarindaki-fuzelerin-dusurulmesi-karari-polonyaya-ait-1110815680.html"
+   "https://anlatilaninotesi.com.tr/20261204/trump-ukrayna-semalarindaki-fuzelerin-dusurulmesi-karari-polonyaya-ait-1110815680.html",
+   "https://anlatilaninotesi.com.tr/20261204/rekabet-kurumundan-vize-sirketi-vfs-hakkinda-sorusturma-hakim-durumunu-kotuye-kullanma-iddiasi--1110815988.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2548,14 +2548,6 @@
   ]
  },
  "recent_titles": [
-  "burdurda baba ile kızı arasında milyonlarca liralık çek krizi şikayetçi oldu",
-  "dünyanın en yeni ülkesi olacaklardı bougainvillein bağımsızlık hayali parlamentoya takıldı",
-  "şanlıurfada ekiplerden kaçan aday sürücüye şok ehliyeti iptal edildi",
-  "kırıkkalede kış manzaraları ekiplerin karla mücadelesi başladı",
-  "tcmb 6 milyar dolarlık döviz ve 4 tonluk altın swap ihalesi açtı",
-  "emma corrin özel tasarım chanel elbisesi dikkat çekti her detayı iddialı",
-  "survivora dev ödül geliyor bir ilk olacak acun ilıcalı müjdeyi verdi",
-  "adı kereste atölyesinden geliyor kastamonunun doğa harikası her mevsim mest ediyor",
   "eski buz hokeyi yıldızından gece yarısı dehşeti tüfeğe uzandığı an vuruldu",
   "şeker piyasasında tatlı günler sona erdi",
   "kızılcık şerbeti 149 bölüm 3 fragman izle öpüşme sahnesi tt oldu",
@@ -4047,6 +4039,14 @@
   "ingilterede kriz hazırlığı yapanların sayısı artıyor",
   "elvin levinler detoks kampında yediklerini paylaştı",
   "kazı yaparken ortaya çıktı bir parçası bile iki metreyi aşıyor",
-  "galip öztürkün kızının şirketine spkdan 2 yıllık mola onayı"
+  "galip öztürkün kızının şirketine spkdan 2 yıllık mola onayı",
+  "53 ilde operasyon 280 aranan şahıs yakalandı",
+  "türk telekomdan 81 ilde gönüllülük seferberliği",
+  "böbrek ve karaciğerin gizli düşmanı çıktı fazlası tehlikeye sokuyor",
+  "aralık ayının öne çıkan yapımları tivibuda",
+  "güngörende devrilen vinç 4 araca zarar verdi",
+  "kocaelide öldürdüğü iş arkadaşının cesedi bagajdayken kızlarıyla yemek yedi 508 bin tl harcadı",
+  "rekabet kurumundan vize şirketi vfs hakkında soruşturma hakim durumunu kötüye kullanma iddiası",
+  "yunanistanda devlet bilgi sistemlerine siber saldırı"
  ]
 }
