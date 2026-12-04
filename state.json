@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elektrikli-mercedes-benz-gla-200-amg-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1587679",
-   "https://www.ensonhaber.com/galatasaray-rizespor-macinin-hazirliklarina-basladi-70900-h1587680",
-   "https://www.ensonhaber.com/antalyada-otelden-4-milyon-liralik-malzeme-calindi-guvenlik-gorevlisi-ile-arkadasi-tutukla-h1587681",
-   "https://www.ensonhaber.com/aydinda-beynine-pihti-atan-14-yasindaki-cocuk-hayatini-kaybetti-h1587682",
    "https://www.ensonhaber.com/giresun-sanayispor-cikisa-gecmeyi-hedefliyor-h1587683",
    "https://www.ensonhaber.com/super-kupa-maclarinin-stadyumlari-belli-oldu-h1587684",
    "https://www.ensonhaber.com/suriyenin-ankara-buyukelciligi-14-yilin-ardindan-faaliyetlerine-basladi-h1587685",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/yerli-john-wick-bu-aksam-tvde-iste-dehset-bey-konusu-ve-oyunculari-h1588172",
    "https://www.ensonhaber.com/kuyuya-dusen-nefes-6-gun-suren-hayat-mucadelesini-kaybetti-h1588173",
    "https://www.ensonhaber.com/dusan-vlahovic-ayrilik-iddialarina-nokta-koydu-h1588174",
-   "https://www.ensonhaber.com/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti-h1588175"
+   "https://www.ensonhaber.com/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti-h1588175",
+   "https://www.ensonhaber.com/mukaddes-uc-aylar-10-aralikta-basliyor-h1588177",
+   "https://www.ensonhaber.com/muharrem-ince-sahalara-geri-donecegim-h1588176",
+   "https://www.ensonhaber.com/amedspordan-gift-orban-haberlerine-yalanlama-geldi-h1588178",
+   "https://www.ensonhaber.com/tekirdagda-deniz-30-metre-cekildi-h1588179"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681756-lastikciden-sonra-bir-servis-skandali-daha-20-dakikalik-bakim-icin-2-saatlik-fatura",
-   "https://www.haber7.com/guncel/haber/3681754-ak-partide-atama-sozcu-omer-celik-duyurdu",
-   "https://www.haber7.com/guncel/haber/3681754-ak-parti-siyasi-ve-hukuki-isler-baskanligina-haydar-ali-yildiz-atandi",
    "https://www.haber7.com/guncel/haber/3681757-spkdan-yatirimcilara-dolandiricilik-uyarisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681758-bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akil-esas-alinacak",
    "https://spor.haber7.com/super-lig/haber/3681721-super-kupa-maclarinin-oynanacagi-stadyumlar-aciklandi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682200-izleme-komisyonu-ilk-kez-toplandi-tbmm-baskani-numan-kurtulmustan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3682201-kocaelide-kaza-sonrasi-dehset-bagajdan-av-tufegi-cikardi",
    "https://spor.haber7.com/spor/haber/3682202-trabzondan-dunya-ucunculugune-senol-gunesin-hayati-belgesel-oluyor",
-   "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-faciadan-donuldu"
+   "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-faciadan-donuldu",
+   "https://www.haber7.com/guncel/haber/3682200-numan-kurtulmustan-komisyona-katilmayan-partilere-cagri-467-sadece-bir-sayi-degil",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682203-milli-elektrikli-hizli-trende-geri-sayim-225-kilometre-hizla-gelecek-yil-raylarda",
+   "https://www.haber7.com/guncel/haber/3682204-tekirdagda-deniz-30-metre-cekildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1990,10 +1990,10 @@
    "https://www.mynet.com/magazin/irem-derici-den-uzen-haber-entube-edildi-130100608299",
    "https://www.mynet.com/magazin/manifest-kizi-esin-bahat-imaj-tazeledi-tam-not-aldi-130100608305",
    "https://www.mynet.com/magazin/somer-sivrioglu-etiler-deki-restoraninda-adana-kebabin-fiyatini-acikladi-sokak-donercisiyle-ayni-130100608308",
-   "https://www.mynet.com/magazin/show-tv-fisini-cekti-muhtemel-ask-final-yapiyor-130100608314"
+   "https://www.mynet.com/magazin/show-tv-fisini-cekti-muhtemel-ask-final-yapiyor-130100608314",
+   "https://www.mynet.com/magazin/uzun-zamandir-ortalarda-yoktu-peker-acikalin-artik-ekrana-donmek-istiyor-130100608317"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/berlinde-amazon-deposu-onunde-eylem-filistin-destekcileri-girisi-kapatti-1110651507.html",
    "https://anlatilaninotesi.com.tr/20261127/yeni-parti-genel-baskani-ozelden-cumhurbaskani-adayi-aciklamasi-1110651778.html",
    "https://anlatilaninotesi.com.tr/20261127/ingiliz-general-carter-rusyaya-karsi-baltik-ulkeleri-askeri-kirpiye-donusturulmeli-1110652040.html",
    "https://anlatilaninotesi.com.tr/20261127/denizlide-evinde-bagli-halde-olu-bulunmustu-darp-edilip-boguldugu-ortaya-cikti-3-kisi-tutuklandi-1110652370.html",
@@ -2492,7 +2492,8 @@
    "https://anlatilaninotesi.com.tr/20261204/kremlin-macron-burnham-konusma-kaydinin-sahte-oldugu-iddialari-asilsiz-1110813251.html",
    "https://anlatilaninotesi.com.tr/20261204/cafer-mahirogluna-yonelik-sorusturma-eski-halk-tv-program-koordinatoru-kursad-oguz-adliyeye-sevk-1110813606.html",
    "https://anlatilaninotesi.com.tr/20261204/rezai-trumpin-yenilgiyi-kabul-edecek-cesareti-yok-1110813419.html",
-   "https://anlatilaninotesi.com.tr/20261204/rusya-savunma-bakanligidan-haftalik-bilanco-4-yerlesim-birimi-kontrol-altina-alindi-1110814030.html"
+   "https://anlatilaninotesi.com.tr/20261204/rusya-savunma-bakanligidan-haftalik-bilanco-4-yerlesim-birimi-kontrol-altina-alindi-1110814030.html",
+   "https://anlatilaninotesi.com.tr/20261204/macron-ve-burnham-gorusmesindeki-gizli-detay-ucak-gemileri-degil-nukleer-silahlar-konusulmus-1110814433.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2545,10 +2546,6 @@
   ]
  },
  "recent_titles": [
-  "asi nehrinde balık şöleni haberi alan tarihi köprüye koştu",
-  "istanbulda ilk kar görüntüsü geldi beyaza büründü",
-  "beyoğlunda türk bayrağını söktüler 3 turist tutuklandı akılalmaz ifadeleri ortaya çıktı",
-  "abdde kötü hava koşulları alarmı new jerseyde ohal los angelesta sel",
   "görevden alınan devlet başkanının eşine de haksız zenginleşme soruşturması",
   "el salvadorda 563 barrio 18 çetesi üyesi toplu yargılanıyor",
   "petrol fiyatlarındaki düşüş şeker yatırımcısının tadını kaçırdı",
@@ -4044,6 +4041,10 @@
   "milli elektrikli hızlı trende geri sayım 225 kilometre hızla gelecek yıl raylarda",
   "türkiye komşularına 11 ayda 26 milyar dolarlık ihracat yaptı",
   "muharrem ince sahalara geri döneceğim",
-  "amedspordan gift orban haberlerine yalanlama geldi"
+  "amedspordan gift orban haberlerine yalanlama geldi",
+  "tekirdağda deniz 30 metre çekildi",
+  "beşiktaşta derbi öncesi kendilerini uyaran kadına torpil attılar",
+  "uzun zamandır ortalarda yoktu peker açıkalın artık ekrana dönmek istiyor",
+  "macron ve burnham görüşmesindeki gizli detay uçak gemileri değil nükleer silahlar konuşulmuş"
  ]
 }
