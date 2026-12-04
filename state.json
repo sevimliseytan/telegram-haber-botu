@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ruttede-rusyaya-nato-mesaji-kirmizi-cizgilerimizi-biliyorlar-h1587602",
-   "https://www.ensonhaber.com/gana-merkez-bankasi-paraya-yanlis-portre-basti-h1587603",
    "https://www.ensonhaber.com/ugur-mumcu-sukasti-davasinda-mossad-ve-feto-izi-h1587604",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-diploma-tepkisi-bu-milleti-asla-kandiramazsiniz-h1587605",
    "https://www.ensonhaber.com/zerenspor-cev-kupasinda-8li-finallere-yukseldi-h1587606",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kerem-akturkoglundan-fenerbahceye-sasirtan-anons-talebi-h1588095",
    "https://www.ensonhaber.com/bursada-alkolden-degil-sahte-plakadan-ceza-yedi-h1588096",
    "https://www.ensonhaber.com/guatemala-ormanlarinda-1650-yillik-iki-maya-kraliyet-mezari-kesfedildi-h1588097",
-   "https://www.ensonhaber.com/okan-buruka-kirmizi-kart-gosteren-ali-sansalana-mac-verilmedi-h1588098"
+   "https://www.ensonhaber.com/okan-buruka-kirmizi-kart-gosteren-ali-sansalana-mac-verilmedi-h1588098",
+   "https://www.ensonhaber.com/terorsuz-turkiye-izleme-komisyonu-ilk-kez-toplanacak-h1588099",
+   "https://www.ensonhaber.com/yerli-uretim-peugeot-rifter-satisa-cikti-iste-turkiye-fiyati-ve-ozellikleri-h1588100"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3681670-bartina-atanan-vali-calgani-ugurlayan-sehit-babasi-gozyaslarini-tutamadi",
    "https://spor.haber7.com/fenerbahce/haber/3681673-inter-ve-benfica-da-istiyordu-fenerbahce-40-milyon-euroluk-yildiza-talip-oldu",
    "https://www.haber7.com/guncel/haber/3681674-imamoglunun-diplomasi-askeri-darbelerden-farksiz-ama-yine-de-milletin-dedigi-olur",
    "https://spor.haber7.com/besiktas/haber/3681675-besiktastan-leandro-trossardin-vatandasina-kanca-menajeri-istanbula-geldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682123-meral-aksenerin-son-hali-gundem-oldu-uzun-suredir-gorunmuyordu",
    "https://www.haber7.com/guncel/haber/3682124-zorunlu-egitimde-12-yil-israrina-20-itiraz",
    "https://www.haber7.com/yasam/haber/3682125-tuketeni-hastanelik-ediyor-vucudu-zehirliyor-bu-lekeye-dikkat",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682126-borsa-gune-dususle-basladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682126-borsa-gune-dususle-basladi",
+   "https://www.haber7.com/seyahat/haber/3682127-iki-bin-yildir-sicak-su-akiyor-yozgatin-roma-mirasinda-kar-sonrasi-buharlar-yukseldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2540,12 +2540,6 @@
   ]
  },
  "recent_titles": [
-  "avrupa dönüşü beşiktaşa yaramıyor",
-  "altın fiyatlarında sert düşüş nedeni belli oldu işte fiyatları baskılayan 3 gelişme",
-  "tuba ünsaldan sağlık açıklaması vücudum cam kırıklarıyla dolu gibi",
-  "erzurumun tarihi yapıları kar altında",
-  "kanada dışişleri bakanlığı sistemine siber saldırı 125 bin dosya çalındı",
-  "karsta 690 öğrenciye akran zorbalığı eğitimi verildi",
   "dolar 160 yeni aştı",
   "çanakkale boğazında dev tanker operasyonu gemi kurtarıldı",
   "medvedçuk fransa almanyayı moskovayı kışkırtmakla suçlarken rusyaya yönelik saldırılara doğrudan katılıyor",
@@ -4039,6 +4033,12 @@
   "tüketeni hastanelik ediyor vücudu zehirliyor bu lekeye dikkat",
   "borsa güne düşüşle başladı",
   "okan buruka kırmızı kart gösteren ali şansalana maç verilmedi",
-  "terörsüz türkiye izleme komisyonu ilk kez toplanacak"
+  "terörsüz türkiye izleme komisyonu ilk kez toplanacak",
+  "iki bin yıldır sıcak su akıyor yozgatın roma mirasında kar sonrası buharlar yükseldi",
+  "fenerbahçeye büyük piyango vurdu",
+  "özel servis 270 bin istedi başka bir usta bedavaya yapınca herkes şaştı kaldı",
+  "yerli üretim peugeot rifter satışa çıktı işte türkiye fiyatı ve özellikleri",
+  "formula 1de sezon abu dabide tamamlanacak",
+  "ispartada 2 yıl önce kadavra olarak bağışladığı bedeni tıp öğrencilerine ışık olacak"
  ]
 }
