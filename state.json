@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nvidia-ve-spacex-yapay-zeka-veri-merkezlerini-uzaya-tasimaya-hazirlaniyor-h1587567",
    "https://www.ensonhaber.com/devlet-bahceliden-f-35-aciklamasi-meselenin-cozulmesi-her-iki-ulkenin-de-menfaatine-h1587568",
    "https://www.ensonhaber.com/uzun-zamandir-ortalarda-yoktu-turabi-camkiran-istanbulda-h1587569",
    "https://www.ensonhaber.com/6-yil-laboratuvarda-buyuttuler-simdi-marmaraya-saldilar-h1587570",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/murat-dalkilictan-dikkat-ceken-sevgili-itirafi-acik-giyinmesinden-hoslanmam-h1588059",
    "https://www.ensonhaber.com/bursada-yol-verme-tartismasi-polis-merkezinin-onunde-yumruklu-kavgaya-dondu-h1588060",
    "https://www.ensonhaber.com/agri-gurbulak-gumruk-kapisinda-395-kilo-metamfetamin-ele-gecirildi-h1588061",
-   "https://www.ensonhaber.com/arda-guler-ehliyetini-aldi-kulube-ilk-kez-arabasiyla-geldi-h1588062"
+   "https://www.ensonhaber.com/arda-guler-ehliyetini-aldi-kulube-ilk-kez-arabasiyla-geldi-h1588062",
+   "https://www.ensonhaber.com/donald-trumptan-nobel-tepkisi-odul-almami-norvec-siyaseti-engelledi-h1588063"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681641-fitchten-enflasyon-ve-rezerv-uyarisi",
-   "https://www.haber7.com/guncel/haber/3681643-silifke-belediyesine-yonelik-iddianamede-gelisme-mustafa-turguta-229-yil-hapis-talebi",
-   "https://www.haber7.com/guncel/haber/3681642-turan-taskin-ozerin-imamoglunun-vub-diplomasi-oncesinde-tbmmde-kurdugu-tezgah",
    "https://ekonomi.haber7.com/ekonomi/haber/3681644-turkiye-lngde-bolgesel-merkez-olmaya-hazirlaniyor-depolama-kapasitesinde-dev-hedef",
    "https://spor.haber7.com/spor/haber/3681645-pat-nevinden-yillar-sonra-soke-eden-adnan-polat-iddiasi-hakem-bizde-sozu",
    "https://ekonomi.haber7.com/ekonomi/haber/3681647-baskan-erdogandan-vergi-borclari-ve-enerji-destegi-aciklamasi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682089-cikarilmayi-bekleyen-tonlarca-altin-var-turkiyenin-yeralti-zenginligi-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682094-abden-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama",
    "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-9-gozalti-daha",
-   "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-cok-sayida-gozalti"
+   "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-cok-sayida-gozalti",
+   "https://www.haber7.com/guncel/haber/3682097-agri-gurbulak-gumruk-kapisinda-395-kg-uyusturucu-ele-gecirildi",
+   "https://www.haber7.com/guncel/haber/3682098-yeni-skandal-mesajlasmalar-ortaya-cikti-bunlar-nasil-ogretmen",
+   "https://www.haber7.com/guncel/haber/3682101-diploma-ve-buyuk-geri-sicrama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2537,10 +2537,6 @@
   ]
  },
  "recent_titles": [
-  "kallas ab askerleri rusyayla bağlantılı olduğu tahmin edilen tankere çıktı",
-  "var sistemine yeni alternatif 2027de kullanılacak",
-  "sosyal medyada gündem olan animasyon süper lig yıldızları gazzeli çocukları korudu",
-  "istanbulda yol çöktü gecekondu mühürlendi 8 kişi tahliye edildi",
   "adıyamanda havalandırma boşluğuna düşen kediyi itfaiye kurtardı",
   "kocaelide hijyen kurallarına uymayan turşu imalathanesi mühürlendi",
   "valilik duyurdu istanbulda bin 95 evsiz otellere yerleştirildi",
@@ -4036,6 +4032,10 @@
   "arda güler ehliyetini aldı kulübe ilk kez arabasıyla geldi",
   "son dakika sarıgül soruşturmasında çok sayıda gözaltı",
   "ağrıgürbulak gümrük kapısında 395 kg uyuşturucu ele geçirildi",
-  "yeni skandal mesajlaşmalar ortaya çıktı bunlar nasıl öğretmen"
+  "yeni skandal mesajlaşmalar ortaya çıktı bunlar nasıl öğretmen",
+  "diploma ve büyük geri sıçrama",
+  "donald trumptan nobel tepkisi ödül almamı norveç siyaseti engelledi",
+  "gazze sağlık bakanlığı yakıt krizi nedeniyle sağlık ulaşımının durduğunu duyurdu",
+  "haitide ordu birlikleri 2 yıldır çetelerin elindeki cezaevinde kontrolü ele aldı"
  ]
 }
