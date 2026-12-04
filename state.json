@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/napoli-ve-fiorentina-taraftarina-deplasmandan-men-cezasi-verildi-h1587740",
-   "https://www.ensonhaber.com/engelli-haklari-ulusal-eylem-plani-resmi-gazetede-yayimlandi-h1587741",
-   "https://www.ensonhaber.com/istanbul-maltepede-otomobilin-uzerine-istinat-duvari-yikildi-h1587742",
-   "https://www.ensonhaber.com/motorine-310-lira-zam-lpgye-420-lira-indirim-geldi-h1587743",
    "https://www.ensonhaber.com/suriye-devrik-esed-rejiminin-iran-ve-rusyaya-olan-borclarini-tanimiyoruz-h1587744",
    "https://www.ensonhaber.com/ispartada-kaldirima-cikan-surucunun-ehliyetine-el-konuldu-h1587745",
    "https://www.ensonhaber.com/cafer-mahiroglu-sorusturmasi-1-supheli-gozaltina-alindi-h1587746",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/kuresel-servet-rekoru-milyarderler-bir-yilda-yuzde-25-zenginlesti-h1588234",
    "https://www.ensonhaber.com/duzce-akcakocada-sahile-insansiz-hava-araci-dustu-bolge-girislere-kapatildi-h1588235",
    "https://www.ensonhaber.com/musta-otomobillerin-onunde-fotograf-cektiren-aileye-arac-hediye-edildi-h1588236",
-   "https://www.ensonhaber.com/oguz-cetin-emre-hocamizin-gelmesiyle-enerji-yukseldi-h1588237"
+   "https://www.ensonhaber.com/oguz-cetin-emre-hocamizin-gelmesiyle-enerji-yukseldi-h1588237",
+   "https://www.ensonhaber.com/trabzonspordan-aciklama-sehrimizin-iki-guzide-takimi-karsi-karsiya-gelecek-h1588238",
+   "https://www.ensonhaber.com/amasyada-yasa-disi-bahis-operasyonunda-11-tutuklama-h1588239",
+   "https://www.ensonhaber.com/ugur-fora-besiktas-her-kulvarda-sampiyonlugu-ve-kupayi-hedefleyen-bir-takim-h1588240",
+   "https://www.ensonhaber.com/sinem-ustuner-galatasaray-olarak-yine-kupayi-almayi-hedefliyoruz-h1588241"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681800-barcelona-atletico-madridi-2-golle-gecti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681801-vergi-borclarinda-yapilandirma-firsati-karar-resmi-gazetede",
    "https://www.haber7.com/dunya/haber/3681802-hristodulidis-natoya-katilmak-istiyoruz-turkiye-veto-edecek-diye-basvurmuyoruz",
    "https://www.haber7.com/dunya/haber/3681803-gazzeyi-simdi-de-sel-vurdu-20-bini-askin-cadir-su-altinda",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682260-arac-sahiplerine-mujde-borcu-olanlar-da-muayene-yaptirabilecek",
    "https://www.haber7.com/guncel/haber/3682266-erzurumda-kan-donduran-olay-bebegi-saksiya-gomen-anne-ve-baba-hakkinda-karar",
    "https://ekonomi.haber7.com/ekonomi/haber/3682267-milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi",
-   "https://www.haber7.com/guncel/haber/3682268-akcakocada-sahile-iha-dustu-bolge-kapatildi"
+   "https://www.haber7.com/guncel/haber/3682268-akcakocada-sahile-iha-dustu-bolge-kapatildi",
+   "https://www.haber7.com/dunya/haber/3682271-pes-pese-agir-darbe-yiyoruz-alman-dw-rusyanin-basarisinin-sebebi-abd"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,8 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/iran-abd-ve-israile-karsi-241-iddianame-hazirlandigini-duyurdu-1110656687.html",
-   "https://anlatilaninotesi.com.tr/20261128/arabalarinin-batakliga-saplandigi-ortaya-cikti-10-cocugun-nasil-kurtuldugunu-bakan-goktas-anlatti-1110657179.html",
    "https://anlatilaninotesi.com.tr/20261128/usakta-feci-kaza-duvara-carpan-aracta-astsubay-ve-polis-esi-de-hayatini-kaybetti-1110657833.html",
    "https://anlatilaninotesi.com.tr/20261128/ankara---istanbul-arasi-80-dakikaya-dusecek-1110657975.html",
    "https://anlatilaninotesi.com.tr/20261128/turistik-erzurum-kars-bolgesel-treni-sefere-basliyor-biletler-ne-zaman-satisa-cikiyor-1110658482.html",
@@ -2495,7 +2493,9 @@
    "https://anlatilaninotesi.com.tr/20261204/abd-ekonomisi-kasimda-beklenmedik-sekilde-6-bin-kisilik-istihdam-kaybetti-fed-kararini-etkiler-mi-1110818437.html",
    "https://anlatilaninotesi.com.tr/20261204/musktan-carpici-cikis-abdnin-borc-krizini-ancak-yapay-zeka-ve-robotlar-cozer-1110818595.html",
    "https://anlatilaninotesi.com.tr/20261204/konut-satislarinda-alarm-zilleri-caliyor-ikinci-elde-sert-dusus-1110818722.html",
-   "https://anlatilaninotesi.com.tr/20261204/suriyeli-uzman-avrupa-rusya-ile-dogrudan-catismanin-esiginde-1110818876.html"
+   "https://anlatilaninotesi.com.tr/20261204/suriyeli-uzman-avrupa-rusya-ile-dogrudan-catismanin-esiginde-1110818876.html",
+   "https://anlatilaninotesi.com.tr/20261204/kocaelinde-kaldirim-coktu-5-metrelik-cukura-dusenler-yaralandi--1110819220.html",
+   "https://anlatilaninotesi.com.tr/20261204/volodinden-macron-ve-burnhama-sert-tepki-nukleer-silah-tartismalari-insanliga-karsi-suc-1110819340.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "ruttede rusyaya nato mesajı kırmızı çizgilerimizi biliyorlar",
-  "gana merkez bankası paraya yanlış portre bastı",
-  "uğur mumcu sukastı davasında mossad ve fetö izi",
   "cumhurbaşkanı erdoğandan muhalefete diploma tepkisi bu milleti asla kandıramazsınız",
   "zerenspor cev kupasında 8li finallere yükseldi",
   "susuz yazın baharı lizge cömertin değişimi eski hali ortaya çıktı",
@@ -4049,6 +4046,9 @@
   "uğur fora beşiktaş her kulvarda şampiyonluğu ve kupayı hedefleyen bir takım",
   "suriyeli uzman avrupa rusya ile doğrudan çatışmanın eşiğinde",
   "kocaelinde kaldırım çöktü 5 metrelik çukura düşenler yaralandı",
-  "volodinden macron ve burnhama sert tepki nükleer silah tartışmaları insanlığa karşı suç"
+  "volodinden macron ve burnhama sert tepki nükleer silah tartışmaları insanlığa karşı suç",
+  "peş peşe ağır darbe yiyoruz alman dw rusyanın başarısının sebebi abd",
+  "sinem üstüner galatasaray olarak yine kupayı almayı hedefliyoruz",
+  "kocaelide belediye çalışanı gibi giyinip 16 milyon liralık kablo çalan 11 şüpheli tutuklandı"
  ]
 }
