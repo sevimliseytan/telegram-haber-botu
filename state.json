@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/thomas-reis-futbolda-her-sey-cok-hizli-degisiyor-h1587690",
    "https://www.ensonhaber.com/kuyruk-sokumu-agrisi-nasil-gecer-resimli-egzersiz-hareketleri-h1587691",
    "https://www.ensonhaber.com/super-lig-yeni-yayin-geliriyle-avrupada-6-sirada-yer-aldi-h1587692",
    "https://www.ensonhaber.com/tekirdagda-daire-alev-aldi-h1587693",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kahramanmarasta-bariyere-carpan-otomobil-hurdaya-dondu-1-yarali-h1588183",
    "https://www.ensonhaber.com/abdli-sirketten-dalga-enerjisiyle-calisan-yuzer-veri-merkezi-h1588184",
    "https://www.ensonhaber.com/motosikletlerde-yillardir-uygulanan-sigorta-muafiyeti-sona-eriyor-h1588185",
-   "https://www.ensonhaber.com/suudi-arabistandan-para-tarihinde-sira-disi-hamle-mor-altin-kullanilacak-h1588186"
+   "https://www.ensonhaber.com/suudi-arabistandan-para-tarihinde-sira-disi-hamle-mor-altin-kullanilacak-h1588186",
+   "https://www.ensonhaber.com/ingilterede-kriz-hazirligi-yapanlarin-sayisi-artiyor-h1588187"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3681765-taha-akgul-imzayi-atti-gazzedeki-sporcular-icin-gureste-is-birligi-adimi",
    "https://www.haber7.com/guncel/haber/3681766-abdullah-ozdemir-ak-partiye-katilacak-ilceler-olabilir",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681767-5-0lik-galibiyetin-ardindan-selcuk-inandan-aciklama",
    "https://www.haber7.com/dunya/haber/3681768-otomobil-havaya-uctu-hindistanda-17-yasindaki-gencin-oldugu-kaza-kamerada",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3682209-manuya-mauricio-pochettino-da-care-olamadi",
    "https://www.haber7.com/3sayfa/haber/3682210-kocaelide-kaldirim-coktu-acilan-cukura-dusen-3-kisi-yaralandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682211-oecd-turkiyede-buyumenin-2027de-hizlanmasini-bekliyor",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682212-40-yasindaki-ramos-avrupaya-geri-donuyor-transferi-ses-getirecek"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682212-40-yasindaki-ramos-avrupaya-geri-donuyor-transferi-ses-getirecek",
+   "https://www.haber7.com/dunya/haber/3682215-abdde-carpici-israil-anketi-halkin-yuzde-32si-hemfikir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2548,13 +2548,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda yıl boyunca yapılan 26 ayrı operasyonda 1286 egzotik hayvan ele geçirildi",
-  "abdde maduro ve eşinin dokunulmazlık talebi reddedildi",
-  "istanbulda bin 286 egzotik hayvan ele geçirildi sakallı ejder de var tarantula da",
-  "psgde sakatlık krizi transferi tetikledi galatasarayın yıldızı listede",
-  "istanbulda fiyatı en çok artan ve azalan ürünler belirlendi",
-  "metanın yapay zeka gözlükleri mercedesbenz otomobillerle entegre çalışacak",
-  "istanbulda park halindeki otomobile art arda 2 kere çarpıp kaçtılar",
   "burdurda baba ile kızı arasında milyonlarca liralık çek krizi şikayetçi oldu",
   "dünyanın en yeni ülkesi olacaklardı bougainvillein bağımsızlık hayali parlamentoya takıldı",
   "şanlıurfada ekiplerden kaçan aday sürücüye şok ehliyeti iptal edildi",
@@ -4047,6 +4040,13 @@
   "suudi arabistandan para tarihinde sıra dışı hamle mor altın kullanılacak",
   "milyarderlerin serveti yüzde 25 artışla rekor seviyeye ulaştı",
   "cüneyt özdemir kadın spikerleri eleştirdi etekler her yıl kısalmaya başladı",
-  "trump ukrayna semalarındaki füzelerin düşürülmesi kararı polonyaya ait"
+  "trump ukrayna semalarındaki füzelerin düşürülmesi kararı polonyaya ait",
+  "abdde çarpıcı israil anketi halkın yüzde 32si hemfikir",
+  "53 ilde düzenlenen operasyonlarda 280 aranan şahıs yakalandı",
+  "formula 1 pilotu lewis hamiltondan dünyaya gazze çağrısı",
+  "ingilterede kriz hazırlığı yapanların sayısı artıyor",
+  "elvin levinler detoks kampında yediklerini paylaştı",
+  "kazı yaparken ortaya çıktı bir parçası bile iki metreyi aşıyor",
+  "galip öztürkün kızının şirketine spkdan 2 yıllık mola onayı"
  ]
 }
