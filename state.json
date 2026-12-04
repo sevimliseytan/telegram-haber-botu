@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fazil-say-yapay-zeka-muzikleri-yasaklanmali-h1587781",
-   "https://www.ensonhaber.com/lastikciden-sonra-bir-servis-skandali-daha-20-dakikalik-bakima-2-saatlik-fatura-h1587782",
    "https://www.ensonhaber.com/arda-guler-ispanyada-mansetlerde-real-madridin-yolunu-aydinlatan-isim-h1587783",
    "https://www.ensonhaber.com/yurt-genelinde-sicakliklar-normallerin-altinda-ic-ve-dogu-kesimlerde-kar-bekleniyor-h1587784",
    "https://www.ensonhaber.com/oyuncu-selin-sekerciden-para-itirafi-geldi-borclanacak-hale-geliyorum-h1587785",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/japonyada-abd-askerlerinin-alkol-tuketimine-kisitlama-getirildi-h1588275",
    "https://www.ensonhaber.com/ahmed-kutucunun-mudahalesi-galatasaray-rizespor-macinda-penalti-karari-h1588276",
    "https://www.ensonhaber.com/besiktas-nilufer-belediyespora-sans-tanimadi-h1588277",
-   "https://www.ensonhaber.com/kirmizi-kart-gordu-arda-turan-cilgina-dondu-h1588278"
+   "https://www.ensonhaber.com/kirmizi-kart-gordu-arda-turan-cilgina-dondu-h1588278",
+   "https://www.ensonhaber.com/izmirde-kadin-surucunun-yolunu-kesen-surucuye-180-bin-tl-ceza-h1588279",
+   "https://www.ensonhaber.com/burhanettin-duran-izleme-komisyonunun-faaliyete-gecmesi-onemli-bir-asama-h1588280"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681848-abdde-okul-otobusu-ile-otomobil-kafa-kafaya-carpisti",
    "https://www.haber7.com/guncel/haber/3681847-2-unlu-spiker-ebru-baki-ve-gozde-seker-ifadeye-cagrildi",
    "https://www.haber7.com/guncel/haber/3681849-egitime-kar-engeli-okullar-1-gun-tatil-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681850-serbest-piyasada-doviz-acilis-fiyatlari",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682302-15-yillik-faili-mechul-cinayet-aydinlatildi-katil-zanlisi-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682303-kaan-gun-sayiyor-yeniden-gokyuzunde-olacak",
    "https://www.haber7.com/guncel/haber/3682304-masadaki-son-anket-ak-parti-birinci-sirada",
-   "https://spor.haber7.com/galatasaray/haber/3682305-rams-parkta-tartismali-pozisyonlar-rizespor-penalti-bekledi-gsaray-penalti-kazandi"
+   "https://spor.haber7.com/galatasaray/haber/3682305-rams-parkta-tartismali-pozisyonlar-rizespor-penalti-bekledi-gsaray-penalti-kazandi",
+   "https://www.haber7.com/guncel/haber/3682302-cinayet-faili-15-yil-sonra-yakalandi-yapay-zeka-destekli-operasyon"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "market poşetlerine zam geliyor işte konuşulan rakamlar",
-  "mahallenin ortasında ayı paniği vatandaşların arasından koşarak geçti",
-  "2 ay çukura gömdüler şimdi tezgaha döktüler kilosu 200 tl",
   "adanada husumetlilerinin evini kurşunladı",
   "mesut özilden arda gülere övgüler",
   "gazzede hayatını kaybedenlerin sayısı 74 bin 808e yükseldi",
@@ -4049,6 +4046,9 @@
   "bakan kurum fenerbahçe kulübü başkanı aziz yıldırım ile görüştü",
   "çılgına döndü arda turan kırmızı kart gördü",
   "izmirde kadın sürücünün yolunu kesen sürücüye 180 bin tl ceza",
-  "gruşko nato ülkeleri rusya ile askeri çatışmaya hazırlanıyor"
+  "gruşko nato ülkeleri rusya ile askeri çatışmaya hazırlanıyor",
+  "cinayet faili 15 yıl sonra yakalandı yapay zeka destekli operasyon",
+  "burhanettin duran izleme komisyonunun faaliyete geçmesi önemli bir aşama",
+  "antalya merkezli 9 ilde suç örgütü operasyonu 80 şüpheli yakalandı"
  ]
 }
