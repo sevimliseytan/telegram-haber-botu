@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3681851-fenerbahce-golcusunu-serie-bde-buldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681827-enflasyon-rakamlari-aciklandi",
    "https://www.haber7.com/dunya/haber/3681852-isvicrede-510-tonluk-tarihi-bina-tek-parca-tasindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681853-tuik-enflasyon-rakamlarini-acikladi-kiralara-yapilabilecek-azami-zam-orani-netlesti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681855-borsa-gune-yukselisle-basladi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682302-cinayet-faili-15-yil-sonra-yakalandi-yapay-zeka-destekli-operasyon",
    "https://www.haber7.com/siyaset/haber/3682306-tunc-soyer-hakkinda-son-dakika-tahliye-karari",
    "https://www.haber7.com/guncel/haber/3682308-iletisim-baskani-durandan-izleme-komisyonuna-iliskin-aciklama",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682307-arda-turan-cilgina-dondu-kirmizi-kart-gordu"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682307-arda-turan-cilgina-dondu-kirmizi-kart-gordu",
+   "https://spor.haber7.com/galatasaray/haber/3682305-rams-parkta-tartismali-pozisyonlar-rizespor-2-penalti-bekledi-gsaray-penalti-kazandi",
+   "https://www.haber7.com/dunya/haber/3682309-hurmuz-bogazinda-bu-hafta-ikinci-kez-irana-ait-deniz-araci-vuruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,7 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-tasulas-ile-gorustu-1110663499.html",
    "https://anlatilaninotesi.com.tr/20261128/rusya-savunma-bakanligi-karadenizde-askeri-kargo-tasiyan-kuru-yuk-gemisi-ve-kievdeki-enerji-1110663685.html",
    "https://anlatilaninotesi.com.tr/20261128/polyanskiy-rusya-agit-bakanlar-konseyinde-ukrayna-krizinin-temel-nedenlerini-gundeme-getirecek-1110663985.html",
    "https://anlatilaninotesi.com.tr/20261128/luganskta-ukraynanin-iha-saldirisinda-3-kisi-hayatini-kaybetti-1110664293.html",
@@ -2495,7 +2494,8 @@
    "https://anlatilaninotesi.com.tr/20261204/bakan-kurum-fenerbahce-kulubu-baskani-aziz-yildirim-ile-gorustu-1110823952.html",
    "https://anlatilaninotesi.com.tr/20261204/grusko-nato-ulkeleri-rusya-ile-askeri-catismaya-hazirlaniyor-1110824114.html",
    "https://anlatilaninotesi.com.tr/20261204/izmirdeki-kooperatif-davasi-tunc-soyer-dahil-14-sanik-tahliye-edildi-1110824242.html",
-   "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-dunya-ekonomik-forumunun-yeni-baskani-lagarde-oldu-dunya-kritik-bir-noktada-1110824389.html"
+   "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-dunya-ekonomik-forumunun-yeni-baskani-lagarde-oldu-dunya-kritik-bir-noktada-1110824389.html",
+   "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-trumpin-eski-ulusal-guvenlik-danismani-john-boltona-6-ay-hapis-cezasi-1110824606.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "galatasarayın ugochukwu talebine burnleyden şoke eden cevap",
-  "ümit yenişehirli yazdı sömürge valisi yetiştiren üniversite",
-  "kasım enflasyonu yarın açıklanıyor",
   "arnold schwarzeneggerın oğlu christopher 113 kilo vererek bambaşka biri oldu",
   "son dakika erdoğan ile dem parti heyetinin görüşmesi başladı",
   "daha 14 yaşındaydı azizeden 15 gün sonra kahreden haber",
@@ -4049,6 +4046,9 @@
   "ak parti gençlik kolları paylaştı vubun sisteminde ekrem imamoğlu yok",
   "izmirdeki kooperatif davası tunç soyer dahil 14 sanık tahliye edildi",
   "rusyanın enerji gelirleri kasımda yüzde 45 arttı",
-  "dünya ekonomik forumunun yeni başkanı lagarde oldu dünya kritik bir noktada"
+  "dünya ekonomik forumunun yeni başkanı lagarde oldu dünya kritik bir noktada",
+  "hürmüz boğazında bu hafta ikinci kez irana ait deniz aracı vuruldu",
+  "trumpın eski ulusal güvenlik danışmanı john boltona gizli belgeleri tutmaktan 6 ay hapis cezası",
+  "zaharova ingiltere ve fransa büyükelçileri yakışıksız tutumlarını bir kez daha teyit etti"
  ]
 }
