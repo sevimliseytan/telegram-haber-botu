@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ukrayna-rusyanin-saldirilarinda-24-kisi-hayatini-kaybetti-h1587759",
-   "https://www.ensonhaber.com/istanbul-sultangazide-rogarlardan-tasan-beyaz-kopuk-sokaga-yayildi-h1587760",
-   "https://www.ensonhaber.com/sakaryanin-kar-kalinligi-15-santimetreye-ulasti-h1587761",
    "https://www.ensonhaber.com/guatemalada-gece-kulubune-silahli-saldirida-7-kisi-oldu-h1587762",
    "https://www.ensonhaber.com/kirikkalede-uyusturucu-sucundan-aranan-hukumlu-yakalandi-h1587763",
    "https://www.ensonhaber.com/barcelona-atletico-madridi-devirdi-h1587764",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/bayraktar-tb3ten-10-bin-saatlik-ucus-basarisi-h1588253",
    "https://www.ensonhaber.com/edirnede-koprunun-genlesme-derzine-2-ayagi-sikisan-at-kurtarildi-h1588254",
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-43612-h1588255",
-   "https://www.ensonhaber.com/eyupsultan-belediye-baskan-vekili-seciminin-yurutmesi-durduruldu-h1588256"
+   "https://www.ensonhaber.com/eyupsultan-belediye-baskan-vekili-seciminin-yurutmesi-durduruldu-h1588256",
+   "https://www.ensonhaber.com/sebatsporlu-oyuncularda-trabzon-derbisi-sevinci-h1588257",
+   "https://www.ensonhaber.com/eskisehirde-sokak-ortasinda-bicakli-nacakli-kavga-1i-agir-2-yarali-h1588258",
+   "https://www.ensonhaber.com/yatagan-milas-karayolunda-trafik-kazasi-2-yarali-h1588259"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3681820-antalyada-sasirtan-manzara-bir-yanda-kar-bir-yanda-deniz-keyfi",
    "https://www.haber7.com/guncel/haber/3681823-yeni-partinin-yokuslu-yollari",
    "https://www.haber7.com/dunya/haber/3681825-uzay-savaslari-mi-basliyor",
    "https://www.haber7.com/hukuk/haber/3681824-anayasa-mahkemesinden-adalet-arayan-milyonlarin-yuregine-su-serpen-tarihi-karar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682278-almanyadan-israile-silah-yagmuru",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682279-real-madridde-391-maca-cikan-yildiz-isme-5-yillik-yeni-sozlesme",
    "https://www.haber7.com/dunya/haber/3682280-almanyadaki-gurbetci-vatandas-saglik-sistemindeki-yavasligi-gozler-onune-serdi",
-   "https://spor.haber7.com/spor/haber/3682281-ziraat-turkiye-kupasinda-trabzon-derbisi-heyecani-kameralara-yansidi"
+   "https://spor.haber7.com/spor/haber/3682281-ziraat-turkiye-kupasinda-trabzon-derbisi-heyecani-kameralara-yansidi",
+   "https://www.haber7.com/medya/haber/3682282-go-turkiye-mini-dizilerinde-yeni-yapim-tell-me-troy-izleyiciyle-bulustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,7 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/afganistanda-ortaokul-yakininda-patlama-7-olu-97-yarali-1110659253.html",
    "https://anlatilaninotesi.com.tr/20261128/sarigul-sorusturmasinda-yeni-gelisme-ozgur-ozel-ve-5-vekilin-dosyasi-ankaraya-gonderildi-1110659387.html",
    "https://anlatilaninotesi.com.tr/20261128/ev-sahipleri-dikkat-son-gun-pazartesi-1110659600.html",
    "https://anlatilaninotesi.com.tr/20261128/bu-duygulari-yasiyorsaniz-dikkat-tembellik-ya-da-sorumsuzluk-mu-yoksa-anhedoni-mi-1110402021.html",
@@ -2495,7 +2494,8 @@
    "https://anlatilaninotesi.com.tr/20261204/trump-rusya-ve-cinin-miamideki-g20-zirvesinde-temsil-edilmesini-bekliyoruz-1110819868.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-sahane-hayat-filminin-yapay-zekayla-uretilmis-parodisini-paylasti-melek-rolunde-reagan-1110820598.html",
    "https://anlatilaninotesi.com.tr/20261204/abd-ordusunda-ihmal-iddiasi-iran-saldirisina-iliskin-suclamalar-kongreye-tasindi-1110813805.html",
-   "https://anlatilaninotesi.com.tr/20261204/istanbullular-dikkat-trafik-yogunlugu-yuzde-89a-ulasti-1110821506.html"
+   "https://anlatilaninotesi.com.tr/20261204/istanbullular-dikkat-trafik-yogunlugu-yuzde-89a-ulasti-1110821506.html",
+   "https://anlatilaninotesi.com.tr/20261204/japonyada-abd-askerlerine-gece-yasagi-60-bin-askeri-kapsayacak-1110821097.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "ios 273 ile türkçe siri ai geliyor işte iphonelara gelecek tüm yenilikler",
-  "kaçak ve sahte alkol operasyonunda 351 kişi gözaltında",
-  "asgari ücretin alım gücü 10 ayda ne kadar eridi işte zam senaryoları",
   "avro bölgesinde işsizlik ekimde yüzde 66ya yükseldi",
   "akaretler 33 kapılarını base için açıyor",
   "denizlide cinnet geçiren anne çocuğunu boğarak öldürdü",
@@ -4049,6 +4046,9 @@
   "eyüpsultan belediye başkan vekili seçiminin yürütmesi durduruldu",
   "sebatsporlu oyuncularda trabzon derbisi sevinci",
   "eskişehirde sokak ortasında bıçaklı nacaklı kavga 1i ağır 2 yaralı",
-  "istanbullular dikkat trafik yoğunluğu yüzde 89a ulaştı"
+  "istanbullular dikkat trafik yoğunluğu yüzde 89a ulaştı",
+  "go türkiye mini dizilerinde yeni yapım tell me troy izleyiciyle buluştu",
+  "yatağanmilas karayolunda trafik kazası 2 yaralı",
+  "japonyada abd askerlerine gece yasağı 60 bin askeri kapsayacak"
  ]
 }
