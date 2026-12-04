@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vedat-isikhandan-asgari-ucret-aciklamasi-calisanlarimizin-refahini-gozetecegiz-h1587720",
-   "https://www.ensonhaber.com/turkiye-suriye-ve-urdunden-ulastirma-alaninda-ortaklik-anlasmasi-h1587721",
    "https://www.ensonhaber.com/canakkale-ve-konyanin-bazi-ilcelerinde-okullar-tatil-edildi-h1587722",
    "https://www.ensonhaber.com/izmirde-daire-dolandiriciligi-3-tutuklama-h1587723",
    "https://www.ensonhaber.com/trump-putinin-g20ye-katilip-katilmayacagini-bilmiyorum-h1587724",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/fenerbahce-ile-basaksehir-super-ligde-37-randevuda-h1588214",
    "https://www.ensonhaber.com/trabzonspor-basketbol-takimi-hakan-demir-ile-ust-siralari-hedefliyor-h1588215",
    "https://www.ensonhaber.com/istanbulda-alkol-kacakciligi-operasyonu-6-gozalti-h1588216",
-   "https://www.ensonhaber.com/adana-demirsporun-avrupa-kupalarindan-3-lige-giden-dususu-h1588217"
+   "https://www.ensonhaber.com/adana-demirsporun-avrupa-kupalarindan-3-lige-giden-dususu-h1588217",
+   "https://www.ensonhaber.com/kocaelide-sahte-kozmetik-atolyesine-baskin-h1588218",
+   "https://www.ensonhaber.com/manchester-uniteddaki-cokus-devam-ederken-taraftarlarin-tepkisi-buyuyor-h1588219"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681400-istanbul-1-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681398-ordu-1-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681396-bartin-3-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681393-kayseri-sulh-hukuk-mahkemeleri-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3681391-cizre-4-asliye-ceza-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681390-sivas-2-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681389-develi-sulh-hukuk-mah-satis-memurlugu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/siyaset/haber/3682243-diplomadan-ahbap-cikti-ozgur-ozel-itiraf-etmisti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682245-ajet-ankaradan-semerkanta-sefer-baslatiyor",
    "https://www.haber7.com/guncel/haber/3682246-konyada-vefa-umresi-heyecani-6-kafile-kurayla-belirlendi",
-   "https://spor.haber7.com/super-lig/haber/3682249-samsunspordan-besiktas-maci-oncesi-hakem-aciklamasi-adil-olsun"
+   "https://spor.haber7.com/super-lig/haber/3682249-samsunspordan-besiktas-maci-oncesi-hakem-aciklamasi-adil-olsun",
+   "https://www.haber7.com/kitap/haber/3682248-muhammed-simsek-kardes-payi-ile-okurlariyla-bulustu",
+   "https://spor.haber7.com/diger-branslar/haber/3682251-bakan-bak-mujdeyi-verdi-amator-spor-kuluplerine-nakdi-destek",
+   "https://www.haber7.com/guncel/haber/3682252-beykoz-uluslararasi-aricilik-bal-ve-apiterapi-sempozyumuna-ev-sahipligi-yapacak",
+   "https://www.haber7.com/guncel/haber/3682253-irem-dericinin-rahatsizligi-sonrasi-gundeme-geldi-uzman-isimden-uyari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2549,9 +2549,6 @@
   ]
  },
  "recent_titles": [
-  "selçuk bayraktardan kritik uyarı yeni çağın motoru gpularda toslayacağız",
-  "nato dışişleri bakanları brükselde bir araya geldi",
-  "susuz yaz ilk bölümüyle reytinglere damga vurdu işte dünün en çok izleneni",
   "istanbulda çocuk parkındaki oyuncaklara köpük sıktılar ateş yakıp kaçtılar",
   "rusya savunma bakanlığı ukrayna ordusu son 24 saatte 1145 askerini kaybetti",
   "cumhurbaşkanı erdoğan dünya ekonomisi büyük bir türbülansa girdi",
@@ -4048,6 +4045,9 @@
   "bakan bak müjdeyi verdi amatör spor kulüplerine nakdi destek",
   "beykoz uluslararası arıcılık bal ve apiterapi sempozyumuna ev sahipliği yapacak",
   "adana demirsporun avrupa kupalarından 3 lige giden düşüşü",
-  "kocaelide sahte kozmetik atölyesine baskın"
+  "kocaelide sahte kozmetik atölyesine baskın",
+  "irem dericinin rahatsızlığı sonrası gündeme geldi uzman isimden uyarı",
+  "siirtte istinat duvarında kayma 2 ev boşaltıldı",
+  "nijeryalı 8 oyuncu kayseri kadın futbol takımında buluştu"
  ]
 }
