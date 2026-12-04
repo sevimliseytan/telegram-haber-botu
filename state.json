@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/taylandli-genc-babasini-bulmak-icin-turkiyeye-geldi-malatya-akcadag-suphesi-h1587697",
    "https://www.ensonhaber.com/antalyaspor-kupada-turladi-bursa-yildirim-spor-kulubunu-yendiler-h1587698",
    "https://www.ensonhaber.com/eskisehirspor-turkiye-kupasinda-bodrum-fkyi-eledi-h1587699",
    "https://www.ensonhaber.com/denizlide-umreden-yeni-donen-aile-evinde-olu-bulundu-h1587700",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/galip-ozturkun-kizinin-sirketine-spkdan-2-yillik-mola-onayi-h1588190",
    "https://www.ensonhaber.com/gungorende-devrilen-vinc-4-araca-zarar-verdi-h1588191",
    "https://www.ensonhaber.com/kocaelide-oldurdugu-is-arkadasinin-cesedi-bagajdayken-kizlariyla-yemek-yedi-508-bin-tl-har-h1588192",
-   "https://www.ensonhaber.com/cansevgililer-suc-orgutu-cokertildi-75-supheli-yakalandi-h1588193"
+   "https://www.ensonhaber.com/cansevgililer-suc-orgutu-cokertildi-75-supheli-yakalandi-h1588193",
+   "https://www.ensonhaber.com/31-milyon-istanbullu-marmaraya-baglanacak-h1588194"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681772-fransiz-bankaya-siber-saldiri-musterilerin-islemleri-durduruldu",
-   "https://www.haber7.com/guncel/haber/3681773-ayni-daireyi-defalarca-sattilar",
    "https://spor.haber7.com/fenerbahce/haber/3681774-mason-greenwooddan-emre-belozoglu-aciklamasi-o-geldikten-sonra",
    "https://www.haber7.com/dunya/haber/3681775-trumpin-suriyeye-silah-satisinin-onunu-acan-karari-yururluge-girdi",
    "https://www.haber7.com/guncel/haber/3681776-bahcelievlerde-ilkokulun-duvari-coktu-o-anlar-saniye-saniye-kaydedildi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/turkiye-kupasi/haber/3682142-ziraat-turkiye-kupasinda-5-eleme-turu-eslesmeleri-belli-oluyor",
    "https://www.haber7.com/yasam/haber/3669618-bobrek-ve-karacigerin-gizli-dusmani-cikti-fazlasi-tehlikeye-sokuyor",
    "https://www.haber7.com/guncel/haber/3682217-aralik-ayinin-one-cikan-yapimlari-tivibuda",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682218-turksat-6a-genclerimizin-eseri"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682218-turksat-6a-genclerimizin-eseri",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3682142-son-dakika-ziraat-turkiye-kupasinda-4-buyuklerin-rakipleri-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3682219-sadece-fotografini-cekebildiler-gercek-oldu-gundem-olan-aileye-otomobil-hediye-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2548,11 +2548,6 @@
   ]
  },
  "recent_titles": [
-  "sarıyerde fırtına nedeniyle gemi karaya oturdu 10 mürettebat kurtarılmaya çalışılıyor",
-  "süper lige 2 takım çıkaran teknik direktör hüseyin eroğlunun acı günü",
-  "fbiı aradı camiyi havaya uçuracağım",
-  "imamoğlunun diploması hakkında bakan tekinden açıklama denklik almak zorunda",
-  "samsunda derede mahsur kalan minibüsteki 2 kişinin kurtarıldığı anlar kamerada",
   "asgari ücrette pazarlıklar başlıyor işte partilerin talepleri",
   "yusuf tekin imamoğlunun belçikadan aldığı diplomanın geçerliliği yok",
   "yılbaşı öncesinde 5 ilde sahte içki operasyonu piyasa değeri 30 milyon tl",
@@ -4047,6 +4042,11 @@
   "yunanistanda devlet bilgi sistemlerine siber saldırı",
   "türksat 6a gençlerimizin eseri",
   "son dakika ziraat türkiye kupasında 4 büyüklerin rakipleri belli oldu",
-  "cansevgililer suç örgütü çökertildi 75 şüpheli yakalandı"
+  "cansevgililer suç örgütü çökertildi 75 şüpheli yakalandı",
+  "sadece fotoğrafını çekebildiler gerçek oldu gündem olan aileye otomobil hediye edildi",
+  "istanbulda üç bölge marmaraya bağlanıyor bakan uraloğlu açıkladı",
+  "motosiklet sulama kanalına uçtu 1 ölü 1 kayıp",
+  "31 milyon istanbullu marmaraya bağlanacak",
+  "türkiye kupası 5 tur kuraları çekildi"
  ]
 }
