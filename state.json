@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-yol-kontrollerini-ifsa-eden-sahislara-operasyon-4-gozalti-h1587751",
    "https://www.ensonhaber.com/duzcede-kar-mesaisi-4-noktada-ekipler-bekliyor-h1587752",
    "https://www.ensonhaber.com/arsenal-deplasmanda-brentforda-takildi-h1587753",
    "https://www.ensonhaber.com/yunanistan-savunma-bakani-dendiastan-abdye-f-35-mesaji-h1587754",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/antalyada-denizde-bogulma-tehlikesi-geciren-vatandasi-zabita-ve-balikcilar-kurtardi-h1588245",
    "https://www.ensonhaber.com/igdirda-cezaevinden-yeni-cikan-2-zanli-2-kisiyi-bicakladiklari-gerekcesiyle-tutuklandi-h1588246",
    "https://www.ensonhaber.com/diyarbakirda-saglik-calisani-evinde-olu-bulundu-h1588247",
-   "https://www.ensonhaber.com/aksarayda-odurulen-rabianin-annesi-konustu-h1588248"
+   "https://www.ensonhaber.com/aksarayda-odurulen-rabianin-annesi-konustu-h1588248",
+   "https://www.ensonhaber.com/ford-704-bin-araci-geri-cagiriyor-kabine-karbonmonoksit-sizabilir-h1588249"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681806-turkiye-s-400leri-kime-satacak-yunan-basini-3-ulkenin-adini-verdi",
-   "https://www.haber7.com/guncel/haber/3681807-sahte-diploma-olayinda-carpici-itiraf-ben-tasidim",
    "https://www.haber7.com/guncel/haber/3681819-ikinci-diploma-degil-ikinci-diploma-skandali",
    "https://www.haber7.com/guncel/haber/3681822-18-yas-alti-yapay-zeka-kullanma-ehliyeti-almali-mi",
    "https://www.haber7.com/guncel/haber/3681821-ozel-iki-forvetini-de-mac-oncesi-antrenman-sirasinda-sakatliyor-farkinda-misiniz",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682273-bayraktar-tb3-10-bin-ucus-saatini-asti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682274-galatasarayin-eski-sag-beki-martin-linnes-kramponlarini-asiyor",
    "https://www.haber7.com/guncel/haber/3682275-kktc-bayragini-kabul-etmiyorum-ulkesini-yok-sayan-genc-kiza-net-cevap",
-   "https://www.haber7.com/otomobil/haber/3682277-pes-pese-indirimler-iste-2026-aralik-ayi-kampanyali-sifir-km-otomobil-fiyatlari"
+   "https://www.haber7.com/otomobil/haber/3682277-pes-pese-indirimler-iste-2026-aralik-ayi-kampanyali-sifir-km-otomobil-fiyatlari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682276-bodruma-643-yolcusuyla-geldi",
+   "https://www.haber7.com/dunya/haber/3682278-almanyadan-israile-silah-yagmuru"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,11 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "serkan kalemciler yazdı yeni partiye çok bile",
-  "cumhurbaşkanı erdoğan dem parti imralı heyetiyle görüşecek",
-  "yapay zeka pazarı medya ve eğlencede 47 kat büyüyecek",
-  "afyonkarahisarda barınağa girip sokak köpeklerini salan 2 kişi gözaltında",
-  "ispanyada radikal sağın yükselişi yeni dönemin habercisi göç ve filistin politikası değişebilir mi",
   "iskoç efsaneden yıllar sonra büyük iddia adnan polat hakem bizden dedi",
   "sel sularına kapılan otomobil 9 gün sonra bulundu",
   "bilmezler ki kalbimdesinde yıllardır biriken öfke ikiliye neler yaptıracak",
@@ -4049,6 +4044,11 @@
   "peş peşe indirimler işte 2026 aralık ayı kampanyalı sıfır km otomobil fiyatları",
   "bodruma 643 yolcusuyla geldi",
   "aksarayda ödürülen rabianın annesi konuştu",
-  "trump rusya ve çinin miamideki g20 zirvesinde temsil edilmesini bekliyoruz"
+  "trump rusya ve çinin miamideki g20 zirvesinde temsil edilmesini bekliyoruz",
+  "almanyadan israile silah yağmuru",
+  "real madridde 391 maça çıkan yıldız isme 5 yıllık yeni sözleşme",
+  "ford 704 bin aracı geri çağırıyor kabine karbonmonoksit sızabilir",
+  "ösym hafta sonu 3 sınav yapacak sınavlara 11 bin 320 aday katılacak",
+  "ankara merkezli 13 ilde kaçak botoks operasyonu 3 şüpheli tutuklandı"
  ]
 }
