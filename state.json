@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kocaelide-55-yasindaki-adam-tirin-altinda-kalarak-can-verdi-h1587625",
    "https://www.ensonhaber.com/lamborghini-yeni-hibrit-gt-modelini-dogruladi-efsane-rambo-lambo-geri-donebilir-h1587626",
    "https://www.ensonhaber.com/yagmur-tanrisevsin-sessizligini-bozdu-gunlerim-guzel-geciyor-h1587627",
    "https://www.ensonhaber.com/kuveytte-ic-camasirinda-uyusturucu-ile-yakalanan-turk-yolcu-tutuklandi-h1587628",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/fazil-say-almanyada-burada-kalmak-istemiyorum-h1588118",
    "https://www.ensonhaber.com/irem-derici-entube-edildi-h1588119",
    "https://www.ensonhaber.com/guclenen-dolar-asya-para-birimlerini-baskiladi-h1588120",
-   "https://www.ensonhaber.com/balikesir-ve-bilecikte-kuyumculara-sahte-altin-satan-3-supheli-yakalandi-h1588121"
+   "https://www.ensonhaber.com/balikesir-ve-bilecikte-kuyumculara-sahte-altin-satan-3-supheli-yakalandi-h1588121",
+   "https://www.ensonhaber.com/konyada-konumcu-yontemiyle-uyusturucu-satan-2-supheli-tutuklandi-h1588122"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681692-mit-95-yillik-gizli-belgeyi-erisime-acti-yunan-atasesi-icin-talimat",
-   "https://spor.haber7.com/galatasaray/haber/3681693-galatasarayin-ugochukwu-talebine-burnleyden-soke-eden-cevap",
-   "https://www.haber7.com/guncel/haber/3681694-daha-14-yasindaydi-azizeden-15-gun-sonra-kahreden-haber",
-   "https://www.haber7.com/siyaset/haber/3681695-cumhurbaskani-erdogan-takiyyuddin-rasid-sempozyumuna-video-mesaj-gonderdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681696-4-milyon-467-bin-liralik-daire-484-bin-liraya-dustu-31-aralika-kadar-odeyecekler-dikkat",
    "https://spor.haber7.com/milli-takim/haber/3681697-euro-2028-torbalari-netlesti-israil-ile-eslesebiliriz",
    "https://www.haber7.com/dunya/haber/3681631-nato-disisleri-bakanlari-brukselde-bir-araya-geldi-bakan-fidandan-diplomasi-trafigi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681698-turkiye-kupasinda-120-dakikalik-nefes-kesen-mucadele-erzurumspor-turu-uzatmalarda-aldi",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/siyaset/haber/3682141-aymden-24-siyasi-parti-hakkinda-karar",
    "https://spor.haber7.com/turkiye-kupasi/haber/3682142-ziraat-turkiye-kupasinda-kura-heyecani-5-eleme-turu-eslesmeleri-belli-oluyor",
    "https://www.haber7.com/dunya/haber/3682143-olumsuz-gazetecilerin-mutlu-cagi-yeniden-basliyor",
-   "https://www.haber7.com/guncel/haber/3682146-bakan-kacirdan-kanal-7-medya-grubuna-ovgu-dolu-sozler"
+   "https://www.haber7.com/guncel/haber/3682146-bakan-kacirdan-kanal-7-medya-grubuna-ovgu-dolu-sozler",
+   "https://www.haber7.com/dunya/haber/3682137-katarli-emekli-tumgeneral-el-khayarin-osmanli-araplari-isgal-etmedi-birlestirdi",
+   "https://www.haber7.com/yasam/haber/3682144-herkesi-kapsiyor-ucretsiz-oldu-para-odemeden-kullanabileceksiniz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682145-istanbulda-10-bin-liraya-kiralik-ev-firsati-ilk-1071-anahtar-yil-bitmeden-geliyor",
+   "https://spor.haber7.com/super-lig/haber/3682147-fenerbahce-tek-eksikle-basaksehire-konuk-olacak",
+   "https://www.haber7.com/guncel/haber/3682148-kursad-oguz-adliyeye-sevk-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2541,9 +2541,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda casperlar operasyonu 7 gözaltı",
-  "madonna 68 yaşında cüretkar pozlarıyla gündemde ben cinsel biriyim",
-  "japonya geç kalmasının bedelini pahalı ödeyecek",
   "hakkaride yoğun kar yağışı kazaları beraberinde getirdi",
   "istanbul boğazında 17 dönüm denizin sahipleri aranıyor işte konumu",
   "panda diplomasisi çin fransaya iki tane gönderecek",
@@ -4040,6 +4037,9 @@
   "herkesi kapsıyor ücretsiz oldu para ödemeden kullanabileceksiniz",
   "istanbulda 10 bin liraya kiralık ev fırsatı ilk 1071 anahtar yıl bitmeden geliyor",
   "fenerbahçe tek eksikle başakşehire konuk olacak",
-  "balıkesir ve bilecikte kuyumculara sahte altın satan 3 şüpheli yakalandı"
+  "balıkesir ve bilecikte kuyumculara sahte altın satan 3 şüpheli yakalandı",
+  "kürşad oğuz adliyeye sevk edildi",
+  "konyada konumcu yöntemiyle uyuşturucu satan 2 şüpheli tutuklandı",
+  "dusan vlahovic ve mason greenwoodun türk mutfağındaki favori yemekleri"
  ]
 }
