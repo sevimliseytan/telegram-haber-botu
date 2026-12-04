@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elazigda-cati-yangini-45687-h1587735",
-   "https://www.ensonhaber.com/iran-abd-uluslararasi-hukuku-ihlal-ediyor-h1587736",
-   "https://www.ensonhaber.com/izmirde-alabora-olan-teknedeki-bir-kisi-oldu-h1587737",
    "https://www.ensonhaber.com/vergi-borclarina-72-ay-taksit-imkani-resmi-gazetede-h1587738",
    "https://www.ensonhaber.com/siber-saldiriya-ugrayan-fransiz-bankasinda-veri-sizintisi-yasandi-h1587739",
    "https://www.ensonhaber.com/napoli-ve-fiorentina-taraftarina-deplasmandan-men-cezasi-verildi-h1587740",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/besiktas-samsunspor-maci-hazirliklarina-devam-etti-31008-h1588229",
    "https://www.ensonhaber.com/uyusturucu-testi-pozitif-cikan-19-unluye-5-yil-denetimli-serbestlik-12-isme-takipsizlik-ka-h1588231",
    "https://www.ensonhaber.com/euro-2028-elemelerinde-grup-kuralari-kuzey-irlandada-cekilecek-h1588230",
-   "https://www.ensonhaber.com/bydnin-macaristan-fabrikasi-yine-ertelendi-uretim-2027ye-kaldi-h1588232"
+   "https://www.ensonhaber.com/bydnin-macaristan-fabrikasi-yine-ertelendi-uretim-2027ye-kaldi-h1588232",
+   "https://www.ensonhaber.com/samsunspordan-besiktas-maci-oncesi-aciklama-ayricalik-degil-adalet-istiyoruz-h1588233",
+   "https://www.ensonhaber.com/kuresel-servet-rekoru-milyarderler-bir-yilda-yuzde-25-zenginlesti-h1588234",
+   "https://www.ensonhaber.com/duzce-akcakocada-sahile-insansiz-hava-araci-dustu-bolge-girislere-kapatildi-h1588235"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681798-engelsiz-turkiye-icin-yeni-donem-karar-resmi-gazetede",
    "https://www.haber7.com/dunya/haber/3681799-yunanistanda-f-35-korkusu-dendiastan-abdye-mesaj",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681800-barcelona-atletico-madridi-2-golle-gecti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681801-vergi-borclarinda-yapilandirma-firsati-karar-resmi-gazetede",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3682263-akilli-telefon-dunyasinin-triatlon-sampiyonu-honor-x9e-pro-turkiyede",
    "https://ekonomi.haber7.com/ekonomi/haber/3682264-suzukiden-yilin-son-firsati-vitara-ve-s-cross-modellerinde-takas-ve-nakit-destegi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682260-arac-sahiplerine-mujde-borcu-olanlar-da-muayene-yaptirabilecek",
-   "https://www.haber7.com/guncel/haber/3682266-erzurumda-kan-donduran-olay-bebegi-saksiya-gomen-anne-ve-baba-hakkinda-karar"
+   "https://www.haber7.com/guncel/haber/3682266-erzurumda-kan-donduran-olay-bebegi-saksiya-gomen-anne-ve-baba-hakkinda-karar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682267-milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,8 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "trakya soğuk havanın etkisi altında",
-  "bakan uraloğlu duyurdu istanbul boğazında 39 gemi bekliyor",
   "türkiye lngde bölgesel merkez olmaya hazırlanıyor depolama kapasitesinde dev hedef",
   "pat nevinden yıllar sonra şoke eden adnan polat iddiası hakem bizde sözü",
   "yunan onu da çalmıştı türkiyeden unesco hamlesi 2 değerimiz tescillendi",
@@ -4049,6 +4047,8 @@
   "bydnin macaristan fabrikası yine ertelendi üretim 2027ye kaldı",
   "samsunspordan beşiktaş maçı öncesi açıklama ayrıcalık değil adalet istiyoruz",
   "küresel servet rekoru milyarderler bir yılda yüzde 25 zenginleşti",
-  "konut satışlarında alarm zilleri çalıyor ikinci elde sert düşüş"
+  "konut satışlarında alarm zilleri çalıyor ikinci elde sert düşüş",
+  "milyarderlerin serveti 197 trilyon dolarla rekor kırdı",
+  "düzce akçakocada sahile insansız hava aracı düştü bölge girişlere kapatıldı"
  ]
 }
