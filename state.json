@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/serkan-kalemciler-yazdi-yeni-partiye-cok-bile-h1587610",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-dem-parti-imrali-heyetiyle-gorusecek-h1587611",
-   "https://www.ensonhaber.com/yapay-zeka-pazari-medya-ve-eglencede-47-kat-buyuyecek-h1587612",
-   "https://www.ensonhaber.com/afyonkarahisarda-barinaga-girip-sokak-kopeklerini-salan-2-kisi-gozaltinda-h1587613",
    "https://www.ensonhaber.com/androidin-aralik-guncellemesi-yayinda-tap-to-share-yeni-telefonlara-geliyor-h1587614",
    "https://www.ensonhaber.com/ios-273-ile-turkce-siri-ai-geliyor-iste-iphonelara-gelecek-tum-yenilikler-h1587615",
    "https://www.ensonhaber.com/kacak-ve-sahte-alkol-operasyonunda-351-kisi-gozaltinda-h1587616",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/endonezyanin-papua-bolgesindeki-protestolarda-can-kaybi-62ye-cikti-h1588103",
    "https://www.ensonhaber.com/yillar-once-aldigi-ciftligi-otele-donusturdu-simdi-ziyaretciler-akin-ediyor-h1588104",
    "https://www.ensonhaber.com/besiktasin-paylastigi-videoda-leandro-trossard-detayi-gozundeki-morluk-dikkat-cekti-h1588105",
-   "https://www.ensonhaber.com/antalyada-mutfakta-cikan-yangini-sondururken-elini-yakti-h1588106"
+   "https://www.ensonhaber.com/antalyada-mutfakta-cikan-yangini-sondururken-elini-yakti-h1588106",
+   "https://www.ensonhaber.com/ohioda-devlet-okullarinda-on-emirin-sergilenmesinin-onu-acildi-h1588107",
+   "https://www.ensonhaber.com/peker-acikalinin-aciklamasi-gundem-olmustu-gulse-birselden-cevap-geldi-h1588108",
+   "https://www.ensonhaber.com/avustralyada-perakende-devine-siber-saldiri-14-milyondan-fazla-kisinin-verisi-sizdirildi-h1588109",
+   "https://www.ensonhaber.com/istanbulda-yaklasik-13-yil-once-islenen-internet-kafe-cinayetinin-faili-yakalandi-h1588110"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681683-erzincanda-otomobiliyle-carptigi-yayayi-kontrol-ettikten-sonra-kaza-yerinden-uzaklasti",
    "https://www.haber7.com/denizli/3681684-denizlide-bir-kadin-16-yasindaki-oglunu-bogarak-oldurdu",
    "https://spor.haber7.com/fenerbahce/haber/3681685-uefadan-fenerbahceye-sampiyonlar-ligi-faturasi-taraftarlara-uyari",
    "https://www.haber7.com/dunya/haber/3681686-gkry-lideri-hristodulidis-ingiliz-usleri-kibristan-cekilmeli-natoya-katilmaya-haziriz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682133-icisleri-bakanligi-duyurdu-istanbulda-13-yillik-faili-mechul-cinayet-aydinlatildi",
    "https://www.haber7.com/yasam/haber/3682113-kefir-ve-yogurda-rakip-probiyotik-zengini-secildi-zirveye-yerlesti",
    "https://www.haber7.com/guncel/haber/3682134-yukselen-turkiye-zirvelerinde-yildiz-teknik-universitesi-rektoru-debikten-aciklamalar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682136-trafikte-yeni-donem-basliyor-onlar-da-sigorta-kapsamina-alindi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682136-trafikte-yeni-donem-basliyor-onlar-da-sigorta-kapsamina-alindi",
+   "https://www.haber7.com/guncel/haber/3682134-ytu-rektoru-debik-savunma-ve-havacilik-ihracatimiz-2002den-2025e-40-kat-buyudu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2540,9 +2540,6 @@
   ]
  },
  "recent_titles": [
-  "diyarbakır sise teslim trafik aksadı bazı uçak seferleri iptal edildi",
-  "adıyamanda kuytulcuların izinsiz yürüyüşüne polis müdahalesi 8 gözaltı",
-  "warren buffettın 160 milyar dolarlık serveti vakıflara aktarılacak",
   "deniz otobüsü seferlerine hava engeli işte 2 aralık iptal listesi",
   "sonunda bu da oldu gelin evinde robot gelin",
   "antik çağdan günümüze köleliğin tarihi ve modern kölelik gerçeği kölelik tarihe karıştı mı",
@@ -4039,6 +4036,9 @@
   "ohioda devlet okullarında on emirin sergilenmesinin önü açıldı",
   "peker açıkalının açıklaması gündem olmuştu gülse birselden cevap geldi",
   "avustralyada perakende devine siber saldırı 14 milyondan fazla kişinin verisi sızdırıldı",
-  "beklenen kar istanbula ne zaman geliyor hangi ilçelere kar yağacak"
+  "beklenen kar istanbula ne zaman geliyor hangi ilçelere kar yağacak",
+  "ytü rektörü debik savunma ve havacılık ihracatımız 2002den 2025e 40 kat büyüdü",
+  "istanbulda yaklaşık 13 yıl önce işlenen internet kafe cinayetinin faili yakalandı",
+  "güney korede yeni akım para harcamadan dopamin alışverişi"
  ]
 }
