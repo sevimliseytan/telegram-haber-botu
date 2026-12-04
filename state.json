@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gurcistanda-saldiriya-ugrayan-besiktasli-taraftar-konustu-h1587689",
    "https://www.ensonhaber.com/thomas-reis-futbolda-her-sey-cok-hizli-degisiyor-h1587690",
    "https://www.ensonhaber.com/kuyruk-sokumu-agrisi-nasil-gecer-resimli-egzersiz-hareketleri-h1587691",
    "https://www.ensonhaber.com/super-lig-yeni-yayin-geliriyle-avrupada-6-sirada-yer-aldi-h1587692",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kuresel-isinmayla-yildirim-dusmeleri-yuzyil-sonunda-yuzde-140-artabilir-h1588182",
    "https://www.ensonhaber.com/kahramanmarasta-bariyere-carpan-otomobil-hurdaya-dondu-1-yarali-h1588183",
    "https://www.ensonhaber.com/abdli-sirketten-dalga-enerjisiyle-calisan-yuzer-veri-merkezi-h1588184",
-   "https://www.ensonhaber.com/motosikletlerde-yillardir-uygulanan-sigorta-muafiyeti-sona-eriyor-h1588185"
+   "https://www.ensonhaber.com/motosikletlerde-yillardir-uygulanan-sigorta-muafiyeti-sona-eriyor-h1588185",
+   "https://www.ensonhaber.com/suudi-arabistandan-para-tarihinde-sira-disi-hamle-mor-altin-kullanilacak-h1588186"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681763-radyo-7nin-sevilen-sesi-kaan-ozdemir-son-yolculuguna-ugurlandi",
-   "https://www.haber7.com/dunya/haber/3681764-7-saniyede-gelen-olum-hindistanda-yasli-surucuden-aci-haber",
    "https://spor.haber7.com/spor/haber/3681765-taha-akgul-imzayi-atti-gazzedeki-sporcular-icin-gureste-is-birligi-adimi",
    "https://www.haber7.com/guncel/haber/3681766-abdullah-ozdemir-ak-partiye-katilacak-ilceler-olabilir",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681767-5-0lik-galibiyetin-ardindan-selcuk-inandan-aciklama",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3682207-beyaz-cennete-teleferikle-ulastilar-turistler-karin-tadini-uludagda-cikardi",
    "https://www.haber7.com/guncel/haber/3682208-tartistigi-surucunun-otomobilini-once-kosarak-kovaladi-sonra-yumrukla-camini-kirdi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682209-manuya-mauricio-pochettino-da-care-olamadi",
-   "https://www.haber7.com/3sayfa/haber/3682210-kocaelide-kaldirim-coktu-acilan-cukura-dusen-3-kisi-yaralandi"
+   "https://www.haber7.com/3sayfa/haber/3682210-kocaelide-kaldirim-coktu-acilan-cukura-dusen-3-kisi-yaralandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682211-oecd-turkiyede-buyumenin-2027de-hizlanmasini-bekliyor",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682212-40-yasindaki-ramos-avrupaya-geri-donuyor-transferi-ses-getirecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1991,10 +1991,10 @@
    "https://www.mynet.com/magazin/manifest-kizi-esin-bahat-imaj-tazeledi-tam-not-aldi-130100608305",
    "https://www.mynet.com/magazin/somer-sivrioglu-etiler-deki-restoraninda-adana-kebabin-fiyatini-acikladi-sokak-donercisiyle-ayni-130100608308",
    "https://www.mynet.com/magazin/show-tv-fisini-cekti-muhtemel-ask-final-yapiyor-130100608314",
-   "https://www.mynet.com/magazin/uzun-zamandir-ortalarda-yoktu-peker-acikalin-artik-ekrana-donmek-istiyor-130100608317"
+   "https://www.mynet.com/magazin/uzun-zamandir-ortalarda-yoktu-peker-acikalin-artik-ekrana-donmek-istiyor-130100608317",
+   "https://www.mynet.com/magazin/cuneyt-ozdemir-kadin-spikerleri-elestirdi-etekler-her-yil-kisalmaya-basladi-130100608320"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/denizlide-evinde-bagli-halde-olu-bulunmustu-darp-edilip-boguldugu-ortaya-cikti-3-kisi-tutuklandi-1110652370.html",
    "https://anlatilaninotesi.com.tr/20261127/boluda-10-cocuk-ve-3-personeli-tasiyan-aracla-irtibat-kesildi-1110652544.html",
    "https://anlatilaninotesi.com.tr/20261128/fransada-cumhurbaskani-adayi-melenchondan-almanyaya-cagri-rusyaya-karsi-tonu-yumusatin-1110653367.html",
    "https://anlatilaninotesi.com.tr/20261128/alihan-kuris-cikar-amacli-suc-orgutu-sorusturmasi-18-kisi-tutuklandi-1110653507.html",
@@ -2493,7 +2493,8 @@
    "https://anlatilaninotesi.com.tr/20261204/rusya-savunma-bakanligidan-haftalik-bilanco-4-yerlesim-birimi-kontrol-altina-alindi-1110814030.html",
    "https://anlatilaninotesi.com.tr/20261204/macron-ve-burnham-gorusmesindeki-gizli-detay-ucak-gemileri-degil-nukleer-silahlar-konusulmus-1110814433.html",
    "https://anlatilaninotesi.com.tr/20261204/besiktasta-dev-cinar-agaci-devrildi-3-kisi-yaralandi-1110815304.html",
-   "https://anlatilaninotesi.com.tr/20261204/milyarderlerin-serveti-yuzde-25-artisla-rekor-seviyeye-ulasti-1110814781.html"
+   "https://anlatilaninotesi.com.tr/20261204/milyarderlerin-serveti-yuzde-25-artisla-rekor-seviyeye-ulasti-1110814781.html",
+   "https://anlatilaninotesi.com.tr/20261204/trump-ukrayna-semalarindaki-fuzelerin-dusurulmesi-karari-polonyaya-ait-1110815680.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2547,8 +2548,6 @@
   ]
  },
  "recent_titles": [
-  "tübitakın türkçe yapay zeka modelleri 11 aralıkta erişime açılacak",
-  "programda robot gelin göbek attı izleyenlere yok artık dedirtti",
   "istanbulda yıl boyunca yapılan 26 ayrı operasyonda 1286 egzotik hayvan ele geçirildi",
   "abdde maduro ve eşinin dokunulmazlık talebi reddedildi",
   "istanbulda bin 286 egzotik hayvan ele geçirildi sakallı ejder de var tarantula da",
@@ -4046,6 +4045,8 @@
   "40 yaşındaki ramos avrupaya geri dönüyor transferi ses getirecek",
   "motosikletlerde yıllardır uygulanan sigorta muafiyeti sona eriyor",
   "suudi arabistandan para tarihinde sıra dışı hamle mor altın kullanılacak",
-  "milyarderlerin serveti yüzde 25 artışla rekor seviyeye ulaştı"
+  "milyarderlerin serveti yüzde 25 artışla rekor seviyeye ulaştı",
+  "cüneyt özdemir kadın spikerleri eleştirdi etekler her yıl kısalmaya başladı",
+  "trump ukrayna semalarındaki füzelerin düşürülmesi kararı polonyaya ait"
  ]
 }
