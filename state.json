@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gazzeyi-saganak-ve-firtina-vurdu-20-bin-cadir-sular-altinda-kaldi-h1587667",
-   "https://www.ensonhaber.com/sapanca-belediye-baskani-nihat-arda-sahin-chpden-istifa-etti-h1587668",
    "https://www.ensonhaber.com/silahlanma-yarisi-uzaya-sicradi-cinin-saldiri-silahi-denedigi-iddia-edildi-h1587669",
    "https://www.ensonhaber.com/samsunspor-eskisehir-anadolu-spor-faaliyetlerini-3-golle-eledi-h1587670",
    "https://www.ensonhaber.com/abd-disisleri-bakani-trump-su-asamada-irana-askeri-harekata-gerek-gormuyor-h1587671",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israil-bati-serianin-guneyinde-438-donum-araziye-el-koydu-h1588160",
    "https://www.ensonhaber.com/whatsapptan-iphone-kullanicilarina-uyari-guncellenmeyen-telefonlarda-hesaba-giris-engellen-h1588161",
    "https://www.ensonhaber.com/osmaniyede-universite-ogrencileri-camilerde-sabah-namazi-kiliyor-h1588162",
-   "https://www.ensonhaber.com/istanbul-besiktasta-yaya-gecidine-agac-devrildi-4-yarali-h1588163"
+   "https://www.ensonhaber.com/istanbul-besiktasta-yaya-gecidine-agac-devrildi-4-yarali-h1588163",
+   "https://www.ensonhaber.com/ege-denizinin-guneyinde-firtina-bekleniyor-h1588164",
+   "https://www.ensonhaber.com/sarigulun-soforunun-ek-ifadesi-ortaya-cikti-ozgur-ozele-40-bin-liralik-alkoller-gonderilir-h1588165"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681745-bogazici-universitesi-imamogluna-diploma-veren-universiteye-kapisini-kapatti",
    "https://spor.haber7.com/super-lig/haber/3681746-super-lig-ekibi-2-devden-stat-talep-etti-teklif-iletildi",
    "https://www.haber7.com/guncel/haber/3681747-sapanca-belediye-baskani-nihat-arda-sahin-chpden-istifa-etti",
    "https://www.haber7.com/dunya/haber/3681748-emekli-yunan-amiral-engolfopoulostan-turkiyeye-yonelik-kustah-tehditler",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682188-danistaydan-ibbye-rest-30-yas-siniri-icin-emsal-karar-aciklandi",
    "https://www.haber7.com/otomobil/haber/3682189-2-araba-birden-veda-ediyor-bir-donem-sona-eriyor-artik-olmayacaklar",
    "https://www.haber7.com/guncel/haber/3682190-istanbulda-yilbasi-oncesi-sahte-icki-operasyonu",
-   "https://www.haber7.com/guncel/haber/3682191-mukaddes-uc-aylar-10-aralikta-baslayacak"
+   "https://www.haber7.com/guncel/haber/3682191-mukaddes-uc-aylar-10-aralikta-baslayacak",
+   "https://www.haber7.com/dunya/haber/3682192-yolcu-ucagi-kalkista-tailstrike-yasadi-korku-dolu-anlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1989,10 +1989,10 @@
    "https://www.mynet.com/magazin/cocuklar-duymasin-in-sukru-su-eski-meslegine-geri-dondu-futbolculardan-daha-unluydum-130100608296",
    "https://www.mynet.com/magazin/irem-derici-den-uzen-haber-entube-edildi-130100608299",
    "https://www.mynet.com/magazin/manifest-kizi-esin-bahat-imaj-tazeledi-tam-not-aldi-130100608305",
-   "https://www.mynet.com/magazin/somer-sivrioglu-etiler-deki-restoraninda-adana-kebabin-fiyatini-acikladi-sokak-donercisiyle-ayni-130100608308"
+   "https://www.mynet.com/magazin/somer-sivrioglu-etiler-deki-restoraninda-adana-kebabin-fiyatini-acikladi-sokak-donercisiyle-ayni-130100608308",
+   "https://www.mynet.com/magazin/show-tv-fisini-cekti-muhtemel-ask-final-yapiyor-130100608314"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/son-dakika-haberleri-kuzey-kibrista-batan-yolcu-gemisi-davasinda-9-supheli-tutuklu-yargilanmak-uzere-cezaevine-1110650452.html",
    "https://anlatilaninotesi.com.tr/20261127/turkiye-kupasinda-kura-heyecani-devlerin-rakipleri-belli-oluyor-1110650592.html",
    "https://anlatilaninotesi.com.tr/20261127/cumhurbaskani-erdogan-yarin-yunanistan-cumhurbaskani-tasulas-ile-istanbulda-gorusecek-1110650713.html",
    "https://anlatilaninotesi.com.tr/20261127/2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi-1110650810.html",
@@ -2491,7 +2491,8 @@
    "https://anlatilaninotesi.com.tr/20261204/arac-muayenesinde-yeni-duzenleme-borcu-olan--arac-sahipleri-dikkat--1110812856.html",
    "https://anlatilaninotesi.com.tr/20261204/italyada-kadinlarin-uzun-yasamin-yeni-merkezi-100-yasina-ulasma-olasiligi-dort-kat-yuksek-1110797168.html",
    "https://anlatilaninotesi.com.tr/20261204/afad-duyurdu-malatyada-korkutan-deprem--1110813026.html",
-   "https://anlatilaninotesi.com.tr/20261204/istanbulda-faciadan-donuldu-insaat-vinci-cocuk-parkinin-uzerine-devrildi-1110813133.html"
+   "https://anlatilaninotesi.com.tr/20261204/istanbulda-faciadan-donuldu-insaat-vinci-cocuk-parkinin-uzerine-devrildi-1110813133.html",
+   "https://anlatilaninotesi.com.tr/20261204/kremlin-macron-burnham-konusma-kaydinin-sahte-oldugu-iddialari-asilsiz-1110813251.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2544,10 +2545,6 @@
   ]
  },
  "recent_titles": [
-  "10 milyon tl oldu survivorun rekor ödülünü 2 isim alamayacak",
-  "kuranda adı geçen peygamberler işte mekkeden kudüse uzanan peygamber kabirleri",
-  "aydında binlerce sahte parfüm ele geçirildi",
-  "izmirde buca metrosunda çalışmalar gece gündüz sürüyor",
   "down sendromlu genç kızın gelinlik giyme hayali gerçek oldu",
   "yıkan israil fatura filistine tel aviv gaspı dur durak bilmiyor",
   "brent petrol 9559 dolara yükseldi",
@@ -4043,6 +4040,10 @@
   "ege denizinin güneyinde fırtına bekleniyor",
   "sarıgülün şoförünün ek ifadesi ortaya çıktı özgür özele 40 bin liralık alkoller gönderilirdi",
   "istanbulda faciadan dönüldü inşaat vinci çocuk parkının üzerine devrildi",
-  "kremlin macronburnham konuşma kaydının sahte olduğu iddiaları asılsız"
+  "kremlin macronburnham konuşma kaydının sahte olduğu iddiaları asılsız",
+  "yolcu uçağı kalkışta tailstrike yaşadı korku dolu anlar",
+  "prof dr yusuf ziya kavakçıya veda erdoğan cenaze töreninde",
+  "kendi gemimizden kendi füzemizle tam isabet siper 1dden kritik başarı",
+  "show tv fişini çekti muhtemel aşk final yapıyor"
  ]
 }
