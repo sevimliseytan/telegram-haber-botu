@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sivassporda-baskan-ve-yonetim-kurulu-istifa-etti-h1587757",
-   "https://www.ensonhaber.com/suriyeye-silah-satisinin-onunu-acan-karar-yururluge-girdi-h1587758",
    "https://www.ensonhaber.com/ukrayna-rusyanin-saldirilarinda-24-kisi-hayatini-kaybetti-h1587759",
    "https://www.ensonhaber.com/istanbul-sultangazide-rogarlardan-tasan-beyaz-kopuk-sokaga-yayildi-h1587760",
    "https://www.ensonhaber.com/sakaryanin-kar-kalinligi-15-santimetreye-ulasti-h1587761",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ankara-merkezli-13-ilde-kacak-botoks-operasyonu-3-supheli-tutuklandi-h1588251",
    "https://www.ensonhaber.com/mersinde-calistigi-tavan-vinciyle-duvar-arasinda-sikisan-isci-hayatini-kaybetti-sorusturma-h1588252",
    "https://www.ensonhaber.com/bayraktar-tb3ten-10-bin-saatlik-ucus-basarisi-h1588253",
-   "https://www.ensonhaber.com/edirnede-koprunun-genlesme-derzine-2-ayagi-sikisan-at-kurtarildi-h1588254"
+   "https://www.ensonhaber.com/edirnede-koprunun-genlesme-derzine-2-ayagi-sikisan-at-kurtarildi-h1588254",
+   "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-43612-h1588255",
+   "https://www.ensonhaber.com/eyupsultan-belediye-baskan-vekili-seciminin-yurutmesi-durduruldu-h1588256"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681821-ozel-iki-forvetini-de-mac-oncesi-antrenman-sirasinda-sakatliyor-farkinda-misiniz",
    "https://www.haber7.com/seyahat/haber/3681820-antalyada-sasirtan-manzara-bir-yanda-kar-bir-yanda-deniz-keyfi",
    "https://www.haber7.com/guncel/haber/3681823-yeni-partinin-yokuslu-yollari",
    "https://www.haber7.com/dunya/haber/3681825-uzay-savaslari-mi-basliyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682276-bodruma-643-yolcusuyla-geldi",
    "https://www.haber7.com/dunya/haber/3682278-almanyadan-israile-silah-yagmuru",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682279-real-madridde-391-maca-cikan-yildiz-isme-5-yillik-yeni-sozlesme",
-   "https://www.haber7.com/dunya/haber/3682280-almanyadaki-gurbetci-vatandas-saglik-sistemindeki-yavasligi-gozler-onune-serdi"
+   "https://www.haber7.com/dunya/haber/3682280-almanyadaki-gurbetci-vatandas-saglik-sistemindeki-yavasligi-gozler-onune-serdi",
+   "https://spor.haber7.com/spor/haber/3682281-ziraat-turkiye-kupasinda-trabzon-derbisi-heyecani-kameralara-yansidi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,7 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/komsuya-birakilan-150-milyonluk-altin-dolu-canta-calindi-sorusturmada-ahbap-detayi-dikkat-cekti-1110658904.html",
    "https://anlatilaninotesi.com.tr/20261128/afganistanda-ortaokul-yakininda-patlama-7-olu-97-yarali-1110659253.html",
    "https://anlatilaninotesi.com.tr/20261128/sarigul-sorusturmasinda-yeni-gelisme-ozgur-ozel-ve-5-vekilin-dosyasi-ankaraya-gonderildi-1110659387.html",
    "https://anlatilaninotesi.com.tr/20261128/ev-sahipleri-dikkat-son-gun-pazartesi-1110659600.html",
@@ -2495,7 +2494,8 @@
    "https://anlatilaninotesi.com.tr/20261204/sgk-uzmani-anlatti-iste-emekli-zammi-icin-konusulan-formul-1110819711.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-rusya-ve-cinin-miamideki-g20-zirvesinde-temsil-edilmesini-bekliyoruz-1110819868.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-sahane-hayat-filminin-yapay-zekayla-uretilmis-parodisini-paylasti-melek-rolunde-reagan-1110820598.html",
-   "https://anlatilaninotesi.com.tr/20261204/abd-ordusunda-ihmal-iddiasi-iran-saldirisina-iliskin-suclamalar-kongreye-tasindi-1110813805.html"
+   "https://anlatilaninotesi.com.tr/20261204/abd-ordusunda-ihmal-iddiasi-iran-saldirisina-iliskin-suclamalar-kongreye-tasindi-1110813805.html",
+   "https://anlatilaninotesi.com.tr/20261204/istanbullular-dikkat-trafik-yogunlugu-yuzde-89a-ulasti-1110821506.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2550,11 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "uğur mumcu suikastıyla ilgili flaş iddia mossad ajanlarının çıkışı için fetö",
-  "fotoğraf için 10 gün igloda kaldı dağcının sıra dışı mücadelesi sonuç verdi",
-  "euroleaguede 15 hafta başlıyor işte maç programı",
-  "gelinde cihanı sarsan olay hançeri başka bir adamla baş başa görüyor",
-  "ukraynada otobüs terminali vuruldu çok sayıda ölü ve yaralı var",
   "ios 273 ile türkçe siri ai geliyor işte iphonelara gelecek tüm yenilikler",
   "kaçak ve sahte alkol operasyonunda 351 kişi gözaltında",
   "asgari ücretin alım gücü 10 ayda ne kadar eridi işte zam senaryoları",
@@ -4049,6 +4044,11 @@
   "almanyadaki gurbetçi vatandaş sağlık sistemindeki yavaşlığı gözler önüne serdi",
   "edirnede köprünün genleşme derzine 2 ayağı sıkışan at kurtarıldı",
   "istanbulda trafik yoğunluğu",
-  "abd ordusunda ihmal iddiası iran saldırısına ilişkin suçlamalar kongreye taşındı"
+  "abd ordusunda ihmal iddiası iran saldırısına ilişkin suçlamalar kongreye taşındı",
+  "ziraat türkiye kupasında trabzon derbisi heyecanı kameralara yansıdı",
+  "eyüpsultan belediye başkan vekili seçiminin yürütmesi durduruldu",
+  "sebatsporlu oyuncularda trabzon derbisi sevinci",
+  "eskişehirde sokak ortasında bıçaklı nacaklı kavga 1i ağır 2 yaralı",
+  "istanbullular dikkat trafik yoğunluğu yüzde 89a ulaştı"
  ]
 }
