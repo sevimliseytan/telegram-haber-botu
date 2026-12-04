@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/super-kupa-maclarinin-stadyumlari-belli-oldu-h1587684",
-   "https://www.ensonhaber.com/suriyenin-ankara-buyukelciligi-14-yilin-ardindan-faaliyetlerine-basladi-h1587685",
    "https://www.ensonhaber.com/kasim-ayinin-en-guclu-android-telefonlari-belli-oldu-68027-h1587686",
    "https://www.ensonhaber.com/istanbulda-aksam-trafigi-erken-basladi-h1587687",
    "https://www.ensonhaber.com/gumushanede-bir-surucunun-ehliyetine-2095e-kadar-el-kondu-h1587688",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/muharrem-ince-sahalara-geri-donecegim-h1588176",
    "https://www.ensonhaber.com/amedspordan-gift-orban-haberlerine-yalanlama-geldi-h1588178",
    "https://www.ensonhaber.com/tekirdagda-deniz-30-metre-cekildi-h1588179",
-   "https://www.ensonhaber.com/icisleri-bakanligi-53-ilde-280-aranan-sahis-yakalandi-h1588180"
+   "https://www.ensonhaber.com/icisleri-bakanligi-53-ilde-280-aranan-sahis-yakalandi-h1588180",
+   "https://www.ensonhaber.com/londraya-gitti-yagmur-atacan-aylar-sonra-kizina-kavustu-h1588181",
+   "https://www.ensonhaber.com/kuresel-isinmayla-yildirim-dusmeleri-yuzyil-sonunda-yuzde-140-artabilir-h1588182"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681758-bakan-isikhandan-asgari-ucret-aciklamasi-ortak-akil-esas-alinacak",
-   "https://spor.haber7.com/super-lig/haber/3681721-super-kupa-maclarinin-oynanacagi-stadyumlar-aciklandi",
-   "https://www.haber7.com/guncel/haber/3681759-emine-erdogandan-baede-onemli-bulusma-seyha-fatima-bint-mubarak-ile-bir-araya-geldi",
    "https://www.haber7.com/siyaset/haber/3681761-desticiden-imamoglunun-diplomasina-olay-sozler-buyuk-bulus-ve-buyuk-basari",
    "https://spor.haber7.com/turkiye-kupasi/haber/3681760-super-lig-ekibi-kupada-5-golle-turladi",
    "https://www.haber7.com/3sayfa/haber/3681762-konyada-kar-temizlerken-yere-yigildi-iste-46-yasindaki-gorevlinin-olum-ani",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682200-numan-kurtulmustan-komisyona-katilmayan-partilere-cagri-467-sadece-bir-sayi-degil",
    "https://ekonomi.haber7.com/ekonomi/haber/3682203-milli-elektrikli-hizli-trende-geri-sayim-225-kilometre-hizla-gelecek-yil-raylarda",
    "https://www.haber7.com/guncel/haber/3682204-tekirdagda-deniz-30-metre-cekildi",
-   "https://spor.haber7.com/fenerbahce/haber/3682122-fenerbahce-orban-icin-gorustu-mu-amedspordan-aciklama"
+   "https://spor.haber7.com/fenerbahce/haber/3682122-fenerbahce-orban-icin-gorustu-mu-amedspordan-aciklama",
+   "https://www.haber7.com/3sayfa/haber/3682205-besiktasta-derbi-oncesi-kendilerini-uyaran-kadina-torpil-attilar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682206-faturalardaki-gercek-net-olarak-aciklandi-yuzde-55-ve-yuzde-65-destek",
+   "https://www.haber7.com/seyahat/haber/3682207-beyaz-cennete-teleferikle-ulastilar-turistler-karin-tadini-uludagda-cikardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2547,7 +2547,6 @@
   ]
  },
  "recent_titles": [
-  "bakanlık harekete geçti istanbul boğazının ortasındaki tapulu deniz alanı için dava açtı",
   "ispanyada gündem olan arda güler itirafı sebebi helal hassasiyetiymiş",
   "kağıda bakarak bile okuyamıyordu ekrem imamoğlu toefldan nasıl 79 puan aldı",
   "istanbulda egzotik hayvan operasyonu makak maymunundan tarantulaya",
@@ -4046,6 +4045,7 @@
   "içişleri bakanlığı 53 ilde 280 aranan şahıs yakalandı",
   "londraya gitti yağmur atacan aylar sonra kızına kavuştu",
   "küresel ısınmayla yıldırım düşmeleri yüzyıl sonunda yüzde 140 artabilir",
-  "bayrampaşa belediyesi sorumluluk alanlarını bilmiyor mu"
+  "bayrampaşa belediyesi sorumluluk alanlarını bilmiyor mu",
+  "beyaz cennete teleferikle ulaştılar turistler karın tadını uludağda çıkardı"
  ]
 }
