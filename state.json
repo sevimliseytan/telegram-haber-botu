@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vergi-borclarina-72-ay-taksit-imkani-resmi-gazetede-h1587738",
-   "https://www.ensonhaber.com/siber-saldiriya-ugrayan-fransiz-bankasinda-veri-sizintisi-yasandi-h1587739",
    "https://www.ensonhaber.com/napoli-ve-fiorentina-taraftarina-deplasmandan-men-cezasi-verildi-h1587740",
    "https://www.ensonhaber.com/engelli-haklari-ulusal-eylem-plani-resmi-gazetede-yayimlandi-h1587741",
    "https://www.ensonhaber.com/istanbul-maltepede-otomobilin-uzerine-istinat-duvari-yikildi-h1587742",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bydnin-macaristan-fabrikasi-yine-ertelendi-uretim-2027ye-kaldi-h1588232",
    "https://www.ensonhaber.com/samsunspordan-besiktas-maci-oncesi-aciklama-ayricalik-degil-adalet-istiyoruz-h1588233",
    "https://www.ensonhaber.com/kuresel-servet-rekoru-milyarderler-bir-yilda-yuzde-25-zenginlesti-h1588234",
-   "https://www.ensonhaber.com/duzce-akcakocada-sahile-insansiz-hava-araci-dustu-bolge-girislere-kapatildi-h1588235"
+   "https://www.ensonhaber.com/duzce-akcakocada-sahile-insansiz-hava-araci-dustu-bolge-girislere-kapatildi-h1588235",
+   "https://www.ensonhaber.com/musta-otomobillerin-onunde-fotograf-cektiren-aileye-arac-hediye-edildi-h1588236",
+   "https://www.ensonhaber.com/oguz-cetin-emre-hocamizin-gelmesiyle-enerji-yukseldi-h1588237"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681799-yunanistanda-f-35-korkusu-dendiastan-abdye-mesaj",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681800-barcelona-atletico-madridi-2-golle-gecti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681801-vergi-borclarinda-yapilandirma-firsati-karar-resmi-gazetede",
    "https://www.haber7.com/dunya/haber/3681802-hristodulidis-natoya-katilmak-istiyoruz-turkiye-veto-edecek-diye-basvurmuyoruz",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682264-suzukiden-yilin-son-firsati-vitara-ve-s-cross-modellerinde-takas-ve-nakit-destegi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682260-arac-sahiplerine-mujde-borcu-olanlar-da-muayene-yaptirabilecek",
    "https://www.haber7.com/guncel/haber/3682266-erzurumda-kan-donduran-olay-bebegi-saksiya-gomen-anne-ve-baba-hakkinda-karar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682267-milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682267-milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi",
+   "https://www.haber7.com/guncel/haber/3682268-akcakocada-sahile-iha-dustu-bolge-kapatildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,7 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/istanbulda-x-corpa-siber-saldiri-iddiasi-4-supheli-gozaltina-alindi-1110656483.html",
    "https://anlatilaninotesi.com.tr/20261128/iran-abd-ve-israile-karsi-241-iddianame-hazirlandigini-duyurdu-1110656687.html",
    "https://anlatilaninotesi.com.tr/20261128/arabalarinin-batakliga-saplandigi-ortaya-cikti-10-cocugun-nasil-kurtuldugunu-bakan-goktas-anlatti-1110657179.html",
    "https://anlatilaninotesi.com.tr/20261128/usakta-feci-kaza-duvara-carpan-aracta-astsubay-ve-polis-esi-de-hayatini-kaybetti-1110657833.html",
@@ -2495,7 +2494,8 @@
    "https://anlatilaninotesi.com.tr/20261204/akom-istanbulda-beklenen-kar-yagisi-icin-saat-verdi-pazartesi-ve-sali-gunlerine-dikkat--1110818152.html",
    "https://anlatilaninotesi.com.tr/20261204/abd-ekonomisi-kasimda-beklenmedik-sekilde-6-bin-kisilik-istihdam-kaybetti-fed-kararini-etkiler-mi-1110818437.html",
    "https://anlatilaninotesi.com.tr/20261204/musktan-carpici-cikis-abdnin-borc-krizini-ancak-yapay-zeka-ve-robotlar-cozer-1110818595.html",
-   "https://anlatilaninotesi.com.tr/20261204/konut-satislarinda-alarm-zilleri-caliyor-ikinci-elde-sert-dusus-1110818722.html"
+   "https://anlatilaninotesi.com.tr/20261204/konut-satislarinda-alarm-zilleri-caliyor-ikinci-elde-sert-dusus-1110818722.html",
+   "https://anlatilaninotesi.com.tr/20261204/suriyeli-uzman-avrupa-rusya-ile-dogrudan-catismanin-esiginde-1110818876.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2550,14 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye lngde bölgesel merkez olmaya hazırlanıyor depolama kapasitesinde dev hedef",
-  "pat nevinden yıllar sonra şoke eden adnan polat iddiası hakem bizde sözü",
-  "yunan onu da çalmıştı türkiyeden unesco hamlesi 2 değerimiz tescillendi",
-  "eşref tekten ilk fragman eşref ile kadirin hikayesi en başa dönüyor",
-  "yapay zeka yardımıyla riemann hipotezi çözüldü milyon dolarlık ödül tartışması başladı",
-  "yasemin ergeneyi kızları ela ve emine yalnız bırakmadı sosyal medya onları konuşuyor",
-  "kremlin moskova avrupada militarizasyon sürecinin hızlandığına dikkat çekiyor",
-  "başkan erdoğandan vergi borçları ve enerji desteği açıklaması",
   "ruttede rusyaya nato mesajı kırmızı çizgilerimizi biliyorlar",
   "gana merkez bankası paraya yanlış portre bastı",
   "uğur mumcu sukastı davasında mossad ve fetö izi",
@@ -4049,6 +4041,14 @@
   "küresel servet rekoru milyarderler bir yılda yüzde 25 zenginleşti",
   "konut satışlarında alarm zilleri çalıyor ikinci elde sert düşüş",
   "milyarderlerin serveti 197 trilyon dolarla rekor kırdı",
-  "düzce akçakocada sahile insansız hava aracı düştü bölge girişlere kapatıldı"
+  "düzce akçakocada sahile insansız hava aracı düştü bölge girişlere kapatıldı",
+  "akçakocada sahile iha düştü bölge kapatıldı",
+  "oğuz çetin emre hocamızın gelmesiyle enerji yükseldi",
+  "trabzonspordan açıklama şehrimizin iki güzide takımı karşı karşıya gelecek",
+  "amasyada yasa dışı bahis operasyonunda 11 tutuklama",
+  "uğur fora beşiktaş her kulvarda şampiyonluğu ve kupayı hedefleyen bir takım",
+  "suriyeli uzman avrupa rusya ile doğrudan çatışmanın eşiğinde",
+  "kocaelinde kaldırım çöktü 5 metrelik çukura düşenler yaralandı",
+  "volodinden macron ve burnhama sert tepki nükleer silah tartışmaları insanlığa karşı suç"
  ]
 }
