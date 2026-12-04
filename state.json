@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cafer-mahiroglu-sorusturmasi-1-supheli-gozaltina-alindi-h1587746",
-   "https://www.ensonhaber.com/mersinde-devrilen-sut-tankerinin-surucusu-oldu-h1587747",
-   "https://www.ensonhaber.com/kirikkalede-fuhus-sucundan-aranan-hukumlu-yakalandi-h1587748",
    "https://www.ensonhaber.com/corumda-otomobiller-kafa-kafaya-carpisti-3-yarali-h1587749",
    "https://www.ensonhaber.com/izmirde-kamyonun-carptigi-kadin-oldu-h1587750",
    "https://www.ensonhaber.com/boluda-yol-kontrollerini-ifsa-eden-sahislara-operasyon-4-gozalti-h1587751",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/ugur-fora-besiktas-her-kulvarda-sampiyonlugu-ve-kupayi-hedefleyen-bir-takim-h1588240",
    "https://www.ensonhaber.com/sinem-ustuner-galatasaray-olarak-yine-kupayi-almayi-hedefliyoruz-h1588241",
    "https://www.ensonhaber.com/kocaelide-belediye-calisani-gibi-giyinip-16-milyon-liralik-kablo-calan-11-supheli-tutuklan-h1588242",
-   "https://www.ensonhaber.com/almanya-basbakani-merz-ameliyat-oldu-tumor-alindi-h1588244"
+   "https://www.ensonhaber.com/almanya-basbakani-merz-ameliyat-oldu-tumor-alindi-h1588244",
+   "https://www.ensonhaber.com/sahte-belgelerle-yesil-pasaport-temini-sorusturmasinda-10-supheli-tutuklandi-h1588243",
+   "https://www.ensonhaber.com/antalyada-denizde-bogulma-tehlikesi-geciren-vatandasi-zabita-ve-balikcilar-kurtardi-h1588245",
+   "https://www.ensonhaber.com/igdirda-cezaevinden-yeni-cikan-2-zanli-2-kisiyi-bicakladiklari-gerekcesiyle-tutuklandi-h1588246"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681804-son-soz-trumpta-100-senator-de-evet-dedi-senatodan-epstein-karari",
    "https://www.haber7.com/guncel/haber/3681805-kursad-oguz-havalimaninda-gozaltina-alindi",
    "https://www.haber7.com/dunya/haber/3681806-turkiye-s-400leri-kime-satacak-yunan-basini-3-ulkenin-adini-verdi",
    "https://www.haber7.com/guncel/haber/3681807-sahte-diploma-olayinda-carpici-itiraf-ben-tasidim",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682271-pes-pese-agir-darbe-yiyoruz-alman-dw-rusyanin-basarisinin-sebebi-abd",
    "https://www.haber7.com/3sayfa/haber/3682272-saglik-calisani-evinde-olu-bulundu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682273-bayraktar-tb3-10-bin-ucus-saatini-asti",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682274-galatasarayin-eski-sag-beki-martin-linnes-kramponlarini-asiyor"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682274-galatasarayin-eski-sag-beki-martin-linnes-kramponlarini-asiyor",
+   "https://www.haber7.com/guncel/haber/3682275-kktc-bayragini-kabul-etmiyorum-ulkesini-yok-sayan-genc-kiza-net-cevap"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "elazığda aynı hastalık iki kardeşi 13 yıl arayla hayattan kopardı",
-  "trabzonspor savunmada güven veriyor",
-  "istanbulda gizli buzlanma nedeniyle 4 araç kaza yaptı",
   "serenay sarıkaya bornozuyla yatağından paylaştı beğeni yağdı",
   "kalbim sana emanette raninin cezası belli oldu ikbal nasıl çözüm bulacak",
   "aksarayda asırlık kervansaray beyaza büründü turistler sevinçten dans etti",
@@ -4049,6 +4046,9 @@
   "almanya başbakanı merz ameliyat oldu tümör alındı",
   "sahte belgelerle yeşil pasaport temini soruşturmasında 10 şüpheli tutuklandı",
   "antalyada denizde boğulma tehlikesi geçiren vatandaşı zabıta ve balıkçılar kurtardı",
-  "sgk uzmanı anlattı işte emekli zammı için konuşulan formül"
+  "sgk uzmanı anlattı işte emekli zammı için konuşulan formül",
+  "kktc bayrağını kabul etmiyorum ülkesini yok sayan genç kıza net cevap",
+  "iğdırda cezaevinden yeni çıkan 2 zanlı 2 kişiyi bıçakladıkları gerekçesiyle tutuklandı",
+  "diyarbakırda sağlık çalışanı evinde ölü bulundu"
  ]
 }
