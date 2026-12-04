@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/efeler-liginde-zirve-yarisini-ilgilendiren-baskent-derbisi-heyecan-yasatacak-h1587584",
    "https://www.ensonhaber.com/muglada-otomobil-alev-topuna-dondu-h1587585",
    "https://www.ensonhaber.com/susuz-yaz-ilk-bolumuyle-reytinglere-damga-vurdu-iste-dunun-en-cok-izleneni-h1587586",
    "https://www.ensonhaber.com/istanbulda-cocuk-parkindaki-oyuncaklara-kopuk-siktilar-ates-yakip-kactilar-h1587587",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eski-nasa-calisani-caldigi-ay-araci-tekerlegini-facebookta-satmaya-calisti-h1588077",
    "https://www.ensonhaber.com/isvicrede-510-tonluk-tarihi-bina-yikilmadan-50-metre-tasindi-ve-90-derece-donduruldu-h1588078",
    "https://www.ensonhaber.com/dunyadaki-milyarderlerin-toplam-serveti-20-trilyon-dolara-yaklasti-h1588079",
-   "https://www.ensonhaber.com/derya-ulug-gelinligine-gelen-yorumlara-yanit-verdi-ben-cok-rahattim-h1588080"
+   "https://www.ensonhaber.com/derya-ulug-gelinligine-gelen-yorumlara-yanit-verdi-ben-cok-rahattim-h1588080",
+   "https://www.ensonhaber.com/turkiye-ile-singapur-iliskilerinde-yeni-donem-ortak-komite-h1588081"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3681652-aksarayda-asirlik-kervansaray-beyaza-burundu-turistler-sevincten-dans-etti",
-   "https://www.haber7.com/guncel/haber/3681655-son-dakika-erdogan-dem-parti-heyetini-kabul-edecek",
    "https://www.haber7.com/3sayfa/haber/3681656-sel-sularina-kapilan-otomobil-9-gun-sonra-bulundu",
    "https://www.haber7.com/medya/haber/3681658-bilmezler-ki-kalbimdesinde-yillardir-biriken-ofke-ikiliye-neler-yaptiracak",
    "https://www.haber7.com/dunya/haber/3681657-nvidia-ceosu-huangin-12-saatlik-ifadesinde-cin-itirafi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/otomobil/haber/3682110-toyotadan-aralik-ayina-ozel-918-bin-tlye-varan-indirim-iste-guncel-fiyat-listesi",
    "https://www.haber7.com/yasam/haber/3682103-55-tlye-ev-almislardi-simdi-11-milyon-tlye-satisa-cikardi",
    "https://www.haber7.com/dunya/haber/3682111-agzindaki-baklayi-cikardi-trumptan-ilginc-nobel-cikisi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682112-dusan-vlahovic-icin-buyuk-protesto"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682112-dusan-vlahovic-icin-buyuk-protesto",
+   "https://www.haber7.com/yasam/haber/3682113-kefir-ve-yogurda-rakip-cikti-iste-probiyotik-zengini-secilen-o-besin",
+   "https://www.haber7.com/guncel/haber/3682114-nesli-tukendi-kayboldu-denilen-anadolu-parsi-ortaya-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2538,11 +2538,6 @@
   ]
  },
  "recent_titles": [
-  "danla bilicin evine not bırakan kişi belli oldu sen rezil oldun",
-  "çanakkale boğazında karaya oturan tanker kurtarıldı",
-  "susuz yaz 1 bölüm sosyal medyayı karıştırdı yeter artık",
-  "ingiltere ile çin arasında elektroşok silahı krizi",
-  "ilker aksum 55 yaşında ailesiyle kutladı",
   "uğur arslana songül karlı soruldu biz kovdular",
   "maduronun alıkonulduğu gece oğlu yaşananları anlattı bence babamı öldürdüler",
   "harry potter dizisinin yayın tarihi ve saati belli oldu hbo maxte ne zaman başlayacak",
@@ -4037,6 +4032,11 @@
   "dusan vlahovic için büyük protesto",
   "kefir ve yoğurda rakip çıktı işte probiyotik zengini seçilen o besin",
   "derya ulug gelinligine gelen yorumlara yanıt verdi ben çok rahattım",
-  "selvi anketler ne diyor seçimin kaderini ne belirleyecek"
+  "selvi anketler ne diyor seçimin kaderini ne belirleyecek",
+  "nesli tükendi kayboldu denilen anadolu parsı ortaya çıktı",
+  "türkiye ile singapur ilişkilerinde yeni dönem ortak komite",
+  "ali ağaoğlu altıncı kez baba oluyor eşi doğumu abdde yapacak",
+  "vatikan raporu rahibe ve rahipler üstlerinin istismarına maruz kalıyor",
+  "uzun süredir gözlerden uzaktı meral akşenerin son hali gündem oldu"
  ]
 }
