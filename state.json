@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kizini-kaybetmisti-zor-gunler-geciren-atilla-tas-konustu-h1587595",
-   "https://www.ensonhaber.com/abdde-groka-cocuk-istismari-davasi-h1587597",
-   "https://www.ensonhaber.com/palandokende-kayak-sezonu-basladi-ilk-gun-teleferik-ucretsiz-h1587598",
-   "https://www.ensonhaber.com/trakya-soguk-havanin-etkisi-altinda-h1587599",
    "https://www.ensonhaber.com/esref-tekten-ilk-fragman-esref-ile-kadirin-hikayesi-en-basa-donuyor-h1587600",
    "https://www.ensonhaber.com/yapay-zeka-yardimiyla-riemann-hipotezi-cozuldu-milyon-dolarlik-odul-tartismasi-basladi-h1587601",
    "https://www.ensonhaber.com/balikesirde-yasli-vatandas-yanarak-can-verdi-h1587596",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/galatasarayin-aslantepe-projesine-mahkeme-engeli-h1588088",
    "https://www.ensonhaber.com/akasya-duraginda-direksiyon-basindaydi-sofor-leylayi-bir-de-simdi-gorun-h1588089",
    "https://www.ensonhaber.com/nvidia-ceosu-jensen-huang-ciplerin-yurt-disina-kacirildigini-kabul-etti-h1588090",
-   "https://www.ensonhaber.com/nvidia-ceosuna-abd-senatosunda-zor-sorular-bu-kadar-saf-misiniz-h1588091"
+   "https://www.ensonhaber.com/nvidia-ceosuna-abd-senatosunda-zor-sorular-bu-kadar-saf-misiniz-h1588091",
+   "https://www.ensonhaber.com/ankarada-semaverden-sicrayan-alevler-iki-garsonu-yaraladi-h1588092",
+   "https://www.ensonhaber.com/samanyolunun-en-ayrintili-haritasi-yayimlandi-23-kara-delik-ve-binlerce-gezegen-adayi-h1588093",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-vefat-eden-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaji-h1588094",
+   "https://www.ensonhaber.com/kerem-akturkoglundan-fenerbahceye-sasirtan-anons-talebi-h1588095"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681659-paraya-yanlis-portre-bastilar-kendisinden-cok-kardesine-benziyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681663-luks-gastronomide-kurallar-degisiyor-misafirler-standart-menu-yerine-deneyim-ariyor",
    "https://www.haber7.com/guncel/haber/3681662-ugur-mumcu-suikastiyla-ilgili-flas-iddia-mossad-ajanlarinin-cikisi-icin-feto",
    "https://www.haber7.com/guncel/haber/3681661-fotograf-icin-10-gun-igloda-kaldi-dagcinin-sira-disi-mucadelesi-sonuc-verdi",
    "https://spor.haber7.com/basketbol/haber/3681660-euroleaguede-15-hafta-basliyor-iste-mac-programi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682114-nesli-tukendi-kayboldu-denilen-anadolu-parsi-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682115-brent-petrolun-varili-9247-dolardan-islem-goruyor",
    "https://www.haber7.com/guncel/haber/3682117-baskan-erdogandan-prof-dr-yusuf-ziya-kavakci-icin-taziye-mesaji",
-   "https://www.haber7.com/dunya/haber/3682118-arap-koalisyonundan-riyad-aciklamasi-husi-fuzesi-imha-edildi"
+   "https://www.haber7.com/dunya/haber/3682118-arap-koalisyonundan-riyad-aciklamasi-husi-fuzesi-imha-edildi",
+   "https://www.haber7.com/siyaset/haber/3682119-mansur-yavas-duyurdu-o-defteri-kapattim",
+   "https://www.haber7.com/guncel/haber/3682121-amasyada-damperi-acik-unutulan-tir-trafik-lambalarini-boyle-yikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2539,11 +2539,6 @@
   ]
  },
  "recent_titles": [
-  "derbide ilginç olay beşiktaş  galatasaray derbisinde kamera söküldü",
-  "erzincanda domuz sürüsü görüntülendi",
-  "50 milyonluk zina davası aydın erdem ve dolunay soysertin otel kayıtları ortaya çıktı",
-  "istanbulda otomobilin park halindeki 3 araca çarptığı kazada 2 kişi yaralandı",
-  "motorin fiyatlarına zam geliyor 90 lirayı geçecek",
   "antarktikadaki ozon deliği 2026da 273 milyon kilometrekareye ulaştı",
   "dsö gazzede yakıt kıtlığı hayati önem taşıyan sağlık hizmetlerinin durmasına yol açtı",
   "istanbul merkezli 5 ilde sokak çetelerine operasyon 24 şüpheli gözaltında",
@@ -4038,6 +4033,11 @@
   "nvidia ceosuna abd senatosunda zor sorular bu kadar saf mısınız",
   "ankarada semaverden sıçrayan alevler iki garsonu yaraladı",
   "samanyolunun en ayrıntılı haritası yayımlandı 23 kara delik ve binlerce gezegen adayı",
-  "tükonfed başkan vekili avukat ibrahim güllü poşet kâr amacıyla satılacak bir meta değil"
+  "tükonfed başkan vekili avukat ibrahim güllü poşet kâr amacıyla satılacak bir meta değil",
+  "amasyada damperi açık unutulan tır trafik lambalarını böyle yıktı",
+  "edirnede asırları aşan merhamet sofrası sultan ii bayezid imarethanesi",
+  "kerem aktürkoğlundan fenerbahçeye şaşırtan anons talebi",
+  "bursada alkolden değil sahte plakadan ceza yedi",
+  "guatemala ormanlarında 1650 yıllık iki maya kraliyet mezarı keşfedildi"
  ]
 }
