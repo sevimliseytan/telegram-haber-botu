@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/imfden-suriye-icin-cift-haneli-buyume-beklentisi-h1587799",
    "https://www.ensonhaber.com/ispanyada-siginma-basvurulari-reddedilen-gocmenlere-yonelik-polis-operasyonu-onlarca-kisi-h1587800",
    "https://www.ensonhaber.com/sakaryada-kar-kalinligi-15-santimetreye-ulasti-h1587801",
    "https://www.ensonhaber.com/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-h1587802",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/halk-tv-haber-koordinatoru-hakan-kursad-oguza-ev-hapsi-karari-h1588293",
    "https://www.ensonhaber.com/galatasarayda-mario-lemina-dalya-dedi-h1588294",
    "https://www.ensonhaber.com/dusan-alimpijevic-her-bir-euroleague-macinin-tadini-cikarmaliyiz-h1588295",
-   "https://www.ensonhaber.com/zonguldakta-tefecilik-operasyonu-2-tutuklama-h1588296"
+   "https://www.ensonhaber.com/zonguldakta-tefecilik-operasyonu-2-tutuklama-h1588296",
+   "https://www.ensonhaber.com/samsunda-bicakli-kavgada-1-kisi-yaralandi-h1588297"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681866-bayburtta-facianin-esiginden-donuldu-apartmana-kaya-dustu-1-yarali",
    "https://www.haber7.com/guncel/haber/3681555-son-dakika-10-ilde-okullar-tatil-edildi-egitime-kar-engeli",
    "https://www.haber7.com/guncel/haber/3681868-edirnede-motokuryelere-kar-engeli-trafige-cikislari-yasaklandi",
    "https://www.haber7.com/dunya/haber/3681869-eisenkot-onculugunde-soykirim-kabinesi-sekilleniyor-iste-israilin-yeni-isgal-hukumeti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3682318-okan-buruktan-oyuncusuna-muslera-benzetmesi-o-yolda-ilerliyor",
    "https://www.haber7.com/siyaset/haber/3682319-muhittin-bocek-hakkinda-4-ayri-suctan-mutalaa-kamu-gorevi-yasagi-talebi",
    "https://spor.haber7.com/diger-branslar/haber/3682320-tarihe-gecti-formula-ede-ilk-turk-olacak",
-   "https://www.haber7.com/siyaset/haber/3682321-ibb-meclisinde-dengeleri-degisiyor-ak-partiye-katildilar-iste-yeni-sandalye-dagilimi"
+   "https://www.haber7.com/siyaset/haber/3682321-ibb-meclisinde-dengeleri-degisiyor-ak-partiye-katildilar-iste-yeni-sandalye-dagilimi",
+   "https://spor.haber7.com/besiktas/haber/3682322-besiktasta-korkutan-sakatlik-hastaneye-kaldirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyede yaşanacak en iyi şehir açıklandı",
-  "soykırımın bir numaralı suç ortağını besliyoruz türkiyeden başka ceza kesen ülke yok",
-  "zambiya 2030a kadar 5 milyon turist ağırlamayı hedefliyor",
   "semaver ocağından sıçrayan közler çalışanları yaktı",
   "sapanca belediye başkanı nihat arda şahin chpden istifa etti",
   "silahlanma yarışı uzaya sıçradı çinin saldırı silahı denediği iddia edildi",
@@ -4049,6 +4046,9 @@
   "dusan alimpijevic her bir euroleague maçının tadını çıkarmalıyız",
   "ibb meclisinde dengeleri değişiyor ak partiye katıldılar işte yeni sandalye dağılımı",
   "zonguldakta tefecilik operasyonu 2 tutuklama",
-  "bitcoin 50 bin doların altına geriledi kripto piyasasında sert satış dalgası"
+  "bitcoin 50 bin doların altına geriledi kripto piyasasında sert satış dalgası",
+  "beşiktaşta korkutan sakatlık hastaneye kaldırıldı",
+  "samsunda bıçaklı kavgada 1 kişi yaralandı",
+  "kahramanmaraşta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi"
  ]
 }
