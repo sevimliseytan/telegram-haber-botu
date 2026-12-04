@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/samsunspor-eskisehir-anadolu-spor-faaliyetlerini-3-golle-eledi-h1587670",
-   "https://www.ensonhaber.com/abd-disisleri-bakani-trump-su-asamada-irana-askeri-harekata-gerek-gormuyor-h1587671",
    "https://www.ensonhaber.com/eskisehirde-kucuk-cocuk-4kattan-beton-zemine-dustu-h1587672",
    "https://www.ensonhaber.com/sarkici-jose-chameleone-hayatini-kaybetti-h1587673",
    "https://www.ensonhaber.com/volvo-carsin-kuresel-satislari-3-ayda-yuzde-17-geriledi-h1587674",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbul-besiktasta-yaya-gecidine-agac-devrildi-4-yarali-h1588163",
    "https://www.ensonhaber.com/ege-denizinin-guneyinde-firtina-bekleniyor-h1588164",
    "https://www.ensonhaber.com/sarigulun-soforunun-ek-ifadesi-ortaya-cikti-ozgur-ozele-40-bin-liralik-alkoller-gonderilir-h1588165",
-   "https://www.ensonhaber.com/rusyadaki-nukleer-merkezde-yangin-5-kisi-hayatini-kaybetti-h1588166"
+   "https://www.ensonhaber.com/rusyadaki-nukleer-merkezde-yangin-5-kisi-hayatini-kaybetti-h1588166",
+   "https://www.ensonhaber.com/sosyal-medyada-paylasilan-goruntulerdeki-hayvanin-anadolu-parsi-oldugu-degerlendirildi-h1588167",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-yusuf-ziya-kavakcinin-cenazesine-katildi-h1588168"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3681749-adi-super-lig-devleriyle-aniliyordu-4-yil-futboldan-men-edildi",
-   "https://www.haber7.com/guncel/haber/3681739-mecidiyekoyde-iett-otobusu-ile-otomobil-carpisti-5-yarali",
-   "https://www.haber7.com/medya/haber/3681750-ozelin-izleyin-izlettirin-dedigi-kanaldan-ece-unerin-maasi-icin-dikkat-ceken-tepki",
    "https://www.haber7.com/guncel/haber/3681751-trumpin-f-35-sozlerinin-ardindaki-gizli-detay-emekli-korgeneral-kritik-tarihi-acikladi",
    "https://spor.haber7.com/fenerbahce/haber/3681752-fenerbahce-yeni-arda-gulerini-buldu-taraftarlari-heyecanlandiran-iddia",
    "https://spor.haber7.com/super-lig/haber/3681753-volkan-demirel-fenerbahcenin-2-oyuncusunu-istiyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3682192-yolcu-ucagi-kalkista-tailstrike-yasadi-korku-dolu-anlar",
    "https://www.haber7.com/guncel/haber/3682193-prof-dr-yusuf-ziya-kavakciya-veda-erdogan-cenaze-toreninde",
    "https://ekonomi.haber7.com/ekonomi/haber/3682194-kendi-gemimizden-kendi-fuzemizle-tam-isabet-siper-1-dden-kritik-basari",
-   "https://www.haber7.com/guncel/haber/3682195-huda-par-milletvekili-dinc-suresiz-nafaka-duzenlemesi-daha-fazla-ertelenmemelidir"
+   "https://www.haber7.com/guncel/haber/3682195-huda-par-milletvekili-dinc-suresiz-nafaka-duzenlemesi-daha-fazla-ertelenmemelidir",
+   "https://www.haber7.com/guncel/haber/3682196-besiktasta-agac-devrildi-3-kisi-yaralandi-o-anlar-kamerada",
+   "https://spor.haber7.com/ikinci-lig/haber/3682197-avrupadan-3-lige-kume-dusmesi-kesinlesti-adana-demirsporda-tarihi-cokus",
+   "https://www.haber7.com/guncel/haber/3682198-konya-buyuksehir-ve-savunma-sanayii-baskanligindan-guclu-is-birligi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2545,8 +2545,6 @@
   ]
  },
  "recent_titles": [
-  "kayseride down sendromlu fatmanurun gelinlik hayali gerçek oldu",
-  "bilecikte damperi açık unutulan tır yol kenarına savruldu",
   "araç sahiplerini ilgilendiren değişiklik sigorta eksperlerine süre sınırı getirildi",
   "yeni partiye çok bile",
   "madonna kendini anlattı ben cinsel biriyim",
@@ -4044,6 +4042,8 @@
   "beşiktaşta ağaç devrildi 3 kişi yaralandı o anlar kamerada",
   "avrupadan 3 lige küme düşmesi kesinleşti adana demirsporda tarihi çöküş",
   "rusyadaki nükleer merkezde yangın 5 kişi hayatını kaybetti",
-  "sosyal medyada paylaşılan görüntülerdeki hayvanın anadolu parsı olduğu değerlendirildi"
+  "sosyal medyada paylaşılan görüntülerdeki hayvanın anadolu parsı olduğu değerlendirildi",
+  "konya büyükşehir ve savunma sanayii başkanlığından güçlü iş birliği",
+  "cumhurbaşkanı erdoğan yusuf ziya kavakçının cenazesine katıldı"
  ]
 }
