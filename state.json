@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milasta-19-adrese-uyusturucu-operasyonu-h1587676",
-   "https://www.ensonhaber.com/antalyada-motosikletin-carptigi-bebek-arabasindaki-cocuk-yaralandi-h1587677",
-   "https://www.ensonhaber.com/erzurumspor-fk-kahramanmaras-istiklalsporu-kupanin-disina-itti-h1587678",
    "https://www.ensonhaber.com/elektrikli-mercedes-benz-gla-200-amg-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1587679",
    "https://www.ensonhaber.com/galatasaray-rizespor-macinin-hazirliklarina-basladi-70900-h1587680",
    "https://www.ensonhaber.com/antalyada-otelden-4-milyon-liralik-malzeme-calindi-guvenlik-gorevlisi-ile-arkadasi-tutukla-h1587681",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/terorsuz-turkiye-surecinde-izleme-komisyonu-calismaya-basliyor-h1588169",
    "https://www.ensonhaber.com/abdde-israile-yonelik-tepki-buyuyor-genclerin-yarisi-dusman-olarak-goruyor-h1588170",
    "https://www.ensonhaber.com/istanbulda-kontrolden-cikan-arac-kaza-yapti-h1588171",
-   "https://www.ensonhaber.com/yerli-john-wick-bu-aksam-tvde-iste-dehset-bey-konusu-ve-oyunculari-h1588172"
+   "https://www.ensonhaber.com/yerli-john-wick-bu-aksam-tvde-iste-dehset-bey-konusu-ve-oyunculari-h1588172",
+   "https://www.ensonhaber.com/kuyuya-dusen-nefes-6-gun-suren-hayat-mucadelesini-kaybetti-h1588173",
+   "https://www.ensonhaber.com/dusan-vlahovic-ayrilik-iddialarina-nokta-koydu-h1588174",
+   "https://www.ensonhaber.com/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti-h1588175"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681755-citigroup-ocak-ayini-isaret-etti-fed-tahminleri-guncellendi",
    "https://www.haber7.com/guncel/haber/3681756-lastikciden-sonra-bir-servis-skandali-daha-20-dakikalik-bakim-icin-2-saatlik-fatura",
    "https://www.haber7.com/guncel/haber/3681754-ak-partide-atama-sozcu-omer-celik-duyurdu",
    "https://www.haber7.com/guncel/haber/3681754-ak-parti-siyasi-ve-hukuki-isler-baskanligina-haydar-ali-yildiz-atandi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3682199-volkan-demirel-bir-ilkin-pesinde",
    "https://www.haber7.com/guncel/haber/3682200-izleme-komisyonu-ilk-kez-toplandi-tbmm-baskani-numan-kurtulmustan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3682201-kocaelide-kaza-sonrasi-dehset-bagajdan-av-tufegi-cikardi",
-   "https://spor.haber7.com/spor/haber/3682202-trabzondan-dunya-ucunculugune-senol-gunesin-hayati-belgesel-oluyor"
+   "https://spor.haber7.com/spor/haber/3682202-trabzondan-dunya-ucunculugune-senol-gunesin-hayati-belgesel-oluyor",
+   "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-faciadan-donuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1993,7 +1993,6 @@
    "https://www.mynet.com/magazin/show-tv-fisini-cekti-muhtemel-ask-final-yapiyor-130100608314"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/2027-yili-butcesi-tbmm-plan-ve-butce-komisyonunda-kabul-edildi-1110650810.html",
    "https://anlatilaninotesi.com.tr/20261127/berlinde-amazon-deposu-onunde-eylem-filistin-destekcileri-girisi-kapatti-1110651507.html",
    "https://anlatilaninotesi.com.tr/20261127/yeni-parti-genel-baskani-ozelden-cumhurbaskani-adayi-aciklamasi-1110651778.html",
    "https://anlatilaninotesi.com.tr/20261127/ingiliz-general-carter-rusyaya-karsi-baltik-ulkeleri-askeri-kirpiye-donusturulmeli-1110652040.html",
@@ -2492,7 +2491,8 @@
    "https://anlatilaninotesi.com.tr/20261204/istanbulda-faciadan-donuldu-insaat-vinci-cocuk-parkinin-uzerine-devrildi-1110813133.html",
    "https://anlatilaninotesi.com.tr/20261204/kremlin-macron-burnham-konusma-kaydinin-sahte-oldugu-iddialari-asilsiz-1110813251.html",
    "https://anlatilaninotesi.com.tr/20261204/cafer-mahirogluna-yonelik-sorusturma-eski-halk-tv-program-koordinatoru-kursad-oguz-adliyeye-sevk-1110813606.html",
-   "https://anlatilaninotesi.com.tr/20261204/rezai-trumpin-yenilgiyi-kabul-edecek-cesareti-yok-1110813419.html"
+   "https://anlatilaninotesi.com.tr/20261204/rezai-trumpin-yenilgiyi-kabul-edecek-cesareti-yok-1110813419.html",
+   "https://anlatilaninotesi.com.tr/20261204/rusya-savunma-bakanligidan-haftalik-bilanco-4-yerlesim-birimi-kontrol-altina-alindi-1110814030.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2545,12 +2545,6 @@
   ]
  },
  "recent_titles": [
-  "doğu perinçekten imamoğluna tepki hediye diplomayla ab kendi adayını atamaya çalışıyor",
-  "googlea okullarda yapay zeka kullanımı nedeniyle toplu dava",
-  "bağdaterbil hattında kritik gelişme kriz masasında 3 düğüm çözüldü",
-  "istanbulda hırsızlık olayları isyan ettirdi",
-  "22 ilde 300 milyon tllik dolandırıcılık operasyonu 250 tutuklama",
-  "kar haritası değişti işte 2 aralık kar yağışı beklenen iller",
   "asi nehrinde balık şöleni haberi alan tarihi köprüye koştu",
   "istanbulda ilk kar görüntüsü geldi beyaza büründü",
   "beyoğlunda türk bayrağını söktüler 3 turist tutuklandı akılalmaz ifadeleri ortaya çıktı",
@@ -4044,6 +4038,12 @@
   "kuyuya düşen nefes 6 gün süren hayat mücadelesini kaybetti",
   "dusan vlahovic ayrılık iddialarına nokta koydu",
   "rezai trumpın yenilgiyi kabul edecek cesareti yok",
-  "rusya savunma bakanlığıdan haftalık bilanço 4 yerleşim birimi kontrol altına alındı"
+  "rusya savunma bakanlığıdan haftalık bilanço 4 yerleşim birimi kontrol altına alındı",
+  "merterde vinç devrildi faciadan dönüldü",
+  "numan kurtulmuştan komisyona katılmayan partilere çağrı 467 sadece bir sayı değil",
+  "milli elektrikli hızlı trende geri sayım 225 kilometre hızla gelecek yıl raylarda",
+  "türkiye komşularına 11 ayda 26 milyar dolarlık ihracat yaptı",
+  "muharrem ince sahalara geri döneceğim",
+  "amedspordan gift orban haberlerine yalanlama geldi"
  ]
 }
