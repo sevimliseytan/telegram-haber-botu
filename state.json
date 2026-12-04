@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kanser-teshisi-aldi-evde-sabun-uretmeye-basladi-simdi-siparislere-yetisemiyor-h1587651",
-   "https://www.ensonhaber.com/umit-yenisehirli-yazdi-somurge-valisi-yetistiren-universite-h1587652",
    "https://www.ensonhaber.com/kasim-enflasyonu-yarin-aciklaniyor-h1587653",
    "https://www.ensonhaber.com/112-ekiplerinden-bir-yilda-7-milyonu-askin-vakaya-mudahale-h1587654",
    "https://www.ensonhaber.com/virgil-van-dijk-icin-fenerbahce-ve-trabzonspor-iddiasi-h1587655",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/meyvesinden-sabun-yapilan-agac-suya-degince-kopuruyor-h1588144",
    "https://www.ensonhaber.com/eskisehirde-tartistigi-surucunun-otomobilini-kosarak-kovaladi-yumrukla-camini-kirdi-h1588145",
    "https://www.ensonhaber.com/kemal-kilicdaroglundan-gazze-paylasimi-insanligin-vicdani-susmasin-h1588146",
-   "https://www.ensonhaber.com/ertugrul-dogan-tribunlerin-dolu-olmasi-icin-daha-ne-yapmamiz-lazim-h1588147"
+   "https://www.ensonhaber.com/ertugrul-dogan-tribunlerin-dolu-olmasi-icin-daha-ne-yapmamiz-lazim-h1588147",
+   "https://www.ensonhaber.com/istanbul-merterde-yapilan-insaat-calismasi-sirasinda-vinc-devrildi-h1588148",
+   "https://www.ensonhaber.com/corumda-is-yerinde-cikan-yangin-sonduruldu-h1588149"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3681725-havuzda-hareketsiz-bulunan-kadin-son-yolculuguna-ugurlandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681726-malatya-cevre-yolu-hizmete-acildi",
    "https://www.haber7.com/ulkede-bugun/haber/3681727-bursada-29-ton-zeytini-caldi-kacarken-ureticiyi-tirla-ezdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681728-turkiyeye-dev-yatirim-cinli-sirket-bir-ilimizde-uretime-basladi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682170-havaist-tarihi-yarimadadan-istanbul-havalimanina-ulasim-agini-genisletiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682171-dr-kerem-odabasindan-genclere-cagri-yapay-zekada-olmayan-sey-girisimci-ruhumuz",
    "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-cok-sayida-ekip-sevk-edildi",
-   "https://spor.haber7.com/super-lig/haber/3682173-galatasaray-caykur-rizespor-macinin-var-hakemi-belli-oldu"
+   "https://spor.haber7.com/super-lig/haber/3682173-galatasaray-caykur-rizespor-macinin-var-hakemi-belli-oldu",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682174-muradina-ermisti-arda-gulerden-real-madrid-tesislerinde-bir-ilk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2542,9 +2542,6 @@
   ]
  },
  "recent_titles": [
-  "bursada iş yerinin yandığını görünce sinir krizi geçirdi",
-  "istanbulda akomdan 7 ilçeye uyarı",
-  "son dakika 7 ilde okullar tatil edildi eğitime kar engeli",
   "odtüden dikkat çeken karar imamoğluna diploma vermişlerdi",
   "tuvaletini halka açanlara her ay para ödenecek başvuruların sayısı katlandı",
   "2027 uefa uluslar ligi finallerinin ev sahibi belirlenecek",
@@ -4041,6 +4038,9 @@
   "ertuğrul doğan tribünlerin dolu olması için daha ne yapmamız lazım",
   "istanbul merterde yapılan inşaat çalışması sırasında vinç devrildi",
   "çorumda iş yerinde çıkan yangın söndürüldü",
-  "diyarbakırda 50 yıl önce italyanlarca inşa edilen italyan köyü turizme kazandırılacak helikopter pisti de var"
+  "diyarbakırda 50 yıl önce italyanlarca inşa edilen italyan köyü turizme kazandırılacak helikopter pisti de var",
+  "muradına ermişti arda gülerden real madrid tesislerinde bir ilk",
+  "beslerin safer projesinde patatesin hasat öncesi verim tahmin doğruluğu yüzde 95i aştı",
+  "diyarbakırın sisler arasındaki esrarengiz italyan köyü turizme kazandırılıyor"
  ]
 }
