@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/real-madrid-deplasmanda-real-sociedadi-farkli-gecti-arda-guler-sov-yapti-h1587730",
-   "https://www.ensonhaber.com/sakaryada-kacak-ve-sahte-alkol-operasyonu-5-gozalti-h1587731",
-   "https://www.ensonhaber.com/budoda-12-sefer-iptal-edildi-h1587732",
    "https://www.ensonhaber.com/abdde-silahli-saldiri-2-cocuk-ve-1-polis-oldu-h1587733",
    "https://www.ensonhaber.com/istanbul-bahcelievlerde-ilkokulun-istinat-duvari-coktu-h1587734",
    "https://www.ensonhaber.com/elazigda-cati-yangini-45687-h1587735",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/eskisehirde-baltali-saldiri-1i-agir-2-yarali-h1588224",
    "https://www.ensonhaber.com/emre-belozoglu-hocalik-kariyerindeki-200-macina-cikacak-h1588225",
    "https://www.ensonhaber.com/yalcin-kosukavaktan-antalyaspor-maci-oncesi-aciklama-h1588226",
-   "https://www.ensonhaber.com/real-madrid-federico-valverdenin-sozlesmesini-uzatti-12638-h1588227"
+   "https://www.ensonhaber.com/real-madrid-federico-valverdenin-sozlesmesini-uzatti-12638-h1588227",
+   "https://www.ensonhaber.com/denizlide-soguk-hava-etkisini-artiriyor-h1588228",
+   "https://www.ensonhaber.com/besiktas-samsunspor-maci-hazirliklarina-devam-etti-31008-h1588229",
+   "https://www.ensonhaber.com/uyusturucu-testi-pozitif-cikan-19-unluye-5-yil-denetimli-serbestlik-12-isme-takipsizlik-ka-h1588231"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/birinci-lig/haber/3681796-sivassporda-kriz-buyuyor-baskan-ve-yonetim-istifa-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681797-bakan-bolattan-bae-mesaji-40-milyar-dolarlik-ticaret-hedefliyoruz",
    "https://www.haber7.com/guncel/haber/3681798-engelsiz-turkiye-icin-yeni-donem-karar-resmi-gazetede",
    "https://www.haber7.com/dunya/haber/3681799-yunanistanda-f-35-korkusu-dendiastan-abdye-mesaj",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682260-tuvturkten-yeni-duzenleme-subatta-baslayacak",
    "https://www.haber7.com/dunya/haber/3682262-ab-ingiltere-arasinda-yeni-donem-guvenlikte-isbirligi",
    "https://www.haber7.com/teknoloji/haber/3682263-akilli-telefon-dunyasinin-triatlon-sampiyonu-honor-x9e-pro-turkiyede",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682264-suzukiden-yilin-son-firsati-vitara-ve-s-cross-modellerinde-takas-ve-nakit-destegi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682264-suzukiden-yilin-son-firsati-vitara-ve-s-cross-modellerinde-takas-ve-nakit-destegi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682260-arac-sahiplerine-mujde-borcu-olanlar-da-muayene-yaptirabilecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1996,7 +1996,6 @@
    "https://www.mynet.com/magazin/zeyno-eracar-ekrana-donuyor-kaderin-cilvesi-ile-anlasmaya-vardi-130100608323"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261128/ukraynanin-limanlari-devre-disi-uc-ayda-3-milyar-dolar-kadar-kaybetti-1110655998.html",
    "https://anlatilaninotesi.com.tr/20261128/abdde-2-ucak-taksi-yaptiklari-esnada-carpisti-1110656326.html",
    "https://anlatilaninotesi.com.tr/20261128/istanbulda-x-corpa-siber-saldiri-iddiasi-4-supheli-gozaltina-alindi-1110656483.html",
    "https://anlatilaninotesi.com.tr/20261128/iran-abd-ve-israile-karsi-241-iddianame-hazirlandigini-duyurdu-1110656687.html",
@@ -2495,7 +2494,8 @@
    "https://anlatilaninotesi.com.tr/20261204/bakan-uraloglu-istanbulda-uc-bolgeye-daha-marmaray-geliyor-1110817436.html",
    "https://anlatilaninotesi.com.tr/20261204/macron-burnham-gorusmesi-caresizlikleri-iktidarlarini-kaybetmemek-icin-her-turlu-maceraya-1110817569.html",
    "https://anlatilaninotesi.com.tr/20261204/akom-istanbulda-beklenen-kar-yagisi-icin-saat-verdi-pazartesi-ve-sali-gunlerine-dikkat--1110818152.html",
-   "https://anlatilaninotesi.com.tr/20261204/abd-ekonomisi-kasimda-beklenmedik-sekilde-6-bin-kisilik-istihdam-kaybetti-fed-kararini-etkiler-mi-1110818437.html"
+   "https://anlatilaninotesi.com.tr/20261204/abd-ekonomisi-kasimda-beklenmedik-sekilde-6-bin-kisilik-istihdam-kaybetti-fed-kararini-etkiler-mi-1110818437.html",
+   "https://anlatilaninotesi.com.tr/20261204/musktan-carpici-cikis-abdnin-borc-krizini-ancak-yapay-zeka-ve-robotlar-cozer-1110818595.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2545,16 +2545,11 @@
    "https://www.turkiyehaberajansi.com/2027-de-memur-emeklileri-magdur-edilmesin/131967/",
    "https://www.turkiyehaberajansi.com/emeklilere-cagri-12-aralik-ta-ankara-tandogan-meydani-ndayiz/131965/",
    "https://www.turkiyehaberajansi.com/emsav-dan-vefa-ve-emege-tesekkur/131968/",
-   "https://www.turkiyehaberajansi.com/bayrampasa-belediyesi-sorumluluk-alanlarini-bilmiyor-mu/131969/"
+   "https://www.turkiyehaberajansi.com/bayrampasa-belediyesi-sorumluluk-alanlarini-bilmiyor-mu/131969/",
+   "https://www.turkiyehaberajansi.com/kendini-uyusturucudan-koru-bagimliliktan-sakin/131970/"
   ]
  },
  "recent_titles": [
-  "istanbul barajlarında son 10 yılın rekoru doluluk yüzde 6896ya yükseldi",
-  "baklava ve geleneksel keçe yapımı unesco kültürel miras listesinde",
-  "silifke belediyesine yönelik rüşvet soruşturmasında 383 sayfalık iddianame kabul edildi",
-  "fitchten enflasyon ve rezerv uyarısı",
-  "silifke belediyesine yönelik iddianamede gelişme mustafa turguta 229 yıl hapis talebi",
-  "turan taşkın özerin imamoğlunun vub diploması öncesinde tbmmde kurduğu tezgah",
   "kızını kaybetmişti zor günler geçiren atilla taş konuştu",
   "abdde groka çocuk istismarı davası",
   "balıkesirde yaşlı vatandaş yanarak can verdi",
@@ -4048,6 +4043,12 @@
   "abd ekonomisi kasımda beklenmedik şekilde 6 bin kişilik istihdam kaybetti fed kararını etkiler mi",
   "real madrid federico valverdenin sözleşmesini uzattı",
   "denizlide soğuk hava etkisini artırıyor",
-  "beşiktaş samsunspor maçı hazırlıklarına devam etti"
+  "beşiktaş samsunspor maçı hazırlıklarına devam etti",
+  "araç sahiplerine müjde borcu olanlar da muayene yaptırabilecek",
+  "erzurumda kan donduran olay bebeği saksıya gömen anne ve baba hakkında karar",
+  "uyuşturucu testi pozitif çıkan 19 ünlüye 5 yıl denetimli serbestlik 12 isme takipsizlik kararı",
+  "euro 2028 elemelerinde grup kuraları kuzey irlandada çekilecek",
+  "musktan çarpıcı çıkış abdnin borç krizini ancak yapay zeka ve robotlar çözer",
+  "kendini uyuşturucudan koru bağımlılıktan sakın"
  ]
 }
