@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ispanyada-siginma-basvurulari-reddedilen-gocmenlere-yonelik-polis-operasyonu-onlarca-kisi-h1587800",
-   "https://www.ensonhaber.com/sakaryada-kar-kalinligi-15-santimetreye-ulasti-h1587801",
    "https://www.ensonhaber.com/antik-misir-sehrinin-altinda-gizemli-bir-yapi-tespit-edildi-h1587802",
    "https://www.ensonhaber.com/bursada-otomobil-takla-atti-2-yarali-81161-h1587803",
    "https://www.ensonhaber.com/marketlerden-posetlere-zam-talebi-fiyati-yuzde-200-artsin-h1587804",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/galatasarayda-mario-lemina-dalya-dedi-h1588294",
    "https://www.ensonhaber.com/dusan-alimpijevic-her-bir-euroleague-macinin-tadini-cikarmaliyiz-h1588295",
    "https://www.ensonhaber.com/zonguldakta-tefecilik-operasyonu-2-tutuklama-h1588296",
-   "https://www.ensonhaber.com/samsunda-bicakli-kavgada-1-kisi-yaralandi-h1588297"
+   "https://www.ensonhaber.com/samsunda-bicakli-kavgada-1-kisi-yaralandi-h1588297",
+   "https://www.ensonhaber.com/kahramanmarasta-bir-sahis-tartistigi-esini-ve-iki-oglunu-benzin-dokup-atese-verdi-h1588298",
+   "https://www.ensonhaber.com/kirikkalede-saglik-calisanlarini-darbettiler-belediye-baskani-ve-kardesine-gozalti-h1588299"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681555-son-dakika-10-ilde-okullar-tatil-edildi-egitime-kar-engeli",
    "https://www.haber7.com/guncel/haber/3681868-edirnede-motokuryelere-kar-engeli-trafige-cikislari-yasaklandi",
    "https://www.haber7.com/dunya/haber/3681869-eisenkot-onculugunde-soykirim-kabinesi-sekilleniyor-iste-israilin-yeni-isgal-hukumeti",
    "https://www.haber7.com/seyahat/haber/3681871-mars-degil-sivas-essiz-dogal-olusum-beyaz-ortuyle-kaplandi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3682319-muhittin-bocek-hakkinda-4-ayri-suctan-mutalaa-kamu-gorevi-yasagi-talebi",
    "https://spor.haber7.com/diger-branslar/haber/3682320-tarihe-gecti-formula-ede-ilk-turk-olacak",
    "https://www.haber7.com/siyaset/haber/3682321-ibb-meclisinde-dengeleri-degisiyor-ak-partiye-katildilar-iste-yeni-sandalye-dagilimi",
-   "https://spor.haber7.com/besiktas/haber/3682322-besiktasta-korkutan-sakatlik-hastaneye-kaldirildi"
+   "https://spor.haber7.com/besiktas/haber/3682322-besiktasta-korkutan-sakatlik-hastaneye-kaldirildi",
+   "https://www.haber7.com/guncel/haber/3682323-istanbulda-kar-alarmi-gun-ve-saat-verildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "semaver ocağından sıçrayan közler çalışanları yaktı",
-  "sapanca belediye başkanı nihat arda şahin chpden istifa etti",
-  "silahlanma yarışı uzaya sıçradı çinin saldırı silahı denediği iddia edildi",
   "almanyada çocukları hedef alan çevrimiçi ağın lideri olduğundan şüphelenilen kişi gözaltına alındı",
   "sofralardaki gizli tehlike bir aileyi yoğun bakımlık etti",
   "denizlide soba faciası bir aileyi yok etti 2 gün önce umreden dönmüşlerdi",
@@ -4049,6 +4046,9 @@
   "bitcoin 50 bin doların altına geriledi kripto piyasasında sert satış dalgası",
   "beşiktaşta korkutan sakatlık hastaneye kaldırıldı",
   "samsunda bıçaklı kavgada 1 kişi yaralandı",
-  "kahramanmaraşta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi"
+  "kahramanmaraşta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi",
+  "istanbulda kar alarmı gün ve saat verildi",
+  "kırıkkalede sağlık çalışanlarını darbettiler belediye başkanı ve kardeşine gözaltı",
+  "eskişehirde inşaatın asansör boşluğuna düşüp öldü"
  ]
 }
