@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681631-nato-disisleri-bakanlari-brukselde-bir-araya-geldi",
    "https://spor.haber7.com/basketbol/haber/3681632-fenerbahce-kizilyildizi-konuk-edecek",
    "https://www.haber7.com/otomobil/haber/3681633-listeler-guncellendi-iste-en-ucuz-sifir-otomobiller-en-uygunu-1-milyon-328-bin-tl",
    "https://www.haber7.com/burdur/3681634-burdurda-20-yillik-emegi-hic-oldu-artik-emekli-maasi-bile-alamiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682077-hukumet-krizi-buyuyor-bennetti-kendi-milletvekilleri-terk-etti-bu-adam-delirmis",
    "https://www.haber7.com/guncel/haber/3682078-bakan-yumakli-mesai-arkadaslarimiza-yonelik-saldiriyi-kiniyorum",
    "https://www.haber7.com/siyaset/haber/3682079-anket-skandali-ortaya-cikti-teklifi-acikladi-para-verin-yuksek-gosterelim",
-   "https://www.haber7.com/teknoloji/haber/3682080-devasa-nadir-element-kesfi-degeri-aciklandi-cumhurbaskani-subianto-gelecek-parlak"
+   "https://www.haber7.com/teknoloji/haber/3682080-devasa-nadir-element-kesfi-degeri-aciklandi-cumhurbaskani-subianto-gelecek-parlak",
+   "https://www.haber7.com/siyaset/haber/3682081-yok-eski-denklik-kurulu-baskanindan-diploma-aciklamasi-imamogluna-bir-kotu-haber-daha"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1981,10 +1981,10 @@
    "https://www.mynet.com/magazin/esra-erol-un-oglu-idris-ali-gundem-oldu-babasinin-kopyasi-130100608266",
    "https://www.mynet.com/magazin/cahide-de-yildiz-tilbe-ve-cem-belevi-den-surpriz-duet-130100608245",
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269",
-   "https://www.mynet.com/magazin/elvin-levinler-detoks-kampina-gitti-her-ogununu-paylasti-130100608275"
+   "https://www.mynet.com/magazin/elvin-levinler-detoks-kampina-gitti-her-ogununu-paylasti-130100608275",
+   "https://www.mynet.com/magazin/uyusturucu-testleri-pozitif-cikmisti-19-unlu-isim-hakkinda-karar-130100608281"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/turkiyenin-en-soguk-yeri-belli-oldu-termometreler-eksi-18i-gosterdi-1110641151.html",
    "https://anlatilaninotesi.com.tr/20261127/besiktas-kafilesini-tasiyan-ucak-batumdan-ayrildi-25-saat-gecikme-yasandi--1110641481.html",
    "https://anlatilaninotesi.com.tr/20261127/emekli-tumamiral-ali-deniz-kutluk-anlatti-atinanin-turkiye-libya-itirazi-ne-anlama-geliyor-1110641596.html",
    "https://anlatilaninotesi.com.tr/20261127/rusyanin-askeri-harekati-devam-ediyor-son-bir-haftanin-bilancosu-aciklandi-1110642058.html",
@@ -2483,7 +2483,8 @@
    "https://anlatilaninotesi.com.tr/20261204/bu-bir-tatbikat-degildir-yapay-zeka-banka-hesaplarinin-sifresini-kirabilir-mi-nsadan-kritik-uyari-1110803142.html",
    "https://anlatilaninotesi.com.tr/20261204/yozgatta-okullar-tatil-edildi-valilikten-buzlanma-uyarisi-1110803502.html",
    "https://anlatilaninotesi.com.tr/20261204/kuresel-borsalarda-satis-dalgasi-sonrasi-sert-dusus-piyasalar-saat-1630a-kilitlendi-1110803653.html",
-   "https://anlatilaninotesi.com.tr/20261204/vatikanda-istismar-alarmi-bir-yilda-24-bin-ihbar-ulasti-1110803930.html"
+   "https://anlatilaninotesi.com.tr/20261204/vatikanda-istismar-alarmi-bir-yilda-24-bin-ihbar-ulasti-1110803930.html",
+   "https://anlatilaninotesi.com.tr/20261204/fenerbahceden-mazraoui-hamlesi-amsterdamda-transfer-gorusmesi-1110804289.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2535,10 +2536,6 @@
   ]
  },
  "recent_titles": [
-  "israilde sıcak gelişme eisenkot yeni kararı duyuracak netanyahu için geri sayım başladı",
-  "spkdan 26 fon için yeni karar yeniden alım satıma açıldı",
-  "ece ünerden siyah poşet açıklaması muhasebenin kabalığı",
-  "peskov rusya avrupanın ukrayna konusundaki tutumunu anlamak için temas bekliyor",
   "atkı ve bereleri çıkarın istanbulda kar için bu geceye dikkat valilik devreye girdi",
   "süper lig ekibi kupada golcüleriyle turladı son bölümde açıldılar",
   "trafik sigortasında yeni dönem kazadan sonra bekleyiş kısalıyor",
@@ -4034,6 +4031,10 @@
   "devasa nadir element keşfi değeri açıklandı cumhurbaşkanı subianto gelecek parlak",
   "küresel borsalarda satış dalgası sonrası sert düşüş piyasalar saat 1630a kilitlendi",
   "cem yılmazın araba koleksiyonu buraya verdiğim para canımı yakmıyor",
-  "vatikanda istismar alarmı bir yılda 24 bin ihbar ulaştı"
+  "vatikanda istismar alarmı bir yılda 24 bin ihbar ulaştı",
+  "yök eski denklik kurulu başkanından diploma açıklaması imamoğluna bir kötü haber daha",
+  "opelden aralık ayında dev indirim bazı modellerde 680 bin tlyi aşan fırsat",
+  "uyuşturucu testleri pozitif çıkmıştı 19 ünlü isim hakkında karar",
+  "fenerbahçeden mazraoui hamlesi amsterdamda transfer görüşmesi"
  ]
 }
