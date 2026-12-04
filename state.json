@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/guatemalada-gece-kulubune-silahli-saldirida-7-kisi-oldu-h1587762",
    "https://www.ensonhaber.com/kirikkalede-uyusturucu-sucundan-aranan-hukumlu-yakalandi-h1587763",
    "https://www.ensonhaber.com/barcelona-atletico-madridi-devirdi-h1587764",
    "https://www.ensonhaber.com/ogedaydan-turabinin-sozlerine-yanit-hocan-geliyor-h1587765",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eyupsultan-belediye-baskan-vekili-seciminin-yurutmesi-durduruldu-h1588256",
    "https://www.ensonhaber.com/sebatsporlu-oyuncularda-trabzon-derbisi-sevinci-h1588257",
    "https://www.ensonhaber.com/eskisehirde-sokak-ortasinda-bicakli-nacakli-kavga-1i-agir-2-yarali-h1588258",
-   "https://www.ensonhaber.com/yatagan-milas-karayolunda-trafik-kazasi-2-yarali-h1588259"
+   "https://www.ensonhaber.com/yatagan-milas-karayolunda-trafik-kazasi-2-yarali-h1588259",
+   "https://www.ensonhaber.com/traktore-yol-acmak-istedi-yerinden-oynattigi-tas-iki-ulkenin-sinirini-degistirdi-h1588260"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681825-uzay-savaslari-mi-basliyor",
-   "https://www.haber7.com/hukuk/haber/3681824-anayasa-mahkemesinden-adalet-arayan-milyonlarin-yuregine-su-serpen-tarihi-karar",
    "https://ekonomi.haber7.com/ekonomi/haber/3681826-petrol-fiyatlarinda-hurmuz-etkisi-motorine-zam-lpgye-indirim-kesinlesti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681827-enflasyon-rakamlari-bugun-aciklaniyor",
    "https://www.haber7.com/guncel/haber/3681828-ne-olacak-bu-ev-genclerinin-halleri",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3682280-almanyadaki-gurbetci-vatandas-saglik-sistemindeki-yavasligi-gozler-onune-serdi",
    "https://spor.haber7.com/spor/haber/3682281-ziraat-turkiye-kupasinda-trabzon-derbisi-heyecani-kameralara-yansidi",
    "https://www.haber7.com/medya/haber/3682282-go-turkiye-mini-dizilerinde-yeni-yapim-tell-me-troy-izleyiciyle-bulustu",
-   "https://www.haber7.com/siyaset/haber/3682283-bakan-fidan-katara-gidiyor"
+   "https://www.haber7.com/siyaset/haber/3682283-bakan-fidan-katara-gidiyor",
+   "https://spor.haber7.com/birinci-lig/haber/3682284-keciorengucu-duyurdu-murat-isilak-goreve-basladi",
+   "https://www.haber7.com/siyaset/haber/3682285-mahkemeden-eyupsultan-belediye-baskan-vekilligi-secimi-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2550,9 +2550,6 @@
   ]
  },
  "recent_titles": [
-  "denizlide cinnet geçiren anne çocuğunu boğarak öldürdü",
-  "yeni ankara stadı basına tanıtıldı",
-  "boluda mahsur kalan çocukların girdiği yolun tabelası yerinden kaldırıldı",
   "türkiş katılmasa da asgari ücret komisyonu toplanabilecek",
   "izmir yamanlar yangını davasında kara",
   "bartına atanan vali çalganı uğurlayan şehit babası gözyaşlarını tutamadı",
@@ -4049,6 +4046,9 @@
   "yatağanmilas karayolunda trafik kazası 2 yaralı",
   "japonyada abd askerlerine gece yasağı 60 bin askeri kapsayacak",
   "bakan fidan katara gidiyor",
-  "keçiörengücü duyurdu murat işılak göreve başladı"
+  "keçiörengücü duyurdu murat işılak göreve başladı",
+  "mahkemeden eyüpsultan belediye başkan vekilliği seçimi kararı",
+  "traktöre yol açmak istedi yerinden oynattığı taş iki ülkenin sınırını değiştirdi",
+  "cumhurbaşkanı erdoğan ilham aliyev ile telefonda görüştü"
  ]
 }
