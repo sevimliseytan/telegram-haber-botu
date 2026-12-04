@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-park-halindeki-otomobile-art-arda-2-kere-carpip-kactilar-h1587549",
    "https://www.ensonhaber.com/burdurda-baba-ile-kiz-arasinda-milyonlarca-liralik-cek-krizi-sikayetci-oldu-h1587550",
    "https://www.ensonhaber.com/dunyanin-en-yeni-ulkesi-olacaklardi-bougainvillein-bagimsizlik-hayali-parlamentoya-takildi-h1587551",
    "https://www.ensonhaber.com/sanliurfada-ekiplerden-kacan-aday-surucuye-sok-ehliyeti-iptal-edildi-h1587552",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kiliste-motosikletli-5-saldirgan-tutuklandi-h1588044",
    "https://www.ensonhaber.com/edirnede-kamyona-carpan-otomobil-yandi-h1588045",
    "https://www.ensonhaber.com/yazarlar/adem-metan/2028e-dogru-turkiye-ve-erdogan",
-   "https://www.ensonhaber.com/aksarayda-balkondan-alevler-puskurdu-cakmak-gazi-iddiasi-tedirgin-etti-h1588046"
+   "https://www.ensonhaber.com/aksarayda-balkondan-alevler-puskurdu-cakmak-gazi-iddiasi-tedirgin-etti-h1588046",
+   "https://www.ensonhaber.com/yazarlar/rojda-altintas/acinin-reytingi"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -1983,7 +1983,6 @@
    "https://www.mynet.com/magazin/erkan-kolcak-kostendil-in-yeni-adresi-belli-oldu-kararini-verdi-130100608269"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261127/novak-turkiye-spief-2027de-konuk-ulke-olacak-1110640042.html",
    "https://anlatilaninotesi.com.tr/20261127/turkiyede-otomotiv-sektoru-icin-jant-ureten-dev-sirket-iflas-etti-1110640158.html",
    "https://anlatilaninotesi.com.tr/20261127/fedden-piyasalari-hareketlendirecek-sinyal-turkiye-nasil-etkilenecek-1110640009.html",
    "https://anlatilaninotesi.com.tr/20261127/son-dakika-haberleri-ingilterenin-en-buyuk-bankalarindan-lloydsta-buyuk-kesinti-mobil-uygulama-coktu-1110640727.html",
@@ -2482,7 +2481,8 @@
    "https://anlatilaninotesi.com.tr/20261204/trump-imzaladi-enerji-projelerinde-izin-surecleri-hizlanacak-1110802156.html",
    "https://anlatilaninotesi.com.tr/20261204/kacak-avcilik-ihbarina-giden-ekibe-yonelik-saldirida-iki-gorevli-yaralandi-supheliler-yakalandi-1110802318.html",
    "https://anlatilaninotesi.com.tr/20261204/uyusturucudan-yapilmis-hoparlor-seti-ele-gecirildi-22-kilo-344-gram-kullanilmis-1110802665.html",
-   "https://anlatilaninotesi.com.tr/20261204/meteoroloji-7-ili-sari-kodla-uyardi-kar-ve-saganak-geliyor-1110802772.html"
+   "https://anlatilaninotesi.com.tr/20261204/meteoroloji-7-ili-sari-kodla-uyardi-kar-ve-saganak-geliyor-1110802772.html",
+   "https://anlatilaninotesi.com.tr/20261204/bu-bir-tatbikat-degildir-yapay-zeka-banka-hesaplarinin-sifresini-kirabilir-mi-nsadan-kritik-uyari-1110803142.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2534,10 +2534,6 @@
   ]
  },
  "recent_titles": [
-  "derbi öncesi hayatını kaybetmişti beşiktaş taraftarı harun gürele veda",
-  "donald trumptan 1 milyon doları aşkın avukatlık masrafı talep edildi",
-  "gazzede savaş ortamında menenjit vakaları artıyor",
-  "iraktan altın ve cep telefonu yasağı ülkede genelge yayımlandı",
   "kırklarelinin bir ilçesinde okullar tatil edildi",
   "beyaz örtü ankarada başkentte kar yağışı başladı",
   "ukraynadan yolcu otobüsüne iha saldırısı 3 ölü",
@@ -4033,6 +4029,10 @@
   "anket skandalı ortaya çıktı teklifi açıkladı para verin yüksek gösterelim",
   "2028e doğru türkiye ve erdoğan",
   "aksarayda balkondan alevler püskürdü çakmak gazı iddiası tedirgin etti",
-  "meteoroloji 7 ili sarı kodla uyardı kar ve sağanak geliyor"
+  "meteoroloji 7 ili sarı kodla uyardı kar ve sağanak geliyor",
+  "acının reytingi",
+  "ev genci",
+  "istanbul avcılarda otomobil bahçeye uçtu anne ve bebek araçta mahsur kaldı",
+  "bu bir tatbikat değildir yapay zeka banka hesaplarının şifresini kırabilir mi nsadan kritik uyarı"
  ]
 }
