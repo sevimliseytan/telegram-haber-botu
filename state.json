@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sarkici-jose-chameleone-hayatini-kaybetti-h1587673",
    "https://www.ensonhaber.com/volvo-carsin-kuresel-satislari-3-ayda-yuzde-17-geriledi-h1587674",
    "https://www.ensonhaber.com/asgari-ucretle-degisecek-odemeler-h1587675",
    "https://www.ensonhaber.com/milasta-19-adrese-uyusturucu-operasyonu-h1587676",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/rusyadaki-nukleer-merkezde-yangin-5-kisi-hayatini-kaybetti-h1588166",
    "https://www.ensonhaber.com/sosyal-medyada-paylasilan-goruntulerdeki-hayvanin-anadolu-parsi-oldugu-degerlendirildi-h1588167",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-yusuf-ziya-kavakcinin-cenazesine-katildi-h1588168",
-   "https://www.ensonhaber.com/terorsuz-turkiye-surecinde-izleme-komisyonu-calismaya-basliyor-h1588169"
+   "https://www.ensonhaber.com/terorsuz-turkiye-surecinde-izleme-komisyonu-calismaya-basliyor-h1588169",
+   "https://www.ensonhaber.com/abdde-israile-yonelik-tepki-buyuyor-genclerin-yarisi-dusman-olarak-goruyor-h1588170"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3681752-fenerbahce-yeni-arda-gulerini-buldu-taraftarlari-heyecanlandiran-iddia",
-   "https://spor.haber7.com/super-lig/haber/3681753-volkan-demirel-fenerbahcenin-2-oyuncusunu-istiyor",
    "https://www.haber7.com/guncel/haber/3681754-ak-partinin-siyasi-ve-hukuki-isler-baskanligina-haydar-ali-yildiz-atandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681755-citigroup-ocak-ayini-isaret-etti-fed-tahminleri-guncellendi",
    "https://www.haber7.com/guncel/haber/3681756-lastikciden-sonra-bir-servis-skandali-daha-20-dakikalik-bakim-icin-2-saatlik-fatura",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682196-besiktasta-agac-devrildi-3-kisi-yaralandi-o-anlar-kamerada",
    "https://spor.haber7.com/ikinci-lig/haber/3682197-avrupadan-3-lige-kume-dusmesi-kesinlesti-adana-demirsporda-tarihi-cokus",
    "https://www.haber7.com/guncel/haber/3682198-konya-buyuksehir-ve-savunma-sanayii-baskanligindan-guclu-is-birligi",
-   "https://spor.haber7.com/super-lig/haber/3682199-volkan-demirel-bir-ilkin-pesinde"
+   "https://spor.haber7.com/super-lig/haber/3682199-volkan-demirel-bir-ilkin-pesinde",
+   "https://www.haber7.com/guncel/haber/3682200-izleme-komisyonu-ilk-kez-toplandi-tbmm-baskani-numan-kurtulmustan-onemli-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3682201-kocaelide-kaza-sonrasi-dehset-bagajdan-av-tufegi-cikardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2545,8 +2545,6 @@
   ]
  },
  "recent_titles": [
-  "madonna kendini anlattı ben cinsel biriyim",
-  "devegeçidi barajında su tahliyesi dronla görüntülendi",
   "survivora rekor ödül geliyor bir ilk olacak acun ilıcalı bombayı patlattı",
   "warren buffettın para kazanmak için 10 tavsiyesi",
   "hakkaride bir aile üzeri naylon brandayla kapalı bir odada yaşıyor",
@@ -4044,6 +4042,8 @@
   "konya büyükşehir ve savunma sanayii başkanlığından güçlü iş birliği",
   "cumhurbaşkanı erdoğan yusuf ziya kavakçının cenazesine katıldı",
   "volkan demirel bir ilkin peşinde",
-  "izleme komisyonu ilk kez toplandı tbmm başkanı numan kurtulmuştan önemli açıklamalar"
+  "izleme komisyonu ilk kez toplandı tbmm başkanı numan kurtulmuştan önemli açıklamalar",
+  "kocaelide kaza sonrası dehşet bagajdan av tüfeği çıkardı",
+  "abdde israile yönelik tepki büyüyor gençlerin yarısı düşman olarak görüyor"
  ]
 }
