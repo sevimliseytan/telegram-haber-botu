@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sarigul-sorusturmasinda-yeni-dalga-h1588053",
-   "https://www.ensonhaber.com/galatasaray-rizespor-muhtemel-11ler-74493-h1588054",
    "https://www.ensonhaber.com/47-milyon-genc-bosta-fabrikalar-isci-bulamiyor-yabanci-calisan-sayisi-522-bini-asti-h1588055",
    "https://www.ensonhaber.com/aksarayda-cocuk-ve-ogrencilerin-gece-yarisi-kar-topu-eglencesi-h1588056",
    "https://www.ensonhaber.com/bursada-yagislar-nedeniyle-tarim-arazileri-sular-altinda-kaldi-h1588057",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/goksel-gumusdag-galibiyeti-kacirdigimiz-icin-uzuluyorum-h1588550",
    "https://www.ensonhaber.com/istanbulda-gecekondu-yangini-1-olu-h1588551",
    "https://www.ensonhaber.com/tekirdagda-otomobilin-kamyonete-carptigi-kazada-2-kisi-oldu-h1588552",
-   "https://www.ensonhaber.com/milyonerde-1-milyon-tllik-istiklal-marsi-sorusu-h1588553"
+   "https://www.ensonhaber.com/milyonerde-1-milyon-tllik-istiklal-marsi-sorusu-h1588553",
+   "https://www.ensonhaber.com/budonun-yarinki-tum-seferleri-iptal-edildi-h1588554",
+   "https://www.ensonhaber.com/konyada-tuvaletteki-patlamada-2-cocuk-yaralandi-h1588555"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3682082-opelden-aralik-ayinda-dev-indirim-bazi-modellerde-680-bin-tlyi-asan-firsat",
    "https://ekonomi.haber7.com/ekonomi/haber/3682083-yatirimcilar-dikkat-gram-altin-tekrar-6000-tlnin-uzerinde",
    "https://www.haber7.com/guncel/haber/3682084-erdal-besikcioglunun-usulsuzlugu-belgelendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682085-toki-kiralik-konut-sartlari-belli-oldu-3-yil-zam-yapilmayacak",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682550-mekke-ittifakina-katilacaklar-mi-safedi-tum-ortaklarimizla-gorusuyoruz",
    "https://www.haber7.com/guncel/haber/3682549-bakan-tekin-imamoglunun-siparis-diplomasiyla-ilgili-kritik-detayi-acikladi",
    "https://www.haber7.com/siyaset/haber/3682551-bahceliden-ozgur-ozele-teklif-surpriz-imamoglu-aciklamasi-meclisi-isaret-etti",
-   "https://www.haber7.com/guncel/haber/3682552-budonun-yarinki-tum-seferleri-iptal-edildi"
+   "https://www.haber7.com/guncel/haber/3682552-budonun-yarinki-tum-seferleri-iptal-edildi",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682553-8-gollu-cilgin-mac-4-1den-donup-903te-4-4-yaptilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2567,8 +2567,6 @@
   ]
  },
  "recent_titles": [
-  "küresel havacılıkta kriz maliyetinin 104 milyar doları bulacak",
-  "özbekistan cumhurbaşkanı mirziyoyevden turan önerisi",
   "ormanın içine galeri gibi garaj yaptırdı çatısına çıkan da alt katına inen de şaşırıyor",
   "emre belözoğlu sabah namazı sonrası görüntülendi",
   "adem bonadan doubledouble 76ers 16 sayı farkla kazandı",
@@ -4066,6 +4064,8 @@
   "abd ordusu nidal hasanı kurşuna dizerek idam etti abd ordusunun 1961den bu yana gerçekleştirdiği ilk idam",
   "budonun yarınki tüm seferleri iptal edildi",
   "bakan tekinden imamoğlunun diplomasına ilişkin açıklama 30 yıl önce alınmış ders sayılıyorsa bir sorun var demek",
-  "milyonerde 1 milyon tllik istiklal marşı sorusu"
+  "milyonerde 1 milyon tllik istiklal marşı sorusu",
+  "8 gollü çılgın maç 41den dönüp 903te 44 yaptılar",
+  "konyada tuvaletteki patlamada 2 çocuk yaralandı"
  ]
 }
