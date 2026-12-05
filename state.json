@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yeni-ford-ranger-raptor-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1587967",
-   "https://www.ensonhaber.com/altin-rezervi-73125-tona-geriledi-h1587968",
    "https://www.ensonhaber.com/harika-akkaya-ece-uner-cafer-mahiroglunun-askeri-gibidir-h1587969",
    "https://www.ensonhaber.com/guney-korede-eski-first-ladynin-5-yil-hapis-cezasi-onandi-h1587970",
    "https://www.ensonhaber.com/izmirde-sokak-ortasinda-bicaklanan-19-yasindaki-genc-hayatini-kaybetti-h1587971",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-78e-ulasti-h1588462",
    "https://www.ensonhaber.com/turkiyedeki-en-ucuz-sifir-araclar-belli-oldu-yil-sonu-indirimi-yapildi-h1588463",
    "https://www.ensonhaber.com/corumda-otomobilin-carptigi-2-lise-ogrencisi-yaralandi-h1588464",
-   "https://www.ensonhaber.com/rojin-kabaisin-ailesi-feth-i-kabir-talebinde-bulunacak-h1588465"
+   "https://www.ensonhaber.com/rojin-kabaisin-ailesi-feth-i-kabir-talebinde-bulunacak-h1588465",
+   "https://www.ensonhaber.com/eskisehirde-kazada-yasamini-yitiren-berfinin-ailesi-cezaya-itiraz-etti-h1588466",
+   "https://www.ensonhaber.com/bitliste-yuksekten-dusen-guvenlik-korucusu-hayatini-kaybetti-h1588467"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3682014-imamoglunun-diploma-sorusturmasinda-yok-detayi-denklik-basvurusu-yapmadi",
    "https://spor.haber7.com/diger-branslar/haber/3682015-milli-sporcu-dunya-ikincisi-oldu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682017-904te-kaybettiler-kirmizi-kart-goren-altay-bayindir-maca-damga-vurdu",
    "https://www.haber7.com/dunya/haber/3682018-abden-suriye-karari-milyonlarca-avroluk-yardim-yapacaklar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682470-selcuk-bayraktar-paylasti-k2-kamikaze-ihadan-bir-ilk",
    "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
    "https://www.haber7.com/guncel/haber/3682472-rabia-naz-cinayetinde-yeni-gelisme-bakan-gurlek-talimat-verdi",
-   "https://www.haber7.com/dunya/haber/3682473-mi6-baskani-metreweli-rusyanin-ukraynadaki-kayiplari-16-milyonu-asti"
+   "https://www.haber7.com/dunya/haber/3682473-mi6-baskani-metreweli-rusyanin-ukraynadaki-kayiplari-16-milyonu-asti",
+   "https://www.haber7.com/teknoloji/haber/3682474-xiaomi-turkiyede-kablosuz-kulaklik-pazarinda-sevkiyat-lideri-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2009,7 +2009,6 @@
    "https://www.mynet.com/magazin/tas-acak-bu-deniz-42-bolum-fragmani-olan-yine-oruc-a-oldu-130100608380"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/rus-ordusu-adim-adim-ilerliyor-dnepropetrovsk-bolgesinde-bir-yerlesim-daha-rus-askerlerin-1110671046.html",
    "https://anlatilaninotesi.com.tr/20261129/sibiryadan-geldi-istanbulda-etkili-oluyor-firtina-ve-yagis-sebebiyle-bazi-seferler-iptal-edildi-1110671808.html",
    "https://anlatilaninotesi.com.tr/20261129/suudi-koalisyonundan-ras-isa-icin-tahliye-cagrisi-husilerden-misilleme-tehdidi-1110672152.html",
    "https://anlatilaninotesi.com.tr/20261129/catalcada-dere-tasti-araclar-su-altinda-kaldi-1110672473.html",
@@ -2508,7 +2507,8 @@
    "https://anlatilaninotesi.com.tr/20261205/islak-mendil-artik-talep-uzerine-verilecek-tek-kullanimlik-plastiklerde-yeni-donem-1110830408.html",
    "https://anlatilaninotesi.com.tr/20261205/signalgate-skandaliyla-gundeme-gelmisti-trumpin-yeni-beyaz-saray-sozcusu-mike-waltz-kimdir--1110831094.html",
    "https://anlatilaninotesi.com.tr/20261205/eski-esine-ve-ailesine-servet-harcadi-bosandiktan-sonra-olduruldu-uc-kisi-suclu-bulundu-1110832428.html",
-   "https://anlatilaninotesi.com.tr/20261205/rojin-kabais-dosyasinda-yeni-basvuru-feth-i-kabir-talep-edilecek-1110832759.html"
+   "https://anlatilaninotesi.com.tr/20261205/rojin-kabais-dosyasinda-yeni-basvuru-feth-i-kabir-talep-edilecek-1110832759.html",
+   "https://anlatilaninotesi.com.tr/20261205/peskov-muzakere-formati-degistirilmeden-once-avrupanin-ukrayna-konusundaki-tutumuna-aciklik-1110831495.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2564,11 +2564,6 @@
   ]
  },
  "recent_titles": [
-  "20 dakika baskısız paslaştılar brezilyayı sarsan küme düşme gecesi",
-  "greenwoodun yanına yeni yıldız atletico madridden emre belözoğlu çok istiyor",
-  "okan buruk rizespor maçında kulübeye dönecek",
-  "fonlara vatandaşların ilgisi arttı 23 bin yatırımcı piyasaya katıldı",
-  "abdde okul otobüsü ile otomobil kafa kafaya çarpıştı",
   "2 ünlü spiker ebru baki ve gözde şeker ifadeye çağrıldı",
   "eğitime kar engeli okullar bir gün tatil edildi",
   "ingilterede siber saldırılara karşı ikinci banka hesabı önerisi",
@@ -4063,6 +4058,11 @@
   "mi6 başkanı metreweli rusyanın ukraynadaki kayıpları 16 milyonu aştı",
   "rojin kabaişin ailesi fethi kabir talebinde bulunacak",
   "eskişehirde kazada yaşamını yitiren berfinin ailesi cezaya itiraz etti",
-  "tasacak bu deniz 42 bölüm fragmanı olan yine oruça oldu"
+  "tasacak bu deniz 42 bölüm fragmanı olan yine oruça oldu",
+  "xiaomi türkiyede kablosuz kulaklık pazarında sevkiyat lideri oldu",
+  "ekrem imamoğlundan belçikadan aldığı iddia edilen diplomaya ilişkin ilk açıklama",
+  "yılın en çok konuşulacak telefonu ortaya çıktı işte xiaomi 18in performans sonuçları",
+  "bitliste yüksekten düşen güvenlik korucusu hayatını kaybetti",
+  "peskov müzakere formatı değiştirilmeden önce avrupanın ukrayna konusundaki tutumuna açıklık getirilmeli"
  ]
 }
