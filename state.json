@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-cocuk-ve-ogrencilerin-gece-yarisi-kar-topu-eglencesi-h1588056",
    "https://www.ensonhaber.com/bursada-yagislar-nedeniyle-tarim-arazileri-sular-altinda-kaldi-h1588057",
    "https://www.ensonhaber.com/halk-tv-sorusturmasinda-eski-spikerlerin-ifadesi-ortaya-cikti-h1588058",
    "https://www.ensonhaber.com/murat-dalkilictan-dikkat-ceken-sevgili-itirafi-acik-giyinmesinden-hoslanmam-h1588059",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/milyonerde-1-milyon-tllik-istiklal-marsi-sorusu-h1588553",
    "https://www.ensonhaber.com/budonun-yarinki-tum-seferleri-iptal-edildi-h1588554",
    "https://www.ensonhaber.com/konyada-tuvaletteki-patlamada-2-cocuk-yaralandi-h1588555",
-   "https://www.ensonhaber.com/hatayda-kamu-mallarinin-calinip-satilmasi-sorusturmasi-2-tutuklama-h1588556"
+   "https://www.ensonhaber.com/hatayda-kamu-mallarinin-calinip-satilmasi-sorusturmasi-2-tutuklama-h1588556",
+   "https://www.ensonhaber.com/duzcede-14-supheli-es-zamanli-operasyonda-yakalandi-h1588557"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3682086-paralar-izmirden-talimat-ozgur-ozelden-arabanin-bagaj-ve-arka-koltuk-para-ile-doldu",
-   "https://www.haber7.com/dunya/haber/3682088-ordu-bile-giremiyordu-binlerce-mahkumun-firar-ettigi-cezaevi-cetelerden-geri-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682089-cikarilmayi-bekleyen-tonlarca-altin-var-turkiyenin-yeralti-zenginligi-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682094-abden-sanayi-hizlandirma-yasasi-teklifinin-turkiye-boyutuna-iliskin-aciklama",
    "https://www.haber7.com/guncel/haber/3682096-son-dakika-sarigul-sorusturmasinda-9-gozalti-daha",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3682553-8-gollu-cilgin-mac-4-1den-donup-903te-4-4-yaptilar",
    "https://spor.haber7.com/super-lig/haber/3682554-goksel-gumusdag-galibiyeti-kacirdigimiz-icin-uzuluyorum",
    "https://ekonomi.haber7.com/ekonomi/haber/3682555-mercedes-benz-ve-calisanlar-anlasti-volkswagen-muzakerelerine-de-yol-haritasi-olabilir",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682555-mercedes-benz-ve-calisanlari-arasinda-zorunlu-anlasma-iscilere-kotu-haber"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682555-mercedes-benz-ve-calisanlari-arasinda-zorunlu-anlasma-iscilere-kotu-haber",
+   "https://www.haber7.com/guncel/haber/3682556-adanada-kan-donduran-olay-ucagin-pervanesine-carpan-yolcu-oldu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3682232-kadikoy-belediye-bsk-yazi-isleri-mudurlugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2567,11 +2567,6 @@
   ]
  },
  "recent_titles": [
-  "prens 4 sezon ilk fragman hashariayı görenler şaşırdı",
-  "adalet bakanlığı belçika ile temasa geçerek belge isteyecek",
-  "teknoloji şirketlerinden uyarı interneti koruyan şifreleme tehlikede olabilir bu artık tatbikat değil",
-  "fenerbahçenin yıldızı protestolara önlem aldı adımı anons etmeyin",
-  "savunma bakanlığı avrupa ve kiev kaliningradı izole etmek istiyor",
   "kaja kallas ab rusya ile ukrayna konulu görüşmeleri tarafsız bir yerde yapmak istiyor",
   "mağazada kılık değiştirip hırsızlık yapıyorlar başörtüsü ve çarşafı alet ediyorlar",
   "hondanın hindistanda üretilen ilk elektrikli otomobili tanıtıldı avrupaya da gelecek",
@@ -4066,6 +4061,11 @@
   "muratlı sulh hukuk mahkemesi",
   "hatayda kamu mallarının çalınıp satılması soruşturması 2 tutuklama",
   "düzcede 14 şüpheli eş zamanlı operasyonda yakalandı",
-  "dmitriyev bill gates kötü diyerek konuştu aşılamayı destekleme altyapısını uygunsuz amaçlarla tekeline aldı"
+  "dmitriyev bill gates kötü diyerek konuştu aşılamayı destekleme altyapısını uygunsuz amaçlarla tekeline aldı",
+  "kadıköy belediye bşk yazı işleri müdürlüğü",
+  "ankara 31 aile mahkemesi",
+  "eskipazar asliye hukuk mahkemesi",
+  "inegöl 1 sulh hukuk mahkemesi",
+  "gaziantep icra dairesi müdürlüğü"
  ]
 }
