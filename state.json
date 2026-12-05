@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/corumun-iskilip-ilcesinde-deprem-nedeniyle-okullarda-egitime-1-gun-ara-verildi-h1588018",
-   "https://www.ensonhaber.com/soguk-ve-yagisli-hava-hafta-sonu-da-etkisini-surdurecek-h1588019",
-   "https://www.ensonhaber.com/mitten-suriyede-operasyon-organize-suc-orgutu-lideri-yakalandi-h1588020",
    "https://www.ensonhaber.com/sivasta-anadolu-parsi-goruldu-h1588021",
    "https://www.ensonhaber.com/avrupa-birliginden-suriyeye-175-milyon-euro-insani-yardim-h1588022",
    "https://www.ensonhaber.com/anadolu-efes-valenciaya-tek-sayiyla-kaybetti-h1588023",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/cuneyt-ozdemirin-mini-etek-elestirisine-seda-selekten-tepki-hadsiz-h1588512",
    "https://www.ensonhaber.com/erzincanspordan-turkiye-kupasindaki-fenerbahce-macini-erzincanda-oynama-talebi-h1588513",
    "https://www.ensonhaber.com/alanya-belediyespor-galatasarayi-maglup-etti-h1588514",
-   "https://www.ensonhaber.com/sultanbeyli-belediyespor-altekma-deplasmaninda-kazandi-h1588515"
+   "https://www.ensonhaber.com/sultanbeyli-belediyespor-altekma-deplasmaninda-kazandi-h1588515",
+   "https://www.ensonhaber.com/fenerbahce-onikisubat-belediyespora-set-vermedi-h1588516",
+   "https://www.ensonhaber.com/alanyaspordan-amed-sportif-faaliyetler-maci-degerlendirmesi-h1588517",
+   "https://www.ensonhaber.com/zonguldakta-halk-otobusunun-altinda-kalan-78-yasindaki-kadin-hayatini-kaybetti-h1588518"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681680-iu-istanbul-tip-fakultesi-dekanligi-capa",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681705-istanbul-anadolu-gayrimenkul-satis-icra-dairesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681699-mersin-9-agir-ceza-mahkemesi-baskanligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681702-milas-1-aile-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681679-odemis-icra-dairesi-mudurlugu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3682517-chelsea-10-kisilik-liverpoolu-fena-dagitti",
    "https://www.haber7.com/dunya/haber/3682518-yunanistan-dugmeye-basti-yeni-enerji-kaynaklari-icin-harekete-gecti",
    "https://www.haber7.com/guncel/haber/3682519-mersin-aciklarinda-arizalanan-teknede-mahsur-kalan-2-kisi-kurtarildi",
-   "https://spor.haber7.com/spor/haber/3682520-tugva-istanbul-minikler-atletizm-sampiyonasinda-600-sporcu-yaristi"
+   "https://spor.haber7.com/spor/haber/3682520-tugva-istanbul-minikler-atletizm-sampiyonasinda-600-sporcu-yaristi",
+   "https://www.haber7.com/dunya/haber/3682521-misirdan-yunan-sirketle-dev-anlasma-suveyste-40-bin-metrekarelik-hamle-imzalar-atildi",
+   "https://www.haber7.com/guncel/haber/3682522-baskan-kurtulmus-parlamenterler-arasi-kudus-ve-filistin-platformu-uyelerini-kabul-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2565,11 +2565,6 @@
   ]
  },
  "recent_titles": [
-  "mario lemina galatasarayda dalya diyecek",
-  "cem yılmaz garajını açıp araba koleksiyonunu gösterdi serveti merak edildi",
-  "hazine ve maliye bakanı mehmet şimşek kasım ayı enflasyon verilerini değerlendirdi",
-  "arda güler performansıyla ispanyayı sallamaya devam ediyor",
-  "küresel istihdamda 89 milyonluk artış beklentisi",
   "cevdet yılmaz kasım ayı enflasyon verisini değerlendirdi",
   "manuchar markoishvilinin hedefi galatasarayı agresif oynatmak",
   "aekgalatasaray maçı öncesi flaş karar erteleme açıklandı",
@@ -4064,6 +4059,11 @@
   "mısırdan yunan şirketle dev anlaşma süveyşte 40 bin metrekarelik hamle imzalar atıldı",
   "sultanbeyli belediyespor altekma deplasmanında kazandı",
   "fenerbahçe onikişubat belediyespora set vermedi",
-  "alanyaspordan amed sportif faaliyetler maçı değerlendirmesi"
+  "alanyaspordan amed sportif faaliyetler maçı değerlendirmesi",
+  "başkan kurtulmuş parlamenterler arası kudüs ve filistin platformu üyelerini kabul etti",
+  "rekorları altüst etti vlahovic beşiktaşın krallarını geride bıraktı",
+  "bakan çiftçi diploma konusunda dokundurmada bulundum",
+  "zonguldakta halk otobüsünün altında kalan 78 yaşındaki kadın hayatını kaybetti",
+  "besnik hasiden alanyaspor maçı açıklaması bizim için zor oldu"
  ]
 }
