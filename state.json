@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turk-is-9-aralikta-toplanacak-h1587904",
-   "https://www.ensonhaber.com/brezilyada-flamengo-sampiyonlugu-aldi-botafogo-kume-dustu-h1587906",
    "https://www.ensonhaber.com/yasemin-ergeneden-estetik-aciklamasi-sadece-dudaklarimi-yaptirdim-h1587907",
    "https://www.ensonhaber.com/yazarlar/uhud-tekin/uyku-apnesi-tehlikesi",
    "https://www.ensonhaber.com/sanliurfa-merkezli-dolandiricilik-operasyonuna-11-tutuklama-h1587908",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/islanmis-botun-icine-koyuyorlar-seklini-bozmadan-kurutuyor-h1588398",
    "https://www.ensonhaber.com/murat-kurum-tek-kullanimlik-plastik-urunleri-hayatimizdan-cikariyoruz-h1588399",
    "https://www.ensonhaber.com/msb-paylasti-gokyuzunde-tam-isabet-sahada-tam-caydiricilik-h1588400",
-   "https://www.ensonhaber.com/yilbasi-hindileri-satisa-cikti-fiyatlarda-artis-var-h1588401"
+   "https://www.ensonhaber.com/yilbasi-hindileri-satisa-cikti-fiyatlarda-artis-var-h1588401",
+   "https://www.ensonhaber.com/eskisehirde-ehliyeti-iptal-edilen-surucu-sinir-krizi-gecirdi-h1588402",
+   "https://www.ensonhaber.com/barcelonali-pedrinin-en-cok-etkilendigi-taraftar-grubu-galatasaraylilar-h1588403"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681957-suudi-arabistanda-tatbikatta-kaza-olu-ve-yaralilar-var",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681960-merkez-bankasi-rezervleri-1367-milyar-dolar-oldu",
-   "https://www.haber7.com/guncel/haber/3681959-ankara-ve-cevre-illerde-hissedilen-deprem-meydana-geldi",
    "https://www.haber7.com/guncel/haber/3681959-son-dakika-corumda-55-buyuklugunde-deprem-cevre-illerden-de-hissedildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681942-yilmaz-yilliklandirilmis-ihracatimiz-cumhuriyet-tarihimizin-en-yuksek-seviyesine-yukseldi",
    "https://www.haber7.com/dunya/haber/3681961-bariyere-carpti-raylara-dustu-mucize-kurtulus-kamerada",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/fenerbahce/haber/3682416-emre-belozoglu-arda-turanin-prensini-istiyor-20-milyon-euro-detayi",
    "https://www.haber7.com/kultur/haber/3682417-lezzet-noktasi-olarak-secilen-118-restoran-michelin-rehberi-2027-seckisine-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682418-palandoken-ekonomi-forumu-basladi-65-ulkeden-katilimci-erzurumda-bulustu",
-   "https://www.haber7.com/guncel/haber/3682419-emine-erdogandan-dunya-kadin-haklari-gunu-paylasimi"
+   "https://www.haber7.com/guncel/haber/3682419-emine-erdogandan-dunya-kadin-haklari-gunu-paylasimi",
+   "https://spor.haber7.com/super-lig/haber/3682421-basaksehir-fenerbahce-macina-yabanci-var",
+   "https://www.haber7.com/guncel/haber/3682420-elazigli-kucuk-mustafa-147-iq-puaniyla-dahi-cocuklar-arasinda-yerini-aldi",
+   "https://www.haber7.com/dunya/haber/3682422-gerilim-firladi-cin-jetleri-orta-cizgiyi-gecti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,13 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "motorine 310 lira zam lpgye 420 lira indirim geldi",
-  "ispartada kaldırıma çıkan sürücünün ehliyetine el konuldu",
-  "engelsiz türkiye için yeni dönem karar resmi gazetede",
-  "cafer mahiroğlu soruşturması 1 şüpheli gözaltına alındı",
-  "mersinde devrilen süt tankerinin sürücüsü öldü",
-  "yunanistanda f35 korkusu dendiastan abdye mesaj",
-  "halk tvnin sahibi cafer mahiroğluna yönelik soruşturmada kürşad oğuz gözaltına alındı",
   "barcelona atletico madridi 2 golle geçti",
   "kırıkkalede fuhuş suçundan aranan hükümlü yakalandı",
   "çorumda otomobiller kafa kafaya çarpıştı 3 yaralı",
@@ -4052,6 +4045,13 @@
   "başakşehirfenerbahçe maçına yabancı var",
   "elazığlı küçük mustafa 147 iq puanıyla dahi çocuklar arasında yerini aldı",
   "yılbaşı hindileri satışa çıktı fiyatlarda artış var",
-  "eskişehirde ehliyeti iptal edilen sürücü sinir krizi geçirdi"
+  "eskişehirde ehliyeti iptal edilen sürücü sinir krizi geçirdi",
+  "gerilim fırladı çin jetleri orta çizgiyi geçti",
+  "burhanettin durandan 2 palandöken ekonomi forumunda önemli açıklamalar",
+  "sağlık çalışanlarını darbeden belediye başkanı ve kardeşi adliyeye sevk edildi",
+  "dedesi ve babaannesini öldüren şüpheli adliyede",
+  "öğretmenlerin skandal mesajlarında yeni detay başörtüsüyle alay etmişler",
+  "barcelonalı pedrinin en çok etkilendiği taraftar grubu galatasaraylılar",
+  "118 işletme önce lezzet noktası oldu şimdi michelin rehberinde"
  ]
 }
