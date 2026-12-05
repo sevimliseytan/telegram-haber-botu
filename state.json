@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasaray-universitesi-ekrem-imamogluna-diploma-veren-universiteyle-iliskilerini-askiya-h1587935",
-   "https://www.ensonhaber.com/ece-uner-bayramoglunun-para-aldigi-siyah-posetin-fotografi-ortaya-cikti-h1587936",
-   "https://www.ensonhaber.com/adanada-hatali-sollama-yapan-15-yasindaki-surucu-kazaya-sebebiyet-verdi-h1587937",
    "https://www.ensonhaber.com/sevda-turkusev-gulse-birselin-x-degerlendirmesini-yorumladi-kibir-abidesi-h1587938",
    "https://www.ensonhaber.com/dolar-endeksi-21-ayin-zirvesine-cikti-h1587939",
    "https://www.ensonhaber.com/mehmet-simsek-ihracat-11-ayda-yuzde-59-artti-h1587940",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/erzurumda-cocuklarin-kar-keyfi-o-anlari-bir-muhabir-gibi-anlatti-h1588430",
    "https://www.ensonhaber.com/trabzonspor-22-sezon-aradan-sonra-en-iyi-kazanma-serisinin-pesinde-h1588431",
    "https://www.ensonhaber.com/10-ilde-suc-orgutlerine-operasyon-13-gozalti-h1588432",
-   "https://www.ensonhaber.com/galatasaray-universitesinde-imamoglu-icin-diploma-protestosu-h1588433"
+   "https://www.ensonhaber.com/galatasaray-universitesinde-imamoglu-icin-diploma-protestosu-h1588433",
+   "https://www.ensonhaber.com/duzcede-ticari-araclara-kis-lastigi-denetimi-h1588434",
+   "https://www.ensonhaber.com/bitliste-kar-kalinligi-25-santimetreye-ulasti-h1588435",
+   "https://www.ensonhaber.com/adiyamanda-vakaya-giden-ambulansa-otomobil-carpti-h1588436"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681984-ab-sentetik-havacilik-yakiti-uretimine-21-milyar-avroluk-destegi-onayladi",
    "https://www.haber7.com/dunya/haber/3681986-ispanyada-kus-gribi-alarmi",
    "https://spor.haber7.com/futbol/haber/3681985-afrika-futbolunda-salahtan-sonra-bir-ilk-hakimi-tarihe-gecti",
    "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-yapmayin-kanseri-ilerletiyor-olumcul-riske-kapi-araliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682438-seta-500-analizini-yayimladi-almanyanin-yeniden-silahlanmasi",
    "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-gunun-acilis-maci-konyaspor-gaziantep-fk-canli",
    "https://www.haber7.com/dunya/haber/3682439-gizli-belge-davasinda-john-boltona-hapis-cezasi",
-   "https://www.haber7.com/dunya/haber/3682441-yunanistana-siber-saldiri-kuzey-kore-suphesi"
+   "https://www.haber7.com/dunya/haber/3682441-yunanistana-siber-saldiri-kuzey-kore-suphesi",
+   "https://www.haber7.com/guncel/haber/3682442-tekerligi-patlayan-tir-orta-refuju-atlayarak-karsi-seride-gecti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2560,10 +2560,6 @@
   ]
  },
  "recent_titles": [
-  "ikinci diploma değil ikinci diploma skandalı",
-  "jose mourinhodan arda güler sorusuna olay cevap",
-  "enflasyon verisi öncesi piyasalar",
-  "18 yaş altı yapay zekâ kullanma ehliyeti almalı mı",
   "özel iki forvetini de maç öncesi antrenman sırasında sakatlıyor farkında mısınız",
   "antalyada şaşırtan manzara bir yanda kar bir yanda deniz keyfi",
   "amazon yapay zeka çiplerinde nvidiaya alternatif geliştiriyor",
@@ -4059,6 +4055,10 @@
   "gizli belge davasında john boltona hapis cezası",
   "yunanistana siber saldırı kuzey kore şüphesi",
   "galatasaray üniversitesinde imamoğlu için diploma protestosu",
-  "düzcede ticari araçlara kış lastiği denetimi"
+  "düzcede ticari araçlara kış lastiği denetimi",
+  "tekerliği patlayan tır orta refüjü atlayarak karşı şeride geçti",
+  "trafikte yürekler ağza geldi kamyondan düşen künk araçların arasına daldı",
+  "nba kupasında san antonio spurs yarı finale yükseldi",
+  "adıyamanda vakaya giden ambulansa otomobil çarptı"
  ]
 }
