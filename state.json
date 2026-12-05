@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gazzede-5-yasindaki-bir-cocuk-hayatini-kaybetti-h1587852",
-   "https://www.ensonhaber.com/nepaldaki-selde-kaybolan-4-bine-yakin-kisi-olu-ilan-edildi-h1587853",
-   "https://www.ensonhaber.com/nakliye-konteynerini-birlestirip-villaya-cevirdiler-havuzu-bile-var-h1587854",
    "https://www.ensonhaber.com/eskisehirde-sahte-plakali-arac-surucuye-140-bin-lira-ceza-h1587855",
    "https://www.ensonhaber.com/burak-ozcivit-traktore-bindi-f1cileri-bekleriz-h1587856",
    "https://www.ensonhaber.com/arda-gulerin-frikik-golu-farkli-dillerde-coskuyla-anlatildi-h1587857",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/diyarbakirda-sahte-yatirim-sitesiyle-vurgun-h1588346",
    "https://www.ensonhaber.com/vincenzo-montella-yurt-disindan-bes-ya-da-alti-teklif-aldim-h1588347",
    "https://www.ensonhaber.com/aydinda-pamugu-toplamadan-birakilan-tarla-dikkat-cekiyor-h1588348",
-   "https://www.ensonhaber.com/bursada-emniyet-kemeri-denetimi-kemerini-arkadan-takanlar-da-ceza-yedi-h1588349"
+   "https://www.ensonhaber.com/bursada-emniyet-kemeri-denetimi-kemerini-arkadan-takanlar-da-ceza-yedi-h1588349",
+   "https://www.ensonhaber.com/vietnamda-feci-olumden-saniyelerle-kurtulus-kamerada-h1588350",
+   "https://www.ensonhaber.com/maydanoz-sanip-sofraya-koymayin-zehirli-baldiran-otu-nasil-anlasilir-h1588351",
+   "https://www.ensonhaber.com/cinde-otoyol-tunelinde-yangin-26-olu-h1588352"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681906-yunan-basinindan-s-400-iddiasi-ankara-putini-ikna-etti-gozler-f-35-surecinde",
    "https://www.haber7.com/kultur/haber/3681905-unescodan-bir-mujdeli-haber-daha-koklu-turk-gelenegi-listeye-eklendi",
    "https://www.haber7.com/medya/haber/3681907-bilmezler-ki-kalbimdesinde-cheeninin-yeni-gorevi-basarili-olabilecek-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681908-cumhurbaskani-yardimcisi-yilmazdan-enflasyon-aciklamasi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682360-erbakan-ve-sabahattin-zaim-farkli-kulvarlarda-ayni-idealin-pesinde",
    "https://www.haber7.com/dunya/haber/3682361-irakta-ne-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
-   "https://www.haber7.com/guncel/haber/3682368-chpden-imamoglunun-diplomasina-dikkat-ceken-aciklama-brukselden-alinmasi-can-sikici"
+   "https://www.haber7.com/guncel/haber/3682368-chpden-imamoglunun-diplomasina-dikkat-ceken-aciklama-brukselden-alinmasi-can-sikici",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682369-altinda-25-haftanin-zirvesi-gecildi-10-aralikta-tum-dengeler-degisebilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,11 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "trumpın f35 sözlerinin ardındaki gizli detay emekli korgeneral kritik tarihi açıkladı",
-  "fenerbahçe yeni arda gülerini buldu taraftarları heyecanlandıran iddia",
-  "volkan demirel fenerbahçenin 2 oyuncusunu istiyor",
-  "ak partinin siyasi ve hukuki işler başkanlığına haydar ali yıldız atandı",
-  "şanlıurfada silahlı saldırıya uğrayan tamirci hayatını kaybetti",
   "citigroup ocak ayını işaret etti fed tahminleri güncellendi",
   "lastikçiden sonra bir servis skandalı daha 20 dakikalık bakım için 2 saatlik fatura",
   "ak partide atama sözcü ömer çelik duyurdu",
@@ -4052,6 +4047,11 @@
   "aydında pamuğu toplamadan bırakılan tarla dikkat çekiyor",
   "bursada emniyet kemeri denetimi kemerini arkadan takanlar da ceza yedi",
   "vietnamda feci ölümden saniyelerle kurtuluş kamerada",
-  "maydanoz sanıp sofraya koymayın zehirli baldıran otu nasıl anlaşılır"
+  "maydanoz sanıp sofraya koymayın zehirli baldıran otu nasıl anlaşılır",
+  "altında 25 haftanın zirvesi geçildi 10 aralıkta tüm dengeler değişebilir",
+  "galatasarayda sane için son şans mı okan burukun çözmesi gereken denklem",
+  "çinde otoyol tünelinde yangın 26 ölü",
+  "hatayda ev yangını can kaybı yaşanmadan söndürüldü",
+  "motorine indirim geliyor 90 liranın altına düşecek"
  ]
 }
