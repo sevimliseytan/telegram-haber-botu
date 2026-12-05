@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatay-aciklarinda-pes-pese-olusan-11-hortum-panik-yaratti-h1587990",
-   "https://www.ensonhaber.com/yok-ekrem-imamoglunun-denklik-basvurusu-yapmadigini-bildirdi-h1587991",
-   "https://www.ensonhaber.com/turkiyenin-maden-ihracatinda-7-milyar-dolar-beklentisi-h1587992",
-   "https://www.ensonhaber.com/nevsehirdeki-trafik-kazasinda-uzman-cavus-ali-kandemir-sehit-oldu-h1587993",
    "https://www.ensonhaber.com/bursada-bulduklari-cuzdani-kameraya-gosterip-sahibine-ulasmasini-saglayan-gencler-odullend-h1587994",
    "https://www.ensonhaber.com/corumdaki-deprem-kastamonuda-panige-neden-oldu-h1587995",
    "https://www.ensonhaber.com/corumda-55lik-depremin-siddeti-kamerada-h1587996",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/asgari-ucrette-pazarliklar-basliyor-iste-partilerin-talepleri-95225-h1588484",
    "https://www.ensonhaber.com/kazakistanda-itfaiyeci-alevlerin-arasinda-kaldi-h1588485",
    "https://www.ensonhaber.com/icisleri-bakanligindan-kuvvetli-yagis-ve-kar-uyarisi-h1588486",
-   "https://www.ensonhaber.com/tarihe-gecmisti-lucas-torreiradan-paylasim-h1588487"
+   "https://www.ensonhaber.com/tarihe-gecmisti-lucas-torreiradan-paylasim-h1588487",
+   "https://www.ensonhaber.com/trabzonspor-corum-fk-macina-hazir-h1588488",
+   "https://www.ensonhaber.com/adanada-ucak-pervanesine-carparak-can-verdi-h1588489",
+   "https://www.ensonhaber.com/sungurlu-belediyespor-istanbul-genclike-set-vermedi-h1588490",
+   "https://www.ensonhaber.com/manchester-unitedda-kriz-takim-otobusunun-onu-kesildi-h1588491"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682036-mim-akademinin-lansman-programi-gerceklestirildi",
    "https://www.haber7.com/guncel/haber/3682037-enerjiye-iliskin-duzenlemeleri-iceren-kanun-teklifi-meclisten-gecti",
    "https://www.haber7.com/otomobil/haber/3682038-togg-turkiye-varlik-fonuna-devredildi-en-buyuk-hissedari-oldu",
    "https://www.haber7.com/guncel/haber/3682037-meclis-onayladi-eski-gss-prim-borclari-silindi-cirak-ve-istihdam-destekleri-uzatildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682490-valilik-acikladi-sosyal-medyada-gundem-olan-marti-heykeli-kaldiriliyor",
    "https://www.haber7.com/guncel/haber/3682491-bir-iscinin-yurek-yakan-feci-olumu",
    "https://www.haber7.com/emlak/haber/3682492-konut-piyasasindan-ortak-talep-bos-birakilan-eve-yuksek-vergi",
-   "https://spor.haber7.com/basketbol/haber/3682493-sahada-bilincini-kaybetmisti-besiktastan-guzel-haber-geldi"
+   "https://spor.haber7.com/basketbol/haber/3682493-sahada-bilincini-kaybetmisti-besiktastan-guzel-haber-geldi",
+   "https://www.haber7.com/guncel/haber/3682494-bursada-koltukla-birlikte-3uncu-kattan-asagi-dustu-olumden-dondugu-kazayi-anlatti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2565,10 +2565,6 @@
   ]
  },
  "recent_titles": [
-  "arda güler ispanyayı yaktı bütün manşetlerde o var",
-  "denizi olmayan şehirden dünyaya ihracat rusya japonya ve abdye somon satıyor",
-  "adem bonanın yıldızlaştığı maçta 76ers nuggetsı yendi",
-  "diyarbakırda fırın ustaları tişörtle çalışıyor",
   "tdvden gazzeye kış seferberliği 5 bin aileye barınma malzemesi",
   "bayburtta facianın eşiğinden dönüldü apartmana kaya düştü 1 yaralı",
   "çinli teknoloji devleri bütçelerini nvidia yerine yerli çiplere kaydırıyor",
@@ -4064,6 +4060,10 @@
   "tarihe geçmişti lucas torreiradan paylaşım",
   "trabzonspor çorum fk maçına hazır",
   "adanada uçak pervanesine çarparak can verdi",
-  "sungurlu belediyespor istanbul gençlike set vermedi"
+  "sungurlu belediyespor istanbul gençlike set vermedi",
+  "bursada koltukla birlikte 3üncü kattan aşağı düştü ölümden döndüğü kazayı anlattı",
+  "iran abdye ait insansız deniz aracı ele geçirdi",
+  "manchester unitedda kriz takım otobüsünün önü kesildi",
+  "volkan demirel futbolda gol atarsanız oyun size dönüyor"
  ]
 }
