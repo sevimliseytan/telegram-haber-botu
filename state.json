@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/asgari-ucret-nasil-belirleniyor-adim-adim-surec-takvimi-h1587942",
-   "https://www.ensonhaber.com/tipi-nedeniyle-beyaza-burunen-uludagin-manzarasi-mest-etti-h1587943",
    "https://www.ensonhaber.com/mclaren-750snin-yerini-alacak-mcl-820-duyuruldu-v8-gidiyor-hibrit-v6-geliyor-h1587944",
    "https://www.ensonhaber.com/plastik-posetlerden-canta-ve-cuzdan-uretmeye-basladi-simdi-siparislere-yetisemiyor-h1587945",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-3-aralik-dunya-engelliler-gunu-programinda-konusuyor-h1587946",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kayseride-tenis-dort-mevsim-devam-ediyor-h1588437",
    "https://www.ensonhaber.com/bursada-hastanede-iki-aile-arasindaki-kavga-anlari-kamerada-h1588438",
    "https://www.ensonhaber.com/istanbulda-parti-hoparlorunun-icine-uyusturucu-saklayan-supheli-tutuklandi-h1588439",
-   "https://www.ensonhaber.com/bursada-damacana-yuklu-kamyon-zeytin-tarlasina-devrildi-h1588440"
+   "https://www.ensonhaber.com/bursada-damacana-yuklu-kamyon-zeytin-tarlasina-devrildi-h1588440",
+   "https://www.ensonhaber.com/adiyamanda-10-yasindaki-cocuga-kopek-saldirdi-h1588441",
+   "https://www.ensonhaber.com/24-ilde-gocmen-kacakciligi-operasyonu-121-organizator-yakalandi-h1588442"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3681991-besiktas-samsunspor-maci-hazirliklarina-basladi",
    "https://www.haber7.com/dunya/haber/3681957-suudi-arabistandaki-tatbikatta-olduren-hata-suriyeli-subaylar-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3681992-omer-celikten-son-dakika-aciklamalar",
    "https://www.haber7.com/dunya/haber/3681993-turkiyenin-f-35-tedariki-atinayi-karistirdi-yunanistandan-baskentte-siginak-karari",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682445-sigortacilikta-yeni-donem-basliyor-reasurorlere-3-kritik-kriter-getirildi",
    "https://spor.haber7.com/besiktas/haber/3682446-italiano-cok-istiyordu-besiktas-ile-anilan-yildiz-icin-trabzonspor-da-devreye-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682447-bakan-simsekin-2-palandoken-ekonomi-forumunda-son-dakika-aciklamalari",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682448-avrupanin-en-yogun-10-havalimanindan-3u-turkiyede"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682448-avrupanin-en-yogun-10-havalimanindan-3u-turkiyede",
+   "https://www.haber7.com/dunya/haber/3682449-yunan-lobisinden-turkiyeye-f-35-satisini-engelleme-girisimi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2002,7 +2002,8 @@
    "https://www.mynet.com/magazin/murat-dalkilic-sevgilisi-ozgu-kaya-nin-eski-sevgililerini-ovdu-hepsi-aslan-gibi-130100608356",
    "https://www.mynet.com/magazin/son-hali-cok-konusulmustu-fahriye-evcen-guzellik-sirrini-verdi-130100608362",
    "https://www.mynet.com/magazin/guller-ve-gunahlar-44-bolum-on-izleme-sakin-diziyi-bitirmeyin-130100608365",
-   "https://www.mynet.com/magazin/ece-uslu-dan-opusme-sahnesi-itirafi-agzi-kokan-partner-sorusuna-beklenmedik-yanit-130100608368"
+   "https://www.mynet.com/magazin/ece-uslu-dan-opusme-sahnesi-itirafi-agzi-kokan-partner-sorusuna-beklenmedik-yanit-130100608368",
+   "https://www.mynet.com/magazin/survivor-aycan-yanac-gogus-buyutme-ameliyati-oldu-son-hali-ortaya-cikti-130100608371"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261129/turkiye-sigorta-birliginden-veri-paylasimi-iddialarina-iliskin-aciklama-genelleyici-cikarimlar-1110670561.html",
@@ -2560,9 +2561,6 @@
   ]
  },
  "recent_titles": [
-  "baeden türkiyeye 92 milyar dolarlık yatırım geldi",
-  "yeni partinin yokuşlu yolları",
-  "balıkesirde 13 yaşındaki çocuğun ölümüyle ilgili soruşturma",
   "karayolları genel müdürlüğü 14 sözleşmeli personel alacak",
   "halı saha maçından dönen gençlerin aracı takla attı",
   "israil ordusu 9 filistinliyi gözaltına aldı",
@@ -4059,6 +4057,9 @@
   "avrupanın en yoğun 10 havalimanından 3ü türkiyede",
   "istanbulda parti hoparlörünün içine uyuşturucu saklayan şüpheli tutuklandı",
   "bursada damacana yüklü kamyon zeytin tarlasına devrildi",
-  "adıyamanda 10 yaşındaki çocuğa köpek saldırdı"
+  "adıyamanda 10 yaşındaki çocuğa köpek saldırdı",
+  "yunan lobisinden türkiyeye f35 satışını engelleme girişimi",
+  "24 ilde göçmen kaçakçılığı operasyonu 121 organizatör yakalandı",
+  "survivor aycan yanaç göğüs büyütme ameliyatı oldu son hali ortaya çıktı"
  ]
 }
