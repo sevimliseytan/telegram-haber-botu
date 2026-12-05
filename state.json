@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sanliurfa-merkezli-dolandiricilik-operasyonuna-11-tutuklama-h1587908",
-   "https://www.ensonhaber.com/istanbulun-barajlari-son-10-yilin-zirvesinde-h1587909",
    "https://www.ensonhaber.com/edirnede-500e-yakin-muhendisin-yetismesine-katki-sagladi-h1587910",
    "https://www.ensonhaber.com/istanbulu-dinliyoruz-programinin-8inci-bulusmasi-kagithanede-gerceklesti-h1587911",
    "https://www.ensonhaber.com/istanbulda-sahte-siteyle-191-kisiyi-76-milyon-dolandirdilar-eglence-mekani-goruntuleri-ort-h1587905",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/eskisehirde-ehliyeti-iptal-edilen-surucu-sinir-krizi-gecirdi-h1588402",
    "https://www.ensonhaber.com/barcelonali-pedrinin-en-cok-etkilendigi-taraftar-grubu-galatasaraylilar-h1588403",
    "https://www.ensonhaber.com/118-isletme-once-lezzet-noktasi-oldu-simdi-michelin-rehberinde-h1588404",
-   "https://www.ensonhaber.com/emine-erdogan-turkiye-yuzyilinin-en-buyuk-gucu-kadinlarimizdir-h1588405"
+   "https://www.ensonhaber.com/emine-erdogan-turkiye-yuzyilinin-en-buyuk-gucu-kadinlarimizdir-h1588405",
+   "https://www.ensonhaber.com/irakta-gerilim-suruyor-bagdattan-ikbyye-askeri-operasyon-aciklamasi-h1588406",
+   "https://www.ensonhaber.com/abdde-camileri-hedef-alan-nefret-eylemleri-gecen-yila-kiyasla-yuzde-112-artti-h1588407"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681874-rengi-komur-gibi-bagisikligi-guclendiriyor-gorunce-curuk-sanmayin",
    "https://www.haber7.com/egitim/haber/3681967-esenlerde-ozel-ogrencilerle-anlamli-bulusma",
    "https://www.haber7.com/guncel/haber/3681968-nevsehirden-aci-haber-1-asker-sehit-oldu",
    "https://www.haber7.com/guncel/haber/3681969-corumdaki-55lik-deprem-sonrasi-okan-tuysuzden-uyari-sismik-acidan-tehlikeli",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3682424-dedesi-ve-babaannesini-olduren-supheli-adliyede",
    "https://www.haber7.com/guncel/haber/3682425-ogretmenlerin-skandal-mesajlarinda-yeni-detay-basortusuyle-alay-etmisler",
    "https://www.haber7.com/teknoloji/haber/3682426-internetin-guvenlik-kalkani-catliyor-yapay-zeka-banka-sifrelerinizi-tehdit-ediyor",
-   "https://www.haber7.com/guncel/haber/3682409-aracini-tamir-icin-birakti-hayatinin-sokunu-yasadi-cok-magdur-durumdayim"
+   "https://www.haber7.com/guncel/haber/3682409-aracini-tamir-icin-birakti-hayatinin-sokunu-yasadi-cok-magdur-durumdayim",
+   "https://www.haber7.com/guncel/haber/3682423-burhanettin-duran-teknoloji-rekabeti-oldukca-yikici-bir-yere-dogru-gidiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,10 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "düzcede kar mesaisi 4 noktada ekipler bekliyor",
-  "arsenal deplasmanda brentforda takıldı",
-  "hristodulidis natoya katılmak istiyoruz türkiye veto edecek diye başvurmuyoruz",
-  "abd senatosu oyladı epstein dosyalarının gizlenmesi yasaklandı",
   "yunanistan savunma bakanı dendiastan abdye f35 mesajı",
   "kasım ayı enflasyonu bugün açıklanacak",
   "irak başbakanı yolsuzluğa karışanlar teşhir edilecek",
@@ -4052,6 +4048,10 @@
   "edirne sarayında tarihe dijital yolculuk 1353ten 1453e uzanan hikaye",
   "emine erdoğan türkiye yüzyılının en büyük gücü kadınlarımızdır",
   "irakta gerilim sürüyor bağdattan ikbyye askeri operasyon açıklaması",
-  "lavrov doha forumuna katılıyor"
+  "lavrov doha forumuna katılıyor",
+  "burhanettin duran teknoloji rekabeti oldukça yıkıcı bir yere doğru gidiyor",
+  "vlahovicin serbest kalma bedeli ses getirdi ödenirse süper lig tarihine geçecek",
+  "abdde camileri hedef alan nefret eylemleri geçen yıla kıyasla yüzde 112 arttı",
+  "emine erdoğandan geleneksel tıp kongrelerine ilişkin paylaşım"
  ]
 }
