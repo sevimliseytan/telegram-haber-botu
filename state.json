@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/halk-tvden-astronomik-ucretler-aldigi-ortaya-cikan-ece-unerin-eski-konusmalari-sosyal-medy-h1587859",
    "https://www.ensonhaber.com/bagcilarda-alzheimer-hastasi-kadin-spor-salonunu-is-yeri-sanarak-yeniden-hayata-baglandi-h1587860",
    "https://www.ensonhaber.com/fiba-kadinlar-avrupa-liginde-turk-takimlarinin-2-turdaki-rakipleri-belirlendi-h1587861",
    "https://www.ensonhaber.com/abdde-fort-hood-saldirgani-5-aralikta-kursuna-dizilerek-idam-edilecek-h1587862",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/hatayda-ev-yangini-can-kaybi-yasanmadan-sonduruldu-h1588353",
    "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-h1588354",
    "https://www.ensonhaber.com/iran-duyurdu-abd-f-16sini-hurmuzde-hava-savunma-sistemleri-dusurdu-h1588355",
-   "https://www.ensonhaber.com/igdirda-cocuk-parki-kimligi-belirsiz-kisilerce-kundaklandi-h1588356"
+   "https://www.ensonhaber.com/igdirda-cocuk-parki-kimligi-belirsiz-kisilerce-kundaklandi-h1588356",
+   "https://www.ensonhaber.com/gazzede-12-cadir-kampi-sular-altinda-kaldi-h1588357"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3681909-gelinde-cihanin-kiskanclik-krizleri-hic-beklemedigi-seyler-duyuyor",
-   "https://spor.haber7.com/futbol/haber/3681911-fbahcenin-eski-yildizina-kabus-yasattilar-esi-ve-cocuklarinin-onunde-silahli-saldiri",
    "https://spor.haber7.com/super-lig/haber/3681910-super-ligde-haftanin-hakemleri-belli-oldu",
    "https://www.haber7.com/yasam/haber/3679097-suyunu-sikip-icin-damar-sertligini-engelliyor-tansiyona-iyi-geliyor",
    "https://spor.haber7.com/diger-branslar/haber/3681912-kerem-kazazin-turkiye-ralli-sampiyonasindaki-ust-uste-ucuncu-zaferi-kutlandi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682369-altinda-25-haftanin-zirvesi-gecildi-10-aralikta-tum-dengeler-degisebilir",
    "https://spor.haber7.com/galatasaray/haber/3682370-galatasarayda-sane-icin-son-sans-mi-okan-burukun-cozmesi-gereken-denklem",
    "https://www.haber7.com/guncel/haber/3682371-tavuk-olumleri-art-arda-yasandi-ekipler-harekete-gecti",
-   "https://www.haber7.com/guncel/haber/3682373-engelsiz-yarinlara-dogru-erisilebilir-bir-toplum-uzerine-notlar"
+   "https://www.haber7.com/guncel/haber/3682373-engelsiz-yarinlara-dogru-erisilebilir-bir-toplum-uzerine-notlar",
+   "https://www.haber7.com/guncel/haber/3682374-yukselen-turkiyenin-guc-kodlari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682375-ticaret-bakanligi-dugmeye-basti-11-ayda-186-milyar-liralik-ceza-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,8 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "abdnin new jersey eyaletinde silahlı saldırgan 2 çocuk ve 1 polis memurunu öldürdü",
-  "mısırlı uzman putinin mesajı öncelikle küresel güneye yönelik",
   "ab nato 5 maddesinin kapsamına girmeyen saldırılara karşılık verme mekanizması üzerinde çalışıyor",
   "emin pazarcının avukat kızı ensonhaberi hedef aldı",
   "ingilterede özel mülkiyet tartışması boş evler sığınmacılar için kullanılabilecek",
@@ -4052,6 +4050,8 @@
   "istanbulda kar için saat verildi akom uyardı bazı noktalarda yoğun kar yağışı bekleniyor",
   "engelsiz yarınlara doğru erişilebilir bir toplum üzerine notlar",
   "yükselen türkiyenin güç kodları",
-  "iğdırda çocuk parkı kimliği belirsiz kişilerce kundaklandı"
+  "iğdırda çocuk parkı kimliği belirsiz kişilerce kundaklandı",
+  "ticaret bakanlığı düğmeye bastı 11 ayda 186 milyar liralık ceza kararı",
+  "gazzede 12 çadır kampı sular altında kaldı"
  ]
 }
