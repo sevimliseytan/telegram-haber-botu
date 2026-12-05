@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elazigda-trafik-kazasi-2-yarali-50222-h1587934",
    "https://www.ensonhaber.com/galatasaray-universitesi-ekrem-imamogluna-diploma-veren-universiteyle-iliskilerini-askiya-h1587935",
    "https://www.ensonhaber.com/ece-uner-bayramoglunun-para-aldigi-siyah-posetin-fotografi-ortaya-cikti-h1587936",
    "https://www.ensonhaber.com/adanada-hatali-sollama-yapan-15-yasindaki-surucu-kazaya-sebebiyet-verdi-h1587937",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/galatasaray-2026daki-100-golunu-atti-h1588429",
    "https://www.ensonhaber.com/erzurumda-cocuklarin-kar-keyfi-o-anlari-bir-muhabir-gibi-anlatti-h1588430",
    "https://www.ensonhaber.com/trabzonspor-22-sezon-aradan-sonra-en-iyi-kazanma-serisinin-pesinde-h1588431",
-   "https://www.ensonhaber.com/10-ilde-suc-orgutlerine-operasyon-13-gozalti-h1588432"
+   "https://www.ensonhaber.com/10-ilde-suc-orgutlerine-operasyon-13-gozalti-h1588432",
+   "https://www.ensonhaber.com/galatasaray-universitesinde-imamoglu-icin-diploma-protestosu-h1588433"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3681982-12-gundur-kayip-olan-emineden-haber-geldi",
-   "https://www.haber7.com/yasam/haber/3681856-1-kasik-yiyin-kolesterolu-etkili-dusuruyor-ldl-yuksekligine-iyi-geliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3681984-ab-sentetik-havacilik-yakiti-uretimine-21-milyar-avroluk-destegi-onayladi",
    "https://www.haber7.com/dunya/haber/3681986-ispanyada-kus-gribi-alarmi",
    "https://spor.haber7.com/futbol/haber/3681985-afrika-futbolunda-salahtan-sonra-bir-ilk-hakimi-tarihe-gecti",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682434-ticaret-bakani-omer-bolat-palandoken-ekonomi-forumunda-konustu",
    "https://www.haber7.com/guncel/haber/3682437-vize-serbestisi-icin-yasal-duzenlemeler-meclise-geliyor",
    "https://www.haber7.com/guncel/haber/3682438-seta-500-analizini-yayimladi-almanyanin-yeniden-silahlanmasi",
-   "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-gunun-acilis-maci-konyaspor-gaziantep-fk-canli"
+   "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-gunun-acilis-maci-konyaspor-gaziantep-fk-canli",
+   "https://www.haber7.com/dunya/haber/3682439-gizli-belge-davasinda-john-boltona-hapis-cezasi",
+   "https://www.haber7.com/dunya/haber/3682441-yunanistana-siber-saldiri-kuzey-kore-suphesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2560,9 +2560,6 @@
   ]
  },
  "recent_titles": [
-  "abdde saldırı tipi silah yasakları kalkabilir",
-  "edirnede otomobil karda oynayanların arasına daldı",
-  "yozgatta eğitime ara verildi",
   "ikinci diploma değil ikinci diploma skandalı",
   "jose mourinhodan arda güler sorusuna olay cevap",
   "enflasyon verisi öncesi piyasalar",
@@ -4059,6 +4056,9 @@
   "trabzonspor 22 sezon aradan sonra en iyi kazanma serisinin peşinde",
   "10 ilde suç örgütlerine operasyon 13 gözaltı",
   "süper ligde günün açılış maçı konyaspor  gaziantep fk canli",
-  "gizli belge davasında john boltona hapis cezası"
+  "gizli belge davasında john boltona hapis cezası",
+  "yunanistana siber saldırı kuzey kore şüphesi",
+  "galatasaray üniversitesinde imamoğlu için diploma protestosu",
+  "düzcede ticari araçlara kış lastiği denetimi"
  ]
 }
