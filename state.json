@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/samsunsporda-gozler-besiktas-macina-dondu-h1587900",
-   "https://www.ensonhaber.com/ozgur-ozelden-mansur-yavas-aciklamasi-kimsenin-yedegi-degil-h1587901",
-   "https://www.ensonhaber.com/super-ligde-14-haftanin-hakemleri-belli-oldu-h1587902",
-   "https://www.ensonhaber.com/usakta-seyir-halindeki-kargo-kamyonu-alevlere-teslim-oldu-h1587903",
    "https://www.ensonhaber.com/turk-is-9-aralikta-toplanacak-h1587904",
    "https://www.ensonhaber.com/brezilyada-flamengo-sampiyonlugu-aldi-botafogo-kume-dustu-h1587906",
    "https://www.ensonhaber.com/yasemin-ergeneden-estetik-aciklamasi-sadece-dudaklarimi-yaptirdim-h1587907",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/aksarayda-ac-kalan-kurtlar-ilceye-indi-h1588394",
    "https://www.ensonhaber.com/cin-saatte-400-km-hiz-yapan-insansiz-helikopterini-tanitti-h1588395",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-palandoken-ekonomi-forumuna-video-mesaj-yolladi-h1588396",
-   "https://www.ensonhaber.com/vize-serbestisi-icin-yasal-duzenlemeler-meclise-geliyor-h1588397"
+   "https://www.ensonhaber.com/vize-serbestisi-icin-yasal-duzenlemeler-meclise-geliyor-h1588397",
+   "https://www.ensonhaber.com/islanmis-botun-icine-koyuyorlar-seklini-bozmadan-kurutuyor-h1588398",
+   "https://www.ensonhaber.com/murat-kurum-tek-kullanimlik-plastik-urunleri-hayatimizdan-cikariyoruz-h1588399",
+   "https://www.ensonhaber.com/msb-paylasti-gokyuzunde-tam-isabet-sahada-tam-caydiricilik-h1588400",
+   "https://www.ensonhaber.com/yilbasi-hindileri-satisa-cikti-fiyatlarda-artis-var-h1588401"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3681956-turk-telekom-surdurulebilirlik-alanindaki-kuresel-liderligini-pekistirdi",
    "https://www.haber7.com/dunya/haber/3681957-suudi-arabistanda-tatbikatta-kaza-olu-ve-yaralilar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3681960-merkez-bankasi-rezervleri-1367-milyar-dolar-oldu",
    "https://www.haber7.com/guncel/haber/3681959-ankara-ve-cevre-illerde-hissedilen-deprem-meydana-geldi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682415-cumhurbaskani-erdogan-ulkemizi-kuresel-ekonominin-guclu-aktoru-yapmaya-calisiyoruz",
    "https://spor.haber7.com/fenerbahce/haber/3682416-emre-belozoglu-arda-turanin-prensini-istiyor-20-milyon-euro-detayi",
    "https://www.haber7.com/kultur/haber/3682417-lezzet-noktasi-olarak-secilen-118-restoran-michelin-rehberi-2027-seckisine-girdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682418-palandoken-ekonomi-forumu-basladi-65-ulkeden-katilimci-erzurumda-bulustu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682418-palandoken-ekonomi-forumu-basladi-65-ulkeden-katilimci-erzurumda-bulustu",
+   "https://www.haber7.com/guncel/haber/3682419-emine-erdogandan-dunya-kadin-haklari-gunu-paylasimi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,11 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "murat tüzelden türkiyeromanya dostluğuna kültür ve turizm köprüsü",
-  "napoli ve fiorentina taraftarına deplasmandan men cezası verildi",
-  "engelli hakları ulusal eylem planı resmi gazetede yayımlandı",
-  "istanbul maltepede otomobilin üzerine istinat duvarı yıkıldı",
-  "bakan bolattan bae mesajı 40 milyar dolarlık ticaret hedefliyoruz",
   "motorine 310 lira zam lpgye 420 lira indirim geldi",
   "ispartada kaldırıma çıkan sürücünün ehliyetine el konuldu",
   "engelsiz türkiye için yeni dönem karar resmi gazetede",
@@ -4052,6 +4047,11 @@
   "vize serbestisi için yasal düzenlemeler meclise geliyor",
   "islanmış botun içine koyuyorlar şeklini bozmadan kurutuyor",
   "murat kurum tek kullanımlık plastik ürünleri hayatımızdan çıkarıyoruz",
-  "msb paylaştı gökyüzünde tam isabet sahada tam caydırıcılık"
+  "msb paylaştı gökyüzünde tam isabet sahada tam caydırıcılık",
+  "emine erdoğandan dünya kadın hakları günü paylaşımı",
+  "başakşehirfenerbahçe maçına yabancı var",
+  "elazığlı küçük mustafa 147 iq puanıyla dahi çocuklar arasında yerini aldı",
+  "yılbaşı hindileri satışa çıktı fiyatlarda artış var",
+  "eskişehirde ehliyeti iptal edilen sürücü sinir krizi geçirdi"
  ]
 }
