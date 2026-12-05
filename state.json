@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hollandada-22-evi-bulunan-turk-ciftin-25-yildir-yasadigi-konuttan-tahliyesine-karar-verild-h1588001",
    "https://www.ensonhaber.com/halk-tv-spikeri-ebru-bakinin-ifadesi-ortaya-cikti-h1588002",
    "https://www.ensonhaber.com/omer-celikten-imamoglunun-diplomasina-iliskin-aciklama-h1588003",
    "https://www.ensonhaber.com/55-tlye-aldiklari-evi-yenilediler-simdi-11-milyon-tl-istiyorlar-h1588004",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/espressolabin-galatadaki-reklamina-kaldirma-karari-h1588495",
    "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-812ye-yukseldi-h1588496",
    "https://www.ensonhaber.com/bartinda-bir-evin-bahcesinden-20-kamyon-cop-cikti-h1588497",
-   "https://www.ensonhaber.com/istanbul-balattaki-fener-rum-lisesi-ziyarete-acildi-h1588498"
+   "https://www.ensonhaber.com/istanbul-balattaki-fener-rum-lisesi-ziyarete-acildi-h1588498",
+   "https://www.ensonhaber.com/gaziantepte-15-saatte-6-bin-tl-toplayan-dilenciyi-zabita-yakaladi-h1588499"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3682045-galatasarayda-caykur-rizespor-mesaisi-sona-erdi",
-   "https://spor.haber7.com/super-lig/haber/3682046-pfdkdan-dort-buyuklere-ceza",
-   "https://www.haber7.com/guncel/haber/3682047-anadolu-efsanesi-kendini-sivasta-gosterdi",
-   "https://www.haber7.com/guncel/haber/3682049-ondokuz-mayis-universitesinden-vrije-universitesine-tepki",
    "https://www.haber7.com/guncel/haber/3682048-mit-lazkiyede-orgut-lideri-mehmet-ali-bahceciyi-yakaladi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3682050-tff-3-lig-ekibi-2-0dan-dondu-ama-yetmedi-super-lig-takimi-904te-turladi",
    "https://www.haber7.com/guncel/haber/3682051-son-dakika-yozgatta-okullar-cuma-gunu-tatil-edildi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682501-avrupa-yolculugunda-36-saat-detayi-turk-vatandaslarini-da-kapsiyor",
    "https://spor.haber7.com/milli-takim/haber/3678141-a-milli-takim-ikinci-torbada-euro-2028-elemelerinde-turkiyenin-muhtemel-rakipleri",
    "https://www.haber7.com/guncel/haber/3682502-istanbulda-haber-alinamayan-cift-evinde-olu-olarak-bulundu",
-   "https://www.haber7.com/guncel/haber/3682504-balik-tutmak-isterken-hayatini-kaybetti"
+   "https://www.haber7.com/guncel/haber/3682504-balik-tutmak-isterken-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682503-kuresel-piyasalarda-kritik-hafta-fed-ve-tcmb-faiz-kararlarini-aciklayacak",
+   "https://www.haber7.com/seyahat/haber/3682505-alpler-degil-yozgat-kis-mevsimi-masalsi-yuzunu-camlik-milli-parkinda-gosterdi",
+   "https://www.haber7.com/guncel/haber/3682506-41-yasindaki-kadinin-feci-sonu-tek-motorlu-ucaktan-inerken-hayatini-kaybetti",
+   "https://www.haber7.com/dunya/haber/3682508-dohada-diplomasi-trafigi-bakan-fidandan-pes-pese-gorusmeler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2565,10 +2565,6 @@
   ]
  },
  "recent_titles": [
-  "eskişehirde sahte plakalı araç sürücüye 140 bin lira ceza",
-  "burak özçivit traktöre bindi f1cileri bekleriz",
-  "arda gülerin frikik golü farklı dillerde coşkuyla anlatıldı",
-  "bitcoin ve ethereum kasımda değerlerinin dörtte birini kaybetti",
   "kahve fiyatlarında 4 ay üst üste düşüş kasımda yüzde 66 değer kaybetti",
   "aleksey batrakov için isler tersine döndü",
   "spotify wrapped 2026 yayınlandı müzik zevkinizi paylaşan ses ikiziniz belli oluyor",
@@ -4064,6 +4060,10 @@
   "küresel piyasalarda kritik hafta fed ve tcmb faiz kararlarını açıklayacak",
   "alpler değil yozgat kış mevsimi masalsı yüzünü çamlık milli parkında gösterdi",
   "41 yaşındaki kadının feci sonu tek motorlu uçaktan inerken hayatını kaybetti",
-  "istanbul balattaki fener rum lisesi ziyarete açıldı"
+  "istanbul balattaki fener rum lisesi ziyarete açıldı",
+  "dohada diplomasi trafiği bakan fidandan peş peşe görüşmeler",
+  "şara israille anlaşma şartını açıkladı",
+  "pezeşkiyan abd bunu ancak rüyasında görür",
+  "gaziantepte 15 saatte 6 bin tl toplayan dilenciyi zabıta yakaladı"
  ]
 }
