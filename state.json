@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/diyarbakirda-firin-ustalari-tisortle-calisiyor-h1587846",
-   "https://www.ensonhaber.com/cinli-teknoloji-devleri-butcelerini-nvidia-yerine-yerli-ciplere-kaydiriyor-h1587847",
    "https://www.ensonhaber.com/kasim-ayi-ihracat-rekoru-kirildi-h1587848",
    "https://www.ensonhaber.com/abdde-butce-pazarliginda-iran-operasyonlarina-odenek-sinirlamasi-gundemde-h1587849",
    "https://www.ensonhaber.com/kapi-kolu-bile-tutamaz-denilen-minik-mirac-azmiyle-herkesi-sasirtti-h1587850",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yagmur-atacanin-evlat-hasreti-kizi-icin-londraya-gitti-h1588340",
    "https://www.ensonhaber.com/hamilelik-anne-beynini-yillarca-surecek-sekilde-yeniden-yapilandiriyor-h1588341",
    "https://www.ensonhaber.com/donald-trump-duyurdu-michael-waltz-beyaz-saray-sozcusu-olacak-h1588342",
-   "https://www.ensonhaber.com/istanbul-ve-gumushanedeki-bazi-tasinmazlar-icin-acele-kamulastirma-karari-h1588343"
+   "https://www.ensonhaber.com/istanbul-ve-gumushanedeki-bazi-tasinmazlar-icin-acele-kamulastirma-karari-h1588343",
+   "https://www.ensonhaber.com/mukaddes-uc-aylar-10-aralikta-basliyor-97640-h1588344",
+   "https://www.ensonhaber.com/aleksey-batrakov-sakatligiyla-ilgili-soruya-yanit-verdi-h1588345"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681900-israil-eski-basbakani-bennet-israil-ordusundaki-cokusu-itiraf-etti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681901-demiryollarinda-113-milyon-engelli-yolcu-ucretsiz-seyahat-etti",
-   "https://www.haber7.com/medya/haber/3681902-kalbim-sana-emanette-raninin-basi-belada-kazadan-cikabilecek-mi",
    "https://www.haber7.com/dunya/haber/3681903-markalarin-calismaya-korktugu-manken-bella-hadid-gazze-icin-yeni-cagri-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3681904-macaristandan-turkiyeye-dogal-gaz-hamlesi-yeni-sozlesme-icin-tarih-verildi",
    "https://www.haber7.com/dunya/haber/3681906-yunan-basinindan-s-400-iddiasi-ankara-putini-ikna-etti-gozler-f-35-surecinde",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/seyahat/haber/3682349-sarikamis-kayak-merkezinde-sezon-renkli-goruntulerle-acildi",
    "https://www.haber7.com/guncel/haber/3682350-polis-ve-bekci-kiyafetlerinde-degisiklige-gidildi-yeni-duzenleme-resmi-gazetede",
    "https://www.haber7.com/dunya/haber/3682351-trump-duyurdu-beyaz-sarayin-yeni-sozcusu-belli-oldu",
-   "https://www.haber7.com/yasam/haber/3682359-meteoroloji-uzmani-tarih-verdi-istanbulda-kar-icin-kritik-gun-belli-oldu"
+   "https://www.haber7.com/yasam/haber/3682359-meteoroloji-uzmani-tarih-verdi-istanbulda-kar-icin-kritik-gun-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682358-avrupa-sanayisinin-kurtulus-recetesi-turkiye-bakan-kacirdan-dikkat-ceken-mesaj",
+   "https://www.haber7.com/guncel/haber/3682360-erbakan-ve-sabahattin-zaim-farkli-kulvarlarda-ayni-idealin-pesinde",
+   "https://www.haber7.com/dunya/haber/3682361-irakta-ne-oluyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,8 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "londrada tarihi müzayede 300 yıllık gümüş çorba kabı 159 milyon dolara satıldı",
-  "euro bölgesinde işsizlik son üç yılın zirvesinde işsiz sayısı 116 milyonu aştı",
   "emekli yunan amiral engolfopoulostan türkiyeye yönelik küstah tehditler",
   "adı süper lig devleriyle anılıyordu 4 yıl futboldan men edildi",
   "mersindeki uyuşturucu operasyonunda 19 kişi tutuklandı",
@@ -4052,6 +4050,8 @@
   "meteoroloji uzmanı tarih verdi istanbulda kar için kritik gün belli oldu",
   "avrupa sanayisinin kurtuluş reçetesi türkiye bakan kacırdan dikkat çeken mesaj",
   "erbakan ve sabahattin zaim farklı kulvarlarda aynı idealin peşinde",
-  "istanbul ve gümüşhanedeki bazı taşınmazlar için acele kamulaştırma kararı"
+  "istanbul ve gümüşhanedeki bazı taşınmazlar için acele kamulaştırma kararı",
+  "irakta ne oluyor",
+  "aleksey batrakov sakatlığıyla ilgili soruya yanıt verdi"
  ]
 }
