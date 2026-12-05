@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kocaelide-gorme-engelli-vatandasin-yardimina-kosan-otobus-soforu-kamerada-h1587974",
-   "https://www.ensonhaber.com/besiktasin-gundemindeydi-fares-ghedjemisin-menajeri-derbiyi-izledi-h1587975",
    "https://www.ensonhaber.com/ak-partide-mkyk-toplandi-h1587976",
    "https://www.ensonhaber.com/erzurumda-kangal-kral-koyun-surusune-yaklasan-bozayiyi-diger-kopeklerle-uzaklastirdi-h1587977",
    "https://www.ensonhaber.com/batmandaki-uyusturucu-operasyonunda-10-kisi-tutuklandi-h1587978",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/msb-gokturk-1-uydusunun-10-yilda-dunyanin-etrafinda-53-bin-400-tur-attigini-duyurdu-h1588469",
    "https://www.ensonhaber.com/mersin-aciklarinda-arizalanan-yelkenli-teknedeki-2-kisi-kurtarildi-h1588470",
    "https://www.ensonhaber.com/eskisehirde-kaza-tatbikatinda-gercegi-aratmayan-oyunculuk-h1588471",
-   "https://www.ensonhaber.com/murat-bardakci-10-ayda-diploma-alinmasi-emek-verenlere-hakarettir-h1588472"
+   "https://www.ensonhaber.com/murat-bardakci-10-ayda-diploma-alinmasi-emek-verenlere-hakarettir-h1588472",
+   "https://www.ensonhaber.com/hatayda-su-dolu-kuyuda-bogulan-nefese-veda-h1588473",
+   "https://www.ensonhaber.com/almanyadan-kabe-icin-yola-cikti-125-gun-sonra-kayseriye-geldi-h1588474"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682029-askeri-tatbikatta-facia-turkiyeden-suudi-arabistan-ve-suriyeye-taziye-mesaji",
    "https://www.haber7.com/guncel/haber/3682030-kilyostan-sevindiren-haber-karaya-oturan-gemide-10-denizci-sag-salim-kurtarildi",
    "https://www.haber7.com/guncel/haber/3682030-kilyostan-sevindiren-haber-sag-salim-kurtarildilar",
    "https://spor.haber7.com/turkiye-kupasi/haber/3682031-turkiye-kupasinda-sonuclar-ve-tur-atlayan-takimlar-buyuk-surprizler-var",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682482-alacati-ruzgar-enerjisi-santrali-yerli-turbinlerle-yenilendi",
    "https://www.haber7.com/siyaset/haber/3682484-huseyin-yayman-konyada-seslendi-2053-ve-2071e-genclerle-varacagiz",
    "https://ekonomi.haber7.com/ekonomi/haber/3682485-yalova-ihracatta-kendi-rekorunu-kirdi-1-milyar-149-milyon-dolar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682486-turkiyenin-savunma-sanayisi-devleri-samsuna-yoneldi-mke-roketsan-baykar"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682486-turkiyenin-savunma-sanayisi-devleri-samsuna-yoneldi-mke-roketsan-baykar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682487-12-metrelik-agaclardan-merdivenle-toplaniyor-litresi-bin-500-liradan-kapisiliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2564,13 +2564,6 @@
   ]
  },
  "recent_titles": [
-  "afra saraçoğlu doğum gününü afrikada kutladı",
-  "erzurumda araç buzdolabına uyuşturucu zulaladılar",
-  "emekli ve memurun beş aylık zam oranı belli oldu",
-  "wsj trump yakın çevresine hegsethin yerine kimin geçebileceğini sordu",
-  "milyonların gözü bu verideydi aralık ayı kira artış oranı belli oldu",
-  "1 kaşık yiyin kolesterolü etkili düşürüyor hızlıca söküp atıyor",
-  "okan buruk kulübeye geri dönüyor rizespor maçında 2 yıldız yok 4 isim sınırda",
   "wsj trump hegsethin yerine savunma bakanı arıyor",
   "süper ligde 14 hafta heyecanı yaşanacak",
   "sarıyerde gemide mahsur kalan mürettebatı tahliye çalışmaları devam ediyor",
@@ -4063,6 +4056,13 @@
   "yalova ihracatta kendi rekorunu kırdı 1 milyar 149 milyon dolar",
   "türkiyenin savunma sanayisi devleri samsuna yöneldi mke roketsan baykar",
   "murat bardakçı 10 ayda diploma alınması emek verenlere hakarettir",
-  "hatayda su dolu kuyuda boğulan nefese veda"
+  "hatayda su dolu kuyuda boğulan nefese veda",
+  "12 metrelik ağaçlardan merdivenle toplanıyor litresi bin 500 liradan kapışılıyor",
+  "çanakkalede feribot seferlerine fırtına engeli",
+  "serikte otomobil ile motosiklet çarpıştı 1 yaralı",
+  "valilik açıkladı sosyal medyada gündem olan heykel kaldırılıyor",
+  "almanyadan kabe için yola çıktı 125 gün sonra kayseriye geldi",
+  "emre sakçı dünya kısa kulvar yüzme şampiyonasında finale kaldı",
+  "galatasaraydan botaşa 30 sayılık fark"
  ]
 }
