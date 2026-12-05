@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/burdurda-esini-bicaklayan-kadin-gozaltinda-h1587886",
-   "https://www.ensonhaber.com/nevsehirde-buzlanma-kazaya-neden-oldu-h1587887",
    "https://www.ensonhaber.com/bitcoin-ve-ethereum-kasimda-degerlerinin-dortte-birini-kaybetti-h1587888",
    "https://www.ensonhaber.com/busra-develinin-davet-tarzi-begeni-topladi-h1587889",
    "https://www.ensonhaber.com/antalyada-okul-binasi-icin-sahte-deprem-raporu-hazirlayan-muhendis-tutuklandi-h1587890",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/hakan-fidan-turkiye-baris-ve-istikrar-icin-calisiyor-h1588380",
    "https://www.ensonhaber.com/bitliste-kar-kalinligi-10-santimetreye-ulasti-h1588381",
    "https://www.ensonhaber.com/arda-turandan-aslihan-dogan-turana-dogum-gunu-mesaji-h1588382",
-   "https://www.ensonhaber.com/izmir-aciklarinda-85-duzensiz-gocmen-yakalandi-h1588383"
+   "https://www.ensonhaber.com/izmir-aciklarinda-85-duzensiz-gocmen-yakalandi-h1588383",
+   "https://www.ensonhaber.com/orduda-tunelde-alev-alan-otomobil-yandi-h1588384",
+   "https://www.ensonhaber.com/dis-ticaret-denetimlerinde-186-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi-h1588385"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681943-cumhurbaskani-erdogan-ak-parti-3-aralik-dunya-engelliler-gunu-programinda-konusuyor",
    "https://spor.haber7.com/ikinci-lig/haber/3681944-1-ligde-haftanin-hakemleri-aciklandi",
    "https://www.haber7.com/teknoloji/haber/3681945-tum-dunyada-sifre-alarmi-yapay-zeka-neyi-kesfetti-kimse-tam-aciklamiyor-tek-cumle-hafife-almayin",
    "https://www.haber7.com/guncel/haber/3681946-iste-ece-unerin-siyah-poseti-muhasebeciden-carpici-itiraf-mahiroglunun-askeri-gibidir",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682405-genc-denizcilere-devlet-destegi",
    "https://www.haber7.com/3sayfa/haber/3682407-hatayda-kuyuya-duserek-can-veren-nefes-tekin-son-anlarinin-goruntuleri-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3682406-21-milyar-tllik-operasyon-cok-sayida-gozalti-var",
-   "https://spor.haber7.com/super-lig/haber/3682408-aston-villa-ve-fbahce-yapamadi-barcelonanin-yaptigini-rams-parkta-rizespor-da-basardi"
+   "https://spor.haber7.com/super-lig/haber/3682408-aston-villa-ve-fbahce-yapamadi-barcelonanin-yaptigini-rams-parkta-rizespor-da-basardi",
+   "https://www.haber7.com/guncel/haber/3682409-aracini-tamir-icin-birakti-hayatinin-sokunu-yasadi-30-gun-men-cezasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,11 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "maltepede istinat duvarı yağışa dayanamadı otomobil göçük altında kaldı",
-  "edirnede kar yağışı kazayı beraberinde getirdi iki otomobil çarpıştı",
-  "istanbul bahçelievlerde ilkokulun istinat duvarı çöktü",
-  "elazığda çatı yangını",
-  "real madrid 40 kazandı gollerden biri maçın oyuncusu seçilen arda gülerden geldi",
   "lüleburgazda narkotik ve komdan ortak operasyon 1 zanlı tutuklandı",
   "bakırköy 6 sulh hukuk mahkemesi",
   "erzincan 1 sulh hukuk mahkemesi hakimliği",
@@ -4052,6 +4047,11 @@
   "arda turandan aslıhan doğan turana doğum günü mesajı",
   "aston villa ve fbahçe yapamadı barcelonanın yaptığını rams parkta rizespor da başardı",
   "orduda tünelde alev alan otomobil yandı",
-  "koç fırtınası kutup girdabı bomba siklon gökyüzünün dilini ne kadar biliyoruz"
+  "koç fırtınası kutup girdabı bomba siklon gökyüzünün dilini ne kadar biliyoruz",
+  "aracını tamir için bıraktı hayatının şokunu yaşadı 30 gün men cezası",
+  "yerli mühimmatlar konya karapınardaki hedefleri tam isabetle vurdu",
+  "ikinci elde ömürlük tercih 400 bin kilometre barajını aşan araçlar listesi",
+  "dış ticaret denetimlerinde 186 milyar lira ek tahakkuk ve ceza uygulandı",
+  "adanada otomobilde uyuşturucu bulundu"
  ]
 }
