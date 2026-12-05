@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ece-erken-evine-gelen-dogal-gaz-faturasini-gorunce-cildirdi-otel-sanki-h1588049",
    "https://www.ensonhaber.com/istanbul-esenyurtta-silahli-kavgada-arac-ve-is-yerinde-hasar-olustu-h1588050",
    "https://www.ensonhaber.com/kar-satislari-ons-altini-3-bin-685-dolara-cekti-h1588051",
    "https://www.ensonhaber.com/erzincanda-112-personelinden-hayat-mesaisi-h1588052",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/vedat-muriqi-basaksehir-macinda-zoru-basardi-h1588546",
    "https://www.ensonhaber.com/emre-belozoglunun-cildirdigi-anlar-nuri-sahin-sakinlestirdi-h1588547",
    "https://www.ensonhaber.com/abd-ikinci-dunya-savasindan-sonra-ilk-kez-bir-mahkumu-kursuna-dizerek-idam-etti-h1588548",
-   "https://www.ensonhaber.com/istanbul-kucukcekmecede-silahli-saldiri-1-yarali-24424-h1588549"
+   "https://www.ensonhaber.com/istanbul-kucukcekmecede-silahli-saldiri-1-yarali-24424-h1588549",
+   "https://www.ensonhaber.com/goksel-gumusdag-galibiyeti-kacirdigimiz-icin-uzuluyorum-h1588550"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682076-piyasalar-sarsildi-kirmizi-alarm-verildi-200-milyar-dolar-buhar-oldu-acil-cagri",
-   "https://www.haber7.com/dunya/haber/3682077-hukumet-krizi-buyuyor-bennetti-kendi-milletvekilleri-terk-etti-bu-adam-delirmis",
    "https://www.haber7.com/guncel/haber/3682078-bakan-yumakli-mesai-arkadaslarimiza-yonelik-saldiriyi-kiniyorum",
    "https://www.haber7.com/siyaset/haber/3682079-anket-skandali-ortaya-cikti-teklifi-acikladi-para-verin-yuksek-gosterelim",
    "https://www.haber7.com/teknoloji/haber/3682080-devasa-nadir-element-kesfi-degeri-aciklandi-cumhurbaskani-subianto-gelecek-parlak",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/birinci-lig/haber/3682545-istanbul-derbisinde-tek-golle-kazandilar",
    "https://www.haber7.com/guncel/haber/3682546-bakan-fidan-iran-abd-muzakerelerinde-isleri-karistiran-ulkeyi-acikladi",
    "https://spor.haber7.com/super-lig/haber/3682547-nuri-sahinden-emre-belozoglu-sozleri",
-   "https://www.haber7.com/guncel/haber/3682548-alacak-meselesi-nedeniyle-arkadasini-oldurdu"
+   "https://www.haber7.com/guncel/haber/3682548-alacak-meselesi-nedeniyle-arkadasini-oldurdu",
+   "https://www.haber7.com/guncel/haber/3682546-bakan-fidan-iran-abd-muzakerelerinde-isleri-karistiran-ulkeyi-isaret-etti",
+   "https://www.haber7.com/guncel/haber/3682549-bakan-tekinde-imamoglunun-siparis-diplomasiyla-ilgili-kritik-detayi-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2567,9 +2567,6 @@
   ]
  },
  "recent_titles": [
-  "kerem kazazın türkiye ralli şampiyonasındaki üst üste üçüncü zaferi kutlandı",
-  "gökyüzünün ötesinde yeni cephe devletler yörüngede silahlanıyor",
-  "uyku apnesi tehlikesi",
   "şanlıurfa merkezli dolandırıcılık operasyonuna 11 tutuklama",
   "istanbulun barajları son 10 yılın zirvesinde",
   "edirnede 500e yakın mühendisin yetişmesine katkı sağladı",
@@ -4066,6 +4063,9 @@
   "emre belözoğlunun çıldırdığı anlar nuri şahin sakinleştirdi",
   "nuri şahin sakinleştirdi emre belözoğlu maç sonu çıldırdı",
   "abd ikinci dünya savaşından sonra ilk kez bir mahkumu kurşuna dizerek idam etti",
-  "istanbul küçükçekmecede silahlı saldırı 1 yaralı"
+  "istanbul küçükçekmecede silahlı saldırı 1 yaralı",
+  "bakan tekinde imamoğlunun sipariş diplomasıyla ilgili kritik detayı açıkladı",
+  "göksel gümüşdağ galibiyeti kaçırdığımız için üzülüyorum",
+  "istanbulda gecekondu yangını 1 ölü"
  ]
 }
