@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/guney-korede-eski-first-ladynin-5-yil-hapis-cezasi-onandi-h1587970",
    "https://www.ensonhaber.com/izmirde-sokak-ortasinda-bicaklanan-19-yasindaki-genc-hayatini-kaybetti-h1587971",
    "https://www.ensonhaber.com/denizlide-silah-ticareti-yapan-2-kisi-tutuklandi-h1587972",
    "https://www.ensonhaber.com/berkay-sengelin-olumune-neden-olan-firari-surucuye-5-yil-4-ay-hapis-h1587973",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/rojin-kabaisin-ailesi-feth-i-kabir-talebinde-bulunacak-h1588465",
    "https://www.ensonhaber.com/eskisehirde-kazada-yasamini-yitiren-berfinin-ailesi-cezaya-itiraz-etti-h1588466",
    "https://www.ensonhaber.com/bitliste-yuksekten-dusen-guvenlik-korucusu-hayatini-kaybetti-h1588467",
-   "https://www.ensonhaber.com/bilinc-kaybi-yasamisti-metecan-birsenin-son-durumu-belli-oldu-h1588468"
+   "https://www.ensonhaber.com/bilinc-kaybi-yasamisti-metecan-birsenin-son-durumu-belli-oldu-h1588468",
+   "https://www.ensonhaber.com/msb-gokturk-1-uydusunun-10-yilda-dunyanin-etrafinda-53-bin-400-tur-attigini-duyurdu-h1588469"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682019-sakatlanan-lamine-yamal-kabusu-yasadi-kaciracagi-maclar-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3682020-baskan-altay-buyuksehir-sorumlulugundaki-tum-yollari-acik-tutmak-icin-calisiyoruz",
-   "https://www.haber7.com/siyaset/haber/3682021-cumhurbaskani-erdoganin-duygusal-anlari-gozyaslarina-hakim-olamadi",
    "https://spor.haber7.com/galatasaray/haber/3682022-galatasarayda-surpriz-ayrilik-ocakta-veda-edilebilir",
    "https://www.haber7.com/dunya/haber/3682023-rusya-resmen-duyurdu-avrupada-alarm-iki-ulkede-tarihi-gelisme",
    "https://www.haber7.com/dunya/haber/3682024-abdde-kontrolden-cikan-ucak-evin-uzerine-cakildi-korkunc-kaza-ani-kamerada",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/teknoloji/haber/3682474-xiaomi-turkiyede-kablosuz-kulaklik-pazarinda-sevkiyat-lideri-oldu",
    "https://www.haber7.com/guncel/haber/3682475-ekrem-imamoglundan-belcikadan-aldigi-iddia-edilen-diplomaya-iliskin-ilk-aciklama",
    "https://www.haber7.com/teknoloji/haber/3682476-yilin-en-cok-konusulacak-telefonu-ortaya-cikti-iste-xiaomi-18in-performans-sonuclari",
-   "https://www.haber7.com/seyahat/haber/3682478-bitliste-tabloluk-manzara-suphan-dagi-ve-otucu-kugular-arin-golunde-bulustu"
+   "https://www.haber7.com/seyahat/haber/3682478-bitliste-tabloluk-manzara-suphan-dagi-ve-otucu-kugular-arin-golunde-bulustu",
+   "https://www.haber7.com/guncel/haber/3682477-kazada-yasamini-yitiren-berfinin-ailesi-cezaya-itiraz-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682479-abd-istihdaminda-surpriz-fren-fedin-plani-degisecek-mi",
+   "https://spor.haber7.com/super-lig/haber/3682480-diyarbakirda-zorlu-mac-amedspor-alanyaspor-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2564,7 +2564,6 @@
   ]
  },
  "recent_titles": [
-  "kasım ayı enflasyonu belli oldu",
   "fenerbahçe golcüsünü serie bde buldu",
   "son dakika tüik kasım ayı enflasyonunu açıkladı",
   "bitliste annesinin fedakarlığıyla engelleri aştı",
@@ -4063,6 +4062,7 @@
   "abd istihdamında sürpriz fren fedin planı değişecek mi",
   "bilinç kaybı yaşamıştı metecan birsenin son durumu belli oldu",
   "msb göktürk1 uydusunun 10 yılda dünyanın etrafında 53 bin 400 tur attığını duyurdu",
-  "anthropic yatırımcısından yapay zeka uyarısı insanlığın yok oluşu birkaç yıl içinde mümkün"
+  "anthropic yatırımcısından yapay zeka uyarısı insanlığın yok oluşu birkaç yıl içinde mümkün",
+  "diyarbakırda zorlu maç amedspor  alanyaspor  canli"
  ]
 }
