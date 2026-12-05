@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/adanada-15-yasindaki-surucunun-karistigi-kazada-6-aylik-bebek-vefat-etti-h1588007",
    "https://www.ensonhaber.com/istanbulda-karaya-oturan-gemide-mahsur-kalan-murettebat-kurtarildi-h1588008",
    "https://www.ensonhaber.com/burhanettin-duran-suriye-turkmen-meclisi-baskani-bir-araya-geldi-h1588009",
    "https://www.ensonhaber.com/tekirdagda-otomobil-kamyonete-carpti-1-olu-2-yarali-h1588010",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/chelsea-liverpoola-3-atti-h1588501",
    "https://www.ensonhaber.com/igdirda-gocmen-kacakciligi-operasyonu-h1588502",
    "https://www.ensonhaber.com/kocaelideki-operasyonda-20-ton-etil-alkol-ele-gecirildi-h1588503",
-   "https://www.ensonhaber.com/amed-sportif-faaliyetler-ile-alanyaspor-yenisemedi-h1588504"
+   "https://www.ensonhaber.com/amed-sportif-faaliyetler-ile-alanyaspor-yenisemedi-h1588504",
+   "https://www.ensonhaber.com/bahcesehir-koleji-aliaga-petkimsporu-yendi-65902-h1588505"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3682054-fenerbahce-4-yillik-seriyi-bozdu-10-sayi-farkla-kazandi",
    "https://spor.haber7.com/basketbol/haber/3682055-anadolu-efes-evinde-1-sayiyla-kaybetti",
    "https://www.haber7.com/dunya/haber/3682056-esedin-eski-danismani-tumgeneral-hasan-fransada-gozaltina-alindi",
    "https://www.haber7.com/dunya/haber/3682057-komsuda-panik-havasi-olumcul-bir-tehlike-diyerek-duyurdular",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682509-pezeskiyan-abd-bunu-ancak-ruyasinda-gorur",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682510-manchester-uniteda-kendi-taraftarindan-akilalmaz-tepki-mac-ertelendi",
    "https://www.haber7.com/3sayfa/haber/3682511-gaziantepte-15-saatte-6-bin-tl-toplayan-dilenciyi-zabita-yakaladi",
-   "https://www.haber7.com/dunya/haber/3682512-abd-ordusunda-akilalmaz-hata-irandan-bomba-f-16-iddiasi"
+   "https://www.haber7.com/dunya/haber/3682512-abd-ordusunda-akilalmaz-hata-irandan-bomba-f-16-iddiasi",
+   "https://spor.haber7.com/super-lig/haber/3682480-amedsporu-kendi-sahasinda-ipten-ballet-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2565,12 +2565,6 @@
   ]
  },
  "recent_titles": [
-  "bağcılarda alzheimer hastası kadın spor salonunu iş yeri sanarak yeniden hayata bağlandı",
-  "fiba kadınlar avrupa liginde türk takımlarının 2 turdaki rakipleri belirlendi",
-  "abdde fort hood saldırganı 5 aralıkta kurşuna dizilerek idam edilecek",
-  "helin elveren teklifleri kabul etmiyor kendimi yıpratmak istemiyorum",
-  "afra saraçoğlu 29 yaşını afrikada kutladı kabile üyeleri ile dans etti",
-  "istanbuldan memlekete dönüş başlayabilir binlerce kişiye iş kapısı açılacak",
   "son dakika dursun özbekten israile filistin resti türkiyenin davasıdır",
   "trabzonda beton dubaları aşarak karşı şeride geçen otomobilin kaza anı kamerada",
   "zach lavine sakatlığı nedeniyle birkaç hafta parkelerden uzak kalacak",
@@ -4064,6 +4058,12 @@
   "iğdırda göçmen kaçakçılığı operasyonu",
   "kocaelideki operasyonda 20 ton etil alkol ele geçirildi",
   "abd ordusunda akılalmaz hata irandan bomba f16 iddiası",
-  "amed sportif faaliyetler ile alanyaspor yenişemedi"
+  "amed sportif faaliyetler ile alanyaspor yenişemedi",
+  "amedsporu kendi sahasında ipten ballet aldı",
+  "bahçeşehir koleji aliağa petkimsporu yendi",
+  "muğlada u19 maçında kavga saha savaş alanına döndü",
+  "manisa fk  bandırmaspor maçında gol sesi çıkmadı",
+  "başakşehir  fenerbahçe maçının ilk 11leri",
+  "kırıkkalenin karakeçili belediye başkanı hüseyin özçelik ve iki yakını tutuklandı"
  ]
 }
