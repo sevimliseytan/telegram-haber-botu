@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3682002-sivassporda-futbolcular-3-gun-sonra-antrenmana-ciktilar",
    "https://www.haber7.com/seyahat/haber/3682003-unlu-doga-harikasinda-buyuleyici-manzaralar-golcuk-tabiat-parki-gorsel-solen-sunuyor",
    "https://www.haber7.com/guncel/haber/3681992-ak-partiden-fon-aciklamasi-fon-dolandiricilari-bedel-odeyecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3682005-abdde-issizlik-maasi-basvurulari-azaldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682458-erdogani-duygulandiran-kucuk-meryemin-huzun-dolu-hikayesi-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3682460-24-ilde-operasyon-105-gocmen-kacakcisi-tutuklandi",
    "https://spor.haber7.com/super-lig/haber/3682461-super-ligde-korkutan-anlar-camara-sedyeyle-sahadan-cikarildi-omzunda-cikik-suphesi",
-   "https://www.haber7.com/seyahat/haber/3682462-kayserinin-500-yillik-dogal-buzdolaplari-kisa-hazirlaniyor"
+   "https://www.haber7.com/seyahat/haber/3682462-kayserinin-500-yillik-dogal-buzdolaplari-kisa-hazirlaniyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682434-bakan-bolat-kuresel-ticarette-donusum-hiz-kazaniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2008,7 +2008,6 @@
    "https://www.mynet.com/magazin/melike-sahin-anneligin-tadini-cikariyor-oglu-robin-ile-yeni-kare-130100608377"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/opec-toplantisi-bugun-ne-bekleniyor-1110670737.html",
    "https://anlatilaninotesi.com.tr/20261129/hegseth-karakasta-abd-ile-venezuela-arasinda-askeri-isbirligi-anlasmasi-1110670858.html",
    "https://anlatilaninotesi.com.tr/20261129/rus-ordusu-adim-adim-ilerliyor-dnepropetrovsk-bolgesinde-bir-yerlesim-daha-rus-askerlerin-1110671046.html",
    "https://anlatilaninotesi.com.tr/20261129/sibiryadan-geldi-istanbulda-etkili-oluyor-firtina-ve-yagis-sebebiyle-bazi-seferler-iptal-edildi-1110671808.html",
@@ -2507,7 +2506,8 @@
    "https://anlatilaninotesi.com.tr/20261205/sofradaki-tehlikeye-dikkat-maydanoz-saniliyor-bakanlik-nasil-ayirt-edilecegini-acikladi-1110829883.html",
    "https://anlatilaninotesi.com.tr/20261205/lavrov-doha-forumuna-katiliyor-1110830286.html",
    "https://anlatilaninotesi.com.tr/20261205/islak-mendil-artik-talep-uzerine-verilecek-tek-kullanimlik-plastiklerde-yeni-donem-1110830408.html",
-   "https://anlatilaninotesi.com.tr/20261205/signalgate-skandaliyla-gundeme-gelmisti-trumpin-yeni-beyaz-saray-sozcusu-mike-waltz-kimdir--1110831094.html"
+   "https://anlatilaninotesi.com.tr/20261205/signalgate-skandaliyla-gundeme-gelmisti-trumpin-yeni-beyaz-saray-sozcusu-mike-waltz-kimdir--1110831094.html",
+   "https://anlatilaninotesi.com.tr/20261205/eski-esine-ve-ailesine-servet-harcadi-bosandiktan-sonra-olduruldu-uc-kisi-suclu-bulundu-1110832428.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2563,9 +2563,6 @@
   ]
  },
  "recent_titles": [
-  "kombiyi açmadı eşine harçlık vermedi yargıtay cimri kocayı tam kusurlu buldu",
-  "antik mısır şehrinin altında gizemli bir yapı tespit edildi",
-  "bursada otomobil takla attı  2 yaralı",
   "marketlerden poşetlere zam talebi fiyatı yüzde 200 artsın",
   "arjantinli tarihçi kleimans avrupalı liderler rusya konusunda tarihten ders almıyor",
   "irakta kamu malını yağmalayanlar teşhir edilecek",
@@ -4062,6 +4059,9 @@
   "kayserinin 500 yıllık doğal buzdolapları kışa hazırlanıyor",
   "türkiye mezunlarının yüzde 90ından fazlası kırgızistanda kendi işini kurdu",
   "mehmet şimşek her şeyi fonla ilişkilendirmek son dönemde moda",
-  "melike şahin anneliğin tadını çıkarıyor oğlu robin ile yeni kare"
+  "melike şahin anneliğin tadını çıkarıyor oğlu robin ile yeni kare",
+  "bakan bolat küresel ticarette dönüşüm hız kazanıyor",
+  "chery aralık 2026 fiyat listesi tiggo 7de fiyatlar düştü",
+  "eski eşine ve ailesine servet harcadı boşandıktan sonra öldürüldü üç kişi suçlu bulundu"
  ]
 }
