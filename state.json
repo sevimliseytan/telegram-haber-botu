@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mehmet-simsek-kira-enflasyonu-son-30-aydir-kesintisiz-geriliyor-h1587881",
    "https://www.ensonhaber.com/antalyada-silahli-kuyumcu-soygunu-guvenlik-kamerasina-yansidi-h1587882",
    "https://www.ensonhaber.com/msb-haftalik-basin-bilgilendirme-toplantisi-duzenledi-19766-h1587883",
    "https://www.ensonhaber.com/abdde-camiye-saldiri-kuran-i-kerim-yakip-girisine-domuz-lesleri-biraktilar-h1587884",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/almanyadaki-opel-fabrikasinda-cinli-otomobiller-uretilebilir-h1588375",
    "https://www.ensonhaber.com/bilecikte-guvenlik-seridini-kullanan-suruculer-pes-dedirtti-h1588376",
    "https://www.ensonhaber.com/istanbulda-iki-cuval-odun-calan-sahis-kamerada-h1588377",
-   "https://www.ensonhaber.com/supurgeyi-acinca-kotu-koku-geliyorsa-cozumu-basit-bir-cay-kasigi-dokmek-yetiyor-h1588378"
+   "https://www.ensonhaber.com/supurgeyi-acinca-kotu-koku-geliyorsa-cozumu-basit-bir-cay-kasigi-dokmek-yetiyor-h1588378",
+   "https://www.ensonhaber.com/davut-gulden-kar-tatili-acikalamasi-su-an-oyle-bir-sey-yok-h1588379"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681918-bu-hataya-dusmeyin-kanseri-ilerletiyor-olumcul-riski-2-katina-cikariyor",
-   "https://www.haber7.com/yasam/haber/3681836-tuketenler-dikkat-8-buyuk-tehlike-birden-cikti-vucuda-zarar-veriyor",
-   "https://www.haber7.com/guncel/haber/3681937-odtu-ve-bogazicinin-ardindan-galatasaray-universitesinden-vub-hamlesi",
-   "https://www.haber7.com/guncel/haber/3681938-tekirdagda-endiselendiren-manzara-deniz-metrelerce-geri-cekildi",
    "https://spor.haber7.com/spor/haber/3681939-erzurumun-gulen-yuzu-dadas-mamonun-hayalini-bakan-ciftci-gerceklestirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681940-bakan-yumaklidan-406-kisilik-alim-mujdesi-personel-hangi-teskilatlarda-gorev-yapacak",
    "https://spor.haber7.com/avrupa-ligleri/haber/3681941-manchester-united-taninmaz-halde-11-mactir-galibiyetleri-yok-dusme-hattindalar",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682398-yasli-ve-engelli-ayliklari-hesaplara-yatiyor-aralik-ayinda-94-milyar-tl-odeme",
    "https://ekonomi.haber7.com/ekonomi/haber/3682399-kredi-karti-harcamalari-duraksadi",
    "https://www.haber7.com/guncel/haber/3682400-amasyada-bedelli-askerlik-turizmi-yil-boyunca-200-binden-fazla-ziyaretci-geldi",
-   "https://www.haber7.com/guncel/haber/3682400-amasyada-bedelli-askerlik-turizmi-yil-boyu-ziyaretci-sayisi-rekor-kirdi"
+   "https://www.haber7.com/guncel/haber/3682400-amasyada-bedelli-askerlik-turizmi-yil-boyu-ziyaretci-sayisi-rekor-kirdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682403-turkiyeden-cevre-icin-tarihi-karar",
+   "https://www.haber7.com/dunya/haber/3682402-bakan-fidan-yeni-bir-savas-gormek-istemiyoruz",
+   "https://www.haber7.com/dunya/haber/3682401-hollande-putin-kimyasal-silahi-esed-degil-muhalifler-yerlestirdi-dedi",
+   "https://www.haber7.com/guncel/haber/3682404-devlet-bahceli-kadinlarimiz-milli-hayatin-esit-saygin-ve-aktif-mensuplaridir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,8 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "macronburnham görüşmesine atfedilen dökümde orbana yönelik operasyon sözleri",
-  "bakan ersoy içişleri bakanı çiftçi ve konya heyetini ağırladı",
   "real madrid deplasmanda real sociedadı farklı geçti arda güler şov yaptı",
   "sakaryada kaçak ve sahte alkol operasyonu 5 gözaltı",
   "abdde silahlı saldırı 2 çocuk ve 1 polis öldü",
@@ -4052,6 +4050,8 @@
   "hollande putin kimyasal silahı esed değil muhalifler yerleştirdi dedi",
   "süpürgeyi açınca kötü koku geliyorsa çözümü basit bir çay kaşığı dökmek yetiyor",
   "davut gülden kar tatili açıkalaması şu an öyle bir şey yok",
-  "istanbulda okullar tatil olacak mı vali gülden kar yağışı açıklaması"
+  "istanbulda okullar tatil olacak mı vali gülden kar yağışı açıklaması",
+  "devlet bahçeli kadınlarımız milli hayatın eşit saygın ve aktif mensuplarıdır",
+  "genç denizcilere devlet desteği"
  ]
 }
