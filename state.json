@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-okul-binasi-icin-sahte-deprem-raporu-hazirlayan-muhendis-tutuklandi-h1587890",
-   "https://www.ensonhaber.com/hurmuz-bogazinda-bir-petrol-tankeri-daha-mayina-carpti-h1587891",
    "https://www.ensonhaber.com/dursun-ozbekten-ali-sansalana-kart-tepkisi-h1587892",
    "https://www.ensonhaber.com/suc-orgutu-elebasi-alaettin-onur-cavusoglu-sirbistanda-yakalandi-turkiyeye-getiriliyor-h1587893",
    "https://www.ensonhaber.com/valve-steam-next-festi-iptal-etti-sebep-oyun-basvurularindaki-patlama-h1587894",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/orduda-tunelde-alev-alan-otomobil-yandi-h1588384",
    "https://www.ensonhaber.com/dis-ticaret-denetimlerinde-186-milyar-lira-ek-tahakkuk-ve-ceza-uygulandi-h1588385",
    "https://www.ensonhaber.com/adanada-otomobilde-uyusturucu-bulundu-h1588386",
-   "https://www.ensonhaber.com/hatayda-serada-hint-keneviri-ureten-aile-yakalandi-h1588387"
+   "https://www.ensonhaber.com/hatayda-serada-hint-keneviri-ureten-aile-yakalandi-h1588387",
+   "https://www.ensonhaber.com/lula-da-silva-trump-ve-netanyahunun-secimlerde-kaybetmesinden-memnun-h1588388",
+   "https://www.ensonhaber.com/orduda-luks-arac-alev-alev-yandi-h1588389"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3681946-iste-ece-unerin-siyah-poseti-muhasebeciden-carpici-itiraf-mahiroglunun-askeri-gibidir",
-   "https://www.haber7.com/yasam/haber/3656672-evde-bu-ilaclardan-varsa-hemen-cope-atin-ustune-basa-basa-uyardilar",
    "https://www.haber7.com/guncel/haber/3681943-cumhurbaskani-erdogandan-3-aralik-dunya-engelliler-gununde-onemli-mesajlar",
    "https://www.haber7.com/dunya/haber/3681949-israilli-bakan-duyurdu-5ten-fazla-yeni-ulkeyle-gizli-is-birligi-kurduk",
    "https://spor.haber7.com/fenerbahce/haber/3681951-fenerbahcenin-kasasindan-35-milyon-euro-cikti-simdi-gozler-transferlerde-iste-adaylar",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3682408-aston-villa-ve-fbahce-yapamadi-barcelonanin-yaptigini-rams-parkta-rizespor-da-basardi",
    "https://www.haber7.com/guncel/haber/3682409-aracini-tamir-icin-birakti-hayatinin-sokunu-yasadi-30-gun-men-cezasi",
    "https://www.haber7.com/guncel/haber/3682410-yerli-muhimmatlar-konya-karapinardaki-hedefleri-tam-isabetle-vurdu",
-   "https://www.haber7.com/otomobil/haber/3682411-ikinci-elde-omurluk-tercih-400-bin-kilometreye-kadar-sanayi-yolu-gormuyorlar"
+   "https://www.haber7.com/otomobil/haber/3682411-ikinci-elde-omurluk-tercih-400-bin-kilometreye-kadar-sanayi-yolu-gormuyorlar",
+   "https://www.haber7.com/dunya/haber/3682412-kirmizi-bandajlilarin-eski-lideriydi-suriyeli-sehit-komutanin-yemin-ettigi-goruntuler",
+   "https://www.haber7.com/guncel/haber/3682413-tunelde-korkutan-yangin-alev-alev-yandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,12 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "denizli 8 asliye hukuk mahkemesi hakimliği",
-  "tavas sulh hukuk mahkemesi",
-  "istanbul 1 asliye hukuk mahkemesi",
-  "ordu 1 sulh hukuk mahkemesi",
-  "bartın 3 asliye hukuk mahkemesi",
-  "kayseri sulh hukuk mahkemeleri satış memurluğu",
   "develi sulh hukuk mah satış memurluğu",
   "bünyan sulh hukuk mahkemesi",
   "iran abd uluslararası hukuku ihlal ediyor",
@@ -4052,6 +4046,12 @@
   "kırmızı bandajlıların eski lideriydi suriyeli şehit komutanın yemin ettiği görüntüler",
   "hatayda serada hint keneviri üreten aile yakalandı",
   "lula da silva trump ve netanyahunun seçimlerde kaybetmesinden memnun",
-  "icra takibi yoktu 11 kez mesaj geldi yargıtay son noktayı koydu"
+  "icra takibi yoktu 11 kez mesaj geldi yargıtay son noktayı koydu",
+  "tünelde korkutan yangın alev alev yandı",
+  "türk savunma sanayiinden güneydoğu asya hamlesi endonezya ve malezyada 3 ofis açıldı",
+  "orduda lüks araç alev alev yandı",
+  "istanbulda hafriyat kamyonunda yola künk düştü",
+  "antalyada ters dönen otomobilden burnu bile kanamadan çıktı",
+  "ordunun yaylaları beyaza büründü"
  ]
 }
