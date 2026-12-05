@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-3-aralik-dunya-engelliler-gunu-programinda-konusuyor-h1587946",
-   "https://www.ensonhaber.com/hamilelik-sorulari-kizdirdi-derya-sonsoydan-kilo-aciklamasi-h1587947",
    "https://www.ensonhaber.com/doga-koruma-ve-milli-parklar-genel-mudurlugune-406-personel-alinacak-h1587948",
    "https://www.ensonhaber.com/istanbulda-yangina-uykuda-yakalandi-h1587949",
    "https://www.ensonhaber.com/savunma-ve-havacilik-ihracatinda-kasim-artisi-yuzde-66-h1587950",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/adiyamanda-10-yasindaki-cocuga-kopek-saldirdi-h1588441",
    "https://www.ensonhaber.com/24-ilde-gocmen-kacakciligi-operasyonu-121-organizator-yakalandi-h1588442",
    "https://www.ensonhaber.com/once-kendi-evi-icin-yapti-sonra-satisa-basladi-urettigi-sabunlarla-paraya-para-demiyor-h1588443",
-   "https://www.ensonhaber.com/sinopta-firtina-agaci-devirdi-yol-trafige-kapandi-h1588444"
+   "https://www.ensonhaber.com/sinopta-firtina-agaci-devirdi-yol-trafige-kapandi-h1588444",
+   "https://www.ensonhaber.com/bursa-uludagda-drift-atan-surucuye-140-bin-tl-ceza-verildi-h1588445",
+   "https://www.ensonhaber.com/nesibe-aydin-okullari-kadin-basketbol-takimi-zoesha-smithi-transfer-etti-h1588446"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3681993-turkiyenin-f-35-tedariki-atinayi-karistirdi-yunanistandan-baskentte-siginak-karari",
-   "https://www.haber7.com/dunya/haber/3681994-putinden-selamun-aleykum-diyen-ozbek-lider-saida-mirziyoyevaya-aleykum-selam",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681996-ihracatta-tarihi-rekor-kirildi-kasim-ayinda-246-milyar-dolara-ulasti",
-   "https://spor.haber7.com/fenerbahce/haber/3681995-deplasman-yasagi-kalkti-fenerbahce-trabzonspor-macinda-15-yillik-hasret-bitecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3681997-bakan-kacir-yillik-mal-ihracatinda-2877-milyar-dolara-ulasarak-rekor-kirdik",
    "https://www.haber7.com/guncel/haber/3681992-son-dakika-ak-parti-sozcusu-omer-celikten-son-dakika-aciklamalar",
    "https://www.haber7.com/guncel/haber/3681998-3-kilo-altin-calan-kaskli-soyguncular-konyada-yakalandi-goruntuler-ortaya-cikti",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682448-avrupanin-en-yogun-10-havalimanindan-3u-turkiyede",
    "https://www.haber7.com/dunya/haber/3682449-yunan-lobisinden-turkiyeye-f-35-satisini-engelleme-girisimi",
    "https://www.haber7.com/siyaset/haber/3682451-ahmet-buyukgumus-terorle-mucadelede-kararlilik-yeni-kalkinma-donemini-baslatacak",
-   "https://www.haber7.com/guncel/haber/3682450-turkusuyle-cumhurbaskani-erdogani-duygulandirmisti-kucuk-meryemin-hikayesi-yurek-burktu"
+   "https://www.haber7.com/guncel/haber/3682450-turkusuyle-cumhurbaskani-erdogani-duygulandirmisti-kucuk-meryemin-hikayesi-yurek-burktu",
+   "https://www.haber7.com/guncel/haber/3682452-istanbul-merkezli-10-ilde-suc-orgutlerine-operasyon-4u-cocuk-13-supheli-gozaltinda",
+   "https://www.haber7.com/kultur/haber/3682453-dogu-anadolunun-kultur-inanc-ve-dogasi-firatin-kutsal-izleri-rotasiyla-kesfediliyor",
+   "https://www.haber7.com/siyaset/haber/3682454-mhpli-buyukataman-terorsuz-turkiye-ile-ic-cephemiz-saglamlasti",
+   "https://www.haber7.com/siyaset/haber/3682455-akkadin-akademide-yeni-donem-perspektif-egitimleriyle-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2561,10 +2561,6 @@
   ]
  },
  "recent_titles": [
-  "isviçrede eriyen buzul 70 yıllık gizemi gün yüzüne çıkardı",
-  "yine kaybettiler manchester united küme düşme hattına",
-  "suudi arabistanda işler iyi gitmiyor petrol gelirleri azaldı",
-  "istanbulda kaçak geçiş için estetik iddiası 3 kişi gözaltında",
   "bmw aralık 2026 fiyat listesi açıklandı 5 serisine zam geldi",
   "yunanistanda türkiye paniği apar topar suudi arabistanı aradı",
   "süper kupa 2026 maç takvimi maçlar ne zaman nerede oynanacak",
@@ -4060,6 +4056,10 @@
   "doğu anadolunun kültür inanç ve doğası fıratın kutsal izleri rotasıyla keşfediliyor",
   "mhpli büyükataman terörsüz türkiye ile iç cephemiz sağlamlaştı",
   "sinopta fırtına ağacı devirdi yol trafiğe kapandı",
-  "bursa uludağda drift atan sürücüye 140 bin tl ceza verildi"
+  "bursa uludağda drift atan sürücüye 140 bin tl ceza verildi",
+  "akkadın akademide yeni dönem perspektif eğitimleriyle başladı",
+  "nesibe aydın okulları kadın basketbol takımı zoesha smithi transfer etti",
+  "cumhurbaşkanı erdoğanı duygulandıran meryemin yürek burkan hikayesi",
+  "bursada gece yarısı kanlı kavga"
  ]
 }
