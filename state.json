@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/zach-lavine-sakatligi-nedeniyle-birkac-hafta-parkelerden-uzak-kalacak-h1587864",
-   "https://www.ensonhaber.com/achraf-hakimi-ust-uste-2-kez-afrikanin-en-iyi-oyuncusu-oldu-h1587866",
-   "https://www.ensonhaber.com/ethnos-ankara-s-400lerin-devri-icin-putini-ikna-etti-h1587867",
    "https://www.ensonhaber.com/aym-7-partinin-225-bin-liralik-mal-varliginin-hazineye-irat-kaydedilmesine-karar-verdi-h1587865",
    "https://www.ensonhaber.com/dursun-ozbek-filistin-davasi-turkiyenin-davasi-h1587868",
    "https://www.ensonhaber.com/galatasaray-ile-rizespor-ligde-49-randevuda-h1587869",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/karsta-boz-ayinin-kar-sovu-poz-ustune-poz-verdi-h1588358",
    "https://www.ensonhaber.com/bu-yil-amasyada-50-bin-kisi-bedelli-askerlik-yapti-h1588359",
    "https://www.ensonhaber.com/kremlinden-g20-karari-putinin-yerine-lavrov-gidecek-h1588360",
-   "https://www.ensonhaber.com/vana-11-ayda-788-bin-471-iranli-turist-geldi-h1588361"
+   "https://www.ensonhaber.com/vana-11-ayda-788-bin-471-iranli-turist-geldi-h1588361",
+   "https://www.ensonhaber.com/denizlide-davulcu-kendilerine-yardima-kalan-genci-14-bicak-darbesiyle-oldurdu-h1588362",
+   "https://www.ensonhaber.com/besiktasin-transfer-etmek-istedigi-dodi-lukebakio-icin-benficadan-yanit-h1588363",
+   "https://www.ensonhaber.com/antalyada-simit-firininda-cikan-yangini-itfaiye-sondurdu-h1588364"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-sakin-yapmayin-kanseri-ilerletiyor-olumcul-risk-saciyor",
-   "https://spor.haber7.com/fenerbahce/haber/3681919-fenerbahcenin-yildizi-protestolara-onlem-aldi-adimi-anons-etmeyin",
    "https://www.haber7.com/dunya/haber/3681920-magazada-kilik-degistirip-hirsizlik-yapiyorlar-basortusu-ve-carsafi-alet-ediyorlar",
    "https://www.haber7.com/guncel/haber/3681921-imamogluna-2-diploma-sorusturmasi-belcikaya-19-soru-sorulacak",
    "https://www.haber7.com/otomobil/haber/3681922-2026da-en-cok-satan-10-otomobil-belli-oldu-11-aylik-rakamlar-aciklandi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3682378-gizli-sivil-toplantiya-bomba-meksikada-karteller-cigirindan-cikti",
    "https://spor.haber7.com/super-lig/haber/3682380-seri-surecek-mi-basaksehir-fenerbahce-muhtemel-11ler",
    "https://www.haber7.com/medya/haber/3682382-kim-milyoner-olmak-isterde-ilk-soruda-elendi-soruya-itiraz-etti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682383-turkiyenin-dev-tunelinden-rekor-gecis-6-milyon-345-bin-arac-kullandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682383-turkiyenin-dev-tunelinden-rekor-gecis-6-milyon-345-bin-arac-kullandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682384-nvidia-uc-aylik-finansal-raporunu-zamaninda-sunamayacagini-acikladi",
+   "https://www.haber7.com/guncel/haber/3682385-sariyerde-aslan-goruldu-mu-istanbul-valisi-gul-son-noktayi-koydu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,11 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "putin ermenistan aynı anda hem abye hem de aebye üye olamaz",
-  "7 saniyede gelen ölüm hindistanda yaşlı sürücüden acı haber",
-  "türkiye suriye ve ürdünden ulaştırma alanında ortaklık anlaşması",
-  "bakan işıkhandan asgari ücret görüşmelerine ilişkin açıklama",
-  "taha akgül imzayı attı gazzedeki sporcular için güreşte iş birliği adımı",
   "abdullah özdemir ak partiye katılacak ilçeler olabilir",
   "çanakkale ve konyanın bazı ilçelerinde okullar tatil edildi",
   "izmirde daire dolandırıcılığı 3 tutuklama",
@@ -4052,6 +4047,11 @@
   "vana 11 ayda 788 bin 471 iranlı turist geldi",
   "denizlide davulcu kendilerine yardıma kalan genci 14 bıçak darbesiyle öldürdü",
   "beşiktaşın transfer etmek istediği dodi lukebakio için benficadan yanıt",
-  "antalyada simit fırınında çıkan yangını itfaiye söndürdü"
+  "antalyada simit fırınında çıkan yangını itfaiye söndürdü",
+  "sarıyerde aslan görüldü mü istanbul valisi gül son noktayı koydu",
+  "ssk ve bağkur borcu olanlar dikkat yapılandırma getirildi",
+  "esenler belediyesi kar yağışına hazır",
+  "2027 ramazan ayı ne zaman başlıyor ilk sahur ve ramazan bayramı tarihi",
+  "sezon bitmeden galatasarayı şampiyon ilan etti nihat kahveciden hayırlı olsun mesajı"
  ]
 }
