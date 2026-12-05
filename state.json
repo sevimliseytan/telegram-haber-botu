@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonda-beton-dubalari-asarak-karsi-seride-gecen-otomobilin-kaza-ani-kamerada-h1587863",
    "https://www.ensonhaber.com/zach-lavine-sakatligi-nedeniyle-birkac-hafta-parkelerden-uzak-kalacak-h1587864",
    "https://www.ensonhaber.com/achraf-hakimi-ust-uste-2-kez-afrikanin-en-iyi-oyuncusu-oldu-h1587866",
    "https://www.ensonhaber.com/ethnos-ankara-s-400lerin-devri-icin-putini-ikna-etti-h1587867",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/gazzede-12-cadir-kampi-sular-altinda-kaldi-h1588357",
    "https://www.ensonhaber.com/karsta-boz-ayinin-kar-sovu-poz-ustune-poz-verdi-h1588358",
    "https://www.ensonhaber.com/bu-yil-amasyada-50-bin-kisi-bedelli-askerlik-yapti-h1588359",
-   "https://www.ensonhaber.com/kremlinden-g20-karari-putinin-yerine-lavrov-gidecek-h1588360"
+   "https://www.ensonhaber.com/kremlinden-g20-karari-putinin-yerine-lavrov-gidecek-h1588360",
+   "https://www.ensonhaber.com/vana-11-ayda-788-bin-471-iranli-turist-geldi-h1588361"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/diger-branslar/haber/3681912-kerem-kazazin-turkiye-ralli-sampiyonasindaki-ust-uste-ucuncu-zaferi-kutlandi",
-   "https://www.haber7.com/dunya/haber/3681913-gokyuzunun-otesinde-yeni-cephe-devletler-yorungede-silahlaniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681914-turk-is-asgari-ucret-icin-toplaniyor-gorusmelere-katilacaklar-mi",
-   "https://www.haber7.com/kultur/haber/3681915-kuzey-egeyi-dunyaya-tanitacak-go-turkiye-mini-dizisi-tell-me-troy-izleyiciyle-bulustu",
-   "https://spor.haber7.com/basketbol/haber/3681916-adem-bonadan-double-double-76ers-16-sayi-farkla-kazandi",
-   "https://spor.haber7.com/spor/haber/3681917-emre-belozoglunun-eyupsultandaki-sabah-namazi-sonrasi-gelenegi",
    "https://www.haber7.com/yasam/haber/3681918-bu-hatayi-sakin-yapmayin-kanseri-ilerletiyor-olumcul-risk-saciyor",
    "https://spor.haber7.com/fenerbahce/haber/3681919-fenerbahcenin-yildizi-protestolara-onlem-aldi-adimi-anons-etmeyin",
    "https://www.haber7.com/dunya/haber/3681920-magazada-kilik-degistirip-hirsizlik-yapiyorlar-basortusu-ve-carsafi-alet-ediyorlar",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3682374-yukselen-turkiyenin-guc-kodlari",
    "https://ekonomi.haber7.com/ekonomi/haber/3682375-ticaret-bakanligi-dugmeye-basti-11-ayda-186-milyar-liralik-ceza-karari",
    "https://www.haber7.com/guncel/haber/3682376-konyada-dev-uyusturucu-operasyonu-26-supheli-tutuklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682381-zuber-atistirmalik-pazarinda-urun-yelpazesini-genisletiyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682381-zuber-atistirmalik-pazarinda-urun-yelpazesini-genisletiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682377-kuantum-ve-yapay-zeka-korkusu-kriptoyu-vurdu-zirveden-yuzde-60tan-fazla-eridi",
+   "https://www.haber7.com/dunya/haber/3682379-fransa-filistini-savunan-akademisyeni-ulkeden-atti",
+   "https://www.haber7.com/dunya/haber/3682378-gizli-sivil-toplantiya-bomba-meksikada-karteller-cigirindan-cikti",
+   "https://spor.haber7.com/super-lig/haber/3682380-seri-surecek-mi-basaksehir-fenerbahce-muhtemel-11ler",
+   "https://www.haber7.com/medya/haber/3682382-kim-milyoner-olmak-isterde-ilk-soruda-elendi-soruya-itiraz-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682383-turkiyenin-dev-tunelinden-rekor-gecis-6-milyon-345-bin-arac-kullandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,12 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "desticiden imamoğlunun diplomasına olay sözler büyük buluş ve büyük başarı",
-  "konyada 11 yıllık faili meçhul cinayette 5 aile ferdi gözaltında",
-  "konyada kar temizlerken yere yığıldı işte 46 yaşındaki görevlinin ölüm anı",
-  "radyo 7nin sevilen sesi kaan özdemir son yolculuğuna uğurlandı",
-  "vedat işıkhandan asgari ücret açıklaması çalışanlarımızın refahını gözeteceğiz",
-  "dünya şehirleri sıralandı türkiyenin en yaşanabilir şehri belli oldu",
   "putin ermenistan aynı anda hem abye hem de aebye üye olamaz",
   "7 saniyede gelen ölüm hindistanda yaşlı sürücüden acı haber",
   "türkiye suriye ve ürdünden ulaştırma alanında ortaklık anlaşması",
@@ -4052,6 +4046,12 @@
   "fransa filistini savunan akademisyeni ülkeden attı",
   "seri sürecek mi başakşehir  fenerbahçe muhtemel 11ler",
   "kim milyoner olmak isterde ilk soruda elendi soruya itiraz etti",
-  "kremlinden g20 kararı putinin yerine lavrov gidecek"
+  "kremlinden g20 kararı putinin yerine lavrov gidecek",
+  "türkiyenin dev tünelinden rekor geçiş 6 milyon 345 bin araç kullandı",
+  "nvidia üç aylık finansal raporunu zamanında sunamayacağını açıkladı",
+  "vana 11 ayda 788 bin 471 iranlı turist geldi",
+  "denizlide davulcu kendilerine yardıma kalan genci 14 bıçak darbesiyle öldürdü",
+  "beşiktaşın transfer etmek istediği dodi lukebakio için benficadan yanıt",
+  "antalyada simit fırınında çıkan yangını itfaiye söndürdü"
  ]
 }
