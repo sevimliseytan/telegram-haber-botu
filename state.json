@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/msb-haftalik-basin-bilgilendirme-toplantisi-duzenledi-19766-h1587883",
-   "https://www.ensonhaber.com/abdde-camiye-saldiri-kuran-i-kerim-yakip-girisine-domuz-lesleri-biraktilar-h1587884",
-   "https://www.ensonhaber.com/mekke-ve-medineyi-3-ayda-130-milyon-musluman-ziyaret-etti-h1587885",
    "https://www.ensonhaber.com/burdurda-esini-bicaklayan-kadin-gozaltinda-h1587886",
    "https://www.ensonhaber.com/nevsehirde-buzlanma-kazaya-neden-oldu-h1587887",
    "https://www.ensonhaber.com/bitcoin-ve-ethereum-kasimda-degerlerinin-dortte-birini-kaybetti-h1587888",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/istanbulda-iki-cuval-odun-calan-sahis-kamerada-h1588377",
    "https://www.ensonhaber.com/supurgeyi-acinca-kotu-koku-geliyorsa-cozumu-basit-bir-cay-kasigi-dokmek-yetiyor-h1588378",
    "https://www.ensonhaber.com/davut-gulden-kar-tatili-acikalamasi-su-an-oyle-bir-sey-yok-h1588379",
-   "https://www.ensonhaber.com/hakan-fidan-turkiye-baris-ve-istikrar-icin-calisiyor-h1588380"
+   "https://www.ensonhaber.com/hakan-fidan-turkiye-baris-ve-istikrar-icin-calisiyor-h1588380",
+   "https://www.ensonhaber.com/bitliste-kar-kalinligi-10-santimetreye-ulasti-h1588381",
+   "https://www.ensonhaber.com/arda-turandan-aslihan-dogan-turana-dogum-gunu-mesaji-h1588382",
+   "https://www.ensonhaber.com/izmir-aciklarinda-85-duzensiz-gocmen-yakalandi-h1588383"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3681941-manchester-united-taninmaz-halde-11-mactir-galibiyetleri-yok-dusme-hattindalar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3681942-cevdet-yilmazdan-dis-ticaret-rakamlari-aciklamasi",
    "https://www.haber7.com/guncel/haber/3681943-cumhurbaskani-erdogan-ak-parti-3-aralik-dunya-engelliler-gunu-programinda-konusuyor",
    "https://spor.haber7.com/ikinci-lig/haber/3681944-1-ligde-haftanin-hakemleri-aciklandi",
    "https://www.haber7.com/teknoloji/haber/3681945-tum-dunyada-sifre-alarmi-yapay-zeka-neyi-kesfetti-kimse-tam-aciklamiyor-tek-cumle-hafife-almayin",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3682401-hollande-putin-kimyasal-silahi-esed-degil-muhalifler-yerlestirdi-dedi",
    "https://www.haber7.com/guncel/haber/3682404-devlet-bahceli-kadinlarimiz-milli-hayatin-esit-saygin-ve-aktif-mensuplaridir",
    "https://ekonomi.haber7.com/ekonomi/haber/3682405-genc-denizcilere-devlet-destegi",
-   "https://www.haber7.com/3sayfa/haber/3682407-hatayda-kuyuya-duserek-can-veren-nefes-tekin-son-anlarinin-goruntuleri-ortaya-cikti"
+   "https://www.haber7.com/3sayfa/haber/3682407-hatayda-kuyuya-duserek-can-veren-nefes-tekin-son-anlarinin-goruntuleri-ortaya-cikti",
+   "https://www.haber7.com/guncel/haber/3682406-21-milyar-tllik-operasyon-cok-sayida-gozalti-var",
+   "https://spor.haber7.com/super-lig/haber/3682408-aston-villa-ve-fbahce-yapamadi-barcelonanin-yaptigini-rams-parkta-rizespor-da-basardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1998,7 +1998,6 @@
    "https://www.mynet.com/magazin/apar-topar-hastaneye-kaldirilmisti-irem-derici-nin-saglik-durumu-nasil-130100608338"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/pakistan-suudi-arabistana-askeri-birlik-konuslandirdigini-duyurdu-1110669436.html",
    "https://anlatilaninotesi.com.tr/20261129/bursa-deniz-otobuslerinin-bugunku-tum-seferleri-iptal-edildi-1110669385.html",
    "https://anlatilaninotesi.com.tr/20261129/rus-gucleri-ukrayna-ordusu-icin-muhimmat-ureten-bir-tutun-fabrikasini-vurdu-1110669711.html",
    "https://anlatilaninotesi.com.tr/20261129/gozyaslari-icinde-kale-direklerini-optu-galatasarayin-eski-kalecisi-muslera-futbolu-birakti-1110670076.html",
@@ -2497,7 +2496,8 @@
    "https://anlatilaninotesi.com.tr/20261205/akaryakitta-tabela-degisiyor-motorine-buyuk-indirim-geliyor-1110828037.html",
    "https://anlatilaninotesi.com.tr/20261205/5-aralik-dunya-kadin-haklari-gunu-ataturkun-onculugunde-sandiktan-meclise-1110828224.html",
    "https://anlatilaninotesi.com.tr/20261205/sputnik-turkiye-akademide-yapay-zeka-ve-dijital-yayincilik-hukuku-masaya-yatirildi-1110829222.html",
-   "https://anlatilaninotesi.com.tr/20261205/istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-yagisi-aciklamasi-1110829391.html"
+   "https://anlatilaninotesi.com.tr/20261205/istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-yagisi-aciklamasi-1110829391.html",
+   "https://anlatilaninotesi.com.tr/20261205/koc-firtinasi-kutup-girdabi-bomba-siklon-gokyuzunun-dilini-ne-kadar-biliyoruz-1110727288.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2553,9 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "dünyaca ünlü piyanist lang lang türk genç müzisyenlerle aynı sahneyi paylaştı",
-  "kocaelide eski sendika başkanı evinde silahla vurulmuş halde bulundu",
-  "arda güler resitaline mourinhodan ilginç yorum konuşmak istemiyorum",
   "maltepede istinat duvarı yağışa dayanamadı otomobil göçük altında kaldı",
   "edirnede kar yağışı kazayı beraberinde getirdi iki otomobil çarpıştı",
   "istanbul bahçelievlerde ilkokulun istinat duvarı çöktü",
@@ -4052,6 +4049,9 @@
   "21 milyar tllik operasyon çok sayıda gözaltı var",
   "hakan fidan türkiye barış ve istikrar için çalışıyor",
   "bitliste kar kalınlığı 10 santimetreye ulaştı",
-  "arda turandan aslıhan doğan turana doğum günü mesajı"
+  "arda turandan aslıhan doğan turana doğum günü mesajı",
+  "aston villa ve fbahçe yapamadı barcelonanın yaptığını rams parkta rizespor da başardı",
+  "orduda tünelde alev alan otomobil yandı",
+  "koç fırtınası kutup girdabı bomba siklon gökyüzünün dilini ne kadar biliyoruz"
  ]
 }
