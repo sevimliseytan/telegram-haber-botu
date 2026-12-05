@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elektrikli-volvo-ex60in-turkiye-fiyati-aciklandi-h1587955",
-   "https://www.ensonhaber.com/sivassporda-futbolcular-3-gun-sonra-idmana-cikti-h1587956",
-   "https://www.ensonhaber.com/le-penden-filistin-karari-iktidara-gelirse-tanimayi-geri-cekecek-h1587957",
    "https://www.ensonhaber.com/besiktasta-samsunspor-maci-hazirliklari-basladi-76162-h1587958",
    "https://www.ensonhaber.com/tarlasini-surerken-tesadufen-buldu-degeri-2-milyon-dolar-h1587959",
    "https://www.ensonhaber.com/turkiyede-en-cok-satilan-suv-modelleri-belli-oldu-h1587960",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/mesud-pezeskiyan-acliktan-olsek-bile-baskiya-boyun-egmeyecegiz-h1588450",
    "https://www.ensonhaber.com/vana-beklenen-kar-geldi-h1588451",
    "https://www.ensonhaber.com/mehmet-simsek-her-seyi-fonla-iliskilendirmek-son-donemde-moda-h1588452",
-   "https://www.ensonhaber.com/konyada-11-gun-boyunca-sema-ile-vuslat-iklimi-yasanacak-h1588453"
+   "https://www.ensonhaber.com/konyada-11-gun-boyunca-sema-ile-vuslat-iklimi-yasanacak-h1588453",
+   "https://www.ensonhaber.com/balikesirde-beton-mikseri-ile-otomobil-kafa-kafaya-kaza-yapti-h1588454",
+   "https://www.ensonhaber.com/konyaspor-gaziantep-fkyi-iki-golle-gecti-h1588455",
+   "https://www.ensonhaber.com/umit-yenisehirli-yazdi-sahte-diploma-kiralik-cubbe-cakma-toren-h1588456"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3682006-son-dakika-turkiye-kupasinda-surpriz-sonuc-2-lig-lideri-super-lig-ekibini-eledi",
    "https://www.haber7.com/dunya/haber/3682008-taylandda-avmye-saldiri-hamile-kadin-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3682010-vali-abdullah-koklu-tokata-gozyaslariyla-veda-etti-beni-unutmayin",
    "https://www.haber7.com/guncel/haber/3682011-ilahiyatci-prof-dr-yusuf-ziya-kavakci-vefat-etti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682463-turkiye-mezunlarinin-yuzde-90indan-fazlasi-kirgizistanda-kendi-isini-kurdu",
    "https://www.haber7.com/otomobil/haber/3682464-chery-aralik-2026-fiyat-listesi-tiggo-7de-fiyatlar-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682465-bakan-bolat-2-palandoken-ekonomi-forumuna-katildi",
-   "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-6-puanlik-mac-konyasporun-bu-sezon-bir-ilk"
+   "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-6-puanlik-mac-konyasporun-bu-sezon-bir-ilk",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682434-bakan-bolat-turkiye-onemli-bir-uretim-ve-tedarik-ussu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2008,7 +2008,6 @@
    "https://www.mynet.com/magazin/melike-sahin-anneligin-tadini-cikariyor-oglu-robin-ile-yeni-kare-130100608377"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/hegseth-karakasta-abd-ile-venezuela-arasinda-askeri-isbirligi-anlasmasi-1110670858.html",
    "https://anlatilaninotesi.com.tr/20261129/rus-ordusu-adim-adim-ilerliyor-dnepropetrovsk-bolgesinde-bir-yerlesim-daha-rus-askerlerin-1110671046.html",
    "https://anlatilaninotesi.com.tr/20261129/sibiryadan-geldi-istanbulda-etkili-oluyor-firtina-ve-yagis-sebebiyle-bazi-seferler-iptal-edildi-1110671808.html",
    "https://anlatilaninotesi.com.tr/20261129/suudi-koalisyonundan-ras-isa-icin-tahliye-cagrisi-husilerden-misilleme-tehdidi-1110672152.html",
@@ -2507,7 +2506,8 @@
    "https://anlatilaninotesi.com.tr/20261205/lavrov-doha-forumuna-katiliyor-1110830286.html",
    "https://anlatilaninotesi.com.tr/20261205/islak-mendil-artik-talep-uzerine-verilecek-tek-kullanimlik-plastiklerde-yeni-donem-1110830408.html",
    "https://anlatilaninotesi.com.tr/20261205/signalgate-skandaliyla-gundeme-gelmisti-trumpin-yeni-beyaz-saray-sozcusu-mike-waltz-kimdir--1110831094.html",
-   "https://anlatilaninotesi.com.tr/20261205/eski-esine-ve-ailesine-servet-harcadi-bosandiktan-sonra-olduruldu-uc-kisi-suclu-bulundu-1110832428.html"
+   "https://anlatilaninotesi.com.tr/20261205/eski-esine-ve-ailesine-servet-harcadi-bosandiktan-sonra-olduruldu-uc-kisi-suclu-bulundu-1110832428.html",
+   "https://anlatilaninotesi.com.tr/20261205/rojin-kabais-dosyasinda-yeni-basvuru-feth-i-kabir-talep-edilecek-1110832759.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2563,11 +2563,6 @@
   ]
  },
  "recent_titles": [
-  "bursada döner bıçaklı kavga kamerada",
-  "batmanda iki grup arasında çıkan kavga ölümle bitti",
-  "bursada yanan araçtan canını zor kurtardı gözyaşlarına boğuldu",
-  "ibb yöneticisi erhan karaalın kaçırılmasında zanlılar hakim karşısında",
-  "instagramda yeni dönem yapay zeka etiketi koymayan hesapların erişimi kısılacak",
   "aydında 25 düzensiz göçmen ile 3 organizatör yakalandı",
   "rojin tufandan eşi ozan tufanın muçiyi tebrik ettiği kareye esprili yorum",
   "halk tv soruşturması ebru baki ve gözde şeker ifadeye çağrıldı",
@@ -4062,6 +4057,11 @@
   "rojin kabaiş dosyasında fethi kabir başvurusu",
   "konyada 11 gün boyunca sema ile vuslat iklimi yaşanacak",
   "balıkesirde beton mikseri ile otomobil kafa kafaya kaza yaptı",
-  "konyaspor gaziantep fkyı iki golle geçti"
+  "konyaspor gaziantep fkyı iki golle geçti",
+  "bakan bolat türkiye önemli bir üretim ve tedarik üssü",
+  "seyit tümtürk 14 yıl sonra ilk kez açıkladı sadece türkiye ve erdoğan sahip çıktı",
+  "ümit yenişehirli yazdı sahte diploma kiralık cübbe çakma tören",
+  "seçil erzandan fatma betül sayan kaya çıkışı felçli annem için bana niye uygulanmıyor",
+  "rojin kabaiş dosyasında yeni başvuru fethi kabir talep edilecek"
  ]
 }
