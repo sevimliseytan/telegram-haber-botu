@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sivasta-anadolu-parsi-goruldu-h1588021",
    "https://www.ensonhaber.com/avrupa-birliginden-suriyeye-175-milyon-euro-insani-yardim-h1588022",
    "https://www.ensonhaber.com/anadolu-efes-valenciaya-tek-sayiyla-kaybetti-h1588023",
    "https://www.ensonhaber.com/fenerbahce-kizilyildizi-eli-bos-gonderdi-h1588024",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sultanbeyli-belediyespor-altekma-deplasmaninda-kazandi-h1588515",
    "https://www.ensonhaber.com/fenerbahce-onikisubat-belediyespora-set-vermedi-h1588516",
    "https://www.ensonhaber.com/alanyaspordan-amed-sportif-faaliyetler-maci-degerlendirmesi-h1588517",
-   "https://www.ensonhaber.com/zonguldakta-halk-otobusunun-altinda-kalan-78-yasindaki-kadin-hayatini-kaybetti-h1588518"
+   "https://www.ensonhaber.com/zonguldakta-halk-otobusunun-altinda-kalan-78-yasindaki-kadin-hayatini-kaybetti-h1588518",
+   "https://www.ensonhaber.com/besnik-hasiden-alanyaspor-maci-aciklamasi-bizim-icin-zor-oldu-h1588519"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681699-mersin-9-agir-ceza-mahkemesi-baskanligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681702-milas-1-aile-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681679-odemis-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3681672-kilis-1-asliye-ceza-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681671-canakkale-1-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681669-canakkale-1-asliye-hukuk-mahkemesi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682519-mersin-aciklarinda-arizalanan-teknede-mahsur-kalan-2-kisi-kurtarildi",
    "https://spor.haber7.com/spor/haber/3682520-tugva-istanbul-minikler-atletizm-sampiyonasinda-600-sporcu-yaristi",
    "https://www.haber7.com/dunya/haber/3682521-misirdan-yunan-sirketle-dev-anlasma-suveyste-40-bin-metrekarelik-hamle-imzalar-atildi",
-   "https://www.haber7.com/guncel/haber/3682522-baskan-kurtulmus-parlamenterler-arasi-kudus-ve-filistin-platformu-uyelerini-kabul-etti"
+   "https://www.haber7.com/guncel/haber/3682522-baskan-kurtulmus-parlamenterler-arasi-kudus-ve-filistin-platformu-uyelerini-kabul-etti",
+   "https://spor.haber7.com/besiktas/haber/3682524-rekorlari-altust-etti-vlahovic-besiktasin-krallarini-geride-birakti",
+   "https://www.haber7.com/guncel/haber/3682523-bakan-ciftci-diploma-konusunda-dokundurmada-bulundum",
+   "https://spor.haber7.com/fenerbahce/haber/3682513-basaksehir-fenerbahce-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2561,12 +2561,11 @@
    "https://www.turkiyehaberajansi.com/bayrampasa-belediyesi-sorumluluk-alanlarini-bilmiyor-mu/131969/",
    "https://www.turkiyehaberajansi.com/kendini-uyusturucudan-koru-bagimliliktan-sakin/131970/",
    "https://www.turkiyehaberajansi.com/kagithane-ye-dev-otopark-yatirimi-ayazma-kent-otoparki-hizmete-acildi/131971/",
-   "https://www.turkiyehaberajansi.com/kasim-ayinda-3-bin-145-arac-trafikten-men-edildi/131972/"
+   "https://www.turkiyehaberajansi.com/kasim-ayinda-3-bin-145-arac-trafikten-men-edildi/131972/",
+   "https://www.turkiyehaberajansi.com/mobese-kameralariyla-neden-ceza-uygulanmaz/131973/"
   ]
  },
  "recent_titles": [
-  "cevdet yılmaz kasım ayı enflasyon verisini değerlendirdi",
-  "manuchar markoishvilinin hedefi galatasarayı agresif oynatmak",
   "aekgalatasaray maçı öncesi flaş karar erteleme açıklandı",
   "türkiyenin yaylacılık geleneği unesco kültürel miras listesine girdi",
   "ebru baki ifade vermek üzere istanbul adliyesinde",
@@ -4064,6 +4063,8 @@
   "rekorları altüst etti vlahovic beşiktaşın krallarını geride bıraktı",
   "bakan çiftçi diploma konusunda dokundurmada bulundum",
   "zonguldakta halk otobüsünün altında kalan 78 yaşındaki kadın hayatını kaybetti",
-  "besnik hasiden alanyaspor maçı açıklaması bizim için zor oldu"
+  "besnik hasiden alanyaspor maçı açıklaması bizim için zor oldu",
+  "başakşehir  fenerbahçe canli",
+  "mobese kameralarıyla neden trafik denetimi yapılmaz"
  ]
 }
