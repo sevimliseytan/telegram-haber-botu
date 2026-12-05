@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyede-en-cok-satilan-suv-modelleri-belli-oldu-h1587960",
-   "https://www.ensonhaber.com/otomotiv-endustrisi-kasimda-ihracatla-ilk-sirada-h1587961",
-   "https://www.ensonhaber.com/sanliurfada-traktor-romorkunda-kacak-akaryakit-istasyonu-h1587962",
    "https://www.ensonhaber.com/bakan-murat-kurum-engelli-sporculari-kabul-etti-h1587963",
    "https://www.ensonhaber.com/kahire-sam-ucuslari-14-yilin-ardindan-yeniden-basladi-h1587964",
    "https://www.ensonhaber.com/12-milyarlik-yasa-disi-bahis-trafiginde-7-tutuklama-h1587965",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/konyaspor-gaziantep-fkyi-iki-golle-gecti-h1588455",
    "https://www.ensonhaber.com/umit-yenisehirli-yazdi-sahte-diploma-kiralik-cubbe-cakma-toren-h1588456",
    "https://www.ensonhaber.com/secil-erzandan-fatma-betul-sayan-kaya-cikisi-felcli-annem-icin-bana-niye-uygulanmiyor-h1588457",
-   "https://www.ensonhaber.com/karsiyaka-esenler-erokspor-deplasmaninda-kazandi-h1588458"
+   "https://www.ensonhaber.com/karsiyaka-esenler-erokspor-deplasmaninda-kazandi-h1588458",
+   "https://www.ensonhaber.com/sakaryada-dugun-salonunda-kumar-baskini-280-bin-lira-ele-gecirildi-h1588459",
+   "https://www.ensonhaber.com/osmaniyede-iki-aracin-carptigi-yaya-hayatini-kaybetti-h1588460",
+   "https://www.ensonhaber.com/galatasaray-aek-macinin-hazirliklarina-basladi-h1588461"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682011-ilahiyatci-prof-dr-yusuf-ziya-kavakci-vefat-etti",
    "https://www.haber7.com/3sayfa/haber/3682012-usakta-uyusturucu-operasyonunda-13-supheli-tutuklandi",
    "https://www.haber7.com/guncel/haber/3681896-suc-orgutu-elebasi-alaettin-onur-cavusoglu-turkiyeye-iade-edildi",
    "https://spor.haber7.com/fenerbahce/haber/3681995-resmi-aciklama-geldi-fenerbahce-trabzonspor-macinda-15-yillik-yasak-bitecek",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-6-puanlik-mac-konyasporun-bu-sezon-bir-ilk",
    "https://ekonomi.haber7.com/ekonomi/haber/3682434-bakan-bolat-turkiye-onemli-bir-uretim-ve-tedarik-ussu",
    "https://www.haber7.com/guncel/haber/3682466-rojin-kabais-dosyasinda-feth-i-kabir-basvurusu",
-   "https://www.haber7.com/guncel/haber/3682467-seyit-tumturk-14-yil-sonra-ilk-kez-acikladi-sadece-turkiye-ve-erdogan-sahip-cikti"
+   "https://www.haber7.com/guncel/haber/3682467-seyit-tumturk-14-yil-sonra-ilk-kez-acikladi-sadece-turkiye-ve-erdogan-sahip-cikti",
+   "https://spor.haber7.com/super-lig/haber/3682468-volkan-demirel-de-care-olamadi-gaziantep-fk-ust-uste-9-yenilgisini-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2563,11 +2563,6 @@
   ]
  },
  "recent_titles": [
-  "bitliste pancar hasadı devam ediyor",
-  "ülkeyi terk edip dubaiye yerleşmişti engin altan düzyatan o teklife hayır diyemedi",
-  "istanbul boğazı donar mı uzmanı açıkladı akomdan yeni uyarı geldi fırtına ile kuvvetli kar yağışı geliyor",
-  "istanbula kar geliyor tarih netleşti 18 ile peş peşe uyarı",
-  "bilecikte 46 yıllık hükümet konağının yıkımına başlandı",
   "ensonhaber sordu yakışıklı erkek mi zengin erkek mi",
   "abd basınından çarpıcı iddia trump hegsethin fişini çekiyor mu",
   "gaziantepte kontrolden çıkan otomobil tarlaya uçtu",
@@ -4062,6 +4057,11 @@
   "rojin kabaiş dosyasında yeni başvuru fethi kabir talep edilecek",
   "karşıyaka esenler erokspor deplasmanında kazandı",
   "sakaryada düğün salonunda kumar baskını 280 bin lira ele geçirildi",
-  "osmaniyede iki aracın çarptığı yaya hayatını kaybetti"
+  "osmaniyede iki aracın çarptığı yaya hayatını kaybetti",
+  "volkan demirel de çare olamadı gaziantep fk üst üste 9 yenilgisini aldı",
+  "otomobil önce minibüse sonra duvara çarptı 2 yaralı",
+  "selçuk bayraktar paylaştı k2 kamikaze ihadan bir ilk",
+  "galatasaray aek maçının hazırlıklarına başladı",
+  "türkiyedeki en ucuz sıfır araçlar belli oldu yıl sonu indirimi yapıldı"
  ]
 }
