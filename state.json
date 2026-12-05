@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-bulduklari-cuzdani-kameraya-gosterip-sahibine-ulasmasini-saglayan-gencler-odullend-h1587994",
-   "https://www.ensonhaber.com/corumdaki-deprem-kastamonuda-panige-neden-oldu-h1587995",
    "https://www.ensonhaber.com/corumda-55lik-depremin-siddeti-kamerada-h1587996",
    "https://www.ensonhaber.com/emin-pazarci-ve-kizinin-ensonhaber-rahatsizligi-cakarlariyla-gundeme-gelmislerdi-h1587997",
    "https://www.ensonhaber.com/edirnede-6-kilo-800-gram-skunk-ele-gecirdi-bulgar-supheli-tutuklandi-h1587998",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/trabzonspor-corum-fk-macina-hazir-h1588488",
    "https://www.ensonhaber.com/adanada-ucak-pervanesine-carparak-can-verdi-h1588489",
    "https://www.ensonhaber.com/sungurlu-belediyespor-istanbul-genclike-set-vermedi-h1588490",
-   "https://www.ensonhaber.com/manchester-unitedda-kriz-takim-otobusunun-onu-kesildi-h1588491"
+   "https://www.ensonhaber.com/manchester-unitedda-kriz-takim-otobusunun-onu-kesildi-h1588491",
+   "https://www.ensonhaber.com/volkan-demirel-futbolda-gol-atarsaniz-oyun-size-donuyor-h1588492",
+   "https://www.ensonhaber.com/ilhan-palut-kazanmamiz-gerekiyordu-ve-kazandik-h1588493"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682037-enerjiye-iliskin-duzenlemeleri-iceren-kanun-teklifi-meclisten-gecti",
-   "https://www.haber7.com/otomobil/haber/3682038-togg-turkiye-varlik-fonuna-devredildi-en-buyuk-hissedari-oldu",
    "https://www.haber7.com/guncel/haber/3682037-meclis-onayladi-eski-gss-prim-borclari-silindi-cirak-ve-istihdam-destekleri-uzatildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682039-istanbul-havalimani-yolcu-trafigiyle-avrupanin-zirvesinde",
    "https://spor.haber7.com/turkiye-kupasi/haber/3682040-kupada-baskent-derbisi-tur-biletini-3-golle-aldilar",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682491-bir-iscinin-yurek-yakan-feci-olumu",
    "https://www.haber7.com/emlak/haber/3682492-konut-piyasasindan-ortak-talep-bos-birakilan-eve-yuksek-vergi",
    "https://spor.haber7.com/basketbol/haber/3682493-sahada-bilincini-kaybetmisti-besiktastan-guzel-haber-geldi",
-   "https://www.haber7.com/guncel/haber/3682494-bursada-koltukla-birlikte-3uncu-kattan-asagi-dustu-olumden-dondugu-kazayi-anlatti"
+   "https://www.haber7.com/guncel/haber/3682494-bursada-koltukla-birlikte-3uncu-kattan-asagi-dustu-olumden-dondugu-kazayi-anlatti",
+   "https://www.haber7.com/dunya/haber/3682496-iran-abdye-ait-insansiz-deniz-araci-ele-gecirdi",
+   "https://www.haber7.com/guncel/haber/3682497-adanada-korkunc-kaza-ucak-pervanesi-can-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2565,10 +2565,6 @@
   ]
  },
  "recent_titles": [
-  "tdvden gazzeye kış seferberliği 5 bin aileye barınma malzemesi",
-  "bayburtta facianın eşiğinden dönüldü apartmana kaya düştü 1 yaralı",
-  "çinli teknoloji devleri bütçelerini nvidia yerine yerli çiplere kaydırıyor",
-  "kasım ayı ihracat rekoru kırıldı",
   "abdde orduya güven tarihi dip seviyede",
   "edirnede motokuryelere kar engeli trafiğe çıkışları yasaklandı",
   "bakan bolattan önemli açıklamalar",
@@ -4064,6 +4060,10 @@
   "bursada koltukla birlikte 3üncü kattan aşağı düştü ölümden döndüğü kazayı anlattı",
   "iran abdye ait insansız deniz aracı ele geçirdi",
   "manchester unitedda kriz takım otobüsünün önü kesildi",
-  "volkan demirel futbolda gol atarsanız oyun size dönüyor"
+  "volkan demirel futbolda gol atarsanız oyun size dönüyor",
+  "adanada korkunç kaza uçak pervanesi can aldı",
+  "cumhurbaşkanı erdoğandan vizyoner bir adım daha",
+  "ilhan palut kazanmamız gerekiyordu ve kazandık",
+  "istanbulda komşularının haber alamadığı çift evde ölü bulundu"
  ]
 }
