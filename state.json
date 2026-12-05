@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-esenyurtta-silahli-kavgada-arac-ve-is-yerinde-hasar-olustu-h1588050",
-   "https://www.ensonhaber.com/kar-satislari-ons-altini-3-bin-685-dolara-cekti-h1588051",
    "https://www.ensonhaber.com/erzincanda-112-personelinden-hayat-mesaisi-h1588052",
    "https://www.ensonhaber.com/sarigul-sorusturmasinda-yeni-dalga-h1588053",
    "https://www.ensonhaber.com/galatasaray-rizespor-muhtemel-11ler-74493-h1588054",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/emre-belozoglunun-cildirdigi-anlar-nuri-sahin-sakinlestirdi-h1588547",
    "https://www.ensonhaber.com/abd-ikinci-dunya-savasindan-sonra-ilk-kez-bir-mahkumu-kursuna-dizerek-idam-etti-h1588548",
    "https://www.ensonhaber.com/istanbul-kucukcekmecede-silahli-saldiri-1-yarali-24424-h1588549",
-   "https://www.ensonhaber.com/goksel-gumusdag-galibiyeti-kacirdigimiz-icin-uzuluyorum-h1588550"
+   "https://www.ensonhaber.com/goksel-gumusdag-galibiyeti-kacirdigimiz-icin-uzuluyorum-h1588550",
+   "https://www.ensonhaber.com/istanbulda-gecekondu-yangini-1-olu-h1588551",
+   "https://www.ensonhaber.com/tekirdagda-otomobilin-kamyonete-carptigi-kazada-2-kisi-oldu-h1588552"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682078-bakan-yumakli-mesai-arkadaslarimiza-yonelik-saldiriyi-kiniyorum",
    "https://www.haber7.com/siyaset/haber/3682079-anket-skandali-ortaya-cikti-teklifi-acikladi-para-verin-yuksek-gosterelim",
    "https://www.haber7.com/teknoloji/haber/3682080-devasa-nadir-element-kesfi-degeri-aciklandi-cumhurbaskani-subianto-gelecek-parlak",
    "https://www.haber7.com/siyaset/haber/3682081-yok-eski-denklik-kurulu-baskanindan-diploma-aciklamasi-imamogluna-bir-kotu-haber-daha",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3682547-nuri-sahinden-emre-belozoglu-sozleri",
    "https://www.haber7.com/guncel/haber/3682548-alacak-meselesi-nedeniyle-arkadasini-oldurdu",
    "https://www.haber7.com/guncel/haber/3682546-bakan-fidan-iran-abd-muzakerelerinde-isleri-karistiran-ulkeyi-isaret-etti",
-   "https://www.haber7.com/guncel/haber/3682549-bakan-tekinde-imamoglunun-siparis-diplomasiyla-ilgili-kritik-detayi-acikladi"
+   "https://www.haber7.com/guncel/haber/3682549-bakan-tekinde-imamoglunun-siparis-diplomasiyla-ilgili-kritik-detayi-acikladi",
+   "https://www.haber7.com/dunya/haber/3682550-mekke-ittifakina-katilacaklar-mi-safedi-tum-ortaklarimizla-gorusuyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2567,8 +2567,6 @@
   ]
  },
  "recent_titles": [
-  "şanlıurfa merkezli dolandırıcılık operasyonuna 11 tutuklama",
-  "istanbulun barajları son 10 yılın zirvesinde",
   "edirnede 500e yakın mühendisin yetişmesine katkı sağladı",
   "istanbulu dinliyoruz programının 8inci buluşması kağıthanede gerçekleşti",
   "asgari ücrette kritik gün belli oldu türkiş kararını verecek",
@@ -4066,6 +4064,8 @@
   "istanbul küçükçekmecede silahlı saldırı 1 yaralı",
   "bakan tekinde imamoğlunun sipariş diplomasıyla ilgili kritik detayı açıkladı",
   "göksel gümüşdağ galibiyeti kaçırdığımız için üzülüyorum",
-  "istanbulda gecekondu yangını 1 ölü"
+  "istanbulda gecekondu yangını 1 ölü",
+  "mekke ittifakına katılacaklar mı safedi tüm ortaklarımızla görüşüyoruz",
+  "tekirdağda otomobilin kamyonete çarptığı kazada 2 kişi öldü"
  ]
 }
