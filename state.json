@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dursun-ozbek-filistin-davasi-turkiyenin-davasi-h1587868",
-   "https://www.ensonhaber.com/galatasaray-ile-rizespor-ligde-49-randevuda-h1587869",
-   "https://www.ensonhaber.com/5-ilde-uyusturucu-operasyon-164-supheli-gozaltinda-h1587870",
    "https://www.ensonhaber.com/mario-lemina-galatasarayda-dalya-diyecek-h1587871",
    "https://www.ensonhaber.com/kuresel-istihdamda-89-milyonluk-artis-beklentisi-h1587872",
    "https://www.ensonhaber.com/cevdet-yilmaz-kasim-ayi-enflasyon-verisini-degerlendirdi-h1587873",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/denizlide-davulcu-kendilerine-yardima-kalan-genci-14-bicak-darbesiyle-oldurdu-h1588362",
    "https://www.ensonhaber.com/besiktasin-transfer-etmek-istedigi-dodi-lukebakio-icin-benficadan-yanit-h1588363",
    "https://www.ensonhaber.com/antalyada-simit-firininda-cikan-yangini-itfaiye-sondurdu-h1588364",
-   "https://www.ensonhaber.com/yillarca-cekmecede-durdu-tek-parca-legoya-1-milyon-liradan-fazla-odediler-h1588365"
+   "https://www.ensonhaber.com/yillarca-cekmecede-durdu-tek-parca-legoya-1-milyon-liradan-fazla-odediler-h1588365",
+   "https://www.ensonhaber.com/demet-ozdemirden-halay-sovu-mardinde-sira-gecesine-katildi-h1588366",
+   "https://www.ensonhaber.com/isvecte-messi-ronaldo-tartismasi-kavgaya-donustu-bir-kisi-hayatini-kaybetti-h1588367",
+   "https://www.ensonhaber.com/davut-gul-basibos-sokak-hayvanlari-konusu-gundemimizden-cikti-h1588368"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3681926-lucas-torreira-gheorghe-hagiyi-gececek",
    "https://www.haber7.com/otomobil/haber/3681925-renault-abden-elektrikli-otomobiller-icin-made-in-eu-sartlarinda-esneklik-istedi",
    "https://www.haber7.com/guncel/haber/3681927-rusyanin-aradigi-nauruz-temirbulatov-antalyada-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3681928-suriyede-turk-tufegi-donemi-ozellikleriyle-sasirtti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682388-esenler-belediyesi-kar-yagisina-hazir",
    "https://www.haber7.com/dini-bilgiler/haber/3672543-2027-ramazan-ayi-ne-zaman-basliyor-ilk-sahur-ve-ramazan-bayrami-tarihi",
    "https://spor.haber7.com/galatasaray/haber/3682387-sezon-bitmeden-galatasarayi-sampiyon-ilan-etti-nihat-kahveciden-hayirli-olsun-mesaji",
-   "https://www.haber7.com/dunya/haber/3682389-ingilterede-200-yillik-yasak-tarih-oluyor-son-soz-kral-3-charlesta"
+   "https://www.haber7.com/dunya/haber/3682389-ingilterede-200-yillik-yasak-tarih-oluyor-son-soz-kral-3-charlesta",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682391-ticarete-aykiri-davranan-firmalara-186-milyar-lira-ceza-kesildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2553,10 +2553,6 @@
   ]
  },
  "recent_titles": [
-  "50lık galibiyetin ardından selçuk inandan açıklama",
-  "trump putinin g20ye katılıp katılmayacağını bilmiyorum",
-  "otomobil havaya uçtu hindistanda 17 yaşındaki gencin öldüğü kaza kamerada",
-  "bakan fidan türkiye natonun müttefiki olarak barış güvenlik ve istikrarın korunması yönelik katkılarını sürdürecek",
   "fenerbahçede aziz yıldırım iddiası 16 yıl daha buradayım demiş",
   "satılamayıp tarlada kalan ürünleri don vurdu",
   "boluda haraç talebine hayır yanıtını alınca akaryakıt istasyonuna kurşun yağdırdılar",
@@ -4052,6 +4048,10 @@
   "ingilterede 200 yıllık yasak tarih oluyor son söz kral 3 charlesta",
   "yıllarca çekmecede durdu tek parça legoya 1 milyon liradan fazla ödediler",
   "demet özdemirden halay şovu mardinde sıra gecesine katıldı",
-  "isveçte messironaldo tartışması kavgaya dönüştü bir kişi hayatını kaybetti"
+  "isveçte messironaldo tartışması kavgaya dönüştü bir kişi hayatını kaybetti",
+  "ticarete aykırı davranan firmalara 186 milyar lira ceza kesildi",
+  "kübada gizemli olay gökten bildiri yağdı",
+  "davut gül başıboş sokak hayvanları konusu gündemimizden çıktı",
+  "hatayda kuyuya düşerek can veren nefesin su birikintisinde oynadığı anlar"
  ]
 }
