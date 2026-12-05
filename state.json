@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681622-didim-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681621-catalca-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681619-aydin-2-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681618-soke-3-asliye-hukuk-mahkemesi-hakimligi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3682526-tamer-sivrikaya-seyir-zevki-guzel-bir-mac-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3682527-basaksehirde-ilginc-pozisyon-fenerbahcenin-penaltisi-serbest-vurusa-donustu",
    "https://spor.haber7.com/fenerbahce/haber/3682527-basaksehirde-tartismali-pozisyonlar-penalti-ve-gol-iptali",
-   "https://www.haber7.com/guncel/haber/3682528-millet-kutuphanesinde-asker-ve-kultur-sanat-sempozyumu-duzenlenecek"
+   "https://www.haber7.com/guncel/haber/3682528-millet-kutuphanesinde-asker-ve-kultur-sanat-sempozyumu-duzenlenecek",
+   "https://www.haber7.com/guncel/haber/3682529-rizede-korkunc-olay-valilikten-vatandaslara-pes-pese-uyari-elinde-bicakla-dolasiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2009,7 +2009,6 @@
    "https://www.mynet.com/magazin/tas-acak-bu-deniz-42-bolum-fragmani-olan-yine-oruc-a-oldu-130100608380"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/akademik-personel-ve-lisansustu-egitimi-giris-sinavi-yapildi-cevap-anahtari-erisime-acildi-1110675603.html",
    "https://anlatilaninotesi.com.tr/20261129/cas-karari-ile-rusya-ve-israil-konusunda-uluslararasi-spordaki-cifte-standartlari-gozler-onune-1110676000.html",
    "https://anlatilaninotesi.com.tr/20261129/super-el-nino-ile-kutup-girdabi-arasinda-bu-kis-tuhaf-gecebilir-uyarisi-1110676213.html",
    "https://anlatilaninotesi.com.tr/20261129/adalet-bakani-gurlek-acikladi-siparis-goturdugu-kadina-yumrukla-saldirip-bayiltan-kurye-tutuklandi-1110676539.html",
@@ -2508,7 +2507,8 @@
    "https://anlatilaninotesi.com.tr/20261205/suriye-cumhurbaskani-sara-bmde-golan-tepelerinin-suriye-topragi-olduguna-destek-veren-ulke-sayisi-1110834021.html",
    "https://anlatilaninotesi.com.tr/20261205/manchester-united-taraftarlari-kritik-mac-oncesi-takim-otobusunun-tesislerden-cikisini-engelledi-1110834413.html",
    "https://anlatilaninotesi.com.tr/20261205/rusya-savunma-bakanligi-ukraynanin-savunma-sanayisine-elektrik-saglayan-trafo-merkezleri-vuruldu-1110834725.html",
-   "https://anlatilaninotesi.com.tr/20261205/fransiz-siyasetci-melenchon--israilin-ulkedeki-yerel-secimlere-mudahalesine-karsi-hicbir-sey-1110835126.html"
+   "https://anlatilaninotesi.com.tr/20261205/fransiz-siyasetci-melenchon--israilin-ulkedeki-yerel-secimlere-mudahalesine-karsi-hicbir-sey-1110835126.html",
+   "https://anlatilaninotesi.com.tr/20261205/elon-muskin-babasi-errol-musk-hastaneye-kaldirildi-ilk-aciklama-geldi-1110835275.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2567,8 +2567,6 @@
   ]
  },
  "recent_titles": [
-  "mehmet şimşek kira enflasyonu son 30 aydır kesintisiz geriliyor",
-  "savunma bankasının sektörün finansman ihtiyacına çözüm sunması bekleniyor",
   "antalyada silahlı kuyumcu soygunu güvenlik kamerasına yansıdı",
   "istanbula su sağlayan barajlardaki ortalama doluluk oranı yüzde 70i geçti",
   "msbden bakan gülerin abd temaslarına ilişkin açıklama s400 f35 ve f16 mesajı",
@@ -4066,6 +4064,8 @@
   "varda incelendi başakşehirin fenerbahçe maçında golü iptal oldu",
   "çbk mersin turgutlu belediyespora fark attı",
   "fransız siyasetçi melenchon israilin ülkedeki yerel seçimlere müdahalesine karşı hiçbir şey yapamadık",
-  "hull city bournemouth deplasmanından galibiyetle ayrıldı"
+  "hull city bournemouth deplasmanından galibiyetle ayrıldı",
+  "rizede korkunç olay valilikten vatandaşlara peş peşe uyarı elinde bıçakla dolaşıyor",
+  "elon muskın babası errol musk hastaneye kaldırıldı ilk açıklama geldi"
  ]
 }
