@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/manchester-uniteddaki-cokus-devam-ederken-taraftarlarin-tepkisi-buyuyor-h1588219",
    "https://www.ensonhaber.com/siirtte-istinat-duvarinda-kayma-2-ev-bosaltildi-h1588220",
    "https://www.ensonhaber.com/nijeryali-8-oyuncu-kayseri-kadin-futbol-takiminda-bulustu-h1588221",
    "https://www.ensonhaber.com/suriyenin-guneyinde-israil-gucleri-ile-kimligi-belirsiz-silahli-kisiler-arasinda-catisma-c-h1588222",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/karabukte-ac-kurtlar-yerlesim-yerinde-dehset-sacti-kopegi-kacirip-telef-etti-h1588714",
    "https://www.ensonhaber.com/orman-bakanligi-tek-tek-acikladi-sofralardaki-hile-listesi-kabardi-h1588715",
    "https://www.ensonhaber.com/halepte-turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-acildi-h1588716",
-   "https://www.ensonhaber.com/yazarlar/asli-didari/lalelideki-eczanelerde-neler-oluyor"
+   "https://www.ensonhaber.com/yazarlar/asli-didari/lalelideki-eczanelerde-neler-oluyor",
+   "https://www.ensonhaber.com/boluda-ehliyetsiz-surucu-fren-yerine-gaza-basinca-dukkana-daldi-h1588717"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3682243-diplomadan-ahbap-cikti-ozgur-ozel-itiraf-etmisti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682245-ajet-ankaradan-semerkanta-sefer-baslatiyor",
    "https://www.haber7.com/guncel/haber/3682246-konyada-vefa-umresi-heyecani-6-kafile-kurayla-belirlendi",
    "https://spor.haber7.com/super-lig/haber/3682249-samsunspordan-besiktas-maci-oncesi-hakem-aciklamasi-adil-olsun",
    "https://www.haber7.com/kitap/haber/3682248-muhammed-simsek-kardes-payi-ile-okurlariyla-bulustu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682700-hakim-ve-savcilarin-e-nabiz-hesaplarina-erisebilecegi-iddiasina-dair-aciklama",
    "https://www.haber7.com/guncel/haber/3682701-kurtlar-vadisinin-omer-babasi-kalp-krizi-gecirdi",
    "https://www.haber7.com/teknoloji/haber/3682702-cin-yorungeden-fuze-vurdu-abd-altin-kubbeyi-oncelik-haline-getirdi",
-   "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-ilk-yari-canli"
+   "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-ilk-yari-canli",
+   "https://www.haber7.com/teknoloji/haber/3682702-cin-yorungeden-fuzeye-ates-acti-abd-altin-kubbeyi-oncelik-haline-getirdi",
+   "https://www.haber7.com/saglik/haber/3682703-internetten-takviye-alirken-bu-hataya-dusmeyin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2581,8 +2581,6 @@
   ]
  },
  "recent_titles": [
-  "trump imzaladı enerji projelerinde izin süreçleri hızlanacak",
-  "kaçak avcılık ihbarına giden ekibe yönelik saldırıda iki görevli yaralandı şüpheliler yakalandı",
   "amasyada kamyonun açık kalan damperi trafik ışıklarını devirdi",
   "komşuda petrol keşfi necefte 4 milyar varil rezerv bulundu",
   "beşiktaşlı ouattaranın filistin hareketi sınırları aştı",
@@ -4080,6 +4078,8 @@
   "orman bakanlığı tek tek açıkladı sofralardaki hile listesi kabardı",
   "halepte türkiyeden suriyeye 500 megavat elektrik sağlayacak iletim hattı açıldı",
   "beşiktaşsamsunspor mücadelede ilk yarı  canli",
-  "lalelideki eczanelerde neler oluyor"
+  "lalelideki eczanelerde neler oluyor",
+  "internetten takviye alırken bu hataya düşmeyin",
+  "boluda ehliyetsiz sürücü fren yerine gaza basınca dükkana daldı"
  ]
 }
