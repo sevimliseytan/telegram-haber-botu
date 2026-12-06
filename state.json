@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-odurulen-rabianin-annesi-konustu-h1588248",
    "https://www.ensonhaber.com/ford-704-bin-araci-geri-cagiriyor-kabine-karbonmonoksit-sizabilir-h1588249",
    "https://www.ensonhaber.com/osym-hafta-sonu-3-sinav-yapacak-sinavlara-11-bin-320-aday-katilacak-h1588250",
    "https://www.ensonhaber.com/ankara-merkezli-13-ilde-kacak-botoks-operasyonu-3-supheli-tutuklandi-h1588251",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/istanbulda-site-yonetiminden-hatali-park-eden-maliklere-ceza-isinma-sistemleri-kapatildi-h1588742",
    "https://www.ensonhaber.com/portekiz-nazarenin-dev-dalgalari-turizmi-besliyor-h1588743",
    "https://www.ensonhaber.com/kocaelide-egitime-bir-gun-ara-verildi-h1588744",
-   "https://www.ensonhaber.com/konyada-tir-otomobille-carpisarak-devrildi-4-yarali-h1588745"
+   "https://www.ensonhaber.com/konyada-tir-otomobille-carpisarak-devrildi-4-yarali-h1588745",
+   "https://www.ensonhaber.com/kuzey-marmara-otoyolundaki-kazada-filistin-buyukelciligi-gorevlisi-hayatini-kaybetti-h1588746"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682274-galatasarayin-eski-sag-beki-martin-linnes-kramponlarini-asiyor",
-   "https://www.haber7.com/guncel/haber/3682275-kktc-bayragini-kabul-etmiyorum-ulkesini-yok-sayan-genc-kiza-net-cevap",
-   "https://www.haber7.com/otomobil/haber/3682277-pes-pese-indirimler-iste-2026-aralik-ayi-kampanyali-sifir-km-otomobil-fiyatlari",
    "https://ekonomi.haber7.com/ekonomi/haber/3682276-bodruma-643-yolcusuyla-geldi",
    "https://www.haber7.com/dunya/haber/3682278-almanyadan-israile-silah-yagmuru",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682279-real-madridde-391-maca-cikan-yildiz-isme-5-yillik-yeni-sozlesme",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682718-istanbulun-yani-basindan-kar-tatili-haberi-geldi",
    "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-4-gol-var-canli",
    "https://spor.haber7.com/super-lig/haber/3682719-yuksel-yildirima-tepki-stadi-terk-etti",
-   "https://www.haber7.com/kitap/haber/3682720-filistin-icin-bulusan-50-sairin-kitabi-maltada-odul-kisa-listesine-kaldi"
+   "https://www.haber7.com/kitap/haber/3682720-filistin-icin-bulusan-50-sairin-kitabi-maltada-odul-kisa-listesine-kaldi",
+   "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-5-gol-var-canli",
+   "https://spor.haber7.com/besiktas/haber/3682721-besiktasa-trossard-soku",
+   "https://www.haber7.com/siyaset/haber/3682722-desticiden-bati-trakya-cikisi-gerekirse-patrigin-uzerine-patrik-atanmali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,9 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "ordu bile giremiyordu binlerce mahkumun firar ettiği cezaevi çetelerden geri alındı",
-  "çıkarılmayı bekleyen tonlarca altın var türkiyenin yeraltı zenginliği açıklandı",
-  "galatasaray  rizespor muhtemel 11ler",
   "47 milyon genç boşta fabrikalar işçi bulamıyor yabancı çalışan sayısı 522 bini aştı",
   "aksarayda çocuk ve öğrencilerin gece yarısı kar topu eğlencesi",
   "bursada yağışlar nedeniyle tarım arazileri sular altında kaldı",
@@ -4082,6 +4079,9 @@
   "valilik duyurdu okullar 1 gün tatil edildi",
   "filistin için buluşan 50 şairin kitabı maltada ödül kısa listesine kaldı",
   "beşiktaşa trossard şoku",
-  "konyada tır otomobille çarpışarak devrildi 4 yaralı"
+  "konyada tır otomobille çarpışarak devrildi 4 yaralı",
+  "desticiden batı trakya çıkışı gerekirse patriğin üzerine patrik atanmalı",
+  "ehliyetsiz sürücü kullandığı ciple mağazanın girişine çarptı",
+  "kuzey marmara otoyolundaki kazada filistin büyükelçiliği görevlisi hayatını kaybetti"
  ]
 }
