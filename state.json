@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682311-yapay-zeka-uretimi-sarkilar-yeni-muzik-yuklemelerinin-yarisini-gecti",
    "https://www.haber7.com/dunya/haber/3682310-golan-tepelerinde-catisma-cikti-israil-hava-araci-dusuruldu-2-ulkeden-pes-pese-aciklama",
    "https://spor.haber7.com/galatasaray/haber/3682294-rams-parkta-gol-duellosu-son-sozu-aslan-sozledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682312-bakan-yumakli-acikladi-ciftcilere-781-milyon-liralik-odeme-yapilacak",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/milli-takim/haber/3682746-a-milli-takimin-euro-2028deki-rakipleri-belli-oldu",
    "https://spor.haber7.com/super-lig/haber/3682726-cilgin-seri-devam-ediyor-firtina-evinde-rahat-kazandi",
    "https://www.haber7.com/guncel/haber/3682748-yapay-zekada-buyuk-tehlike-yeni-esitsizlikler-ve-yeni-hiyerarsiler-dayatiyor",
-   "https://www.haber7.com/guncel/haber/3682749-aydogan-yapay-zeka-ile-ortaya-cikan-yeni-teknolojik-duzen-yeni-hiyerarsiler-dayatiyor"
+   "https://www.haber7.com/guncel/haber/3682749-aydogan-yapay-zeka-ile-ortaya-cikan-yeni-teknolojik-duzen-yeni-hiyerarsiler-dayatiyor",
+   "https://spor.haber7.com/super-lig/haber/3682726-thomas-reis-bir-ilki-basardi-firtina-evinde-rahat-kazandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2024,7 +2024,6 @@
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-omer-baba-siydi-emin-olcay-dan-korkutan-haber-130100608443"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/ispanyada-yeni-hukumet-kurulacak-alberto-nunez-feijoo-kimdir-hangi-politikalari-savunuyor-1110690667.html",
    "https://anlatilaninotesi.com.tr/20261130/selda-bagcan-vasiyetini-acikladi-miras-kavgalarinin-ardindan-kararini-verdi--1110690952.html",
    "https://anlatilaninotesi.com.tr/20261130/yazar-fatih-yuksel-bir-sehri-anlamak-icin-gorunmeyen-yuzunu-incelemek-gerekir-1110691326.html",
    "https://anlatilaninotesi.com.tr/20261130/balkanlardan-gelen-soguk-hava-etkisini-gosterdi-meteoroloji-uzmanlarindan-istanbul-icin-kar-1110691621.html",
@@ -2523,7 +2522,8 @@
    "https://anlatilaninotesi.com.tr/20261206/riyadda-saldiri-el-faysaliye-kulesi-vuruldu-1110846703.html",
    "https://anlatilaninotesi.com.tr/20261206/gaziosmanpasada-kaldirim-coktu-eski-komurluk-ortaya-cikti-1110847089.html",
    "https://anlatilaninotesi.com.tr/20261206/mans-denizinde-rekor-bir-gunde-823-gocmen-ingiltereye-ulasti-1110847197.html",
-   "https://anlatilaninotesi.com.tr/20261206/bati-basini-ab-baris-anlasmasi-icin-rusyaya-yonelik-yaptirimlarin-kademeli-olarak-kaldirilmasini-1110848131.html"
+   "https://anlatilaninotesi.com.tr/20261206/bati-basini-ab-baris-anlasmasi-icin-rusyaya-yonelik-yaptirimlarin-kademeli-olarak-kaldirilmasini-1110848131.html",
+   "https://anlatilaninotesi.com.tr/20261206/vali-gulden-kar-tatili-ile-ilgili-aciklama-geldi-1110848278.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2584,8 +2584,6 @@
   ]
  },
  "recent_titles": [
-  "elazığda feci kaza 2 ölü 3 yaralı",
-  "trafikte yeni dönem başlıyor onlar da sigorta kapsamına alındı",
   "katarlı emekli tümgeneral el hiyarin osmanlı arapları işgal etmedi birleştirdi",
   "bakan kacır yükselen türkiye zirvelerinde önemli açıklamalarda bulunuyor",
   "van dijktan süper lig devine cevap geldi salahla konuştu",
@@ -4083,6 +4081,8 @@
   "bursaspor boluspora 4 attı",
   "vali davut gül açıkladı istanbulda eğitim öğretime devam edilecek",
   "batı basını ab barış anlaşması için rusyaya yönelik yaptırımların kademeli olarak kaldırılmasını görüşüyor",
-  "vali gül yarın eğitim öğretime devam edilecektir"
+  "vali gül yarın eğitim öğretime devam edilecektir",
+  "thomas reis bir ilki başardı fırtına evinde rahat kazandı",
+  "istanbulda kar alarmı valilikten son dakika açıklaması okullar tatil edilmeyecek"
  ]
 }
