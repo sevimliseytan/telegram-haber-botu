@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kahramanmarasta-bariyere-carpan-otomobil-hurdaya-dondu-1-yarali-h1588183",
    "https://www.ensonhaber.com/abdli-sirketten-dalga-enerjisiyle-calisan-yuzer-veri-merkezi-h1588184",
    "https://www.ensonhaber.com/motosikletlerde-yillardir-uygulanan-sigorta-muafiyeti-sona-eriyor-h1588185",
    "https://www.ensonhaber.com/suudi-arabistandan-para-tarihinde-sira-disi-hamle-mor-altin-kullanilacak-h1588186",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/rafael-leaodan-ronaldinho-paylasimi-geldi-h1588679",
    "https://www.ensonhaber.com/colde-buldugu-tas-servet-degerinde-cikti-53-milyon-dolara-satildi-h1588680",
    "https://www.ensonhaber.com/turkiye-25-yilda-dunyanin-en-cok-ziyaret-edilen-4-ulkesi-konumuna-yukseldi-h1588681",
-   "https://www.ensonhaber.com/sergen-yalcin-gheorghe-hagi-ile-bulustu-h1588682"
+   "https://www.ensonhaber.com/sergen-yalcin-gheorghe-hagi-ile-bulustu-h1588682",
+   "https://www.ensonhaber.com/istanbulda-kufurlesme-sonrasi-silahli-yaralama-kamerada-senin-yuzunden-ne-cektik-h1588683"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682216-turk-telekomdan-81-ilde-gonulluluk-seferberligi",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3682142-ziraat-turkiye-kupasinda-5-eleme-turu-eslesmeleri-belli-oluyor",
    "https://www.haber7.com/yasam/haber/3669618-bobrek-ve-karacigerin-gizli-dusmani-cikti-fazlasi-tehlikeye-sokuyor",
    "https://www.haber7.com/guncel/haber/3682217-aralik-ayinin-one-cikan-yapimlari-tivibuda",
    "https://ekonomi.haber7.com/ekonomi/haber/3682218-turksat-6a-genclerimizin-eseri",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/spor/haber/3682672-milli-sporcu-emre-sakci-altin-madalyanin-sahibi-oldu",
    "https://spor.haber7.com/galatasaray/haber/3682673-ridvan-dilmenden-ses-getirecek-galatasaray-iddiasi-2-kez-tekrarladi",
    "https://www.haber7.com/guncel/haber/3682675-okul-saldirisinda-poligon-detayi-saldirgana-2-gun-once-atis-yaptiran-polise-sorusturma",
-   "https://www.haber7.com/guncel/haber/3682676-midesinden-291-gram-mefamfetamin-cikarildi"
+   "https://www.haber7.com/guncel/haber/3682676-midesinden-291-gram-mefamfetamin-cikarildi",
+   "https://www.haber7.com/guncel/haber/3682677-turkiyenin-bircok-ilinde-kar-antalyada-deniz-keyfi",
+   "https://www.haber7.com/3sayfa/haber/3682678-kanli-hesaplasma-silahla-vurulan-adama-bir-de-sitem-ettiler-senin-yuzunden-ne-cektik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2579,9 +2579,6 @@
   ]
  },
  "recent_titles": [
-  "togg türkiye varlık fonuna devredildi en büyük hissedarı oldu",
-  "istanbul havalimanı yolcu trafiğiyle avrupanın zirvesinde",
-  "meclis onayladı eski gss prim borçları silindi çırak ve istihdam destekleri uzatıldı",
   "batmanda inşaatın 7nci katından düşen işçi yaşamını yitirdi",
   "kupada başkent derbisi tur biletini 3 golle aldılar",
   "kış mevsimi başladı satışlar yüzde 50 arttı",
@@ -4078,6 +4075,9 @@
   "okul saldırısında poligon detayı saldırgana 2 gün önce atış yaptıran polise soruşturma",
   "midesinden 291 gram mefamfetamin çıkarıldı",
   "türkiyenin birçok ilinde kar antalyada deniz keyfi",
-  "sergen yalçın gheorghe hagi ile buluştu"
+  "sergen yalçın gheorghe hagi ile buluştu",
+  "kanlı hesaplaşma silahla vurulan adama bir de sitem ettiler senin yüzünden ne çektik",
+  "istanbulda küfürleşme sonrası silahlı yaralama kamerada senin yüzünden ne çektik",
+  "erzurumda 4 araçlı zincirleme trafik kazası"
  ]
 }
