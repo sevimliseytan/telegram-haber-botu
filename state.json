@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/msb-paylasti-mavi-vatanin-sarsilmaz-gucu-goklerin-milli-muhafizi-h1588142",
    "https://www.ensonhaber.com/narkozlu-paylasimi-tepki-almisti-ilayda-sekerden-aciklama-geldi-h1588143",
    "https://www.ensonhaber.com/meyvesinden-sabun-yapilan-agac-suya-degince-kopuruyor-h1588144",
    "https://www.ensonhaber.com/eskisehirde-tartistigi-surucunun-otomobilini-kosarak-kovaladi-yumrukla-camini-kirdi-h1588145",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/havelsandan-malezyada-yeni-ofis-ve-is-birligi-h1588638",
    "https://www.ensonhaber.com/victor-osimhen-sezonun-ilk-yarisini-kapatti-iddiasi-h1588639",
    "https://www.ensonhaber.com/istanbulda-17-yasindaki-kiz-babasini-evde-olu-buldu-h1588640",
-   "https://www.ensonhaber.com/gazzede-barinma-krizi-cadirlar-sel-altinda-cocuklar-sogukta-h1588641"
+   "https://www.ensonhaber.com/gazzede-barinma-krizi-cadirlar-sel-altinda-cocuklar-sogukta-h1588641",
+   "https://www.ensonhaber.com/trabzonsporun-borcu-belli-oldu-65735-h1588642"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682174-muradina-ermisti-arda-gulerden-real-madrid-tesislerinde-bir-ilk",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682171-kodeco-kurucusu-odabasi-asilamaz-denilen-surlara-gedik-actik-artik-oncuyuz",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682176-beslerin-safer-projesinde-patatesin-hasat-oncesi-verim-tahmin-dogrulugu-yuzde-95i-asti",
    "https://www.haber7.com/seyahat/haber/3682175-diyarbakirin-sisler-arasindaki-esrarengiz-italyan-koyu-turizme-kazandiriliyor",
    "https://www.haber7.com/guncel/haber/3682177-okulda-10-kisiyi-olduren-saldirganin-annesi-asosyaldi-ama-sorunlu-degildi",
    "https://spor.haber7.com/trabzonspor/haber/3682178-ertugrul-dogandan-canli-yayinda-taraftara-sitem-daha-ne-yapmamiz-lazim",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/seyahat/haber/3682625-antalya-2026da-156-milyon-turisti-asti-sektor-temsilcilerinden-sezon-degerlendirmesi",
    "https://www.haber7.com/guncel/haber/3682632-bursada-yol-ortasinda-boga-surprizi-suruculer-sasti-kaldi",
    "https://www.haber7.com/dunya/haber/3682633-hamas-komutani-sehit-oldu-israil-suikasti-ustlendi",
-   "https://www.haber7.com/guncel/haber/3682634-ayni-gun-dogup-ayni-gun-olduler"
+   "https://www.haber7.com/guncel/haber/3682634-ayni-gun-dogup-ayni-gun-olduler",
+   "https://www.haber7.com/dunya/haber/3682636-iran-casuslugu-ile-suclanan-6-kisiye-gozalti",
+   "https://spor.haber7.com/spor/haber/3682635-tum-dunya-bu-goruntuleri-konusuyor-ringde-dalagina-darbe-aldi-hayatini-kaybetti",
+   "https://www.haber7.com/guncel/haber/3682637-unutulmaya-yuz-tutmus-meslekler-kadinlarin-elinde-canlaniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2574,9 +2574,6 @@
   ]
  },
  "recent_titles": [
-  "vatandaşların tüketici kredileri yüzde 2 arttı",
-  "bakan kacır yıllık mal ihracatında 2877 milyar dolara ulaşarak rekor kırdık",
-  "3 kilo altın çalan kasklı soyguncular konyada yakalandı görüntüler ortaya çıktı",
   "84 milyon ton yükle türkiye ikincisi şehrin ülke ekonomisindeki payı dikkat çekti",
   "karaya oturan gemide mahsur kalan personel kurtarılıyor 35 saat sonra karaya çıktı",
   "bmden yunanistan ve avrupaya çağrı girite ulaşan göçmenlere destek verin",
@@ -4073,6 +4070,9 @@
   "aynı gün doğup aynı gün öldüler",
   "iran casusluğu ile suçlanan 6 kişiye gözaltı",
   "tüm dünya bu görüntüleri konuşuyor ringde dalağına darbe aldı hayatını kaybetti",
-  "gazzede barınma krizi çadırlar sel altında çocuklar soğukta"
+  "gazzede barınma krizi çadırlar sel altında çocuklar soğukta",
+  "unutulmaya yüz tutmuş meslekler kadınların elinde canlanıyor",
+  "trabzonsporun borcu belli oldu",
+  "55 yaşında işten çıkarıldı birikimiyle dükkan açtı günde yüzlercesini satıyor"
  ]
 }
