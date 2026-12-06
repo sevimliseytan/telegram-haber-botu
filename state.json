@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/new-yorkta-yuksek-hizli-elektrikli-bisikletlere-yasak-geliyor-h1588117",
-   "https://www.ensonhaber.com/fazil-say-almanyada-burada-kalmak-istemiyorum-h1588118",
    "https://www.ensonhaber.com/irem-derici-entube-edildi-h1588119",
    "https://www.ensonhaber.com/guclenen-dolar-asya-para-birimlerini-baskiladi-h1588120",
    "https://www.ensonhaber.com/balikesir-ve-bilecikte-kuyumculara-sahte-altin-satan-3-supheli-yakalandi-h1588121",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/neymar-ampute-oyuncuyu-calimladi-h1588613",
    "https://www.ensonhaber.com/mustafa-armagan-osmanlidaki-kiz-universitesini-anlatti-h1588614",
    "https://www.ensonhaber.com/turkiyeye-f-35-satisi-yunan-lobisini-harekete-gecirdi-israil-icin-risk-olusturuyor-h1588615",
-   "https://www.ensonhaber.com/nihan-urel-anlatti-yilin-son-ayi-neler-getirecek-h1588616"
+   "https://www.ensonhaber.com/nihan-urel-anlatti-yilin-son-ayi-neler-getirecek-h1588616",
+   "https://www.ensonhaber.com/pazar-tarifesinde-pes-pese-iptal-istanbul-bursa-yolcularini-ilgilendiriyor-h1588617",
+   "https://www.ensonhaber.com/altinda-gozler-fed-abd-enflasyonu-ve-tcmb-kararinda-h1588618"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3682144-herkesi-kapsiyor-ucretsiz-oldu-para-odemeden-kullanabileceksiniz",
    "https://ekonomi.haber7.com/ekonomi/haber/3682145-istanbulda-10-bin-liraya-kiralik-ev-firsati-ilk-1071-anahtar-yil-bitmeden-geliyor",
    "https://spor.haber7.com/super-lig/haber/3682147-fenerbahce-tek-eksikle-basaksehire-konuk-olacak",
    "https://www.haber7.com/guncel/haber/3682148-kursad-oguz-adliyeye-sevk-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682602-istanbulda-okullar-tatil-oldu-mu-vali-gulden-yeni-aciklama-saat-araligi-verdi",
    "https://www.haber7.com/guncel/haber/3682603-imam-hatipli-500-yks-sampiyonu-bir-araya-geliyor",
    "https://spor.haber7.com/basketbol/haber/3682604-potada-dev-mac-fenerbahce-trabzonspor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682606-turkiyenin-altinda-servet-yatiyor-dunyada-ilk-5e-tasiyacak-hedef-aciklandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682606-turkiyenin-altinda-servet-yatiyor-dunyada-ilk-5e-tasiyacak-hedef-aciklandi",
+   "https://www.haber7.com/guncel/haber/3682605-kontrolden-cikan-taksi-direge-carpti-motoru-yerinden-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2572,8 +2572,6 @@
   ]
  },
  "recent_titles": [
-  "abd basını nato ülkeleri ukrayna semalarındaki füzeleri vurma konusunda fikir ayrılığına düştü",
-  "türkiyede en çok satılan suv modelleri belli oldu",
   "nevşehirden acı haber 1 asker şehit oldu",
   "otomotiv endüstrisi kasımda ihracatla ilk sırada",
   "çorum depremi sonrası ankara uyarısı prof dr pampal aktif fayları tek tek sıraladı",
@@ -4071,6 +4069,8 @@
   "türkiyenin altında servet yatıyor dünyada ilk 5e taşıyacak hedef açıklandı",
   "nihan urel anlattı yılın son ayı neler getirecek",
   "pazar tarifesinde peş peşe iptal istanbul  bursa yolcularını ilgilendiriyor",
-  "istanbulda olumsuz hava koşulları bazı vapur seferlerini vurdu"
+  "istanbulda olumsuz hava koşulları bazı vapur seferlerini vurdu",
+  "altında gözler fed abd enflasyonu ve tcmb kararında",
+  "istanbulun yüksek kesimlerinde kar yağışı başladı"
  ]
 }
