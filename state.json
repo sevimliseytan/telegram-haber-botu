@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sinem-ustuner-galatasaray-olarak-yine-kupayi-almayi-hedefliyoruz-h1588241",
-   "https://www.ensonhaber.com/kocaelide-belediye-calisani-gibi-giyinip-16-milyon-liralik-kablo-calan-11-supheli-tutuklan-h1588242",
-   "https://www.ensonhaber.com/almanya-basbakani-merz-ameliyat-oldu-tumor-alindi-h1588244",
-   "https://www.ensonhaber.com/sahte-belgelerle-yesil-pasaport-temini-sorusturmasinda-10-supheli-tutuklandi-h1588243",
    "https://www.ensonhaber.com/antalyada-denizde-bogulma-tehlikesi-geciren-vatandasi-zabita-ve-balikcilar-kurtardi-h1588245",
    "https://www.ensonhaber.com/igdirda-cezaevinden-yeni-cikan-2-zanli-2-kisiyi-bicakladiklari-gerekcesiyle-tutuklandi-h1588246",
    "https://www.ensonhaber.com/diyarbakirda-saglik-calisani-evinde-olu-bulundu-h1588247",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/lubnan-basbakani-nevvaf-selamdan-hizbullah-destekcilerine-cagri-askerleri-hedef-almayin-h1588735",
    "https://www.ensonhaber.com/mardinde-22-kilo-uyusturucu-yakalandi-h1588736",
    "https://www.ensonhaber.com/kocaelide-otomobilin-carptigi-telefon-diregi-park-halindeki-aracin-uzerine-devrildi-h1588737",
-   "https://www.ensonhaber.com/bolu-daginda-kar-yagisi-etkisini-surduruyor-ekipler-seferber-oldu-h1588738"
+   "https://www.ensonhaber.com/bolu-daginda-kar-yagisi-etkisini-surduruyor-ekipler-seferber-oldu-h1588738",
+   "https://www.ensonhaber.com/elazigda-otomobiller-carpistigi-kazada-3-kisi-yaralandi-h1588739",
+   "https://www.ensonhaber.com/rusyada-akaryakit-tedariki-zorlasiyor-h1588740",
+   "https://www.ensonhaber.com/vladimir-zelensky-ukrayna-cephede-saglam-duruyor-h1588741",
+   "https://www.ensonhaber.com/istanbulda-site-yonetiminden-hatali-park-eden-maliklere-ceza-isinma-sistemleri-kapatildi-h1588742"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682267-milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi",
    "https://www.haber7.com/guncel/haber/3682268-akcakocada-sahile-iha-dustu-bolge-kapatildi",
    "https://www.haber7.com/dunya/haber/3682271-pes-pese-agir-darbe-yiyoruz-alman-dw-rusyanin-basarisinin-sebebi-abd",
    "https://www.haber7.com/3sayfa/haber/3682272-saglik-calisani-evinde-olu-bulundu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3664401-adini-bilen-az-faydasini-goren-cok-hastaliklara-karsi-siper-oluyor",
    "https://www.haber7.com/dunya/haber/3682715-nijeryada-olu-sayisi-80e-cikti-bize-savas-ilan-ettiler",
    "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-2-gol-var-canli",
-   "https://www.haber7.com/siyaset/haber/3682716-mhpli-yildiz-kandil-bosaltilacak-orgut-yoneticileri-duzenlemeden-yararlanamayacak"
+   "https://www.haber7.com/siyaset/haber/3682716-mhpli-yildiz-kandil-bosaltilacak-orgut-yoneticileri-duzenlemeden-yararlanamayacak",
+   "https://spor.haber7.com/super-lig/haber/3682717-selcuk-inan-kotunun-iyisi-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,8 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "erdal beşikçioğlunun usulsüzlüğü belgelendi",
-  "istanbul esenyurtta silahlı kavgada araç ve iş yerinde hasar oluştu",
   "toki kiralık konut şartları belli oldu 3 yıl zam yapılmayacak",
   "lavrovdan sızdırılan görüşme kaydına tepki bu bir ifşa ve itiraf",
   "ali ağaoğlunun 6 kez baba oluyor doğum için o ülkeyi seçtiler",
@@ -4082,6 +4080,8 @@
   "bolu dağında kar yağışı etkisini sürdürüyor ekipler seferber oldu",
   "elazığda otomobiller çarpıştığı kazada 3 kişi yaralandı",
   "rusyada akaryakıt tedariki zorlaşıyor",
-  "vladimir zelensky ukrayna cephede sağlam duruyor"
+  "vladimir zelensky ukrayna cephede sağlam duruyor",
+  "selçuk inan kötünün iyisi oldu",
+  "istanbulda site yönetiminden hatalı park eden maliklere ceza isınma sistemleri kapatıldı"
  ]
 }
