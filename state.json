@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/uyusturucu-testi-pozitif-cikan-19-unluye-5-yil-denetimli-serbestlik-12-isme-takipsizlik-ka-h1588231",
    "https://www.ensonhaber.com/euro-2028-elemelerinde-grup-kuralari-kuzey-irlandada-cekilecek-h1588230",
    "https://www.ensonhaber.com/bydnin-macaristan-fabrikasi-yine-ertelendi-uretim-2027ye-kaldi-h1588232",
    "https://www.ensonhaber.com/samsunspordan-besiktas-maci-oncesi-aciklama-ayricalik-degil-adalet-istiyoruz-h1588233",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/gaziantepte-fenerbahce-sevgisinden-dolayi-evini-sari-ve-laciverte-boyatti-h1588724",
    "https://www.ensonhaber.com/uzaktan-calismaya-is-kazasi-duzenlemesi-geliyor-h1588725",
    "https://www.ensonhaber.com/abdulhadi-turustan-yunan-mahkemesine-tepki-milli-kimligine-sahip-cikmak-suc-sayilamaz-h1588726",
-   "https://www.ensonhaber.com/beyoglunda-metruk-binada-yasanan-cokme-panige-neden-oldu-h1588727"
+   "https://www.ensonhaber.com/beyoglunda-metruk-binada-yasanan-cokme-panige-neden-oldu-h1588727",
+   "https://www.ensonhaber.com/dusan-vlahovicin-golunde-faul-var-iddiasi-samsunspordan-aciklama-geldi-h1588728"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682260-tuvturkten-yeni-duzenleme-subatta-baslayacak",
-   "https://www.haber7.com/dunya/haber/3682262-ab-ingiltere-arasinda-yeni-donem-guvenlikte-isbirligi",
    "https://www.haber7.com/teknoloji/haber/3682263-akilli-telefon-dunyasinin-triatlon-sampiyonu-honor-x9e-pro-turkiyede",
    "https://ekonomi.haber7.com/ekonomi/haber/3682264-suzukiden-yilin-son-firsati-vitara-ve-s-cross-modellerinde-takas-ve-nakit-destegi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682260-arac-sahiplerine-mujde-borcu-olanlar-da-muayene-yaptirabilecek",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3682710-samsunspordan-penalti-ve-besiktasin-golune-itiraz",
    "https://www.haber7.com/guncel/haber/3682711-otomobilin-carptigi-telefon-diregi-park-halindeki-aracin-uzerine-devrildi",
    "https://www.haber7.com/dunya/haber/3682712-ermenistan-karar-asamasinda-rusya-2027ye-kadar-sure-verdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682713-otomotivden-bir-ayda-342-milyar-dolarlik-ihracat"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682713-otomotivden-bir-ayda-342-milyar-dolarlik-ihracat",
+   "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-tek-gol-var-canli",
+   "https://www.haber7.com/siyaset/haber/3682714-bbpli-alfatlidan-hanelere-devlet-destegi-icin-yeni-komisyon-onerisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,10 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul avcılarda otomobil bahçeye uçtu anne ve bebek araçta mahsur kaldı",
-  "bu bir tatbikat değildir yapay zeka banka hesaplarının şifresini kırabilir mi nsadan kritik uyarı",
-  "yozgatta okullar tatil edildi valilikten buzlanma uyarısı",
-  "elvin levinler detoks kampına gitti her öğününü paylaştı",
   "devasa nadir element keşfi değeri açıklandı cumhurbaşkanı subianto gelecek parlak",
   "küresel borsalarda satış dalgası sonrası sert düşüş piyasalar saat 1630a kilitlendi",
   "cem yılmazın araba koleksiyonu buraya verdiğim para canımı yakmıyor",
@@ -4082,6 +4078,10 @@
   "otomotivden bir ayda 342 milyar dolarlık ihracat",
   "beyoğlunda metruk binada yaşanan çökme paniğe neden oldu",
   "25 yılda tarihi yükseliş türkiye turizmde dünya devlerini geride bıraktı",
-  "polisin önceliği üniforma mı geçim mücadelesi mi"
+  "polisin önceliği üniforma mı geçim mücadelesi mi",
+  "bbpli alfatlıdan hanelere devlet desteği için yeni komisyon önerisi",
+  "adını bilen az faydasını gören çok hastalıklara karşı siper oluyor",
+  "dusan vlahovicin golünde faul var iddiası samsunspordan açıklama geldi",
+  "tekirdağda ganos dağı ve etekleri beyaza büründü"
  ]
 }
