@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiye-komsularina-11-ayda-26-milyar-dolarlik-ihracat-yapti-h1588175",
-   "https://www.ensonhaber.com/mukaddes-uc-aylar-10-aralikta-basliyor-h1588177",
    "https://www.ensonhaber.com/muharrem-ince-sahalara-geri-donecegim-h1588176",
    "https://www.ensonhaber.com/amedspordan-gift-orban-haberlerine-yalanlama-geldi-h1588178",
    "https://www.ensonhaber.com/tekirdagda-deniz-30-metre-cekildi-h1588179",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/fenerbahcenin-penalti-karnesi-saskina-cevirdi-h1588671",
    "https://www.ensonhaber.com/tokinin-kiralik-konutlarinda-en-buyuk-kira-farki-uskudarda-h1588672",
    "https://www.ensonhaber.com/edirnede-oldu-sanilan-kadin-arkadasiyla-kahvaltida-cikti-h1588673",
-   "https://www.ensonhaber.com/evliligin-maliyeti-18-43-milyon-lira-arasinda-h1588674"
+   "https://www.ensonhaber.com/evliligin-maliyeti-18-43-milyon-lira-arasinda-h1588674",
+   "https://www.ensonhaber.com/milli-yuzucu-emre-sakci-dunya-sampiyonu-oldu-h1588675",
+   "https://www.ensonhaber.com/ankarada-2-kardes-turkok-araciligiyla-yapilan-ilik-nakliyle-kurtuldu-h1588676"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682209-manuya-mauricio-pochettino-da-care-olamadi",
-   "https://www.haber7.com/3sayfa/haber/3682210-kocaelide-kaldirim-coktu-acilan-cukura-dusen-3-kisi-yaralandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682211-oecd-turkiyede-buyumenin-2027de-hizlanmasini-bekliyor",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682212-40-yasindaki-ramos-avrupaya-geri-donuyor-transferi-ses-getirecek",
    "https://www.haber7.com/dunya/haber/3682215-abdde-carpici-israil-anketi-halkin-yuzde-32si-hemfikir",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3682666-super-ligde-gunun-ilk-maci-erzurumspor-fk-kocaelispor-canli",
    "https://ekonomi.haber7.com/ekonomi/haber/3682667-65-yas-ustu-bireylere-dijital-okuryazarlik-egitimi-basliyor",
    "https://www.haber7.com/guncel/haber/3682668-antalya-konya-karayolunda-yogun-kar-yagisi",
-   "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor"
+   "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor",
+   "https://www.haber7.com/medya/haber/3682669-bizim-giz-duygu-aydinin-elma-guzelleriyle-tanisti",
+   "https://www.haber7.com/dunya/haber/3682670-turkiye-avrupa-ile-orta-koridorun-dijital-entegrasyonunda-kilit-rol-oynuyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2016,10 +2016,10 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-nda-hulya-ve-sarp-opustu-seyirciden-kanala-sitem-yagdi-130100608419",
    "https://www.mynet.com/magazin/13-kilo-veren-brooks-nader-seffaf-elbisesiyle-sokaga-cikti-130100608425",
    "https://www.mynet.com/magazin/aleyna-kalaycioglu-sahnelere-dondu-mu-goruntuler-sonrasi-patladi-130100608428",
-   "https://www.mynet.com/magazin/susuz-yaz-ne-zaman-susuz-yaz-2-bolum-fragmani-geldi-130100608431"
+   "https://www.mynet.com/magazin/susuz-yaz-ne-zaman-susuz-yaz-2-bolum-fragmani-geldi-130100608431",
+   "https://www.mynet.com/magazin/merve-dizdar-anne-oldu-bebegine-metin-adini-verdi-130100608434"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/lavrovdan-abye-ukrayna-tepkisi-yillarca-krizi-koruklediler-simdi-baris-masasinda-yer-istiyorlar-1110685026.html",
    "https://anlatilaninotesi.com.tr/20261130/alaskada-11-dakika-arayla-75-ve-72-buyuklugunde-deprem-meydana-geldi-tsunami-alarmi-verildi-1110685140.html",
    "https://anlatilaninotesi.com.tr/20261130/kasim-ayi-enflasyonu-icin-geri-sayim-gozler-tuike-cevrildi-1110685368.html",
    "https://anlatilaninotesi.com.tr/20261130/trumptan-sanchezin-secim-yenilgisine-yorum-hak-etti-1110685593.html",
@@ -2518,7 +2518,8 @@
    "https://anlatilaninotesi.com.tr/20261206/tarihte-ilk-kez-abd-borsalari-gece-de-acik-olacak-wall-street-artik-uyumayacak-kuresel-piyasalar-1110840851.html",
    "https://anlatilaninotesi.com.tr/20261206/bitcoinde-sert-dusus-kuantum-korkusu-piyasalari-sarsti-1110841325.html",
    "https://anlatilaninotesi.com.tr/20261206/istanbulda-genelinde-kar-yagisi-basladi-iki-kritik-gune-dikkat-1110841959.html",
-   "https://anlatilaninotesi.com.tr/20261206/fransadan-margarita-simonyan-ve-rtnin-telegram-kanallarina-erisim-engeli-1110842201.html"
+   "https://anlatilaninotesi.com.tr/20261206/fransadan-margarita-simonyan-ve-rtnin-telegram-kanallarina-erisim-engeli-1110842201.html",
+   "https://anlatilaninotesi.com.tr/20261206/rusyada-60-buyuklugunde-deprem-1110842333.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2577,10 +2578,6 @@
   ]
  },
  "recent_titles": [
-  "kırmızı bültenle aranıyordu alaettin onur çavuşoğlu sırbistandan türkiyeye getirildi",
-  "türkiye kupasında sonuçlar ve tur atlayan takımlar büyük sürprizler var",
-  "avrupada skandal karar almanyadan israile onay çıktı",
-  "tekirdağda otomobil kamyonete çarptı 1 ölü 2 yaralı",
   "derbideki penaltı tartışmalarına son nokta anthony taylor açıkladı",
   "galatasarayda istifa sebebini açıkladı",
   "el salvador askerleriyle beraber haitide çetelere büyük darbe daha yeni başlıyoruz",
@@ -4076,6 +4073,10 @@
   "her gün tüketenlere acil uyarı mide kanseri riskini 2 katına çıkarıyor",
   "bizim gız duygu aydının elma güzelleriyle tanıştı",
   "evlilik maliyeti 18 milyon liradan 43 milyon liraya çıkıyor",
-  "milli yüzücü emre sakçı dünya şampiyonu oldu"
+  "milli yüzücü emre sakçı dünya şampiyonu oldu",
+  "türkiye avrupa ile orta koridorun dijital entegrasyonunda kilit rol oynuyor",
+  "ankarada 2 kardeş türkök aracılığıyla yapılan ilik nakliyle kurtuldu",
+  "merve dizdar anne oldu bebeğine metin adını verdi",
+  "rusyada 60 büyüklüğünde deprem"
  ]
 }
