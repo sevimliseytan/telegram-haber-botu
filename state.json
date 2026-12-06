@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emine-erdogandan-4-aralik-dunya-su-kayiplari-gunu-paylasimi-h1588151",
    "https://www.ensonhaber.com/istanbul-merkezli-3-ilde-uyusturucu-operasyonu-73-gozalti-h1588152",
    "https://www.ensonhaber.com/abdulkadir-uraloglu-turksat-6ayi-genclerimiz-yapti-h1588153",
    "https://www.ensonhaber.com/ask-tam-gaz-devam-ediyor-aytac-sasmaz-ve-serra-ariturkten-romantik-kare-h1588154",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/artvinde-gizli-operasyon-tuzagi-emekliyi-2-milyon-tl-dolandirdilar-h1588647",
    "https://www.ensonhaber.com/ekoturizm-alani-sayisinin-180e-cikmasi-ongoruluyor-h1588648",
    "https://www.ensonhaber.com/tekirdagda-ciftliklerde-uyusturucu-yetistiren-10-supheli-tutuklandi-h1588649",
-   "https://www.ensonhaber.com/diyarbakirda-kazaya-karisan-aracin-tekerlegi-firladi-kaldirimda-yuruyen-kadina-carpti-h1588650"
+   "https://www.ensonhaber.com/diyarbakirda-kazaya-karisan-aracin-tekerlegi-firladi-kaldirimda-yuruyen-kadina-carpti-h1588650",
+   "https://www.ensonhaber.com/kruvaziyerde-yolcu-basina-360-dolarlik-potansiyel-tasiyor-h1588651"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3682189-2-araba-birden-veda-ediyor-bir-donem-sona-eriyor-artik-olmayacaklar",
    "https://www.haber7.com/guncel/haber/3682190-istanbulda-yilbasi-oncesi-sahte-icki-operasyonu",
    "https://www.haber7.com/guncel/haber/3682191-mukaddes-uc-aylar-10-aralikta-baslayacak",
    "https://www.haber7.com/dunya/haber/3682192-yolcu-ucagi-kalkista-tailstrike-yasadi-korku-dolu-anlar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/seyahat/haber/3682645-izmirde-arkeolojik-kesif-st-jean-kilisesinde-tarihi-degistirecek-bulgular-ortaya-cikti",
    "https://www.haber7.com/siyaset/haber/3682648-bulent-turandan-diploma-tartismasinda-dis-mudahaleye-tepki",
    "https://www.haber7.com/guncel/haber/3682643-son-dakika-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682649-gorenler-bu-bir-soygun-diyor-evlenmenin-en-pahali-oldugu-ulkeler-aciklandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682649-gorenler-bu-bir-soygun-diyor-evlenmenin-en-pahali-oldugu-ulkeler-aciklandi",
+   "https://www.haber7.com/guncel/haber/3682643-son-dakika-bakan-fidandan-gazzeye-asker-gonderimi-aciklamasi-turkiye-gerekeni-yapar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2576,8 +2576,6 @@
   ]
  },
  "recent_titles": [
-  "taylandda avmye saldırı hamile kadın hayatını kaybetti",
-  "çorumda 55lik depremin şiddeti kamerada",
   "emin pazarcı ve kızının ensonhaber rahatsızlığı çakarlarıyla gündeme gelmişlerdi",
   "vali abdullah köklü tokata gözyaşlarıyla veda etti beni unutmayın",
   "ilahiyatçı prof dr yusuf ziya kavakçı vefat etti",
@@ -4075,6 +4073,8 @@
   "ekoturizm alanı sayısının 180e çıkması öngörülüyor",
   "bülent turandan diploma tartışmasında dış müdahaleye tepki",
   "görenler bu bir soygun diyor evlenmenin en pahalı olduğu ülkeler açıklandı",
-  "aleyna kalaycıoğlu sahnelere döndü mü görüntüler sonrası patladı"
+  "aleyna kalaycıoğlu sahnelere döndü mü görüntüler sonrası patladı",
+  "son dakika bakan fidandan gazzeye asker gönderimi açıklaması türkiye gerekeni yapar",
+  "kruvaziyerde yolcu başına 360 dolarlık potansiyel taşıyor"
  ]
 }
