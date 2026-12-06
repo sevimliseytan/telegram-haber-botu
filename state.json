@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gece-aniden-ortaya-cikiyor-cocuklarda-krup-hastaligi-h1588131",
-   "https://www.ensonhaber.com/turkiyede-uluslararasi-ogrenci-sayisi-370-bine-ulasti-ytb-baskani-1-milyon-hedefini-hatirl-h1588133",
    "https://www.ensonhaber.com/yunanistan-savunma-bakani-turkiye-yillar-icinde-basardiklariyla-saygimi-kazanmistir-h1588134",
    "https://www.ensonhaber.com/nvidia-ceosu-huang-abdli-vekillerin-karsisinda-yaklasik-11-saat-ifade-verdi-h1588135",
    "https://www.ensonhaber.com/kahramanmarastaki-okul-saldirisinda-ikinci-durusma-saldirganin-annesi-kendini-savundu-h1588136",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/komsulara-ihracat-26-milyar-dolari-asti-h1588628",
    "https://www.ensonhaber.com/hatayda-atla-denizde-kosarken-bir-anda-suya-uctu-o-anlar-kamerada-h1588629",
    "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-19500-h1588630",
-   "https://www.ensonhaber.com/istanbulda-hem-motosiklet-kullandi-hem-arac-surucusuyle-tartisti-h1588631"
+   "https://www.ensonhaber.com/istanbulda-hem-motosiklet-kullandi-hem-arac-surucusuyle-tartisti-h1588631",
+   "https://www.ensonhaber.com/arda-guler-deplasman-yolunda-fenerbahce-macini-izlerken-goruldu-h1588632",
+   "https://www.ensonhaber.com/yargitay-evlat-edinmek-istememeyi-bosanma-sebebi-saymadi-h1588633"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3682164-gelinde-hancer-ve-cihanin-buyuk-kavgasi-gulfem-terziye-saldiriyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682116-bakan-kacir-yukselen-turkiye-zirvelerinde-onemli-aciklamalarda-bulundu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682165-turk-savunma-sanayisinde-tarihi-rakam-ihracat-11-milyar-dolari-asti",
    "https://spor.haber7.com/besiktas/haber/3682166-italianonun-yuzune-bakmadigi-ismi-volkan-demirel-takimina-istedi",
    "https://spor.haber7.com/besiktas/haber/3682166-italianonun-yuzune-bakmadigi-isme-volkan-demirel-kancasi",
    "https://www.haber7.com/dunya/haber/3682167-bakan-gulerden-turk-f-35lerine-ziyaret",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682621-konyaray-banliyo-hatti-calismalari-rauf-denktas-caddesindeki-koprude-guclendirme-yapildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682622-guneydogu-asyada-turk-imzasi-havelsan-ile-malezya-el-sikisti",
    "https://www.haber7.com/guncel/haber/3682623-anayasa-mahkemesi-iday-donem-baskanligini-cezayire-devretti",
-   "https://www.haber7.com/yasam/haber/3663598-ehliyet-almayi-dusunenler-icin-flas-karar-yeni-kurallar-getiriliyor"
+   "https://www.haber7.com/yasam/haber/3663598-ehliyet-almayi-dusunenler-icin-flas-karar-yeni-kurallar-getiriliyor",
+   "https://www.haber7.com/seyahat/haber/3682625-antalya-turizminde-2026-bilancosu-belli-oldu-156-milyon-turist-agirlandi",
+   "https://www.haber7.com/guncel/haber/3682624-ak-parti-kadin-kollari-baskani-ercan-turkiye-pek-cok-ulkeden-once-irade-koydu",
+   "https://spor.haber7.com/fenerbahce/haber/3682626-basaksehir-maci-sonrasi-fenerbahceli-yildiz-icin-sok-sozler-babasi-bile-oynatmaz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2573,9 +2573,6 @@
   ]
  },
  "recent_titles": [
-  "ak partide mkyk toplandı",
-  "erzurumda kangal kral koyun sürüsüne yaklaşan bozayıyı diğer köpeklerle uzaklaştırdı",
-  "erkan kolçak köstendilin yeni adresi belli oldu kararını verdi",
   "korotçenko kaliningradın savunması için iskender füzelerine nükleer başlık şart",
   "abdli yetkililer ay artık bir ulusal güvenlik önceliği",
   "çorumdaki 55lik depremde panik kamerada çalışanlar böyle kaçtı",
@@ -4072,6 +4069,9 @@
   "ak parti kadın kolları başkanı ercan türkiye pek çok ülkeden önce irade koydu",
   "istanbulda hem motosiklet kullandı hem araç sürücüsüyle tartıştı",
   "arda güler deplasman yolunda fenerbahçe maçını izlerken görüldü",
-  "altın neden düşüyor piyasaları şaşırtan üç kritik teori"
+  "altın neden düşüyor piyasaları şaşırtan üç kritik teori",
+  "başakşehir maçı sonrası fenerbahçeli yıldız için şok sözler babası bile oynatmaz",
+  "temassız kartla ödeme yapanlar dikkat bu özelliği hemen aktif edin",
+  "yargıtay evlat edinmek istememeyi boşanma sebebi saymadı"
  ]
 }
