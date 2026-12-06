@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kirmizi-kart-gordu-arda-turan-cilgina-dondu-h1588278",
-   "https://www.ensonhaber.com/izmirde-kadin-surucunun-yolunu-kesen-surucuye-180-bin-tl-ceza-h1588279",
-   "https://www.ensonhaber.com/burhanettin-duran-izleme-komisyonunun-faaliyete-gecmesi-onemli-bir-asama-h1588280",
    "https://www.ensonhaber.com/antalya-merkezli-9-ilde-suc-orgutu-operasyonu-80-supheli-yakalandi-h1588281",
    "https://www.ensonhaber.com/tunc-soyer-hakkinda-gaziemir-kooperatifi-davasinda-tahliye-karari-h1588282",
    "https://www.ensonhaber.com/ak-parti-genclik-kollari-paylasti-vubun-sisteminde-ekrem-imamoglu-yok-h1588283",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/besiktasta-leandro-trossard-cezali-duruma-dustu-h1588772",
    "https://www.ensonhaber.com/dusan-vlahovic-durdurulamiyor-h1588773",
    "https://www.ensonhaber.com/turkiyeden-teror-saldirisinda-hayatini-kaybedenler-icin-pakistana-taziye-mesaji-h1588774",
-   "https://www.ensonhaber.com/fabio-miretti-hayatimda-boyle-bir-sey-yasamamistim-h1588775"
+   "https://www.ensonhaber.com/fabio-miretti-hayatimda-boyle-bir-sey-yasamamistim-h1588775",
+   "https://www.ensonhaber.com/kemal-kilicdaroglu-turkiyenin-temel-sorunu-siyasi-ahlaktir-h1588776",
+   "https://www.ensonhaber.com/yeni-haftada-donacagiz-43-kente-sari-6-kente-turuncu-kodlu-uyari-verildi-h1588777",
+   "https://www.ensonhaber.com/kassoum-ouattara-boyle-devam-etmek-istiyorum-h1588778"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682288-konyada-korkunc-olay-dedesi-ve-babaannesini-canice-oldurdu",
    "https://www.haber7.com/guncel/haber/3682289-kan-donduran-saldiri-kamerada-bicakla-defalarca-vurdu-kadinin-bogazina-nacakla-saldirdi",
    "https://spor.haber7.com/birinci-lig/haber/3682290-enes-celik-tek-tek-acikladi-taraftarlari-heyecanlandiran-sozler",
    "https://www.haber7.com/guncel/haber/3682292-baskan-altaydan-mujde-17-stknin-daha-projesine-destek-verecegiz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682727-bakan-fidan-norvecli-mevkidasi-eide-ile-gorustu",
    "https://spor.haber7.com/super-lig/haber/3682728-903te-zaferi-kaciran-hoca-cok-kiymetli-1-puan-aldik",
    "https://www.haber7.com/dunya/haber/3682729-iranda-kadinlarin-hakimlik-yapabilmesi-icin-calisma-baslatilmasi-talimati-verildi",
-   "https://spor.haber7.com/besiktas/haber/3682730-besiktasta-6-gollu-zaferin-mimari-konustu-hic-yasamamistim"
+   "https://spor.haber7.com/besiktas/haber/3682730-besiktasta-6-gollu-zaferin-mimari-konustu-hic-yasamamistim",
+   "https://www.haber7.com/guncel/haber/3682731-turuncu-kod-verilmisti-6-ilde-telefondan-uyari-mesaji-gitti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2024,8 +2024,6 @@
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-omer-baba-siydi-emin-olcay-dan-korkutan-haber-130100608443"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/iyi-partili-ridvan-uz-13-madde-yatirimciyi-korumuyor-1110688775.html",
-   "https://anlatilaninotesi.com.tr/20261130/fon-sorusturmasinda-yeni-gelisme-14-supheli-daha-gozaltina-alindi-1110688746.html",
    "https://anlatilaninotesi.com.tr/20261130/22-yasindaki-teknik-direktor-zeynep-mestan-turgutluspordaki-ilk-macinda-fark-atti-1110689124.html",
    "https://anlatilaninotesi.com.tr/20261130/hamastan-israile-ateskes-uyarisi-cekilme-secenegi-masada-1110689570.html",
    "https://anlatilaninotesi.com.tr/20261130/rusyada-bir-ibadethane-ile-iki-egitim-kurumuna-yonelik-saldirilar-son-anda-onlendi-1110689849.html",
@@ -2523,7 +2521,9 @@
    "https://anlatilaninotesi.com.tr/20261206/25-yilda-tarihi-yukselis-turkiye-turizmde-dunya-devlerini-geride-birakti-1110844646.html",
    "https://anlatilaninotesi.com.tr/20261206/valilik-duyurdu-okullar-1-gun-tatil-edildi-1110844829.html",
    "https://anlatilaninotesi.com.tr/20261206/besiktas-samsunsporu-6-2-maglup-etti-1110845126.html",
-   "https://anlatilaninotesi.com.tr/20261206/turkiye-ve-suriye-arasinda-enerji-isbirligi-halepte-724-kesintisiz-elektrik-olacak-1110846030.html"
+   "https://anlatilaninotesi.com.tr/20261206/turkiye-ve-suriye-arasinda-enerji-isbirligi-halepte-724-kesintisiz-elektrik-olacak-1110846030.html",
+   "https://anlatilaninotesi.com.tr/20261206/hamas-dogruladi-askeri-kanadin-lideri-olduruldu-1110845245.html",
+   "https://anlatilaninotesi.com.tr/20261206/avustralyada-kopek-baligi-saldirisi-bir-sorfcu-hayatini-kaybetti-1110842812.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2583,9 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "isviçrede 510 tonluk tarihi bina yıkılmadan 50 metre taşındı ve 90 derece döndürüldü",
-  "ağzındaki baklayı çıkardı trumptan ilginç nobel çıkışı",
-  "dünyadaki milyarderlerin toplam serveti 20 trilyon dolara yaklaştı",
   "dusan vlahovic için büyük protesto",
   "kefir ve yoğurda rakip çıktı işte probiyotik zengini seçilen o besin",
   "derya ulug gelinligine gelen yorumlara yanıt verdi ben çok rahattım",
@@ -4082,6 +4079,9 @@
   "kemal kılıçdaroğlu türkiyenin temel sorunu siyasi ahlaktır",
   "yeni haftada donacağız 43 kente sarı 6 kente turuncu kodlu uyarı verildi",
   "türkiye ve suriye arasında enerji işbirliği halepte 724 kesintisiz elektrik olacak",
-  "hamas doğruladı askeri kanadın lideri öldürüldü"
+  "hamas doğruladı askeri kanadın lideri öldürüldü",
+  "turuncu kod verilmişti 6 ilde telefondan uyarı mesajı gitti",
+  "kassoum ouattara böyle devam etmek istiyorum",
+  "avustralyada köpek balığı saldırısı bir sörfçü hayatını kaybetti"
  ]
 }
