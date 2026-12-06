@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasaray-tarihine-gecti-lucas-torreira-gheorghe-hagiyi-geride-birakti-h1588274",
-   "https://www.ensonhaber.com/japonyada-abd-askerlerinin-alkol-tuketimine-kisitlama-getirildi-h1588275",
    "https://www.ensonhaber.com/ahmed-kutucunun-mudahalesi-galatasaray-rizespor-macinda-penalti-karari-h1588276",
    "https://www.ensonhaber.com/besiktas-nilufer-belediyespora-sans-tanimadi-h1588277",
    "https://www.ensonhaber.com/kirmizi-kart-gordu-arda-turan-cilgina-dondu-h1588278",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/genclerbirligi-eyupspor-macinda-gol-sesi-cikmadi-h1588768",
    "https://www.ensonhaber.com/muglaspor-antalyaspor-macinda-kazanan-yok-h1588769",
    "https://www.ensonhaber.com/galatasaray-kuzeyboruya-set-vermedi-h1588770",
-   "https://www.ensonhaber.com/hyeon-gyu-oh-5-hafta-sonra-golle-tanisti-h1588771"
+   "https://www.ensonhaber.com/hyeon-gyu-oh-5-hafta-sonra-golle-tanisti-h1588771",
+   "https://www.ensonhaber.com/besiktasta-leandro-trossard-cezali-duruma-dustu-h1588772",
+   "https://www.ensonhaber.com/dusan-vlahovic-durdurulamiyor-h1588773"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3682285-mahkemeden-eyupsultan-belediye-baskan-vekilligi-secimi-karari",
    "https://spor.haber7.com/galatasaray/haber/3682286-unlu-isimden-osimhen-iddiasi-oynamak-istemiyor-tedirginligi-var",
    "https://www.haber7.com/siyaset/haber/3682287-cumhurbaskani-erdogan-aliyev-ile-gorustu",
    "https://www.haber7.com/guncel/haber/3682288-konyada-korkunc-olay-dedesi-ve-babaannesini-canice-oldurdu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3682706-10-kisi-eyupspor-deplasmanda-puani-kurtardi",
    "https://spor.haber7.com/super-lig/haber/3682696-fabio-miretti-sov-yapti-besiktas-8-gollu-macta-samsunsporu-dagitti",
    "https://spor.haber7.com/super-lig/haber/3682726-trabzonspor-corum-fk-ilk-11ler-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3682727-bakan-fidan-norvecli-mevkidasi-eide-ile-gorustu"
+   "https://www.haber7.com/guncel/haber/3682727-bakan-fidan-norvecli-mevkidasi-eide-ile-gorustu",
+   "https://spor.haber7.com/super-lig/haber/3682728-903te-zaferi-kaciran-hoca-cok-kiymetli-1-puan-aldik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,10 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "afad duyurdu hatayda deprem",
-  "süper ligde haftayı lider açıyor galatasarayçaykur rizespor muhtemel 11ler",
-  "modern dünyada bir fakih yusuf ziya kavakçı",
-  "akaryakıt ve lpgde 2027 tarifesi belli oldu epdk yeni bedelleri açıkladı",
   "kanada insan hakları müzesi başkanı filistin sergisi nedeniyle istifa etti",
   "2027 milli piyango yılbaşı çekilişi ne zaman çeyrek yarım ve tam bilet fiyatları",
   "sarıgül soruşturmasında sıcak gelişme 9 kişi daha gözaltına alındı",
@@ -4082,6 +4078,10 @@
   "muğlaspor  antalyaspor maçında kazanan yok",
   "galatasaray kuzeyboruya set vermedi",
   "hyeongyu oh 5 hafta sonra golle tanıştı",
-  "beşiktaşta leandro trossard cezalı duruma düştü"
+  "beşiktaşta leandro trossard cezalı duruma düştü",
+  "903te zaferi kaçıran hoca çok kıymetli 1 puan aldık",
+  "iranda kadınların hakimlik yapabilmesi için çalışma başlatılması talimatı verildi",
+  "dusan vlahovic durdurulamıyor",
+  "türkiyeden terör saldırısında hayatını kaybedenler için pakistana taziye mesajı"
  ]
 }
