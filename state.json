@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ohioda-devlet-okullarinda-on-emirin-sergilenmesinin-onu-acildi-h1588107",
    "https://www.ensonhaber.com/peker-acikalinin-aciklamasi-gundem-olmustu-gulse-birselden-cevap-geldi-h1588108",
    "https://www.ensonhaber.com/avustralyada-perakende-devine-siber-saldiri-14-milyondan-fazla-kisinin-verisi-sizdirildi-h1588109",
    "https://www.ensonhaber.com/istanbulda-yaklasik-13-yil-once-islenen-internet-kafe-cinayetinin-faili-yakalandi-h1588110",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/2027-yili-asgari-ucret-maratonu-9-aralikta-basliyor-h1588603",
    "https://www.ensonhaber.com/bursada-taksiye-binen-yarali-kadin-hastaneye-kaldirildi-darbedildigi-one-suruldu-h1588604",
    "https://www.ensonhaber.com/hatayda-amanos-daglarinin-zirvesindeki-kar-keyfini-cocuklar-gibi-yasadi-h1588605",
-   "https://www.ensonhaber.com/rizede-katil-araniyor-en-son-pazarda-goruldu-h1588606"
+   "https://www.ensonhaber.com/rizede-katil-araniyor-en-son-pazarda-goruldu-h1588606",
+   "https://www.ensonhaber.com/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-3-filistinli-hayat-h1588607"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3682113-kefir-ve-yogurda-rakip-probiyotik-zengini-secildi-zirveye-yerlesti",
-   "https://www.haber7.com/guncel/haber/3682134-yukselen-turkiye-zirvelerinde-yildiz-teknik-universitesi-rektoru-debikten-aciklamalar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682136-trafikte-yeni-donem-basliyor-onlar-da-sigorta-kapsamina-alindi",
    "https://www.haber7.com/guncel/haber/3682134-ytu-rektoru-debik-savunma-ve-havacilik-ihracatimiz-2002den-2025e-40-kat-buyudu",
    "https://www.haber7.com/3sayfa/haber/3682135-elazigda-feci-kaza-2-olu-3-yarali",
    "https://www.haber7.com/dunya/haber/3682137-katarli-emekli-tumgeneral-el-hiyarin-osmanli-araplari-isgal-etmedi-birlestirdi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682587-imamoglunun-belcika-diplomasinda-dikkat-ceken-celiski-144-akts-bilmecesi",
    "https://www.haber7.com/guncel/haber/3682590-neden-midemiz-bulaniyor",
    "https://www.haber7.com/egitim/haber/3682588-milyonlarca-ogrenciyi-ilgilendiriyor-bakan-tekin-ilk-sinyali-verdi-ucretsiz-olacak",
-   "https://spor.haber7.com/super-lig/haber/3682591-kara-kartal-taraftarlarinin-onunde-sahne-aliyor-besiktas-samsunspor-muhtemel-11ler"
+   "https://spor.haber7.com/super-lig/haber/3682591-kara-kartal-taraftarlarinin-onunde-sahne-aliyor-besiktas-samsunspor-muhtemel-11ler",
+   "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda-oy-verme-islemi-basladi",
+   "https://www.haber7.com/guncel/haber/3682592-secme-ve-secilme-hakki",
+   "https://www.haber7.com/dunya/haber/3682594-nijeryada-duzenlenen-silahli-saldirilarda-olu-sayisi-62ye-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2572,13 +2572,6 @@
   ]
  },
  "recent_titles": [
-  "merkez bankası rezervleri 1367 milyar dolar oldu",
-  "ankarada deprem meydana geldi",
-  "bariyere çarptı raylara düştü mucize kurtuluş kamerada",
-  "konyada karlı yolda mahsur kalan alman turist kurtarıldı",
-  "evinde bir barınak kurdu yardım için kapısını çalıyorlar",
-  "elektrikli volvo ex60ın türkiye fiyatı açıklandı",
-  "ankara ve çevre illerde hissedilen deprem meydana geldi",
   "istanbulda uyuşturucu operasyonu 1 ayda 2 ton uyuşturucu ele geçirildi",
   "sivassporda futbolcular 3 gün sonra idmana çıktı",
   "mika can raun sevgilisinden ayrıldı çok şükür aşkımız bitti",
@@ -4071,6 +4064,13 @@
   "kara kartal taraftarlarının önünde sahne alıyor beşiktaşsamsunspor muhtemel 11ler",
   "kktcde halk sandık başında oy verme işlemi başladı",
   "seçme ve seçilme hakkı",
-  "rizede katil aranıyor en son pazarda görüldü"
+  "rizede katil aranıyor en son pazarda görüldü",
+  "nijeryada düzenlenen silahlı saldırılarda ölü sayısı 62ye çıktı",
+  "vaazında ayetleri anlattı kendisini mahkemede buldu raşit küçükün unutamadığı olay",
+  "diyabet hastalarına kritik uyarı unutkanlığın sebebi b12 olabilir",
+  "tek kaşık yeter kolesterolü düşürüyor ldlyi kontrol altına alıyor",
+  "bakanlık onay verdi bölgede dengeleri altüst edecek gelişme",
+  "israilin ateşkese rağmen gazze kentinde apartmana düzenlediği saldırıda 3 filistinli hayatını kaybetti",
+  "istanbulda kontrolden çıkan taksi direğe çarptı motoru yerinden çıktı"
  ]
 }
