@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-43612-h1588255",
-   "https://www.ensonhaber.com/eyupsultan-belediye-baskan-vekili-seciminin-yurutmesi-durduruldu-h1588256",
    "https://www.ensonhaber.com/sebatsporlu-oyuncularda-trabzon-derbisi-sevinci-h1588257",
    "https://www.ensonhaber.com/eskisehirde-sokak-ortasinda-bicakli-nacakli-kavga-1i-agir-2-yarali-h1588258",
    "https://www.ensonhaber.com/yatagan-milas-karayolunda-trafik-kazasi-2-yarali-h1588259",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi-h1588749",
    "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eski-istanbul-kislari-h1588750",
    "https://www.ensonhaber.com/israilin-gazzede-422-gunde-ateskesi-ihlal-ettigi-1746-filistinliyi-oldurdugu-aciklandi-h1588751",
-   "https://www.ensonhaber.com/istanbulda-altinda-komurluk-bulunan-kaldirim-coktu-h1588752"
+   "https://www.ensonhaber.com/istanbulda-altinda-komurluk-bulunan-kaldirim-coktu-h1588752",
+   "https://www.ensonhaber.com/turkiye-dahil-8-ulkenin-disisleri-bakanlari-18-aralikta-berlinde-toplanacak-h1588753",
+   "https://www.ensonhaber.com/trabzonspor-corum-fk-macinin-ilk-11leri-belli-oldu-h1588754"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3682283-bakan-fidan-katara-gidiyor",
    "https://spor.haber7.com/birinci-lig/haber/3682284-keciorengucu-duyurdu-murat-isilak-goreve-basladi",
    "https://www.haber7.com/siyaset/haber/3682285-mahkemeden-eyupsultan-belediye-baskan-vekilligi-secimi-karari",
    "https://spor.haber7.com/galatasaray/haber/3682286-unlu-isimden-osimhen-iddiasi-oynamak-istemiyor-tedirginligi-var",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682725-savunma-sanayisini-gelistirmek-isteyenlerin-adresi-turkiye-israil-sadece-sikayet-ediyor",
    "https://www.haber7.com/guncel/haber/3682724-kuzey-marmara-otoyolunda-aci-olay-filistin-buyukelciligi-gorevlisi-hayatini-kaybetti",
    "https://spor.haber7.com/super-lig/haber/3682706-10-kisi-eyupspor-deplasmanda-puani-kurtardi",
-   "https://spor.haber7.com/super-lig/haber/3682696-fabio-miretti-sov-yapti-besiktas-8-gollu-macta-samsunsporu-dagitti"
+   "https://spor.haber7.com/super-lig/haber/3682696-fabio-miretti-sov-yapti-besiktas-8-gollu-macta-samsunsporu-dagitti",
+   "https://spor.haber7.com/super-lig/haber/3682726-trabzonspor-corum-fk-ilk-11ler-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,13 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika sarıgül soruşturmasında çok sayıda gözaltı",
-  "ağrıgürbulak gümrük kapısında 395 kg uyuşturucu ele geçirildi",
-  "yeni skandal mesajlaşmalar ortaya çıktı bunlar nasıl öğretmen",
-  "diploma ve büyük geri sıçrama",
-  "donald trumptan nobel tepkisi ödül almamı norveç siyaseti engelledi",
-  "gazze sağlık bakanlığı yakıt krizi nedeniyle sağlık ulaşımının durduğunu duyurdu",
-  "haitide ordu birlikleri 2 yıldır çetelerin elindeki cezaevinde kontrolü ele aldı",
   "haysiyet 13 bölüm final fragmanı izle final hiç yakışmadı",
   "lewis hamiltondan gazzeye bir destek daha artık harekete geçmemiz gerekiyor",
   "dünyanın en karanlık yeri maden ocaklarının anatomisi mevzuat var denetim var peki kazalar neden engellenemiyor",
@@ -4082,6 +4075,13 @@
   "israilin gazzede 422 günde ateşkesi ihlal ettiği 1746 filistinliyi öldürdüğü açıklandı",
   "fabio miretti şov yaptı beşiktaş 8 gollü maçta samsunsporu dağıttı",
   "istanbulda altında kömürlük bulunan kaldırım çöktü",
-  "türkiye dahil 8 ülkenin dışişleri bakanları 18 aralıkta berlinde toplanacak"
+  "türkiye dahil 8 ülkenin dışişleri bakanları 18 aralıkta berlinde toplanacak",
+  "trabzonsporçorum fk ilk 11ler belli oldu",
+  "trabzonspor  çorum fk maçının ilk 11leri",
+  "erzurumspor fk ile kocaelispor yenişemedi",
+  "batman petrolspor ankara keçiörengücünü iki golle geçti",
+  "bodrum fk kayserispora 4 attı",
+  "fenerbahçe lask maçının hazırlıklarına başladı",
+  "fenerbahçeden trabzonspora 31 sayılık fark"
  ]
 }
