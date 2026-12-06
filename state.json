@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-merterde-yapilan-insaat-calismasi-sirasinda-vinc-devrildi-h1588148",
-   "https://www.ensonhaber.com/corumda-is-yerinde-cikan-yangin-sonduruldu-h1588149",
    "https://www.ensonhaber.com/makyajli-hyundai-santa-feden-ilk-resmi-gorseller-geldi-h1588150",
    "https://www.ensonhaber.com/emine-erdogandan-4-aralik-dunya-su-kayiplari-gunu-paylasimi-h1588151",
    "https://www.ensonhaber.com/istanbul-merkezli-3-ilde-uyusturucu-operasyonu-73-gozalti-h1588152",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulun-11-tarihi-kapisi-yuzyillardir-sehrin-gecmisine-taniklik-ediyor-h1588644",
    "https://www.ensonhaber.com/doga-olaylarinda-arac-hasarina-karsi-kasko-uyarisi-h1588645",
    "https://www.ensonhaber.com/karsta-hava-sicakligi-eksi-10-dereceye-dusmesinin-ardindan-catilarda-buz-sarkitlari-olustu-h1588646",
-   "https://www.ensonhaber.com/artvinde-gizli-operasyon-tuzagi-emekliyi-2-milyon-tl-dolandirdilar-h1588647"
+   "https://www.ensonhaber.com/artvinde-gizli-operasyon-tuzagi-emekliyi-2-milyon-tl-dolandirdilar-h1588647",
+   "https://www.ensonhaber.com/ekoturizm-alani-sayisinin-180e-cikmasi-ongoruluyor-h1588648",
+   "https://www.ensonhaber.com/tekirdagda-ciftliklerde-uyusturucu-yetistiren-10-supheli-tutuklandi-h1588649"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682183-yunan-bakan-sapka-cikardi-dendiastan-turk-savunma-sanayine-ovgu",
-   "https://www.haber7.com/yasam/haber/3682125-yiyenleri-hastanelik-ediyor-vucudunuzu-zehirliyor-bu-lekeye-dikkat",
-   "https://spor.haber7.com/fenerbahce/haber/3682184-emre-belozoglu-teknik-direktorluk-kariyerinde-200-macina-cikacak",
-   "https://www.haber7.com/yasam/haber/3681648-her-sabah-tuketin-beyni-inanilmaz-kuvvetlendiriyor-hizlica-etki-ediyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682185-tuvturk-duyurdu-borclarini-taksitlendiren-arac-muayenesi-yaptirabilecek",
-   "https://www.haber7.com/guncel/haber/3682186-kulaginda-kulaklik-vardi-sesi-duymadi-amasyada-yurekleri-agza-getiren-kaza",
    "https://www.haber7.com/guncel/haber/3682187-bakan-tekinden-imamogluna-olay-diploma-gondermesi-kendini-o-yetkinlikte-goremedi",
    "https://www.haber7.com/guncel/haber/3682188-danistaydan-ibbye-rest-30-yas-siniri-icin-emsal-karar-aciklandi",
    "https://www.haber7.com/otomobil/haber/3682189-2-araba-birden-veda-ediyor-bir-donem-sona-eriyor-artik-olmayacaklar",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye",
    "https://ekonomi.haber7.com/ekonomi/haber/3682642-hava-yolu-yolcu-sayisi-11-ayda-2347-milyona-ulasti",
    "https://www.haber7.com/guncel/haber/3682644-turkiyede-yetistiler-kirgizistanin-gelecegine-yon-veriyorlar",
-   "https://www.haber7.com/guncel/haber/3682643-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu"
+   "https://www.haber7.com/guncel/haber/3682643-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu",
+   "https://www.haber7.com/guncel/haber/3682182-depremler-turkiye-haritasini-degistirdi-iste-her-ilden-goc-alan-bolgeler",
+   "https://www.haber7.com/dunya/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye",
+   "https://www.haber7.com/guncel/haber/3682647-turkiye-diyanet-vakfindan-fon-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3682646-izmirde-kontrolden-cikan-belediye-otobusu-duvari-asip-asagi-uctu",
+   "https://www.haber7.com/seyahat/haber/3682645-izmirde-arkeolojik-kesif-st-jean-kilisesinde-tarihi-degistirecek-bulgular-ortaya-cikti",
+   "https://www.haber7.com/siyaset/haber/3682648-bulent-turandan-diploma-tartismasinda-dis-mudahaleye-tepki"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2014,7 +2014,8 @@
    "https://www.mynet.com/magazin/gulsen-bubikoglu-artik-72-yasinda-bu-berbat-yilin-130100608410",
    "https://www.mynet.com/magazin/mina-demirtas-li-gunesli-gunler-den-ilk-fragman-bu-dizi-tutar-130100608413",
    "https://www.mynet.com/magazin/baskalarinin-hayati-nda-hulya-ve-sarp-opustu-seyirciden-kanala-sitem-yagdi-130100608419",
-   "https://www.mynet.com/magazin/13-kilo-veren-brooks-nader-seffaf-elbisesiyle-sokaga-cikti-130100608425"
+   "https://www.mynet.com/magazin/13-kilo-veren-brooks-nader-seffaf-elbisesiyle-sokaga-cikti-130100608425",
+   "https://www.mynet.com/magazin/aleyna-kalaycioglu-sahnelere-dondu-mu-goruntuler-sonrasi-patladi-130100608428"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261130/iranin-guvenlik-yonetiminde-kritik-atama-safaviye-yeni-gorev-verildi-1110683973.html",
@@ -2575,9 +2576,6 @@
   ]
  },
  "recent_titles": [
-  "çorumdaki deprem kastamonuda paniğe neden oldu",
-  "suriye suudi arabistandaki askeri tatbikatta yaşanan kazada subaylarımız hayatını kaybetti",
-  "abdnin karşısına kafkasyada kim çıkacak",
   "taylandda avmye saldırı hamile kadın hayatını kaybetti",
   "çorumda 55lik depremin şiddeti kamerada",
   "emin pazarcı ve kızının ensonhaber rahatsızlığı çakarlarıyla gündeme gelmişlerdi",
@@ -4074,6 +4072,9 @@
   "izmirde kontrolden çıkan belediye otobüsü duvarı aşıp aşağı uçtu",
   "izmirde arkeolojik keşif st jean kilisesinde tarihi değiştirecek bulgular ortaya çıktı",
   "artvinde gizli operasyon tuzağı emekliyi 2 milyon tl dolandırdılar",
-  "ekoturizm alanı sayısının 180e çıkması öngörülüyor"
+  "ekoturizm alanı sayısının 180e çıkması öngörülüyor",
+  "bülent turandan diploma tartışmasında dış müdahaleye tepki",
+  "görenler bu bir soygun diyor evlenmenin en pahalı olduğu ülkeler açıklandı",
+  "aleyna kalaycıoğlu sahnelere döndü mü görüntüler sonrası patladı"
  ]
 }
