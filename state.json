@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/osmaniyede-universite-ogrencileri-camilerde-sabah-namazi-kiliyor-h1588162",
    "https://www.ensonhaber.com/istanbul-besiktasta-yaya-gecidine-agac-devrildi-4-yarali-h1588163",
    "https://www.ensonhaber.com/ege-denizinin-guneyinde-firtina-bekleniyor-h1588164",
    "https://www.ensonhaber.com/sarigulun-soforunun-ek-ifadesi-ortaya-cikti-ozgur-ozele-40-bin-liralik-alkoller-gonderilir-h1588165",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/borcunu-taksitlendirene-arac-muayenesinin-yolu-aciliyor-h1588658",
    "https://www.ensonhaber.com/bursada-kaza-yapan-ehliyetsiz-motosikletciye-40-bin-tl-ceza-kesildi-2-yarali-h1588659",
    "https://www.ensonhaber.com/bitliste-kar-yagisi-nedeniyle-28-koy-yolu-ulasima-kapandi-h1588660",
-   "https://www.ensonhaber.com/nurseli-idizden-nese-i-muhabbette-bir-ilk-h1588661"
+   "https://www.ensonhaber.com/nurseli-idizden-nese-i-muhabbette-bir-ilk-h1588661",
+   "https://www.ensonhaber.com/adanada-dogum-gunu-surpriziyle-bindigi-ucagin-pervanesine-carpti-hayatini-kaybetti-h1588662"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3682197-avrupadan-3-lige-kume-dusmesi-kesinlesti-adana-demirsporda-tarihi-cokus",
-   "https://www.haber7.com/guncel/haber/3682198-konya-buyuksehir-ve-savunma-sanayii-baskanligindan-guclu-is-birligi",
-   "https://spor.haber7.com/super-lig/haber/3682199-volkan-demirel-bir-ilkin-pesinde",
    "https://www.haber7.com/guncel/haber/3682200-izleme-komisyonu-ilk-kez-toplandi-tbmm-baskani-numan-kurtulmustan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3682201-kocaelide-kaza-sonrasi-dehset-bagajdan-av-tufegi-cikardi",
    "https://spor.haber7.com/spor/haber/3682202-trabzondan-dunya-ucunculugune-senol-gunesin-hayati-belgesel-oluyor",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682654-aek-galatasaray-macinin-hakemi-aciklandi",
    "https://www.haber7.com/guncel/haber/3682653-turk-askerinin-kultur-ve-sanat-mirasi-masaya-yatiriliyor",
    "https://www.haber7.com/dunya/haber/3682655-agizlari-acik-birakan-sahtekarlik-paramedikten-9-aylik-hamile-taklidi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682656-derekoy-sinir-kapisinda-yogun-mesai-4-ayda-yaklasik-10-bin-arac-gecti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682656-derekoy-sinir-kapisinda-yogun-mesai-4-ayda-yaklasik-10-bin-arac-gecti",
+   "https://www.haber7.com/otomobil/haber/3654955-otomobil-devinden-mujde-2027de-geliyor-ortaligi-kasip-kavuracak",
+   "https://www.haber7.com/dunya/haber/3682657-hollandada-1300-genc-mevlana-camisinde-sabah-namazinda-bulustu",
+   "https://www.haber7.com/medya/haber/3682659-gunduz-gece-giresun-ve-aksaraydan-renkli-goruntulerle-kanal-7de"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2577,10 +2577,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda hortum dehşeti çevreye büyük zarar verdi",
-  "904te kaybettiler kırmızı kart gören altay bayındır maça damga vurdu",
-  "abden suriye kararı milyonlarca avroluk yardım yapacaklar",
-  "55 tlye aldıkları evi yenilediler şimdi 11 milyon tl istiyorlar",
   "sakatlanan lamine yamal kabusu yaşadı kaçıracağı maçlar belli oldu",
   "fransız uzman burnham ve macron kendi halklarını nükleer çatışma riskiyle karşı karşıya bıraktıklarının farkında değil",
   "başkan altay büyükşehir sorumluluğundaki tüm yolları açık tutmak için çalışıyoruz",
@@ -4076,6 +4072,10 @@
   "dereköy sınır kapısında yoğun mesai 4 ayda yaklaşık 10 bin araç geçti",
   "otomobil devinden müjde 2027de geliyor ortalığı kasıp kavuracak",
   "hollandada 1300 genç mevlana camisinde sabah namazında buluştu",
-  "nurseli idizden neşei muhabbette bir ilk"
+  "nurseli idizden neşei muhabbette bir ilk",
+  "gündüz gece giresun ve aksaraydan renkli görüntülerle kanal 7de",
+  "2027de yeni dönem başlıyor ak partiden kapsamlı reform hazırlığı",
+  "trabzonsporun güncel borcu açıklandı yönetim ibra edildi yeni sponsor duyuruldu",
+  "adanada doğum günü sürpriziyle bindiği uçağın pervanesine çarptı hayatını kaybetti"
  ]
 }
