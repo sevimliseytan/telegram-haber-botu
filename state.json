@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktasin-paylastigi-videoda-leandro-trossard-detayi-gozundeki-morluk-dikkat-cekti-h1588105",
-   "https://www.ensonhaber.com/antalyada-mutfakta-cikan-yangini-sondururken-elini-yakti-h1588106",
    "https://www.ensonhaber.com/ohioda-devlet-okullarinda-on-emirin-sergilenmesinin-onu-acildi-h1588107",
    "https://www.ensonhaber.com/peker-acikalinin-aciklamasi-gundem-olmustu-gulse-birselden-cevap-geldi-h1588108",
    "https://www.ensonhaber.com/avustralyada-perakende-devine-siber-saldiri-14-milyondan-fazla-kisinin-verisi-sizdirildi-h1588109",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/hatayda-plakasini-boyayarak-hirsizlik-yapti-220-bin-tl-ceza-h1588601",
    "https://www.ensonhaber.com/fenerbahcede-emre-belozoglu-ile-kerem-akturkoglu-tartisti-h1588602",
    "https://www.ensonhaber.com/2027-yili-asgari-ucret-maratonu-9-aralikta-basliyor-h1588603",
-   "https://www.ensonhaber.com/bursada-taksiye-binen-yarali-kadin-hastaneye-kaldirildi-darbedildigi-one-suruldu-h1588604"
+   "https://www.ensonhaber.com/bursada-taksiye-binen-yarali-kadin-hastaneye-kaldirildi-darbedildigi-one-suruldu-h1588604",
+   "https://www.ensonhaber.com/hatayda-amanos-daglarinin-zirvesindeki-kar-keyfini-cocuklar-gibi-yasadi-h1588605",
+   "https://www.ensonhaber.com/rizede-katil-araniyor-en-son-pazarda-goruldu-h1588606"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682130-tmsf-sidemiri-satisa-cikardi-yilda-720-bin-ton-kapasitesi-vardi",
-   "https://www.haber7.com/guncel/haber/3682131-zekeriya-karamandan-yukselen-turkiye-zirvelerinde-onemli-aciklamalar",
-   "https://www.haber7.com/dunya/haber/3682132-nidal-hasanin-idam-tarihi-aciklandi",
-   "https://www.haber7.com/guncel/haber/3682133-icisleri-bakanligi-duyurdu-istanbulda-13-yillik-faili-mechul-cinayet-aydinlatildi",
    "https://www.haber7.com/yasam/haber/3682113-kefir-ve-yogurda-rakip-probiyotik-zengini-secildi-zirveye-yerlesti",
    "https://www.haber7.com/guncel/haber/3682134-yukselen-turkiye-zirvelerinde-yildiz-teknik-universitesi-rektoru-debikten-aciklamalar",
    "https://ekonomi.haber7.com/ekonomi/haber/3682136-trafikte-yeni-donem-basliyor-onlar-da-sigorta-kapsamina-alindi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/siyaset/haber/3682579-akhisarda-teskilatla-bulusan-yenisehirlioglu-hizmet-yolunda-gayretimiz-surecek",
    "https://www.haber7.com/kultur/haber/3682580-turk-evinde-sinema-ruzgari-8-ulkeden-17-film-beyaz-perdeye-yansiyor",
    "https://www.haber7.com/guncel/haber/3682581-darp-ettikleri-kadini-taksiye-bindirip-kactilar",
-   "https://www.haber7.com/seyahat/haber/3682589-bolu-golcukte-kar-guzelligi-hafta-sonu-ziyaretci-akini-yasandi"
+   "https://www.haber7.com/seyahat/haber/3682589-bolu-golcukte-kar-guzelligi-hafta-sonu-ziyaretci-akini-yasandi",
+   "https://www.haber7.com/guncel/haber/3682587-imamoglunun-belcika-diplomasinda-dikkat-ceken-celiski-144-akts-bilmecesi",
+   "https://www.haber7.com/guncel/haber/3682590-neden-midemiz-bulaniyor",
+   "https://www.haber7.com/egitim/haber/3682588-milyonlarca-ogrenciyi-ilgilendiriyor-bakan-tekin-ilk-sinyali-verdi-ucretsiz-olacak",
+   "https://spor.haber7.com/super-lig/haber/3682591-kara-kartal-taraftarlarinin-onunde-sahne-aliyor-besiktas-samsunspor-muhtemel-11ler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2572,10 +2572,6 @@
   ]
  },
  "recent_titles": [
-  "ankarada hissedilen bir deprem meydana geldi",
-  "abd kürdistan bölgesini feda ediyor irakta yaptıklarını suriyede de yaptılar",
-  "ara transfer dönemi öncesi fenerbahçenin kasasından 35 milyon euro çıktı",
-  "suudi arabistanda tatbikatta kaza ölü ve yaralılar var",
   "merkez bankası rezervleri 1367 milyar dolar oldu",
   "ankarada deprem meydana geldi",
   "bariyere çarptı raylara düştü mucize kurtuluş kamerada",
@@ -4071,6 +4067,10 @@
   "milyonlarca öğrenciyi ilgilendiriyor bakan tekin ilk sinyali verdi ücretsiz olacak",
   "bursada taksiye binen yaralı kadın hastaneye kaldırıldı darbedildiği öne sürüldü",
   "hatayda amanos dağlarının zirvesindeki kar keyfini çocuklar gibi yaşadı",
-  "gülşen bubikoğlu artık 72 yaşında bu berbat yılın"
+  "gülşen bubikoğlu artık 72 yaşında bu berbat yılın",
+  "kara kartal taraftarlarının önünde sahne alıyor beşiktaşsamsunspor muhtemel 11ler",
+  "kktcde halk sandık başında oy verme işlemi başladı",
+  "seçme ve seçilme hakkı",
+  "rizede katil aranıyor en son pazarda görüldü"
  ]
 }
