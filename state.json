@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/avrupa-komisyonundan-metaya-dolandiricilik-reklami-suclamasi-milyar-dolarlik-ceza-kapida-h1588156",
    "https://www.ensonhaber.com/kocaelide-kazanin-ardindan-bagajdan-tufek-cikarmaya-calisti-h1588157",
    "https://www.ensonhaber.com/kizilcik-serbeti-idil-kimdir-kimya-gokce-aytac-dizileri-h1588158",
    "https://www.ensonhaber.com/ekrem-imamoglu-saibeli-diplomayi-ingiliz-financial-timesa-yazdi-h1588159",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/antalyada-otobus-ile-otomobil-carpisti-3-yarali-h1588652",
    "https://www.ensonhaber.com/musluman-olan-kenyalilar-ensonhabere-konustu-islami-secmek-omur-boyu-surecek-bir-ogrenme-y-h1588653",
    "https://www.ensonhaber.com/gazzede-aileler-cocuklarini-isitmanin-bedelini-zehirli-duman-soluyarak-oduyor-h1588654",
-   "https://www.ensonhaber.com/aek-galatasaray-macinin-hakemi-belli-oldu-h1588655"
+   "https://www.ensonhaber.com/aek-galatasaray-macinin-hakemi-belli-oldu-h1588655",
+   "https://www.ensonhaber.com/hakan-fidan-suudi-arabistana-yardim-etme-taahhudunde-bulunduk-h1588656"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682192-yolcu-ucagi-kalkista-tailstrike-yasadi-korku-dolu-anlar",
-   "https://www.haber7.com/guncel/haber/3682193-prof-dr-yusuf-ziya-kavakciya-veda-erdogan-cenaze-toreninde",
    "https://ekonomi.haber7.com/ekonomi/haber/3682194-kendi-gemimizden-kendi-fuzemizle-tam-isabet-siper-1-dden-kritik-basari",
    "https://www.haber7.com/guncel/haber/3682195-huda-par-milletvekili-dinc-suresiz-nafaka-duzenlemesi-daha-fazla-ertelenmemelidir",
    "https://www.haber7.com/guncel/haber/3682196-besiktasta-agac-devrildi-3-kisi-yaralandi-o-anlar-kamerada",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682649-gorenler-bu-bir-soygun-diyor-evlenmenin-en-pahali-oldugu-ulkeler-aciklandi",
    "https://www.haber7.com/guncel/haber/3682643-son-dakika-bakan-fidandan-gazzeye-asker-gonderimi-aciklamasi-turkiye-gerekeni-yapar",
    "https://spor.haber7.com/trabzonspor/haber/3682650-trabzonsporun-guncel-borcu-aciklandi-yonetim-ibra-edildi",
-   "https://www.haber7.com/dunya/haber/3682651-pakistanda-madene-saldiri-can-kaybi-9a-yukseldi"
+   "https://www.haber7.com/dunya/haber/3682651-pakistanda-madene-saldiri-can-kaybi-9a-yukseldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682652-tbmmde-14-gunluk-butce-maratonu-basliyor-iste-gun-gun-gorusme-takvimi",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3682654-aek-galatasaray-macinin-hakemi-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2576,11 +2576,6 @@
   ]
  },
  "recent_titles": [
-  "nanoplastiklere karşı doğal yöntem fermente gıdalardaki bakteriler",
-  "ak parti sözcüsü çelik üç ana noktayı takip ediyoruz",
-  "prof dr görürden iskilip depremi sonrası kritik uyarı fayın deprem üretme kapasitesi daha fazla",
-  "resmi açıklama geldi fenerbahçetrabzonspor maçında 15 yıllık yasak bitecek",
-  "türkiye kupasında sürpriz sonuç 2 lig lideri süper lig ekibini eledi",
   "yökten imamoğlu cevabı denklik başvurusu yapmadı",
   "milli sporcu dünya ikincisi oldu",
   "istanbulda evinin altında kanal açan kişi toprak altında kaldı",
@@ -4075,6 +4070,11 @@
   "gazzede aileler çocuklarını ısıtmanın bedelini zehirli duman soluyarak ödüyor",
   "pakistanda madene saldırı can kaybı 9a yükseldi",
   "tbmmde 14 günlük bütçe maratonu başlıyor işte gün gün görüşme takvimi",
-  "aekgalatasaray maçının hakemi belli oldu"
+  "aekgalatasaray maçının hakemi belli oldu",
+  "aekgalatasaray maçının hakemi açıklandı",
+  "türk askerinin kültür ve sanat mirası masaya yatırılıyor",
+  "hakan fidan suudi arabistana yardım etme taahhüdünde bulunduk",
+  "rizede sağanak sonrası istinat duvarı çöktü 2 kişi tahliye edildi",
+  "borcunu taksitlendirene araç muayenesinin yolu açılıyor"
  ]
 }
