@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nvidia-ceosu-huang-abdli-vekillerin-karsisinda-yaklasik-11-saat-ifade-verdi-h1588135",
-   "https://www.ensonhaber.com/kahramanmarastaki-okul-saldirisinda-ikinci-durusma-saldirganin-annesi-kendini-savundu-h1588136",
    "https://www.ensonhaber.com/antalyada-kuyumcu-soygunu-sonrasi-alanyada-esnaftan-kaskli-girise-yasak-h1588137",
    "https://www.ensonhaber.com/sanliurfadaki-motosiklet-tamircisi-cinayetinde-supheli-komsusu-cikti-h1588138",
    "https://www.ensonhaber.com/istanbulda-apartman-defteri-tartismasinda-aileler-birbirine-girdi-kavga-hastanede-devam-et-h1588139",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-hem-motosiklet-kullandi-hem-arac-surucusuyle-tartisti-h1588631",
    "https://www.ensonhaber.com/arda-guler-deplasman-yolunda-fenerbahce-macini-izlerken-goruldu-h1588632",
    "https://www.ensonhaber.com/yargitay-evlat-edinmek-istememeyi-bosanma-sebebi-saymadi-h1588633",
-   "https://www.ensonhaber.com/hatayda-zeytin-toplamaya-gidip-geri-donmeyen-adam-evinin-2-km-otede-yarali-bulundu-h1588634"
+   "https://www.ensonhaber.com/hatayda-zeytin-toplamaya-gidip-geri-donmeyen-adam-evinin-2-km-otede-yarali-bulundu-h1588634",
+   "https://www.ensonhaber.com/tugva-istanbul-minikler-atletizm-sampiyonasinda-600-sporcu-yaristi-h1588635",
+   "https://www.ensonhaber.com/istanbulun-asirlik-okullari-zamana-meydan-okuyor-h1588636"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682169-basaksehir-ile-fenerbahce-arasinda-37-randevu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682170-havaist-tarihi-yarimadadan-istanbul-havalimanina-ulasim-agini-genisletiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682171-dr-kerem-odabasindan-genclere-cagri-yapay-zekada-olmayan-sey-girisimci-ruhumuz",
    "https://www.haber7.com/guncel/haber/3682172-merterde-vinc-devrildi-cok-sayida-ekip-sevk-edildi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3676193-temassiz-kartla-odeme-yapanlar-dikkat-bu-ozelligi-hemen-aktif-edin",
    "https://www.haber7.com/medya/haber/3682627-asiyede-ilyastan-asiyeye-tavsiye-kadin-ona-gercekleri-soyleyebilecek-mi",
    "https://www.haber7.com/3sayfa/haber/3682628-diyarbakirda-zincirleme-kaza-firlayan-tekerlek-kaldirimda-yuruyen-kadina-carpti",
-   "https://www.haber7.com/guncel/haber/3682629-yargitaydan-emsal-karar-cocuk-sahibi-olamayan-kadinin-sucu-ne"
+   "https://www.haber7.com/guncel/haber/3682629-yargitaydan-emsal-karar-cocuk-sahibi-olamayan-kadinin-sucu-ne",
+   "https://www.haber7.com/dunya/haber/3682630-kopek-baligi-saldirisi-genc-sorfcu-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2574,10 +2574,6 @@
   ]
  },
  "recent_titles": [
-  "bankaların kredi hacmi 296 trilyon liraya yaklaştı",
-  "cumhurbaşkanı erdoğan partisinin kadın üyeleri ile buluştu",
-  "nevşehirde kaza jandarma uzman çavuş şehit oldu",
-  "trabzonspor taraftarları kadıköyde olacak",
   "ömer çelik mkyk toplantısının ardından açıklamalarda bulunuyor",
   "suudi arabistandaki tatbikatta öldüren hata suriyeli subaylar hayatını kaybetti",
   "ömer çelikten son dakika açıklamalar",
@@ -4073,6 +4069,10 @@
   "diyarbakırda zincirleme kaza fırlayan tekerlek kaldırımda yürüyen kadına çarptı",
   "yargıtaydan emsal karar çocuk sahibi olamayan kadının suçu ne",
   "başkalarının hayatında hülya ve sarp öpüştü  seyirciden kanala sitem yağdı",
-  "bitcoinde sert düşüş kuantum korkusu piyasaları sarstı"
+  "bitcoinde sert düşüş kuantum korkusu piyasaları sarstı",
+  "köpek balığı saldırısı genç sörfçü hayatını kaybetti",
+  "istanbulun asırlık okulları zamana meydan okuyor",
+  "tbmmde 2027 yılı bütçe maratonu yarın başlıyor",
+  "havelsandan malezyada yeni ofis ve iş birliği"
  ]
 }
