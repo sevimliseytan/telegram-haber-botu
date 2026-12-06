@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elvin-levinler-detoks-kampinda-yediklerini-paylasti-h1588188",
    "https://www.ensonhaber.com/kazi-yaparken-ortaya-cikti-bir-parcasi-bile-iki-metreyi-asiyor-h1588189",
    "https://www.ensonhaber.com/galip-ozturkun-kizinin-sirketine-spkdan-2-yillik-mola-onayi-h1588190",
    "https://www.ensonhaber.com/gungorende-devrilen-vinc-4-araca-zarar-verdi-h1588191",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/erzurumda-4-aracli-zincirleme-trafik-kazasi-h1588684",
    "https://www.ensonhaber.com/derekoyden-4-ayda-9-bin-770-ticari-arac-gecti-h1588685",
    "https://www.ensonhaber.com/oyuncu-merve-dizdar-anne-oldu-h1588686",
-   "https://www.ensonhaber.com/kabine-yogun-gundemle-yarin-toplaniyor-h1588687"
+   "https://www.ensonhaber.com/kabine-yogun-gundemle-yarin-toplaniyor-h1588687",
+   "https://www.ensonhaber.com/batmanin-ikonik-motosikleti-batpod-37-milyon-tlye-satildi-h1588688"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3682113-kefir-ve-yogurda-rakip-cikti-probiyotik-zengini-secildi-zirveye-oturdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682220-istanbulda-uc-bolge-marmaraya-baglaniyor-bakan-uraloglu-acikladi",
-   "https://www.haber7.com/3sayfa/haber/3682221-motosiklet-sulama-kanalina-uctu-1-olu-1-kayip",
-   "https://www.haber7.com/guncel/haber/3682222-antalyada-kar-esareti-cok-sayida-arac-yolda-mahsur-kaldi",
    "https://www.haber7.com/otomobil/haber/3682189-2-araba-birden-veda-ediyor-bir-donem-sona-erecek-artik-kaldiriliyor",
    "https://www.haber7.com/dunya/haber/3682223-suudi-arabistana-asker-yolladilar-husilere-mudahale-sinyali",
    "https://www.haber7.com/yasam/haber/3679359-yumurtayi-tahtindan-etti-tam-bir-protein-deposu-muhakkak-tercih-edin",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/kultur/haber/3682680-piyanist-busra-kayikci-gazzeli-cocuklarin-egitimi-icin-caldi",
    "https://www.haber7.com/kultur/haber/3682681-rami-kutuphanesinde-4-milli-sinema-gunleri-basladi",
    "https://www.haber7.com/guncel/haber/3682682-kar-yagisini-goren-aileler-solugu-park-ve-bahcelerde-aldi",
-   "https://www.haber7.com/guncel/haber/3682684-otomobil-ile-belediye-otobusu-kavsakta-carpisti-2si-agir-3-yarali"
+   "https://www.haber7.com/guncel/haber/3682684-otomobil-ile-belediye-otobusu-kavsakta-carpisti-2si-agir-3-yarali",
+   "https://www.haber7.com/yasam/haber/3682683-hatayda-sahilde-ilginc-anlar-efsane-durunca-binicisi-denize-uctu",
+   "https://www.haber7.com/kultur/haber/3682685-tded-genel-kurulunda-dil-ve-teknoloji-vurgusu-dilde-istiklal-dijitalde-istikbal",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682686-sucuk-kofte-doner-bakanlik-67-firmanin-hilesini-ortaya-cikardi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682687-istanbulda-istavritin-kilosu-50-tlye-dustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2580,8 +2580,6 @@
   ]
  },
  "recent_titles": [
-  "ondokuz mayıs üniversitesinden vrije üniversitesine tepki",
-  "mit lazkiyede örgüt lideri mehmet ali bahçeciyi yakaladı",
   "soğuk ve yağışlı hava hafta sonu da etkisini sürdürecek",
   "mitten suriyede operasyon organize suç örgütü lideri yakalandı",
   "tff 3 lig ekibi 20dan döndü ama yetmedi süper lig takımı 904te turladı",
@@ -4079,6 +4077,8 @@
   "sucuk köfte döner bakanlık 67 firmanın hilesini ortaya çıkardı",
   "kabine yoğun gündemle yarın toplanıyor",
   "batmanin ikonik motosikleti batpod 37 milyon tlye satıldı",
-  "sılaya ilker kaleli ile ayrılığı soruldu hiç konuşmak istemiyorum"
+  "sılaya ilker kaleli ile ayrılığı soruldu hiç konuşmak istemiyorum",
+  "istanbulda istavritin kilosu 50 tlye düştü",
+  "fenerbahçe trabzonsporu darmadağın etti"
  ]
 }
