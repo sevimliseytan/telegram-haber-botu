@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bayraktar-tb3ten-10-bin-saatlik-ucus-basarisi-h1588253",
-   "https://www.ensonhaber.com/edirnede-koprunun-genlesme-derzine-2-ayagi-sikisan-at-kurtarildi-h1588254",
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-43612-h1588255",
    "https://www.ensonhaber.com/eyupsultan-belediye-baskan-vekili-seciminin-yurutmesi-durduruldu-h1588256",
    "https://www.ensonhaber.com/sebatsporlu-oyuncularda-trabzon-derbisi-sevinci-h1588257",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-cati-katinda-yangin-panigi-h1588747",
    "https://www.ensonhaber.com/vanda-cografi-tescilli-ercis-lahanasi-kar-altinda-kaldi-h1588748",
    "https://www.ensonhaber.com/milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi-h1588749",
-   "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eski-istanbul-kislari-h1588750"
+   "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eski-istanbul-kislari-h1588750",
+   "https://www.ensonhaber.com/israilin-gazzede-422-gunde-ateskesi-ihlal-ettigi-1746-filistinliyi-oldurdugu-aciklandi-h1588751",
+   "https://www.ensonhaber.com/istanbulda-altinda-komurluk-bulunan-kaldirim-coktu-h1588752"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3682282-go-turkiye-mini-dizilerinde-yeni-yapim-tell-me-troy-izleyiciyle-bulustu",
    "https://www.haber7.com/siyaset/haber/3682283-bakan-fidan-katara-gidiyor",
    "https://spor.haber7.com/birinci-lig/haber/3682284-keciorengucu-duyurdu-murat-isilak-goreve-basladi",
    "https://www.haber7.com/siyaset/haber/3682285-mahkemeden-eyupsultan-belediye-baskan-vekilligi-secimi-karari",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3682723-ehliyetsiz-surucu-kullandigi-ciple-magazanin-girisine-carpti",
    "https://www.haber7.com/dunya/haber/3682725-savunma-sanayisini-gelistirmek-isteyenlerin-adresi-turkiye-israil-sadece-sikayet-ediyor",
    "https://www.haber7.com/guncel/haber/3682724-kuzey-marmara-otoyolunda-aci-olay-filistin-buyukelciligi-gorevlisi-hayatini-kaybetti",
-   "https://spor.haber7.com/super-lig/haber/3682706-10-kisi-eyupspor-deplasmanda-puani-kurtardi"
+   "https://spor.haber7.com/super-lig/haber/3682706-10-kisi-eyupspor-deplasmanda-puani-kurtardi",
+   "https://spor.haber7.com/super-lig/haber/3682696-fabio-miretti-sov-yapti-besiktas-8-gollu-macta-samsunsporu-dagitti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,9 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "bursada yol verme tartışması polis merkezinin önünde yumruklu kavgaya döndü",
-  "ağrı gürbulak gümrük kapısında 395 kilo metamfetamin ele geçirildi",
-  "arda güler ehliyetini aldı kulübe ilk kez arabasıyla geldi",
   "son dakika sarıgül soruşturmasında çok sayıda gözaltı",
   "ağrıgürbulak gümrük kapısında 395 kg uyuşturucu ele geçirildi",
   "yeni skandal mesajlaşmalar ortaya çıktı bunlar nasıl öğretmen",
@@ -4082,6 +4079,9 @@
   "10 kişi eyüpspor deplasmanda puanı kurtardı",
   "fabio miretti şov yaptı beşiktaş samsunsporu parçaladı",
   "ümit yenişehirli yazdı eski istanbul kışları",
-  "israilin gazzede 422 günde ateşkesi ihlal ettiği 1746 filistinliyi öldürdüğü açıklandı"
+  "israilin gazzede 422 günde ateşkesi ihlal ettiği 1746 filistinliyi öldürdüğü açıklandı",
+  "fabio miretti şov yaptı beşiktaş 8 gollü maçta samsunsporu dağıttı",
+  "istanbulda altında kömürlük bulunan kaldırım çöktü",
+  "türkiye dahil 8 ülkenin dışişleri bakanları 18 aralıkta berlinde toplanacak"
  ]
 }
