@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/suriyenin-guneyinde-israil-gucleri-ile-kimligi-belirsiz-silahli-kisiler-arasinda-catisma-c-h1588222",
    "https://www.ensonhaber.com/kayseride-ogretim-gorevlisi-otopark-tartismasinda-kadin-komsusuna-tokat-atti-h1588223",
    "https://www.ensonhaber.com/eskisehirde-baltali-saldiri-1i-agir-2-yarali-h1588224",
    "https://www.ensonhaber.com/emre-belozoglu-hocalik-kariyerindeki-200-macina-cikacak-h1588225",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/yazarlar/asli-didari/lalelideki-eczanelerde-neler-oluyor",
    "https://www.ensonhaber.com/boluda-ehliyetsiz-surucu-fren-yerine-gaza-basinca-dukkana-daldi-h1588717",
    "https://www.ensonhaber.com/kurtlar-vadisinin-omer-babasi-kalp-krizi-gecirdi-h1588718",
-   "https://www.ensonhaber.com/gaziantepte-10-yasinda-ataturku-goren-asirlik-cinar-hayatini-kaybetti-h1588719"
+   "https://www.ensonhaber.com/gaziantepte-10-yasinda-ataturku-goren-asirlik-cinar-hayatini-kaybetti-h1588719",
+   "https://www.ensonhaber.com/kocaelide-motosikletle-onune-geldikleri-kafeyi-kursunlayip-kactilar-h1588720"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kitap/haber/3682248-muhammed-simsek-kardes-payi-ile-okurlariyla-bulustu",
    "https://spor.haber7.com/diger-branslar/haber/3682251-bakan-bak-mujdeyi-verdi-amator-spor-kuluplerine-nakdi-destek",
    "https://www.haber7.com/guncel/haber/3682252-beykoz-uluslararasi-aricilik-bal-ve-apiterapi-sempozyumuna-ev-sahipligi-yapacak",
    "https://www.haber7.com/guncel/haber/3682253-irem-dericinin-rahatsizligi-sonrasi-gundeme-geldi-uzman-isimden-uyari",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3682702-cin-yorungeden-fuzeye-ates-acti-abd-altin-kubbeyi-oncelik-haline-getirdi",
    "https://www.haber7.com/saglik/haber/3682703-internetten-takviye-alirken-bu-hataya-dusmeyin",
    "https://www.haber7.com/guncel/haber/3682704-elazigda-roket-gaz-tanki-suphesi-kbrn-ekipleri-harekete-gecti",
-   "https://www.haber7.com/3sayfa/haber/3682705-tekirdagda-bicakli-yan-bakma-kavgasi-1-olu"
+   "https://www.haber7.com/3sayfa/haber/3682705-tekirdagda-bicakli-yan-bakma-kavgasi-1-olu",
+   "https://spor.haber7.com/super-lig/haber/3682706-super-ligde-heyecan-devam-ediyor-genclerbirligi-eyupspor-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2581,8 +2581,6 @@
   ]
  },
  "recent_titles": [
-  "samsunda bıçaklı kavgada 15 yaşındaki çocuğun ölümüne 2 tutuklama",
-  "spk metro menkul değerlerin faaliyetlerini 2 yıl süreyle durdurma kararı aldı",
   "iran meclis başkanı bölgesel güvenlik girişimlerini memnuniyetle karşılıyoruz",
   "nikol paşinyandan kritik karar zorunda kalacağız diyerek duyurdu",
   "resmi gazetede yayımlandı kiralık sosyal konutta şartlar belli oldu",
@@ -4080,6 +4078,8 @@
   "elazığda roket gaz tankı şüphesi kbrn ekipleri harekete geçti",
   "tekirdağda bıçaklı yan bakma kavgası 1 ölü",
   "gaziantepte 10 yaşında atatürkü gören asırlık çınar hayatını kaybetti",
-  "ömer baba karakteriyle hafızalara kazınmıştı emin olcay kalp krizi geçirdi"
+  "ömer baba karakteriyle hafızalara kazınmıştı emin olcay kalp krizi geçirdi",
+  "süper ligde heyecan devam ediyor gençlerbirliğieyüpspor  canli",
+  "kocaelide motosikletle önüne geldikleri kafeyi kurşunlayıp kaçtılar"
  ]
 }
