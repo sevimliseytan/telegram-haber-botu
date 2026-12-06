@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aydinda-ev-yangini-h1588198",
-   "https://www.ensonhaber.com/denizin-dibini-tararken-fark-ettiler-dalgiclar-inince-isin-rengi-degisti-h1588199",
-   "https://www.ensonhaber.com/rekabet-kurumu-vize-sirketi-vfs-hakkinda-sorusturma-baslatti-h1588200",
    "https://www.ensonhaber.com/kocaelide-kaldirim-coktu-3-kisi-cukura-duserek-yaralandi-h1588201",
    "https://www.ensonhaber.com/bir-dizi-daha-ekranlara-veda-ediyor-final-takvimi-belli-oldu-h1588202",
    "https://www.ensonhaber.com/kirgiz-kimliginin-hafizasi-500-bin-misralik-manas-destani-h1588203",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/kabe-ziyaretinde-tavla-oynadi-sosyal-medyada-tepki-yagdi-h1588693",
    "https://www.ensonhaber.com/izmirde-uyusturucu-ve-kacakcilik-operasyonu-5-gozalti-h1588694",
    "https://www.ensonhaber.com/edirnede-10-kacak-gocmen-yakalandi-73671-h1588695",
-   "https://www.ensonhaber.com/istanbulda-yagisin-ardindan-turkuaz-renge-burunen-bogaz-havadan-goruntulendi-h1588696"
+   "https://www.ensonhaber.com/istanbulda-yagisin-ardindan-turkuaz-renge-burunen-bogaz-havadan-goruntulendi-h1588696",
+   "https://www.ensonhaber.com/ogrenciler-ksbu-yerleskesini-yesillendirmek-icin-fidan-dikti-h1588697",
+   "https://www.ensonhaber.com/balikesirin-ekim-ihracati-117-milyon-dolari-asti-h1588698",
+   "https://www.ensonhaber.com/mehmet-ali-erbilden-kizina-dudak-ucuklatan-dogum-gunu-hediyesi-h1588699"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682233-esnafin-korkulu-ruyasi-cansevgililer-suc-orgutu-cokertildi",
    "https://www.haber7.com/otomobil/haber/3678021-530-bin-tlye-satisa-cikti-hem-az-yakiyor-hem-de-cok-hizli-buyuk-ses-getirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682234-ihh-ve-hak-isten-denizli-buldanda-ciftcilere-fidan-destegi",
    "https://www.haber7.com/dunya/haber/3682237-alman-saglik-kurulusu-hedefteydi-siber-saldiri-duzenlendi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682692-turkiyeden-suriyeye-dev-enerji-hamlesi-torenle-devreye-alindi",
    "https://www.haber7.com/guncel/haber/3682693-bakan-ciftciden-vefa-ornegi-latif-amcam-cagirir-da-biz-gitmez-miyiz",
    "https://www.haber7.com/guncel/haber/3682694-mide-kanserine-karsi-10-bolgede-dev-adim",
-   "https://www.haber7.com/guncel/haber/3682695-koyluler-kendi-itfaiyesini-kurdu-ihbar-gelince-kosuyorlar"
+   "https://www.haber7.com/guncel/haber/3682695-koyluler-kendi-itfaiyesini-kurdu-ihbar-gelince-kosuyorlar",
+   "https://www.haber7.com/dunya/haber/3682633-israil-ordusundan-hamas-komutanina-suikast"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2580,14 +2580,6 @@
   ]
  },
  "recent_titles": [
-  "abd ordusu duyurdu ürdünde 2 abd askeri öldü",
-  "vakıfbank kalkınma odaklı değer bankacılığı",
-  "istanbul anadolu gayrimenkul satış icra dairesi",
-  "milas 1 aile mahkemesi",
-  "ödemiş icra dairesi müdürlüğü",
-  "çanakkale 1 asliye hukuk mahkemesi",
-  "bursa cumhuriyet başsavcılığı",
-  "didim sulh hukuk mahkemesi",
   "çatalca 3 asliye hukuk mahkemesi hakimliği",
   "malatya 2 tüketici mahkemesi",
   "karacabey sulh hukuk mahkemesi",
@@ -4079,6 +4071,14 @@
   "istanbulda yağışın ardından turkuaz renge bürünen boğaz havadan görüntülendi",
   "öğrenciler ksbü yerleşkesini yeşillendirmek için fidan dikti",
   "balıkesirin ekim ihracatı 117 milyon doları aştı",
-  "istanbulda rus sanatçı vertinskiy anısına müzikal sahnelendi"
+  "istanbulda rus sanatçı vertinskiy anısına müzikal sahnelendi",
+  "israil ordusundan hamas komutanına suikast",
+  "araçlara yeni ışık sistemi geliyor trafikte ezber bozan yenilik başlıyor",
+  "mehmet ali erbilden kızına dudak uçuklatan doğum günü hediyesi",
+  "aydosun eteklerine kar yağdı vatandaşlar bölgeye akın etti",
+  "balıkesir erdekte çevreyi kirletenlere yaptırım çağrısı",
+  "eskişehirde iki araç çarpıştı",
+  "sinopta heyelan tehlikesi köy konağı yerinden oynadı",
+  "zonguldakta takla atan otomobilde bir kişi hayatını kaybetti"
  ]
 }
