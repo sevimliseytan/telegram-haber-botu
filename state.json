@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/brezilya-devlet-baskani-lula-da-silva-trump-ve-netanyahunun-kaybetmesinden-memnunum-h1588318",
-   "https://www.ensonhaber.com/polonyadan-rusyaya-net-mesaj-saldiriya-ugrarsak-kendimizi-savunuruz-h1588319",
    "https://www.ensonhaber.com/trump-irana-tarihin-en-basarili-deniz-ablukasini-uyguladik-h1588320",
    "https://www.ensonhaber.com/kayseride-silahli-kavganin-suphelisi-polis-ekiplerinden-kacamadi-h1588321",
    "https://www.ensonhaber.com/milli-muharip-ucak-kaanda-2027-hedefi-uc-prototip-ucus-testlerine-katilacak-h1588322",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/juventus-udineseyi-rahat-gecti-h1588812",
    "https://www.ensonhaber.com/goztepe-nilufer-belediyespor-deplasmaninda-kazandi-h1588813",
    "https://www.ensonhaber.com/trabzonspor-maci-sonrasi-gergin-anlar-burak-yilmaz-basinla-tartisti-h1588814",
-   "https://www.ensonhaber.com/thomas-reisten-fenerbahce-maci-cevabi-h1588815"
+   "https://www.ensonhaber.com/thomas-reisten-fenerbahce-maci-cevabi-h1588815",
+   "https://www.ensonhaber.com/ali-habesoglu-hedefim-trabzonsporda-sampiyonluk-yasamak-h1588816",
+   "https://www.ensonhaber.com/tottenham-arsenal-derbisinde-kazanan-yok-h1588817"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3682318-okan-buruktan-oyuncusuna-muslera-benzetmesi-o-yolda-ilerliyor",
    "https://www.haber7.com/siyaset/haber/3682319-muhittin-bocek-hakkinda-4-ayri-suctan-mutalaa-kamu-gorevi-yasagi-talebi",
    "https://spor.haber7.com/diger-branslar/haber/3682320-tarihe-gecti-formula-ede-ilk-turk-olacak",
    "https://www.haber7.com/siyaset/haber/3682321-ibb-meclisinde-dengeleri-degisiyor-ak-partiye-katildilar-iste-yeni-sandalye-dagilimi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682754-cankirida-feci-kaza-2-vatandas-oldu-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3682755-bm-genel-sekreterligi-yarisinda-dikkat-ceken-isim",
    "https://www.haber7.com/dunya/haber/3682755-bmnin-bir-sonraki-genel-sekreterinin-seciminde-insan-haklari-one-cikiyor",
-   "https://www.haber7.com/guncel/haber/3682756-muglada-ogrenci-yurdunda-yangin-ogrenciler-tahliye-edildi"
+   "https://www.haber7.com/guncel/haber/3682756-muglada-ogrenci-yurdunda-yangin-ogrenciler-tahliye-edildi",
+   "https://spor.haber7.com/milli-takim/haber/3682751-haciosmanoglundan-kura-yorumu-istedigi-rakibi-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2024,7 +2024,6 @@
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-omer-baba-siydi-emin-olcay-dan-korkutan-haber-130100608443"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/selda-bagcan-vasiyetini-acikladi-miras-kavgalarinin-ardindan-kararini-verdi--1110690952.html",
    "https://anlatilaninotesi.com.tr/20261130/yazar-fatih-yuksel-bir-sehri-anlamak-icin-gorunmeyen-yuzunu-incelemek-gerekir-1110691326.html",
    "https://anlatilaninotesi.com.tr/20261130/balkanlardan-gelen-soguk-hava-etkisini-gosterdi-meteoroloji-uzmanlarindan-istanbul-icin-kar-1110691621.html",
    "https://anlatilaninotesi.com.tr/20261130/ukrayna-ozel-yolsuzlukla-mucadele-savciligi-kiev-yonetimi-en-ust-duzeyde-yolsuzlukla-mucadele-etmek-1110692286.html",
@@ -2523,7 +2522,8 @@
    "https://anlatilaninotesi.com.tr/20261206/gaziosmanpasada-kaldirim-coktu-eski-komurluk-ortaya-cikti-1110847089.html",
    "https://anlatilaninotesi.com.tr/20261206/mans-denizinde-rekor-bir-gunde-823-gocmen-ingiltereye-ulasti-1110847197.html",
    "https://anlatilaninotesi.com.tr/20261206/bati-basini-ab-baris-anlasmasi-icin-rusyaya-yonelik-yaptirimlarin-kademeli-olarak-kaldirilmasini-1110848131.html",
-   "https://anlatilaninotesi.com.tr/20261206/vali-gulden-kar-tatili-ile-ilgili-aciklama-geldi-1110848278.html"
+   "https://anlatilaninotesi.com.tr/20261206/vali-gulden-kar-tatili-ile-ilgili-aciklama-geldi-1110848278.html",
+   "https://anlatilaninotesi.com.tr/20261206/alman-basini-avrupa-abd-ve-ukrayna-yeni-bir-cozum-onerisi-uzerinde-anlasti-1110848919.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2584,10 +2584,6 @@
   ]
  },
  "recent_titles": [
-  "çeyiz alışverişlerinin en tanınan markalarından biriydi züccaciye devi iflas etti",
-  "ölümsüz gazetecilerin mutlu çağı yeniden başlıyor",
-  "irem derici entübe edildi",
-  "güçlenen dolar asya para birimlerini baskıladı",
   "bakan kacırdan kanal 7 medya grubuna övgü dolu sözler",
   "herkesi kapsıyor ücretsiz oldu para ödemeden kullanabileceksiniz",
   "istanbulda 10 bin liraya kiralık ev fırsatı ilk 1071 anahtar yıl bitmeden geliyor",
@@ -4083,6 +4079,10 @@
   "göztepe nilüfer belediyespor deplasmanında kazandı",
   "trabzonspor maçı sonrası gergin anlar burak yılmaz basınla tartıştı",
   "thomas reisten fenerbahçe maçı cevabı",
-  "ali habeşoğlu hedefim trabzonsporda şampiyonluk yaşamak"
+  "ali habeşoğlu hedefim trabzonsporda şampiyonluk yaşamak",
+  "hacıosmanoğlundan kura yorumu istediği rakibi açıkladı",
+  "galatasaraya osimhenden kötü haber yurt dışına gidiyor",
+  "tottenham  arsenal derbisinde kazanan yok",
+  "alman basını avrupa abd ve ukrayna yeni bir çözüm önerisi üzerinde anlaştı"
  ]
 }
