@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/terorsuz-turkiye-izleme-komisyonu-ilk-kez-toplanacak-h1588099",
-   "https://www.ensonhaber.com/yerli-uretim-peugeot-rifter-satisa-cikti-iste-turkiye-fiyati-ve-ozellikleri-h1588100",
-   "https://www.ensonhaber.com/formula-1de-sezon-abu-dabide-tamamlanacak-h1588101",
    "https://www.ensonhaber.com/ispartada-2-yil-once-kadavra-olarak-bagisladigi-bedeni-tip-ogrencilerine-isik-olacak-h1588102",
    "https://www.ensonhaber.com/endonezyanin-papua-bolgesindeki-protestolarda-can-kaybi-62ye-cikti-h1588103",
    "https://www.ensonhaber.com/yillar-once-aldigi-ciftligi-otele-donusturdu-simdi-ziyaretciler-akin-ediyor-h1588104",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/merkez-bankasinin-faiz-karari-persembe-gunu-aciklanacak-h1588595",
    "https://www.ensonhaber.com/bursa-istanbul-deniz-otobusu-seferlerine-firtina-engeli-14-sefer-iptal-edildi-h1588596",
    "https://www.ensonhaber.com/erhan-afyoncu-futbol-basit-oyun-tutmayanda-israr-edilmez-h1588597",
-   "https://www.ensonhaber.com/nijeryada-silahli-saldirilar-sonucu-olu-sayisi-62ye-yukseldi-h1588598"
+   "https://www.ensonhaber.com/nijeryada-silahli-saldirilar-sonucu-olu-sayisi-62ye-yukseldi-h1588598",
+   "https://www.ensonhaber.com/kktcde-okuyanlar-imamoglu-bizim-universitede-hic-okumadi-diyor-h1588599",
+   "https://www.ensonhaber.com/kktcde-halk-sandik-basinda-h1588600",
+   "https://www.ensonhaber.com/hatayda-plakasini-boyayarak-hirsizlik-yapti-220-bin-tl-ceza-h1588601"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3682127-iki-bin-yildir-sicak-su-akiyor-yozgatin-roma-mirasinda-kar-sonrasi-buharlar-yukseldi",
-   "https://spor.haber7.com/fenerbahce/haber/3682128-fenerbahceye-buyuk-piyango-vurdu",
    "https://www.haber7.com/guncel/haber/3682129-ozel-servis-270-bin-istedi-baska-bir-usta-bedavaya-yapinca-herkes-sasti-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682130-tmsf-sidemiri-satisa-cikardi-yilda-720-bin-ton-kapasitesi-vardi",
    "https://www.haber7.com/guncel/haber/3682131-zekeriya-karamandan-yukselen-turkiye-zirvelerinde-onemli-aciklamalar",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682576-turkiyeden-kardes-ulkelerle-yeni-hazirlik-artik-kacinilmaz-diyerek-duyurdu",
    "https://www.haber7.com/guncel/haber/3682577-vurgun-yontemleri-desifre-oldu-fiyat-sisirme-oyunuyla-vatandasi-soydular",
    "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda",
-   "https://www.haber7.com/siyaset/haber/3682579-akhisarda-teskilatla-bulusan-yenisehirlioglu-hizmet-yolunda-gayretimiz-surecek"
+   "https://www.haber7.com/siyaset/haber/3682579-akhisarda-teskilatla-bulusan-yenisehirlioglu-hizmet-yolunda-gayretimiz-surecek",
+   "https://www.haber7.com/kultur/haber/3682580-turk-evinde-sinema-ruzgari-8-ulkeden-17-film-beyaz-perdeye-yansiyor",
+   "https://www.haber7.com/guncel/haber/3682581-darp-ettikleri-kadini-taksiye-bindirip-kactilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2571,8 +2571,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğandan 3 aralık dünya engelliler gününde önemli mesajlar",
-  "istanbulda yangına uykuda yakalandı",
   "savunma ve havacılık ihracatında kasım artışı yüzde 66",
   "cevdet yılmazdan kasım ayı dış ticaret verilerine ilişkin açıklama",
   "israilli bakan duyurdu 5ten fazla yeni ülkeyle gizli iş birliği kurduk",
@@ -4070,6 +4068,8 @@
   "akhisarda teşkilatla buluşan yenişehirlioğlu hizmet yolunda gayretimiz sürecek",
   "türk evinde sinema rüzgarı 8 ülkeden 17 film beyaz perdeye yansıyor",
   "nijeryada silahlı saldırılar sonucu ölü sayısı 62ye yükseldi",
-  "diploma tartışmaları sürüyor kktcde okuyanlar imamoğlunu kimse hatırlamıyor diyor"
+  "diploma tartışmaları sürüyor kktcde okuyanlar imamoğlunu kimse hatırlamıyor diyor",
+  "hatayda plakasını boyayarak hırsızlık yaptı 220 bin tl ceza",
+  "fenerbahçede emre belözoğlu ile kerem aktürkoğlu tartıştı"
  ]
 }
