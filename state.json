@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/narkozlu-paylasimi-tepki-almisti-ilayda-sekerden-aciklama-geldi-h1588143",
-   "https://www.ensonhaber.com/meyvesinden-sabun-yapilan-agac-suya-degince-kopuruyor-h1588144",
    "https://www.ensonhaber.com/eskisehirde-tartistigi-surucunun-otomobilini-kosarak-kovaladi-yumrukla-camini-kirdi-h1588145",
    "https://www.ensonhaber.com/kemal-kilicdaroglundan-gazze-paylasimi-insanligin-vicdani-susmasin-h1588146",
    "https://www.ensonhaber.com/ertugrul-dogan-tribunlerin-dolu-olmasi-icin-daha-ne-yapmamiz-lazim-h1588147",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/victor-osimhen-sezonun-ilk-yarisini-kapatti-iddiasi-h1588639",
    "https://www.ensonhaber.com/istanbulda-17-yasindaki-kiz-babasini-evde-olu-buldu-h1588640",
    "https://www.ensonhaber.com/gazzede-barinma-krizi-cadirlar-sel-altinda-cocuklar-sogukta-h1588641",
-   "https://www.ensonhaber.com/trabzonsporun-borcu-belli-oldu-65735-h1588642"
+   "https://www.ensonhaber.com/trabzonsporun-borcu-belli-oldu-65735-h1588642",
+   "https://www.ensonhaber.com/55-yasinda-isten-cikarildi-birikimiyle-dukkan-acti-gunde-yuzlercesini-satiyor-h1588643",
+   "https://www.ensonhaber.com/istanbulun-11-tarihi-kapisi-yuzyillardir-sehrin-gecmisine-taniklik-ediyor-h1588644"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3682175-diyarbakirin-sisler-arasindaki-esrarengiz-italyan-koyu-turizme-kazandiriliyor",
    "https://www.haber7.com/guncel/haber/3682177-okulda-10-kisiyi-olduren-saldirganin-annesi-asosyaldi-ama-sorunlu-degildi",
    "https://spor.haber7.com/trabzonspor/haber/3682178-ertugrul-dogandan-canli-yayinda-taraftara-sitem-daha-ne-yapmamiz-lazim",
    "https://www.haber7.com/dunya/haber/3682179-nukleer-arastirma-merkezinde-patlama-rusyada-5-can-kaybi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682634-ayni-gun-dogup-ayni-gun-olduler",
    "https://www.haber7.com/dunya/haber/3682636-iran-casuslugu-ile-suclanan-6-kisiye-gozalti",
    "https://spor.haber7.com/spor/haber/3682635-tum-dunya-bu-goruntuleri-konusuyor-ringde-dalagina-darbe-aldi-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3682637-unutulmaya-yuz-tutmus-meslekler-kadinlarin-elinde-canlaniyor"
+   "https://www.haber7.com/guncel/haber/3682637-unutulmaya-yuz-tutmus-meslekler-kadinlarin-elinde-canlaniyor",
+   "https://www.haber7.com/3sayfa/haber/3682638-izmirde-ak-partiye-uye-olan-700-gence-rozetleri-takildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2574,11 +2574,6 @@
   ]
  },
  "recent_titles": [
-  "84 milyon ton yükle türkiye ikincisi şehrin ülke ekonomisindeki payı dikkat çekti",
-  "karaya oturan gemide mahsur kalan personel kurtarılıyor 35 saat sonra karaya çıktı",
-  "bmden yunanistan ve avrupaya çağrı girite ulaşan göçmenlere destek verin",
-  "son dakika ak parti sözcüsü ömer çelikten son dakika açıklamalar",
-  "alzheimer kadın iş yeri zannettiği spor salonuyla tekrar hayata bağlandı",
   "gaziantep büyükşehir belediyesinden 41 noktada çorba ikramı",
   "hatay açıklarında peş peşe oluşan 11 hortum panik yarattı",
   "eğitimden istihdama engellilerin çözüm bekleyen sorunları",
@@ -4073,6 +4068,11 @@
   "gazzede barınma krizi çadırlar sel altında çocuklar soğukta",
   "unutulmaya yüz tutmuş meslekler kadınların elinde canlanıyor",
   "trabzonsporun borcu belli oldu",
-  "55 yaşında işten çıkarıldı birikimiyle dükkan açtı günde yüzlercesini satıyor"
+  "55 yaşında işten çıkarıldı birikimiyle dükkan açtı günde yüzlercesini satıyor",
+  "izmirde ak partiye üye olan 700 gence rozetleri takıldı",
+  "çiftliklerde uyuşturucu yetiştiren 10 şüpheli tutuklandı",
+  "fenerbahçe efsanesinden aziz yıldırım için flaş iddia istifa edeceği tarihi duyurdu",
+  "istanbulun 11 tarihi kapısı yüzyıllardır şehrin geçmişine tanıklık ediyor",
+  "doğa olaylarında araç hasarına karşı kasko uyarısı"
  ]
 }
