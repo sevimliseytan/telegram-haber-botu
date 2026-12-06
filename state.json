@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ertugrul-dogan-tribunlerin-dolu-olmasi-icin-daha-ne-yapmamiz-lazim-h1588147",
    "https://www.ensonhaber.com/istanbul-merterde-yapilan-insaat-calismasi-sirasinda-vinc-devrildi-h1588148",
    "https://www.ensonhaber.com/corumda-is-yerinde-cikan-yangin-sonduruldu-h1588149",
    "https://www.ensonhaber.com/makyajli-hyundai-santa-feden-ilk-resmi-gorseller-geldi-h1588150",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/55-yasinda-isten-cikarildi-birikimiyle-dukkan-acti-gunde-yuzlercesini-satiyor-h1588643",
    "https://www.ensonhaber.com/istanbulun-11-tarihi-kapisi-yuzyillardir-sehrin-gecmisine-taniklik-ediyor-h1588644",
    "https://www.ensonhaber.com/doga-olaylarinda-arac-hasarina-karsi-kasko-uyarisi-h1588645",
-   "https://www.ensonhaber.com/karsta-hava-sicakligi-eksi-10-dereceye-dusmesinin-ardindan-catilarda-buz-sarkitlari-olustu-h1588646"
+   "https://www.ensonhaber.com/karsta-hava-sicakligi-eksi-10-dereceye-dusmesinin-ardindan-catilarda-buz-sarkitlari-olustu-h1588646",
+   "https://www.ensonhaber.com/artvinde-gizli-operasyon-tuzagi-emekliyi-2-milyon-tl-dolandirdilar-h1588647"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682181-kimya-sektorunden-11-ayda-317-milyar-dolarlik-tarihi-ihracat-rekoru",
-   "https://www.haber7.com/guncel/haber/3682182-depremler-turkiye-haritasini-degistirdi-iste-her-ilden-goc-alan-bolgeler",
-   "https://www.haber7.com/guncel/haber/3682106-son-dakika-hatay-ve-malatyada-pes-pese-depremler",
    "https://www.haber7.com/dunya/haber/3682183-yunan-bakan-sapka-cikardi-dendiastan-turk-savunma-sanayine-ovgu",
    "https://www.haber7.com/yasam/haber/3682125-yiyenleri-hastanelik-ediyor-vucudunuzu-zehirliyor-bu-lekeye-dikkat",
    "https://spor.haber7.com/fenerbahce/haber/3682184-emre-belozoglu-teknik-direktorluk-kariyerinde-200-macina-cikacak",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/3sayfa/haber/3682640-ciftliklerde-uyusturucu-yetistiren-10-supheli-tutuklandi",
    "https://spor.haber7.com/fenerbahce/haber/3682639-fenerbahce-efsanesinden-aziz-yildirim-icin-flas-iddia-istifa-edecegi-tarihi-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682631-bakan-uraloglundan-kanal-7-canli-yayininda-onemli-aciklamalar",
-   "https://www.haber7.com/guncel/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye"
+   "https://www.haber7.com/guncel/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682642-hava-yolu-yolcu-sayisi-11-ayda-2347-milyona-ulasti",
+   "https://www.haber7.com/guncel/haber/3682644-turkiyede-yetistiler-kirgizistanin-gelecegine-yon-veriyorlar",
+   "https://www.haber7.com/guncel/haber/3682643-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2575,12 +2575,6 @@
   ]
  },
  "recent_titles": [
-  "nevşehirdeki trafik kazasında uzman çavuş ali kandemir şehit oldu",
-  "emeklilere çağrı   12 aralıkta ankara tandoğan meydanındayız",
-  "ak partiden fon açıklaması fon dolandırıcıları bedel ödeyecek",
-  "abdde işsizlik maaşı başvuruları azaldı",
-  "sırbistanda yeni yönetimin önündeki iki kritik sınav türkiye ve israil",
-  "son dakika türkiye kupasında sürpriz sonuç 2 lig takımı süper lig ekibini eledi",
   "çorumdaki deprem kastamonuda paniğe neden oldu",
   "suriye suudi arabistandaki askeri tatbikatta yaşanan kazada subaylarımız hayatını kaybetti",
   "abdnin karşısına kafkasyada kim çıkacak",
@@ -4074,6 +4068,12 @@
   "hava yolu yolcu sayısı 11 ayda 2347 milyona ulaştı",
   "türkiyede yetiştiler kırgızistanın geleceğine yön veriyorlar",
   "bakan fidandan dohada birlik çağrısı kendi güvenliğimizi kendimiz sağlamalıyız",
-  "13 kilo veren brooks nader şeffaf elbisesiyle sokağa çıktı"
+  "13 kilo veren brooks nader şeffaf elbisesiyle sokağa çıktı",
+  "bakan fidandan dohada önemli çağrı vakti geldi diyerek duyurdu",
+  "türkiye diyanet vakfından fon açıklaması",
+  "izmirde kontrolden çıkan belediye otobüsü duvarı aşıp aşağı uçtu",
+  "izmirde arkeolojik keşif st jean kilisesinde tarihi değiştirecek bulgular ortaya çıktı",
+  "artvinde gizli operasyon tuzağı emekliyi 2 milyon tl dolandırdılar",
+  "ekoturizm alanı sayısının 180e çıkması öngörülüyor"
  ]
 }
