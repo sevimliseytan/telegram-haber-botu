@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-alkolden-degil-sahte-plakadan-ceza-yedi-h1588096",
-   "https://www.ensonhaber.com/guatemala-ormanlarinda-1650-yillik-iki-maya-kraliyet-mezari-kesfedildi-h1588097",
-   "https://www.ensonhaber.com/okan-buruka-kirmizi-kart-gosteren-ali-sansalana-mac-verilmedi-h1588098",
    "https://www.ensonhaber.com/terorsuz-turkiye-izleme-komisyonu-ilk-kez-toplanacak-h1588099",
    "https://www.ensonhaber.com/yerli-uretim-peugeot-rifter-satisa-cikti-iste-turkiye-fiyati-ve-ozellikleri-h1588100",
    "https://www.ensonhaber.com/formula-1de-sezon-abu-dabide-tamamlanacak-h1588101",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/kayseride-yeni-actigi-ekmek-teknesi-kule-donen-kuafor-gozyaslarina-hakim-olamadi-h1588592",
    "https://www.ensonhaber.com/avrupanin-en-yogun-3-havalimani-turkiyede-h1588593",
    "https://www.ensonhaber.com/manisada-sarampole-devrilen-minibuste-7-kisi-yaralandi-h1588594",
-   "https://www.ensonhaber.com/merkez-bankasinin-faiz-karari-persembe-gunu-aciklanacak-h1588595"
+   "https://www.ensonhaber.com/merkez-bankasinin-faiz-karari-persembe-gunu-aciklanacak-h1588595",
+   "https://www.ensonhaber.com/bursa-istanbul-deniz-otobusu-seferlerine-firtina-engeli-14-sefer-iptal-edildi-h1588596",
+   "https://www.ensonhaber.com/erhan-afyoncu-futbol-basit-oyun-tutmayanda-israr-edilmez-h1588597",
+   "https://www.ensonhaber.com/nijeryada-silahli-saldirilar-sonucu-olu-sayisi-62ye-yukseldi-h1588598"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682126-borsa-gune-dususle-basladi",
    "https://www.haber7.com/seyahat/haber/3682127-iki-bin-yildir-sicak-su-akiyor-yozgatin-roma-mirasinda-kar-sonrasi-buharlar-yukseldi",
    "https://spor.haber7.com/fenerbahce/haber/3682128-fenerbahceye-buyuk-piyango-vurdu",
    "https://www.haber7.com/guncel/haber/3682129-ozel-servis-270-bin-istedi-baska-bir-usta-bedavaya-yapinca-herkes-sasti-kaldi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682575-kafe-ve-restoranlara-duzenlemeler-musteriler-kendi-bardagiyla-gelecek",
    "https://www.haber7.com/guncel/haber/3682576-turkiyeden-kardes-ulkelerle-yeni-hazirlik-artik-kacinilmaz-diyerek-duyurdu",
    "https://www.haber7.com/guncel/haber/3682577-vurgun-yontemleri-desifre-oldu-fiyat-sisirme-oyunuyla-vatandasi-soydular",
-   "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda"
+   "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda",
+   "https://www.haber7.com/siyaset/haber/3682579-akhisarda-teskilatla-bulusan-yenisehirlioglu-hizmet-yolunda-gayretimiz-surecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2571,10 +2571,6 @@
   ]
  },
  "recent_titles": [
-  "doğa koruma ve milli parklar genel müdürlüğüne 406 personel alınacak",
-  "yunanistan tarih verdi iltica başvurusu reddedilen göçmenler ruandaya gönderilecek",
-  "bmden afrika için kıtlık uyarısı üç ülkeye 28 milyar dolarlık yardım çağrısı",
-  "abdde camiye saldırı kuranı kerim yakıldı girişe ölü domuzlar bırakıldı",
   "cumhurbaşkanı erdoğandan 3 aralık dünya engelliler gününde önemli mesajlar",
   "istanbulda yangına uykuda yakalandı",
   "savunma ve havacılık ihracatında kasım artışı yüzde 66",
@@ -4070,6 +4066,10 @@
   "manisada şarampole devrilen minibüste 7 kişi yaralandı",
   "merkez bankasının faiz kararı perşembe günü açıklanacak",
   "bursaistanbul deniz otobüsü seferlerine fırtına engeli 14 sefer iptal edildi",
-  "erhan afyoncu futbol basit oyun tutmayanda ısrar edilmez"
+  "erhan afyoncu futbol basit oyun tutmayanda ısrar edilmez",
+  "akhisarda teşkilatla buluşan yenişehirlioğlu hizmet yolunda gayretimiz sürecek",
+  "türk evinde sinema rüzgarı 8 ülkeden 17 film beyaz perdeye yansıyor",
+  "nijeryada silahlı saldırılar sonucu ölü sayısı 62ye yükseldi",
+  "diploma tartışmaları sürüyor kktcde okuyanlar imamoğlunu kimse hatırlamıyor diyor"
  ]
 }
