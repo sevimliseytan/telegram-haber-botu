@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kafe-ve-restoranlarda-tek-kullanimlik-plastiklere-yasak-geliyor-h1588313",
-   "https://www.ensonhaber.com/abdye-ait-f-16-savas-ucagi-hurmuz-bogazi-yakinlarinda-dustu-h1588314",
    "https://www.ensonhaber.com/edirnede-vize-merkezine-silahli-saldiri-2-supheli-yakalandi-h1588315",
    "https://www.ensonhaber.com/eskisehirde-kolunu-makineye-kaptiran-isci-agir-yaralandi-h1588316",
    "https://www.ensonhaber.com/kahramanmarasta-is-yeri-yangini-63376-h1588317",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/dilek-imamoglu-ingiliz-the-telegrapha-konustu-h1588807",
    "https://www.ensonhaber.com/ibrahim-haciosmanoglu-almanya-gelirse-daha-iyi-olur-bizim-icin-h1588808",
    "https://www.ensonhaber.com/turk-hava-yollari-zerenspora-set-vermedi-h1588809",
-   "https://www.ensonhaber.com/galatasaray-aek-maci-hazirliklarina-devam-etti-h1588810"
+   "https://www.ensonhaber.com/galatasaray-aek-maci-hazirliklarina-devam-etti-h1588810",
+   "https://www.ensonhaber.com/ekrem-imamoglunun-saibeli-diplomasi-icin-kep-atma-toreni-duzenlendi-h1588811",
+   "https://www.ensonhaber.com/juventus-udineseyi-rahat-gecti-h1588812"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3682294-rams-parkta-gol-duellosu-son-sozu-aslan-soyledi",
    "https://spor.haber7.com/galatasaray/haber/3682318-okan-buruktan-oyuncusuna-muslera-benzetmesi-o-yolda-ilerliyor",
    "https://www.haber7.com/siyaset/haber/3682319-muhittin-bocek-hakkinda-4-ayri-suctan-mutalaa-kamu-gorevi-yasagi-talebi",
    "https://spor.haber7.com/diger-branslar/haber/3682320-tarihe-gecti-formula-ede-ilk-turk-olacak",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3682753-galatasaraya-osimhenden-kotu-haber-ilk-yariyi-kapatti",
    "https://www.haber7.com/guncel/haber/3682754-cankirida-feci-kaza-2-vatandas-oldu-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3682755-bm-genel-sekreterligi-yarisinda-dikkat-ceken-isim",
-   "https://www.haber7.com/dunya/haber/3682755-bmnin-bir-sonraki-genel-sekreterinin-seciminde-insan-haklari-one-cikiyor"
+   "https://www.haber7.com/dunya/haber/3682755-bmnin-bir-sonraki-genel-sekreterinin-seciminde-insan-haklari-one-cikiyor",
+   "https://www.haber7.com/guncel/haber/3682756-muglada-ogrenci-yurdunda-yangin-ogrenciler-tahliye-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2584,9 +2584,6 @@
   ]
  },
  "recent_titles": [
-  "56 aralık 2026 hafta sonu sınav takvimi cumartesi ve pazar hangi sınavlar var",
-  "ziraat türkiye kupasında kura heyecanı 5 eleme turu eşleşmeleri belli oluyor",
-  "kktcde seçmenler genel ve yerel seçimler için pazar günü sandık başına gidecek",
   "new yorkta yüksek hızlı elektrikli bisikletlere yasak geliyor",
   "fazıl say almanyada burada kalmak istemiyorum",
   "irem dericiden üzen haber entübe edildi",
@@ -4083,6 +4080,9 @@
   "türk hava yolları zerenspora set vermedi",
   "bmnin bir sonraki genel sekreterinin seçiminde insan hakları öne çıkıyor",
   "galatasaray aek maçı hazırlıklarına devam etti",
-  "ekrem imamoğlunun şaibeli diploması için kep atma töreni düzenlendi"
+  "ekrem imamoğlunun şaibeli diploması için kep atma töreni düzenlendi",
+  "muğlada öğrenci yurdunda yangın öğrenciler tahliye edildi",
+  "juventus udineseyi rahat geçti",
+  "göztepe nilüfer belediyespor deplasmanında kazandı"
  ]
 }
