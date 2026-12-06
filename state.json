@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-binada-cikan-yanginda-10-yasindaki-cocuk-oldu-h1588336",
    "https://www.ensonhaber.com/bulent-kusoglu-diplomanin-brukselden-alinmasi-can-sikici-h1588337",
    "https://www.ensonhaber.com/okan-buruk-victor-osimhenin-son-durumunu-acikladi-67290-h1588338",
    "https://www.ensonhaber.com/manisada-baglarda-budama-mesaisi-basladi-h1588339",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/agrida-valizlere-gizlenmis-1-kilo-398-gram-metamfetamin-bulundu-h1588830",
    "https://www.ensonhaber.com/kayseride-1-yasindaki-bebek-olu-bulundu-h1588831",
    "https://www.ensonhaber.com/turkiye-ve-irana-iraktan-uclu-guvenlik-konferansi-cagrisi-h1588832",
-   "https://www.ensonhaber.com/kktcdeki-secimleri-cumhuriyetci-turk-partisi-kazandi-h1588833"
+   "https://www.ensonhaber.com/kktcdeki-secimleri-cumhuriyetci-turk-partisi-kazandi-h1588833",
+   "https://www.ensonhaber.com/bilecikte-ters-yonde-giden-aracin-surucusu-gozaltina-alindi-h1588834"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2024,7 +2024,6 @@
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-omer-baba-siydi-emin-olcay-dan-korkutan-haber-130100608443"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/bakan-bayraktar-acikladi-gabarda-uretilen-petrol-miktari-75-milyon-varili-asti-1110691501.html",
    "https://anlatilaninotesi.com.tr/20261130/bati-medyasi-von-der-leyenin-konusmasini-takip-eden-sosyal-medya-fenomenlerine-on-binlerce-euro-1110693135.html",
    "https://anlatilaninotesi.com.tr/20261130/benzin-ve-motorine-yeni-zam-beklentisi-litre-fiyati-ne-kadar-olacak-1110693250.html",
    "https://anlatilaninotesi.com.tr/20261130/tamirci-dukkaninda-kacak-elektrikle-kripto-para-uretildigi-ortaya-cikti-olagan-disi-elektrik-1110693969.html",
@@ -2523,7 +2522,8 @@
    "https://anlatilaninotesi.com.tr/20261206/zaharova-dort-avrupa-ulkesinden-gelen-ateskes-cagrisini-yorumladi-baska-bir-performans-1110849737.html",
    "https://anlatilaninotesi.com.tr/20261207/disisleri-bakanligi-kurulacak-yeni-kktc-hukumetiyle-de-yakin-es-gudum-ve-istisare-icinde-calismaya-1110849867.html",
    "https://anlatilaninotesi.com.tr/20261207/kazdaglarinda-kar-nedeniyle-mahsur-kalanlar-kurtarildi-1110850153.html",
-   "https://anlatilaninotesi.com.tr/20261207/eisenkotun-yeni-hukumet-duyurusuna-netanyahudan-tepki-ortak-olan-herkes-tarih-onunde-yargilanacak-1110850264.html"
+   "https://anlatilaninotesi.com.tr/20261207/eisenkotun-yeni-hukumet-duyurusuna-netanyahudan-tepki-ortak-olan-herkes-tarih-onunde-yargilanacak-1110850264.html",
+   "https://anlatilaninotesi.com.tr/20261207/alanyada-mahsur-kalan-30-arac-kurtarildi-1110851230.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2584,8 +2584,6 @@
   ]
  },
  "recent_titles": [
-  "bakan kacır 2027 türk bayrağının aya eriştiği sene olacak",
-  "yunanistan savunma bakanı türkiye yıllar içinde başardıklarıyla saygımı kazanmıştır",
   "eski isviçreli istihbarat subayı macron ve burnhamın ukrayna krizini 2029a kadar uzatma planı yeni bir manevra",
   "nvidia ceosu huang abdli vekillerin karşısında yaklaşık 11 saat ifade verdi",
   "kahramanmaraştaki okul saldırısında ikinci duruşma saldırganın annesi kendini savundu",
@@ -4083,6 +4081,8 @@
   "kayseride 1 yaşındaki bebek ölü bulundu",
   "türkiye ve irana iraktan üçlü güvenlik konferansı çağrısı",
   "eisenkotun yeni hükümet duyurusuna netanyahudan tepki ortak olan herkes tarih önünde yargılanacak",
-  "kktcdeki seçimleri cumhuriyetçi türk partisi kazandı"
+  "kktcdeki seçimleri cumhuriyetçi türk partisi kazandı",
+  "bilecikte ters yönde giden aracın sürücüsü gözaltına alındı",
+  "alanyada mahsur kalan 30 araç kurtarıldı"
  ]
 }
