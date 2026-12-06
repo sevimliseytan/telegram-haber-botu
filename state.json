@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dusan-vlahovic-ve-mason-greenwoodun-turk-mutfagindaki-favori-yemekleri-h1588123",
    "https://www.ensonhaber.com/halk-tv-sorusturmasi-kursad-oguz-adliyeye-sevk-edildi-h1588124",
    "https://www.ensonhaber.com/bursada-ibranice-yazili-bir-parsomen-ele-gecirildi-h1588125",
    "https://www.ensonhaber.com/aksarayda-saglik-gorevlisi-kar-nedeniyle-ambulansin-ulasamadigi-hastayi-sirtinda-tasidi-h1588126",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/istanbulun-yuksek-kesimlerinde-kar-yagisi-basladi-h1588619",
    "https://www.ensonhaber.com/tigemden-375-kucukbas-icin-satis-ihalesi-h1588620",
    "https://www.ensonhaber.com/kandil-ne-zaman-siradaki-ne-kandili-diyanet-2026-2027-kandil-takvimi-h1588621",
-   "https://www.ensonhaber.com/bursa-merkezli-yatirim-dolandiriciligi-operasyonu-5-tutuklama-h1588622"
+   "https://www.ensonhaber.com/bursa-merkezli-yatirim-dolandiriciligi-operasyonu-5-tutuklama-h1588622",
+   "https://www.ensonhaber.com/aziz-yildirim-mac-sonu-soyunma-odasina-indi-h1588623"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682154-son-dakika-bakan-kacir-tarih-verip-duyurdu-turkiye-icin-cigir-acici-bir-gelisme-olacak",
-   "https://www.haber7.com/otomobil/haber/3682153-bakan-kacir-duyurdu-2027-icin-togg-mujdesi",
-   "https://www.haber7.com/medya/haber/3682156-kalbim-sana-emanette-rani-kurtulabilecek-mi-bebegi-ayseye-emanet-ediyor",
    "https://www.haber7.com/teknoloji/haber/3682155-bakan-kacirdan-milli-guvenlik-vurgusu-turkiye-kendi-teknolojisini-gelistirecek",
    "https://www.haber7.com/dunya/haber/3682158-whatsappin-kurucu-ortagindan-siyonizme-dev-bagis",
    "https://www.haber7.com/guncel/haber/3682157-irem-derici-hastaneye-kaldirildi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3682611-riyadda-korku-dolu-anlar-konserde-fuze-panigi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682612-altin-fiyatlari-uc-onemli-gelismeye-odaklandi-gozler-9-ve-10-aralikta",
    "https://spor.haber7.com/galatasaray/haber/3682613-galatasarayda-victor-osimhen-depremi-her-sey-altust-oldu",
-   "https://www.haber7.com/dunya/haber/3682614-tahranda-tarihi-tacikistan-afganistan-temasi-haziriz"
+   "https://www.haber7.com/dunya/haber/3682614-tahranda-tarihi-tacikistan-afganistan-temasi-haziriz",
+   "https://www.haber7.com/dunya/haber/3682615-ozbekistanda-1991den-bu-yana-bir-ilk-sehrin-adi-turan-olacak",
+   "https://www.haber7.com/medya/haber/3682616-memleket-gibisi-yok-sevilen-sanatci-maral-ile-memleketi-vanda",
+   "https://spor.haber7.com/spor/haber/3682617-buz-pistinde-faciadan-donuldu-paten-bicagi-yuzunu-kesti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2015,7 +2015,6 @@
    "https://www.mynet.com/magazin/mina-demirtas-li-gunesli-gunler-den-ilk-fragman-bu-dizi-tutar-130100608413"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/fenerbahce-erzurumspora-karsi-3-0-kazandi-1110681963.html",
    "https://anlatilaninotesi.com.tr/20261129/ispanyada-erken-genel-secim-sandiklar-kapandi-oy-sayimi-basliyor-1110680839.html",
    "https://anlatilaninotesi.com.tr/20261129/canakkalede-ruzgar-ve-yuksek-dalgalar-nedeniyle-halati-kopan-gemi-kayaliklara-suruklendi-1110682399.html",
    "https://anlatilaninotesi.com.tr/20261130/kirklarelide-kar-yagisinin-aksam-saatlerine-kadar-surmesi-bekleniyor-bir-ilcede-egitime-ara-verildi-1110682972.html",
@@ -2514,7 +2513,8 @@
    "https://anlatilaninotesi.com.tr/20261206/dmitriyev-bill-gates-kotu-diyerek-konustu-asilamayi-destekleme-altyapisini-uygunsuz-amaclarla-1110838620.html",
    "https://anlatilaninotesi.com.tr/20261206/istanbul-dahil-11-il-icin-sari-alarm-uc-tehlike-bir-arada-kar-kalinligi-20-santimetreyi-bulacak-1110839000.html",
    "https://anlatilaninotesi.com.tr/20261206/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferlerini-vurdu-1110839523.html",
-   "https://anlatilaninotesi.com.tr/20261206/kuzey-kibrista-tarihi-secim-halk-ilk-kez-iki-secim-icin-sandikta-1110839858.html"
+   "https://anlatilaninotesi.com.tr/20261206/kuzey-kibrista-tarihi-secim-halk-ilk-kez-iki-secim-icin-sandikta-1110839858.html",
+   "https://anlatilaninotesi.com.tr/20261206/rusyadan-abd-ile-natoya-orta-ve-dogu-avrupadan-cekilme-cagrisi-1110840091.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2573,9 +2573,6 @@
   ]
  },
  "recent_titles": [
-  "cahidede yıldız tilbe ve cem beleviden sürpriz düet",
-  "bitcoinde güvenlik endişeleri sert düşüş getirdi",
-  "asla oturmam dediği sandalyeden ilham veriyor sahada engel kalmıyor",
   "bakım hizmetinde tarih yazdık diyen erdoğan 20 yılda 314 milyar lira ödeme yapıldı",
   "soba gazından zehirlenen aile son yolculuğuna uğurlandı",
   "başakşehirde fenerbahçe öncesi büyük bir sıkıntı var",
@@ -4072,6 +4069,9 @@
   "bursa merkezli yatırım dolandırıcılığı operasyonu 5 tutuklama",
   "tahranda tarihi tacikistanafganistan teması hazırız",
   "özbekistanda 1991den bu yana bir ilk şehrin adı turan olacak",
-  "memleket gibisi yok sevilen sanatçı maral ile memleketi vanda"
+  "memleket gibisi yok sevilen sanatçı maral ile memleketi vanda",
+  "buz pistinde faciadan dönüldü paten bıçağı yüzünü kesti",
+  "aziz yıldırım maç sonu soyunma odasına indi",
+  "rusyadan abd ile natoya orta ve doğu avrupadan çekilme çağrısı"
  ]
 }
