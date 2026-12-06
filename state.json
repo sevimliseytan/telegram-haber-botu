@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682147-fenerbahce-tek-eksikle-basaksehire-konuk-olacak",
    "https://www.haber7.com/guncel/haber/3682148-kursad-oguz-adliyeye-sevk-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682149-merkez-bankalarinin-faiz-rotasi-degisiyor-piyasalari-ne-bekliyor",
    "https://spor.haber7.com/dunya-ligleri/haber/3682150-talisca-firtinasi-suruyor-derbiye-damga-vurdu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3682604-potada-dev-mac-fenerbahce-trabzonspor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682606-turkiyenin-altinda-servet-yatiyor-dunyada-ilk-5e-tasiyacak-hedef-aciklandi",
    "https://www.haber7.com/guncel/haber/3682605-kontrolden-cikan-taksi-direge-carpti-motoru-yerinden-cikti",
-   "https://www.haber7.com/3sayfa/haber/3682607-balikesirde-kamyonun-carptigi-kadin-hayatini-kaybetti-feci-kaza-kamerada"
+   "https://www.haber7.com/3sayfa/haber/3682607-balikesirde-kamyonun-carptigi-kadin-hayatini-kaybetti-feci-kaza-kamerada",
+   "https://www.haber7.com/dunya/haber/3682609-guney-koreyle-anlasma-turkiyenin-yetenekleriyle-bag-kurduk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2014,7 +2014,6 @@
    "https://www.mynet.com/magazin/gulsen-bubikoglu-artik-72-yasinda-bu-berbat-yilin-130100608410"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261129/a-milli-erkek-basketbol-takimi-2027-dunya-kupasi-elemelerinde-izlandayi-101-83-yendi-1110681433.html",
    "https://anlatilaninotesi.com.tr/20261129/fenerbahce-erzurumspora-karsi-3-0-kazandi-1110681963.html",
    "https://anlatilaninotesi.com.tr/20261129/ispanyada-erken-genel-secim-sandiklar-kapandi-oy-sayimi-basliyor-1110680839.html",
    "https://anlatilaninotesi.com.tr/20261129/canakkalede-ruzgar-ve-yuksek-dalgalar-nedeniyle-halati-kopan-gemi-kayaliklara-suruklendi-1110682399.html",
@@ -2513,7 +2512,8 @@
    "https://anlatilaninotesi.com.tr/20261205/afdli-milletvekili-rothfuss-ukraynadaki-catismayi-koruklemek-avrupa-ve-natonun-gelecegini-riske-1110838485.html",
    "https://anlatilaninotesi.com.tr/20261206/dmitriyev-bill-gates-kotu-diyerek-konustu-asilamayi-destekleme-altyapisini-uygunsuz-amaclarla-1110838620.html",
    "https://anlatilaninotesi.com.tr/20261206/istanbul-dahil-11-il-icin-sari-alarm-uc-tehlike-bir-arada-kar-kalinligi-20-santimetreyi-bulacak-1110839000.html",
-   "https://anlatilaninotesi.com.tr/20261206/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferlerini-vurdu-1110839523.html"
+   "https://anlatilaninotesi.com.tr/20261206/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferlerini-vurdu-1110839523.html",
+   "https://anlatilaninotesi.com.tr/20261206/kuzey-kibrista-tarihi-secim-halk-ilk-kez-iki-secim-icin-sandikta-1110839858.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2572,9 +2572,6 @@
   ]
  },
  "recent_titles": [
-  "otomotiv endüstrisi kasımda ihracatla ilk sırada",
-  "çorum depremi sonrası ankara uyarısı prof dr pampal aktif fayları tek tek sıraladı",
-  "fedin faiz artırımı beklentisi doları 21 ayın zirvesine taşıdı",
   "çorumdaki 55lik deprem sonrası okan tüysüzden uyarı sismik açıdan tehlikeli",
   "şanlıurfada traktör römorkunda kaçak akaryakıt istasyonu",
   "bakan murat kurum engelli sporcuları kabul etti",
@@ -4071,6 +4068,9 @@
   "istanbulda olumsuz hava koşulları bazı vapur seferlerini vurdu",
   "altında gözler fed abd enflasyonu ve tcmb kararında",
   "istanbulun yüksek kesimlerinde kar yağışı başladı",
-  "balıkesirde kamyonun çarptığı kadın hayatını kaybetti feci kaza kamerada"
+  "balıkesirde kamyonun çarptığı kadın hayatını kaybetti feci kaza kamerada",
+  "güney koreyle anlaşma türkiyenin yetenekleriyle bağ kurduk",
+  "fetöde 18 milyon euroluk vurgun çeçenrus mafyası mahrem imamın işletmesine el koydu",
+  "kuzey kıbrısta tarihi seçim halk ilk kez iki seçim için sandıkta"
  ]
 }
