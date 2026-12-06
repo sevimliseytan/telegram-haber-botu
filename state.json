@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-saglik-gorevlisi-kar-nedeniyle-ambulansin-ulasamadigi-hastayi-sirtinda-tasidi-h1588126",
    "https://www.ensonhaber.com/istanbul-besiktasta-kendilerini-uyaran-kadina-torpil-attilar-polisi-ara-selam-soyle-h1588127",
    "https://www.ensonhaber.com/fiat-fastback-carpisma-testinde-sifir-yildiz-aldi-turkiyedeki-modelde-durum-farkli-h1588128",
    "https://www.ensonhaber.com/rizeliler-palamut-yuzunden-hamsiye-hasret-kaldi-h1588129",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bursa-merkezli-yatirim-dolandiriciligi-operasyonu-5-tutuklama-h1588622",
    "https://www.ensonhaber.com/aziz-yildirim-mac-sonu-soyunma-odasina-indi-h1588623",
    "https://www.ensonhaber.com/ingiliz-dis-istihbarat-servisi-mi6-baskani-metreweli-dohada-hadis-okudu-h1588624",
-   "https://www.ensonhaber.com/istanbulda-turk-polisini-goren-rus-turistin-ici-gecti-beni-tutuklayin-h1588625"
+   "https://www.ensonhaber.com/istanbulda-turk-polisini-goren-rus-turistin-ici-gecti-beni-tutuklayin-h1588625",
+   "https://www.ensonhaber.com/besiktasta-dusan-vlahovic-endisesi-alman-devi-kapida-h1588626"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682157-irem-derici-hastaneye-kaldirildi",
-   "https://www.haber7.com/dunya/haber/3682159-batinin-kanli-vitrininden-cikan-utanc-insanat-bahcesindeki-kemikler-icin-iade-karari",
-   "https://www.haber7.com/dunya/haber/3682160-gazzeye-500-yabanci-asker-girecek",
-   "https://www.haber7.com/guncel/haber/3682162-istanbulda-kar-alarmi-resmen-verildi-en-cok-hangi-ilcelerde-yagacak",
-   "https://www.haber7.com/medya/haber/3682161-bilmezler-ki-kalbimdesinde-imlieden-sasirtan-hamle-nasil-bir-tavir-alacak",
    "https://www.haber7.com/otomobil/haber/3682163-toggdan-uygun-fiyatli-yeni-model-togg-t6x-fiyati-ne-kadar-olacak",
    "https://www.haber7.com/medya/haber/3682164-gelinde-hancer-ve-cihanin-buyuk-kavgasi-gulfem-terziye-saldiriyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682116-bakan-kacir-yukselen-turkiye-zirvelerinde-onemli-aciklamalarda-bulundu",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/medya/haber/3682616-memleket-gibisi-yok-sevilen-sanatci-maral-ile-memleketi-vanda",
    "https://spor.haber7.com/spor/haber/3682617-buz-pistinde-faciadan-donuldu-paten-bicagi-yuzunu-kesti",
    "https://www.haber7.com/teknoloji/haber/3682619-abd-istihbarati-icin-uydu-gonderdi-spacex-nrol-132-gorevini-gerceklestirdi",
-   "https://www.haber7.com/dunya/haber/3682578-kktc-tarihinde-bir-ilk-halk-sandik-basinda-oy-verme-islemi-devam-ediyor"
+   "https://www.haber7.com/dunya/haber/3682578-kktc-tarihinde-bir-ilk-halk-sandik-basinda-oy-verme-islemi-devam-ediyor",
+   "https://www.haber7.com/3sayfa/haber/3682618-manisada-minibus-sarampole-devrildi-7-yarali",
+   "https://www.haber7.com/3sayfa/haber/3682620-izmirde-kayinpederin-tufekle-vurdugu-damat-agir-yaralandi",
+   "https://www.haber7.com/guncel/haber/3682621-konyaray-banliyo-hatti-calismalari-rauf-denktas-caddesindeki-koprude-guclendirme-yapildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682622-guneydogu-asyada-turk-imzasi-havelsan-ile-malezya-el-sikisti",
+   "https://www.haber7.com/guncel/haber/3682623-anayasa-mahkemesi-iday-donem-baskanligini-cezayire-devretti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2573,12 +2573,6 @@
   ]
  },
  "recent_titles": [
-  "12 gündür kayıp olan emineden haber geldi",
-  "1 kaşık yiyin kolesterolü etkili düşürüyor ldl yüksekliğine iyi geliyor",
-  "izmirde sokak ortasında bıçaklanan 19 yaşındaki genç hayatını kaybetti",
-  "denizlide silah ticareti yapan 2 kişi tutuklandı",
-  "merkez bankası revervleri bir önceki haftaya göre 5 milyar 315 milyon dolar geriledi",
-  "berkay şengelin ölümüne neden olan firari sürücüye 5 yıl 4 ay hapis",
   "ab sentetik havacılık yakıtı üretimine 21 milyar avroluk desteği onayladı",
   "ispanyada kuş gribi alarmı",
   "afrika futbolunda salahtan sonra bir ilk hakimi tarihe geçti",
@@ -4072,6 +4066,12 @@
   "konyaray banliyö hattı çalışmaları rauf denktaş caddesindeki köprüde güçlendirme yapıldı",
   "güneydoğu asyada türk imzası havelsan ile malezya el sıkıştı",
   "istanbulda türk polisini gören rus turistin içi geçti beni tutuklayın",
-  "2027 asgari ücret tahmini geldi temmuz ayına dikkat çekti"
+  "2027 asgari ücret tahmini geldi temmuz ayına dikkat çekti",
+  "anayasa mahkemesi iday dönem başkanlığını cezayire devretti",
+  "beşiktaşta dusan vlahovic endişesi alman devi kapıda",
+  "palamut ve hamsinin ardından istavrit bolluğu başladı kilosu 50 liraya düştü",
+  "komşulara ihracat 26 milyar doları aştı",
+  "hatayda atla denizde koşarken bir anda suya uçtu o anlar kamerada",
+  "küresel piyasalar fedin faiz kararına odaklandı"
  ]
 }
