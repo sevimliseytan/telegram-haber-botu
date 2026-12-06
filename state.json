@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/manisada-apartman-bodrumunda-yangin-3-kisi-can-verdi-h1588301",
-   "https://www.ensonhaber.com/rusyadan-abdnin-uzay-adimlarina-tepki-dunyayi-tehlikeli-noktaya-surukluyor-h1588302",
    "https://www.ensonhaber.com/a-milli-kadin-futbol-takimi-kameruna-maglup-oldu-h1588303",
    "https://www.ensonhaber.com/esh-spor-sordu-okan-buruktan-leroy-sane-aciklamasi-h1588304",
    "https://www.ensonhaber.com/istanbulda-tekstil-atolyesinin-duvari-coktu-1-isci-yaralandi-h1588305",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/manchester-city-hakkindaki-958-sayfalik-gerekceli-karar-yayinda-h1588795",
    "https://www.ensonhaber.com/hatayda-ucuruma-yuvarlanan-hafif-ticari-aracta-bir-kisi-hayatini-kaybetti-h1588796",
    "https://www.ensonhaber.com/besiktasin-hentbol-ehf-erkekler-avrupa-kupasindaki-rakibi-hc-alkaloid-oldu-h1588797",
-   "https://www.ensonhaber.com/real-madride-athletic-bilbao-celmesi-h1588798"
+   "https://www.ensonhaber.com/real-madride-athletic-bilbao-celmesi-h1588798",
+   "https://www.ensonhaber.com/istanbulda-restorana-silahli-saldiri-harac-cetesi-yakalandi-h1588799",
+   "https://www.ensonhaber.com/korfez-basket-cayirova-belediyesporu-yendi-h1588800"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682304-masadaki-son-anket-ak-parti-birinci-sirada",
    "https://spor.haber7.com/galatasaray/haber/3682305-rams-parkta-tartismali-pozisyonlar-rizespor-penalti-bekledi-gsaray-penalti-kazandi",
    "https://www.haber7.com/guncel/haber/3682302-cinayet-faili-15-yil-sonra-yakalandi-yapay-zeka-destekli-operasyon",
    "https://www.haber7.com/siyaset/haber/3682306-tunc-soyer-hakkinda-son-dakika-tahliye-karari",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682741-bakan-fidan-iran-ve-ukraynadaki-savaslarin-sona-ermesini-istiyoruz",
    "https://www.haber7.com/guncel/haber/3682742-bakan-ciftci-latif-dedenin-cagrisina-kayitsiz-kalmadi",
    "https://www.haber7.com/dunya/haber/3682743-komsu-ulkeden-son-dakika-turkiye-ve-iran-duyurusu-ankara-ve-tahrana-surpriz-teklif",
-   "https://www.haber7.com/guncel/haber/3682744-istanbulda-kar-alarmi-valilikten-son-dakika-aciklamasi-tum-tedbirler-alindi"
+   "https://www.haber7.com/guncel/haber/3682744-istanbulda-kar-alarmi-valilikten-son-dakika-aciklamasi-tum-tedbirler-alindi",
+   "https://www.haber7.com/guncel/haber/3682745-iki-ili-birbirine-baglayan-kara-yolunda-trafik-durdu-pes-pese-uyarilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2584,8 +2584,6 @@
   ]
  },
  "recent_titles": [
-  "özel servis 270 bin istedi başka bir usta bedavaya yapınca herkes şaştı kaldı",
-  "yerli üretim peugeot rifter satışa çıktı işte türkiye fiyatı ve özellikleri",
   "formula 1de sezon abu dabide tamamlanacak",
   "ispartada 2 yıl önce kadavra olarak bağışladığı bedeni tıp öğrencilerine ışık olacak",
   "tmsf sidemiri satışa çıkardı yılda 720 bin ton kapasitesi vardı",
@@ -4083,6 +4081,8 @@
   "hatayda uçuruma yuvarlanan hafif ticari araçta bir kişi hayatını kaybetti",
   "beşiktaşın hentbol ehf erkekler avrupa kupasındaki rakibi hc alkaloid oldu",
   "real madride athletic bilbao çelmesi",
-  "istanbulda restorana silahlı saldırı haraç çetesi yakalandı"
+  "istanbulda restorana silahlı saldırı haraç çetesi yakalandı",
+  "iki ili birbirine bağlayan kara yolunda trafik durdu peş peşe uyarılar",
+  "körfez basket çayırova belediyesporu yendi"
  ]
 }
