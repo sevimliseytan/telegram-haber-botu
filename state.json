@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/peker-acikalinin-aciklamasi-gundem-olmustu-gulse-birselden-cevap-geldi-h1588108",
-   "https://www.ensonhaber.com/avustralyada-perakende-devine-siber-saldiri-14-milyondan-fazla-kisinin-verisi-sizdirildi-h1588109",
    "https://www.ensonhaber.com/istanbulda-yaklasik-13-yil-once-islenen-internet-kafe-cinayetinin-faili-yakalandi-h1588110",
    "https://www.ensonhaber.com/guney-korede-yeni-akim-para-harcamadan-dopamin-alisverisi-h1588111",
    "https://www.ensonhaber.com/hatayda-hortumu-kayda-aldi-h1588112",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bursada-taksiye-binen-yarali-kadin-hastaneye-kaldirildi-darbedildigi-one-suruldu-h1588604",
    "https://www.ensonhaber.com/hatayda-amanos-daglarinin-zirvesindeki-kar-keyfini-cocuklar-gibi-yasadi-h1588605",
    "https://www.ensonhaber.com/rizede-katil-araniyor-en-son-pazarda-goruldu-h1588606",
-   "https://www.ensonhaber.com/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-3-filistinli-hayat-h1588607"
+   "https://www.ensonhaber.com/israilin-ateskese-ragmen-gazze-kentinde-apartmana-duzenledigi-saldirida-3-filistinli-hayat-h1588607",
+   "https://www.ensonhaber.com/istanbulda-kontrolden-cikan-taksi-direge-carpti-motoru-yerinden-cikti-h1588608",
+   "https://www.ensonhaber.com/kahve-fiyatlari-dunyada-yuzde-34-dustu-turkiyede-indirim-olacak-mi-h1588609"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682134-ytu-rektoru-debik-savunma-ve-havacilik-ihracatimiz-2002den-2025e-40-kat-buyudu",
-   "https://www.haber7.com/3sayfa/haber/3682135-elazigda-feci-kaza-2-olu-3-yarali",
-   "https://www.haber7.com/dunya/haber/3682137-katarli-emekli-tumgeneral-el-hiyarin-osmanli-araplari-isgal-etmedi-birlestirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682116-bakan-kacir-yukselen-turkiye-zirvelerinde-onemli-aciklamalarda-bulunuyor",
-   "https://spor.haber7.com/super-lig/haber/3682138-van-dijktan-super-lig-devine-cevap-geldi-salahla-konustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682139-turkiye-ile-katardan-2-yillik-isbirligi-hamlesi-yol-haritasi-hazir",
    "https://www.haber7.com/dunya/haber/3682140-ohioda-on-emir-karari-tasari-meclisten-gecti",
    "https://www.haber7.com/siyaset/haber/3682141-aymden-24-siyasi-parti-hakkinda-karar",
@@ -1391,7 +1386,12 @@
    "https://spor.haber7.com/super-lig/haber/3682591-kara-kartal-taraftarlarinin-onunde-sahne-aliyor-besiktas-samsunspor-muhtemel-11ler",
    "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda-oy-verme-islemi-basladi",
    "https://www.haber7.com/guncel/haber/3682592-secme-ve-secilme-hakki",
-   "https://www.haber7.com/dunya/haber/3682594-nijeryada-duzenlenen-silahli-saldirilarda-olu-sayisi-62ye-cikti"
+   "https://www.haber7.com/dunya/haber/3682594-nijeryada-duzenlenen-silahli-saldirilarda-olu-sayisi-62ye-cikti",
+   "https://www.haber7.com/guncel/haber/3682593-vaazinda-ayetleri-anlatti-kendisini-mahkemede-buldu-rasit-kucukun-unutamadigi-olay",
+   "https://www.haber7.com/saglik/haber/3682595-diyabet-hastalarina-kritik-uyari-unutkanligin-sebebi-b-12-olabilir",
+   "https://www.haber7.com/yasam/haber/3681856-tek-kasik-yeter-kolesterolu-dusuruyor-ldlyi-kontrol-altina-aliyor",
+   "https://www.haber7.com/dunya/haber/3682596-bakanlik-onay-verdi-bolgede-dengeleri-altust-edecek-gelisme",
+   "https://www.haber7.com/yasam/haber/3678086-yumurtayi-gecti-kendisi-b12-vitamini-yildizi-bir-numaraya-yerlesti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2572,11 +2572,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda uyuşturucu operasyonu 1 ayda 2 ton uyuşturucu ele geçirildi",
-  "sivassporda futbolcular 3 gün sonra idmana çıktı",
-  "mika can raun sevgilisinden ayrıldı çok şükür aşkımız bitti",
-  "artık büyük beden model değil hayley hasselhoff resmen eridi",
-  "son dakika çorumda 55 büyüklüğünde deprem çevre illerden de hissedildi",
   "bakan bak down futsal milli takımı ile farkındalık maçında sahaya çıktı",
   "le penden filistin kararı iktidara gelirse tanımayı geri çekecek",
   "beşiktaşta samsunspor maçı hazırlıkları başladı",
@@ -4071,6 +4066,11 @@
   "tek kaşık yeter kolesterolü düşürüyor ldlyi kontrol altına alıyor",
   "bakanlık onay verdi bölgede dengeleri altüst edecek gelişme",
   "israilin ateşkese rağmen gazze kentinde apartmana düzenlediği saldırıda 3 filistinli hayatını kaybetti",
-  "istanbulda kontrolden çıkan taksi direğe çarptı motoru yerinden çıktı"
+  "istanbulda kontrolden çıkan taksi direğe çarptı motoru yerinden çıktı",
+  "yumurtayı geçti kendisi b12 vitamini yıldızı bir numaraya yerleşti",
+  "fırtına seriyi sürdürmek istiyor trabzonsporçorum fk muhtemel 11ler",
+  "siyasetin nabzı başkent kulisinde atıyor",
+  "kahve fiyatları dünyada yüzde 34 düştü türkiyede indirim olacak mı",
+  "ringde korkunç ölüm boksör maçta hayatını kaybetti"
  ]
 }
