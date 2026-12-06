@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/euro-2028-elemelerinde-grup-kuralari-kuzey-irlandada-cekilecek-h1588230",
-   "https://www.ensonhaber.com/bydnin-macaristan-fabrikasi-yine-ertelendi-uretim-2027ye-kaldi-h1588232",
    "https://www.ensonhaber.com/samsunspordan-besiktas-maci-oncesi-aciklama-ayricalik-degil-adalet-istiyoruz-h1588233",
    "https://www.ensonhaber.com/kuresel-servet-rekoru-milyarderler-bir-yilda-yuzde-25-zenginlesti-h1588234",
    "https://www.ensonhaber.com/duzce-akcakocada-sahile-insansiz-hava-araci-dustu-bolge-girislere-kapatildi-h1588235",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/uzaktan-calismaya-is-kazasi-duzenlemesi-geliyor-h1588725",
    "https://www.ensonhaber.com/abdulhadi-turustan-yunan-mahkemesine-tepki-milli-kimligine-sahip-cikmak-suc-sayilamaz-h1588726",
    "https://www.ensonhaber.com/beyoglunda-metruk-binada-yasanan-cokme-panige-neden-oldu-h1588727",
-   "https://www.ensonhaber.com/dusan-vlahovicin-golunde-faul-var-iddiasi-samsunspordan-aciklama-geldi-h1588728"
+   "https://www.ensonhaber.com/dusan-vlahovicin-golunde-faul-var-iddiasi-samsunspordan-aciklama-geldi-h1588728",
+   "https://www.ensonhaber.com/tekirdagda-ganos-dagi-ve-etekleri-beyaza-burundu-h1588729",
+   "https://www.ensonhaber.com/israillilerin-kiliseyi-atese-verdigi-tayyibe-beldesine-kudusten-noel-baba-araci-geldi-h1588730"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682263-akilli-telefon-dunyasinin-triatlon-sampiyonu-honor-x9e-pro-turkiyede",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682264-suzukiden-yilin-son-firsati-vitara-ve-s-cross-modellerinde-takas-ve-nakit-destegi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682260-arac-sahiplerine-mujde-borcu-olanlar-da-muayene-yaptirabilecek",
    "https://www.haber7.com/guncel/haber/3682266-erzurumda-kan-donduran-olay-bebegi-saksiya-gomen-anne-ve-baba-hakkinda-karar",
    "https://ekonomi.haber7.com/ekonomi/haber/3682267-milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3682712-ermenistan-karar-asamasinda-rusya-2027ye-kadar-sure-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682713-otomotivden-bir-ayda-342-milyar-dolarlik-ihracat",
    "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-tek-gol-var-canli",
-   "https://www.haber7.com/siyaset/haber/3682714-bbpli-alfatlidan-hanelere-devlet-destegi-icin-yeni-komisyon-onerisi"
+   "https://www.haber7.com/siyaset/haber/3682714-bbpli-alfatlidan-hanelere-devlet-destegi-icin-yeni-komisyon-onerisi",
+   "https://www.haber7.com/yasam/haber/3664401-adini-bilen-az-faydasini-goren-cok-hastaliklara-karsi-siper-oluyor",
+   "https://www.haber7.com/dunya/haber/3682715-nijeryada-olu-sayisi-80e-cikti-bize-savas-ilan-ettiler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2583,10 +2583,6 @@
   ]
  },
  "recent_titles": [
-  "devasa nadir element keşfi değeri açıklandı cumhurbaşkanı subianto gelecek parlak",
-  "küresel borsalarda satış dalgası sonrası sert düşüş piyasalar saat 1630a kilitlendi",
-  "cem yılmazın araba koleksiyonu buraya verdiğim para canımı yakmıyor",
-  "vatikanda istismar alarmı bir yılda 24 bin ihbar ulaştı",
   "yök eski denklik kurulu başkanından diploma açıklaması imamoğluna bir kötü haber daha",
   "opelden aralık ayında dev indirim bazı modellerde 680 bin tlyi aşan fırsat",
   "uyuşturucu testleri pozitif çıkmıştı 19 ünlü isim hakkında karar",
@@ -4082,6 +4078,10 @@
   "bbpli alfatlıdan hanelere devlet desteği için yeni komisyon önerisi",
   "adını bilen az faydasını gören çok hastalıklara karşı siper oluyor",
   "dusan vlahovicin golünde faul var iddiası samsunspordan açıklama geldi",
-  "tekirdağda ganos dağı ve etekleri beyaza büründü"
+  "tekirdağda ganos dağı ve etekleri beyaza büründü",
+  "nijeryada ölü sayısı 80e çıktı bize savaş ilan ettiler",
+  "israillilerin kiliseyi ateşe verdiği tayyibe beldesine kudüsten noel baba aracı geldi",
+  "dünya miras komitesi 2027de istanbulda toplanacak",
+  "sivasta kansere yenik düşen emekli astsubay son yolculuğuna uğurlandı"
  ]
 }
