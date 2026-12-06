@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sosyal-medyada-paylasilan-goruntulerdeki-hayvanin-anadolu-parsi-oldugu-degerlendirildi-h1588167",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-yusuf-ziya-kavakcinin-cenazesine-katildi-h1588168",
    "https://www.ensonhaber.com/terorsuz-turkiye-surecinde-izleme-komisyonu-calismaya-basliyor-h1588169",
    "https://www.ensonhaber.com/abdde-israile-yonelik-tepki-buyuyor-genclerin-yarisi-dusman-olarak-goruyor-h1588170",
    "https://www.ensonhaber.com/istanbulda-kontrolden-cikan-arac-kaza-yapti-h1588171",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kahramanmarasin-kuzey-ilcelerinde-kar-yagisi-etkili-oluyor-h1588663",
    "https://www.ensonhaber.com/kastamonuda-125-koy-yolu-ulasima-kapandi-h1588664",
    "https://www.ensonhaber.com/cogu-kisinin-burun-kivirdigi-is-ayda-302-bin-tl-kazaniyorlar-h1588665",
-   "https://www.ensonhaber.com/istanbulda-beklenen-kar-yagisi-basladi-47997-h1588666"
+   "https://www.ensonhaber.com/istanbulda-beklenen-kar-yagisi-basladi-47997-h1588666",
+   "https://www.ensonhaber.com/abdulkadir-uraloglu-duyurdu-havalimanlarinda-11-ayda-234-milyon-yolcuya-hizmet-verildi-h1588667",
+   "https://www.ensonhaber.com/tekirdag-ve-kirklarelinin-yuksek-kesimlerinde-kar-yagisi-etkili-oluyor-h1588668"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682200-numan-kurtulmustan-komisyona-katilmayan-partilere-cagri-467-sadece-bir-sayi-degil",
    "https://ekonomi.haber7.com/ekonomi/haber/3682203-milli-elektrikli-hizli-trende-geri-sayim-225-kilometre-hizla-gelecek-yil-raylarda",
    "https://www.haber7.com/guncel/haber/3682204-tekirdagda-deniz-30-metre-cekildi",
    "https://spor.haber7.com/fenerbahce/haber/3682122-fenerbahce-orban-icin-gorustu-mu-amedspordan-aciklama",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682658-2027de-yeni-donem-basliyor-ak-partiden-kapsamli-reform-hazirligi",
    "https://spor.haber7.com/trabzonspor/haber/3682650-trabzonsporun-guncel-borcu-aciklandi-yonetim-ibra-edildi-yeni-sponsor-duyuruldu",
    "https://www.haber7.com/kitap/haber/3682660-bahadir-yenisehirlioglunun-hunkarim-romani-malayca-diline-cevrildi",
-   "https://www.haber7.com/yasam/haber/3682661-iskenderunda-oyuncakci-dedenin-mirasi-muzeye-donustu"
+   "https://www.haber7.com/yasam/haber/3682661-iskenderunda-oyuncakci-dedenin-mirasi-muzeye-donustu",
+   "https://www.haber7.com/dunya/haber/3682662-yeni-bakan-israil-yanlisi-cikti-erdogan-ve-islam-dusmanligi-dikkat-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2577,8 +2577,6 @@
   ]
  },
  "recent_titles": [
-  "rusya resmen duyurdu avrupada alarm iki ülkede tarihi gelişme",
-  "nvidia ceosu huang abd senatosunda çiplerimizin bulunduğu bilgisayarların kaçırıldığına inanıyorum",
   "serhat ayan kuantum bilgisayarlar şifreleri kırabileceklerini gösterdi",
   "abdde kontrolden çıkan uçak evin üzerine çakıldı korkunç kaza anı kamerada",
   "istanbulda trafik mesaisi yoğun yüzde 81e ulaştı",
@@ -4076,6 +4074,8 @@
   "çoğu kişinin burun kıvırdığı iş ayda 302 bin tl kazanıyorlar",
   "iskenderunda oyuncakçı dedenin mirası müzeye dönüştü",
   "istanbulda beklenen kar yağışı başladı",
-  "abdulkadir uraloğlu duyurdu havalimanlarında 11 ayda 234 milyon yolcuya hizmet verildi"
+  "abdulkadir uraloğlu duyurdu havalimanlarında 11 ayda 234 milyon yolcuya hizmet verildi",
+  "yeni bakan israil yanlısı çıktı erdoğan ve islam düşmanlığı dikkat çekti",
+  "tekirdağ ve kırklarelinin yüksek kesimlerinde kar yağışı etkili oluyor"
  ]
 }
