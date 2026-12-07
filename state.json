@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/zonguldakta-halk-otobusunun-altinda-kalan-78-yasindaki-kadin-hayatini-kaybetti-h1588518",
-   "https://www.ensonhaber.com/besnik-hasiden-alanyaspor-maci-aciklamasi-bizim-icin-zor-oldu-h1588519",
    "https://www.ensonhaber.com/ankara-cankayada-fenomen-yokus-yenileniyor-h1588520",
    "https://www.ensonhaber.com/basaksehirli-taraftarlardan-filistine-destek-h1588521",
    "https://www.ensonhaber.com/gebze-belediyespor-istanbul-buyuksehir-belediyespora-sans-tanimadi-h1588522",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/cumhuriyet-yazarlari-arasinda-imamoglu-polemigi-suleymancilar-cemaatiyle-iliskili-h1589011",
    "https://www.ensonhaber.com/ipek-acardan-romantik-paylasim-esi-alper-komurcunun-dogum-gunu-kutladi-h1589012",
    "https://www.ensonhaber.com/tekirdagda-hirsizlik-anlari-kamerada-4-tutuklama-h1589013",
-   "https://www.ensonhaber.com/fransiz-milyarder-hakim-karsisinda-10-yil-hapsi-istendi-h1589014"
+   "https://www.ensonhaber.com/fransiz-milyarder-hakim-karsisinda-10-yil-hapsi-istendi-h1589014",
+   "https://www.ensonhaber.com/bu-bahar-baska-bahar-h1589015",
+   "https://www.ensonhaber.com/eskisehirde-gasbettikleri-cep-telefonundaki-bankacilik-uygulamasiyla-442-bin-lira-harcadil-h1589016"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682470-selcuk-bayraktar-paylasti-k2-kamikaze-ihadan-bir-ilk",
-   "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
-   "https://www.haber7.com/guncel/haber/3682472-rabia-naz-cinayetinde-yeni-gelisme-bakan-gurlek-talimat-verdi",
-   "https://www.haber7.com/dunya/haber/3682473-mi6-baskani-metreweli-rusyanin-ukraynadaki-kayiplari-16-milyonu-asti",
    "https://www.haber7.com/teknoloji/haber/3682474-xiaomi-turkiyede-kablosuz-kulaklik-pazarinda-sevkiyat-lideri-oldu",
    "https://www.haber7.com/guncel/haber/3682475-ekrem-imamoglundan-belcikadan-aldigi-iddia-edilen-diplomaya-iliskin-ilk-aciklama",
    "https://www.haber7.com/teknoloji/haber/3682476-yilin-en-cok-konusulacak-telefonu-ortaya-cikti-iste-xiaomi-18in-performans-sonuclari",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/futbol/haber/3682910-super-kupada-hangi-macin-hangi-sehirde-ve-tarihte-oynanacagi-belli-oldu",
    "https://www.haber7.com/guncel/haber/3682914-18-ilde-operasyon-yaklasik-39-milyon-liralik-kacak-alkol-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3682918-meteoroloji-uzmanindan-yeni-tahmin-istanbul-bu-tarihte-kara-teslim-olacak",
-   "https://www.haber7.com/medya/haber/3682920-yildiz-futbolcu-ekranlara-geliyor-unlu-diziyle-resmen-el-sikisti"
+   "https://www.haber7.com/medya/haber/3682920-yildiz-futbolcu-ekranlara-geliyor-unlu-diziyle-resmen-el-sikisti",
+   "https://www.haber7.com/guncel/haber/3682921-istanbulda-kar-yagisi-kazalari-beraberinde-getirdi-araclar-birbirine-girdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682922-turkiye-cimento-ihracatinda-dunya-ikincisi",
+   "https://www.haber7.com/guncel/haber/3682923-cekmekoyde-otomobil-motosiklete-carpti-2-kisi-yere-savruldu",
+   "https://www.haber7.com/guncel/haber/3682925-kvkkdan-universitelere-net-uyari-biyometrik-veri-kullanimina-son-verilmeli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2605,10 +2605,6 @@
   ]
  },
  "recent_titles": [
-  "bitcoin 50 bin doların altına geriledi kripto piyasasında sert satış dalgası",
-  "beşiktaşta korkutan sakatlık hastaneye kaldırıldı",
-  "samsunda bıçaklı kavgada 1 kişi yaralandı",
-  "kahramanmaraşta bir şahıs tartıştığı eşini ve iki oğlunu benzin döküp ateşe verdi",
   "istanbulda kar alarmı gün ve saat verildi",
   "kırıkkalede sağlık çalışanlarını darbettiler belediye başkanı ve kardeşine gözaltı",
   "eskişehirde inşaatın asansör boşluğuna düşüp öldü",
@@ -4104,6 +4100,10 @@
   "türkiye çimento ihracatında dünya ikincisi",
   "çekmeköyde otomobil motosiklete çarptı 2 kişi yere savruldu",
   "fransız milyarder hakim karşısında 10 yıl hapsi istendi",
-  "bu bahar başka bahar"
+  "bu bahar başka bahar",
+  "kvkkdan üniversitelere net uyarı biyometrik veri kullanımına son verilmeli",
+  "tekirdağda deniz çekildi kral yolu gün yüzüne çıktı",
+  "haraç alamayınca restoranı kurşunladılar 2 saldırıya hazırlanırken yakalandılar",
+  "eskişehirde gasbettikleri cep telefonundaki bankacılık uygulamasıyla 442 bin lira harcadılar 2 tutuklama"
  ]
 }
