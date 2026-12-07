@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/10-ilde-suc-orgutlerine-operasyon-13-gozalti-h1588432",
-   "https://www.ensonhaber.com/galatasaray-universitesinde-imamoglu-icin-diploma-protestosu-h1588433",
-   "https://www.ensonhaber.com/duzcede-ticari-araclara-kis-lastigi-denetimi-h1588434",
    "https://www.ensonhaber.com/bitliste-kar-kalinligi-25-santimetreye-ulasti-h1588435",
    "https://www.ensonhaber.com/adiyamanda-vakaya-giden-ambulansa-otomobil-carpti-h1588436",
    "https://www.ensonhaber.com/kayseride-tenis-dort-mevsim-devam-ediyor-h1588437",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/daha-17de-sebnem-olecek-mi-diziden-cikti-mi-gozler-nesrin-cavadzadede-h1588925",
    "https://www.ensonhaber.com/ford-aralik-2026-fiyat-listesi-aciklandi-puma-kuga-ve-elektrikli-modellerin-guncel-fiyatla-h1588926",
    "https://www.ensonhaber.com/antalyada-kucuk-kiz-cocugundan-guvenlik-kamerasina-evrensel-yardim-isareti-h1588927",
-   "https://www.ensonhaber.com/havalar-sogudu-grip-sezonu-basladi-iste-gripten-korunmanin-yollari-h1588928"
+   "https://www.ensonhaber.com/havalar-sogudu-grip-sezonu-basladi-iste-gripten-korunmanin-yollari-h1588928",
+   "https://www.ensonhaber.com/malezya-kayip-mh370-ucagini-arama-calismalarini-yeniden-baslatti-h1588929",
+   "https://www.ensonhaber.com/esra-bilgic-duz-saclarindan-vazgecti-h1588930",
+   "https://www.ensonhaber.com/turkiye-kimlik-karti-ve-pasaport-ciplerini-yerli-imkanlarla-uretecek-h1588931"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682413-tunelde-korkutan-yangin-alev-alev-yandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682414-turk-savunma-sanayiinden-guneydogu-asya-hamlesi-endonezya-ve-malezyada-3-ofis-acildi",
    "https://www.haber7.com/dunya/haber/3682402-katarda-ilan-etti-hakan-fidandan-mekke-ittifaki-aciklamasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682415-cumhurbaskani-erdogan-ulkemizi-kuresel-ekonominin-guclu-aktoru-yapmaya-calisiyoruz",
    "https://spor.haber7.com/fenerbahce/haber/3682416-emre-belozoglu-arda-turanin-prensini-istiyor-20-milyon-euro-detayi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682848-cevdet-yilmazdan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3682849-turkiye-unescoda-tarih-yaziyor-kulturel-mirasta-dunyanin-zirvesine-yuruyor",
    "https://spor.haber7.com/ikinci-lig/haber/3682850-turk-futbolunu-sarsan-mac-sakaryaspordan-aciklama-geldi-takipcisiyiz",
-   "https://www.haber7.com/saglik/haber/3682851-karin-bolgesine-alinan-darbeler-dalak-yaralanmasina-davetiye-cikariyor"
+   "https://www.haber7.com/saglik/haber/3682851-karin-bolgesine-alinan-darbeler-dalak-yaralanmasina-davetiye-cikariyor",
+   "https://www.haber7.com/3sayfa/haber/3682852-konyada-11-yillik-kayip-dosyasi-cinayetle-cozuldu-2-supheli-hakkinda-karar",
+   "https://www.haber7.com/guncel/haber/3682853-eyupsultanda-kar-nedeniyle-bir-arac-park-halindeki-bir-baska-araca-carpti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2595,11 +2595,6 @@
   ]
  },
  "recent_titles": [
-  "siirtte istinat duvarında kayma 2 ev boşaltıldı",
-  "nijeryalı 8 oyuncu kayseri kadın futbol takımında buluştu",
-  "suriyenin güneyinde israil güçleri ile kimliği belirsiz silahlı kişiler arasında çatışma çıktı",
-  "sabri ülker gıda araştırmaları enstitüsü vakfı yemekte denge eğitim projesinin yeni dönemini başlattı",
-  "fenerbahçede çıkan transfer haberlerine ilk ağızdan açıklama geldi",
   "muşta otomobillerin önünde fotoğraf çektiren aileye araç hediye edildi",
   "kayseride öğretim görevlisi otopark tartışmasında kadın komşusuna tokat attı",
   "eskişehirde baltalı saldırı 1i ağır 2 yaralı",
@@ -4094,6 +4089,11 @@
   "konyada 11 yıllık kayıp dosyası cinayetle çözüldü 2 şüpheli hakkında karar",
   "havalar soğudu grip sezonu başladı işte gripten korunmanın yolları",
   "malezya kayıp mh370 uçağını arama çalışmalarını yeniden başlattı",
-  "esra bilgiç düz saçlarından vazgeçti"
+  "esra bilgiç düz saçlarından vazgeçti",
+  "eyüpsultanda kar nedeniyle bir araç park halindeki bir başka araca çarptı",
+  "cevdet yılmaz türkiye yüzyılı hedeflerimize güçlü adımlarla ilerlemeye devam edeceğiz",
+  "türkiye kimlik kartı ve pasaport çiplerini yerli imkanlarla üretecek",
+  "mardinde kaza yapan araçlar hurdaya döndü",
+  "17 il merkezli siber suç operasyonlarında 221 şüpheli yakalandı"
  ]
 }
