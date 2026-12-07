@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-ac-kalan-kurtlar-ilceye-indi-h1588394",
    "https://www.ensonhaber.com/cin-saatte-400-km-hiz-yapan-insansiz-helikopterini-tanitti-h1588395",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-palandoken-ekonomi-forumuna-video-mesaj-yolladi-h1588396",
    "https://www.ensonhaber.com/vize-serbestisi-icin-yasal-duzenlemeler-meclise-geliyor-h1588397",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/besiktasin-golcusu-hyeon-gyu-ohun-muhabirle-turkce-sohbeti-h1588887",
    "https://www.ensonhaber.com/rus-sirket-guvercinleri-droneye-donusturdugunu-iddia-etti-h1588889",
    "https://www.ensonhaber.com/imamogluna-odevlerini-ben-goturdum-diyen-ozgur-ozelin-16-ziyarete-de-eli-bos-gittigi-ortay-h1588888",
-   "https://www.ensonhaber.com/yapay-zeka-sifreleri-cozmeye-basladi-abd-istihbarati-devreye-girdi-h1588890"
+   "https://www.ensonhaber.com/yapay-zeka-sifreleri-cozmeye-basladi-abd-istihbarati-devreye-girdi-h1588890",
+   "https://www.ensonhaber.com/adanada-kacak-tutun-operasyonu-cekiciden-3-ton-850-kilogram-kacak-tutun-cikti-h1588891"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3682359-meteoroloji-uzmani-tarih-verdi-istanbulda-kar-icin-kritik-gun-belli-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682358-avrupa-sanayisinin-kurtulus-recetesi-turkiye-bakan-kacirdan-dikkat-ceken-mesaj",
    "https://www.haber7.com/guncel/haber/3682360-erbakan-ve-sabahattin-zaim-farkli-kulvarlarda-ayni-idealin-pesinde",
    "https://www.haber7.com/dunya/haber/3682361-irakta-ne-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682795-spkdan-seffafligi-artiracak-yeni-adimlar-yolda",
    "https://www.haber7.com/guncel/haber/3682796-bruksel-universitesinin-turkiyede-ilgi-duydugu-isimlerin-ortak-ozelligi-ne-olabilir",
    "https://ekonomi.haber7.com/ekonomi/haber/3682797-dolar-ve-euroda-haftanin-ilk-fiyatlari",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682798-dev-bankada-islem-krizi-24-saattir-erisim-yok"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682798-dev-bankada-islem-krizi-24-saattir-erisim-yok",
+   "https://www.haber7.com/guncel/haber/3682799-bayindirda-zincirleme-kaza-1-olu-3-yarali",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682800-arac-kiralayacaklar-dikkat-sistem-degisiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2027,7 +2027,8 @@
    "https://www.mynet.com/magazin/ceyda-duvenci-ismail-ege-sasmaz-a-acik-acik-sordu-trt-yaniti-130100608470",
    "https://www.mynet.com/magazin/daha-17-29-bolum-1-fragmani-izle-kesin-tuzak-kurmustur-130100608479",
    "https://www.mynet.com/magazin/daha-17-sebnem-oldu-mu-nesrin-cavadzade-daha-17-den-ayriliyor-mu-130100608482",
-   "https://www.mynet.com/magazin/bol-su-icin-demisti-fahriye-evcen-in-eski-hali-gundeme-geldi-130100608488"
+   "https://www.mynet.com/magazin/bol-su-icin-demisti-fahriye-evcen-in-eski-hali-gundeme-geldi-130100608488",
+   "https://www.mynet.com/magazin/berfin-ozturk-ten-taciz-iddiasi-yeralti-oyuncusu-erdal-ayna-yi-ifsa-etti-130100608494"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261130/irandan-amerikan-ekipmanlarina-iliskin-aciklama-nasil-kullanilacagina-biz-karar-veririz-1110696344.html",
@@ -2591,11 +2592,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaşta derbi öncesi kendilerini uyaran kadına torpil attılar",
-  "uzun zamandır ortalarda yoktu peker açıkalın artık ekrana dönmek istiyor",
-  "macron ve burnham görüşmesindeki gizli detay uçak gemileri değil nükleer silahlar konuşulmuş",
-  "fenerbahçe orban için görüştü mü amedspordan açıklama",
-  "faturalardaki gerçek net olarak açıklandı yüzde 55 ve yüzde 65 destek",
   "içişleri bakanlığı 53 ilde 280 aranan şahıs yakalandı",
   "londraya gitti yağmur atacan aylar sonra kızına kavuştu",
   "küresel ısınmayla yıldırım düşmeleri yüzyıl sonunda yüzde 140 artabilir",
@@ -4090,6 +4086,11 @@
   "imamoğluna ödevlerini ben götürdüm diyen özgür özelin 16 ziyarete de eli boş gittiği ortaya çıktı",
   "yapay zeka şifreleri çözmeye başladı abd istihbaratı devreye girdi",
   "dev bankada işlem krizi 24 saattir erişim yok",
-  "bayındırda zincirleme kaza 1 ölü 3 yaralı"
+  "bayındırda zincirleme kaza 1 ölü 3 yaralı",
+  "araç kiralayacaklar dikkat sistem değişiyor",
+  "adanada kaçak tütün operasyonu çekiciden 3 ton 850 kilogram kaçak tütün çıktı",
+  "eski bir havuzla işe başladı 14 yılda geçim kaynağına dönüştürdü",
+  "ibrahim yumaklı paylaştı kasımda 125 bin 301 gıda denetimi",
+  "berfin öztürkten taciz iddiası yeraltı oyuncusu erdal aynayı ifşa etti"
  ]
 }
