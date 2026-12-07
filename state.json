@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/komsulara-ihracat-26-milyar-dolari-asti-h1588628",
-   "https://www.ensonhaber.com/hatayda-atla-denizde-kosarken-bir-anda-suya-uctu-o-anlar-kamerada-h1588629",
    "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-19500-h1588630",
    "https://www.ensonhaber.com/istanbulda-hem-motosiklet-kullandi-hem-arac-surucusuyle-tartisti-h1588631",
    "https://www.ensonhaber.com/arda-guler-deplasman-yolunda-fenerbahce-macini-izlerken-goruldu-h1588632",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/malatyada-sahte-alkol-operasyonu-3-gozalti-h1589121",
    "https://www.ensonhaber.com/hurmuz-bogazinda-mayina-carpan-3-tankerde-patlama-oldu-h1589122",
    "https://www.ensonhaber.com/hatayda-silahli-saldiriya-ugrayan-otel-isletmecisi-yaralandi-h1589123",
-   "https://www.ensonhaber.com/bursada-19-yasindaki-genc-kavgada-4-yerinden-bicaklandi-h1589124"
+   "https://www.ensonhaber.com/bursada-19-yasindaki-genc-kavgada-4-yerinden-bicaklandi-h1589124",
+   "https://www.ensonhaber.com/hamit-altintop-uefanin-sikeyle-mucadele-kuruluna-secildi-h1589125",
+   "https://www.ensonhaber.com/malatyada-silah-kacakciligi-operasyonu-2-gozalti-h1589126"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682576-turkiyeden-kardes-ulkelerle-yeni-hazirlik-artik-kacinilmaz-diyerek-duyurdu",
-   "https://www.haber7.com/guncel/haber/3682577-vurgun-yontemleri-desifre-oldu-fiyat-sisirme-oyunuyla-vatandasi-soydular",
    "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda",
    "https://www.haber7.com/siyaset/haber/3682579-akhisarda-teskilatla-bulusan-yenisehirlioglu-hizmet-yolunda-gayretimiz-surecek",
    "https://www.haber7.com/kultur/haber/3682580-turk-evinde-sinema-ruzgari-8-ulkeden-17-film-beyaz-perdeye-yansiyor",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/fenerbahce/haber/3683031-fenerbahceden-melissa-vargas-aciklamasi-iddialara-sert-tepki",
    "https://www.haber7.com/guncel/haber/3683033-evinde-cikan-yangini-sondurmeye-calisirken-yaralandi",
    "https://spor.haber7.com/super-lig/haber/3683034-stanimir-stoilov-beraberlik-gercekci-bir-sonuc",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682256-aksaray-sulh-hukuk-mahkemesi-hakimligi-satis-memurlugu"
+   "https://www.haber7.com/resmi-ilanlar/haber/3682256-aksaray-sulh-hukuk-mahkemesi-hakimligi-satis-memurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3682265-antalya-24-asliye-ceza-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3681988-espiye-sulh-hukuk-mahkemesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2614,7 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "ticaret bakanı ömer bolat palandöken ekonomi forumunda konuştu",
   "seta 500 analizini yayımladı almanyanın yeniden silahlanması",
   "erzurumda çocukların kar keyfi o anları bir muhabir gibi anlattı",
   "trabzonspor 22 sezon aradan sonra en iyi kazanma serisinin peşinde",
@@ -4113,6 +4112,7 @@
   "antalya 24 asliye ceza mahkemesi",
   "espiye sulh hukuk mahkemesi",
   "bursada 19 yaşındaki genç kavgada 4 yerinden bıçaklandı",
-  "hamit altıntop uefanın şikeyle mücadele kuruluna seçildi"
+  "hamit altıntop uefanın şikeyle mücadele kuruluna seçildi",
+  "malatyada silah kaçakçılığı operasyonu 2 gözaltı"
  ]
 }
