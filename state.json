@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-hafriyat-kamyonunda-yola-kunk-dustu-h1588390",
-   "https://www.ensonhaber.com/antalyada-ters-donen-otomobilden-burnu-bile-kanamadan-cikti-h1588391",
-   "https://www.ensonhaber.com/ordunun-yaylalari-beyaza-burundu-h1588392",
-   "https://www.ensonhaber.com/bingolde-bir-haftada-39-supheli-yakalandi-6-kisi-tutuklandi-h1588393",
    "https://www.ensonhaber.com/aksarayda-ac-kalan-kurtlar-ilceye-indi-h1588394",
    "https://www.ensonhaber.com/cin-saatte-400-km-hiz-yapan-insansiz-helikopterini-tanitti-h1588395",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-palandoken-ekonomi-forumuna-video-mesaj-yolladi-h1588396",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/amasyada-yilki-atlari-karla-kapli-yaylada-yiyecek-ararken-goruntulendi-h1588883",
    "https://www.ensonhaber.com/boluda-5-katli-apartmanda-yangin-cikti-h1588884",
    "https://www.ensonhaber.com/bursada-yag-fabrikasinda-korkutan-yangin-h1588885",
-   "https://www.ensonhaber.com/gazzede-kisin-dorduncu-yili-cadirlarda-soguk-sel-ve-isinma-mucadelesi-h1588886"
+   "https://www.ensonhaber.com/gazzede-kisin-dorduncu-yili-cadirlarda-soguk-sel-ve-isinma-mucadelesi-h1588886",
+   "https://www.ensonhaber.com/besiktasin-golcusu-hyeon-gyu-ohun-muhabirle-turkce-sohbeti-h1588887",
+   "https://www.ensonhaber.com/rus-sirket-guvercinleri-droneye-donusturdugunu-iddia-etti-h1588889",
+   "https://www.ensonhaber.com/imamogluna-odevlerini-ben-goturdum-diyen-ozgur-ozelin-16-ziyarete-de-eli-bos-gittigi-ortay-h1588888",
+   "https://www.ensonhaber.com/yapay-zeka-sifreleri-cozmeye-basladi-abd-istihbarati-devreye-girdi-h1588890"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682348-cinde-tunelde-facia-cok-sayida-arac-mahsur-kaldi-26-kisi-hayatini-kaybetti",
-   "https://www.haber7.com/seyahat/haber/3682349-sarikamis-kayak-merkezinde-sezon-renkli-goruntulerle-acildi",
-   "https://www.haber7.com/guncel/haber/3682350-polis-ve-bekci-kiyafetlerinde-degisiklige-gidildi-yeni-duzenleme-resmi-gazetede",
-   "https://www.haber7.com/dunya/haber/3682351-trump-duyurdu-beyaz-sarayin-yeni-sozcusu-belli-oldu",
    "https://www.haber7.com/yasam/haber/3682359-meteoroloji-uzmani-tarih-verdi-istanbulda-kar-icin-kritik-gun-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682358-avrupa-sanayisinin-kurtulus-recetesi-turkiye-bakan-kacirdan-dikkat-ceken-mesaj",
    "https://www.haber7.com/guncel/haber/3682360-erbakan-ve-sabahattin-zaim-farkli-kulvarlarda-ayni-idealin-pesinde",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/spor/haber/3682789-aek-galatasaray-sampiyonlar-ligi-macinin-yayin-bilgileri-osimhen-oynayacak-mi",
    "https://www.haber7.com/siyaset/haber/3682792-imamoglunun-diploma-kurgusu-coktu-ozgur-ozelin-goruntuleri-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682793-akaryakita-indirim-geliyor-fiyat-90-liranin-altina-dusecek",
-   "https://spor.haber7.com/trabzonspor/haber/3682794-mohamed-salah-sadece-4-oyuncunun-kirdigi-rekoru-8-saniyeyle-kacirdi"
+   "https://spor.haber7.com/trabzonspor/haber/3682794-mohamed-salah-sadece-4-oyuncunun-kirdigi-rekoru-8-saniyeyle-kacirdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682795-spkdan-seffafligi-artiracak-yeni-adimlar-yolda",
+   "https://www.haber7.com/guncel/haber/3682796-bruksel-universitesinin-turkiyede-ilgi-duydugu-isimlerin-ortak-ozelligi-ne-olabilir",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682797-dolar-ve-euroda-haftanin-ilk-fiyatlari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682798-dev-bankada-islem-krizi-24-saattir-erisim-yok"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2591,8 +2591,6 @@
   ]
  },
  "recent_titles": [
-  "amedspordan gift orban haberlerine yalanlama geldi",
-  "tekirdağda deniz 30 metre çekildi",
   "beşiktaşta derbi öncesi kendilerini uyaran kadına torpil attılar",
   "uzun zamandır ortalarda yoktu peker açıkalın artık ekrana dönmek istiyor",
   "macron ve burnham görüşmesindeki gizli detay uçak gemileri değil nükleer silahlar konuşulmuş",
@@ -4090,6 +4088,8 @@
   "gazzede kış şartları hayatı zorlaştırıyor çadırlarda soğuk sel ve ısınma mücadelesi",
   "rus şirket güvercinleri droneye dönüştürdüğünü iddia etti",
   "imamoğluna ödevlerini ben götürdüm diyen özgür özelin 16 ziyarete de eli boş gittiği ortaya çıktı",
-  "yapay zeka şifreleri çözmeye başladı abd istihbaratı devreye girdi"
+  "yapay zeka şifreleri çözmeye başladı abd istihbaratı devreye girdi",
+  "dev bankada işlem krizi 24 saattir erişim yok",
+  "bayındırda zincirleme kaza 1 ölü 3 yaralı"
  ]
 }
