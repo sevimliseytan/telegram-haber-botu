@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hollanda-basbakanindan-abdnin-cip-ihracatini-kisitlama-tasarisina-tepki-h1588478",
    "https://www.ensonhaber.com/vanda-kar-ve-tipi-ulasimi-vurdu-91-yerlesim-yerinin-yolu-kapandi-h1588479",
    "https://www.ensonhaber.com/fenerbahce-istanbul-gencliksporu-rahat-gecti-h1588480",
    "https://www.ensonhaber.com/malatyada-yolda-kalan-kadin-surucunun-imdadina-zabita-kostu-h1588481",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/nevsehir-kapadokya-gelinlik-giydi-ortaya-kartpostallik-goruntuler-cikti-h1588970",
    "https://www.ensonhaber.com/kesilmis-limon-nasil-saklanir-bir-haftaya-kadar-sulu-tutan-yontem-h1588971",
    "https://www.ensonhaber.com/baris-yarkadas-ile-cemal-enginyurt-birbirine-girdi-muptezel-cukur-tip-h1588972",
-   "https://www.ensonhaber.com/galatasaray-avrupada-346-kez-mucadele-edecek-h1588973"
+   "https://www.ensonhaber.com/galatasaray-avrupada-346-kez-mucadele-edecek-h1588973",
+   "https://www.ensonhaber.com/besiktastan-vincenzo-italiano-ile-son-10-sezonun-en-iyi-performansi-h1588974"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682449-yunan-lobisinden-turkiyeye-f-35-satisini-engelleme-girisimi",
-   "https://www.haber7.com/siyaset/haber/3682451-ahmet-buyukgumus-terorle-mucadelede-kararlilik-yeni-kalkinma-donemini-baslatacak",
-   "https://www.haber7.com/guncel/haber/3682450-turkusuyle-cumhurbaskani-erdogani-duygulandirmisti-kucuk-meryemin-hikayesi-yurek-burktu",
    "https://www.haber7.com/guncel/haber/3682452-istanbul-merkezli-10-ilde-suc-orgutlerine-operasyon-4u-cocuk-13-supheli-gozaltinda",
    "https://www.haber7.com/kultur/haber/3682453-dogu-anadolunun-kultur-inanc-ve-dogasi-firatin-kutsal-izleri-rotasiyla-kesfediliyor",
    "https://www.haber7.com/siyaset/haber/3682454-mhpli-buyukataman-terorsuz-turkiye-ile-ic-cephemiz-saglamlasti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/medya/haber/3682881-bilmezler-ki-kalbimdesinde-malininin-plani-suya-dusuyor-o-oldugunu-anlayacak-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682882-bakan-simsek-acikladi-fonlarda-tam-parasini-alamayan-46-bin-kisi-kaldi",
    "https://www.haber7.com/medya/haber/3682883-gelinde-cihandan-ireme-teklif-sonunca-amacina-ulasiyor-mu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682823-borsa-gunun-ilk-yarisinda-negatif-seyretti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682823-borsa-gunun-ilk-yarisinda-negatif-seyretti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682885-borsa-istanbulda-264-milyar-tllik-geri-alim",
+   "https://www.haber7.com/dunya/haber/3682886-lefkosada-yeni-meclis-tablosu-netlesti-ankaradan-yeni-hukumetle-yakin-istisare-mesaji",
+   "https://spor.haber7.com/fenerbahce/haber/3682887-aziz-yildirimin-soyunma-odasinda-futbolculara-soyledigi-sozler-ortaya-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2601,8 +2601,6 @@
   ]
  },
  "recent_titles": [
-  "avrupanın bazı ülkelerinde toptan elektrik fiyatları 4 yılın zirvesini gördü",
-  "antalyadaki 25 milyon liralık kuyumcu soygununda yeni detaylar 9 saat 40 dakikada yakalandılar",
   "burnham ve macronun ırkçı ifadeleri faşizmin avrupada tamamen ezilmediğini gösteriyor",
   "galatasaray  çaykur rizespor ilk 11ler",
   "içişleri bakanı çiftçiden diploma göndermesi millet yurt dışından sipariş veriyor geliyor",
@@ -4100,6 +4098,8 @@
   "borsa günün ilk yarısında negatif seyretti",
   "borsa istanbulda 264 milyar tllik geri alım",
   "lefkoşada yeni meclis tablosu netleşti ankaradan yeni hükümetle yakın istişare mesajı",
-  "zaharovadan steinmeiere tepki almanyadaki neonazizmden bizzat berlin sorumlu"
+  "zaharovadan steinmeiere tepki almanyadaki neonazizmden bizzat berlin sorumlu",
+  "aziz yıldırımın soyunma odasında futbolculara söylediği sözler ortaya çıktı",
+  "beşiktaştan vincenzo italiano ile son 10 sezonun en iyi performansı"
  ]
 }
