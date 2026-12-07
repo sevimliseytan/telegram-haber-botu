@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-812ye-yukseldi-h1588496",
-   "https://www.ensonhaber.com/bartinda-bir-evin-bahcesinden-20-kamyon-cop-cikti-h1588497",
    "https://www.ensonhaber.com/istanbul-balattaki-fener-rum-lisesi-ziyarete-acildi-h1588498",
    "https://www.ensonhaber.com/gaziantepte-15-saatte-6-bin-tl-toplayan-dilenciyi-zabita-yakaladi-h1588499",
    "https://www.ensonhaber.com/ahmed-sara-3-milyondan-fazla-multeci-suriyeye-gonullu-donus-yapti-h1588500",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kadin-voleybolunda-dunyanin-en-buyugu-brezilyada-belirlenecek-h1588989",
    "https://www.ensonhaber.com/14-bin-personel-ile-karla-mucadele-h1588990",
    "https://www.ensonhaber.com/galatasaray-devler-liginde-bir-ilki-basarmaya-cok-yakin-h1588991",
-   "https://www.ensonhaber.com/turkiyeden-2-ekibin-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor-h1588992"
+   "https://www.ensonhaber.com/turkiyeden-2-ekibin-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor-h1588992",
+   "https://www.ensonhaber.com/volkan-demirel-gaziantep-fkda-kariyerinin-en-kotu-baslangicini-yapti-h1588993",
+   "https://www.ensonhaber.com/gazzede-son-bes-gunde-144-bin-filistinli-siddetli-yagis-ve-firtinadan-etkilendi-h1588994"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682434-bakan-bolat-kuresel-ticarette-donusum-hiz-kazaniyor",
-   "https://www.haber7.com/dunya/haber/3682463-turkiye-mezunlarinin-yuzde-90indan-fazlasi-kirgizistanda-kendi-isini-kurdu",
-   "https://www.haber7.com/otomobil/haber/3682464-chery-aralik-2026-fiyat-listesi-tiggo-7de-fiyatlar-dustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682465-bakan-bolat-2-palandoken-ekonomi-forumuna-katildi",
-   "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-6-puanlik-mac-konyasporun-bu-sezon-bir-ilk",
    "https://ekonomi.haber7.com/ekonomi/haber/3682434-bakan-bolat-turkiye-onemli-bir-uretim-ve-tedarik-ussu",
    "https://www.haber7.com/guncel/haber/3682466-rojin-kabais-dosyasinda-feth-i-kabir-basvurusu",
    "https://www.haber7.com/guncel/haber/3682467-seyit-tumturk-14-yil-sonra-ilk-kez-acikladi-sadece-turkiye-ve-erdogan-sahip-cikti",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3682895-kurtulmustan-tbmm-genel-kurulunda-kibris-mesaji",
    "https://www.haber7.com/guncel/haber/3682898-deniz-fenerinden-gazzede-hayat-kurtaran-yardim-seferberligi",
    "https://www.haber7.com/guncel/haber/3682897-arnavutkoyde-karla-mucadele-seferberligi-600-personel-110-arac-sahada",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682896-uc-farkli-meslek-tek-bir-tutku-gokyuzunde-pilot-rallide-yarisci-sanayide-usta"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682896-uc-farkli-meslek-tek-bir-tutku-gokyuzunde-pilot-rallide-yarisci-sanayide-usta",
+   "https://www.haber7.com/guncel/haber/3682899-malatyada-esnaf-lokantasinda-patlama-3-yarali",
+   "https://www.haber7.com/guncel/haber/3682900-youtuber-yalaniyla-telefon-calip-442-bin-liralik-harcama-yaptilar-2-tutuklama",
+   "https://www.haber7.com/dunya/haber/3682901-rusyadan-ukrayna-aciklamasi-sanayi-tesisi-ve-bir-gemi-hedef-alindi",
+   "https://www.haber7.com/dunya/haber/3682904-tahran-duyurdu-abd-ihasi-dusuruldu",
+   "https://www.haber7.com/kultur/haber/3682903-seb-i-arus-haftasinda-mevlana-dergahinin-4-bine-yakin-yazma-eseri-erisime-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2035,7 +2035,8 @@
    "https://www.mynet.com/magazin/timucin-esen-istanbul-u-terk-etmis-yillardir-bodrum-da-yasiyor-130100608500",
    "https://www.mynet.com/magazin/mehmet-gunsur-un-oglu-ali-babasinin-izinden-gidiyor-gorenler-ayni-annesi-dedi-130100608506",
    "https://www.mynet.com/magazin/uzak-sehir-76-bolum-3-fragman-izle-don-dolas-ayni-yerdeyiz-130100608509",
-   "https://www.mynet.com/magazin/demet-sener-49-yasinda-55-kilo-bir-gunde-neler-yedigini-gosterdi-130100608476"
+   "https://www.mynet.com/magazin/demet-sener-49-yasinda-55-kilo-bir-gunde-neler-yedigini-gosterdi-130100608476",
+   "https://www.mynet.com/magazin/asena-demirbag-dan-iddiali-pozlar-yorumlar-gecikmedi-130100608512"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261130/b12-vitamininin-bilinmeyen-etkisi-ortaya-cikti-kas-sagliginda-onemli-rol-oynuyor-1110703771.html",
@@ -2598,15 +2599,11 @@
    "https://www.turkiyehaberajansi.com/susuz-yaz-dizisine-agir-tepkiler-sosyal-medyayi-ayaga-kaldirdi-rtuk-e-sikayet-yagdi/131976/",
    "https://www.turkiyehaberajansi.com/sermayenin-yeni-rotasi-palandoken-ekonomi-forumu-nda-ciziliyor/131977/",
    "https://www.turkiyehaberajansi.com/kuresel-ekonomide-yeni-denklem-erzurum-da-kuruluyor-2-palandoken-ekonomi-forumu-gorkemli-torenle-basladi/131978/",
-   "https://www.turkiyehaberajansi.com/polis-memurunu-tokatlayip-tehdit-eden-supheli-yakalandi/131979/"
+   "https://www.turkiyehaberajansi.com/polis-memurunu-tokatlayip-tehdit-eden-supheli-yakalandi/131979/",
+   "https://www.turkiyehaberajansi.com/valilik-duyurdu-supheli-sahistan-tokat-yiyen-polis-memuru-aciga-alindi/131980/"
   ]
  },
  "recent_titles": [
-  "rusyanın enerji gelirleri kasımda yüzde 45 arttı",
-  "dünya ekonomik forumunun yeni başkanı lagarde oldu dünya kritik bir noktada",
-  "hürmüz boğazında bu hafta ikinci kez irana ait deniz aracı vuruldu",
-  "trumpın eski ulusal güvenlik danışmanı john boltona gizli belgeleri tutmaktan 6 ay hapis cezası",
-  "zaharova ingiltere ve fransa büyükelçileri yakışıksız tutumlarını bir kez daha teyit etti",
   "yapay zeka üretimi şarkılar yeni müzik yüklemelerinin yarısını geçti",
   "golan tepelerinde çatışma çıktı israil hava aracı düşürüldü 2 ülkeden peş peşe açıklama",
   "rams parkta gol düellosu son sözü aslan sözledi",
@@ -4101,6 +4098,11 @@
   "tahran duyurdu abd ihası düşürüldü",
   "şebi arûs haftasında mevlânâ dergâhının 4 bine yakın yazma eseri erişime açıldı",
   "türkiyeden 2 ekibin katılacağı cev erkekler şampiyonlar liginin 68 sezonu başlıyor",
-  "volkan demirel gaziantep fkda kariyerinin en kötü başlangıcını yaptı"
+  "volkan demirel gaziantep fkda kariyerinin en kötü başlangıcını yaptı",
+  "gazzede son beş günde 144 bin filistinli şiddetli yağış ve fırtınadan etkilendi",
+  "istanbulda seyir halindeki araçta yangın çıktı",
+  "bursaspor kelechi iheanacho ile zirve yolculuğunu sürdürüyor",
+  "asena demirbağdan iddialı pozlar yorumlar gecikmedi",
+  "valilik duyurdu  şüpheli şahıstan tokat yiyen polis memuru açığa alındı"
  ]
 }
