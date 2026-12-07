@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/isvecte-messi-ronaldo-tartismasi-kavgaya-donustu-bir-kisi-hayatini-kaybetti-h1588367",
-   "https://www.ensonhaber.com/davut-gul-basibos-sokak-hayvanlari-konusu-gundemimizden-cikti-h1588368",
-   "https://www.ensonhaber.com/hatayda-kuyuya-duserek-can-veren-nefesin-su-birikintisinde-oynadigi-anlar-h1588369",
-   "https://www.ensonhaber.com/bursada-109-promil-alkollu-surucu-denize-ucmaktan-son-anda-kurtuldu-h1588370",
    "https://www.ensonhaber.com/istanbulda-sentetik-ecza-imalathanesine-duzenlenen-operasyoda-6-supheli-gozaltina-alindi-h1588371",
    "https://www.ensonhaber.com/shakhtarli-taraftarlardan-arda-turana-tepki-sonuclar-nerede-h1588372",
    "https://www.ensonhaber.com/akomdan-istanbula-kar-uyarisi-sicakliklar-sifir-dereceye-dusecek-h1588373",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/istanbulda-okullar-tatil-mi-7-8-aralik-kar-tatili-haberleri-h1588861",
    "https://www.ensonhaber.com/istanbul-sariyerde-15-personelin-mahsur-kaldigi-karaya-oturan-gemi-havadan-goruntulendi-h1588862",
    "https://www.ensonhaber.com/otomobilinizi-kisa-hazirlayin-iste-arac-bakimi-ve-guvenli-surus-rehberi-h1587522",
-   "https://www.ensonhaber.com/euro-2028-elemeleri-ne-zaman-basliyor-iste-turkiyenin-rakipleri-ve-mac-takvimi-h1588863"
+   "https://www.ensonhaber.com/euro-2028-elemeleri-ne-zaman-basliyor-iste-turkiyenin-rakipleri-ve-mac-takvimi-h1588863",
+   "https://www.ensonhaber.com/diyarbakirda-korkutan-baz-istasyonu-yangini-h1588864",
+   "https://www.ensonhaber.com/istanbulda-kar-yagisi-etkili-oluyor-37111-h1588865",
+   "https://www.ensonhaber.com/super-ligde-sampiyonluk-yarisinda-son-durum-83687-h1588866",
+   "https://www.ensonhaber.com/ekvadoru-el-nino-kaynakli-sel-vurdu-9-olu-h1588867"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2029,7 +2029,6 @@
    "https://www.mynet.com/magazin/daha-17-sebnem-oldu-mu-nesrin-cavadzade-daha-17-den-ayriliyor-mu-130100608482"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/ispanyada-secim-yenilgisinin-ardindan-pedro-sanchez-istifa-etti-1110696153.html",
    "https://anlatilaninotesi.com.tr/20261130/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1135ten-fazla-askerini-kaybetti-1110696692.html",
    "https://anlatilaninotesi.com.tr/20261130/bingazi-limanina-saldiri-libyadan-ukraynaya-yonelik-uluslararasi-sorusturma-ve-tazminat-talebi-1110697385.html",
    "https://anlatilaninotesi.com.tr/20261130/irandan-amerikan-ekipmanlarina-iliskin-aciklama-nasil-kullanilacagina-biz-karar-veririz-1110696344.html",
@@ -2528,7 +2527,8 @@
    "https://anlatilaninotesi.com.tr/20261207/sariyerde-6-bin-200-ton-tahil-yuklu-gemi-karaya-oturdu-1110853519.html",
    "https://anlatilaninotesi.com.tr/20261207/kamu-yetkisi-kullananlara-yatirim-fonu-yasagi-gundemde-1110853697.html",
    "https://anlatilaninotesi.com.tr/20261207/iran-duyurdu-hurmuz-bogazinda-petrol-tankeri-mayina-carparak-patladi-1110853921.html",
-   "https://anlatilaninotesi.com.tr/20261207/ukraynanin-savunma-teknolojileri-platformu-brave1-hacklendi-pentagonla-iliskiler-ortaya-cikarildi-1110854102.html"
+   "https://anlatilaninotesi.com.tr/20261207/ukraynanin-savunma-teknolojileri-platformu-brave1-hacklendi-pentagonla-iliskiler-ortaya-cikarildi-1110854102.html",
+   "https://anlatilaninotesi.com.tr/20261207/insan-haklari-savunucularindan-microsofta-suclama-israilin-filistinlileri-gozetlemesine-yardim-1110854274.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2590,11 +2590,6 @@
   ]
  },
  "recent_titles": [
-  "ekrem imamoğlu şaibeli diplomayı ingiliz financial timesa yazdı",
-  "israil batı şerianın güneyinde 438 dönüm araziye el koydu",
-  "afad duyurdu malatyada korkutan deprem",
-  "2 araba birden veda ediyor bir dönem sona eriyor artık olmayacaklar",
-  "istanbulda yılbaşı öncesi sahte içki operasyonu",
   "whatsapptan iphone kullanıcılarına uyarı güncellenmeyen telefonlar engellenecek",
   "osmaniyede üniversite öğrencileri camilerde sabah namazı kılıyor",
   "mukaddes üç aylar 10 aralıkta başlayacak",
@@ -4089,6 +4084,11 @@
   "euro 2028 elemeleri ne zaman başlıyor işte türkiyenin rakipleri ve maç takvimi",
   "diyarbakırda korkutan baz istasyonu yangını",
   "istanbulda kar yağışı etkili oluyor",
-  "süper ligde şampiyonluk yarışında son durum"
+  "süper ligde şampiyonluk yarışında son durum",
+  "ekvadoru el nino kaynaklı sel vurdu 9 ölü",
+  "kayseride komşu iki dükkan kurşunlandı",
+  "dünyanın en dayanıklı hayvanlarından biri marsta 1000 yıldan fazla hayatta kalabilir",
+  "chloe loughnan anne oldu işte oğlu louis loughnan",
+  "insan hakları savunucularından microsofta suçlama israilin filistinlileri gözetlemesine yardım ediyor"
  ]
 }
