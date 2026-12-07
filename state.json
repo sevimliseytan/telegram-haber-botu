@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/manisada-para-meselesinde-kan-dokuldu-h1588423",
-   "https://www.ensonhaber.com/nba-kupasinda-mavericksi-yenen-spurs-yari-finale-yukseldi-h1588424",
    "https://www.ensonhaber.com/besiktas-ile-samsunspor-ligde-67-randevuda-h1588425",
    "https://www.ensonhaber.com/gaziantepte-araziye-ucan-yolcu-otobusunde-5-kisi-yaralandi-h1588426",
    "https://www.ensonhaber.com/gol-krallarini-gecti-dusan-vlahovicten-super-baslangic-h1588427",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ak-parti-istanbul-milletvekillerinin-esnaf-ve-vatandas-ziyaretleri-devam-ediyor-h1588916",
    "https://www.ensonhaber.com/mehmet-cibaradan-victor-osimhen-cevabi-bu-konularda-pek-konusmuyorum-h1588917",
    "https://www.ensonhaber.com/bakim-evindeki-skandal-sonucu-hayatini-kaybeden-umutun-babasi-boynundan-baglamislar-h1588918",
-   "https://www.ensonhaber.com/meteoroloji-uyardi-5-il-icin-kuvvetli-kar-yagisi-bekleniyor-h1588919"
+   "https://www.ensonhaber.com/meteoroloji-uyardi-5-il-icin-kuvvetli-kar-yagisi-bekleniyor-h1588919",
+   "https://www.ensonhaber.com/uludagdan-bursa-yoluna-kayakla-indi-h1588920",
+   "https://www.ensonhaber.com/tesla-model-y-standarta-dev-zam-turkiye-fiyati-32-milyon-tlyi-asti-h1588921"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682404-devlet-bahceli-kadinlarimiz-milli-hayatin-esit-saygin-ve-aktif-mensuplaridir",
    "https://ekonomi.haber7.com/ekonomi/haber/3682405-genc-denizcilere-devlet-destegi",
    "https://www.haber7.com/3sayfa/haber/3682407-hatayda-kuyuya-duserek-can-veren-nefes-tekin-son-anlarinin-goruntuleri-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3682406-21-milyar-tllik-operasyon-cok-sayida-gozalti-var",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682839-zonguldakta-78-yasindaki-kadinin-otobusun-altinda-kalarak-oldugu-anlar-ortaya-cikti",
    "https://www.haber7.com/teknoloji/haber/3682840-kimlikten-savunmaya-kadar-her-alanda-kullanilacak-2027de-uretim-basliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682841-arac-kiralamada-yeni-donem-1-ocakta-baslayacak",
-   "https://www.haber7.com/guncel/haber/3682842-oglunun-kahreden-goruntulerini-izleyen-acili-baba-ilk-kez-konustu"
+   "https://www.haber7.com/guncel/haber/3682842-oglunun-kahreden-goruntulerini-izleyen-acili-baba-ilk-kez-konustu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682844-altin-fiyatlari-ne-kadar-oldu-iste-fiyatlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2594,12 +2594,6 @@
   ]
  },
  "recent_titles": [
-  "ömer çelik izleme komisyonunun faaliyete geçmesi yeni kazanımdır",
-  "nissan frontier yenilendi işte özellikleri ve fiyatı",
-  "serhat öztaşdelen süper ligdeki 13 maçın 6sında gol yemedi",
-  "shaquielle mckissicin türkiye ile bağı çok güçlü",
-  "fiba eurobasket 2029 elemelerinin tarihi netleşti",
-  "bilecikte duyarsız sürücü tepkilere neden oldu",
   "fenerbahçe ile başakşehir süper ligde 37 randevuda",
   "organlar yola çıktı 6 hastaya umut olacaklar",
   "diplomadan ahbap çıktı özgür özel itiraf etmişti",
@@ -4093,6 +4087,12 @@
   "bakım evindeki skandal sonucu hayatını kaybeden umutun babası boynundan bağlamışlar",
   "oğlunun kahreden görüntülerini izleyen acılı baba ilk kez konuştu",
   "kayseri büyükşehirden merkez ve kırsalda kış mesaisi",
-  "meteoroloji uyardı 5 il için kuvvetli kar yağışı bekleniyor"
+  "meteoroloji uyardı 5 il için kuvvetli kar yağışı bekleniyor",
+  "altın fiyatları ne kadar oldu işte fiyatlar",
+  "evlilikte uyum güven ve ailelerin müdahalesi ülkede hayatta",
+  "husilerden yemende sivil yerleşim alanına iha saldırısı evler ve araçlar hedef alındı",
+  "17 ilde siber suç operasyonu 221 şüpheli yakalandı 94ü tutuklandı",
+  "tesla model y standarta dev zam türkiye fiyatı 32 milyon tlyi aştı",
+  "filipinlerde sel 1332 aile tahliye edildi"
  ]
 }
