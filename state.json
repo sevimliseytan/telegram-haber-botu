@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rizede-yamactan-kopan-kaya-parcalari-eve-carpti-h1588582",
-   "https://www.ensonhaber.com/bursada-darp-ettikleri-kadini-taksiye-bindirip-kactilar-h1588583",
-   "https://www.ensonhaber.com/manchester-city-deplasmanda-brentforda-takildi-h1588584",
-   "https://www.ensonhaber.com/zonguldakin-yuksek-kesimlerinde-kar-yagisi-etkili-oldu-h1588585",
    "https://www.ensonhaber.com/barcelona-celta-vigoyu-farkli-gecti-h1588586",
    "https://www.ensonhaber.com/bursada-kendini-eve-kilitleyen-kadin-dengesini-kaybedip-dustu-h1588587",
    "https://www.ensonhaber.com/istanbul-arnavutkoyde-silahli-kavgada-1-kisi-yaralandi-h1588588",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/12-yil-once-kaybolan-ucak-araniyor-odul-70-milyon-dolar-h1589075",
    "https://www.ensonhaber.com/kocaelinin-yuksek-kesimlerinde-karla-mucadele-h1589076",
    "https://www.ensonhaber.com/kocaelide-lojistik-deposunda-yangin-81454-h1589077",
-   "https://www.ensonhaber.com/elazigda-kar-nedeniyle-surucu-direksiyon-hakimiyetini-kaybetti-arac-yol-kenarina-devrildi-h1589078"
+   "https://www.ensonhaber.com/elazigda-kar-nedeniyle-surucu-direksiyon-hakimiyetini-kaybetti-arac-yol-kenarina-devrildi-h1589078",
+   "https://www.ensonhaber.com/uygun-fiyatli-elektrikli-otomobiller-carpisma-testine-girdi-iste-sonuclar-h1589079",
+   "https://www.ensonhaber.com/anadolu-otoyolunda-tanker-alev-alev-yandi-istanbul-istikameti-ulasima-kapatildi-h1589080",
+   "https://www.ensonhaber.com/antalyada-guvenlik-kamerasina-yardim-isareti-yapan-cocugun-bulunmasi-icin-sorusturma-basla-h1589081",
+   "https://www.ensonhaber.com/mardin-1969-spor-sariyer-maci-ertelendi-h1589082"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682525-besnik-hasi-penalti-icin-ne-olmasi-lazim",
-   "https://spor.haber7.com/super-lig/haber/3682526-tamer-sivrikaya-seyir-zevki-guzel-bir-mac-oldu",
-   "https://spor.haber7.com/fenerbahce/haber/3682527-basaksehirde-ilginc-pozisyon-fenerbahcenin-penaltisi-serbest-vurusa-donustu",
    "https://spor.haber7.com/fenerbahce/haber/3682527-basaksehirde-tartismali-pozisyonlar-penalti-ve-gol-iptali",
    "https://www.haber7.com/guncel/haber/3682528-millet-kutuphanesinde-asker-ve-kultur-sanat-sempozyumu-duzenlenecek",
    "https://www.haber7.com/guncel/haber/3682529-rizede-korkunc-olay-valilikten-vatandaslara-pes-pese-uyari-elinde-bicakla-dolasiyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/egitim/haber/3682977-ogrenci-affi-basvurularinda-son-gun-belli-oldu",
    "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
    "https://www.haber7.com/guncel/haber/3682979-afad-duyurdu-vana-yakin-bolgede-43-buyuklugunde-deprem",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3682980-uefadan-fatih-terime-bir-gorev-daha"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3682980-uefadan-fatih-terime-bir-gorev-daha",
+   "https://www.haber7.com/dunya/haber/3682981-abdli-komutan-paparo-cinin-askeri-yiginak-yapmasini-durduramayiz",
+   "https://www.haber7.com/dunya/haber/3682982-tahran-baku-hattinda-abd-krizi-buyukelci-bakanliga-cagrildi",
+   "https://www.haber7.com/guncel/haber/3682983-canakkalede-ham-petrol-tankeri-karaya-oturdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2043,7 +2043,8 @@
    "https://www.mynet.com/magazin/rivals-dizisinin-yildizlari-o-sahnede-cok-zorlandi-130100608524",
    "https://www.mynet.com/magazin/sampiyona-oncesi-imaj-tazeledi-zehra-gunes-in-son-hali-gundem-oldu-130100608527",
    "https://www.mynet.com/magazin/guller-ve-gunahlar-dizisinden-ayrildi-esref-tek-le-anlasti-130100608530",
-   "https://www.mynet.com/magazin/efsane-futbolcu-zlatan-ibrahimovic-fedai-oldu-unlu-dizinin-kadrosuna-girdi-130100608533"
+   "https://www.mynet.com/magazin/efsane-futbolcu-zlatan-ibrahimovic-fedai-oldu-unlu-dizinin-kadrosuna-girdi-130100608533",
+   "https://www.mynet.com/magazin/usta-besteci-erol-sayan-hayatini-kaybetti-130100608536"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261201/karsiya-gececekler-dikkat-istanbulda-iptal-edilen-vapur-seferleri-aciklandi-1110711418.html",
@@ -2613,9 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "kübada gizemli olay gökten bildiri yağdı",
-  "davut gül başıboş sokak hayvanları konusu gündemimizden çıktı",
-  "hatayda kuyuya düşerek can veren nefesin su birikintisinde oynadığı anlar",
   "natoda büyük skandal askerler talimi geçemeyince görevden çekildiler",
   "bursada 109 promil alkollü sürücü denize uçmaktan son anda kurtuldu",
   "trump hürmüz yakınlarında düşen abd f16sını doğruladı pilottan iyi haber",
@@ -4112,6 +4110,9 @@
   "elazığda kar nedeniyle sürücü direksiyon hakimiyetini kaybetti araç yol kenarına devrildi",
   "uygun fiyatlı elektrikli otomobiller çarpışma testine girdi işte sonuçlar",
   "anadolu otoyolunda tanker alev alev yandı istanbul istikameti ulaşıma kapatıldı",
-  "antalyada güvenlik kamerasına yardım işareti yapan çocuğun bulunması için soruşturma başlatıldı"
+  "antalyada güvenlik kamerasına yardım işareti yapan çocuğun bulunması için soruşturma başlatıldı",
+  "çanakkalede ham petrol tankeri karaya oturdu",
+  "mardin 1969 spor  sarıyer maçı ertelendi",
+  "usta besteci erol sayan hayatını kaybetti"
  ]
 }
