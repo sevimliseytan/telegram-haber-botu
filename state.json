@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cin-saatte-400-km-hiz-yapan-insansiz-helikopterini-tanitti-h1588395",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-palandoken-ekonomi-forumuna-video-mesaj-yolladi-h1588396",
-   "https://www.ensonhaber.com/vize-serbestisi-icin-yasal-duzenlemeler-meclise-geliyor-h1588397",
    "https://www.ensonhaber.com/islanmis-botun-icine-koyuyorlar-seklini-bozmadan-kurutuyor-h1588398",
    "https://www.ensonhaber.com/murat-kurum-tek-kullanimlik-plastik-urunleri-hayatimizdan-cikariyoruz-h1588399",
    "https://www.ensonhaber.com/msb-paylasti-gokyuzunde-tam-isabet-sahada-tam-caydiricilik-h1588400",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/rus-sirket-guvercinleri-droneye-donusturdugunu-iddia-etti-h1588889",
    "https://www.ensonhaber.com/imamogluna-odevlerini-ben-goturdum-diyen-ozgur-ozelin-16-ziyarete-de-eli-bos-gittigi-ortay-h1588888",
    "https://www.ensonhaber.com/yapay-zeka-sifreleri-cozmeye-basladi-abd-istihbarati-devreye-girdi-h1588890",
-   "https://www.ensonhaber.com/adanada-kacak-tutun-operasyonu-cekiciden-3-ton-850-kilogram-kacak-tutun-cikti-h1588891"
+   "https://www.ensonhaber.com/adanada-kacak-tutun-operasyonu-cekiciden-3-ton-850-kilogram-kacak-tutun-cikti-h1588891",
+   "https://www.ensonhaber.com/eski-bir-havuzla-ise-basladi-14-yilda-gecim-kaynagina-donusturdu-h1588892",
+   "https://www.ensonhaber.com/ibrahim-yumakli-paylasti-kasimda-125-bin-301-gida-denetimi-h1588893",
+   "https://www.ensonhaber.com/bilecikte-uyusturucu-operasyonu-979-gram-metamfetamin-ele-gecirildi-h1588894"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682360-erbakan-ve-sabahattin-zaim-farkli-kulvarlarda-ayni-idealin-pesinde",
    "https://www.haber7.com/dunya/haber/3682361-irakta-ne-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682364-depolari-doldurmak-icin-8-araliki-bekleyin-tam-572-tl-indirim-geliyor",
    "https://www.haber7.com/guncel/haber/3682368-chpden-imamoglunun-diplomasina-dikkat-ceken-aciklama-brukselden-alinmasi-can-sikici",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682797-dolar-ve-euroda-haftanin-ilk-fiyatlari",
    "https://ekonomi.haber7.com/ekonomi/haber/3682798-dev-bankada-islem-krizi-24-saattir-erisim-yok",
    "https://www.haber7.com/guncel/haber/3682799-bayindirda-zincirleme-kaza-1-olu-3-yarali",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682800-arac-kiralayacaklar-dikkat-sistem-degisiyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682800-arac-kiralayacaklar-dikkat-sistem-degisiyor",
+   "https://www.haber7.com/guncel/haber/3682801-beyoglunda-metruk-bina-yerle-bir-oldu-sokaktan-kacis-anlari-guvenlik-kamerasinda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2592,13 +2592,6 @@
   ]
  },
  "recent_titles": [
-  "içişleri bakanlığı 53 ilde 280 aranan şahıs yakalandı",
-  "londraya gitti yağmur atacan aylar sonra kızına kavuştu",
-  "küresel ısınmayla yıldırım düşmeleri yüzyıl sonunda yüzde 140 artabilir",
-  "bayrampaşa belediyesi sorumluluk alanlarını bilmiyor mu",
-  "beyaz cennete teleferikle ulaştılar turistler karın tadını uludağda çıkardı",
-  "kahramanmaraşta bariyere çarpan otomobil hurdaya döndü 1 yaralı",
-  "beşiktaşta dev çınar ağacı devrildi 3 kişi yaralandı",
   "manuya mauricio pochettino da çare olamadı",
   "abdli şirketten dalga enerjisiyle çalışan yüzer veri merkezi",
   "kocaelide kaldırım çöktü açılan çukura düşen 3 kişi yaralandı",
@@ -4091,6 +4084,13 @@
   "adanada kaçak tütün operasyonu çekiciden 3 ton 850 kilogram kaçak tütün çıktı",
   "eski bir havuzla işe başladı 14 yılda geçim kaynağına dönüştürdü",
   "ibrahim yumaklı paylaştı kasımda 125 bin 301 gıda denetimi",
-  "berfin öztürkten taciz iddiası yeraltı oyuncusu erdal aynayı ifşa etti"
+  "berfin öztürkten taciz iddiası yeraltı oyuncusu erdal aynayı ifşa etti",
+  "beyoğlunda metruk bina yerle bir oldu sokaktan kaçış anları güvenlik kamerasında",
+  "apple watchta büyük tehlike konuşmaları dinliyor",
+  "altı sıfır atmak",
+  "büyükçekmecede karda kayan araç kaza yaptı",
+  "bilecikte uyuşturucu operasyonu 979 gram metamfetamin ele geçirildi",
+  "bilim insanları güneş sisteminin sınırında gizemli bir gezegenin izlerine rastladı",
+  "kilyosta kıyıya oturan gemide mürettebatı tahliye çalışması 3 kişi kurtarıldı"
  ]
 }
