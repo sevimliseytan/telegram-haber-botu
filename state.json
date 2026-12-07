@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/jose-mourinhodan-arda-guler-sozleri-ovgulerime-ihtiyaci-yok-h1588510",
-   "https://www.ensonhaber.com/formula-1-abu-dabi-grand-prixsinde-pole-pozisyonu-isack-hadjarin-h1588511",
-   "https://www.ensonhaber.com/cuneyt-ozdemirin-mini-etek-elestirisine-seda-selekten-tepki-hadsiz-h1588512",
    "https://www.ensonhaber.com/erzincanspordan-turkiye-kupasindaki-fenerbahce-macini-erzincanda-oynama-talebi-h1588513",
    "https://www.ensonhaber.com/alanya-belediyespor-galatasarayi-maglup-etti-h1588514",
    "https://www.ensonhaber.com/sultanbeyli-belediyespor-altekma-deplasmaninda-kazandi-h1588515",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/18-ilde-alkollu-icki-kacakciligi-ve-sahteciligine-yonelik-operasyon-duzenlendi-h1589003",
    "https://www.ensonhaber.com/8000-mah-bataryali-oppo-a7-pro-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1589004",
    "https://www.ensonhaber.com/icisleri-bakanligi-talimat-verdi-valilerin-vedasi-veya-karsilamasinda-sadelik-esas-alinaca-h1589005",
-   "https://www.ensonhaber.com/galatasaray-aek-macina-hazir-h1589006"
+   "https://www.ensonhaber.com/galatasaray-aek-macina-hazir-h1589006",
+   "https://www.ensonhaber.com/dunya-sampiyonu-emre-sakci-yurda-dondu-h1589007",
+   "https://www.ensonhaber.com/gazzede-hayatini-kaybedenlerin-sayisi-74-bin-818e-yukseldi-h1589008",
+   "https://www.ensonhaber.com/en-cok-guven-veren-renkler-belli-oldu-tek-kelime-etmeden-izlenim-birakiyor-h1589009"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682468-volkan-demirel-de-care-olamadi-gaziantep-fk-ust-uste-9-yenilgisini-aldi",
    "https://www.haber7.com/guncel/haber/3682469-otomobil-once-minibuse-sonra-duvara-carpti-2-yarali",
    "https://www.haber7.com/guncel/haber/3682470-selcuk-bayraktar-paylasti-k2-kamikaze-ihadan-bir-ilk",
    "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3682903-seb-i-arus-haftasinda-mevlana-dergahinin-4-bine-yakin-yazma-eseri-erisime-acildi",
    "https://www.haber7.com/dunya/haber/3682908-suc-makinesi-sahis-imama-saldirdi",
    "https://spor.haber7.com/futbol/haber/3682910-super-kupada-hangi-macin-hangi-sehirde-ve-tarihte-oynanacagi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3682914-18-ilde-operasyon-yaklasik-39-milyon-liralik-kacak-alkol-ele-gecirildi"
+   "https://www.haber7.com/guncel/haber/3682914-18-ilde-operasyon-yaklasik-39-milyon-liralik-kacak-alkol-ele-gecirildi",
+   "https://www.haber7.com/guncel/haber/3682918-meteoroloji-uzmanindan-yeni-tahmin-istanbul-bu-tarihte-kara-teslim-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2605,12 +2605,6 @@
   ]
  },
  "recent_titles": [
-  "kıyafetleri alev almasına rağmen pes etmedi 11 kişiyi yangından böyle kurtardı",
-  "beşiktaşın yıldızı metecan birsen panathinaikos karşılaşmasında bilincini kaybetti",
-  "izmirde okulda acı olay 14 yaşındaki nisanur hayatını kaybetti",
-  "okan buruktan oyuncusuna muslera benzetmesi o yolda ilerliyor",
-  "muhittin böcek hakkında 4 ayrı suçtan mütalaa kamu görevi yasağı talebi",
-  "okan buruktan rizespor maçı sonrası oyuncularına uyarı",
   "halk tv haber koordinatörü hakan kürşad oğuza ev hapsi kararı",
   "tarihe geçti formula ede ilk türk olacak",
   "galatasarayda mario lemina dalya dedi",
@@ -4104,6 +4098,12 @@
   "galatasaray aek maçına hazır",
   "dünya şampiyonu emre sakçı yurda döndü",
   "gazzede hayatını kaybedenlerin sayısı 74 bin 818e yükseldi",
-  "jack nicholson her şeyi bırakıp ortadan kayboldu oğlundan duygusal sözler"
+  "jack nicholson her şeyi bırakıp ortadan kayboldu oğlundan duygusal sözler",
+  "meteoroloji uzmanından yeni tahmin istanbul bu tarihte kara teslim olacak",
+  "en çok güven veren renkler belli oldu tek kelime etmeden izlenim bırakıyor",
+  "buz gibi banyoları ısıtmanın pratik yolu tek bir eşya yeterli",
+  "cumhuriyet yazarları arasında imamoğlu polemiği süleymancılar cemaatiyle ilişkili",
+  "ipek açardan romantik paylaşım eşi alper kömürcünün doğum günü kutladı",
+  "tekirdağda hırsızlık anları kamerada 4 tutuklama"
  ]
 }
