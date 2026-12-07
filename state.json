@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cinde-otoyol-tunelinde-yangin-26-olu-h1588352",
    "https://www.ensonhaber.com/hatayda-ev-yangini-can-kaybi-yasanmadan-sonduruldu-h1588353",
    "https://www.ensonhaber.com/motorine-indirim-geliyor-90-liranin-altina-dusecek-h1588354",
    "https://www.ensonhaber.com/iran-duyurdu-abd-f-16sini-hurmuzde-hava-savunma-sistemleri-dusurdu-h1588355",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kayseride-komsu-dukkanlara-ates-acildi-h1588846",
    "https://www.ensonhaber.com/sarkici-laraya-artik-kiyafetleri-olmuyor-14-kilo-verdi-h1588847",
    "https://www.ensonhaber.com/aksarayda-kavga-edip-ates-acan-supheliler-polis-gelince-kacti-h1588848",
-   "https://www.ensonhaber.com/boluda-eski-erkek-arkadasi-tarafindan-darbedilen-kadin-yaralandi-h1588849"
+   "https://www.ensonhaber.com/boluda-eski-erkek-arkadasi-tarafindan-darbedilen-kadin-yaralandi-h1588849",
+   "https://www.ensonhaber.com/boluda-bekcilerin-suphelendigi-sahsin-uzerinden-uyusturucu-cikti-h1588850"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2025,7 +2025,6 @@
    "https://www.mynet.com/magazin/6-aralik-ta-masterchef-te-elenen-isim-burcin-mi-ayse-mi-seyirci-sitem-etti-130100608449"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/aymden-konkordato-karari-borclu-ve-alacaklilari-ilgilendiriyor-1110694647.html",
    "https://anlatilaninotesi.com.tr/20261130/ekrem-imamoglu-icin-yeni-diploma-sorusturmasi--1110694908.html",
    "https://anlatilaninotesi.com.tr/20261130/iran-kuveyte-duzenlenen-iha-saldirisinda-ukraynanin-parmagi-olabilir-1110695038.html",
    "https://anlatilaninotesi.com.tr/20261130/isvicre-tarafsizlik-gelenegini-esnetti-catismadaki-ulkelere-silah-satisinin-yolu-acildi-1110695578.html",
@@ -2524,7 +2523,8 @@
    "https://anlatilaninotesi.com.tr/20261207/meteorolojiden-yogun-kar-ve-firtina-uyarisi-90-kmyi-bulacak-1110851547.html",
    "https://anlatilaninotesi.com.tr/20261207/istanbul-valiligi-acikladi-iki-ilcede-okullar-kar-nedeniyle-tatil-edildi-1110852421.html",
    "https://anlatilaninotesi.com.tr/20261207/istanbulda-firtina-engeli-hava-muhalefeti-nedeniyle-bazi-seferler-iptal-edildi-1110852668.html",
-   "https://anlatilaninotesi.com.tr/20261207/kabine-bestepede-toplaniyor-masada-uc-kritik-baslik-olacak-1110852853.html"
+   "https://anlatilaninotesi.com.tr/20261207/kabine-bestepede-toplaniyor-masada-uc-kritik-baslik-olacak-1110852853.html",
+   "https://anlatilaninotesi.com.tr/20261207/altinda-gozler-fede-cevrildi-uc-kritik-esik-one-cikiyor-1110853038.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2586,8 +2586,6 @@
   ]
  },
  "recent_titles": [
-  "makyajlı hyundai santa feden ilk resmi görseller geldi",
-  "okulda 10 kişiyi öldüren saldırganın annesi asosyaldi ama sorunlu değildi",
   "ertuğrul doğandan canlı yayında taraftara sitem daha ne yapmamız lazım",
   "nükleer araştırma merkezinde patlama rusyada 5 can kaybı",
   "emine erdoğandan 4 aralık dünya su kayıpları günü paylaşımı",
@@ -4085,6 +4083,8 @@
   "istanbulda fırtına engeli hava muhalefeti nedeniyle bazı seferler iptal edildi",
   "aksarayda kavga edip ateş açan şüpheliler polis gelince kaçtı",
   "kabine beştepede toplanıyor masada üç kritik başlık olacak",
-  "boluda eski erkek arkadaşı tarafından darbedilen kadın yaralandı"
+  "boluda eski erkek arkadaşı tarafından darbedilen kadın yaralandı",
+  "boluda bekçilerin şüphelendiği şahsın üzerinden uyuşturucu çıktı",
+  "altında gözler fede çevrildi üç kritik eşik öne çıkıyor"
  ]
 }
