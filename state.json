@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kirikkalede-supheli-sahsin-uzerinden-38-adet-sikke-cikti-h1588560",
-   "https://www.ensonhaber.com/izmirde-damadini-tufekle-yaralayan-kayinpeder-gozaltina-alindi-h1588561",
-   "https://www.ensonhaber.com/bakan-gurlekten-rabia-naz-aciklamasi-aydinlatilmamis-hicbir-olay-kalmayacak-h1588562",
    "https://www.ensonhaber.com/boluda-tekmeli-ve-yumruklu-kavgada-1-kisi-yaralandi-h1588563",
    "https://www.ensonhaber.com/israil-savunma-bakani-suriyedeki-isgali-savundu-h1588564",
    "https://www.ensonhaber.com/edirnede-lokantada-cikan-yangin-sonduruldu-h1588565",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/mehmet-nuri-ersoy-duyurdu-mevlana-dergahinin-3-bin-988-eseri-dijital-erisime-acildi-h1589053",
    "https://www.ensonhaber.com/trabzonspor-jablonec-maci-hazirliklarina-basladi-h1589054",
    "https://www.ensonhaber.com/bursada-bir-otomobil-akaryakit-istasyonunda-gaz-dolum-pompasina-carpti-h1589055",
-   "https://www.ensonhaber.com/appledan-kotu-haber-iphone-18-uretimi-gecikecek-h1589056"
+   "https://www.ensonhaber.com/appledan-kotu-haber-iphone-18-uretimi-gecikecek-h1589056",
+   "https://www.ensonhaber.com/jordan-pickforda-dikkatsiz-surus-cezasi-h1589057",
+   "https://www.ensonhaber.com/malatyada-sarampole-yuvarlanan-hafif-ticari-aractaki-2-kisi-yaralandi-h1589058",
+   "https://www.ensonhaber.com/turkiye-ve-yunanistan-arasinda-siyasi-diyalog-toplantisi-ankarada-yapildi-h1589059"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682506-41-yasindaki-kadinin-feci-sonu-tek-motorlu-ucaktan-inerken-hayatini-kaybetti",
-   "https://www.haber7.com/dunya/haber/3682508-dohada-diplomasi-trafigi-bakan-fidandan-pes-pese-gorusmeler",
-   "https://www.haber7.com/dunya/haber/3682507-sara-israille-anlasma-sartini-acikladi",
-   "https://www.haber7.com/dunya/haber/3682509-pezeskiyan-abd-bunu-ancak-ruyasinda-gorur",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682510-manchester-uniteda-kendi-taraftarindan-akilalmaz-tepki-mac-ertelendi",
    "https://www.haber7.com/3sayfa/haber/3682511-gaziantepte-15-saatte-6-bin-tl-toplayan-dilenciyi-zabita-yakaladi",
    "https://www.haber7.com/dunya/haber/3682512-abd-ordusunda-akilalmaz-hata-irandan-bomba-f-16-iddiasi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/3sayfa/haber/3682957-polatlida-53-bin-400-sentetik-uyusturucu-madde-ele-gecirildi-2-supheli-tutuklandi",
    "https://www.haber7.com/egitim/haber/3682925-universitelerde-yoklama-sistemi-degisiyor-biyometrik-veri-uygulamasina-son",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682958-galatasaray-aek-maci-kamp-kadrosunu-acikladi",
-   "https://www.haber7.com/guncel/haber/3682961-faciadan-donuldu-kontrolden-cikan-otomobil-lpg-pompasina-daldi"
+   "https://www.haber7.com/guncel/haber/3682961-faciadan-donuldu-kontrolden-cikan-otomobil-lpg-pompasina-daldi",
+   "https://www.haber7.com/dunya/haber/3682960-abdli-komutandan-carpici-iddia-cinden-uzayda-gizli-fuze-kalkani-testi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682963-daikin-turkiye-yetkili-servisler-zirvesini-kktcde-gerceklestirdi",
+   "https://www.haber7.com/siyaset/haber/3682962-imamoglunun-ikinci-sahte-diplomasini-ilk-taniyan-belli-oldu-wikipedia",
+   "https://www.haber7.com/guncel/haber/3682964-istanbulun-hangi-ilcelerinde-kar-var-iste-tatil-olan-ilcelerde-son-durum"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2613,7 +2613,6 @@
   ]
  },
  "recent_titles": [
-  "depoları doldurmak için 8 aralıkı bekleyin tam 572 tl indirim geliyor",
   "diyarbakırda sahte yatırım sitesiyle vurgun",
   "vincenzo montella yurt dışından beş ya da altı teklif aldım",
   "aydında pamuğu toplamadan bırakılan tarla dikkat çekiyor",
@@ -4112,6 +4111,7 @@
   "jordan pickforda dikkatsiz sürüş cezası",
   "malatyada şarampole yuvarlanan hafif ticari araçtaki 2 kişi yaralandı",
   "türkiye ve yunanistan arasında siyasi diyalog toplantısı ankarada yapıldı",
-  "efsane futbolcu zlatan ibrahimovic fedai oldu ünlü dizinin kadrosuna girdi"
+  "efsane futbolcu zlatan ibrahimovic fedai oldu ünlü dizinin kadrosuna girdi",
+  "istanbulun hangi ilçelerinde kar var işte tatil olan ilçelerde son durum"
  ]
 }
