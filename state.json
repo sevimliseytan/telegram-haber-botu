@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatayda-balik-tutmak-isterken-asi-nehrine-dusen-adam-oldu-h1588531",
-   "https://www.ensonhaber.com/abd-libyadaki-vatandaslarini-guvenlik-konusunda-uyardi-h1588532",
-   "https://www.ensonhaber.com/istanbul-icin-kar-ve-firtina-uyarisi-sicaklik-0-dereceye-dusecek-h1588533",
-   "https://www.ensonhaber.com/istanbulspor-umraniyesporu-tek-golle-gecti-h1588534",
    "https://www.ensonhaber.com/trabzonspor-macinda-yok-emre-belozoglu-cezali-duruma-dustu-h1588535",
    "https://www.ensonhaber.com/basaksehir-maci-sonrasi-olay-fenerbahce-taraftarlari-takimi-protesto-etti-h1588536",
    "https://www.ensonhaber.com/buyuk-hasret-son-buldu-manchester-united-coventry-cityye-3-atti-h1588537",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/adiyamanda-mevsimin-ilk-kar-yagisi-basladi-h1589024",
    "https://www.ensonhaber.com/yunanistan-gozunu-bu-defa-da-asureye-dikti-h1589025",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-mac-bileti-ne-zaman-satisa-cikacak-iste-bilet-fiyatlari-h1589026",
-   "https://www.ensonhaber.com/aydinda-trafik-kazasi-3-yarali-37305-h1589027"
+   "https://www.ensonhaber.com/aydinda-trafik-kazasi-3-yarali-37305-h1589027",
+   "https://www.ensonhaber.com/rize-ayakta-firari-katil-araniyor-h1589028",
+   "https://www.ensonhaber.com/igdirda-kent-merkezine-inen-kurt-kebapciya-girdi-h1589029",
+   "https://www.ensonhaber.com/zeynep-mestanin-ikinci-macinda-olay-cikti-h1589030",
+   "https://www.ensonhaber.com/karsta-kar-yagisinin-ardindan-21-koy-yolu-ulasima-kapandi-h1589031"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682486-turkiyenin-savunma-sanayisi-devleri-samsuna-yoneldi-mke-roketsan-baykar",
    "https://ekonomi.haber7.com/ekonomi/haber/3682487-12-metrelik-agaclardan-merdivenle-toplaniyor-litresi-bin-500-liradan-kapisiliyor",
    "https://www.haber7.com/guncel/haber/3682488-canakkalede-feribot-seferlerine-firtina-engeli",
    "https://www.haber7.com/guncel/haber/3682489-serikte-otomobil-ile-motosiklet-carpisti-1-yarali",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3668462-yesil-altin-olarak-biliniyor-limona-60-kat-fark-atti-vitamin-bombasi",
    "https://www.haber7.com/guncel/haber/3682937-vefat-eden-eski-milletvekili-icin-tbmmde-toren-duzenlendi",
    "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3682938-halil-umut-melere-sampiyonlar-liginde-kritik-mac"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3682938-halil-umut-melere-sampiyonlar-liginde-kritik-mac",
+   "https://www.haber7.com/dunya/haber/3682939-rusyada-trafik-polisi-durdurmak-istedigi-tirin-altinda-kaldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2609,9 +2609,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda uluslararası standartlarda dev spor kompleksinin temeli atıldı",
-  "bayern münih sahasında paderbornu yendi",
-  "psg deplasmanda toulouseyi mağlup etti",
   "fransa rusyanın paris maslahatgüzarını dışişleri bakanlığına çağırdı",
   "kafe ve restoranlarda tek kullanımlık plastiklere yasak geliyor",
   "halk tv soruşturması kürşad oğuz hakkında karar verildi",
@@ -4108,6 +4105,9 @@
   "rize ayakta firari katil aranıyor",
   "halil umut melere şampiyonlar liginde kritik maç",
   "aydında trafik kazası 3 yaralı",
-  "zeynep mestanın ikinci maçında olay çıktı"
+  "zeynep mestanın ikinci maçında olay çıktı",
+  "rusyada trafik polisi durdurmak istediği tırın altında kaldı",
+  "komşu yine bildiğimiz gibi bu sefer gözünü meşhur tatlımıza dikti",
+  "karsta kar yağışının ardından 21 köy yolu ulaşıma kapandı"
  ]
 }
