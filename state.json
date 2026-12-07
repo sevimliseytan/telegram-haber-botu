@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emine-erdogan-turkiye-yuzyilinin-en-buyuk-gucu-kadinlarimizdir-h1588405",
    "https://www.ensonhaber.com/irakta-gerilim-suruyor-bagdattan-ikbyye-askeri-operasyon-aciklamasi-h1588406",
    "https://www.ensonhaber.com/abdde-camileri-hedef-alan-nefret-eylemleri-gecen-yila-kiyasla-yuzde-112-artti-h1588407",
    "https://www.ensonhaber.com/emine-erdogandan-geleneksel-tip-kongrelerine-iliskin-paylasim-h1588408",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/fatih-altayli-ile-birce-akalay-arasinda-filistin-diyalogu-sozleri-tepki-cekti-h1588898",
    "https://www.ensonhaber.com/z-kusagi-dijital-dunyadan-kacis-icin-tuslu-telefonlara-donuyor-h1588899",
    "https://www.ensonhaber.com/hatayda-konteyner-yatakhanede-yangin-3-isci-dumandan-etkilendi-h1588900",
-   "https://www.ensonhaber.com/gadi-eisenkot-yeni-hukumeti-kurdugunu-duyurdu-acil-bir-fren-yapmanin-zamani-geldi-h1588901"
+   "https://www.ensonhaber.com/gadi-eisenkot-yeni-hukumeti-kurdugunu-duyurdu-acil-bir-fren-yapmanin-zamani-geldi-h1588901",
+   "https://www.ensonhaber.com/spkdan-yeni-adimlar-sermaye-piyasalarinda-seffaflik-ve-denetim-artiriliyor-h1588903"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682375-ticaret-bakanligi-dugmeye-basti-11-ayda-186-milyar-liralik-ceza-karari",
-   "https://www.haber7.com/guncel/haber/3682376-konyada-dev-uyusturucu-operasyonu-26-supheli-tutuklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682381-zuber-atistirmalik-pazarinda-urun-yelpazesini-genisletiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682377-kuantum-ve-yapay-zeka-korkusu-kriptoyu-vurdu-zirveden-yuzde-60tan-fazla-eridi",
    "https://www.haber7.com/dunya/haber/3682379-fransa-filistini-savunan-akademisyeni-ulkeden-atti",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/galatasaray/haber/3682807-okan-buruktan-rakiplerine-buyuk-ustunluk",
    "https://www.haber7.com/guncel/haber/3682808-21-milyar-tllik-dolandiricilik-operasyonunda-14-supheli-daha-adliyede",
    "https://www.haber7.com/guncel/haber/3682809-igdirda-kent-merkezine-inen-kurt-kebapciya-girdi",
-   "https://www.haber7.com/guncel/haber/3682811-4-gun-arayla-2-gemi-karaya-oturdu-tahliye-anlari-nefesleri-kesti"
+   "https://www.haber7.com/guncel/haber/3682811-4-gun-arayla-2-gemi-karaya-oturdu-tahliye-anlari-nefesleri-kesti",
+   "https://www.haber7.com/yasam/haber/3682810-sureyi-uzatmayin-solunuma-zarar-veriyor-nefes-acligi-yapiyor",
+   "https://www.haber7.com/guncel/haber/3682813-meteoroloji-duyurdu-46-il-icin-son-dakika-uyarisi-kuvvetli-kar-yagisi-ve-firtinaya-dikkat"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2031,7 +2031,6 @@
    "https://www.mynet.com/magazin/berfin-ozturk-ten-taciz-iddiasi-yeralti-oyuncusu-erdal-ayna-yi-ifsa-etti-130100608494"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/kremlinden-ispanya-aciklamasi-isbirligi-isteyen-herkesle-isbirligine-haziriz-1110697525.html",
    "https://anlatilaninotesi.com.tr/20261130/aymden-milyonlari-ilgilendiren-kidem-tazminati-tavan-karari-1110697687.html",
    "https://anlatilaninotesi.com.tr/20261130/tek-irak-turkiye-acisindan-daha-kiymetli-suriye-modeli-dogru-bir-benzetme-degil-1110697864.html",
    "https://anlatilaninotesi.com.tr/20261130/uzmani-uyardi-kar-yagisi-3-gun-surebilir-okullar-tatil-olabilir--1110698051.html",
@@ -2530,7 +2529,8 @@
    "https://anlatilaninotesi.com.tr/20261207/insan-haklari-savunucularindan-microsofta-suclama-israilin-filistinlileri-gozetlemesine-yardim-1110854274.html",
    "https://anlatilaninotesi.com.tr/20261207/rusya-ukraynada-savunma-sanayisi-tesisleri-ve-muhimmat-tasiyan-bir-gemi-vuruldu-1110854926.html",
    "https://anlatilaninotesi.com.tr/20261207/bakan-kurumdan-istanbullulara-cagri-gec-kalmadan-uzlasin-gelin-1110855817.html",
-   "https://anlatilaninotesi.com.tr/20261207/demokratik-saglik-sen-genel-baskani-togan-demircan-sistem-kaynakli-sorunlarin-faturasini-saglik-1110856307.html"
+   "https://anlatilaninotesi.com.tr/20261207/demokratik-saglik-sen-genel-baskani-togan-demircan-sistem-kaynakli-sorunlarin-faturasini-saglik-1110856307.html",
+   "https://anlatilaninotesi.com.tr/20261207/abdulkadir-selvi-imamoglu-artik-diplomali-olarak-kuresel-guclerin-adamidir-1110856230.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2592,11 +2592,6 @@
   ]
  },
  "recent_titles": [
-  "formula 1 pilotu lewis hamiltondan dünyaya gazze çağrısı",
-  "ingilterede kriz hazırlığı yapanların sayısı artıyor",
-  "elvin levinler detoks kampında yediklerini paylaştı",
-  "kazı yaparken ortaya çıktı bir parçası bile iki metreyi aşıyor",
-  "galip öztürkün kızının şirketine spkdan 2 yıllık mola onayı",
   "53 ilde operasyon 280 aranan şahıs yakalandı",
   "türk telekomdan 81 ilde gönüllülük seferberliği",
   "böbrek ve karaciğerin gizli düşmanı çıktı fazlası tehlikeye sokuyor",
@@ -4091,6 +4086,11 @@
   "4 gün arayla 2 gemi karaya oturdu tahliye anları nefesleri kesti",
   "süreyi uzatmayın solunuma zarar veriyor nefes açlığı yapıyor",
   "gadi eisenkot yeni hükümeti kurduğunu duyurdu acil bir fren yapmanın zamanı geldi",
-  "demokratik sağlık sen genel başkanı togan demircan sistem kaynaklı sorunların faturasını sağlık çalışanları ödüyor"
+  "demokratik sağlık sen genel başkanı togan demircan sistem kaynaklı sorunların faturasını sağlık çalışanları ödüyor",
+  "meteoroloji duyurdu 46 il için son dakika uyarısı kuvvetli kar yağışı ve fırtınaya dikkat",
+  "gebzede metro çalışmasında türbe yıkıldı içinden çıkan gerçek şaşırttı",
+  "spkdan yeni adımlar sermaye piyasalarında şeffaflık ve denetim artırılıyor",
+  "konyada özel gereksinimli çocuk bakım merkezinde hayatını kaybetti iple bağlanması nedeniyle nefessiz kaldı",
+  "abdulkadir selvi imamoğlu artık diplomalı olarak küresel güçlerin adamıdır"
  ]
 }
