@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fenerbahcede-emre-belozoglu-ile-kerem-akturkoglu-tartisti-h1588602",
    "https://www.ensonhaber.com/2027-yili-asgari-ucret-maratonu-9-aralikta-basliyor-h1588603",
    "https://www.ensonhaber.com/bursada-taksiye-binen-yarali-kadin-hastaneye-kaldirildi-darbedildigi-one-suruldu-h1588604",
    "https://www.ensonhaber.com/hatayda-amanos-daglarinin-zirvesindeki-kar-keyfini-cocuklar-gibi-yasadi-h1588605",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/istanbulun-39-ilcesinde-sifir-atik-ve-iklim-calistaylari-duzenlenecek-h1589095",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-turkiyenin-savunma-doktrininde-caydiricilik-onceligimizdir-h1589096",
    "https://www.ensonhaber.com/seferihisar-belediyesi-operasyonunda-iddianame-kabul-edildi-h1589097",
-   "https://www.ensonhaber.com/secil-erzan-48-yil-2-ay-5-gun-hapis-cezasina-carptirildi-h1589098"
+   "https://www.ensonhaber.com/secil-erzan-48-yil-2-ay-5-gun-hapis-cezasina-carptirildi-h1589098",
+   "https://www.ensonhaber.com/bartinda-maden-ocaginda-patlama-iceride-kalan-isciler-var-h1589099"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682549-bakan-tekinde-imamoglunun-siparis-diplomasiyla-ilgili-kritik-detayi-acikladi",
-   "https://www.haber7.com/dunya/haber/3682550-mekke-ittifakina-katilacaklar-mi-safedi-tum-ortaklarimizla-gorusuyoruz",
-   "https://www.haber7.com/guncel/haber/3682549-bakan-tekin-imamoglunun-siparis-diplomasiyla-ilgili-kritik-detayi-acikladi",
-   "https://www.haber7.com/siyaset/haber/3682551-bahceliden-ozgur-ozele-teklif-surpriz-imamoglu-aciklamasi-meclisi-isaret-etti",
    "https://www.haber7.com/guncel/haber/3682552-budonun-yarinki-tum-seferleri-iptal-edildi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682553-8-gollu-cilgin-mac-4-1den-donup-903te-4-4-yaptilar",
    "https://spor.haber7.com/super-lig/haber/3682554-goksel-gumusdag-galibiyeti-kacirdigimiz-icin-uzuluyorum",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/super-lig/haber/3683002-kasimpasa-goztepe-ilk-11ler",
    "https://www.haber7.com/guncel/haber/3682990-cumhurbaskani-erdogandan-savunma-sanayii-mesaji-kendimizle-yarisiyoruz",
    "https://spor.haber7.com/ikinci-lig/haber/3683003-puan-almayi-unuttular-sivasspor-ligin-dibine-demir-atti",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683004-aeknin-hocasi-galatasarayli-yildiz-icin-konustu-14-yasindan-beri-taniyorum"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683004-aeknin-hocasi-galatasarayli-yildiz-icin-konustu-14-yasindan-beri-taniyorum",
+   "https://www.haber7.com/guncel/haber/3683005-bakan-goktas-deprem-ve-sel-felaketinden-etkilenenler-icin-5-milyon-tl-kaynak-aktardik",
+   "https://www.haber7.com/siyaset/haber/3683006-bakan-goktas-duyurdu-deprem-ve-sel-bolgelerine-ilk-etapta-5-milyon-tl-aktarildi",
+   "https://www.haber7.com/guncel/haber/3683007-bartinda-maden-ocagina-patlama-iceride-isciler-var",
+   "https://www.haber7.com/guncel/haber/3683008-bingolde-yolcu-otobusu-ile-yolcu-minibus-carpisti-1-olu-9-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2614,8 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "bingölde bir haftada 39 şüpheli yakalandı 6 kişi tutuklandı",
-  "aksarayda aç kalan kurtlar ilçeye indi",
   "cumhurbaşkanı erdoğan ülkemizi küresel ekonominin güçlü aktörü yapmaya çalışıyoruz",
   "sofradaki tehlikeye dikkat maydanoz sanılıyor bakanlık nasıl ayırt edileceğini açıkladı",
   "emre belözoğlu arda turanın prensini istiyor 20 milyon euro detayı",
@@ -4113,6 +4111,8 @@
   "bartında maden ocağına patlama",
   "seçil erzan 48 yıl 2 ay 5 gün hapis cezasına çarptırıldı",
   "bartında maden ocağında patlama içeride kalan işçiler var",
-  "seçil erzanın cezası yeniden karara bağlandı"
+  "seçil erzanın cezası yeniden karara bağlandı",
+  "bingölde yolcu otobüsü ile yolcu minibüs çarpıştı 1 ölü 9 yaralı",
+  "kasımpaşa  göztepe canli"
  ]
 }
