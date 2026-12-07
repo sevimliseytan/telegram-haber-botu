@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/osmaniyede-iki-aracin-carptigi-yaya-hayatini-kaybetti-h1588460",
-   "https://www.ensonhaber.com/galatasaray-aek-macinin-hazirliklarina-basladi-h1588461",
    "https://www.ensonhaber.com/istanbulda-trafik-yogunlugu-yuzde-78e-ulasti-h1588462",
    "https://www.ensonhaber.com/turkiyedeki-en-ucuz-sifir-araclar-belli-oldu-yil-sonu-indirimi-yapildi-h1588463",
    "https://www.ensonhaber.com/corumda-otomobilin-carptigi-2-lise-ogrencisi-yaralandi-h1588464",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-kar-yagisina-hazirliksiz-yakalananlar-zor-anlar-yasadi-h1588953",
    "https://www.ensonhaber.com/istanbulun-bir-ilcesinde-daha-okullar-tatil-edildi-h1588954",
    "https://www.ensonhaber.com/alperen-sengun-35-sayi-atti-rockets-sunsi-maglup-etti-h1588955",
-   "https://www.ensonhaber.com/paul-onuachu-gol-suskunlugunu-bozdu-h1588956"
+   "https://www.ensonhaber.com/paul-onuachu-gol-suskunlugunu-bozdu-h1588956",
+   "https://www.ensonhaber.com/lask-linz-fenerbahce-macinin-hakemi-aciklandi-h1588957",
+   "https://www.ensonhaber.com/elazigda-once-begendi-sonra-caldi-camide-ayakkabi-hirsizligi-kamerada-h1588958"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682435-aralik-ayi-yasli-ve-engelli-ayliklari-hesaplara-yatirilmaya-baslandi",
-   "https://www.haber7.com/guncel/haber/3682436-emine-erdogandan-dunya-kadin-haklari-gunu-paylasimi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682434-ticaret-bakani-omer-bolat-palandoken-ekonomi-forumunda-konustu",
-   "https://www.haber7.com/guncel/haber/3682437-vize-serbestisi-icin-yasal-duzenlemeler-meclise-geliyor",
-   "https://www.haber7.com/guncel/haber/3682438-seta-500-analizini-yayimladi-almanyanin-yeniden-silahlanmasi",
-   "https://spor.haber7.com/super-lig/haber/3682440-super-ligde-gunun-acilis-maci-konyaspor-gaziantep-fk-canli",
-   "https://www.haber7.com/dunya/haber/3682439-gizli-belge-davasinda-john-boltona-hapis-cezasi",
-   "https://www.haber7.com/dunya/haber/3682441-yunanistana-siber-saldiri-kuzey-kore-suphesi",
    "https://www.haber7.com/guncel/haber/3682442-tekerligi-patlayan-tir-orta-refuju-atlayarak-karsi-seride-gecti",
    "https://www.haber7.com/guncel/haber/3682443-trafikte-yurekler-agza-geldi-kamyondan-dusen-kunk-araclarin-arasina-daldi",
    "https://spor.haber7.com/basketbol/haber/3682444-nba-kupasinda-san-antonio-spurs-yari-finale-yukseldi",
@@ -1391,7 +1383,15 @@
    "https://www.haber7.com/guncel/haber/3682871-polis-darbedildi-iddiasi-1-kisi-gozaltina-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682873-gida-denetimlerinde-agir-fatura-bakanlik-1973-milyon-tl-ceza-kesti",
    "https://www.haber7.com/guncel/haber/3682872-guvenlik-kamerasini-goren-kucuk-kizdan-yardim-cagrisi-polis-harekete-gecti",
-   "https://www.haber7.com/guncel/haber/3682862-muhalif-medya-iddialara-baliklama-atlamisti-kirklareli-universitesinden-yalanlama-geldi"
+   "https://www.haber7.com/guncel/haber/3682862-muhalif-medya-iddialara-baliklama-atlamisti-kirklareli-universitesinden-yalanlama-geldi",
+   "https://www.haber7.com/yasam/haber/3682836-boyle-tutmayin-vucudu-altust-ediyor-ciddi-yan-etkiye-sebep-oluyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682874-sanayide-calisan-kisi-basina-uretim-endeksi-artti",
+   "https://www.haber7.com/yasam/haber/3682810-sureyi-uzatmayin-solunuma-zarar-veriyor-nefes-acligina-yol-aciyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682875-asgari-ucrette-gozler-carsamba-gunune-cevrildi",
+   "https://www.haber7.com/yasam/haber/3682144-herkesi-kapsiyor-ucretsiz-oldu-para-vermeden-faydalanabileceksiniz",
+   "https://www.haber7.com/dunya/haber/3682877-12-yillik-gizem-yeniden-masada-kayip-ucak-icin-calismalar-basladi",
+   "https://www.haber7.com/guncel/haber/3682876-egitime-kar-engeli-istanbulda-bir-ilcede-daha-okullar-tatil-edildi",
+   "https://www.haber7.com/yasam/haber/3681648-her-sabah-yiyin-beynin-gucune-guc-katiyor-almayani-pisman-ediyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2036,9 +2036,6 @@
    "https://www.mynet.com/magazin/mehmet-gunsur-un-oglu-ali-babasinin-izinden-gidiyor-gorenler-ayni-annesi-dedi-130100608506"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/meksikada-68-buyuklugunde-deprem-acil-durum-protokolleri-devreye-alindi-1110701826.html",
-   "https://anlatilaninotesi.com.tr/20261130/iscilerine-cingeneler-sizi-demisti-patron-gozaltina-alindi-1110702227.html",
-   "https://anlatilaninotesi.com.tr/20261130/norvecli-havayolu-sirketinin-iflasi-nedeniyle-4000den-fazla-kisi-evlerine-donemiyor-1110702353.html",
    "https://anlatilaninotesi.com.tr/20261130/son-dakikak-haberleri-paris-istinaf-mahkemesi-sarkozyye-5-yil-hapis-cezasi-verdi-1110702461.html",
    "https://anlatilaninotesi.com.tr/20261130/son-dakika-haberleri-burnham-yapay-zeka-onu-kontrol-etme-kapasitemizden-hizli-gelisebilir-1110703052.html",
    "https://anlatilaninotesi.com.tr/20261130/melania-trumpin-noel-dekorasyonu-gorucuye-cikti-binlerce-mum-ve-56-agac-1110702870.html",
@@ -2535,7 +2532,10 @@
    "https://anlatilaninotesi.com.tr/20261207/iki-kez-kalbi-durmustu-kurtlar-vadisinin-omer-babasi-emin-olcayin-son-saglik-durumu-belli-oldu---1110858590.html",
    "https://anlatilaninotesi.com.tr/20261207/arac-kiralamada-yeni-donem-depozito-ve-iptal-sartlari-degisiyor-1110858437.html",
    "https://anlatilaninotesi.com.tr/20261207/yargitay-karar-verdi-bekarlik-sultanliktir-paylasimi-yapan-erkegi-tam-kusurlu-buldu--1110859081.html",
-   "https://anlatilaninotesi.com.tr/20261207/trumpin-anit-kemeri-icin-tiktokun-odedigi-ceza-kullanilacak-1110859941.html"
+   "https://anlatilaninotesi.com.tr/20261207/trumpin-anit-kemeri-icin-tiktokun-odedigi-ceza-kullanilacak-1110859941.html",
+   "https://anlatilaninotesi.com.tr/20261207/istanbulda-bir-ilcede-daha-okullar-tatil-edildi--1110860221.html",
+   "https://anlatilaninotesi.com.tr/20261207/toki-883-arsayi-acik-artirmayla-satisa-cikaracak-tarih-ve-odeme-kosullari-belli-oldu-1110858972.html",
+   "https://anlatilaninotesi.com.tr/20261207/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1135-asker-kaybetti-1110860730.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2599,11 +2599,6 @@
   ]
  },
  "recent_titles": [
-  "bayraktar tb3ten 10 bin saatlik uçuş başarısı",
-  "trump şahane hayat filminin yapay zekayla üretilmiş parodisini paylaştı melek rolünde reagan",
-  "almanyadaki gurbetçi vatandaş sağlık sistemindeki yavaşlığı gözler önüne serdi",
-  "edirnede köprünün genleşme derzine 2 ayağı sıkışan at kurtarıldı",
-  "istanbulda trafik yoğunluğu",
   "abd ordusunda ihmal iddiası iran saldırısına ilişkin suçlamalar kongreye taşındı",
   "ziraat türkiye kupasında trabzon derbisi heyecanı kameralara yansıdı",
   "eyüpsultan belediye başkan vekili seçiminin yürütmesi durduruldu",
@@ -4098,6 +4093,11 @@
   "paul onuachu gol suskunluğunu bozdu",
   "lask linzfenerbahçe maçının hakemi açıklandı",
   "trumpın anıt kemeri için tiktokun ödediği ceza kullanılacak",
-  "toki 883 arsayı açık artırmayla satışa çıkaracak tarih ve ödeme koşulları belli oldu"
+  "toki 883 arsayı açık artırmayla satışa çıkaracak tarih ve ödeme koşulları belli oldu",
+  "her sabah yiyin beynin gücüne güç katıyor almayanı pişman ediyor",
+  "fenerbahçeye lask linz karşısında portekizli hakem",
+  "elazığda önce beğendi sonra çaldı camide ayakkabı hırsızlığı kamerada",
+  "mehmet şimşek çok rahat şekilde önümüzdeki yıl merkez bankasının hedefini tutturabiliriz",
+  "rusya savunma bakanlığı ukrayna ordusu son 24 saatte 1135 asker kaybetti"
  ]
 }
