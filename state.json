@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktas-samsunspor-muhtemel-11ler-h1588590",
-   "https://www.ensonhaber.com/trabzonspor-corum-fk-muhtemel-11ler-h1588591",
    "https://www.ensonhaber.com/kayseride-yeni-actigi-ekmek-teknesi-kule-donen-kuafor-gozyaslarina-hakim-olamadi-h1588592",
    "https://www.ensonhaber.com/avrupanin-en-yogun-3-havalimani-turkiyede-h1588593",
    "https://www.ensonhaber.com/manisada-sarampole-devrilen-minibuste-7-kisi-yaralandi-h1588594",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/corumda-surucu-direksiyon-hakimiyetini-kaybetti-arac-takla-atti-h1589083",
    "https://www.ensonhaber.com/her-gun-9-dakika-ayirdi-28-kilo-verdi-degisimi-soke-etti-h1589084",
    "https://www.ensonhaber.com/yeraltinda-ayrilik-hanoglu-ailesinden-biri-eksiliyor-h1589085",
-   "https://www.ensonhaber.com/bitliste-mutfak-tupunden-cikan-yanginda-anne-ile-3-cocugu-dumandan-etkilendi-h1589086"
+   "https://www.ensonhaber.com/bitliste-mutfak-tupunden-cikan-yanginda-anne-ile-3-cocugu-dumandan-etkilendi-h1589086",
+   "https://www.ensonhaber.com/ozgur-ozel-tbmmdeki-butce-gorusmelerinde-chp-konusmalari-sirasinda-salondan-ayrildi-h1589087",
+   "https://www.ensonhaber.com/fitchten-turkiyedeki-sigorta-sirketlerine-satis-baskisi-uyarisi-h1589088"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3682527-basaksehirde-tartismali-pozisyonlar-penalti-ve-gol-iptali",
    "https://www.haber7.com/guncel/haber/3682528-millet-kutuphanesinde-asker-ve-kultur-sanat-sempozyumu-duzenlenecek",
    "https://www.haber7.com/guncel/haber/3682529-rizede-korkunc-olay-valilikten-vatandaslara-pes-pese-uyari-elinde-bicakla-dolasiyor",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682530-premier-lige-hull-city-damgasi-deplasmanda-kazandilar",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682980-uefadan-fatih-terime-bir-gorev-daha",
    "https://www.haber7.com/dunya/haber/3682981-abdli-komutan-paparo-cinin-askeri-yiginak-yapmasini-durduramayiz",
    "https://www.haber7.com/dunya/haber/3682982-tahran-baku-hattinda-abd-krizi-buyukelci-bakanliga-cagrildi",
-   "https://www.haber7.com/guncel/haber/3682983-canakkalede-ham-petrol-tankeri-karaya-oturdu"
+   "https://www.haber7.com/guncel/haber/3682983-canakkalede-ham-petrol-tankeri-karaya-oturdu",
+   "https://www.haber7.com/dunya/haber/3682984-fransiz-milyardere-adliyede-tokatli-saldiri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2614,9 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "başkan erdoğan sakaryada kendisini heyecanla bekleyen anne ve kızlarını kırmadı",
-  "sentetik ecza imalathanesine operasyon 6 gözaltı",
-  "barcelona kadar ürettik dedi aek öncesi gsarayın zaafını anlatmadı ve alkış aldı",
   "yaşlı ve engelli aylıkları hesaplara yatıyor aralık ayında 94 milyar tl ödeme",
   "kredi kartı harcamaları duraksadı",
   "shakhtarlı taraftarlardan arda turana tepki sonuçlar nerede",
@@ -4113,6 +4110,9 @@
   "yeraltında ayrılık hanoğlu ailesinden biri eksiliyor",
   "teknoloji devleri neden acil şifreleme çağrısı yaptı",
   "bitliste mutfak tüpünden çıkan yangında anne ile 3 çocuğu dumandan etkilendi",
-  "özgür özel tbmmdeki bütçe görüşmelerinde chp konuşmaları sırasında salondan ayrıldı"
+  "özgür özel tbmmdeki bütçe görüşmelerinde chp konuşmaları sırasında salondan ayrıldı",
+  "fransız milyardere adliyede tokatlı saldırı",
+  "fitchten türkiyedeki sigorta şirketlerine satış baskısı uyarısı",
+  "iki kardeş tünel açtı dev kristallerle karşılaştı"
  ]
 }
