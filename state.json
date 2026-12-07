@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/basaksehir-maci-sonrasi-olay-fenerbahce-taraftarlari-takimi-protesto-etti-h1588536",
    "https://www.ensonhaber.com/buyuk-hasret-son-buldu-manchester-united-coventry-cityye-3-atti-h1588537",
    "https://www.ensonhaber.com/mason-greenwood-en-az-6-gol-atabilirdik-h1588538",
    "https://www.ensonhaber.com/nathan-ake-bizler-icin-zor-bir-durum-h1588539",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/igdirda-kent-merkezine-inen-kurt-kebapciya-girdi-h1589029",
    "https://www.ensonhaber.com/zeynep-mestanin-ikinci-macinda-olay-cikti-h1589030",
    "https://www.ensonhaber.com/karsta-kar-yagisinin-ardindan-21-koy-yolu-ulasima-kapandi-h1589031",
-   "https://www.ensonhaber.com/besiktastan-dusan-vlahovic-ve-amir-murillo-aciklamasi-h1589032"
+   "https://www.ensonhaber.com/besiktastan-dusan-vlahovic-ve-amir-murillo-aciklamasi-h1589032",
+   "https://www.ensonhaber.com/avrupa-icin-gelistirilen-hongqi-ehs4-tanitildi-iste-menzili-ve-ozellikleri-h1589033"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682489-serikte-otomobil-ile-motosiklet-carpisti-1-yarali",
-   "https://www.haber7.com/guncel/haber/3682490-valilik-acikladi-sosyal-medyada-gundem-olan-heykel-kaldiriliyor",
-   "https://www.haber7.com/guncel/haber/3682490-valilik-acikladi-sosyal-medyada-gundem-olan-marti-heykeli-kaldiriliyor",
    "https://www.haber7.com/guncel/haber/3682491-bir-iscinin-yurek-yakan-feci-olumu",
    "https://www.haber7.com/emlak/haber/3682492-konut-piyasasindan-ortak-talep-bos-birakilan-eve-yuksek-vergi",
    "https://spor.haber7.com/basketbol/haber/3682493-sahada-bilincini-kaybetmisti-besiktastan-guzel-haber-geldi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682938-halil-umut-melere-sampiyonlar-liginde-kritik-mac",
    "https://www.haber7.com/dunya/haber/3682939-rusyada-trafik-polisi-durdurmak-istedigi-tirin-altinda-kaldi",
    "https://www.haber7.com/dunya/haber/3682940-komsu-yine-bildigimiz-gibi-bu-sefer-gozunu-meshur-tatlimiza-dikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682942-ticaret-bakanliginda-toyota-ile-made-in-eu-zirvesi-adimlar-masaya-yatirildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3682942-ticaret-bakanliginda-toyota-ile-made-in-eu-zirvesi-adimlar-masaya-yatirildi",
+   "https://www.haber7.com/guncel/haber/3682941-tekirdagda-deniz-10-metre-cekildi-kral-yolu-yeniden-ortaya-cikti",
+   "https://www.haber7.com/guncel/haber/3682943-karayollari-genel-mudurlugu-ekipleri-gorev-basinda",
+   "https://www.haber7.com/guncel/haber/3682944-icisleri-bakani-ciftciden-sebiarus-paylasimi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2609,13 +2609,6 @@
   ]
  },
  "recent_titles": [
-  "devrim muhafızları hürmüz boğazının doğusunda ham petrol transferi yapan petrol tankerinde patlama meydana geldi",
-  "abdye ait f16 savaş uçağı hürmüz boğazı yakınlarında düştü",
-  "trump doğruladı abdye ait f16 hürmüz boğazında düştü",
-  "bodrum katta yangın faciası 3 kişi öldü",
-  "trump son dakika duyurdu abdye ait f16 düştü bomba iran mesajı",
-  "edirnede vize merkezine silahlı saldırı 2 şüpheli yakalandı",
-  "eskişehirde kolunu makineye kaptıran işçi ağır yaralandı",
   "sırbistandan net mesaj kritik bosna hersek hamlesi",
   "islam memiş altını tahtından edebilir diyerek açıkladı",
   "brezilya devlet başkanı lula da silva trump ve netanyahunun kaybetmesinden memnunum",
@@ -4108,6 +4101,13 @@
   "beşiktaştan dusan vlahovic ve amir murillo açıklaması",
   "ticaret bakanlığında toyota ile made in eu zirvesi adımlar masaya yatırıldı",
   "tekirdağda deniz 10 metre çekildi kral yolu yeniden ortaya çıktı",
-  "karayolları genel müdürlüğü ekipleri görev başında"
+  "karayolları genel müdürlüğü ekipleri görev başında",
+  "içişleri bakanı çiftçiden şebiarus paylaşımı",
+  "konyada bakımevinde hayatını kaybeden umutun annesiyle duygulandıran görüntüleri",
+  "beşiktaşa amir murillo ve dusan vlahovicten kötü haber",
+  "avrupa için geliştirilen hongqi ehs4 tanıtıldı işte menzili ve özellikleri",
+  "hakan fidan irak başbakanı zeydi ile görüştü",
+  "ankarada çamlıdere benli yaylası büyüledi",
+  "dünyanın en büyük 100 savunma şirketi listesine 5 türk firması girdi"
  ]
 }
