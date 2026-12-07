@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nuri-sahin-oyuncularimla-gurur-duyuyorum-h1588541",
-   "https://www.ensonhaber.com/emre-belozoglu-calismaya-devam-edecegiz-h1588542",
    "https://www.ensonhaber.com/4-4luk-mac-inter-frosinone-ile-berabere-kaldi-h1588543",
    "https://www.ensonhaber.com/galatasaray-tofas-deplasmaninda-kazandi-h1588544",
    "https://www.ensonhaber.com/a-milli-kadin-hentbol-takimi-danimarkaya-yenildi-h1588545",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/hakan-fidan-irak-basbakani-zeydi-ile-gorustu-h1589034",
    "https://www.ensonhaber.com/ankarada-camlidere-benli-yaylasi-buyuledi-h1589035",
    "https://www.ensonhaber.com/dunyanin-en-buyuk-100-savunma-sirketi-listesine-5-turk-firmasi-girdi-h1589036",
-   "https://www.ensonhaber.com/istanbulda-kar-nedeniyle-kayan-cipi-kaldirimda-yuruyen-bir-yaya-tutarak-durdurdu-h1589037"
+   "https://www.ensonhaber.com/istanbulda-kar-nedeniyle-kayan-cipi-kaldirimda-yuruyen-bir-yaya-tutarak-durdurdu-h1589037",
+   "https://www.ensonhaber.com/1-milyar-tl-cikarsa-kusum-aydinin-buyuk-ikramiye-plani-h1589038",
+   "https://www.ensonhaber.com/bakim-merkezinde-iple-baglanmasi-nedeniyle-hayatini-kaybeden-umutun-annesiyle-son-videosu-h1589039"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3682493-sahada-bilincini-kaybetmisti-besiktastan-guzel-haber-geldi",
    "https://www.haber7.com/guncel/haber/3682494-bursada-koltukla-birlikte-3uncu-kattan-asagi-dustu-olumden-dondugu-kazayi-anlatti",
    "https://www.haber7.com/dunya/haber/3682496-iran-abdye-ait-insansiz-deniz-araci-ele-gecirdi",
    "https://www.haber7.com/guncel/haber/3682497-adanada-korkunc-kaza-ucak-pervanesi-can-aldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682943-karayollari-genel-mudurlugu-ekipleri-gorev-basinda",
    "https://www.haber7.com/guncel/haber/3682944-icisleri-bakani-ciftciden-sebiarus-paylasimi",
    "https://www.haber7.com/guncel/haber/3682945-konyada-bakimevinde-hayatini-kaybeden-umutun-annesiyle-duygulandiran-goruntuleri",
-   "https://spor.haber7.com/besiktas/haber/3682946-besiktasa-amir-murillo-ve-dusan-vlahovicten-kotu-haber"
+   "https://spor.haber7.com/besiktas/haber/3682946-besiktasa-amir-murillo-ve-dusan-vlahovicten-kotu-haber",
+   "https://www.haber7.com/egitim/haber/3682925-universitelerde-yoklama-sistemi-degisiyor-biyometrik-veri-uygulamasi-kaldiriliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2044,7 +2044,6 @@
    "https://www.mynet.com/magazin/sampiyona-oncesi-imaj-tazeledi-zehra-gunes-in-son-hali-gundem-oldu-130100608527"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/mersinde-4-isci-bir-binanin-7-katindaki-iskelede-mahsur-kaldi-olaya-itfaiye-ekipleri-mudahale-etti-1110706412.html",
    "https://anlatilaninotesi.com.tr/20261130/turkiyede-kis-yuzunu-gosterdi-bir-ilcede-egitime-kar-molasi-1110706545.html",
    "https://anlatilaninotesi.com.tr/20261130/kastamonuda-kar-yagisi-27-koy-yolu-ulasima-kapandi-1110707917.html",
    "https://anlatilaninotesi.com.tr/20261130/kota-savaslari-opec-ulkeleri-neden-anlasmaya-varamadi-1110708021.html",
@@ -2543,7 +2542,8 @@
    "https://anlatilaninotesi.com.tr/20261207/israilde-guven-oylamasi-gelecek-hafta-netanyahunun-gelecegi-tek-oya-bagli-olabilir-1110865213.html",
    "https://anlatilaninotesi.com.tr/20261207/bakan-ciftciden-valilere-net-uyari-ozel-senaryo-mizansen-iceren-reklam-olmayacak-gosterisli-1110864239.html",
    "https://anlatilaninotesi.com.tr/20261207/son-dakika-ekonomi-haberleri-tesla-ve-spacex-tarihin-en-buyuk-sirket-birlesmesi-icin-gorusmeleri-sonlandirdi-1110865707.html",
-   "https://anlatilaninotesi.com.tr/20261207/sobaya-benzin-doktu-bir-anda-alevler-icinde-kaldi--1110865995.html"
+   "https://anlatilaninotesi.com.tr/20261207/sobaya-benzin-doktu-bir-anda-alevler-icinde-kaldi--1110865995.html",
+   "https://anlatilaninotesi.com.tr/20261207/bahcelinin-kanun-teklifi-cagrisina-ozgur-ozelden-yanit-diplomanin-gecerli-oldugunu-savunmak-en-1110866115.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2610,10 +2610,6 @@
   ]
  },
  "recent_titles": [
-  "dünyanın konuştuğu soruşturmada yeni gelişme nvidia ceosu 138 kez aynı ifadeyi kullandı",
-  "sosyal medya paylaşımlarına ilişkin soruşturmada 1 kadın tutuklandı",
-  "alihan kuriş davasında sona gelindi glooperın şifreli dünyası deşifre oldu",
-  "kayseride silahlı kavganın şüphelisi polis ekiplerinden kaçamadı",
   "nükleer savaş denemesi son dakika açıklaması bizim işimiz değil kendileri havaya uçurdu",
   "milli muharip uçak kaanda 2027 hedefi üç prototip uçuş testlerine katılacak",
   "hülya avşarın kızı zehra çilingiroğlu evleniyor isteme tarihi belli oldu",
@@ -4109,6 +4105,10 @@
   "1 milyar tl çıkarsa kuşum aydınin büyük ikramiye planı",
   "şampiyona öncesi imaj tazeledi zehra güneşin son hali gündem oldu",
   "sobaya benzin döktü bir anda alevler içinde kaldı",
-  "bahçelinin kanun teklifi çağrısına özgür özelden yanıt diplomanın geçerli olduğunu savunmak en doğrusu"
+  "bahçelinin kanun teklifi çağrısına özgür özelden yanıt diplomanın geçerli olduğunu savunmak en doğrusu",
+  "üniversitelerde yoklama sistemi değişiyor biyometrik veri uygulaması kaldırılıyor",
+  "göçüp giderken eser olarak insan bırakmak yusuf ziya kavakçı hoca",
+  "bakım merkezinde iple bağlanması nedeniyle hayatını kaybeden umutun annesiyle son videosu ortaya çıktı",
+  "istanbulda akaryakıt istasyonu yakınında yer altı kabloları yandı"
  ]
 }
