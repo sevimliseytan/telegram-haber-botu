@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-komsularinin-haber-alamadigi-cift-evde-olu-bulundu-h1588494",
-   "https://www.ensonhaber.com/espressolabin-galatadaki-reklamina-kaldirma-karari-h1588495",
    "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-812ye-yukseldi-h1588496",
    "https://www.ensonhaber.com/bartinda-bir-evin-bahcesinden-20-kamyon-cop-cikti-h1588497",
    "https://www.ensonhaber.com/istanbul-balattaki-fener-rum-lisesi-ziyarete-acildi-h1588498",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/orduda-atolyede-olu-bulundu-h1588987",
    "https://www.ensonhaber.com/tokatta-kar-yagisi-nedeniyle-159-koy-yolu-ulasima-kapandi-h1588988",
    "https://www.ensonhaber.com/kadin-voleybolunda-dunyanin-en-buyugu-brezilyada-belirlenecek-h1588989",
-   "https://www.ensonhaber.com/14-bin-personel-ile-karla-mucadele-h1588990"
+   "https://www.ensonhaber.com/14-bin-personel-ile-karla-mucadele-h1588990",
+   "https://www.ensonhaber.com/galatasaray-devler-liginde-bir-ilki-basarmaya-cok-yakin-h1588991",
+   "https://www.ensonhaber.com/turkiyeden-2-ekibin-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor-h1588992"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682460-24-ilde-operasyon-105-gocmen-kacakcisi-tutuklandi",
-   "https://spor.haber7.com/super-lig/haber/3682461-super-ligde-korkutan-anlar-camara-sedyeyle-sahadan-cikarildi-omzunda-cikik-suphesi",
-   "https://www.haber7.com/seyahat/haber/3682462-kayserinin-500-yillik-dogal-buzdolaplari-kisa-hazirlaniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682434-bakan-bolat-kuresel-ticarette-donusum-hiz-kazaniyor",
    "https://www.haber7.com/dunya/haber/3682463-turkiye-mezunlarinin-yuzde-90indan-fazlasi-kirgizistanda-kendi-isini-kurdu",
    "https://www.haber7.com/otomobil/haber/3682464-chery-aralik-2026-fiyat-listesi-tiggo-7de-fiyatlar-dustu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682894-6-darulmulk-islam-sanatlari-yarismasinda-oduller-sahiplerini-buldu",
    "https://www.haber7.com/guncel/haber/3682893-bakan-ciftciden-mulki-idare-amirlerine-fren-gosterisli-toren-ve-dron-cekimlerine-yasak",
    "https://www.haber7.com/otomobil/haber/3682892-piyasada-tutunamadilar-iste-otomobil-devlerinin-en-buyuk-fiyaskolari",
-   "https://www.haber7.com/guncel/haber/3682895-kurtulmustan-tbmm-genel-kurulunda-kibris-mesaji"
+   "https://www.haber7.com/guncel/haber/3682895-kurtulmustan-tbmm-genel-kurulunda-kibris-mesaji",
+   "https://www.haber7.com/guncel/haber/3682898-deniz-fenerinden-gazzede-hayat-kurtaran-yardim-seferberligi",
+   "https://www.haber7.com/guncel/haber/3682897-arnavutkoyde-karla-mucadele-seferberligi-600-personel-110-arac-sahada",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682896-uc-farkli-meslek-tek-bir-tutku-gokyuzunde-pilot-rallide-yarisci-sanayide-usta"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2602,13 +2602,6 @@
   ]
  },
  "recent_titles": [
-  "antalya merkezli 9 ilde suç örgütü operasyonu 80 şüpheli yakalandı",
-  "tunç soyer hakkında gaziemir kooperatifi davasında tahliye kararı",
-  "tunç soyer hakkında son dakika tahliye kararı",
-  "iletişim başkanı durandan izleme komisyonuna ilişkin açıklama",
-  "arda turan çılgına döndü kırmızı kart gördü",
-  "ak parti gençlik kolları paylaştı vubun sisteminde ekrem imamoğlu yok",
-  "izmirdeki kooperatif davası tunç soyer dahil 14 sanık tahliye edildi",
   "rusyanın enerji gelirleri kasımda yüzde 45 arttı",
   "dünya ekonomik forumunun yeni başkanı lagarde oldu dünya kritik bir noktada",
   "hürmüz boğazında bu hafta ikinci kez irana ait deniz aracı vuruldu",
@@ -4101,6 +4094,13 @@
   "malatyada esnaf lokantasında patlama 3 yaralı",
   "14 bin personel ile karla mücadele",
   "galatasaray devler liginde bir ilki başarmaya çok yakın",
-  "ukrayna rusyanın rassvet uydu sistemi ciddi bir tehdit"
+  "ukrayna rusyanın rassvet uydu sistemi ciddi bir tehdit",
+  "üç farklı meslek tek bir tutku gökyüzünde pilot rallide yarışçı sanayide usta",
+  "youtuber yalanıyla telefon çalıp 442 bin liralık harcama yaptılar 2 tutuklama",
+  "rusyadan ukrayna açıklaması sanayi tesisi ve bir gemi hedef alındı",
+  "tahran duyurdu abd ihası düşürüldü",
+  "şebi arûs haftasında mevlânâ dergâhının 4 bine yakın yazma eseri erişime açıldı",
+  "türkiyeden 2 ekibin katılacağı cev erkekler şampiyonlar liginin 68 sezonu başlıyor",
+  "volkan demirel gaziantep fkda kariyerinin en kötü başlangıcını yaptı"
  ]
 }
