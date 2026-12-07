@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/4-4luk-mac-inter-frosinone-ile-berabere-kaldi-h1588543",
-   "https://www.ensonhaber.com/galatasaray-tofas-deplasmaninda-kazandi-h1588544",
    "https://www.ensonhaber.com/a-milli-kadin-hentbol-takimi-danimarkaya-yenildi-h1588545",
    "https://www.ensonhaber.com/vedat-muriqi-basaksehir-macinda-zoru-basardi-h1588546",
    "https://www.ensonhaber.com/emre-belozoglunun-cildirdigi-anlar-nuri-sahin-sakinlestirdi-h1588547",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/dunyanin-en-buyuk-100-savunma-sirketi-listesine-5-turk-firmasi-girdi-h1589036",
    "https://www.ensonhaber.com/istanbulda-kar-nedeniyle-kayan-cipi-kaldirimda-yuruyen-bir-yaya-tutarak-durdurdu-h1589037",
    "https://www.ensonhaber.com/1-milyar-tl-cikarsa-kusum-aydinin-buyuk-ikramiye-plani-h1589038",
-   "https://www.ensonhaber.com/bakim-merkezinde-iple-baglanmasi-nedeniyle-hayatini-kaybeden-umutun-annesiyle-son-videosu-h1589039"
+   "https://www.ensonhaber.com/bakim-merkezinde-iple-baglanmasi-nedeniyle-hayatini-kaybeden-umutun-annesiyle-son-videosu-h1589039",
+   "https://www.ensonhaber.com/istanbulda-akaryakit-istasyonu-yakininda-yer-alti-kablolari-yandi-h1589040",
+   "https://www.ensonhaber.com/tuz-tasimak-icin-yaptilar-dunyada-bir-ilk-oldu-tekneler-asansorle-kanal-degistiriyor-h1589041"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682494-bursada-koltukla-birlikte-3uncu-kattan-asagi-dustu-olumden-dondugu-kazayi-anlatti",
-   "https://www.haber7.com/dunya/haber/3682496-iran-abdye-ait-insansiz-deniz-araci-ele-gecirdi",
-   "https://www.haber7.com/guncel/haber/3682497-adanada-korkunc-kaza-ucak-pervanesi-can-aldi",
    "https://www.haber7.com/guncel/haber/3682498-cumhurbaskani-erdogandan-vizyoner-bir-adim-daha",
    "https://www.haber7.com/dunya/haber/3682500-ruslardan-ukraynali-sivillere-hava-saldirisi-feci-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3682494-bursada-korkutan-olay-koltukla-birlikte-3uncu-kattan-asagi-dustu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682944-icisleri-bakani-ciftciden-sebiarus-paylasimi",
    "https://www.haber7.com/guncel/haber/3682945-konyada-bakimevinde-hayatini-kaybeden-umutun-annesiyle-duygulandiran-goruntuleri",
    "https://spor.haber7.com/besiktas/haber/3682946-besiktasa-amir-murillo-ve-dusan-vlahovicten-kotu-haber",
-   "https://www.haber7.com/egitim/haber/3682925-universitelerde-yoklama-sistemi-degisiyor-biyometrik-veri-uygulamasi-kaldiriliyor"
+   "https://www.haber7.com/egitim/haber/3682925-universitelerde-yoklama-sistemi-degisiyor-biyometrik-veri-uygulamasi-kaldiriliyor",
+   "https://www.haber7.com/guncel/haber/3682947-gocup-giderken-eser-olarak-insan-birakmak-yusuf-ziya-kavakci-hoca",
+   "https://spor.haber7.com/spor/haber/3682948-mussolininin-torunu-gol-atti-italyanlar-nazi-selami-verdi",
+   "https://www.haber7.com/guncel/haber/3682949-mahkemenin-yurutmeyi-durdurma-karari-eyupsultan-belediyesine-ulasti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2610,11 +2610,6 @@
   ]
  },
  "recent_titles": [
-  "nükleer savaş denemesi son dakika açıklaması bizim işimiz değil kendileri havaya uçurdu",
-  "milli muharip uçak kaanda 2027 hedefi üç prototip uçuş testlerine katılacak",
-  "hülya avşarın kızı zehra çilingiroğlu evleniyor isteme tarihi belli oldu",
-  "ekrem imamoğlunun belçika diplomasının noter ve finans trafiği deşifre oldu",
-  "başkan erdoğandan net mesaj rahatsızlığı biliyoruz gerekeni yapıyoruz",
   "apar topar hastaneye kaldırılmıştı irem dericinin sağlık durumu nasıl",
   "fatihte üç katlı binada yangın 1 çocuk öldü",
   "kayseride kış lastiği denetimi 194 araç kontrol edildi",
@@ -4109,6 +4104,11 @@
   "üniversitelerde yoklama sistemi değişiyor biyometrik veri uygulaması kaldırılıyor",
   "göçüp giderken eser olarak insan bırakmak yusuf ziya kavakçı hoca",
   "bakım merkezinde iple bağlanması nedeniyle hayatını kaybeden umutun annesiyle son videosu ortaya çıktı",
-  "istanbulda akaryakıt istasyonu yakınında yer altı kabloları yandı"
+  "istanbulda akaryakıt istasyonu yakınında yer altı kabloları yandı",
+  "mahkemenin yürütmeyi durdurma kararı eyüpsultan belediyesine ulaştı",
+  "tuz taşımak için yaptılar dünyada bir ilk oldu tekneler asansörle kanal değiştiriyor",
+  "kayseride döner ustasından 1 metrelik şaheser kardan döner yaptı",
+  "orduda denizde korkutan hortum karaya ulaşmadan kayboldu",
+  "kabine cumhurbaşkanı erdoğan başkanlığında toplandı"
  ]
 }
