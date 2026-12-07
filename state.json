@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erhan-afyoncu-futbol-basit-oyun-tutmayanda-israr-edilmez-h1588597",
    "https://www.ensonhaber.com/nijeryada-silahli-saldirilar-sonucu-olu-sayisi-62ye-yukseldi-h1588598",
    "https://www.ensonhaber.com/kktcde-okuyanlar-imamoglu-bizim-universitede-hic-okumadi-diyor-h1588599",
    "https://www.ensonhaber.com/kktcde-halk-sandik-basinda-h1588600",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/aydinda-hali-saha-macinda-kalbine-yenik-dusen-jandarma-uzman-cavus-nazillide-topraga-veril-h1589090",
    "https://www.ensonhaber.com/gaziantepte-ogretmenden-hayat-kurtaran-heimlich-mudahalesi-h1589091",
    "https://www.ensonhaber.com/120-bin-agac-diktiler-terk-edilmis-komur-madeni-bakin-neye-evrildi-h1589092",
-   "https://www.ensonhaber.com/orduda-18-ilcede-okullar-bir-gun-tatil-edildi-h1589093"
+   "https://www.ensonhaber.com/orduda-18-ilcede-okullar-bir-gun-tatil-edildi-h1589093",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-kabine-toplantisinin-ardindan-aciklamalarda-bulunuyor-30370-h1589094"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682539-hastaneye-kaldirilmisti-irem-dericiden-ilk-aciklama",
-   "https://www.haber7.com/dunya/haber/3682538-bir-zamanlar-12ydi-simdi-44-oldu-turkiye-israili-alarma-gecirdi-16-ulkeye-ulasti",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682540-taraftarlar-tesisi-basmisti-olayli-gecede-11-maclik-hasret-sona-erdi",
    "https://spor.haber7.com/spor/haber/3682541-okan-burukun-galatasaray-formasiyla-liverpoola-attigi-gol-yeniden-gundem-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3682542-emre-belozoglu-bitirmemiz-gerekiyordu",
    "https://www.haber7.com/dunya/haber/3682543-hurmuz-bogazinda-5-petrol-tankeri-patladi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3682992-yokten-cifte-egitim-mujdesi-universiteye-donuste-yeni-duzenleme",
    "https://www.haber7.com/guncel/haber/3682993-secil-erzandan-yeni-arda-turan-mesaji-bana-fatih-terim-yonlendirdi",
    "https://www.haber7.com/guncel/haber/3682994-yarin-icin-ilk-kar-tatili-haberi-geldi",
-   "https://spor.haber7.com/birinci-lig/haber/3682995-1-lig-ekibi-99-gun-sonra-evinde-kaybetti"
+   "https://spor.haber7.com/birinci-lig/haber/3682995-1-lig-ekibi-99-gun-sonra-evinde-kaybetti",
+   "https://www.haber7.com/guncel/haber/3682990-kabine-toplantisi-sona-erdi-cumhurbaskani-erdogan-aciklama-yapiyor",
+   "https://www.haber7.com/guncel/haber/3682996-sobaya-benzin-doken-isci-alev-alev-yandi-dehset-anlari-kamerada",
+   "https://spor.haber7.com/super-lig/haber/3682997-maca-saatler-kala-schreudere-annesinden-kotu-haber-saha-kenarinda-olmayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2047,7 +2047,6 @@
    "https://www.mynet.com/magazin/usta-besteci-erol-sayan-hayatini-kaybetti-130100608536"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/turkiye-ekonomisinde-gozler-saat-1000a-cevrildi-buyume-verileri-aciklanacak-1110712050.html",
    "https://anlatilaninotesi.com.tr/20261201/kurtulmustan-izleme-komisyonu-icin-kritik-takvim-aciklamasi-1110712272.html",
    "https://anlatilaninotesi.com.tr/20261201/akaryakita-otv-kaynakli-cifte-zam-pompada-tabelalar-degisti-1110712496.html",
    "https://anlatilaninotesi.com.tr/20261201/limite-dayandi-abdnin-kamu-borcunda-yeni-rekor-1110712833.html",
@@ -2546,7 +2545,8 @@
    "https://anlatilaninotesi.com.tr/20261207/urdunlu-analist-rusya-topraklarinin-onemli-bir-kismini-koparma-plani-kuresel-savas-riski-tasiyor-1110867903.html",
    "https://anlatilaninotesi.com.tr/20261207/palandoken-ekonomi-zirvesinde-kurallari-degisen-kuresel-ekonominin-alternatifleri-ele-alindi-1110867008.html",
    "https://anlatilaninotesi.com.tr/20261207/teknoloji-devleri-neden-acil-sifreleme-cagrisi-yapti-1110868513.html",
-   "https://anlatilaninotesi.com.tr/20261207/yok-duyurdu-ogrenci-affinda-yeni-duzenleme-1110869302.html"
+   "https://anlatilaninotesi.com.tr/20261207/yok-duyurdu-ogrenci-affinda-yeni-duzenleme-1110869302.html",
+   "https://anlatilaninotesi.com.tr/20261207/cumhurbaskani-erdogan-surecin-ilerletilmesine-buyuk-onem-veriyoruz-1110869819.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2614,9 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "devlet bahçeli kadınlarımız milli hayatın eşit saygın ve aktif mensuplarıdır",
-  "genç denizcilere devlet desteği",
-  "hatayda kuyuya düşerek can veren nefes tekin son anlarının görüntüleri ortaya çıktı",
   "21 milyar tllik operasyon çok sayıda gözaltı var",
   "hakan fidan türkiye barış ve istikrar için çalışıyor",
   "bitliste kar kalınlığı 10 santimetreye ulaştı",
@@ -4113,6 +4110,9 @@
   "orduda 18 ilçede okullar bir gün tatil edildi",
   "yarın için ilk kar tatili haberi geldi",
   "1 lig ekibi 99 gün sonra evinde kaybetti",
-  "sobaya benzin döken işçi alev alev yandı dehşet anları kamerada"
+  "sobaya benzin döken işçi alev alev yandı dehşet anları kamerada",
+  "maça saatler kala schreudere annesinden kötü haber saha kenarında olmayacak",
+  "cumhurbaşkanı erdoğan kabine toplantısının ardından açıklamalarda bulunuyor",
+  "cumhurbaşkanı erdoğan sürecin ilerletilmesine büyük önem veriyoruz"
  ]
 }
