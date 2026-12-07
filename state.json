@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-sentetik-ecza-imalathanesine-duzenlenen-operasyoda-6-supheli-gozaltina-alindi-h1588371",
-   "https://www.ensonhaber.com/shakhtarli-taraftarlardan-arda-turana-tepki-sonuclar-nerede-h1588372",
-   "https://www.ensonhaber.com/akomdan-istanbula-kar-uyarisi-sicakliklar-sifir-dereceye-dusecek-h1588373",
-   "https://www.ensonhaber.com/irem-dericiden-hastane-cikisi-ilk-aciklama-yeni-yilin-en-sagliklisi-ben-olacagim-h1588374",
    "https://www.ensonhaber.com/almanyadaki-opel-fabrikasinda-cinli-otomobiller-uretilebilir-h1588375",
    "https://www.ensonhaber.com/bilecikte-guvenlik-seridini-kullanan-suruculer-pes-dedirtti-h1588376",
    "https://www.ensonhaber.com/istanbulda-iki-cuval-odun-calan-sahis-kamerada-h1588377",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/diyarbakirda-korkutan-baz-istasyonu-yangini-h1588864",
    "https://www.ensonhaber.com/istanbulda-kar-yagisi-etkili-oluyor-37111-h1588865",
    "https://www.ensonhaber.com/super-ligde-sampiyonluk-yarisinda-son-durum-83687-h1588866",
-   "https://www.ensonhaber.com/ekvadoru-el-nino-kaynakli-sel-vurdu-9-olu-h1588867"
+   "https://www.ensonhaber.com/ekvadoru-el-nino-kaynakli-sel-vurdu-9-olu-h1588867",
+   "https://www.ensonhaber.com/kayseride-komsu-iki-dukkan-kursunlandi-h1588868",
+   "https://www.ensonhaber.com/dunyanin-en-dayanikli-hayvanlarindan-biri-marsta-1000-yildan-fazla-hayatta-kalabilir-h1588869",
+   "https://www.ensonhaber.com/chloe-loughnan-anne-oldu-iste-oglu-louis-loughnan-h1588870",
+   "https://www.ensonhaber.com/victor-osimhen-istanbuldan-ayrildi-fransaya-gidiyor-h1588871"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682338-dunyanin-konustugu-sorusturmada-yeni-gelisme-nvidia-ceosu-138-kez-ayni-ifadeyi-kullandi",
    "https://www.haber7.com/guncel/haber/3682339-sosyal-medya-paylasimlarina-iliskin-sorusturmada-1-kadin-tutuklandi",
    "https://www.haber7.com/guncel/haber/3682340-alihan-kuris-davasinda-sona-gelindi-glooperin-sifreli-dunyasi-desifre-oldu",
    "https://www.haber7.com/dunya/haber/3682341-nukleer-savas-denemesi-son-dakika-aciklamasi-bizim-isimiz-degil-kendileri-havaya-ucurdu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682771-ytb-baskani-turus-bati-trakya-turklerinin-kimliklerine-sahip-cikmalari-suc-sayilamaz",
    "https://www.haber7.com/siyaset/haber/3682772-chp-icinde-kurultay-gerilimi-kilicdarogluna-acil-cagri",
    "https://spor.haber7.com/spor/haber/3682773-yok-boyle-son-11-golluk-cilgin-mac-909da-atip-kazandilar",
-   "https://www.haber7.com/dunya/haber/3682774-abd-ordusu-kendi-ucagini-vurdugunu-acikladi"
+   "https://www.haber7.com/dunya/haber/3682774-abd-ordusu-kendi-ucagini-vurdugunu-acikladi",
+   "https://www.haber7.com/dunya/haber/3682777-arakciden-muzakere-aciklamasi-haziriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2590,9 +2590,6 @@
   ]
  },
  "recent_titles": [
-  "whatsapptan iphone kullanıcılarına uyarı güncellenmeyen telefonlar engellenecek",
-  "osmaniyede üniversite öğrencileri camilerde sabah namazı kılıyor",
-  "mukaddes üç aylar 10 aralıkta başlayacak",
   "istanbul beşiktaşta yaya geçidine ağaç devrildi 3 yaralı",
   "ege denizinin güneyinde fırtına bekleniyor",
   "sarıgülün şoförünün ek ifadesi ortaya çıktı özgür özele 40 bin liralık alkoller gönderilirdi",
@@ -4089,6 +4086,9 @@
   "kayseride komşu iki dükkan kurşunlandı",
   "dünyanın en dayanıklı hayvanlarından biri marsta 1000 yıldan fazla hayatta kalabilir",
   "chloe loughnan anne oldu işte oğlu louis loughnan",
-  "insan hakları savunucularından microsofta suçlama israilin filistinlileri gözetlemesine yardım ediyor"
+  "insan hakları savunucularından microsofta suçlama israilin filistinlileri gözetlemesine yardım ediyor",
+  "arakçiden müzakere açıklaması hazırız",
+  "victor osimhen istanbuldan ayrıldı fransaya gidiyor",
+  "israilin gazzeye düzenlediği saldırılarda 3 çocuk yaşamını yitirdi"
  ]
 }
