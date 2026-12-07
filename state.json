@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3682542-emre-belozoglu-bitirmemiz-gerekiyordu",
    "https://www.haber7.com/dunya/haber/3682543-hurmuz-bogazinda-5-petrol-tankeri-patladi",
    "https://www.haber7.com/guncel/haber/3682544-saglik-gorevlilerini-darp-etmisti-belediye-baskani-tutuklandi",
    "https://spor.haber7.com/birinci-lig/haber/3682545-istanbul-derbisinde-tek-golle-kazandilar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682990-kabine-toplantisi-sona-erdi-cumhurbaskani-erdogan-aciklama-yapiyor",
    "https://www.haber7.com/guncel/haber/3682996-sobaya-benzin-doken-isci-alev-alev-yandi-dehset-anlari-kamerada",
    "https://spor.haber7.com/super-lig/haber/3682997-maca-saatler-kala-schreudere-annesinden-kotu-haber-saha-kenarinda-olmayacak",
-   "https://www.haber7.com/guncel/haber/3682994-egitime-kar-engeli-yarin-icin-tatil-haberleri-pes-pese-geldi"
+   "https://www.haber7.com/guncel/haber/3682994-egitime-kar-engeli-yarin-icin-tatil-haberleri-pes-pese-geldi",
+   "https://spor.haber7.com/super-lig/haber/3682998-2-hafta-once-goreve-gelmisti-super-lig-ekibinde-surpriz-istifa"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2047,8 +2047,6 @@
    "https://www.mynet.com/magazin/usta-besteci-erol-sayan-hayatini-kaybetti-130100608536"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/akaryakita-otv-kaynakli-cifte-zam-pompada-tabelalar-degisti-1110712496.html",
-   "https://anlatilaninotesi.com.tr/20261201/limite-dayandi-abdnin-kamu-borcunda-yeni-rekor-1110712833.html",
    "https://anlatilaninotesi.com.tr/20261201/borsa-istanbulda-6-yil-sonra-bir-ilk-yeni-donem-basladi-1110712981.html",
    "https://anlatilaninotesi.com.tr/20261201/halk-tvnin-sahibi-cafer-mahiroglu-sorusturmasinda-6-kisi-hakkinda-tutuklama-1110713193.html",
    "https://anlatilaninotesi.com.tr/20261201/rus-ordusu-ukraynada-askeri-amacla-kullanilan-enerji-ve-ulasim-altyapisini-hedef-aldi-1110713311.html",
@@ -2546,7 +2544,9 @@
    "https://anlatilaninotesi.com.tr/20261207/teknoloji-devleri-neden-acil-sifreleme-cagrisi-yapti-1110868513.html",
    "https://anlatilaninotesi.com.tr/20261207/yok-duyurdu-ogrenci-affinda-yeni-duzenleme-1110869302.html",
    "https://anlatilaninotesi.com.tr/20261207/cumhurbaskani-erdogan-surecin-ilerletilmesine-buyuk-onem-veriyoruz-1110869819.html",
-   "https://anlatilaninotesi.com.tr/20261207/yunanistan-ve-bahreyn-duyurdu-20den-ulkenin-katilimiyla-deniz-guvenligi-icin-yeni-olusum-1110869119.html"
+   "https://anlatilaninotesi.com.tr/20261207/yunanistan-ve-bahreyn-duyurdu-20den-ulkenin-katilimiyla-deniz-guvenligi-icin-yeni-olusum-1110869119.html",
+   "https://anlatilaninotesi.com.tr/20261207/bm-su-guvenligi-icin-toplaniyor-milyarlarca-insan-temiz-suya-erisemiyor-1110869606.html",
+   "https://anlatilaninotesi.com.tr/20261207/ingiltere-hurmuz-bogazinda-tanker-vuruldu-iran-mayina-carpan-tanker-alev-aldi-1110870343.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2614,11 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "arda turandan aslıhan doğan turana doğum günü mesajı",
-  "aston villa ve fbahçe yapamadı barcelonanın yaptığını rams parkta rizespor da başardı",
-  "orduda tünelde alev alan otomobil yandı",
-  "koç fırtınası kutup girdabı bomba siklon gökyüzünün dilini ne kadar biliyoruz",
-  "aracını tamir için bıraktı hayatının şokunu yaşadı 30 gün men cezası",
   "yerli mühimmatlar konya karapınardaki hedefleri tam isabetle vurdu",
   "ikinci elde ömürlük tercih 400 bin kilometre barajını aşan araçlar listesi",
   "dış ticaret denetimlerinde 186 milyar lira ek tahakkuk ve ceza uygulandı",
@@ -4113,6 +4108,11 @@
   "cumhurbaşkanı erdoğan sürecin ilerletilmesine büyük önem veriyoruz",
   "eğitime kar engeli yarın için tatil haberleri peş peşe geldi",
   "yunanistan ve bahreyn duyurdu 20den ülkenin katılımıyla deniz güvenliği için yeni oluşum",
-  "bm su güvenliği için toplanıyor milyarlarca insan temiz suya erişemiyor"
+  "bm su güvenliği için toplanıyor milyarlarca insan temiz suya erişemiyor",
+  "2 hafta önce göreve gelmişti süper lig ekibinde sürpriz istifa",
+  "bakan fidan irak devlet bakanı ağaoğlu ile bir araya geldi",
+  "uefadan hamit altıntopa görev şikeyle mücadele edecek",
+  "ingiltere hürmüz boğazında tanker vuruldu iran mayına çarpan tanker alev aldı",
+  "cumhurbaşkanı erdoğan bazı vekilleri gece yarısı saraya davet ediyor o görüşme rozetten bir önceki son aşama"
  ]
 }
