@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bitliste-kar-kalinligi-25-santimetreye-ulasti-h1588435",
-   "https://www.ensonhaber.com/adiyamanda-vakaya-giden-ambulansa-otomobil-carpti-h1588436",
    "https://www.ensonhaber.com/kayseride-tenis-dort-mevsim-devam-ediyor-h1588437",
    "https://www.ensonhaber.com/bursada-hastanede-iki-aile-arasindaki-kavga-anlari-kamerada-h1588438",
    "https://www.ensonhaber.com/istanbulda-parti-hoparlorunun-icine-uyusturucu-saklayan-supheli-tutuklandi-h1588439",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/havalar-sogudu-grip-sezonu-basladi-iste-gripten-korunmanin-yollari-h1588928",
    "https://www.ensonhaber.com/malezya-kayip-mh370-ucagini-arama-calismalarini-yeniden-baslatti-h1588929",
    "https://www.ensonhaber.com/esra-bilgic-duz-saclarindan-vazgecti-h1588930",
-   "https://www.ensonhaber.com/turkiye-kimlik-karti-ve-pasaport-ciplerini-yerli-imkanlarla-uretecek-h1588931"
+   "https://www.ensonhaber.com/turkiye-kimlik-karti-ve-pasaport-ciplerini-yerli-imkanlarla-uretecek-h1588931",
+   "https://www.ensonhaber.com/mardinde-kaza-yapan-araclar-hurdaya-dondu-h1588932",
+   "https://www.ensonhaber.com/17-il-merkezli-siber-suc-operasyonlarinda-221-supheli-yakalandi-h1588933"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682402-katarda-ilan-etti-hakan-fidandan-mekke-ittifaki-aciklamasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682415-cumhurbaskani-erdogan-ulkemizi-kuresel-ekonominin-guclu-aktoru-yapmaya-calisiyoruz",
    "https://spor.haber7.com/fenerbahce/haber/3682416-emre-belozoglu-arda-turanin-prensini-istiyor-20-milyon-euro-detayi",
    "https://www.haber7.com/kultur/haber/3682417-lezzet-noktasi-olarak-secilen-118-restoran-michelin-rehberi-2027-seckisine-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682418-palandoken-ekonomi-forumu-basladi-65-ulkeden-katilimci-erzurumda-bulustu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/ikinci-lig/haber/3682850-turk-futbolunu-sarsan-mac-sakaryaspordan-aciklama-geldi-takipcisiyiz",
    "https://www.haber7.com/saglik/haber/3682851-karin-bolgesine-alinan-darbeler-dalak-yaralanmasina-davetiye-cikariyor",
    "https://www.haber7.com/3sayfa/haber/3682852-konyada-11-yillik-kayip-dosyasi-cinayetle-cozuldu-2-supheli-hakkinda-karar",
-   "https://www.haber7.com/guncel/haber/3682853-eyupsultanda-kar-nedeniyle-bir-arac-park-halindeki-bir-baska-araca-carpti"
+   "https://www.haber7.com/guncel/haber/3682853-eyupsultanda-kar-nedeniyle-bir-arac-park-halindeki-bir-baska-araca-carpti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682848-cevdet-yilmaz-turkiye-yuzyili-hedeflerimize-guclu-adimlarla-ilerlemeye-devam-edecegiz",
+   "https://www.haber7.com/seyahat/haber/3682854-her-kayanin-kendi-adi-var-muglada-milyonlarca-yillik-kayalarin-arasinda-yasam"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2031,7 +2031,8 @@
    "https://www.mynet.com/magazin/berfin-ozturk-ten-taciz-iddiasi-yeralti-oyuncusu-erdal-ayna-yi-ifsa-etti-130100608494",
    "https://www.mynet.com/magazin/esra-bilgic-ezber-bozdu-duz-saclarini-unutun-130100608491",
    "https://www.mynet.com/magazin/vahe-kilicarslan-kizi-audrean-evlendi-kanada-daki-dugunden-ilk-kare-130100608497",
-   "https://www.mynet.com/magazin/iki-kez-kalbi-durmustu-kurtlar-vadisi-nin-omer-baba-si-emin-olcay-in-saglik-durumu-nasil-130100608503"
+   "https://www.mynet.com/magazin/iki-kez-kalbi-durmustu-kurtlar-vadisi-nin-omer-baba-si-emin-olcay-in-saglik-durumu-nasil-130100608503",
+   "https://www.mynet.com/magazin/timucin-esen-istanbul-u-terk-etmis-yillardir-bodrum-da-yasiyor-130100608500"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261130/sahte-gulumseme-ters-etki-yaratabilir-mutlulugu-azaltip-ofkeyi-artiriyor-1110699148.html",
@@ -2595,9 +2596,6 @@
   ]
  },
  "recent_titles": [
-  "muşta otomobillerin önünde fotoğraf çektiren aileye araç hediye edildi",
-  "kayseride öğretim görevlisi otopark tartışmasında kadın komşusuna tokat attı",
-  "eskişehirde baltalı saldırı 1i ağır 2 yaralı",
   "macronburnham görüşmesi çaresizlikleri iktidarlarını kaybetmemek için her türlü maceraya atılmalarına yol açabilir",
   "tüvtürkten yeni düzenleme şubatta başlayacak",
   "abingiltere arasında yeni dönem güvenlikte işbirliği",
@@ -4094,6 +4092,9 @@
   "cevdet yılmaz türkiye yüzyılı hedeflerimize güçlü adımlarla ilerlemeye devam edeceğiz",
   "türkiye kimlik kartı ve pasaport çiplerini yerli imkanlarla üretecek",
   "mardinde kaza yapan araçlar hurdaya döndü",
-  "17 il merkezli siber suç operasyonlarında 221 şüpheli yakalandı"
+  "17 il merkezli siber suç operasyonlarında 221 şüpheli yakalandı",
+  "her kayanın kendi adı var muğlada milyonlarca yıllık kayaların arasında yaşam",
+  "kabine bugün toplanıyor emekli zammı ve asgari ücret masada",
+  "timuçin esen istanbulu terk etmiş yıllardır bodrumda yaşıyor"
  ]
 }
