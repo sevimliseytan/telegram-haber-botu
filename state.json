@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/manisada-sarampole-devrilen-minibuste-7-kisi-yaralandi-h1588594",
    "https://www.ensonhaber.com/merkez-bankasinin-faiz-karari-persembe-gunu-aciklanacak-h1588595",
    "https://www.ensonhaber.com/bursa-istanbul-deniz-otobusu-seferlerine-firtina-engeli-14-sefer-iptal-edildi-h1588596",
    "https://www.ensonhaber.com/erhan-afyoncu-futbol-basit-oyun-tutmayanda-israr-edilmez-h1588597",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ozgur-ozel-tbmmdeki-butce-gorusmelerinde-chp-konusmalari-sirasinda-salondan-ayrildi-h1589087",
    "https://www.ensonhaber.com/fitchten-turkiyedeki-sigorta-sirketlerine-satis-baskisi-uyarisi-h1589088",
    "https://www.ensonhaber.com/iki-kardes-tunel-acti-dev-kristallerle-karsilasti-h1589089",
-   "https://www.ensonhaber.com/aydinda-hali-saha-macinda-kalbine-yenik-dusen-jandarma-uzman-cavus-nazillide-topraga-veril-h1589090"
+   "https://www.ensonhaber.com/aydinda-hali-saha-macinda-kalbine-yenik-dusen-jandarma-uzman-cavus-nazillide-topraga-veril-h1589090",
+   "https://www.ensonhaber.com/gaziantepte-ogretmenden-hayat-kurtaran-heimlich-mudahalesi-h1589091"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682529-rizede-korkunc-olay-valilikten-vatandaslara-pes-pese-uyari-elinde-bicakla-dolasiyor",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682530-premier-lige-hull-city-damgasi-deplasmanda-kazandilar",
-   "https://www.haber7.com/guncel/haber/3682531-turkiyeden-5-ulke-ile-kritik-gorusme",
    "https://www.haber7.com/dunya/haber/3682532-abdden-libyadaki-vatandaslarina-guvenlik-uyarisi",
    "https://spor.haber7.com/fenerbahce/haber/3682513-basaksehirde-gol-duellosu-fenerbahce-1-puani-87de-kurtardi",
    "https://spor.haber7.com/spor/haber/3682533-londradan-duygulandiran-sozler-cocuklarina-besiktas-adini-koymak-istediler",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3682982-tahran-baku-hattinda-abd-krizi-buyukelci-bakanliga-cagrildi",
    "https://www.haber7.com/guncel/haber/3682983-canakkalede-ham-petrol-tankeri-karaya-oturdu",
    "https://www.haber7.com/dunya/haber/3682984-fransiz-milyardere-adliyede-tokatli-saldiri",
-   "https://www.haber7.com/guncel/haber/3682985-minik-yetim-sahabe-filistinin-peygamberimizle-konusmasinda-gozyaslari-sel-oldu"
+   "https://www.haber7.com/guncel/haber/3682985-minik-yetim-sahabe-filistinin-peygamberimizle-konusmasinda-gozyaslari-sel-oldu",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3682987-ingiliz-kaleciye-86-bin-sterlinlik-trafik-cezasi",
+   "https://spor.haber7.com/ikinci-lig/haber/3682986-1-lig-macina-sis-engeli-karsilasma-ertelendi",
+   "https://spor.haber7.com/fenerbahce/haber/3682988-emre-belozoglu-faturayi-yildiz-isme-kesti-derbiye-yedek-baslayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2614,9 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "5 aralık dünya kadın hakları günü atatürkün öncülüğünde sandıktan meclise",
-  "amasyada bedelli askerlik turizmi yıl boyunca 200 binden fazla ziyaretçi geldi",
-  "almanyadaki opel fabrikasında çinli otomobiller üretilebilir",
   "bilecikte güvenlik şeridini kullanan sürücüler pes dedirtti",
   "istanbulda iki çuval odun çalan şahıs kamerada",
   "sputnik türkiye akademide yapay zeka ve dijital yayıncılık hukuku masaya yatırıldı",
@@ -4113,6 +4110,9 @@
   "ingiliz kaleciye 86 bin sterlinlik trafik cezası",
   "1 lig maçına sis engeli karşılaşma ertelendi",
   "aydında halı saha maçında kalbine yenik düşen jandarma uzman çavuş nazillide toprağa verildi",
-  "yök duyurdu öğrenci affında yeni düzenleme"
+  "yök duyurdu öğrenci affında yeni düzenleme",
+  "emre belözoğlu faturayı yıldız isme kesti derbiye yedek başlayacak",
+  "gaziantepte öğretmenden hayat kurtaran heimlich müdahalesi",
+  "120 bin ağaç diktiler terk edilmiş kömür madeni bakın neye evrildi"
  ]
 }
