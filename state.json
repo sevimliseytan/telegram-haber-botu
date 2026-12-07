@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-tekmeli-ve-yumruklu-kavgada-1-kisi-yaralandi-h1588563",
    "https://www.ensonhaber.com/israil-savunma-bakani-suriyedeki-isgali-savundu-h1588564",
    "https://www.ensonhaber.com/edirnede-lokantada-cikan-yangin-sonduruldu-h1588565",
    "https://www.ensonhaber.com/iran-hurmuz-bogazinda-5-petrol-tankerinde-patlama-oldu-h1588566",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/appledan-kotu-haber-iphone-18-uretimi-gecikecek-h1589056",
    "https://www.ensonhaber.com/jordan-pickforda-dikkatsiz-surus-cezasi-h1589057",
    "https://www.ensonhaber.com/malatyada-sarampole-yuvarlanan-hafif-ticari-aractaki-2-kisi-yaralandi-h1589058",
-   "https://www.ensonhaber.com/turkiye-ve-yunanistan-arasinda-siyasi-diyalog-toplantisi-ankarada-yapildi-h1589059"
+   "https://www.ensonhaber.com/turkiye-ve-yunanistan-arasinda-siyasi-diyalog-toplantisi-ankarada-yapildi-h1589059",
+   "https://www.ensonhaber.com/dogu-libyadan-turk-vatandaslarina-vize-ve-ikamet-ucreti-muafiyeti-h1589060"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682510-manchester-uniteda-kendi-taraftarindan-akilalmaz-tepki-mac-ertelendi",
    "https://www.haber7.com/3sayfa/haber/3682511-gaziantepte-15-saatte-6-bin-tl-toplayan-dilenciyi-zabita-yakaladi",
    "https://www.haber7.com/dunya/haber/3682512-abd-ordusunda-akilalmaz-hata-irandan-bomba-f-16-iddiasi",
    "https://spor.haber7.com/super-lig/haber/3682480-amedsporu-kendi-sahasinda-ipten-ballet-aldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3682960-abdli-komutandan-carpici-iddia-cinden-uzayda-gizli-fuze-kalkani-testi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682963-daikin-turkiye-yetkili-servisler-zirvesini-kktcde-gerceklestirdi",
    "https://www.haber7.com/siyaset/haber/3682962-imamoglunun-ikinci-sahte-diplomasini-ilk-taniyan-belli-oldu-wikipedia",
-   "https://www.haber7.com/guncel/haber/3682964-istanbulun-hangi-ilcelerinde-kar-var-iste-tatil-olan-ilcelerde-son-durum"
+   "https://www.haber7.com/guncel/haber/3682964-istanbulun-hangi-ilcelerinde-kar-var-iste-tatil-olan-ilcelerde-son-durum",
+   "https://www.haber7.com/guncel/haber/3682966-freni-arizalanan-kamyonet-bariyere-carparak-havada-asili-kaldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2613,10 +2613,6 @@
   ]
  },
  "recent_titles": [
-  "diyarbakırda sahte yatırım sitesiyle vurgun",
-  "vincenzo montella yurt dışından beş ya da altı teklif aldım",
-  "aydında pamuğu toplamadan bırakılan tarla dikkat çekiyor",
-  "bursada emniyet kemeri denetimi kemerini arkadan takanlar da ceza yedi",
   "vietnamda feci ölümden saniyelerle kurtuluş kamerada",
   "maydanoz sanıp sofraya koymayın zehirli baldıran otu nasıl anlaşılır",
   "altında 25 haftanın zirvesi geçildi 10 aralıkta tüm dengeler değişebilir",
@@ -4112,6 +4108,10 @@
   "malatyada şarampole yuvarlanan hafif ticari araçtaki 2 kişi yaralandı",
   "türkiye ve yunanistan arasında siyasi diyalog toplantısı ankarada yapıldı",
   "efsane futbolcu zlatan ibrahimovic fedai oldu ünlü dizinin kadrosuna girdi",
-  "istanbulun hangi ilçelerinde kar var işte tatil olan ilçelerde son durum"
+  "istanbulun hangi ilçelerinde kar var işte tatil olan ilçelerde son durum",
+  "freni arızalanan kamyonet bariyere çarparak havada asılı kaldı",
+  "doğu libyadan türk vatandaşlarına vize ve ikamet ücreti muafiyeti",
+  "galatasaraydan açıklama süper kupaya talibiz",
+  "tesla şanghay fabrikasında 5 milyonuncu otomobil banttan indi"
  ]
 }
