@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emine-erdogandan-geleneksel-tip-kongrelerine-iliskin-paylasim-h1588408",
    "https://www.ensonhaber.com/devlet-bahceli-kadinlarimiz-milli-hayatin-esit-ve-saygin-mensuplaridir-h1588409",
    "https://www.ensonhaber.com/elazigda-8-yasinda-ustun-zekali-cikti-universite-ogrencilerinin-yapamadigi-sorulari-cozuyo-h1588410",
    "https://www.ensonhaber.com/super-lig-tarihinde-en-cok-galibiyet-alan-teknik-direktorler-belli-oldu-h1588411",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/gadi-eisenkot-yeni-hukumeti-kurdugunu-duyurdu-acil-bir-fren-yapmanin-zamani-geldi-h1588901",
    "https://www.ensonhaber.com/spkdan-yeni-adimlar-sermaye-piyasalarinda-seffaflik-ve-denetim-artiriliyor-h1588903",
    "https://www.ensonhaber.com/konyada-ozel-gereksinimli-cocuk-bakim-merkezinin-ihmali-nedeniyle-hayatini-kaybetti-h1588902",
-   "https://www.ensonhaber.com/gumuste-2027-tahminleri-yukselis-dalgasi-yeniden-baslayabilir-h1588904"
+   "https://www.ensonhaber.com/gumuste-2027-tahminleri-yukselis-dalgasi-yeniden-baslayabilir-h1588904",
+   "https://www.ensonhaber.com/istanbulda-gozler-tatil-haberindeydi-cocugu-yikayacagim-diyen-veli-cocugunu-okula-gonderdi-h1588905"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682379-fransa-filistini-savunan-akademisyeni-ulkeden-atti",
-   "https://www.haber7.com/dunya/haber/3682378-gizli-sivil-toplantiya-bomba-meksikada-karteller-cigirindan-cikti",
    "https://spor.haber7.com/super-lig/haber/3682380-seri-surecek-mi-basaksehir-fenerbahce-muhtemel-11ler",
    "https://www.haber7.com/medya/haber/3682382-kim-milyoner-olmak-isterde-ilk-soruda-elendi-soruya-itiraz-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682383-turkiyenin-dev-tunelinden-rekor-gecis-6-milyon-345-bin-arac-kullandi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3682810-sureyi-uzatmayin-solunuma-zarar-veriyor-nefes-acligi-yapiyor",
    "https://www.haber7.com/guncel/haber/3682813-meteoroloji-duyurdu-46-il-icin-son-dakika-uyarisi-kuvvetli-kar-yagisi-ve-firtinaya-dikkat",
    "https://www.haber7.com/guncel/haber/3682812-gebzede-metro-calismasinda-turbe-yikildi-icinden-cikan-gercek-sasirtti",
-   "https://www.haber7.com/dunya/haber/3682816-japonyada-patlama-sonrasi-gokyuzu-pembeye-dondu-o-anlar-kamerada"
+   "https://www.haber7.com/dunya/haber/3682816-japonyada-patlama-sonrasi-gokyuzu-pembeye-dondu-o-anlar-kamerada",
+   "https://www.haber7.com/guncel/haber/3682817-milyonlarca-magdur-icin-tarihi-reform-cagrisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682818-sirketin-sgk-borclarindan-dolayi-ust-duzey-yoneticilerin-sorumlulugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2592,11 +2592,6 @@
   ]
  },
  "recent_titles": [
-  "aralık ayının öne çıkan yapımları tivibuda",
-  "güngörende devrilen vinç 4 araca zarar verdi",
-  "kocaelide öldürdüğü iş arkadaşının cesedi bagajdayken kızlarıyla yemek yedi 508 bin tl harcadı",
-  "rekabet kurumundan vize şirketi vfs hakkında soruşturma hakim durumunu kötüye kullanma iddiası",
-  "yunanistanda devlet bilgi sistemlerine siber saldırı",
   "türksat 6a gençlerimizin eseri",
   "son dakika ziraat türkiye kupasında 4 büyüklerin rakipleri belli oldu",
   "cansevgililer suç örgütü çökertildi 75 şüpheli yakalandı",
@@ -4091,6 +4086,11 @@
   "abdulkadir selvi imamoğlu artık diplomalı olarak küresel güçlerin adamıdır",
   "japonyada patlama sonrası gökyüzü pembeye döndü o anlar kamerada",
   "milyonlarca mağdur için tarihi reform çağrısı",
-  "gümüşte 2027 tahminleri yükseliş dalgası yeniden başlayabilir"
+  "gümüşte 2027 tahminleri yükseliş dalgası yeniden başlayabilir",
+  "şirketin sgk borçlarından dolayı üst düzey yöneticilerin sorumluluğu",
+  "batı trakyada neler oluyor",
+  "istanbulda gözler tatil haberindeydi çocuğu yıkayacağım diyen veli çocuğunu okula gönderdi",
+  "windows xpnin efsane duvar kağıdı fotoğrafçısı charles orear hayatını kaybetti",
+  "üniversitelilerin tercihi daha 17"
  ]
 }
