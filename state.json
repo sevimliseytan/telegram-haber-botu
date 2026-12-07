@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kazakistanda-itfaiyeci-alevlerin-arasinda-kaldi-h1588485",
-   "https://www.ensonhaber.com/icisleri-bakanligindan-kuvvetli-yagis-ve-kar-uyarisi-h1588486",
    "https://www.ensonhaber.com/tarihe-gecmisti-lucas-torreiradan-paylasim-h1588487",
    "https://www.ensonhaber.com/trabzonspor-corum-fk-macina-hazir-h1588488",
    "https://www.ensonhaber.com/adanada-ucak-pervanesine-carparak-can-verdi-h1588489",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-site-yonetiminden-hatali-park-cezasi-odemeyenlerin-merkezi-sistemi-kesildi-h1588978",
    "https://www.ensonhaber.com/dunya-sampiyonu-emre-sakci-cinde-istiklal-marsimizi-dinletti-h1588979",
    "https://www.ensonhaber.com/aziz-yildirim-icin-yeniden-adaylik-iddiasi-h1588980",
-   "https://www.ensonhaber.com/universitelerde-biyometrik-yoklama-donemi-bitiyor-h1588981"
+   "https://www.ensonhaber.com/universitelerde-biyometrik-yoklama-donemi-bitiyor-h1588981",
+   "https://www.ensonhaber.com/istanbulda-kar-manzarasi-havadan-goruntulendi-h1588982",
+   "https://www.ensonhaber.com/kocaelisporun-yenilmezlik-serisi-6-maca-yukseldi-h1588983"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3682453-dogu-anadolunun-kultur-inanc-ve-dogasi-firatin-kutsal-izleri-rotasiyla-kesfediliyor",
    "https://www.haber7.com/siyaset/haber/3682454-mhpli-buyukataman-terorsuz-turkiye-ile-ic-cephemiz-saglamlasti",
    "https://www.haber7.com/siyaset/haber/3682455-akkadin-akademide-yeni-donem-perspektif-egitimleriyle-basladi",
    "https://www.haber7.com/dunya/haber/3682456-kktc-cumhurbaskani-irandaki-eit-18-zirvesine-katildi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3682885-borsa-istanbulda-264-milyar-tllik-geri-alim",
    "https://www.haber7.com/dunya/haber/3682886-lefkosada-yeni-meclis-tablosu-netlesti-ankaradan-yeni-hukumetle-yakin-istisare-mesaji",
    "https://spor.haber7.com/fenerbahce/haber/3682887-aziz-yildirimin-soyunma-odasinda-futbolculara-soyledigi-sozler-ortaya-cikti",
-   "https://www.haber7.com/siyaset/haber/3682888-gaziantep-kuzeysehirde-1000-konut-icin-basvurular-basliyor"
+   "https://www.haber7.com/siyaset/haber/3682888-gaziantep-kuzeysehirde-1000-konut-icin-basvurular-basliyor",
+   "https://www.haber7.com/yerel-secim/haber/3682889-baskan-altay-genclerle-bulustu-ak-parti-genclik-kampi-konyada-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2602,8 +2602,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçe başakşehir maçına hazır",
-  "bakan kurum aziz yıldırımla görüştü",
   "akomdan istanbul için kar yağışı uyarısı",
   "cafer mahiroğlu tek pişmanlığım bazı insanlara fazla değer vermek",
   "peskov miamideki g20 zirvesinde rus heyetine lavrov başkanlık edecek",
@@ -4101,6 +4099,8 @@
   "israil siber direktörlüğü başkanı internet artık güvenli değil",
   "üniversitelerde biyometrik yoklama dönemi bitiyor",
   "istanbulda kar manzarası havadan görüntülendi",
-  "demet şener 49 yaşında 55 kilo bir günde neler yediğini gösterdi"
+  "demet şener 49 yaşında 55 kilo bir günde neler yediğini gösterdi",
+  "başkan altay gençlerle buluştu ak parti gençlik kampı konyada başladı",
+  "kocaelisporun yenilmezlik serisi 6 maça yükseldi"
  ]
 }
