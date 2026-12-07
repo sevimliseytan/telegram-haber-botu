@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/palamut-ve-hamsinin-ardindan-istavrit-bollugu-basladi-kilosu-50-liraya-dustu-h1588627",
    "https://www.ensonhaber.com/komsulara-ihracat-26-milyar-dolari-asti-h1588628",
    "https://www.ensonhaber.com/hatayda-atla-denizde-kosarken-bir-anda-suya-uctu-o-anlar-kamerada-h1588629",
    "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-19500-h1588630",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/diyarbakirda-hapis-cezasiyla-aranan-109-kisi-yakalandi-h1589120",
    "https://www.ensonhaber.com/malatyada-sahte-alkol-operasyonu-3-gozalti-h1589121",
    "https://www.ensonhaber.com/hurmuz-bogazinda-mayina-carpan-3-tankerde-patlama-oldu-h1589122",
-   "https://www.ensonhaber.com/hatayda-silahli-saldiriya-ugrayan-otel-isletmecisi-yaralandi-h1589123"
+   "https://www.ensonhaber.com/hatayda-silahli-saldiriya-ugrayan-otel-isletmecisi-yaralandi-h1589123",
+   "https://www.ensonhaber.com/bursada-19-yasindaki-genc-kavgada-4-yerinden-bicaklandi-h1589124"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682575-kafe-ve-restoranlara-duzenlemeler-musteri-restorana-bardagiyla-gelecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682575-kafe-ve-restoranlara-duzenlemeler-musteriler-kendi-bardagiyla-gelecek",
    "https://www.haber7.com/guncel/haber/3682576-turkiyeden-kardes-ulkelerle-yeni-hazirlik-artik-kacinilmaz-diyerek-duyurdu",
    "https://www.haber7.com/guncel/haber/3682577-vurgun-yontemleri-desifre-oldu-fiyat-sisirme-oyunuyla-vatandasi-soydular",
    "https://www.haber7.com/dunya/haber/3682578-kktcde-halk-sandik-basinda",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683030-cumhurbaskani-erdogan-ctp-genel-baskani-incirliyi-kutladi",
    "https://spor.haber7.com/basketbol/haber/3683032-kartal-potada-deplasmanda-guldu",
    "https://spor.haber7.com/fenerbahce/haber/3683031-fenerbahceden-melissa-vargas-aciklamasi-iddialara-sert-tepki",
-   "https://www.haber7.com/guncel/haber/3683033-evinde-cikan-yangini-sondurmeye-calisirken-yaralandi"
+   "https://www.haber7.com/guncel/haber/3683033-evinde-cikan-yangini-sondurmeye-calisirken-yaralandi",
+   "https://spor.haber7.com/super-lig/haber/3683034-stanimir-stoilov-beraberlik-gercekci-bir-sonuc",
+   "https://www.haber7.com/resmi-ilanlar/haber/3682256-aksaray-sulh-hukuk-mahkemesi-hakimligi-satis-memurlugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2614,11 +2614,6 @@
   ]
  },
  "recent_titles": [
-  "islak mendil artık talep üzerine verilecek tek kullanımlık plastiklerde yeni dönem",
-  "gaziantepte araziye uçan yolcu otobüsünde 5 kişi yaralandı",
-  "gol krallarını geçti dusan vlahovicten süper başlangıç",
-  "manisada alacak meselesi nedeniyle tartıştığı arkadaşını öldürdü",
-  "galatasaray 2026daki 100 golünü attı",
   "ticaret bakanı ömer bolat palandöken ekonomi forumunda konuştu",
   "seta 500 analizini yayımladı almanyanın yeniden silahlanması",
   "erzurumda çocukların kar keyfi o anları bir muhabir gibi anlattı",
@@ -4113,6 +4108,11 @@
   "karakeçili belediye başkanı özçelik içişleri bakanlığınca görevden uzaklaştırıldı",
   "evinde çıkan yangını söndürmeye çalışırken yaralandı",
   "stanimir stoilov beraberlik gerçekçi bir sonuç",
-  "hatayda silahlı saldırıya uğrayan otel işletmecisi yaralandı"
+  "hatayda silahlı saldırıya uğrayan otel işletmecisi yaralandı",
+  "aksaray sulh hukuk mahkemesi hakimliği satış memurluğu",
+  "antalya 24 asliye ceza mahkemesi",
+  "espiye sulh hukuk mahkemesi",
+  "bursada 19 yaşındaki genç kavgada 4 yerinden bıçaklandı",
+  "hamit altıntop uefanın şikeyle mücadele kuruluna seçildi"
  ]
 }
