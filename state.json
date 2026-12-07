@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/orduda-luks-arac-alev-alev-yandi-h1588389",
    "https://www.ensonhaber.com/istanbulda-hafriyat-kamyonunda-yola-kunk-dustu-h1588390",
    "https://www.ensonhaber.com/antalyada-ters-donen-otomobilden-burnu-bile-kanamadan-cikti-h1588391",
    "https://www.ensonhaber.com/ordunun-yaylalari-beyaza-burundu-h1588392",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/mehmet-simsek-basimiza-gelmeyen-bir-tek-uzaylilarin-istilasi-kaldi-h1588882",
    "https://www.ensonhaber.com/amasyada-yilki-atlari-karla-kapli-yaylada-yiyecek-ararken-goruntulendi-h1588883",
    "https://www.ensonhaber.com/boluda-5-katli-apartmanda-yangin-cikti-h1588884",
-   "https://www.ensonhaber.com/bursada-yag-fabrikasinda-korkutan-yangin-h1588885"
+   "https://www.ensonhaber.com/bursada-yag-fabrikasinda-korkutan-yangin-h1588885",
+   "https://www.ensonhaber.com/gazzede-kisin-dorduncu-yili-cadirlarda-soguk-sel-ve-isinma-mucadelesi-h1588886"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682346-brezilya-devlet-baskani-lula-da-silvanin-trump-ve-netanyahu-mutlulugu",
-   "https://www.haber7.com/guncel/haber/3682347-maas-istemem-demisti-kahraman-bassavciya-32-yil-sonra-gazilik-unvani",
    "https://www.haber7.com/dunya/haber/3682348-cinde-tunelde-facia-cok-sayida-arac-mahsur-kaldi-26-kisi-hayatini-kaybetti",
    "https://www.haber7.com/seyahat/haber/3682349-sarikamis-kayak-merkezinde-sezon-renkli-goruntulerle-acildi",
    "https://www.haber7.com/guncel/haber/3682350-polis-ve-bekci-kiyafetlerinde-degisiklige-gidildi-yeni-duzenleme-resmi-gazetede",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3682788-universite-diploma-ve-akademik-itibar",
    "https://www.haber7.com/siyaset/haber/3682790-imamoglu-ekibinden-ekran-ambargosu-cezaevi-gercegini-acikladi-ortalik-karisti",
    "https://spor.haber7.com/spor/haber/3682789-aek-galatasaray-sampiyonlar-ligi-macinin-yayin-bilgileri-osimhen-oynayacak-mi",
-   "https://www.haber7.com/siyaset/haber/3682792-imamoglunun-diploma-kurgusu-coktu-ozgur-ozelin-goruntuleri-ortaya-cikti"
+   "https://www.haber7.com/siyaset/haber/3682792-imamoglunun-diploma-kurgusu-coktu-ozgur-ozelin-goruntuleri-ortaya-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682793-akaryakita-indirim-geliyor-fiyat-90-liranin-altina-dusecek",
+   "https://spor.haber7.com/trabzonspor/haber/3682794-mohamed-salah-sadece-4-oyuncunun-kirdigi-rekoru-8-saniyeyle-kacirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2591,14 +2591,6 @@
   ]
  },
  "recent_titles": [
-  "dusan vlahovic ayrılık iddialarına nokta koydu",
-  "rezai trumpın yenilgiyi kabul edecek cesareti yok",
-  "rusya savunma bakanlığıdan haftalık bilanço 4 yerleşim birimi kontrol altına alındı",
-  "merterde vinç devrildi faciadan dönüldü",
-  "numan kurtulmuştan komisyona katılmayan partilere çağrı 467 sadece bir sayı değil",
-  "milli elektrikli hızlı trende geri sayım 225 kilometre hızla gelecek yıl raylarda",
-  "türkiye komşularına 11 ayda 26 milyar dolarlık ihracat yaptı",
-  "muharrem ince sahalara geri döneceğim",
   "amedspordan gift orban haberlerine yalanlama geldi",
   "tekirdağda deniz 30 metre çekildi",
   "beşiktaşta derbi öncesi kendilerini uyaran kadına torpil attılar",
@@ -4090,6 +4082,14 @@
   "bursada yağ fabrikasında korkutan yangın",
   "gazzede kışın dördüncü yılı çadırlarda soğuk sel ve ısınma mücadelesi",
   "beşiktaşın golcüsü hyeongyu ohun muhabirle türkçe sohbeti",
-  "bakan kurumdan istanbullulara çağrı geç kalmadan uzlaşın gelin"
+  "bakan kurumdan istanbullulara çağrı geç kalmadan uzlaşın gelin",
+  "mohamed salah sadece 4 oyuncunun kırdığı rekoru 8 saniyeyle kaçırdı",
+  "spkdan şeffaflığı artıracak yeni adımlar yolda",
+  "brüksel üniversitesinin türkiyede ilgi duyduğu isimlerin ortak özelliği ne olabilir",
+  "dolar ve euroda haftanın ilk fiyatları",
+  "gazzede kış şartları hayatı zorlaştırıyor çadırlarda soğuk sel ve ısınma mücadelesi",
+  "rus şirket güvercinleri droneye dönüştürdüğünü iddia etti",
+  "imamoğluna ödevlerini ben götürdüm diyen özgür özelin 16 ziyarete de eli boş gittiği ortaya çıktı",
+  "yapay zeka şifreleri çözmeye başladı abd istihbaratı devreye girdi"
  ]
 }
