@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/basaksehirli-taraftarlardan-filistine-destek-h1588521",
-   "https://www.ensonhaber.com/gebze-belediyespor-istanbul-buyuksehir-belediyespora-sans-tanimadi-h1588522",
    "https://www.ensonhaber.com/var-devrede-basaksehir-fenerbahce-macinda-penalti-karari-h1588523",
    "https://www.ensonhaber.com/bolu-daginda-kar-yagisi-basladi-yesil-alanlar-beyaza-burundu-h1588524",
    "https://www.ensonhaber.com/varda-incelendi-basaksehirin-fenerbahce-macinda-golu-iptal-oldu-h1588525",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/fransiz-milyarder-hakim-karsisinda-10-yil-hapsi-istendi-h1589014",
    "https://www.ensonhaber.com/bu-bahar-baska-bahar-h1589015",
    "https://www.ensonhaber.com/eskisehirde-gasbettikleri-cep-telefonundaki-bankacilik-uygulamasiyla-442-bin-lira-harcadil-h1589016",
-   "https://www.ensonhaber.com/cia-direktoru-ratcliffe-ukrayna-kisi-atlatirsa-putin-masaya-oturmak-zorunda-kalabilir-h1589017"
+   "https://www.ensonhaber.com/cia-direktoru-ratcliffe-ukrayna-kisi-atlatirsa-putin-masaya-oturmak-zorunda-kalabilir-h1589017",
+   "https://www.ensonhaber.com/sivasta-buzlanma-kayan-otomobil-tunel-cikisinda-menfeze-uctu-h1589018",
+   "https://www.ensonhaber.com/microsoft-2026da-alti-urune-veda-etti-listede-windows-office-ve-xbox-da-var-h1589019"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682476-yilin-en-cok-konusulacak-telefonu-ortaya-cikti-iste-xiaomi-18in-performans-sonuclari",
    "https://www.haber7.com/seyahat/haber/3682478-bitliste-tabloluk-manzara-suphan-dagi-ve-otucu-kugular-arin-golunde-bulustu",
    "https://www.haber7.com/guncel/haber/3682477-kazada-yasamini-yitiren-berfinin-ailesi-cezaya-itiraz-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682479-abd-istihdaminda-surpriz-fren-fedin-plani-degisecek-mi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3682923-cekmekoyde-otomobil-motosiklete-carpti-2-kisi-yere-savruldu",
    "https://www.haber7.com/guncel/haber/3682925-kvkkdan-universitelere-net-uyari-biyometrik-veri-kullanimina-son-verilmeli",
    "https://www.haber7.com/seyahat/haber/3682924-tekirdagda-deniz-cekildi-kral-yolu-gun-yuzune-cikti",
-   "https://www.haber7.com/guncel/haber/3682926-harac-alamayinca-restorani-kursunladilar-2-saldiriya-hazirlanirken-yakalandilar"
+   "https://www.haber7.com/guncel/haber/3682926-harac-alamayinca-restorani-kursunladilar-2-saldiriya-hazirlanirken-yakalandilar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682928-turk-savunma-sanayisinden-tarihi-basari-5-sirketin-geliri-145-milyar-dolara-ulasti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2606,12 +2606,6 @@
   ]
  },
  "recent_titles": [
-  "ibb meclisinde 2 üye ak partiye geçti eski iyi partili 14 isim de ak partiye katıldı",
-  "manisada apartman bodrumunda yangın 3 kişi can verdi",
-  "rusyadan abdnin uzay adımlarına tepki dünyayı tehlikeli noktaya sürüklüyor",
-  "a milli kadın futbol takımı kameruna mağlup oldu",
-  "şehit ali kandemir son yolculuğuna uğurlandı eşinin ve çocuklarının vedası yürek dağladı",
-  "esh spor sordu okan buruktan leroy sane açıklaması",
   "ibb meclisinde siyasi dengeler değişti 2 üye ak partiye geçti",
   "lucas torreira benim için çok büyük gurur",
   "istanbulda tekstil atölyesinin duvarı çöktü 1 işçi yaralandı",
@@ -4105,6 +4099,12 @@
   "eskişehirde gasbettikleri cep telefonundaki bankacılık uygulamasıyla 442 bin lira harcadılar 2 tutuklama",
   "cia direktörü ratcliffe ukrayna kışı atlatırsa putin masaya oturmak zorunda kalabilir",
   "sivasta buzlanmada kayan otomobil tünel çıkışında menfeze uçtu",
-  "anne yarısının zeynepi burcu özberk karın keyfini çıkardı beğeni yağdı"
+  "anne yarısının zeynepi burcu özberk karın keyfini çıkardı beğeni yağdı",
+  "türk savunma sanayisinden tarihi başarı 5 şirketin geliri 145 milyar dolara ulaştı",
+  "izmirin deprem haritası şekilleniyor",
+  "rusyaya en çok borcu olan ülkeler açıklandı işte listede yer alan ülkeler",
+  "microsoft 2026da altı ürüne veda etti listede windows office ve xbox da var",
+  "gaziantepte kazada yaralanan 13 yaşındaki muhammed kurtarılamadı",
+  "a milli futbol takımının fikstürü belli oldu"
  ]
 }
