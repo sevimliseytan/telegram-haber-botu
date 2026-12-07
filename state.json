@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kayseride-tenis-dort-mevsim-devam-ediyor-h1588437",
    "https://www.ensonhaber.com/bursada-hastanede-iki-aile-arasindaki-kavga-anlari-kamerada-h1588438",
    "https://www.ensonhaber.com/istanbulda-parti-hoparlorunun-icine-uyusturucu-saklayan-supheli-tutuklandi-h1588439",
    "https://www.ensonhaber.com/bursada-damacana-yuklu-kamyon-zeytin-tarlasina-devrildi-h1588440",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/esra-bilgic-duz-saclarindan-vazgecti-h1588930",
    "https://www.ensonhaber.com/turkiye-kimlik-karti-ve-pasaport-ciplerini-yerli-imkanlarla-uretecek-h1588931",
    "https://www.ensonhaber.com/mardinde-kaza-yapan-araclar-hurdaya-dondu-h1588932",
-   "https://www.ensonhaber.com/17-il-merkezli-siber-suc-operasyonlarinda-221-supheli-yakalandi-h1588933"
+   "https://www.ensonhaber.com/17-il-merkezli-siber-suc-operasyonlarinda-221-supheli-yakalandi-h1588933",
+   "https://www.ensonhaber.com/mussolininin-torunu-gol-atti-lazio-taraftari-nazi-selami-verdi-h1588934"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3682416-emre-belozoglu-arda-turanin-prensini-istiyor-20-milyon-euro-detayi",
-   "https://www.haber7.com/kultur/haber/3682417-lezzet-noktasi-olarak-secilen-118-restoran-michelin-rehberi-2027-seckisine-girdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682418-palandoken-ekonomi-forumu-basladi-65-ulkeden-katilimci-erzurumda-bulustu",
    "https://www.haber7.com/guncel/haber/3682419-emine-erdogandan-dunya-kadin-haklari-gunu-paylasimi",
    "https://spor.haber7.com/super-lig/haber/3682421-basaksehir-fenerbahce-macina-yabanci-var",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/3sayfa/haber/3682852-konyada-11-yillik-kayip-dosyasi-cinayetle-cozuldu-2-supheli-hakkinda-karar",
    "https://www.haber7.com/guncel/haber/3682853-eyupsultanda-kar-nedeniyle-bir-arac-park-halindeki-bir-baska-araca-carpti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682848-cevdet-yilmaz-turkiye-yuzyili-hedeflerimize-guclu-adimlarla-ilerlemeye-devam-edecegiz",
-   "https://www.haber7.com/seyahat/haber/3682854-her-kayanin-kendi-adi-var-muglada-milyonlarca-yillik-kayalarin-arasinda-yasam"
+   "https://www.haber7.com/seyahat/haber/3682854-her-kayanin-kendi-adi-var-muglada-milyonlarca-yillik-kayalarin-arasinda-yasam",
+   "https://ekonomi.haber7.com/ekonomi/haber/3682855-kabine-bugun-toplaniyor-emekli-zammi-ve-asgari-ucret-masada",
+   "https://www.haber7.com/guncel/haber/3682856-muskin-utopyasi-insanligin-distopyasi-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2035,7 +2035,6 @@
    "https://www.mynet.com/magazin/timucin-esen-istanbul-u-terk-etmis-yillardir-bodrum-da-yasiyor-130100608500"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261130/sahte-gulumseme-ters-etki-yaratabilir-mutlulugu-azaltip-ofkeyi-artiriyor-1110699148.html",
    "https://anlatilaninotesi.com.tr/20261130/ozgur-ozelden-ekrem-imamoglu-aciklamasi-1110699926.html",
    "https://anlatilaninotesi.com.tr/20261130/super-lig-ve-1-lig-yayin-ihalesini-tamamlandi-5-sezon-icin-342-milyon-dolar--1110701132.html",
    "https://anlatilaninotesi.com.tr/20261130/netanyahudan-eisenkota-iran-teklifi-birkac-ay-daha-verin-isi-bitireyim-1110701305.html",
@@ -2534,7 +2533,8 @@
    "https://anlatilaninotesi.com.tr/20261207/ozel-gereksinimli-16-yasindaki-cocuk-bakimevinde-hayatini-kaybetti-7-personel-gozaltina-alindi-1110857361.html",
    "https://anlatilaninotesi.com.tr/20261207/imamogluna-ikinci-diploma-sorusturmasinda-3-kisi-ifadeye-cagrildi-1110857485.html",
    "https://anlatilaninotesi.com.tr/20261207/kvkk-kararini-acikladi-universiteleri-biyometrik-veri-kullanimi-icin-uyardi-1110857688.html",
-   "https://anlatilaninotesi.com.tr/20261207/eski-genelkurmay-baskani-sirskiy-ukrayna-ordusu-tukendi-egitim-kalitesi-dusuyor-1110857880.html"
+   "https://anlatilaninotesi.com.tr/20261207/eski-genelkurmay-baskani-sirskiy-ukrayna-ordusu-tukendi-egitim-kalitesi-dusuyor-1110857880.html",
+   "https://anlatilaninotesi.com.tr/20261207/alman-istihbarati-rusyadaki-askeri-hedeflerin-koordinatlarini-ukraynaya-iletmeyi-planliyor-1110858721.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2596,12 +2596,6 @@
   ]
  },
  "recent_titles": [
-  "macronburnham görüşmesi çaresizlikleri iktidarlarını kaybetmemek için her türlü maceraya atılmalarına yol açabilir",
-  "tüvtürkten yeni düzenleme şubatta başlayacak",
-  "abingiltere arasında yeni dönem güvenlikte işbirliği",
-  "akıllı telefon dünyasının triatlon şampiyonu honor x9e pro türkiyede",
-  "emre belözoğlu hocalık kariyerindeki 200 maçına çıkacak",
-  "suzukiden yılın son fırsatı vitara ve scross modellerinde takas ve nakit desteği",
   "yalçın koşukavaktan antalyaspor maçı öncesi açıklama",
   "akom istanbulda beklenen kar yağışı için saat verdi pazartesi ve salı günlerine dikkat",
   "abd ekonomisi kasımda beklenmedik şekilde 6 bin kişilik istihdam kaybetti fed kararını etkiler mi",
@@ -4095,6 +4089,12 @@
   "17 il merkezli siber suç operasyonlarında 221 şüpheli yakalandı",
   "her kayanın kendi adı var muğlada milyonlarca yıllık kayaların arasında yaşam",
   "kabine bugün toplanıyor emekli zammı ve asgari ücret masada",
-  "timuçin esen istanbulu terk etmiş yıllardır bodrumda yaşıyor"
+  "timuçin esen istanbulu terk etmiş yıllardır bodrumda yaşıyor",
+  "muskın ütopyası insanlığın distopyası mı",
+  "mussolininin torunu gol attı lazio taraftarı nazi selamı verdi",
+  "cevdet yılmaz 2027 yılı bütçesi dayanıklılık refah ve dönüşüm bütçesidir",
+  "istanbula kar yağdı araçlar yolda kaldı",
+  "eşref tek daha başlamadan transferi yaptı güller ve günahların avukatı geliyor",
+  "alman istihbaratı rusyadaki askeri hedeflerin koordinatlarını ukraynaya iletmeyi planlıyor"
  ]
 }
