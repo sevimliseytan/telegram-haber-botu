@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iran-baris-teklifi-hala-masada-h1588709",
-   "https://www.ensonhaber.com/esrar-icmek-kanser-yapiyor-h1588710",
-   "https://www.ensonhaber.com/eskisehirde-egzozundan-siyah-duman-sacan-arac-trafikte-ilerledi-h1588711",
-   "https://www.ensonhaber.com/sanliurfada-durdurulan-otomobilde-35-kilo-esrar-yakalandi-h1588712",
    "https://www.ensonhaber.com/turkiyede-calisanlarin-yuzde-42si-ilk-uc-ayda-isten-ayriliyor-h1588713",
    "https://www.ensonhaber.com/karabukte-ac-kurtlar-yerlesim-yerinde-dehset-sacti-kopegi-kacirip-telef-etti-h1588714",
    "https://www.ensonhaber.com/orman-bakanligi-tek-tek-acikladi-sofralardaki-hile-listesi-kabardi-h1588715",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/istanbulda-balikci-teknesi-alabora-oldu-1-olu-1-kayip-h1589202",
    "https://www.ensonhaber.com/aof-sonuc-ekrani-2026-guz-donemi-vize-sonuclari-sorgulama-h1589203",
    "https://www.ensonhaber.com/nvidia-yatirimcisindan-jensen-huang-ve-yonetim-kuruluna-dava-h1589204",
-   "https://www.ensonhaber.com/istanbulda-baraj-doluluk-orani-yuzde-74e-yukseldi-h1589205"
+   "https://www.ensonhaber.com/istanbulda-baraj-doluluk-orani-yuzde-74e-yukseldi-h1589205",
+   "https://www.ensonhaber.com/cevdet-yilmazdan-emekli-maasi-aciklamasi-secim-tartismalarina-baglanmamali-h1589206",
+   "https://www.ensonhaber.com/hatayda-masaj-salonunda-kitaplik-gorunumlu-gizli-fuhus-bolmesi-ortaya-cikarildi-h1589207",
+   "https://www.ensonhaber.com/melissa-vargasla-ilgili-canli-yayinda-tepki-ceken-sakatlik-sakasi-h1589208",
+   "https://www.ensonhaber.com/bursada-hareket-halindeyken-alev-alan-tir-yandi-h1589209"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682631-bakan-uraloglundan-kanal-7-canli-yayininda-onemli-aciklamalar",
-   "https://www.haber7.com/guncel/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682642-hava-yolu-yolcu-sayisi-11-ayda-2347-milyona-ulasti",
    "https://www.haber7.com/guncel/haber/3682644-turkiyede-yetistiler-kirgizistanin-gelecegine-yon-veriyorlar",
    "https://www.haber7.com/guncel/haber/3682643-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu",
    "https://www.haber7.com/guncel/haber/3682182-depremler-turkiye-haritasini-degistirdi-iste-her-ilden-goc-alan-bolgeler",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/fenerbahce/haber/3683090-fenerbahce-nasil-kurtulur-taraftarin-cilesi",
    "https://www.haber7.com/yasam/haber/3683092-yemek-sonrasi-tuketin-vucuda-ilac-gibi-geliyor-aninda-etki-ediyor",
    "https://www.haber7.com/guncel/haber/3683093-turkiyenin-konustugu-cinayet-bir-sehir-teyakkuzda-ihalar-havalandi-yollar-kapandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683094-borsa-gune-yukselisle-basladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683094-borsa-gune-yukselisle-basladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683095-arac-plakalarinda-yeni-donem-hepsi-bedavaya-yenilenecek",
+   "https://www.haber7.com/otomobil/haber/3683096-fiat-fastback-ve-grizzly-icin-test-surusu-firsati-iste-fiyatlari-ve-kampanya-detaylari",
+   "https://www.haber7.com/medya/haber/3683099-evlilikte-para-sorumluluk-ve-beklentilerin-iliskileri-nasil-etkiledigi-ulkede-hayatta"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2049,7 +2049,8 @@
    "https://www.mynet.com/magazin/selin-turkmen-in-gq-odul-torenine-damga-vurdu-gogus-detayi-dikkat-cekti-130100608548",
    "https://www.mynet.com/magazin/uzak-sehir-76-bolume-nare-ve-ates-damgasi-bir-anda-dudaklarina-yapisti-130100608557",
    "https://www.mynet.com/magazin/meryem-uzerli-senin-durusun-yok-mu-diyen-arkadasini-anlatti-akla-o-poz-geldi-130100608560",
-   "https://www.mynet.com/magazin/cemre-baysel-ve-emirhan-topcu-ayrildi-mi-birbirlerini-sildiler-130100608563"
+   "https://www.mynet.com/magazin/cemre-baysel-ve-emirhan-topcu-ayrildi-mi-birbirlerini-sildiler-130100608563",
+   "https://www.mynet.com/magazin/ulas-tuna-astepe-den-salah-esprisi-trabzon-da-kimse-yuzume-bakmiyor-130100608566"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261201/canakkale-bogazinda-gemi-trafigi-arizalanan-gemi-nedeniyle-cift-yonlu-askiya-alindi-1110725117.html",
@@ -2620,12 +2621,6 @@
   ]
  },
  "recent_titles": [
-  "manisa fk  bandırmaspor maçında gol sesi çıkmadı",
-  "başakşehir  fenerbahçe maçının ilk 11leri",
-  "kırıkkalenin karakeçili belediye başkanı hüseyin özçelik ve iki yakını tutuklandı",
-  "bakanlık harita paylaşıp vatandaşları uyardı 6 ilde kuvvetli kar var",
-  "jose mourinhodan arda güler sözleri övgülerime ihtiyacı yok",
-  "rusya savunma bakanlığı ukraynanın savunma sanayisine elektrik sağlayan trafo merkezleri vuruldu",
   "ünlü milyarderden yapay zeka uyarısı durdurmazsak yok olacağız",
   "chelsea 10 kişilik liverpoolu fena dağıttı",
   "yunanistan düğmeye bastı yeni enerji kaynakları için harekete geçti",
@@ -4119,6 +4114,12 @@
   "istanbulda baraj doluluk oranı yüzde 74e yükseldi",
   "cevdet yılmazdan emekli maaşı açıklaması seçim tartışmalarına bağlanmamalı",
   "hatayda masaj salonunda kitaplık görünümlü gizli fuhuş bölmesi ortaya çıkarıldı",
-  "melissa vargasla ilgili canlı yayında tepki çeken sakatlık şakası"
+  "melissa vargasla ilgili canlı yayında tepki çeken sakatlık şakası",
+  "evlilikte para sorumluluk ve beklentilerin ilişkileri nasıl etkilediği ülkede hayatta",
+  "son dakika gazeteci veyis ateş hakkında flaş gelişme",
+  "çalıntı motosiklet iddiası kanlı bitti arkadan çarptığı sürücü hayatını kaybetti",
+  "evde çıkan yangında ölenlerin sayısı 3 oldu",
+  "bursada hareket halindeyken alev alan tır yandı",
+  "ulaş tuna astepeden salah esprisi trabzonda kimse yüzüme bakmıyor"
  ]
 }
