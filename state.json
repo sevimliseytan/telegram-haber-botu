@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-eski-erkek-arkadasi-tarafindan-darbedilen-kadin-yaralandi-h1588849",
    "https://www.ensonhaber.com/boluda-bekcilerin-suphelendigi-sahsin-uzerinden-uyusturucu-cikti-h1588850",
    "https://www.ensonhaber.com/ankarada-tirla-aydinlatma-direklerine-carpan-surucu-yakalandi-h1588851",
    "https://www.ensonhaber.com/genc-oyuncu-helin-elverenin-derin-dekolteli-elbisesi-olay-oldu-h1588852",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/tuzlu-kahvenin-aybukesi-meger-evliymis-iste-mustakbel-esi-h1589343",
    "https://www.ensonhaber.com/susuz-yaz-dizisi-hakkinda-inceleme-baslatildi-h1589344",
    "https://www.ensonhaber.com/sanliurfada-alisveris-merkezindeki-depoda-cikan-yanginda-2-kisi-dumandan-etkilendi-h1589345",
-   "https://www.ensonhaber.com/istanbul-havalimaninda-teksi-ucretini-odemeyen-yabanci-uyruklu-yolcu-deport-edildi-h1589346"
+   "https://www.ensonhaber.com/istanbul-havalimaninda-teksi-ucretini-odemeyen-yabanci-uyruklu-yolcu-deport-edildi-h1589346",
+   "https://www.ensonhaber.com/lamine-yamal-ehliyet-sinavini-4-kez-gecemedi-akillara-arda-guler-geldi-h1589347"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3682247-istanbul-18-agir-ceza-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682244-sakarya-4-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3681955-nigde-1-asliye-hukuk-mahkemesi-hakimligi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682740-trumptan-fede-cagri-buyuk-faiz-indirimine-ihtiyac-var",
    "https://www.haber7.com/guncel/haber/3682768-uskudarda-korku-dolu-anlar-arac-alev-alev-yandi",
    "https://www.haber7.com/guncel/haber/3682769-1-yasindaki-bebek-besiginde-olu-olarak-bulundu",
    "https://www.haber7.com/guncel/haber/3682770-kahramanmarasta-kaybolan-kisi-araniyor",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/galatasaray/haber/3683258-galatasaray-u19-kavga-cikan-macta-aek-karsisinda-2-0dan-dondu",
    "https://www.haber7.com/guncel/haber/3683259-samsunda-motosiklet-ve-motorkuryelerin-trafige-cikisi-kisitlandi",
    "https://www.haber7.com/guncel/haber/3683260-susuz-yaz-dizisi-hakkinda-inceleme-baslatildi",
-   "https://www.haber7.com/guncel/haber/3683212-kayseride-2-dagci-mahsur-kaldi-kurtarma-calismasindan-aci-haber-geldi"
+   "https://www.haber7.com/guncel/haber/3683212-kayseride-2-dagci-mahsur-kaldi-kurtarma-calismasindan-aci-haber-geldi",
+   "https://www.haber7.com/dunya/haber/3683261-tahranda-ucuslara-gecici-kisitlama",
+   "https://www.haber7.com/medya/haber/3683262-yillar-gectikce-evlilikte-sevgi-ve-ilginin-neden-azaldigi-ulkede-hayatta-ele-alinacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683263-ab-ulkelerinin-ar-ge-harcamalari-gecen-yil-422-milyar-avroya-yukseldi",
+   "https://www.haber7.com/egitim/haber/3683264-imam-hatipli-ogrencilere-togg-mujdesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2062,7 +2062,6 @@
    "https://www.mynet.com/magazin/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-130100608593"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/ukraynadan-yolcu-otobusune-iha-saldirisi-3-olu-1110733806.html",
    "https://anlatilaninotesi.com.tr/20261201/peskov-rusya-avrupanin-ukrayna-konusundaki-tutumunu-anlamak-icin-temas-bekliyor-1110733923.html",
    "https://anlatilaninotesi.com.tr/20261201/trafik-sigortasinda-yeni-donem-kazadan-sonra-bekleyis-kisaliyor-1110734024.html",
    "https://anlatilaninotesi.com.tr/20261201/streeting-nato-ingiltereden-2030a-kadar-savasa-hazir-olmasini-istiyor-1110734238.html",
@@ -2561,7 +2560,8 @@
    "https://anlatilaninotesi.com.tr/20261208/meteorolojiden-yarin-sabah-icin-uyari-kar-firtinayla-birlikte-gelecek-1110890121.html",
    "https://anlatilaninotesi.com.tr/20261208/istanbul-valiliginden-kritik-lodos-uyarisi-hizi-50-kilometreyi-bulacak-1110890372.html",
    "https://anlatilaninotesi.com.tr/20261208/kanadada-m-cicegi-alarmi-torontoda-salgin-ilan-edildi-1110890503.html",
-   "https://anlatilaninotesi.com.tr/20261208/ocasio-cortez-schumerin-koltugu-icin-2028de-senatoya-aday-olacak-1110890879.html"
+   "https://anlatilaninotesi.com.tr/20261208/ocasio-cortez-schumerin-koltugu-icin-2028de-senatoya-aday-olacak-1110890879.html",
+   "https://anlatilaninotesi.com.tr/20261208/putin-rusyanin-gsyihsi-ucuncu-ceyrekte-yuzde-1-oraninda-buyudu-1110891366.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2634,10 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "otomobil devinden müjde 2027de geliyor ortalığı kasıp kavuracak",
-  "hollandada 1300 genç mevlana camisinde sabah namazında buluştu",
-  "nurseli idizden neşei muhabbette bir ilk",
-  "gündüz gece giresun ve aksaraydan renkli görüntülerle kanal 7de",
   "2027de yeni dönem başlıyor ak partiden kapsamlı reform hazırlığı",
   "trabzonsporun güncel borcu açıklandı yönetim ibra edildi yeni sponsor duyuruldu",
   "adanada doğum günü sürpriziyle bindiği uçağın pervanesine çarptı hayatını kaybetti",
@@ -4133,6 +4129,10 @@
   "kayseride 2 dağcı mahsur kaldı kurtarma çalışmasından acı haber geldi",
   "ab ülkelerinin arge harcamaları geçen yıl 422 milyar avroya yükseldi",
   "imam hatipli öğrencilere togg müjdesi",
-  "istanbul havalimanında teksi ücretini ödemeyen yabancı uyruklu yolcu deport edildi"
+  "istanbul havalimanında teksi ücretini ödemeyen yabancı uyruklu yolcu deport edildi",
+  "lamine yamal ehliyet sınavını 4 kez geçemedi akıllara arda güler geldi",
+  "rusyadan almanyaya istihbarat tepkisi bunun sonuçları olacak",
+  "putin rusyanın gsyihsi üçüncü çeyrekte yüzde 1 oranında büyüdü",
+  "istanbul havalimanını karıştırdı taksi ücretini ödemedi polise saldırdı"
  ]
 }
