@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-kar-yagisi-etkili-oluyor-37111-h1588865",
-   "https://www.ensonhaber.com/super-ligde-sampiyonluk-yarisinda-son-durum-83687-h1588866",
    "https://www.ensonhaber.com/ekvadoru-el-nino-kaynakli-sel-vurdu-9-olu-h1588867",
    "https://www.ensonhaber.com/kayseride-komsu-iki-dukkan-kursunlandi-h1588868",
    "https://www.ensonhaber.com/dunyanin-en-dayanikli-hayvanlarindan-biri-marsta-1000-yildan-fazla-hayatta-kalabilir-h1588869",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/anlasma-saglandi-mercedes-calisanlari-ayni-maasla-daha-fazla-calisacak-h1589360",
    "https://www.ensonhaber.com/bm-son-2-yilda-yaklasik-4-milyon-suriyeli-evine-dondu-h1589361",
    "https://www.ensonhaber.com/lask-teknik-direktoru-kuhbauerden-mason-greenwood-vurgusu-h1589362",
-   "https://www.ensonhaber.com/kayseride-zirve-tirmanisi-donusunde-rahatsizlanan-dagci-oldu-h1589363"
+   "https://www.ensonhaber.com/kayseride-zirve-tirmanisi-donusunde-rahatsizlanan-dagci-oldu-h1589363",
+   "https://www.ensonhaber.com/istanbulda-annesinin-balkondan-dusurdugu-bebek-hayatini-kaybetti-h1589364",
+   "https://www.ensonhaber.com/manisada-traktore-arkadan-carpan-otomobilin-surucusu-oldu-h1589365"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3682789-aek-galatasaray-sampiyonlar-ligi-macinin-yayin-bilgileri-osimhen-oynayacak-mi",
-   "https://www.haber7.com/siyaset/haber/3682792-imamoglunun-diploma-kurgusu-coktu-ozgur-ozelin-goruntuleri-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3682793-akaryakita-indirim-geliyor-fiyat-90-liranin-altina-dusecek",
    "https://spor.haber7.com/trabzonspor/haber/3682794-mohamed-salah-sadece-4-oyuncunun-kirdigi-rekoru-8-saniyeyle-kacirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682795-spkdan-seffafligi-artiracak-yeni-adimlar-yolda",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683271-ikinci-dunya-savasindan-bu-yana-bir-ilk-almanyadan-ezber-bozan-haber-az-once-geldi",
    "https://www.haber7.com/dunya/haber/3683273-abden-suriye-mesaji-baglari-derinlestirmede-kararliyiz",
    "https://www.haber7.com/dunya/haber/3683275-yahudiler-ve-rumlardan-turkiyeye-karsi-ortak-hamle",
-   "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi"
+   "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi",
+   "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgileri-iste-fb-sampiyonlar-ligi-takvimi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683278-fide-sektorunde-milyonluk-ceza-16-sirket-ve-birlige-814-milyon-lira-yaptirim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2634,10 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "netanyahunun son çırpınışları muhalefet vekillerinin ailelerini arıyor",
-  "rafael leaodan ronaldinho paylaşımı geldi",
-  "mehmet ali erbil kızı yasmine 321 bin tllik çanta aldı",
-  "çölde bulduğu taş servet değerinde çıktı 53 milyon dolara satıldı",
   "adanada doğum günü için havalanmıştı uçak pervanesi canından etti",
   "milli sporcu emre sakcı altın madalyanın sahibi oldu",
   "rıdvan dilmenden ses getirecek galatasaray iddiası 2 kez tekrarladı",
@@ -4133,6 +4129,10 @@
   "lask teknik direktörü kühbauerden mason greenwood vurgusu",
   "kayseride zirve tırmanışı dönüşünde rahatsızlanan dağcı öldü",
   "istanbulda annesinin balkondan düşürdüğü bebek hayatını kaybetti",
-  "karlı ve buzlu havada düşmemenin sırrı penguen yürüyüşünde saklı"
+  "karlı ve buzlu havada düşmemenin sırrı penguen yürüyüşünde saklı",
+  "fide sektöründe milyonluk ceza 16 şirket ve birliğe 814 milyon lira yaptırım",
+  "israil takımından türk hocaya teklif anında cevap verdi",
+  "batmanda yolda obruk oluştu bulvar trafiğe kapatıldı",
+  "manisada traktöre arkadan çarpan otomobilin sürücüsü öldü"
  ]
 }
