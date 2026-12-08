@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyede-calisanlarin-yuzde-42si-ilk-uc-ayda-isten-ayriliyor-h1588713",
    "https://www.ensonhaber.com/karabukte-ac-kurtlar-yerlesim-yerinde-dehset-sacti-kopegi-kacirip-telef-etti-h1588714",
    "https://www.ensonhaber.com/orman-bakanligi-tek-tek-acikladi-sofralardaki-hile-listesi-kabardi-h1588715",
    "https://www.ensonhaber.com/halepte-turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-acildi-h1588716",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/cevdet-yilmazdan-emekli-maasi-aciklamasi-secim-tartismalarina-baglanmamali-h1589206",
    "https://www.ensonhaber.com/hatayda-masaj-salonunda-kitaplik-gorunumlu-gizli-fuhus-bolmesi-ortaya-cikarildi-h1589207",
    "https://www.ensonhaber.com/melissa-vargasla-ilgili-canli-yayinda-tepki-ceken-sakatlik-sakasi-h1589208",
-   "https://www.ensonhaber.com/bursada-hareket-halindeyken-alev-alan-tir-yandi-h1589209"
+   "https://www.ensonhaber.com/bursada-hareket-halindeyken-alev-alan-tir-yandi-h1589209",
+   "https://www.ensonhaber.com/kutahyada-domuz-avinda-korku-dolu-anlar-yarali-domuz-avciya-saldirdi-h1589210"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682644-turkiyede-yetistiler-kirgizistanin-gelecegine-yon-veriyorlar",
-   "https://www.haber7.com/guncel/haber/3682643-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu",
-   "https://www.haber7.com/guncel/haber/3682182-depremler-turkiye-haritasini-degistirdi-iste-her-ilden-goc-alan-bolgeler",
-   "https://www.haber7.com/dunya/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye",
    "https://www.haber7.com/guncel/haber/3682647-turkiye-diyanet-vakfindan-fon-aciklamasi",
    "https://www.haber7.com/guncel/haber/3682646-izmirde-kontrolden-cikan-belediye-otobusu-duvari-asip-asagi-uctu",
    "https://www.haber7.com/seyahat/haber/3682645-izmirde-arkeolojik-kesif-st-jean-kilisesinde-tarihi-degistirecek-bulgular-ortaya-cikti",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683094-borsa-gune-yukselisle-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683095-arac-plakalarinda-yeni-donem-hepsi-bedavaya-yenilenecek",
    "https://www.haber7.com/otomobil/haber/3683096-fiat-fastback-ve-grizzly-icin-test-surusu-firsati-iste-fiyatlari-ve-kampanya-detaylari",
-   "https://www.haber7.com/medya/haber/3683099-evlilikte-para-sorumluluk-ve-beklentilerin-iliskileri-nasil-etkiledigi-ulkede-hayatta"
+   "https://www.haber7.com/medya/haber/3683099-evlilikte-para-sorumluluk-ve-beklentilerin-iliskileri-nasil-etkiledigi-ulkede-hayatta",
+   "https://www.haber7.com/guncel/haber/3683097-son-dakika-gazeteci-veyis-ates-hakkinda-flas-gelisme",
+   "https://www.haber7.com/guncel/haber/3683101-calinti-motosiklet-iddiasi-kanli-bitti-arkadan-carptigi-surucu-hayatini-kaybetti",
+   "https://www.haber7.com/guncel/haber/3683100-evde-cikan-yanginda-olenlerin-sayisi-3-oldu",
+   "https://spor.haber7.com/galatasaray/haber/3683102-okan-buruk-konusurken-kahkaha-atti-provoke-eden-aekdan-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2621,12 +2621,6 @@
   ]
  },
  "recent_titles": [
-  "ünlü milyarderden yapay zeka uyarısı durdurmazsak yok olacağız",
-  "chelsea 10 kişilik liverpoolu fena dağıttı",
-  "yunanistan düğmeye bastı yeni enerji kaynakları için harekete geçti",
-  "formula 1 abu dabi grand prixsinde pole pozisyonu isack hadjarın",
-  "cüneyt özdemirin mini etek eleştirisine seda selekten tepki hadsiz",
-  "erzincanspordan türkiye kupasındaki fenerbahçe maçını erzincanda oynama talebi",
   "mersin açıklarında arızalanan teknede mahsur kalan 2 kişi kurtarıldı",
   "alanya belediyespor galatasarayı mağlup etti",
   "tügva istanbul minikler atletizm şampiyonasında 600 sporcu yarıştı",
@@ -4120,6 +4114,12 @@
   "çalıntı motosiklet iddiası kanlı bitti arkadan çarptığı sürücü hayatını kaybetti",
   "evde çıkan yangında ölenlerin sayısı 3 oldu",
   "bursada hareket halindeyken alev alan tır yandı",
-  "ulaş tuna astepeden salah esprisi trabzonda kimse yüzüme bakmıyor"
+  "ulaş tuna astepeden salah esprisi trabzonda kimse yüzüme bakmıyor",
+  "okan buruk konuşurken kahkaha attı provoke eden aekdan çıktı",
+  "diğer ekmekleri arkada bıraktı en sağlıklısı seçildi 1 dilim bile",
+  "kütahyada domuz avında korku dolu anlar yaralı domuz avcıya saldırdı",
+  "xiaomi 18 tanıtım tarihi belli oldu iki adet 200 mp kamerayla geliyor",
+  "tom cruise beş yıl sonra altın küreye yeniden aday gösterildi",
+  "şırnakta yağmur yerini kara bıraktı"
  ]
 }
