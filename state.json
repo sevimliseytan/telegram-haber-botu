@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3682810-sureyi-uzatmayin-solunuma-zarar-veriyor-nefes-acligi-yapiyor",
-   "https://www.haber7.com/guncel/haber/3682813-meteoroloji-duyurdu-46-il-icin-son-dakika-uyarisi-kuvvetli-kar-yagisi-ve-firtinaya-dikkat",
-   "https://www.haber7.com/guncel/haber/3682812-gebzede-metro-calismasinda-turbe-yikildi-icinden-cikan-gercek-sasirtti",
    "https://www.haber7.com/dunya/haber/3682816-japonyada-patlama-sonrasi-gokyuzu-pembeye-dondu-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3682817-milyonlarca-magdur-icin-tarihi-reform-cagrisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682818-sirketin-sgk-borclarindan-dolayi-ust-duzey-yoneticilerin-sorumlulugu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3683287-polisten-kacarken-kanala-dustu-yaya-olarak-da-kacamadi",
    "https://spor.haber7.com/futbol/haber/3683288-dietmar-kuhbauer-fenerbahceye-karsi-dikkatli-olmaliyiz",
    "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-1-olu-18-yarali",
-   "https://www.haber7.com/guncel/haber/3683289-abdnin-yeni-yaptirim-listesi-ortaya-cikti-iste-kara-listeye-alinanlar"
+   "https://www.haber7.com/guncel/haber/3683289-abdnin-yeni-yaptirim-listesi-ortaya-cikti-iste-kara-listeye-alinanlar",
+   "https://www.haber7.com/guncel/haber/3683291-ankara-merkezli-19-ilde-dolandiricilik-operasyonu-33-gozalti",
+   "https://www.haber7.com/dunya/haber/3683290-ermenistandan-turkiye-aciklamasi-sinirda-tarihi-hareketlilik-resmen-ilan-ettiler",
+   "https://www.haber7.com/dunya/haber/3683292-iran-son-dakika-duyurdu-abdye-ait-cok-sayida-hava-araci-dusuruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2062,7 +2062,6 @@
    "https://www.mynet.com/magazin/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-130100608593"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/maduronun-alikonuldugu-gece-oglu-yasananlari-anlatti-bence-babami-uldurduler-1110737751.html",
    "https://anlatilaninotesi.com.tr/20261202/abdde-camiyi-havaya-ucurma-tehdidi-fbi-harekete-gecti-1110738038.html",
    "https://anlatilaninotesi.com.tr/20261202/adli-tip-uzmani-prof-dr-sevki-sozen-dis-muayenede-hicbir-iz-yoktu-cinayeti-otopsi-ortaya-cikardi-1110738214.html",
    "https://anlatilaninotesi.com.tr/20261202/ayin-milyarlarca-yildir-sakladigi-sir-ortaya-cikti-bilim-insanlari-devasa-bir-gizemli-yapiya-dair-1110738383.html",
@@ -2561,7 +2560,8 @@
    "https://anlatilaninotesi.com.tr/20261208/pakistandan-afganistana-hava-saldirisi-36dan-fazla-militanin-olduruldugu-aciklandi-1110893850.html",
    "https://anlatilaninotesi.com.tr/20261208/bmden-yapay-zeka-uyarisi-su-kaynaklari-uzerindeki-baski-artiyor-1110889903.html",
    "https://anlatilaninotesi.com.tr/20261208/bitliste-yolcu-otobusu-kazasi-olu-ve-yaralilar-var-1110894366.html",
-   "https://anlatilaninotesi.com.tr/20261208/misirli-uzman-ukraynadaki-savasi-uzatmak-rusya-ile-dogrudan-catisma-riskini-artiriyor-1110894504.html"
+   "https://anlatilaninotesi.com.tr/20261208/misirli-uzman-ukraynadaki-savasi-uzatmak-rusya-ile-dogrudan-catisma-riskini-artiriyor-1110894504.html",
+   "https://anlatilaninotesi.com.tr/20261208/ingiltere-savunma-bakani-londranin-kaliningradi-ele-gecirme-gibi-bir-plani-yok-1110895146.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2634,8 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "samsunda polis aracının da karıştığı 3 araçlı zincirleme kaza 1 polis yaralandı",
-  "sadece diploma değil öğrencilik de sahte imamoğlu diye biri yoktu okulun adı o değildi",
   "otomotivde 11 aylık ihracat 3859 milyar dolar oldu",
   "putin hasımlarımız rusyayı ezmeye çalışıyor bu asla olmadı ve olmayacak",
   "otomobilin bagajında 35 kilo esrar bulundu sürücü tutuklandı",
@@ -4133,6 +4131,8 @@
   "mısırlı uzman ukraynadaki savaşı uzatmak rusya ile doğrudan çatışma riskini artırıyor",
   "abdnin yeni yaptırım listesi ortaya çıktı işte kara listeye alınanlar",
   "ankara merkezli 19 ilde dolandırıcılık operasyonu 33 gözaltı",
-  "ermenistandan türkiye açıklaması sınırda tarihi hareketlilik resmen ilan ettiler"
+  "ermenistandan türkiye açıklaması sınırda tarihi hareketlilik resmen ilan ettiler",
+  "iran son dakika duyurdu abdye ait çok sayıda hava aracı düşürüldü",
+  "ingiltere savunma bakanı londranın kaliningradı ele geçirme gibi bir planı yok"
  ]
 }
