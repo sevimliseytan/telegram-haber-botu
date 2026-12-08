@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktasin-golcusu-hyeon-gyu-ohun-muhabirle-turkce-sohbeti-h1588887",
-   "https://www.ensonhaber.com/rus-sirket-guvercinleri-droneye-donusturdugunu-iddia-etti-h1588889",
-   "https://www.ensonhaber.com/imamogluna-odevlerini-ben-goturdum-diyen-ozgur-ozelin-16-ziyarete-de-eli-bos-gittigi-ortay-h1588888",
    "https://www.ensonhaber.com/yapay-zeka-sifreleri-cozmeye-basladi-abd-istihbarati-devreye-girdi-h1588890",
    "https://www.ensonhaber.com/adanada-kacak-tutun-operasyonu-cekiciden-3-ton-850-kilogram-kacak-tutun-cikti-h1588891",
    "https://www.ensonhaber.com/eski-bir-havuzla-ise-basladi-14-yilda-gecim-kaynagina-donusturdu-h1588892",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/uefa-gore-verdi-omar-artan-tarihe-gececek-h1589382",
    "https://www.ensonhaber.com/trabzonspor-jablonec-macini-john-brooks-yonetecek-h1589383",
    "https://www.ensonhaber.com/arsenalda-declan-ricein-sozlesmesi-yenilendi-h1589384",
-   "https://www.ensonhaber.com/a-milli-kadin-hentbol-takiminda-david-ginesta-montes-donemi-son-buldu-h1589385"
+   "https://www.ensonhaber.com/a-milli-kadin-hentbol-takiminda-david-ginesta-montes-donemi-son-buldu-h1589385",
+   "https://www.ensonhaber.com/besiktas-bayer-leverkusen-maci-hazirliklarina-basladi-h1589386",
+   "https://www.ensonhaber.com/aksarayda-hava-sicakliginin-eksi-8-dereceye-dustu-yeniden-kar-yagisi-basladi-h1589387",
+   "https://www.ensonhaber.com/genclerbirligi-yonetimi-anitkabiri-ziyaret-etti-h1589388"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682802-apple-watchta-buyuk-tehlike-konusmalari-dinliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682805-alti-sifir-atmak",
-   "https://www.haber7.com/guncel/haber/3682804-buyukcekmecede-karda-kayan-arac-kaza-yapti",
    "https://www.haber7.com/guncel/haber/3682806-igdirda-saskina-ceviren-olay-ac-kalan-kurt-kebapciya-girdi",
    "https://spor.haber7.com/galatasaray/haber/3682807-okan-buruktan-rakiplerine-buyuk-ustunluk",
    "https://www.haber7.com/guncel/haber/3682808-21-milyar-tllik-dolandiricilik-operasyonunda-14-supheli-daha-adliyede",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/siyaset/haber/3683282-erdogan-sara-ile-telefonda-gorustu",
    "https://www.haber7.com/siyaset/haber/3683282-suriye-devriminin-ikinci-yil-donumu-erdogan-sara-ile-telefonda-gorustu",
    "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-1-olu-15-yarali",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683284-thy-11-ayda-887-milyon-yolcuya-hizmet-verdi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683284-thy-11-ayda-887-milyon-yolcuya-hizmet-verdi",
+   "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-2-olu-15-yarali",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683285-borsa-gunu-dususle-tamamladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683266-mehmetcige-yeni-yerli-tabanca-tam-30-bin-atis-omru-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2634,11 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "arı zehrinin tümör hücreleri üzerindeki etkisi araştırıldı",
-  "beşiktaş  samsunspor ilk 11ler belli oldu",
-  "angelina jolieden yıllar sonra sürpriz buluşma iki eski eşiyle bir araya geldi",
-  "bakan çiftçiden vefa örneği latif amcam çağırır da biz gitmez miyiz",
-  "mide kanserine karşı 10 bölgede dev adım",
   "köylüler kendi itfaiyesini kurdu ihbar gelince koşuyorlar",
   "üsküdarda metrobüs arızalandı seferlerde aksama yaşandı",
   "kâbe ziyaretinde tavla oynadı sosyal medyada tepki yağdı",
@@ -4133,6 +4128,11 @@
   "arsenalda declan riceın sözleşmesi yenilendi",
   "a milli kadın hentbol takımında david ginesta montes dönemi son buldu",
   "beşiktaş bayer leverkusen maçı hazırlıklarına başladı",
-  "aksarayda hava sıcaklığının eksi 8 dereceye düştü yeniden kar yağışı başladı"
+  "aksarayda hava sıcaklığının eksi 8 dereceye düştü yeniden kar yağışı başladı",
+  "mehmetçiğe yeni yerli tabanca tam 30 bin atış ömrü var",
+  "gençlerbirliği yönetimi anıtkabiri ziyaret etti",
+  "bitliste yolcu otobüsü şarampole yuvarlandı 2 ölü 15 yaralı",
+  "fenerbahçe  hakkarigücü ve yüksekovaspor  sultanbeyligücü maçları ertelendi",
+  "amed sportif faaliyetler veysel sapan ile yollarını ayırdı"
  ]
 }
