@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/goztepe-nilufer-belediyespor-deplasmaninda-kazandi-h1588813",
    "https://www.ensonhaber.com/trabzonspor-maci-sonrasi-gergin-anlar-burak-yilmaz-basinla-tartisti-h1588814",
    "https://www.ensonhaber.com/thomas-reisten-fenerbahce-maci-cevabi-h1588815",
    "https://www.ensonhaber.com/ali-habesoglu-hedefim-trabzonsporda-sampiyonluk-yasamak-h1588816",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eski-ingiliz-buyukelci-murrayden-hurmuz-bogazinda-trump-ve-netanyahuya-mesaj-h1589307",
    "https://www.ensonhaber.com/adanada-temizlik-urunleri-imalathanesinde-yangin-h1589308",
    "https://www.ensonhaber.com/sevda-turkusev-birce-akalayin-vicdani-sinifta-kaldi-h1589309",
-   "https://www.ensonhaber.com/adiyamanda-kuvvetli-ruzgar-reklam-tabelasi-ve-otobus-duragini-devirdi-h1589310"
+   "https://www.ensonhaber.com/adiyamanda-kuvvetli-ruzgar-reklam-tabelasi-ve-otobus-duragini-devirdi-h1589310",
+   "https://www.ensonhaber.com/istanbulda-iki-cagri-merkezine-dolandiricilik-operasyonu-16-gozalti-h1589311"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682743-komsu-ulkeden-son-dakika-turkiye-ve-iran-duyurusu-ankara-ve-tahrana-surpriz-teklif",
-   "https://www.haber7.com/guncel/haber/3682744-istanbulda-kar-alarmi-valilikten-son-dakika-aciklamasi-tum-tedbirler-alindi",
-   "https://www.haber7.com/guncel/haber/3682745-iki-ili-birbirine-baglayan-kara-yolunda-trafik-durdu-pes-pese-uyarilar",
-   "https://spor.haber7.com/milli-takim/haber/3682746-a-milli-takimin-euro-2028deki-rakipleri-belli-oluyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682747-sakarya-ve-kocaeliye-yeni-yatirimla-ilave-icme-suyu-saglanacak",
-   "https://www.haber7.com/guncel/haber/3682745-sehirler-arasi-guzergahlarda-kar-alarmi-araclar-yolda-kaldi-trafik-durdu",
    "https://spor.haber7.com/milli-takim/haber/3682746-a-milli-takimin-euro-2028deki-rakipleri-belli-oldu",
    "https://spor.haber7.com/super-lig/haber/3682726-cilgin-seri-devam-ediyor-firtina-evinde-rahat-kazandi",
    "https://www.haber7.com/guncel/haber/3682748-yapay-zekada-buyuk-tehlike-yeni-esitsizlikler-ve-yeni-hiyerarsiler-dayatiyor",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3683206-iki-cagri-merkezine-dolandiricilik-operasyonu-cok-sayida-gozalti-karari",
    "https://www.haber7.com/guncel/haber/3683207-bekir-bozdagin-parmak-isirtan-fedakarligi-hafizalardaki-yerini-koruyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683208-turk-lirasiyla-ihracatta-dikkat-ceken-artis-11-ayda-yuzde-268-yukseldi",
-   "https://www.haber7.com/dunya/haber/3683210-nasa-karina-bulutsusunun-daha-once-gorulmemis-goruntulerini-paylasti"
+   "https://www.haber7.com/dunya/haber/3683210-nasa-karina-bulutsusunun-daha-once-gorulmemis-goruntulerini-paylasti",
+   "https://www.haber7.com/guncel/haber/3683212-kayseride-2-dagci-mahsur-kaldi-kurtarma-calismasi-basladi",
+   "https://www.haber7.com/otomobil/haber/3683211-bursada-uretildi-baslangic-fiyatini-duyan-inanamiyor",
+   "https://www.haber7.com/guncel/haber/3683214-kirikkalede-4-firari-hukumlu-yakalandi",
+   "https://www.haber7.com/guncel/haber/3683213-sehit-polis-seyda-yilmaz-davasinda-karar-3-polise-hapis-cezasi",
+   "https://spor.haber7.com/super-lig/haber/3683215-amedde-surpriz-ayrilik-3-yildir-forma-giyiyordu",
+   "https://www.haber7.com/guncel/haber/3683216-mardinde-vefat-eden-uzman-cavus-memleketi-bartinda-defnedildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2061,7 +2061,6 @@
    "https://www.mynet.com/magazin/ezgi-eyuboglu-tarziyla-konusuldu-silikonlari-kucultturmeli-130100608590"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/trump-turkiyeye-f-35leri-satacagiz-1110730006.html",
    "https://anlatilaninotesi.com.tr/20261201/mourinhodan-arda-guler-aciklamasi-kararlari-ben-veririm-1110730469.html",
    "https://anlatilaninotesi.com.tr/20261201/unlu-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti-sd-1110730946.html",
    "https://anlatilaninotesi.com.tr/20261201/ankarada-resmi-belgede-sahtecilik-sorusturmasi-11-kisi-gozaltina-alindi-1110731125.html",
@@ -2560,7 +2559,8 @@
    "https://anlatilaninotesi.com.tr/20261208/afd-ilk-kez-bir-alman-eyaletinin-basina-gecti-saksonya-anhaltta-ulrich-siegmund-eyalet-basbakani-1110887427.html",
    "https://anlatilaninotesi.com.tr/20261208/tff-uzucu-bir-eylem-diyerek-duyurdu-rivadaki-hasan-dogan-tesislerine-saldiri-1110887155.html",
    "https://anlatilaninotesi.com.tr/20261208/yolcu-sayisi-artiyor-kazanclar-dusuyor-havayolu-sirketlerini-zor-bir-yil-bekliyor-1110887548.html",
-   "https://anlatilaninotesi.com.tr/20261208/yunan-ve-yahudi-lobilerinden-turkiyenin-f-35-almasini-engelleme-cagrisi-s-400leri-elden-cikarmak-1110887908.html"
+   "https://anlatilaninotesi.com.tr/20261208/yunan-ve-yahudi-lobilerinden-turkiyenin-f-35-almasini-engelleme-cagrisi-s-400leri-elden-cikarmak-1110887908.html",
+   "https://anlatilaninotesi.com.tr/20261208/app-plakasi-olanlar-dikkat-23-gun-sonra-yeni-duzenleme-hayata-geciyor-1110888470.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2633,12 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "kktc tarihinde bir ilk halk sandık başında oy verme işlemi devam ediyor",
-  "konyaray banliyö hattı çalışmaları rauf denktaş caddesindeki köprüde güçlendirme yapıldı",
-  "güneydoğu asyada türk imzası havelsan ile malezya el sıkıştı",
-  "istanbulda türk polisini gören rus turistin içi geçti beni tutuklayın",
-  "2027 asgari ücret tahmini geldi temmuz ayına dikkat çekti",
-  "anayasa mahkemesi iday dönem başkanlığını cezayire devretti",
   "beşiktaşta dusan vlahovic endişesi alman devi kapıda",
   "palamut ve hamsinin ardından istavrit bolluğu başladı kilosu 50 liraya düştü",
   "komşulara ihracat 26 milyar doları aştı",
@@ -4132,6 +4126,12 @@
   "şehit polis şeyda yılmaz davasında karar 3 polise hapis cezası",
   "amedde sürpriz ayrılık 3 yıldır forma giyiyordu",
   "adıyamanda kuvvetli rüzgar reklam tabelası ve otobüs durağını devirdi",
-  "ezgi eyüboğlu tarzıyla konuşuldu silikonları küçülttürmeli"
+  "ezgi eyüboğlu tarzıyla konuşuldu silikonları küçülttürmeli",
+  "mardinde vefat eden uzman çavuş memleketi bartında defnedildi",
+  "gram altında 2027 patlaması mı geliyor iki dev bankadan dikkat çeken tahmin",
+  "istanbulda iki çağrı merkezine dolandırıcılık operasyonu 16 gözaltı",
+  "chp genel başkanı kemal kılıçdaroğlu izmirde",
+  "app plakası olanlar dikkat 23 gün sonra yeni düzenleme hayata geçiyor",
+  "almanyada sanayi üretiminde sert düşüş son 6 yılın en düşük seviyesi"
  ]
 }
