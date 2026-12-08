@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fahriye-evcen-guzelliginin-sirri-aciklamisti-eski-hali-gundem-oldu-h1588914",
    "https://www.ensonhaber.com/istanbulda-iett-otobusu-yolda-kaldi-24036-h1588915",
    "https://www.ensonhaber.com/ak-parti-istanbul-milletvekillerinin-esnaf-ve-vatandas-ziyaretleri-devam-ediyor-h1588916",
    "https://www.ensonhaber.com/mehmet-cibaradan-victor-osimhen-cevabi-bu-konularda-pek-konusmuyorum-h1588917",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/super-ligde-14-haftanin-var-kayitlari-aciklandi-85957-h1589409",
    "https://www.ensonhaber.com/eczacibasi-nec-red-rockets-kawasakiye-set-vermedi-h1589410",
    "https://www.ensonhaber.com/kutahyada-takla-atan-otomobilde-4-kisi-yaralandi-h1589411",
-   "https://www.ensonhaber.com/milli-savunma-bakani-yasar-guler-f-35ler-icin-abdden-olumlu-yanit-aldik-h1589412"
+   "https://www.ensonhaber.com/milli-savunma-bakani-yasar-guler-f-35ler-icin-abdden-olumlu-yanit-aldik-h1589412",
+   "https://www.ensonhaber.com/cimerin-ekim-ayi-bulteni-yayimlandi-basvurularin-yuzde-90i-yanitlandi-h1589413"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682832-brezilyada-helikopter-elektrik-hattina-carpti-yola-dusup-alev-aldi",
-   "https://spor.haber7.com/basketbol/haber/3682833-alperen-sengunden-phoenix-suns-potasina-35-sayi",
    "https://www.haber7.com/guncel/haber/3682834-bagcilar-belediyesi-karla-mucadeleye-hazir",
    "https://www.haber7.com/guncel/haber/3682837-sozun-agirligi-uslubun-inceligi-leyla-sahin-usta",
    "https://www.haber7.com/yasam/haber/3682836-boyle-tutmayin-vucudu-altust-ediyor-ciddi-yan-etkilere-yol-aciyor",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3683305-super-ligde-haftanin-var-kayitlari-yayimlandi",
    "https://spor.haber7.com/futbol/haber/3683306-macta-buyuk-kavga-13-futbolcu-kirmizi-kart-gordu",
    "https://www.haber7.com/siyaset/haber/3683307-bulent-turan-batinin-agziyla-konusanlarla-degil-ayasofyayi-acanlarla-yaptik",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683308-piyasalar-yarinki-fed-kararina-kilitlendi-kuresel-finans-devlerinin-tahminleri-belli-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683308-piyasalar-yarinki-fed-kararina-kilitlendi-kuresel-finans-devlerinin-tahminleri-belli-oldu",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683309-aek-provokasyonlari-suruyor-maca-ozel-formayla-cikacaklar",
+   "https://www.haber7.com/guncel/haber/3683293-son-dakika-cok-sayida-ilde-okullar-1-gun-tatil-edildi-valilikler-pes-pese-duyurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2634,8 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "le penden avrupaya rusya ile diyalog çağrısı masadan kaçmak kıtayı etkisizleştiriyor",
-  "yenilmezlik sadece beyaz perdede abdnin 250 yıllık geri çekilme tarihi",
   "otomotivden bir ayda 342 milyar dolarlık ihracat",
   "beyoğlunda metruk binada yaşanan çökme paniğe neden oldu",
   "25 yılda tarihi yükseliş türkiye turizmde dünya devlerini geride bıraktı",
@@ -4133,6 +4131,8 @@
   "milli savunma bakanı güler abd savunma bakanı ile yaptığımız görüşmede f35 konusunda olumlu cevap aldık",
   "milli savunma bakanı yaşar güler f35ler için abdden olumlu yanıt aldık",
   "piyasalar yarınki fed kararına kilitlendi küresel finans devlerinin tahminleri belli oldu",
-  "aek provokasyonları sürüyor maça özel formayla çıkacaklar"
+  "aek provokasyonları sürüyor maça özel formayla çıkacaklar",
+  "son dakika çok sayıda ilde okullar 1 gün tatil edildi valilikler peş peşe duyurdu",
+  "cimerin ekim ayı bülteni yayımlandı başvuruların yüzde 90ı yanıtlandı"
  ]
 }
