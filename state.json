@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682846-husilerden-yemende-sivil-yerlesim-alanina-iha-saldirisi-evler-ve-araclar-hedef-alindi",
    "https://www.haber7.com/guncel/haber/3682847-17-ilde-siber-suc-operasyonu-221-supheli-yakalandi-94u-tutuklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682848-cevdet-yilmazdan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3682849-turkiye-unescoda-tarih-yaziyor-kulturel-mirasta-dunyanin-zirvesine-yuruyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683318-bogazicinde-provokasyon-devrimci-gencler-suriye-devriminden-rahatsiz-oldu",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683319-aek-galatasaray-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-1-olu-22-yarali",
-   "https://www.haber7.com/sanliurfa/3683320-sanliurfada-cocuguna-10-gundur-salca-yediren-aileye-kira-destegi"
+   "https://www.haber7.com/sanliurfa/3683320-sanliurfada-cocuguna-10-gundur-salca-yediren-aileye-kira-destegi",
+   "https://spor.haber7.com/futbol/haber/3683321-yasa-disi-bahis-ve-sike-operasyonu-4u-hakem-19-futbolcu-55-supheli-gozaltina-alindi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2062,7 +2062,6 @@
    "https://www.mynet.com/magazin/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-130100608593"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/abd-temsilciler-meclisinden-epstein-dosyalari-icin-yeni-adim-adalet-bakanligina-dava-yolu-aciliyor-1110741323.html",
    "https://anlatilaninotesi.com.tr/20261202/down-sendromlu-genc-kizin-gelinlik-giyme-hayali-gercek-oldu-1110742247.html",
    "https://anlatilaninotesi.com.tr/20261202/moskovada-yarim-tonluk-uyusturucu-operasyonu-ukraynali-orgut-uyesi-sucustu-yakalandi-1110742377.html",
    "https://anlatilaninotesi.com.tr/20261202/bakanlik-harekete-gecti-istanbul-bogazinin-ortasindaki-tapulu-deniz-alani-icin-dava-acti-1110742487.html",
@@ -2561,7 +2560,8 @@
    "https://anlatilaninotesi.com.tr/20261208/adanada-oyun-oynamak-icin-cikan-3-cocuk-kayboldu-arama-calismasi-baslatildi-1110897566.html",
    "https://anlatilaninotesi.com.tr/20261208/kushner-ve-witkoff-usakovla-rusya-ukrayna-esir-takasini-gorustu-1110897703.html",
    "https://anlatilaninotesi.com.tr/20261208/25-ilde-yasa-disi-bahis-ve-sike-operasyonu-futbolcu-ve-hakemler-gozaltinda-1110898129.html",
-   "https://anlatilaninotesi.com.tr/20261208/disisleri-bakani-fidan-bizim-temel-mesajimiz-gerek-bagdata-gerek-erbile-konunun-muzakere-yoluyla-1110897833.html"
+   "https://anlatilaninotesi.com.tr/20261208/disisleri-bakani-fidan-bizim-temel-mesajimiz-gerek-bagdata-gerek-erbile-konunun-muzakere-yoluyla-1110897833.html",
+   "https://anlatilaninotesi.com.tr/20261208/netanyahudan-proteso-cagrisi-hukumet-kurulursa-siyasi-hayatima-muhalefet-lideri-olarak-devam-1110898541.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2634,8 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "portekiz nazarenin dev dalgaları turizmi besliyor",
-  "kocaelide eğitime bir gün ara verildi",
   "valilik duyurdu okullar 1 gün tatil edildi",
   "filistin için buluşan 50 şairin kitabı maltada ödül kısa listesine kaldı",
   "beşiktaşa trossard şoku",
@@ -4133,6 +4131,8 @@
   "aek  galatasaray maçının ilk 11leri",
   "şanlıurfada çocuğuna 10 gündür salça yediren aileye kira desteği",
   "muhammed furkan özbek katarda iki bronz madalya kazandı",
-  "dışişleri bakanı fidan bizim temel mesajımız gerek bağdata gerek erbile konunun müzakere yoluyla çözülmesi konusuydu"
+  "dışişleri bakanı fidan bizim temel mesajımız gerek bağdata gerek erbile konunun müzakere yoluyla çözülmesi konusuydu",
+  "yasa dışı bahis ve şike operasyonu 4ü hakem 19 futbolcu 55 şüpheli gözaltına alındı",
+  "netanyahudan protesto çağrısı hükümet kurulursa siyasi hayatıma muhalefet lideri olarak devam edeceğim"
  ]
 }
