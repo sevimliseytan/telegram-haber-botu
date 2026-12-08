@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-bekcilerin-suphelendigi-sahsin-uzerinden-uyusturucu-cikti-h1588850",
-   "https://www.ensonhaber.com/ankarada-tirla-aydinlatma-direklerine-carpan-surucu-yakalandi-h1588851",
    "https://www.ensonhaber.com/genc-oyuncu-helin-elverenin-derin-dekolteli-elbisesi-olay-oldu-h1588852",
    "https://www.ensonhaber.com/diyarbakirda-dugun-salonunda-silahlar-patladi-2-yarali-h1588853",
    "https://www.ensonhaber.com/altin-haftaya-sinirli-dususle-basladi-h1588854",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/susuz-yaz-dizisi-hakkinda-inceleme-baslatildi-h1589344",
    "https://www.ensonhaber.com/sanliurfada-alisveris-merkezindeki-depoda-cikan-yanginda-2-kisi-dumandan-etkilendi-h1589345",
    "https://www.ensonhaber.com/istanbul-havalimaninda-teksi-ucretini-odemeyen-yabanci-uyruklu-yolcu-deport-edildi-h1589346",
-   "https://www.ensonhaber.com/lamine-yamal-ehliyet-sinavini-4-kez-gecemedi-akillara-arda-guler-geldi-h1589347"
+   "https://www.ensonhaber.com/lamine-yamal-ehliyet-sinavini-4-kez-gecemedi-akillara-arda-guler-geldi-h1589347",
+   "https://www.ensonhaber.com/rusyadan-almanyaya-istihbarat-tepkisi-bunun-sonuclari-olacak-h1589348",
+   "https://www.ensonhaber.com/istanbul-barajlarina-kar-etkisi-son-10-yilin-zirvesi-goruldu-h1589349"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682768-uskudarda-korku-dolu-anlar-arac-alev-alev-yandi",
    "https://www.haber7.com/guncel/haber/3682769-1-yasindaki-bebek-besiginde-olu-olarak-bulundu",
    "https://www.haber7.com/guncel/haber/3682770-kahramanmarasta-kaybolan-kisi-araniyor",
    "https://www.haber7.com/guncel/haber/3682744-istanbulda-okullar-tatil-edilecek-mi-vali-gul-yeni-karari-duyurdu-son-dakika-aciklamasi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683261-tahranda-ucuslara-gecici-kisitlama",
    "https://www.haber7.com/medya/haber/3683262-yillar-gectikce-evlilikte-sevgi-ve-ilginin-neden-azaldigi-ulkede-hayatta-ele-alinacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683263-ab-ulkelerinin-ar-ge-harcamalari-gecen-yil-422-milyar-avroya-yukseldi",
-   "https://www.haber7.com/egitim/haber/3683264-imam-hatipli-ogrencilere-togg-mujdesi"
+   "https://www.haber7.com/egitim/haber/3683264-imam-hatipli-ogrencilere-togg-mujdesi",
+   "https://www.haber7.com/guncel/haber/3683265-bodrumda-korkutan-kaza-viraji-alamayan-otomobil-kamyonete-carpti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2062,7 +2062,6 @@
    "https://www.mynet.com/magazin/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-130100608593"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/peskov-rusya-avrupanin-ukrayna-konusundaki-tutumunu-anlamak-icin-temas-bekliyor-1110733923.html",
    "https://anlatilaninotesi.com.tr/20261201/trafik-sigortasinda-yeni-donem-kazadan-sonra-bekleyis-kisaliyor-1110734024.html",
    "https://anlatilaninotesi.com.tr/20261201/streeting-nato-ingiltereden-2030a-kadar-savasa-hazir-olmasini-istiyor-1110734238.html",
    "https://anlatilaninotesi.com.tr/20261201/spk-duyurdu-26-fon-yeniden-isleme-acildi-1110734339.html",
@@ -2561,7 +2560,8 @@
    "https://anlatilaninotesi.com.tr/20261208/istanbul-valiliginden-kritik-lodos-uyarisi-hizi-50-kilometreyi-bulacak-1110890372.html",
    "https://anlatilaninotesi.com.tr/20261208/kanadada-m-cicegi-alarmi-torontoda-salgin-ilan-edildi-1110890503.html",
    "https://anlatilaninotesi.com.tr/20261208/ocasio-cortez-schumerin-koltugu-icin-2028de-senatoya-aday-olacak-1110890879.html",
-   "https://anlatilaninotesi.com.tr/20261208/putin-rusyanin-gsyihsi-ucuncu-ceyrekte-yuzde-1-oraninda-buyudu-1110891366.html"
+   "https://anlatilaninotesi.com.tr/20261208/putin-rusyanin-gsyihsi-ucuncu-ceyrekte-yuzde-1-oraninda-buyudu-1110891366.html",
+   "https://anlatilaninotesi.com.tr/20261208/istanbul-havalimanini-karistirdi-taksi-ucretini-odemedi-polise-saldirdi-1110891841.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2634,12 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "2027de yeni dönem başlıyor ak partiden kapsamlı reform hazırlığı",
-  "trabzonsporun güncel borcu açıklandı yönetim ibra edildi yeni sponsor duyuruldu",
-  "adanada doğum günü sürpriziyle bindiği uçağın pervanesine çarptı hayatını kaybetti",
-  "bahadır yenişehirlioğlunun hünkarım romanı malayca diline çevrildi",
-  "kahramanmaraşın kuzey ilçelerinde kar yağışı etkili oluyor",
-  "kastamonuda 125 köy yolu ulaşıma kapandı",
   "çoğu kişinin burun kıvırdığı iş ayda 302 bin tl kazanıyorlar",
   "iskenderunda oyuncakçı dedenin mirası müzeye dönüştü",
   "istanbulda beklenen kar yağışı başladı",
@@ -4133,6 +4127,12 @@
   "lamine yamal ehliyet sınavını 4 kez geçemedi akıllara arda güler geldi",
   "rusyadan almanyaya istihbarat tepkisi bunun sonuçları olacak",
   "putin rusyanın gsyihsi üçüncü çeyrekte yüzde 1 oranında büyüdü",
-  "istanbul havalimanını karıştırdı taksi ücretini ödemedi polise saldırdı"
+  "istanbul havalimanını karıştırdı taksi ücretini ödemedi polise saldırdı",
+  "bodrumda korkutan kaza virajı alamayan otomobil kamyonete çarptı",
+  "istanbul barajlarına kar etkisi son 10 yılın zirvesi görüldü",
+  "istanbul için lodos alarmı rüzgar 50 kilometreye çıkacak",
+  "istanbulda kar manzarası mest etti beyaz örtü havadan görüntülendi",
+  "istanbul havalimanını karıştırdı taksi ücretini ödemedi polise karşı saldırgan tavırlar sergiledi",
+  "rtük duyurdu susuz yaz dizisi hakkında inceleme kararı"
  ]
 }
