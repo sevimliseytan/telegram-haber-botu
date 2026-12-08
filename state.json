@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ibrahim-haciosmanoglu-almanya-gelirse-daha-iyi-olur-bizim-icin-h1588808",
    "https://www.ensonhaber.com/turk-hava-yollari-zerenspora-set-vermedi-h1588809",
    "https://www.ensonhaber.com/galatasaray-aek-maci-hazirliklarina-devam-etti-h1588810",
    "https://www.ensonhaber.com/ekrem-imamoglunun-saibeli-diplomasi-icin-kep-atma-toreni-duzenlendi-h1588811",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bursada-annesi-ile-beraber-olu-bulunan-5-yasindaki-elcinin-son-goruntusu-ortaya-cikti-h1589302",
    "https://www.ensonhaber.com/erzincanda-kapanan-koy-yolu-acildi-h1589303",
    "https://www.ensonhaber.com/kirmizi-bultenle-aranan-19-kisi-gurcistanda-yakalandi-h1589304",
-   "https://www.ensonhaber.com/2027-vision-board-rehberi-hayal-panosu-nasil-yapilir-h1589305"
+   "https://www.ensonhaber.com/2027-vision-board-rehberi-hayal-panosu-nasil-yapilir-h1589305",
+   "https://www.ensonhaber.com/yildiz-tilbeden-kedisi-pamukun-bakislari-sosyal-medyada-gundem-oldu-h1589306"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682736-arab-koalisyonu-duyurdu-riyadda-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi",
-   "https://spor.haber7.com/super-lig/haber/3682738-nenad-bjelica-hakem-kararlarina-isyan-etti",
-   "https://www.haber7.com/dunya/haber/3682739-kktcde-secim-heyecani-oy-verme-islemi-sona-erdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682740-abd-baskani-trumptan-fed-toplantisi-oncesi-faiz-indirimi-cagrisi",
    "https://www.haber7.com/guncel/haber/3682741-bakan-fidan-iran-ve-ukraynadaki-savaslarin-sona-ermesini-istiyoruz",
    "https://www.haber7.com/guncel/haber/3682742-bakan-ciftci-latif-dedenin-cagrisina-kayitsiz-kalmadi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/futbol/haber/3683180-tffden-aciklama-tesisimiz-basildi-ve-personelimiz-darp-edildi",
    "https://spor.haber7.com/fenerbahce/haber/3683202-fenerbahcenin-lask-maci-kamp-kadrosu-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683203-dolandiricilarin-plani-bozuldu-whatsapptan-yeni-dolandiricilik-uyarisi-ozelligi",
-   "https://www.haber7.com/guncel/haber/3683205-dmmden-turkiye-gundemini-mesgul-eden-4-kritik-iddiaya-resmi-yalanlama"
+   "https://www.haber7.com/guncel/haber/3683205-dmmden-turkiye-gundemini-mesgul-eden-4-kritik-iddiaya-resmi-yalanlama",
+   "https://www.haber7.com/guncel/haber/3683204-son-dakika-gurcistan-ile-ortak-operasyon-kirmizi-bultenle-aranan-8-isim-yakalandi",
+   "https://www.haber7.com/yasam/haber/3683183-elinizdeki-bu-goruntuye-dikkat-ciddi-hastalik-simdi-kontrol-edin",
+   "https://www.haber7.com/guncel/haber/3683206-iki-cagri-merkezine-dolandiricilik-operasyonu-cok-sayida-gozalti-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2627,14 +2627,11 @@
    "https://www.turkiyehaberajansi.com/empol-genel-baskani-idris-aykul-ozel-dedektiflik-emekli-polislerimizin-hakkidir-yasa-bir-an-once-cikarilmalidir/131983/",
    "https://www.turkiyehaberajansi.com/kural-tanimaz-suruculere-dokunulmazlik-mi-var/131984/",
    "https://www.turkiyehaberajansi.com/temud-der-uyeleri-yemekli-toplantida-bulustu/131985/",
-   "https://www.turkiyehaberajansi.com/aillere-trafik-guvenligi-farkindalik-egitimi/131986/"
+   "https://www.turkiyehaberajansi.com/aillere-trafik-guvenligi-farkindalik-egitimi/131986/",
+   "https://www.turkiyehaberajansi.com/cocuklara-ve-ailelere-trafik-guvenligi-farkindalik-egitimi/131986/"
   ]
  },
  "recent_titles": [
-  "riyadda korku dolu anlar konserde füze paniği",
-  "altın fiyatları üç önemli gelişmeye odaklandı gözler 9 ve 10 aralıkta",
-  "tigemden 375 küçükbaş için satış ihalesi",
-  "galatasarayda victor osimhen depremi her şey altüst oldu",
   "kandil ne zaman sıradaki ne kandili diyanet 20262027 kandil takvimi",
   "bursa merkezli yatırım dolandırıcılığı operasyonu 5 tutuklama",
   "tahranda tarihi tacikistanafganistan teması hazırız",
@@ -4130,6 +4127,10 @@
   "son dakika gürcistan ile ortak operasyon kırmızı bültenle aranan 8 isim yakalandı",
   "2027 vision board rehberi hayal panosu nasıl yapılır",
   "yunan ve yahudi lobilerinden türkiyenin f35 almasını engelleme çağrısı s400leri elden çıkarmak yeterli değil",
-  "aillere trafik güvenliği farkındalık eğitimi"
+  "aillere trafik güvenliği farkındalık eğitimi",
+  "iki çağrı merkezine dolandırıcılık operasyonu çok sayıda gözaltı kararı",
+  "yıldız tilbeden kedisi pamukun bakışları sosyal medyada gündem oldu",
+  "eski ingiliz büyükelçi murrayden hürmüz boğazında trump ve netanyahuya mesaj",
+  "adanada temizlik ürünleri imalathanesinde yangın"
  ]
 }
