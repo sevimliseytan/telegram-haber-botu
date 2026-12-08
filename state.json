@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nenad-bjelica-vlahovicin-golunde-net-faul-vardi-h1588784",
-   "https://www.ensonhaber.com/mhpli-feti-yildiz-acikladi-terorsuz-turkiye-yasasindan-2-bin-800-hukumlu-yararlanacak-h1588785",
    "https://www.ensonhaber.com/donald-trumpin-hedefinde-yine-fed-var-konut-piyasasi-oldu-faizleri-devasa-oranda-dusurun-h1588786",
    "https://www.ensonhaber.com/borussia-dortmund-derbide-schalkeyi-devirdi-h1588787",
    "https://www.ensonhaber.com/lazio-ile-atalanta-yenisemedi-98792-h1588788",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/whatsapptan-yeni-ozellik-dolandiricilik-amacli-mesajlara-karsi-uyaracak-h1589278",
    "https://www.ensonhaber.com/ford-56-bin-araci-geri-cagiriyor-yangin-riski-var-h1589279",
    "https://www.ensonhaber.com/herkesin-cope-attigi-bisiklet-parcalarini-topladi-5-yilda-kendi-markasini-kurdu-h1589280",
-   "https://www.ensonhaber.com/mehmet-simsekin-yastik-alti-altin-sozleri-yeniden-gundem-oldu-h1589281"
+   "https://www.ensonhaber.com/mehmet-simsekin-yastik-alti-altin-sozleri-yeniden-gundem-oldu-h1589281",
+   "https://www.ensonhaber.com/rizede-ekipler-seferber-oldu-cinayet-suphelisi-500-personelle-araniyor-h1589282",
+   "https://www.ensonhaber.com/istanbul-havalimaninda-milyonlarca-bagaj-robotlara-emanet-h1589283"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682717-selcuk-inan-kotunun-iyisi-oldu",
    "https://www.haber7.com/guncel/haber/3682718-istanbulun-yani-basindan-kar-tatili-haberi-geldi",
    "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-4-gol-var-canli",
    "https://spor.haber7.com/super-lig/haber/3682719-yuksel-yildirima-tepki-stadi-terk-etti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683172-malatyada-otobusune-kar-topu-atan-cocugu-doven-sofor-kamerada",
    "https://www.haber7.com/guncel/haber/3683174-erzincanda-407-koy-yolu-kar-nedeniyle-kapandi",
    "https://spor.haber7.com/galatasaray/haber/3683175-galatasaraydan-aek-macina-saatler-kala-taraftarlarina-uyari",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683176-daskta-yeni-donem-basladi-69-milyon-kisiye-e-devlet-uzerinden-mesaj-gonderilecek"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683176-daskta-yeni-donem-basladi-69-milyon-kisiye-e-devlet-uzerinden-mesaj-gonderilecek",
+   "https://www.haber7.com/3sayfa/haber/3683177-erzurumda-feci-kaza-2-olu-1-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2626,11 +2626,6 @@
   ]
  },
  "recent_titles": [
-  "vurgun yöntemleri deşifre oldu fiyat şişirme oyunuyla vatandaşı soydular",
-  "istanbulda beklenen kar başladı sokaklar beyaza büründü",
-  "beşiktaş  samsunspor muhtemel 11ler",
-  "trabzonspor  çorum fk muhtemel 11ler",
-  "kayseride yeni açtığı ekmek teknesi küle dönen kuaför gözyaşlarına hakim olamadı",
   "kktcde halk sandık başında",
   "manisada şarampole devrilen minibüste 7 kişi yaralandı",
   "merkez bankasının faiz kararı perşembe günü açıklanacak",
@@ -4125,6 +4120,11 @@
   "daskta yeni dönem başladı 69 milyon kişiye edevlet üzerinden mesaj gönderilecek",
   "mehmet şimşekin yastık altı altın sözleri yeniden gündem oldu",
   "rizede ekipler seferber oldu cinayet şüphelisi 500 personelle aranıyor",
-  "ioc başkanı coventry müsabakaları boykot etme uygulamasını eleştirdi"
+  "ioc başkanı coventry müsabakaları boykot etme uygulamasını eleştirdi",
+  "erzurumda feci kaza 2 ölü 1 yaralı",
+  "taksinin parasını eksik ödedi havalimanında gözaltına alındı",
+  "antalya merkezli suç örgütü operasyonunda 19 tutuklama",
+  "istanbul havalimanında milyonlarca bagaj robotlara emanet",
+  "sultanahmet meydanında elektrikli araç yangını paniği"
  ]
 }
