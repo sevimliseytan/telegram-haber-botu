@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ari-zehrinin-tumor-hucreleri-uzerindeki-etkisi-arastirildi-h1588689",
-   "https://www.ensonhaber.com/besiktas-samsunspor-ilk-11ler-belli-oldu-h1588690",
-   "https://www.ensonhaber.com/angelina-jolieden-yillar-sonra-surpriz-bulusma-iki-eski-esiyle-bir-araya-geldi-h1588691",
    "https://www.ensonhaber.com/uskudarda-metrobus-arizalandi-seferlerde-aksama-yasandi-h1588692",
    "https://www.ensonhaber.com/kabe-ziyaretinde-tavla-oynadi-sosyal-medyada-tepki-yagdi-h1588693",
    "https://www.ensonhaber.com/izmirde-uyusturucu-ve-kacakcilik-operasyonu-5-gozalti-h1588694",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/galatasarayin-rakibi-aekya-yakindan-bakalim-h1589182",
    "https://www.ensonhaber.com/pentagondan-kapanma-plani-avrupadan-asker-cekilecek-h1589184",
    "https://www.ensonhaber.com/omer-celik-bekir-bozdagi-anlatirken-duygulandi-sesi-titreyerek-konustu-h1589183",
-   "https://www.ensonhaber.com/ankarada-deas-operasyonunda-9-supheliye-gozalti-h1589185"
+   "https://www.ensonhaber.com/ankarada-deas-operasyonunda-9-supheliye-gozalti-h1589185",
+   "https://www.ensonhaber.com/michael-jacksonin-ikonik-thriller-ceketi-133-milyon-dolara-satildi-h1589186",
+   "https://www.ensonhaber.com/istanbulda-calinti-arac-plaka-tanima-sistemine-takildi-supheli-yakalandi-h1589187",
+   "https://www.ensonhaber.com/elon-musktan-refahi-ziyaret-eden-hamiltona-tepki-gazzedeki-acligi-inkar-etti-h1589188"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3682626-basaksehir-maci-sonrasi-fenerbahceli-yildiz-icin-sok-sozler-babasi-bile-oynatmaz",
-   "https://ekonomi.haber7.com/ekonomi/haber/3676193-temassiz-kartla-odeme-yapanlar-dikkat-bu-ozelligi-hemen-aktif-edin",
    "https://www.haber7.com/medya/haber/3682627-asiyede-ilyastan-asiyeye-tavsiye-kadin-ona-gercekleri-soyleyebilecek-mi",
    "https://www.haber7.com/3sayfa/haber/3682628-diyarbakirda-zincirleme-kaza-firlayan-tekerlek-kaldirimda-yuruyen-kadina-carpti",
    "https://www.haber7.com/guncel/haber/3682629-yargitaydan-emsal-karar-cocuk-sahibi-olamayan-kadinin-sucu-ne",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3683076-1-kasik-yiyen-yasadi-oksuruk-ve-bogaz-agrisini-hizlica-kesiyor",
    "https://www.haber7.com/dunya/haber/3683078-abd-disislerine-siber-sok-kuresel-odeme-sistemi-hedef-alindi",
    "https://www.haber7.com/guncel/haber/3683079-ozgur-ozel-ve-imamogluna-diploma-tepkisi-her-sey-diplomasiz-zelensky-icin",
-   "https://www.haber7.com/dunya/haber/3683080-ozgurlugun-2yilinda-sara-sabah-namazi-kildirdi"
+   "https://www.haber7.com/dunya/haber/3683080-ozgurlugun-2yilinda-sara-sabah-namazi-kildirdi",
+   "https://www.haber7.com/guncel/haber/3683063-ozgur-ozel-imamoglunun-velisi-olarak-kendini-tahkim-ediyor",
+   "https://www.haber7.com/siyaset/haber/3683081-3-baskan-daha-ak-partiye-katiliyor-iddiasi-surpriz-isimler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2620,12 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "adanada uçak pervanesine çarparak can verdi",
-  "sungurlu belediyespor istanbul gençlike set vermedi",
-  "bursada koltukla birlikte 3üncü kattan aşağı düştü ölümden döndüğü kazayı anlattı",
-  "iran abdye ait insansız deniz aracı ele geçirdi",
-  "manchester unitedda kriz takım otobüsünün önü kesildi",
-  "volkan demirel futbolda gol atarsanız oyun size dönüyor",
   "adanada korkunç kaza uçak pervanesi can aldı",
   "cumhurbaşkanı erdoğandan vizyoner bir adım daha",
   "ilhan palut kazanmamız gerekiyordu ve kazandık",
@@ -4119,6 +4113,12 @@
   "özgürlüğün 2yılında şara sabah namazı kıldırdı",
   "ankarada deaş operasyonunda 9 şüpheliye gözaltı",
   "michael jacksonın ikonik thriller ceketi 133 milyon dolara satıldı",
-  "istanbulda çalıntı araç plaka tanıma sistemine takıldı şüpheli yakalandı"
+  "istanbulda çalıntı araç plaka tanıma sistemine takıldı şüpheli yakalandı",
+  "3 başkan daha ak partiye katılıyor iddiası sürpriz isimler",
+  "elon musktan refahı ziyaret eden hamiltona tepki gazzedeki açlığı inkar etti",
+  "dağın üzerine 145 metrelik çelik köprü kurdular toprağı alttan ısıtıyor",
+  "chatgptnin yeni mobil arayüzü tepki çekti sohbet düğmesi geri gelebilir",
+  "openai araştırmacısı istifa etti hedefi insan zekasını yapay zekanın ötesine taşımak",
+  "türkiye genelinde kar yağışı ve soğuk hava etkili olacak"
  ]
 }
