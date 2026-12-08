@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/universitelilerin-tercihi-daha-17-h1588907",
-   "https://www.ensonhaber.com/green-card-kaldirildi-mi-basvurular-ne-zaman-green-card-son-durum-2026-2027-h1588908",
    "https://www.ensonhaber.com/burak-yilmaz-gazeteciyle-tartisti-gazeteciye-sordugu-soru-akillara-yasananlari-getirdi-h1588909",
    "https://www.ensonhaber.com/bursada-makas-attigi-otomobiliyle-savrulan-surucuye-93-bin-tl-ceza-h1588910",
    "https://www.ensonhaber.com/besiktas-galatasaray-maci-oncesi-isletmeye-torpil-atti-h1588911",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/suriyede-esad-rejiminin-devrilmesinin-ikinci-yil-donumu-kutlandi-h1589402",
    "https://www.ensonhaber.com/antalyada-16-yasindaki-hamide-su-battaldan-29-gundur-haber-alinamiyor-h1589403",
    "https://www.ensonhaber.com/hakan-fidan-abdli-mevkidasi-marco-rubio-ile-gorustu-h1589404",
-   "https://www.ensonhaber.com/lask-fenerbahce-maci-hazirliklarini-tamamladi-h1589405"
+   "https://www.ensonhaber.com/lask-fenerbahce-maci-hazirliklarini-tamamladi-h1589405",
+   "https://www.ensonhaber.com/9-aralik-icin-il-ve-ilce-bazinda-kar-tatili-duyurulari-gelmeye-basladi-h1589406",
+   "https://www.ensonhaber.com/fenerbahce-kafilesi-avusturyaya-geldi-h1589407"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682821-bakanlik-duyurdu-ozel-bakim-merkezinde-bir-cocuk-hayatini-kaybetti-7-personel-gozaltinda",
    "https://www.haber7.com/siyaset/haber/3682824-kktcde-secimi-kazanan-ctp-liderinin-turkiye-mesaji",
    "https://ekonomi.haber7.com/ekonomi/haber/3682823-borsa-gune-dususle-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682825-2027-kobileri-yasatma-ve-donusturme-yili",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683295-fenerbahce-kafilesi-avusturyaya-geldi",
    "https://www.haber7.com/siyaset/haber/3683296-ak-partili-yayman-turkiye-suriye-iliskilerinde-tarihi-isbirligi-yasaniyor",
    "https://www.haber7.com/dunya/haber/3683297-turkiye-ve-abdden-son-dakika-gorusmesi",
-   "https://spor.haber7.com/spor/haber/3683298-turkiyenin-ilk-spor-kultur-arastirmasi-yayimlandi-her-100-kisiden-42si-spor-yapiyor"
+   "https://spor.haber7.com/spor/haber/3683298-turkiyenin-ilk-spor-kultur-arastirmasi-yayimlandi-her-100-kisiden-42si-spor-yapiyor",
+   "https://www.haber7.com/guncel/haber/3683293-valilikler-pes-pese-ilan-etti-dort-ilimizde-okullar-1-gun-tatil-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2634,10 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "boluda ehliyetsiz sürücü fren yerine gaza basınca dükkana daldı",
-  "elazığda roket gaz tankı şüphesi kbrn ekipleri harekete geçti",
-  "tekirdağda bıçaklı yan bakma kavgası 1 ölü",
-  "gaziantepte 10 yaşında atatürkü gören asırlık çınar hayatını kaybetti",
   "ömer baba karakteriyle hafızalara kazınmıştı emin olcay kalp krizi geçirdi",
   "süper ligde heyecan devam ediyor gençlerbirliğieyüpspor  canli",
   "kocaelide motosikletle önüne geldikleri kafeyi kurşunlayıp kaçtılar",
@@ -4133,6 +4129,10 @@
   "türkiyenin ilk spor kültür araştırması yayımlandı her 100 kişiden 42si spor yapıyor",
   "lask fenerbahçe maçı hazırlıklarını tamamladı",
   "9 aralık için il ve ilçe bazında kar tatili duyuruları gelmeye başladı",
-  "abdde yapay zeka krizi nsa şirketlerle işbirliğini açıkladı nvidia ile ilgili 3 kişiye suçlama"
+  "abdde yapay zeka krizi nsa şirketlerle işbirliğini açıkladı nvidia ile ilgili 3 kişiye suçlama",
+  "valilikler peş peşe ilan etti dört ilimizde okullar 1 gün tatil edildi",
+  "mebden görevde yükselme sınavı duyurusu sözlü sınav tarihleri belli oldu",
+  "trt ortak yapımları altın küre ödüllerinde altı dalda aday gösterildi",
+  "serie a devini bekleyen tehlike avrupadan men edilebilirler"
  ]
 }
