@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abdulhadi-turustan-yunan-mahkemesine-tepki-milli-kimligine-sahip-cikmak-suc-sayilamaz-h1588726",
-   "https://www.ensonhaber.com/beyoglunda-metruk-binada-yasanan-cokme-panige-neden-oldu-h1588727",
    "https://www.ensonhaber.com/dusan-vlahovicin-golunde-faul-var-iddiasi-samsunspordan-aciklama-geldi-h1588728",
    "https://www.ensonhaber.com/tekirdagda-ganos-dagi-ve-etekleri-beyaza-burundu-h1588729",
    "https://www.ensonhaber.com/israillilerin-kiliseyi-atese-verdigi-tayyibe-beldesine-kudusten-noel-baba-araci-geldi-h1588730",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/musteri-sikayet-etti-2-binden-fazla-sebze-konservesi-geri-cagrildi-h1589220",
    "https://www.ensonhaber.com/forbesun-2026-dunyanin-en-guclu-kadinlari-listesi-zirve-sanae-takaichinin-h1589221",
    "https://www.ensonhaber.com/japonyada-ayi-saldirilari-7-ayda-6-kisi-oldu-50-kisi-yaralandi-h1589222",
-   "https://www.ensonhaber.com/vedat-isikhandan-asgari-ucret-aciklamasi-tum-taraflari-davet-ettik-h1589223"
+   "https://www.ensonhaber.com/vedat-isikhandan-asgari-ucret-aciklamasi-tum-taraflari-davet-ettik-h1589223",
+   "https://www.ensonhaber.com/erzurum-ve-cevresi-icin-yogun-kar-yagisi-uyarisi-h1589224",
+   "https://www.ensonhaber.com/canakkalede-kadinlar-yapay-zeka-yuzunden-sac-saca-bas-basa-kavga-etti-h1589225"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682657-hollandada-1300-genc-mevlana-camisinde-sabah-namazinda-bulustu",
-   "https://www.haber7.com/medya/haber/3682659-gunduz-gece-giresun-ve-aksaraydan-renkli-goruntulerle-kanal-7de",
-   "https://www.haber7.com/guncel/haber/3682658-2027de-yeni-donem-basliyor-ak-partiden-kapsamli-reform-hazirligi",
-   "https://spor.haber7.com/trabzonspor/haber/3682650-trabzonsporun-guncel-borcu-aciklandi-yonetim-ibra-edildi-yeni-sponsor-duyuruldu",
    "https://www.haber7.com/kitap/haber/3682660-bahadir-yenisehirlioglunun-hunkarim-romani-malayca-diline-cevrildi",
    "https://www.haber7.com/yasam/haber/3682661-iskenderunda-oyuncakci-dedenin-mirasi-muzeye-donustu",
    "https://www.haber7.com/dunya/haber/3682662-yeni-bakan-israil-yanlisi-cikti-erdogan-ve-islam-dusmanligi-dikkat-cekti",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/3sayfa/haber/3683112-yanan-otomobilinde-cesedi-bulundu",
    "https://www.haber7.com/dunya/haber/3683113-arakciden-hurmuz-uyarisi-her-sey-cok-kirilgan-her-an-savas-cikabilir",
    "https://www.haber7.com/dunya/haber/3683114-elon-musktan-alcak-sozler-gazzedeki-dramla-dalga-gecti-hamiltonu-hedef-aldi",
-   "https://www.haber7.com/guncel/haber/3683098-bakan-goktas-en-agir-cezayi-almalari-icin-bizzat-mudahil-olacagiz"
+   "https://www.haber7.com/guncel/haber/3683098-bakan-goktas-en-agir-cezayi-almalari-icin-bizzat-mudahil-olacagiz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683115-son-dakika-bakan-isikhandan-asgari-ucret-aciklamasi-tum-taraflarimiza-davet-gonderdik",
+   "https://www.haber7.com/guncel/haber/3683116-2027-resmi-tatil-takvimi-belli-oldu-iste-bayram-ve-tatil-gunleri",
+   "https://www.haber7.com/yasam/haber/3683076-1-kasik-yiyenler-yasadi-oksuruk-ve-bogaz-agrisini-hemen-kesiyor",
+   "https://www.haber7.com/guncel/haber/3683117-72-ilde-nefes-kesen-operasyon-cok-sayida-tutuklama-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2621,9 +2621,6 @@
   ]
  },
  "recent_titles": [
-  "hull city bournemouth deplasmanından galibiyetle ayrıldı",
-  "rizede korkunç olay valilikten vatandaşlara peş peşe uyarı elinde bıçakla dolaşıyor",
-  "elon muskın babası errol musk hastaneye kaldırıldı ilk açıklama geldi",
   "k2 kamikaze iha ilk canlı atışını azak e6 ile yaptı",
   "premier lige hull city damgası deplasmanda kazandılar",
   "denizli basket bursaspor basketbolu mağlup etti",
@@ -4120,6 +4117,9 @@
   "son dakika bakan işıkhandan türkiş açıklaması tüm taraflarımıza davet gönderdik",
   "2027 resmi tatil takvimi belli oldu işte bayram ve tatil günleri",
   "vedat işıkhandan asgari ücret açıklaması tüm tarafları davet ettik",
-  "erzurum ve çevresi için yoğun kar yağışı uyarısı"
+  "erzurum ve çevresi için yoğun kar yağışı uyarısı",
+  "72 ilde nefes kesen operasyon çok sayıda tutuklama var",
+  "fenerbahçe avrupada avantaj peşinde lask maçı öncesi tek eksik",
+  "çanakkalede kadınlar yapay zeka yüzünden saç saça baş başa kavga etti"
  ]
 }
