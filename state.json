@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/oyuncu-merve-dizdar-anne-oldu-h1588686",
    "https://www.ensonhaber.com/kabine-yogun-gundemle-yarin-toplaniyor-h1588687",
    "https://www.ensonhaber.com/batmanin-ikonik-motosikleti-batpod-37-milyon-tlye-satildi-h1588688",
    "https://www.ensonhaber.com/ari-zehrinin-tumor-hucreleri-uzerindeki-etkisi-arastirildi-h1588689",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bekir-bozdagin-vefatinin-ardindan-siyasetcilerden-taziye-mesajlari-h1589179",
    "https://www.ensonhaber.com/almanyada-afd-ilk-kez-eyalet-hukumetini-kuracak-h1589180",
    "https://www.ensonhaber.com/bekir-bozdagin-hafizalara-kazinan-15-temmuz-konusmasi-h1589181",
-   "https://www.ensonhaber.com/galatasarayin-rakibi-aekya-yakindan-bakalim-h1589182"
+   "https://www.ensonhaber.com/galatasarayin-rakibi-aekya-yakindan-bakalim-h1589182",
+   "https://www.ensonhaber.com/pentagondan-kapanma-plani-avrupadan-asker-cekilecek-h1589184"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3682616-memleket-gibisi-yok-sevilen-sanatci-maral-ile-memleketi-vanda",
-   "https://spor.haber7.com/spor/haber/3682617-buz-pistinde-faciadan-donuldu-paten-bicagi-yuzunu-kesti",
-   "https://www.haber7.com/teknoloji/haber/3682619-abd-istihbarati-icin-uydu-gonderdi-spacex-nrol-132-gorevini-gerceklestirdi",
-   "https://www.haber7.com/dunya/haber/3682578-kktc-tarihinde-bir-ilk-halk-sandik-basinda-oy-verme-islemi-devam-ediyor",
-   "https://www.haber7.com/3sayfa/haber/3682618-manisada-minibus-sarampole-devrildi-7-yarali",
-   "https://www.haber7.com/3sayfa/haber/3682620-izmirde-kayinpederin-tufekle-vurdugu-damat-agir-yaralandi",
    "https://www.haber7.com/guncel/haber/3682621-konyaray-banliyo-hatti-calismalari-rauf-denktas-caddesindeki-koprude-guclendirme-yapildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682622-guneydogu-asyada-turk-imzasi-havelsan-ile-malezya-el-sikisti",
    "https://www.haber7.com/guncel/haber/3682623-anayasa-mahkemesi-iday-donem-baskanligini-cezayire-devretti",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3683066-eyupsultanda-zehir-tacirlerine-darbe",
    "https://ekonomi.haber7.com/ekonomi/haber/3683068-sanayide-6000-tl-yetkili-serviste-11-bin-750-tl-bakim-maliyetleri-artti",
    "https://www.haber7.com/siyaset/haber/3683067-ekrem-imamoglunun-diplomasinin-turkiye-ve-belcika-ayagi-desifre-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683054-motorine-560-liralik-indirim"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683054-motorine-560-liralik-indirim",
+   "https://www.haber7.com/guncel/haber/3683064-meteorolojiden-yeni-uyari-19-il-icin-alarm-verildi-istanbulda-hava-degisiyor",
+   "https://www.haber7.com/guncel/haber/3683069-almanyada-allahu-ekber-dedigi-duyulan-karga-gorenleri-saskina-cevirdi",
+   "https://spor.haber7.com/galatasaray/haber/3683070-abdullah-kavukcudan-victor-osimhen-aciklamasi",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683071-aslan-devler-liginde-bir-ilk-icin-atinada-aek-galatasaray-muhtemel-11ler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683072-cinin-altin-istahi-dinmiyor-25-aydir-ust-uste-alim-yapiyor",
+   "https://www.haber7.com/guncel/haber/3683073-develuasyon-bekleyenler-bosuna-bekliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2620,13 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "eskişehirde sürü halindeki akbabalar görüntülendi",
-  "polonezköy osmanlı hoşgörüsünün çarpıcı örneği",
-  "asgari ücrette pazarlıklar başlıyor işte partilerin talepleri",
-  "lavrov ukraynanın nato üyeliği rusya için kabul edilemez",
-  "konut piyasasından ortak talep boş bırakılan eve yüksek vergi",
-  "sahada bilincini kaybetmişti beşiktaştan güzel haber geldi",
-  "kazakistanda itfaiyeci alevlerin arasında kaldı",
   "içişleri bakanlığından kuvvetli yağış ve kar uyarısı",
   "kasım ayında 3 bin 145 araç trafikten men edildi",
   "tarihe geçmişti lucas torreiradan paylaşım",
@@ -4119,6 +4112,13 @@
   "aslan devler liginde bir ilk için atinada aekgalatasaray muhtemel 11ler",
   "çinin altın iştahı dinmiyor 25 aydır üst üste alım yapıyor",
   "galatasarayın rakibi aekya yakından bakalım",
-  "ömer çelik bekir bozdağı anlatırken duygulandı sesi titreyerek konuştu"
+  "ömer çelik bekir bozdağı anlatırken duygulandı sesi titreyerek konuştu",
+  "develüasyon bekleyenler boşuna bekliyor",
+  "serbest piyasada döviz açılış fiyatları dolar ve euro kaç tl oldu",
+  "son dakika ibb davasında yeni dalga operasyon çok sayıda gözaltı",
+  "1 kaşık yiyen yaşadı öksürük ve boğaz ağrısını hızlıca kesiyor",
+  "abd dışişlerine siber şok küresel ödeme sistemi hedef alındı",
+  "özgür özel ve imamoğluna diploma tepkisi her şey diplomasız zelensky için",
+  "pentagondan kapanma planı avrupadan asker çekilecek"
  ]
 }
