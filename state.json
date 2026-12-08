@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/edirnede-oldu-sanilan-kadin-arkadasiyla-kahvaltida-cikti-h1588673",
    "https://www.ensonhaber.com/evliligin-maliyeti-18-43-milyon-lira-arasinda-h1588674",
    "https://www.ensonhaber.com/milli-yuzucu-emre-sakci-dunya-sampiyonu-oldu-h1588675",
    "https://www.ensonhaber.com/ankarada-2-kardes-turkok-araciligiyla-yapilan-ilik-nakliyle-kurtuldu-h1588676",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bmden-israilin-gazzeye-yardimlari-engellemeye-devam-ettigi-uyarisi-h1589166",
    "https://www.ensonhaber.com/meloni-biz-hukumette-oldugumuz-surece-italyayi-islamlastiramazsiniz-h1589167",
    "https://www.ensonhaber.com/usakta-kacakcilik-operasyonunda-40-litre-etil-alkol-ele-gecirildi-h1589168",
-   "https://www.ensonhaber.com/gazzede-firtina-felaketi-103-bin-600-cadir-zarar-gordu-h1589169"
+   "https://www.ensonhaber.com/gazzede-firtina-felaketi-103-bin-600-cadir-zarar-gordu-h1589169",
+   "https://www.ensonhaber.com/sila-ile-olan-6-yillik-iliskisini-bitirmisti-ilker-kaleliden-ilk-aciklama-geldi-h1589170"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3682607-balikesirde-kamyonun-carptigi-kadin-hayatini-kaybetti-feci-kaza-kamerada",
    "https://www.haber7.com/dunya/haber/3682609-guney-koreyle-anlasma-turkiyenin-yetenekleriyle-bag-kurduk",
    "https://www.haber7.com/guncel/haber/3682608-fetode-18-milyon-euroluk-vurgun-cecen-rus-mafyasi-mahrem-imamin-isletmesine-el-koydu",
    "https://www.haber7.com/seyahat/haber/3682610-palandoken-kayak-merkezinde-sezon-acildi-mesaleli-kayak-ve-lazer-sov",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683055-son-dakika-haberi-bekir-bozdag-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3683055-son-dakika-haberi-bekir-bozdag-hayatini-kaybetti-pes-pese-aciklamalar",
    "https://www.haber7.com/guncel/haber/3683056-bekir-bozdagin-vefati-sonrasi-pes-pese-taziye-mesajlari",
-   "https://www.haber7.com/guncel/haber/3683060-bekir-bozdagin-15-temmuz-gecesi-unutulmayacak-direnisi-bomba-da-atsaniz-buradayiz"
+   "https://www.haber7.com/guncel/haber/3683060-bekir-bozdagin-15-temmuz-gecesi-unutulmayacak-direnisi-bomba-da-atsaniz-buradayiz",
+   "https://www.haber7.com/guncel/haber/3683055-son-dakika-bekir-bozdag-hayatini-kaybetti-vefati-oncesi-son-paylasimi-dikkat-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2620,12 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "bilinç kaybı yaşamıştı metecan birsenin son durumu belli oldu",
-  "msb göktürk1 uydusunun 10 yılda dünyanın etrafında 53 bin 400 tur attığını duyurdu",
-  "anthropic yatırımcısından yapay zeka uyarısı insanlığın yok oluşu birkaç yıl içinde mümkün",
-  "diyarbakırda zorlu maç amedspor  alanyaspor  canli",
-  "bakan şimşekten küresel ekonomi değerlendirmesi eski dünya ölüyor yeni dünya doğuyor",
-  "ingiliz dış istihbarat servisi mi6 başkanı doha forumunda hadis okudu",
   "son dakika haberi hamastan gazze için acil çağrı durum çok kritik",
   "alaçatı rüzgar enerjisi santrali yerli türbinlerle yenilendi",
   "eskişehirde kaza tatbikatında gerçeği aratmayan oyunculuk",
@@ -4119,6 +4113,12 @@
   "uşakta kaçakçılık operasyonunda 40 litre etil alkol ele geçirildi",
   "bekir bozdağın 15 temmuz gecesi unutulmayacak direnişi bomba da atsanız buradayız",
   "gazzede fırtına felaketi 103 bin 600 çadır zarar gördü",
-  "istanbul büyükşehir belediyesine operasyon 32 gözaltı kararı"
+  "istanbul büyükşehir belediyesine operasyon 32 gözaltı kararı",
+  "son dakika bekir bozdağ hayatını kaybetti vefatı öncesi son paylaşımı dikkat çekti",
+  "bekir bozdağ kimdir 61 yaşında hayatını kaybetti",
+  "sıla ile olan 6 yıllık ilişkisini bitirmişti ilker kaleliden ilk açıklama geldi",
+  "devlet bahçeliden bekir bozdağ için başsağlığı mesajı",
+  "suriyede devrimin 2nci yılı kutlanıyor",
+  "osimhen ve leao yok rakip aek yapay zeka maçın skorunu tahmin etti"
  ]
 }
