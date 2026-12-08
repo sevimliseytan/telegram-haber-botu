@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/karabukte-ac-kurtlar-yerlesim-yerinde-dehset-sacti-kopegi-kacirip-telef-etti-h1588714",
-   "https://www.ensonhaber.com/orman-bakanligi-tek-tek-acikladi-sofralardaki-hile-listesi-kabardi-h1588715",
-   "https://www.ensonhaber.com/halepte-turkiyeden-suriyeye-500-megavat-elektrik-saglayacak-iletim-hatti-acildi-h1588716",
    "https://www.ensonhaber.com/yazarlar/asli-didari/lalelideki-eczanelerde-neler-oluyor",
    "https://www.ensonhaber.com/boluda-ehliyetsiz-surucu-fren-yerine-gaza-basinca-dukkana-daldi-h1588717",
    "https://www.ensonhaber.com/kurtlar-vadisinin-omer-babasi-kalp-krizi-gecirdi-h1588718",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hatayda-masaj-salonunda-kitaplik-gorunumlu-gizli-fuhus-bolmesi-ortaya-cikarildi-h1589207",
    "https://www.ensonhaber.com/melissa-vargasla-ilgili-canli-yayinda-tepki-ceken-sakatlik-sakasi-h1589208",
    "https://www.ensonhaber.com/bursada-hareket-halindeyken-alev-alan-tir-yandi-h1589209",
-   "https://www.ensonhaber.com/kutahyada-domuz-avinda-korku-dolu-anlar-yarali-domuz-avciya-saldirdi-h1589210"
+   "https://www.ensonhaber.com/kutahyada-domuz-avinda-korku-dolu-anlar-yarali-domuz-avciya-saldirdi-h1589210",
+   "https://www.ensonhaber.com/xiaomi-18-tanitim-tarihi-belli-oldu-iki-adet-200-mp-kamerayla-geliyor-h1589211",
+   "https://www.ensonhaber.com/tom-cruise-bes-yil-sonra-altin-kureye-yeniden-aday-gosterildi-h1589212",
+   "https://www.ensonhaber.com/sirnakta-yagmur-yerini-kara-birakti-h1589213"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682647-turkiye-diyanet-vakfindan-fon-aciklamasi",
-   "https://www.haber7.com/guncel/haber/3682646-izmirde-kontrolden-cikan-belediye-otobusu-duvari-asip-asagi-uctu",
    "https://www.haber7.com/seyahat/haber/3682645-izmirde-arkeolojik-kesif-st-jean-kilisesinde-tarihi-degistirecek-bulgular-ortaya-cikti",
    "https://www.haber7.com/siyaset/haber/3682648-bulent-turandan-diploma-tartismasinda-dis-mudahaleye-tepki",
    "https://www.haber7.com/guncel/haber/3682643-son-dakika-bakan-fidandan-dohada-onemli-cagri-vakti-geldi-diyerek-duyurdu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683097-son-dakika-gazeteci-veyis-ates-hakkinda-flas-gelisme",
    "https://www.haber7.com/guncel/haber/3683101-calinti-motosiklet-iddiasi-kanli-bitti-arkadan-carptigi-surucu-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3683100-evde-cikan-yanginda-olenlerin-sayisi-3-oldu",
-   "https://spor.haber7.com/galatasaray/haber/3683102-okan-buruk-konusurken-kahkaha-atti-provoke-eden-aekdan-cikti"
+   "https://spor.haber7.com/galatasaray/haber/3683102-okan-buruk-konusurken-kahkaha-atti-provoke-eden-aekdan-cikti",
+   "https://www.haber7.com/yasam/haber/3670108-diger-ekmekleri-arkada-birakti-en-sagliklisi-secildi-1-dilim-bile",
+   "https://www.haber7.com/3sayfa/haber/3683104-samsunda-isci-servisi-devrildi-2si-agir-23-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2621,8 +2621,6 @@
   ]
  },
  "recent_titles": [
-  "mersin açıklarında arızalanan teknede mahsur kalan 2 kişi kurtarıldı",
-  "alanya belediyespor galatasarayı mağlup etti",
   "tügva istanbul minikler atletizm şampiyonasında 600 sporcu yarıştı",
   "mısırdan yunan şirketle dev anlaşma süveyşte 40 bin metrekarelik hamle imzalar atıldı",
   "sultanbeyli belediyespor altekma deplasmanında kazandı",
@@ -4120,6 +4118,8 @@
   "kütahyada domuz avında korku dolu anlar yaralı domuz avcıya saldırdı",
   "xiaomi 18 tanıtım tarihi belli oldu iki adet 200 mp kamerayla geliyor",
   "tom cruise beş yıl sonra altın küreye yeniden aday gösterildi",
-  "şırnakta yağmur yerini kara bıraktı"
+  "şırnakta yağmur yerini kara bıraktı",
+  "samsunda işçi servisi devrildi 2si ağır 23 yaralı",
+  "meloniden skandal çıkış italyayı islamlaştıramazsınız"
  ]
 }
