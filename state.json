@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktasta-leandro-trossard-cezali-duruma-dustu-h1588772",
-   "https://www.ensonhaber.com/dusan-vlahovic-durdurulamiyor-h1588773",
    "https://www.ensonhaber.com/turkiyeden-teror-saldirisinda-hayatini-kaybedenler-icin-pakistana-taziye-mesaji-h1588774",
    "https://www.ensonhaber.com/fabio-miretti-hayatimda-boyle-bir-sey-yasamamistim-h1588775",
    "https://www.ensonhaber.com/kemal-kilicdaroglu-turkiyenin-temel-sorunu-siyasi-ahlaktir-h1588776",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/hakan-fidan-kdp-lideri-mesud-barzani-ile-gorustu-h1589266",
    "https://www.ensonhaber.com/abdulkadir-uraloglu-aydin-cildir-havalimanimizin-yillik-yolcu-kapasitesini-2-milyona-cikar-h1589267",
    "https://www.ensonhaber.com/turkiyenin-en-soguk-yeri-nevsehirdeki-bir-koy-secildi-sifirin-altinda-191-derece-h1589268",
-   "https://www.ensonhaber.com/avustralyada-yapay-zeka-destekli-ask-dolandiriciligi-80-bin-dolarini-kaptirdi-h1589269"
+   "https://www.ensonhaber.com/avustralyada-yapay-zeka-destekli-ask-dolandiriciligi-80-bin-dolarini-kaptirdi-h1589269",
+   "https://www.ensonhaber.com/sanliurfada-trafikte-kovaladigi-motosikleti-dusurmeye-calisti-h1589270",
+   "https://www.ensonhaber.com/nbae-alperen-sengun-damgasi-haftanin-oyuncusu-secildi-h1589271"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3682702-cin-yorungeden-fuzeye-ates-acti-abd-altin-kubbeyi-oncelik-haline-getirdi",
-   "https://www.haber7.com/saglik/haber/3682703-internetten-takviye-alirken-bu-hataya-dusmeyin",
    "https://www.haber7.com/guncel/haber/3682704-elazigda-roket-gaz-tanki-suphesi-kbrn-ekipleri-harekete-gecti",
    "https://www.haber7.com/3sayfa/haber/3682705-tekirdagda-bicakli-yan-bakma-kavgasi-1-olu",
    "https://spor.haber7.com/super-lig/haber/3682706-super-ligde-heyecan-devam-ediyor-genclerbirligi-eyupspor-canli",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683158-mersinde-firtina-cati-ucurdu-agaci-kokunden-soktu",
    "https://www.haber7.com/teknoloji/haber/3683157-yapay-zeka-caginda-markalarin-yeni-rekabet-gucu-belli-oldu",
    "https://www.haber7.com/yasam/haber/3683125-bagirsaklarinizi-tikir-tikir-calistiriyor-deneyenlerden-tam-not-aldi",
-   "https://www.haber7.com/medya/haber/3683159-bilmezler-ki-kalbimdesinde-aryan-imlieyi-ikinci-kez-kurtarabilecek-mi"
+   "https://www.haber7.com/medya/haber/3683159-bilmezler-ki-kalbimdesinde-aryan-imlieyi-ikinci-kez-kurtarabilecek-mi",
+   "https://www.haber7.com/guncel/haber/3683160-hayvanlara-usulsuz-temiz-rapor-skandali-3-veteriner-aciga-alindi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683161-bakanlik-harekete-gecti-sabiha-gokcendeki-kacakcilik-iddialarina-inceleme"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2624,8 +2624,6 @@
   ]
  },
  "recent_titles": [
-  "cityye brentford deplasmanında şok",
-  "kırıkkalede 2 firari hükümlü yakalandı",
   "sarıyerde karla karışık yağmur ve dolu yağdı",
   "israilden golanda skandal hamle naaşları kaçırdılar",
   "konyada devrilen tırın sürücüsü öldü",
@@ -4123,6 +4121,8 @@
   "bilmezler ki kalbimdesinde aryan imlieyi ikinci kez kurtarabilecek mi",
   "hayvanlara usulsüz temiz rapor skandalı 3 veteriner açığa alındı",
   "avustralyada yapay zeka destekli aşk dolandırıcılığı 80 bin dolarını kaptırdı",
-  "şanlıurfada trafikte kovaladığı motosikleti düşürmeye çalıştı"
+  "şanlıurfada trafikte kovaladığı motosikleti düşürmeye çalıştı",
+  "bakanlık harekete geçti sabiha gökçendeki kaçakçılık iddialarına inceleme",
+  "nbae alperen şengün damgası haftanın oyuncusu seçildi"
  ]
 }
