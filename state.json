@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-site-yonetiminden-hatali-park-eden-maliklere-ceza-isinma-sistemleri-kapatildi-h1588742",
    "https://www.ensonhaber.com/portekiz-nazarenin-dev-dalgalari-turizmi-besliyor-h1588743",
    "https://www.ensonhaber.com/kocaelide-egitime-bir-gun-ara-verildi-h1588744",
    "https://www.ensonhaber.com/konyada-tir-otomobille-carpisarak-devrildi-4-yarali-h1588745",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kanun-teklifi-meclise-sunuldu-5-ay-milletvekilligi-yapana-emeklilik-yolda-h1589237",
    "https://www.ensonhaber.com/imamoglunun-yargilandigi-bilirkisi-davasinda-dosya-mutalaa-hazirlanmasi-icin-savciliga-gon-h1589236",
    "https://www.ensonhaber.com/bursada-9-yasindaki-cocuk-kanser-tedavisi-goren-cocuklar-icin-uzattigi-saclarini-bagisladi-h1589238",
-   "https://www.ensonhaber.com/evi-yenilemek-icin-kazdilar-190-yillik-sirla-karsilastilar-h1589239"
+   "https://www.ensonhaber.com/evi-yenilemek-icin-kazdilar-190-yillik-sirla-karsilastilar-h1589239",
+   "https://www.ensonhaber.com/meyveleri-tek-tek-torbaladilar-hasat-gunu-actilar-iste-nedeni-h1589240"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3682672-milli-sporcu-emre-sakci-altin-madalyanin-sahibi-oldu",
-   "https://spor.haber7.com/galatasaray/haber/3682673-ridvan-dilmenden-ses-getirecek-galatasaray-iddiasi-2-kez-tekrarladi",
-   "https://www.haber7.com/guncel/haber/3682675-okul-saldirisinda-poligon-detayi-saldirgana-2-gun-once-atis-yaptiran-polise-sorusturma",
-   "https://www.haber7.com/guncel/haber/3682676-midesinden-291-gram-mefamfetamin-cikarildi",
-   "https://www.haber7.com/guncel/haber/3682677-turkiyenin-bircok-ilinde-kar-antalyada-deniz-keyfi",
-   "https://www.haber7.com/3sayfa/haber/3682678-kanli-hesaplasma-silahla-vurulan-adama-bir-de-sitem-ettiler-senin-yuzunden-ne-cektik",
    "https://www.haber7.com/kultur/haber/3682679-sultan-2-abdulhamidin-yildiz-arsivindeki-endonezya-fotograflari-cakartada-sergilendi",
    "https://www.haber7.com/kultur/haber/3682680-piyanist-busra-kayikci-gazzeli-cocuklarin-egitimi-icin-caldi",
    "https://www.haber7.com/kultur/haber/3682681-rami-kutuphanesinde-4-milli-sinema-gunleri-basladi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/yasam/haber/3683125-bu-besinler-bagirsaklari-tikir-tikir-calistiriyor-deneyen-tam-not-verdi",
    "https://www.haber7.com/seyahat/haber/3683126-erzincanin-nefes-kesen-doga-harikasi-karanlik-kanyon-dunyanin-en-iyileri-arasina-girdi",
    "https://www.haber7.com/guncel/haber/3683127-catalca-kar-yagisi-sonrasi-beyaza-burundu",
-   "https://www.haber7.com/guncel/haber/3683075-ibb-davasinda-yeni-dalga-operasyon-cok-sayida-gozalti-imamogluna-kotu-haber"
+   "https://www.haber7.com/guncel/haber/3683075-ibb-davasinda-yeni-dalga-operasyon-cok-sayida-gozalti-imamogluna-kotu-haber",
+   "https://spor.haber7.com/besiktas/haber/3683128-besiktasin-transfer-hedefi-belli-oldu-onder-ozen-kesenin-agzini-acti",
+   "https://www.haber7.com/dunya/haber/3683130-trumptan-zelenskiye-acik-cek-g20-icin-tek-sart-sundu",
+   "https://www.haber7.com/siyaset/haber/3683129-yalcin-topcudan-imamoglu-aciklamasi-tum-turkiye-olarak-hayretle-ogrendik",
+   "https://www.haber7.com/guncel/haber/3683131-turkiyenin-en-soguk-yeri-belli-oldu-termometreler-sifirin-altinda-191-dereceyi-gosterdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683132-altinda-yeni-hedef-belli-oldu-2027-icin-5-bin-dolar-mesaji",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683133-fenerbahce-avrupada-312-macina-cikiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2623,8 +2623,6 @@
   ]
  },
  "recent_titles": [
-  "hürmüz boğazında 5 petrol tankeri patladı",
-  "44lük maç inter frosinone ile berabere kaldı",
   "sağlık görevlilerini darp etmişti belediye başkanı tutuklandı",
   "eski pentagon analisti michael maloof avrupa rusyaya karşı çatışmaya girmek için tamamen yetersiz donanıma sahip",
   "istanbul derbisinde tek golle kazandılar",
@@ -4122,6 +4120,8 @@
   "yalçın topçudan imamoğlu açıklaması tüm türkiye olarak hayretle öğrendik",
   "türkiyenin en soğuk yeri belli oldu termometreler sıfırın altında 191 dereceyi gösterdi",
   "altında yeni hedef belli oldu 2027 için 5 bin dolar mesajı",
-  "evi yenilemek için kazdılar 190 yıllık sırla karşılaştılar"
+  "evi yenilemek için kazdılar 190 yıllık sırla karşılaştılar",
+  "fenerbahçe avrupada 312 maçına çıkıyor",
+  "meyveleri tek tek torbaladılar hasat günü açtılar işte nedeni"
  ]
 }
