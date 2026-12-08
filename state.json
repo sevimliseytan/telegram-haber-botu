@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milan-parmayi-tek-golle-gecti-h1588836",
    "https://www.ensonhaber.com/tbmmde-kesintisiz-14-gunluk-butce-maratonu-basliyor-h1588837",
    "https://www.ensonhaber.com/istanbulda-catalca-ve-silivride-egitime-ara-verildi-h1588838",
    "https://www.ensonhaber.com/istanbul-sariyerde-kuru-yuk-gemisi-karaya-oturdu-h1588839",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/konyada-ihmal-sonucu-olen-umut-gozyaslariyla-topraga-verildi-h1589330",
    "https://www.ensonhaber.com/new-york-timestan-spacexin-yapay-zeka-birimine-telif-davasi-h1589331",
    "https://www.ensonhaber.com/yeni-hyundai-i20-avrupada-goruntulendi-hatchback-kimligini-koruyacak-h1589332",
-   "https://www.ensonhaber.com/hakan-fidan-kyb-baskani-bafel-talabani-ile-gorustu-h1589333"
+   "https://www.ensonhaber.com/hakan-fidan-kyb-baskani-bafel-talabani-ile-gorustu-h1589333",
+   "https://www.ensonhaber.com/sakaryada-uyusturucu-partisine-baskin-temin-eden-tutuklandi-20-kullaniciya-adli-islem-basl-h1589334"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682762-burak-yilmazdan-kendi-oyuncularina-gonderme-sov-yapmayacaksin",
-   "https://www.haber7.com/guncel/haber/3682763-halicte-korku-dolu-anlar-tekne-su-aldi-yolcular-tahliye-edildi",
-   "https://www.haber7.com/guncel/haber/3682764-adanada-36-dagci-kayboldu-bakan-ciftciden-aciklama-arama-calismasi-baslatildi",
    "https://spor.haber7.com/spor/haber/3682765-burak-yilmaz-basin-toplantisinda-gerildi-sen-beni-hayatinda-ne-kadar-gordun",
    "https://www.haber7.com/guncel/haber/3682764-adanada-kaybolan-36-dagcidan-haber-var-bakan-ciftci-duyurdu-guvenli-bolgeye-alindilar",
    "https://www.haber7.com/guncel/haber/3682766-ozel-bakim-merkezinde-ihmal-iddiasi-tekerlekli-sandalyeye-baglanan-umut-hayatini-kaybetti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3683247-istanbul-valiligi-uyardi-bu-aksamdan-itibaren-baslayacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683249-izmirli-ciftcinin-yuzu-mavi-yemisle-gulecek",
    "https://www.haber7.com/3sayfa/haber/3683250-malatyada-insaatta-erkek-cesedi-bulundu",
-   "https://www.haber7.com/dunya/haber/3683251-almanyaya-acik-tehdit-savasa-mudahil-oldu-dusmanca-bir-adim-bunun-sonuclari-olacak"
+   "https://www.haber7.com/dunya/haber/3683251-almanyaya-acik-tehdit-savasa-mudahil-oldu-dusmanca-bir-adim-bunun-sonuclari-olacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683252-hazine-iki-ihaleyle-758-milyar-lira-borclandi",
+   "https://spor.haber7.com/galatasaray/haber/3683253-galatasaray-kupa-maci-icin-tffden-cevap-bekliyor",
+   "https://www.haber7.com/guncel/haber/3683254-kar-insan-boyunu-asti-iste-yollari-kapanan-bolgeler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2061,7 +2061,6 @@
    "https://www.mynet.com/magazin/ezgi-eyuboglu-tarziyla-konusuldu-silikonlari-kucultturmeli-130100608590"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/derbi-oncesi-hayatini-kaybetmisti-besiktas-taraftari-harun-gurele-veda-1110733221.html",
    "https://anlatilaninotesi.com.tr/20261201/gazzede-savas-ortaminda-menenjit-vakalari-artiyor-1110732881.html",
    "https://anlatilaninotesi.com.tr/20261201/ukraynadan-yolcu-otobusune-iha-saldirisi-3-olu-1110733806.html",
    "https://anlatilaninotesi.com.tr/20261201/peskov-rusya-avrupanin-ukrayna-konusundaki-tutumunu-anlamak-icin-temas-bekliyor-1110733923.html",
@@ -2560,7 +2559,8 @@
    "https://anlatilaninotesi.com.tr/20261208/olen-kisilerden-asciya-milyonluk-makbuzlar-tarladan-markete-dosyasinda-carpici-ayrintilar-1110888851.html",
    "https://anlatilaninotesi.com.tr/20261208/sener-usumezsoydan-dikkat-ceken-aciklama-deprem-olabilir-diyerek-o-bolgeyi-isaret-etti-1110889724.html",
    "https://anlatilaninotesi.com.tr/20261208/meteorolojiden-yarin-sabah-icin-uyari-kar-firtinayla-birlikte-gelecek-1110890121.html",
-   "https://anlatilaninotesi.com.tr/20261208/istanbul-valiliginden-kritik-lodos-uyarisi-hizi-50-kilometreyi-bulacak-1110890372.html"
+   "https://anlatilaninotesi.com.tr/20261208/istanbul-valiliginden-kritik-lodos-uyarisi-hizi-50-kilometreyi-bulacak-1110890372.html",
+   "https://anlatilaninotesi.com.tr/20261208/kanadada-m-cicegi-alarmi-torontoda-salgin-ilan-edildi-1110890503.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2633,8 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "artvinde gizli operasyon tuzağı emekliyi 2 milyon tl dolandırdılar",
-  "ekoturizm alanı sayısının 180e çıkması öngörülüyor",
   "bülent turandan diploma tartışmasında dış müdahaleye tepki",
   "görenler bu bir soygun diyor evlenmenin en pahalı olduğu ülkeler açıklandı",
   "aleyna kalaycıoğlu sahnelere döndü mü görüntüler sonrası patladı",
@@ -4132,6 +4130,8 @@
   "almanyaya açık tehdit savaşa müdahil oldu düşmanca bir adım bunun sonuçları olacak",
   "galatasaray kupa maçı için tffden cevap bekliyor",
   "kar insan boyunu aştı işte yolları kapanan bölgeler",
-  "hakan fidan kyb başkanı bafel talabani ile görüştü"
+  "hakan fidan kyb başkanı bafel talabani ile görüştü",
+  "sakaryada uyuşturucu partisine jandarma baskını 21 kişi tespit edildi",
+  "kanadada m çiçeği alarmı torontoda salgın ilan edildi"
  ]
 }
