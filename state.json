@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rafael-leaodan-ronaldinho-paylasimi-geldi-h1588679",
-   "https://www.ensonhaber.com/colde-buldugu-tas-servet-degerinde-cikti-53-milyon-dolara-satildi-h1588680",
    "https://www.ensonhaber.com/turkiye-25-yilda-dunyanin-en-cok-ziyaret-edilen-4-ulkesi-konumuna-yukseldi-h1588681",
    "https://www.ensonhaber.com/sergen-yalcin-gheorghe-hagi-ile-bulustu-h1588682",
    "https://www.ensonhaber.com/istanbulda-kufurlesme-sonrasi-silahli-yaralama-kamerada-senin-yuzunden-ne-cektik-h1588683",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/devlet-bahceliden-bekir-bozdag-icin-bassagligi-mesaji-h1589172",
    "https://www.ensonhaber.com/suriyede-devrimin-2nci-yili-kutlaniyor-h1589173",
    "https://www.ensonhaber.com/osimhen-ve-leao-yok-rakip-aek-yapay-zeka-macin-skorunu-tahmin-etti-h1589174",
-   "https://www.ensonhaber.com/abdullah-guler-fon-soyguncularinin-allah-belasini-versin-h1589175"
+   "https://www.ensonhaber.com/abdullah-guler-fon-soyguncularinin-allah-belasini-versin-h1589175",
+   "https://www.ensonhaber.com/istanbul-esenyurtta-babasinin-otomobilini-kaciran-cocuk-park-halindeki-7-araca-carparak-du-h1589176",
+   "https://www.ensonhaber.com/kartinizda-bu-isaret-varsa-rahatsiniz-iste-faydasi-h1589177"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3682610-palandoken-kayak-merkezinde-sezon-acildi-mesaleli-kayak-ve-lazer-sov",
-   "https://www.haber7.com/dunya/haber/3682611-riyadda-korku-dolu-anlar-konserde-fuze-panigi",
    "https://ekonomi.haber7.com/ekonomi/haber/3682612-altin-fiyatlari-uc-onemli-gelismeye-odaklandi-gozler-9-ve-10-aralikta",
    "https://spor.haber7.com/galatasaray/haber/3682613-galatasarayda-victor-osimhen-depremi-her-sey-altust-oldu",
    "https://www.haber7.com/dunya/haber/3682614-tahranda-tarihi-tacikistan-afganistan-temasi-haziriz",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683060-bekir-bozdagin-15-temmuz-gecesi-unutulmayacak-direnisi-bomba-da-atsaniz-buradayiz",
    "https://www.haber7.com/guncel/haber/3683055-son-dakika-bekir-bozdag-hayatini-kaybetti-vefati-oncesi-son-paylasimi-dikkat-cekti",
    "https://www.haber7.com/biyografi/haber/3683062-bekir-bozdag-kimdir-61-yasinda-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3683063-ozgur-ozel-imoglunun-velisi-olarak-kendini-tahkim-ediyor"
+   "https://www.haber7.com/guncel/haber/3683063-ozgur-ozel-imoglunun-velisi-olarak-kendini-tahkim-ediyor",
+   "https://www.haber7.com/guncel/haber/3683064-meteorolojiden-yeni-uyari-dalgasi-19-il-icin-alarm-verildi-istanbulda-hava-degisiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683065-11-aylik-karne-aciklandi-bakanlik-acimadi-11-ayda-32-milyar-lira-ceza-kesildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2052,7 +2052,6 @@
    "https://www.mynet.com/magazin/cemre-baysel-ve-emirhan-topcu-ayrildi-mi-birbirlerini-sildiler-130100608563"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/macrondan-trumpa-secim-uyarisi-fransanin-ic-siyasetine-mudahale-etmeyin-1110719431.html",
    "https://anlatilaninotesi.com.tr/20261201/cem-gurdeniz-montro-olmasa-bizi-su-an-savasa-sokmuslardi-1110723815.html",
    "https://anlatilaninotesi.com.tr/20261201/israilde-eisenkot-koalisyon-hukumeti-icin-bennett-ve-lapid-ile-anlasti-1110723203.html",
    "https://anlatilaninotesi.com.tr/20261201/market-posetlerine-zam-talebi-istenen-rakamlar-belli-oldu--1110724317.html",
@@ -2551,7 +2550,8 @@
    "https://anlatilaninotesi.com.tr/20261208/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-1110878391.html",
    "https://anlatilaninotesi.com.tr/20261208/abd-donanmasinda-iran-gerilimi-sonrasi-intihar-vakalari-artti-14-asker-yasamina-son-verdi-1110878743.html",
    "https://anlatilaninotesi.com.tr/20261208/pentagondan-olasi-hukumet-kapanmasina-karsi-ukraynaya-yardimi-durdurma-hazirligi-1110878869.html",
-   "https://anlatilaninotesi.com.tr/20261208/terkos-golunde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birinin-cansiz-bedeni-bulundu-1110879259.html"
+   "https://anlatilaninotesi.com.tr/20261208/terkos-golunde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birinin-cansiz-bedeni-bulundu-1110879259.html",
+   "https://anlatilaninotesi.com.tr/20261208/bkmnin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-1110879567.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2620,13 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "yalova ihracatta kendi rekorunu kırdı 1 milyar 149 milyon dolar",
-  "türkiyenin savunma sanayisi devleri samsuna yöneldi mke roketsan baykar",
-  "murat bardakçı 10 ayda diploma alınması emek verenlere hakarettir",
-  "hatayda su dolu kuyuda boğulan nefese veda",
-  "12 metrelik ağaçlardan merdivenle toplanıyor litresi bin 500 liradan kapışılıyor",
-  "çanakkalede feribot seferlerine fırtına engeli",
-  "serikte otomobil ile motosiklet çarpıştı 1 yaralı",
   "valilik açıkladı sosyal medyada gündem olan heykel kaldırılıyor",
   "almanyadan kabe için yola çıktı 125 gün sonra kayseriye geldi",
   "emre sakçı dünya kısa kulvar yüzme şampiyonasında finale kaldı",
@@ -4119,6 +4112,13 @@
   "meteorolojiden yeni uyarı dalgası 19 il için alarm verildi istanbulda hava değişiyor",
   "abdullah güler fon soyguncularının allah belasını versin",
   "istanbul esenyurtta babasının otomobilini kaçıran çocuk park halindeki 7 araca çarparak durabildi",
-  "terkos gölünde tekne alabora oldu balık tutmaya giden 3 kişiden birinin cansız bedeni bulundu"
+  "terkos gölünde tekne alabora oldu balık tutmaya giden 3 kişiden birinin cansız bedeni bulundu",
+  "11 aylık karne açıklandı bakanlık acımadı 11 ayda 32 milyar lira ceza kesildi",
+  "eyüpsultanda zehir tacirlerine darbe",
+  "sanayide 6000 tl yetkili serviste 11 bin 750 tl bakım maliyetleri arttı",
+  "ekrem imamoğlunun diplomasının türkiye ve belçika ayağı deşifre oldu",
+  "kartınızda bu işaret varsa rahatsınız işte faydası",
+  "ahmed şara suriye devriminin yıl dönümünde humusta sabah namazı kıldırdı",
+  "bkmnin kurucu ortağı necati akpınar hayatını kaybetti"
  ]
 }
