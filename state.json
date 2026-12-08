@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiye-ve-irana-iraktan-uclu-guvenlik-konferansi-cagrisi-h1588832",
-   "https://www.ensonhaber.com/kktcdeki-secimleri-cumhuriyetci-turk-partisi-kazandi-h1588833",
    "https://www.ensonhaber.com/bilecikte-ters-yonde-giden-aracin-surucusu-gozaltina-alindi-h1588834",
    "https://www.ensonhaber.com/real-betis-11-gollu-macta-atletico-madridi-yikti-h1588835",
    "https://www.ensonhaber.com/milan-parmayi-tek-golle-gecti-h1588836",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ingilterede-16-yas-altina-sosyal-medya-yasagi-26-mayis-2027de-basliyor-h1589326",
    "https://www.ensonhaber.com/daglardan-cikardilar-gemilere-yuklediler-her-yil-milyar-dolarlar-getiriyor-h1589327",
    "https://www.ensonhaber.com/turkiyenin-onemli-fikir-insanlari-bulusuyor-suheyl-unvere-sinirlari-asan-vefa-h1589328",
-   "https://www.ensonhaber.com/kahramanmarasli-aileye-guney-koreden-10uncu-gelin-geldi-h1589329"
+   "https://www.ensonhaber.com/kahramanmarasli-aileye-guney-koreden-10uncu-gelin-geldi-h1589329",
+   "https://www.ensonhaber.com/konyada-ihmal-sonucu-olen-umut-gozyaslariyla-topraga-verildi-h1589330",
+   "https://www.ensonhaber.com/new-york-timestan-spacexin-yapay-zeka-birimine-telif-davasi-h1589331"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3682753-galatasaraya-osimhenden-kotu-haber-yurt-disina-gidiyor",
-   "https://www.haber7.com/dunya/haber/3682757-israilde-yeni-donem-eisenkot-hukumeti-resmen-kurdu-netanyahu-devri-sona-erdi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3682758-real-madrid-zirveden-kopuyor-bir-kayip-daha",
    "https://spor.haber7.com/milli-takim/haber/3682759-belcika-turkiyeden-cekiniyor-van-bommel-acikca-itiraf-etti",
    "https://spor.haber7.com/trabzonspor/haber/3682760-cok-iyi-bir-seri-diyen-thomas-reis-takimimla-gurur-duyuyorum",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683237-agri-daginda-zorlu-hava-kosullari-felakete-donustu-bir-kisi-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3683239-sener-usumezsoy-deprem-bekledigi-bolgeyi-acikladi-son-kirilma-1737den-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683242-brukselden-cine-karsi-yeni-hamle-204-kritik-urun-icin-dugmeye-basildi",
-   "https://www.haber7.com/guncel/haber/3683243-16-yasindaki-umutun-cenazesinde-yurek-yakan-feryat-aile-sinir-krizi-gecirdi"
+   "https://www.haber7.com/guncel/haber/3683243-16-yasindaki-umutun-cenazesinde-yurek-yakan-feryat-aile-sinir-krizi-gecirdi",
+   "https://www.haber7.com/guncel/haber/3683245-istanbula-kar-yagacak-mi-meteoroloji-uzmani-merak-edilen-tarihi-acikladi",
+   "https://www.haber7.com/guncel/haber/3683246-bekir-bozdagin-maden-sehidinin-basinda-kuran-i-kerim-okudugu-anlar-tekrar-gundem-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2633,10 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçe efsanesinden aziz yıldırım için flaş iddia istifa edeceği tarihi duyurdu",
-  "istanbulun 11 tarihi kapısı yüzyıllardır şehrin geçmişine tanıklık ediyor",
-  "doğa olaylarında araç hasarına karşı kasko uyarısı",
-  "bakan uraloğlundan kanal 7 canlı yayınında önemli açıklamalar",
   "karsta hava sıcaklığı eksi 10 dereceye düşmesinin ardından çatılarda buz sarkıtları oluştu",
   "avrupa politika merkezinden çağrı güvenlik mimarisinin merkezi ayağı türkiye",
   "hava yolu yolcu sayısı 11 ayda 2347 milyona ulaştı",
@@ -4132,6 +4128,10 @@
   "istanbula kar yağacak mı meteoroloji uzmanı merak edilen tarihi açıkladı",
   "kahramanmaraşlı aileye güney koreden 10uncu gelin geldi",
   "konyada ihmal sonucu ölen umut gözyaşlarıyla toprağa verildi",
-  "new york timestan spacexin yapay zeka birimine telif davası"
+  "new york timestan spacexin yapay zeka birimine telif davası",
+  "bekir bozdağın maden şehidinin başında kuranı kerim okuduğu anlar tekrar gündem oldu",
+  "istanbul valiliği uyardı bu gece etkisini artıracak",
+  "istanbul valiliği uyardı bu akşamdan itibaren başlayacak",
+  "izmirli çiftçinin yüzü mavi yemişle gülecek"
  ]
 }
