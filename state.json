@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vanda-cografi-tescilli-ercis-lahanasi-kar-altinda-kaldi-h1588748",
-   "https://www.ensonhaber.com/milyarderlerin-serveti-197-trilyon-dolarla-rekor-kirdi-h1588749",
    "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eski-istanbul-kislari-h1588750",
    "https://www.ensonhaber.com/israilin-gazzede-422-gunde-ateskesi-ihlal-ettigi-1746-filistinliyi-oldurdugu-aciklandi-h1588751",
    "https://www.ensonhaber.com/istanbulda-altinda-komurluk-bulunan-kaldirim-coktu-h1588752",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/corum-fk-paul-onuachu-icin-yeniden-harekete-gecti-h1589242",
    "https://www.ensonhaber.com/meryem-uzerli-konusmasiyla-gundem-oldu-bir-guruba-ait-degilim-h1589243",
    "https://www.ensonhaber.com/mehmet-sefin-kardesi-masterchefe-geldi-abisine-benzerligi-soke-etti-h1589244",
-   "https://www.ensonhaber.com/ak-partiden-insan-haklari-gundemini-ele-alacak-turkiyeye-guven-insanliga-umut-programi-h1589245"
+   "https://www.ensonhaber.com/ak-partiden-insan-haklari-gundemini-ele-alacak-turkiyeye-guven-insanliga-umut-programi-h1589245",
+   "https://www.ensonhaber.com/ozgur-ozel-ve-mustafa-sarigulun-dokunulmazlik-fezlekeleri-adalet-bakanliginda-h1589246",
+   "https://www.ensonhaber.com/antalyada-yaya-gecidinde-olume-5-yil-ceza-verildi-h1589247"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3682681-rami-kutuphanesinde-4-milli-sinema-gunleri-basladi",
    "https://www.haber7.com/guncel/haber/3682682-kar-yagisini-goren-aileler-solugu-park-ve-bahcelerde-aldi",
    "https://www.haber7.com/guncel/haber/3682684-otomobil-ile-belediye-otobusu-kavsakta-carpisti-2si-agir-3-yarali",
    "https://www.haber7.com/yasam/haber/3682683-hatayda-sahilde-ilginc-anlar-efsane-durunca-binicisi-denize-uctu",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683132-altinda-yeni-hedef-belli-oldu-2027-icin-5-bin-dolar-mesaji",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683133-fenerbahce-avrupada-312-macina-cikiyor",
    "https://www.haber7.com/yasam/haber/3670301-peynirin-tahtini-kapti-kemikleri-celik-gibi-yapiyor-iste-yeni-favori",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683134-gozler-yilin-son-faiz-kararinda-beklentiler-ne-yonde"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683134-gozler-yilin-son-faiz-kararinda-beklentiler-ne-yonde",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683135-borsada-alim-firsati-mi-bekleme-zamani-mi-uzman-isimden-carpici-yorum"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2623,13 +2623,6 @@
   ]
  },
  "recent_titles": [
-  "alacak meselesi nedeniyle arkadaşını öldürdü",
-  "a milli kadın hentbol takımı danimarkaya yenildi",
-  "vedat muriqi başakşehir maçında zoru başardı",
-  "emre belözoğlunun çıldırdığı anlar nuri şahin sakinleştirdi",
-  "nuri şahin sakinleştirdi emre belözoğlu maç sonu çıldırdı",
-  "abd ikinci dünya savaşından sonra ilk kez bir mahkumu kurşuna dizerek idam etti",
-  "istanbul küçükçekmecede silahlı saldırı 1 yaralı",
   "bakan tekinde imamoğlunun sipariş diplomasıyla ilgili kritik detayı açıkladı",
   "göksel gümüşdağ galibiyeti kaçırdığımız için üzülüyorum",
   "istanbulda gecekondu yangını 1 ölü",
@@ -4122,6 +4115,13 @@
   "mehmet şefin kardeşi masterchefe geldi abisine benzerliği şoke etti",
   "kendi küçük kalbi büyük 3 yıldır uzattığı saçlarını lösemili çocuklara destek için kestirdi",
   "ak partiden insan hakları gündemini ele alacak türkiyeye güven insanlığa umut programı",
-  "özgür özel ve mustafa sarıgülün dokunulmazlık fezlekeleri adalet bakanlığında"
+  "özgür özel ve mustafa sarıgülün dokunulmazlık fezlekeleri adalet bakanlığında",
+  "borsada alım fırsatı mı bekleme zamanı mı uzman isimden çarpıcı yorum",
+  "ankarada korku dolu anlar yolun karşısına geçmek isteyen çocuğa motosiklet çarptı",
+  "bursada nefes kesen kovalamaca yakalandı telefona sarıldı arkadaşı inanmadı",
+  "aksarayda göz göre göre gelen kaza 29 yaşındaki genç metrelerce savruldu",
+  "antalyada yaya geçidinde ölüme 5 yıl ceza verildi",
+  "samsung galaxy s27 fiyatları sızdı bazı modellere zam yok",
+  "türkiyede her 10 kişiden yaklaşık 4ü sporla ilgilenmiyor"
  ]
 }
