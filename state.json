@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elazigda-otomobiller-carpistigi-kazada-3-kisi-yaralandi-h1588739",
-   "https://www.ensonhaber.com/rusyada-akaryakit-tedariki-zorlasiyor-h1588740",
-   "https://www.ensonhaber.com/vladimir-zelensky-ukrayna-cephede-saglam-duruyor-h1588741",
    "https://www.ensonhaber.com/istanbulda-site-yonetiminden-hatali-park-eden-maliklere-ceza-isinma-sistemleri-kapatildi-h1588742",
    "https://www.ensonhaber.com/portekiz-nazarenin-dev-dalgalari-turizmi-besliyor-h1588743",
    "https://www.ensonhaber.com/kocaelide-egitime-bir-gun-ara-verildi-h1588744",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/veyis-atesin-yargilandigi-davada-ara-karar-cikti-h1589233",
    "https://www.ensonhaber.com/izmirde-arsa-almak-isterken-460-bin-liradan-oldular-h1589234",
    "https://www.ensonhaber.com/hatayda-hapis-cezasiyla-aranan-sahis-yakalandi-h1589235",
-   "https://www.ensonhaber.com/kanun-teklifi-meclise-sunuldu-5-ay-milletvekilligi-yapana-emeklilik-yolda-h1589237"
+   "https://www.ensonhaber.com/kanun-teklifi-meclise-sunuldu-5-ay-milletvekilligi-yapana-emeklilik-yolda-h1589237",
+   "https://www.ensonhaber.com/imamoglunun-yargilandigi-bilirkisi-davasinda-dosya-mutalaa-hazirlanmasi-icin-savciliga-gon-h1589236",
+   "https://www.ensonhaber.com/bursada-9-yasindaki-cocuk-kanser-tedavisi-goren-cocuklar-icin-uzattigi-saclarini-bagisladi-h1589238",
+   "https://www.ensonhaber.com/evi-yenilemek-icin-kazdilar-190-yillik-sirla-karsilastilar-h1589239"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682671-beklenen-goruntuler-geldi-istanbulda-kar-yagisi-basladi",
    "https://spor.haber7.com/spor/haber/3682672-milli-sporcu-emre-sakci-altin-madalyanin-sahibi-oldu",
    "https://spor.haber7.com/galatasaray/haber/3682673-ridvan-dilmenden-ses-getirecek-galatasaray-iddiasi-2-kez-tekrarladi",
    "https://www.haber7.com/guncel/haber/3682675-okul-saldirisinda-poligon-detayi-saldirgana-2-gun-once-atis-yaptiran-polise-sorusturma",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683124-ankarada-hastane-onunde-silahli-kavga-4-yarali",
    "https://www.haber7.com/yasam/haber/3683125-bu-besinler-bagirsaklari-tikir-tikir-calistiriyor-deneyen-tam-not-verdi",
    "https://www.haber7.com/seyahat/haber/3683126-erzincanin-nefes-kesen-doga-harikasi-karanlik-kanyon-dunyanin-en-iyileri-arasina-girdi",
-   "https://www.haber7.com/guncel/haber/3683127-catalca-kar-yagisi-sonrasi-beyaza-burundu"
+   "https://www.haber7.com/guncel/haber/3683127-catalca-kar-yagisi-sonrasi-beyaza-burundu",
+   "https://www.haber7.com/guncel/haber/3683075-ibb-davasinda-yeni-dalga-operasyon-cok-sayida-gozalti-imamogluna-kotu-haber"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2623,12 +2623,6 @@
   ]
  },
  "recent_titles": [
-  "taraftarlar tesisi basmıştı olaylı gecede 11 maçlık hasret sona erdi",
-  "fidandan abdiran nükleer müzakerelerine ilişkin değerlendirme israil süreci zorlaştırıyor",
-  "okan burukun galatasaray formasıyla liverpoola attığı gol yeniden gündem oldu",
-  "nuri şahin oyuncularımla gurur duyuyorum",
-  "emre belözoğlu bitirmemiz gerekiyordu",
-  "emre belözoğlu çalışmaya devam edeceğiz",
   "hürmüz boğazında 5 petrol tankeri patladı",
   "44lük maç inter frosinone ile berabere kaldı",
   "sağlık görevlilerini darp etmişti belediye başkanı tutuklandı",
@@ -4122,6 +4116,12 @@
   "beşiktaşın transfer hedefi belli oldu önder özen kesenin ağzını açtı",
   "kanun teklifi meclise sunuldu 5 ay milletvekilliği yapana emeklilik yolda",
   "bursada 9 yaşındaki çocuk kanser tedavisi gören çocuklar için uzattığı saçlarını bağışladı",
-  "somer şef adanayı 1200e satıyorum deyip maliyetleri anlattı"
+  "somer şef adanayı 1200e satıyorum deyip maliyetleri anlattı",
+  "ibb davasında yeni dalga operasyon çok sayıda gözaltı imamoğluna kötü haber",
+  "trumptan zelenskiye açık çek g20 için tek şart sundu",
+  "yalçın topçudan imamoğlu açıklaması tüm türkiye olarak hayretle öğrendik",
+  "türkiyenin en soğuk yeri belli oldu termometreler sıfırın altında 191 dereceyi gösterdi",
+  "altında yeni hedef belli oldu 2027 için 5 bin dolar mesajı",
+  "evi yenilemek için kazdılar 190 yıllık sırla karşılaştılar"
  ]
 }
