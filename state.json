@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-restorana-silahli-saldiri-harac-cetesi-yakalandi-h1588799",
-   "https://www.ensonhaber.com/korfez-basket-cayirova-belediyesporu-yendi-h1588800",
    "https://www.ensonhaber.com/cevdet-yilmazdan-kktcdeki-secimlere-iliskin-aciklama-h1588801",
    "https://www.ensonhaber.com/bursaspor-boluspora-4-atti-h1588802",
    "https://www.ensonhaber.com/vali-davut-gul-acikladi-istanbulda-egitim-ogretime-devam-edilecek-h1588803",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-suriyenin-hurriyet-gununu-tebrik-ederim-h1589293",
    "https://www.ensonhaber.com/20-yillik-haslanmis-yumurtaya-bakin-kan-kirmizisi-yakuta-donustu-h1589294",
    "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-820ye-yukseldi-h1589295",
-   "https://www.ensonhaber.com/israil-basini-netanyahu-ve-katz-savas-cikarabilir-h1589296"
+   "https://www.ensonhaber.com/israil-basini-netanyahu-ve-katz-savas-cikarabilir-h1589296",
+   "https://www.ensonhaber.com/emre-dorman-yanitladi-iyi-bir-musluman-nasil-olmali-h1589297",
+   "https://www.ensonhaber.com/dunyanin-en-igrenc-yemekleri-muzesinde-bir-turk-lezzeti-tavukgogsu-h1589298"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682728-903te-zaferi-kaciran-hoca-cok-kiymetli-1-puan-aldik",
-   "https://www.haber7.com/dunya/haber/3682729-iranda-kadinlarin-hakimlik-yapabilmesi-icin-calisma-baslatilmasi-talimati-verildi",
-   "https://spor.haber7.com/besiktas/haber/3682730-besiktasta-6-gollu-zaferin-mimari-konustu-hic-yasamamistim",
    "https://www.haber7.com/guncel/haber/3682731-turuncu-kod-verilmisti-6-ilde-telefondan-uyari-mesaji-gitti",
    "https://www.haber7.com/guncel/haber/3682731-turuncu-kod-verilmisti-6-ile-telefondan-uyari-mesaji",
    "https://spor.haber7.com/besiktas/haber/3682732-italianodan-6-gollu-zafere-yorum-sonucu-kirletti",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683189-ankara-ve-rabattan-abye-otomotiv-ve-sanayi-cikarmasi-kritik-gorusme-gerceklesti",
    "https://www.haber7.com/guncel/haber/3683191-erdogandan-suriye-mesaji-tebriklerini-iletti",
    "https://www.haber7.com/dunya/haber/3683192-trump-isyan-etti-bu-cocuk-bir-hayvan-diyerek-tepki-gosterdi-dunya-bu-olayi-konusuyor",
-   "https://www.haber7.com/seyahat/haber/3683193-okul-insaatinda-bulunmustu-asilin-hikayesi-samsundaki-mozaikte-anlatiliyor"
+   "https://www.haber7.com/seyahat/haber/3683193-okul-insaatinda-bulunmustu-asilin-hikayesi-samsundaki-mozaikte-anlatiliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683194-ne-su-var-ne-gubre-ne-de-ilac-baraj-dibinden-cikiyor-80-tlye-kapisiliyor",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683195-yapay-zeka-aek-galatasaray-macinin-skorunu-acikladi-gol-atacak-isimleri-de-verdi",
+   "https://www.haber7.com/3sayfa/haber/3683196-sofbenden-sizan-gazla-zehirlenip-olen-anne-ve-kizinin-son-goruntuleri-ortaya-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2628,8 +2628,6 @@
   ]
  },
  "recent_titles": [
-  "siyasetin nabzı başkent kulisinde atıyor",
-  "kahve fiyatları dünyada yüzde 34 düştü türkiyede indirim olacak mı",
   "ringde korkunç ölüm boksör maçta hayatını kaybetti",
   "savaşta kritik hesap barış umutları azaldı",
   "istanbulda okullar tatil oldu mu vali gülden yeni açıklama saat aralığı verdi",
@@ -4127,6 +4125,8 @@
   "ne su var ne gübre ne de ilaç baraj dibinden çıkıyor 80 tlye kapışılıyor",
   "yapay zeka aekgalatasaray maçının skorunu açıkladı gol atacak isimleri de verdi",
   "israil basını netanyahu ve katz savaş çıkarabilir",
-  "emre dorman yanıtladı iyi bir müslüman nasıl olmalı"
+  "emre dorman yanıtladı iyi bir müslüman nasıl olmalı",
+  "şofbenden sızan gazla zehirlenip ölen anne ve kızının son görüntüleri ortaya çıktı",
+  "dünyanın en iğrenç yemekleri müzesinde bir türk lezzeti tavukgöğsü"
  ]
 }
