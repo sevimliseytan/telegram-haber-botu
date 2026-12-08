@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682849-turkiye-unescoda-tarih-yaziyor-kulturel-mirasta-dunyanin-zirvesine-yuruyor",
    "https://spor.haber7.com/ikinci-lig/haber/3682850-turk-futbolunu-sarsan-mac-sakaryaspordan-aciklama-geldi-takipcisiyiz",
    "https://www.haber7.com/saglik/haber/3682851-karin-bolgesine-alinan-darbeler-dalak-yaralanmasina-davetiye-cikariyor",
    "https://www.haber7.com/3sayfa/haber/3682852-konyada-11-yillik-kayip-dosyasi-cinayetle-cozuldu-2-supheli-hakkinda-karar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/sanliurfa/3683320-sanliurfada-cocuguna-10-gundur-salca-yediren-aileye-kira-destegi",
    "https://spor.haber7.com/futbol/haber/3683321-yasa-disi-bahis-ve-sike-operasyonu-4u-hakem-19-futbolcu-55-supheli-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3683322-alperen-ocaklarinda-yeni-genel-merkez-yonetimi-belli-oldu",
-   "https://spor.haber7.com/super-lig/haber/3683323-super-lig-ekibinde-hoca-ayriligi-resmen-aciklandi"
+   "https://spor.haber7.com/super-lig/haber/3683323-super-lig-ekibinde-hoca-ayriligi-resmen-aciklandi",
+   "https://www.haber7.com/dunya/haber/3683324-abdden-tarihi-israil-hazirligi-washington-tel-aviv-hattinda-kriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2062,7 +2062,6 @@
    "https://www.mynet.com/magazin/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-130100608593"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/sariyerde-firtina-nedeniyle-gemi-karaya-oturdu-10-murettebat-kurtarilmaya-calisiliyor-1110743791.html",
    "https://anlatilaninotesi.com.tr/20261202/milli-egitim-bakani-yusuf-tekin-ekrem-imamoglunun-diplomasinin-gecerliligi-yok-1110744013.html",
    "https://anlatilaninotesi.com.tr/20261202/yunanistan-israilden-fuze-satin-aldi-turkiyenin-stratejik-tesisleri-icin-tehdit-olusturuyor-1110742622.html",
    "https://anlatilaninotesi.com.tr/20261202/adalet-pesinde-aileleri-platformu-sozcusu-celal-gezer-ocak-ayinda-deprem-bolgesinden-ankaraya-1110744649.html",
@@ -2561,7 +2560,8 @@
    "https://anlatilaninotesi.com.tr/20261208/suriyede-iki-yilin-bilancosu-ekonomik-sikintilar-ve-yeniden-imar-sorunu-1110898706.html",
    "https://anlatilaninotesi.com.tr/20261208/rtib-moskovada-turk-ogrencileri-is-dunyasiyla-bulusturdu-1110899245.html",
    "https://anlatilaninotesi.com.tr/20261208/kayseride-zirve-tirmanisinda-mahsur-kalan-dagci-olu-bulundu-1110899694.html",
-   "https://anlatilaninotesi.com.tr/20261208/iddialara-yanit-geldi-kalitesi-dusuk-dogalgazin-sisteme-alinmasi-teknik-olarak-mumkun-degil-1110899622.html"
+   "https://anlatilaninotesi.com.tr/20261208/iddialara-yanit-geldi-kalitesi-dusuk-dogalgazin-sisteme-alinmasi-teknik-olarak-mumkun-degil-1110899622.html",
+   "https://anlatilaninotesi.com.tr/20261208/merzin-partisinden-afd-hukumetine-2-siyasetci-gecti-biri-ihrac-edilecek-digeri-46-yil-cdu-uyesiydi-1110899895.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2634,8 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "israilin gazzede 422 günde ateşkesi ihlal ettiği 1746 filistinliyi öldürdüğü açıklandı",
-  "fabio miretti şov yaptı beşiktaş 8 gollü maçta samsunsporu dağıttı",
   "istanbulda altında kömürlük bulunan kaldırım çöktü",
   "türkiye dahil 8 ülkenin dışişleri bakanları 18 aralıkta berlinde toplanacak",
   "trabzonsporçorum fk ilk 11ler belli oldu",
@@ -4133,6 +4131,8 @@
   "spkden 4 şirketin ortaklarının pay satışına ret",
   "kayseride zirve tırmanışında mahsur kalan dağcı ölü bulundu",
   "ankara cumhuriyet başsavcılığında yeni iş bölümü belirlendi",
-  "iddialara yanıt geldi kalitesi düşük doğalgazın sisteme alınması teknik olarak mümkün değil"
+  "iddialara yanıt geldi kalitesi düşük doğalgazın sisteme alınması teknik olarak mümkün değil",
+  "abdden tarihi israil hazırlığı washington  tel aviv hattında kriz",
+  "merzin partisinden afd hükümetine 2 siyasetçi geçti biri ihraç edilecek diğeri 46 yıl cdu üyesiydi"
  ]
 }
