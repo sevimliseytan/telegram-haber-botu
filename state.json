@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/adiyamanda-park-halindeki-araca-carpip-kacti-gozaltinda-h1588705",
-   "https://www.ensonhaber.com/samsunda-polis-aracinin-da-karistigi-3-aracli-zincirleme-kaza-1-polis-yaralandi-h1588706",
-   "https://www.ensonhaber.com/otomotivde-11-aylik-ihracat-3859-milyar-dolar-oldu-h1588707",
-   "https://www.ensonhaber.com/tekirdagda-eglence-mekaninda-cikan-kavgada-gogsunden-bicaklanarak-olduruldu-2-supheli-yaka-h1588708",
    "https://www.ensonhaber.com/iran-baris-teklifi-hala-masada-h1588709",
    "https://www.ensonhaber.com/esrar-icmek-kanser-yapiyor-h1588710",
    "https://www.ensonhaber.com/eskisehirde-egzozundan-siyah-duman-sacan-arac-trafikte-ilerledi-h1588711",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-sonrasi-kapatildi-h1589198",
    "https://www.ensonhaber.com/reynmene-kuzey-isiklari-surprizi-yeni-yasini-finlandiyada-kutladi-h1589199",
    "https://www.ensonhaber.com/suleyman-seba-hatira-merkezi-acildi-besiktastan-rahmi-koca-buyuk-onur-h1589200",
-   "https://www.ensonhaber.com/gram-altin-6-bin-210-liradan-islem-goruyor-h1589201"
+   "https://www.ensonhaber.com/gram-altin-6-bin-210-liradan-islem-goruyor-h1589201",
+   "https://www.ensonhaber.com/istanbulda-balikci-teknesi-alabora-oldu-1-olu-1-kayip-h1589202",
+   "https://www.ensonhaber.com/aof-sonuc-ekrani-2026-guz-donemi-vize-sonuclari-sorgulama-h1589203",
+   "https://www.ensonhaber.com/nvidia-yatirimcisindan-jensen-huang-ve-yonetim-kuruluna-dava-h1589204",
+   "https://www.ensonhaber.com/istanbulda-baraj-doluluk-orani-yuzde-74e-yukseldi-h1589205"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682637-unutulmaya-yuz-tutmus-meslekler-kadinlarin-elinde-canlaniyor",
-   "https://www.haber7.com/3sayfa/haber/3682638-izmirde-ak-partiye-uye-olan-700-gence-rozetleri-takildi",
-   "https://www.haber7.com/3sayfa/haber/3682640-ciftliklerde-uyusturucu-yetistiren-10-supheli-tutuklandi",
-   "https://spor.haber7.com/fenerbahce/haber/3682639-fenerbahce-efsanesinden-aziz-yildirim-icin-flas-iddia-istifa-edecegi-tarihi-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3682631-bakan-uraloglundan-kanal-7-canli-yayininda-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3682641-avrupa-politika-merkezinden-cagri-guvenlik-mimarisinin-merkezi-ayagi-turkiye",
    "https://ekonomi.haber7.com/ekonomi/haber/3682642-hava-yolu-yolcu-sayisi-11-ayda-2347-milyona-ulasti",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/fenerbahce/haber/3683089-fenerbahce-2-orta-saha-adayi-belirledi-arda-turan-detayi-dikkat-cekti",
    "https://www.haber7.com/guncel/haber/3683091-aym-baskanligi-icin-secim-yarin-kadir-ozkaya-yeniden-aday-olamayacak",
    "https://www.haber7.com/guncel/haber/3683091-aymde-kritik-secim-yarin-yeni-baskan-belli-olacak",
-   "https://www.haber7.com/guncel/haber/3683069-karganin-allahu-ekber-dedigi-one-surulen-goruntuler-gundem-oldu"
+   "https://www.haber7.com/guncel/haber/3683069-karganin-allahu-ekber-dedigi-one-surulen-goruntuler-gundem-oldu",
+   "https://spor.haber7.com/fenerbahce/haber/3683090-fenerbahce-nasil-kurtulur-taraftarin-cilesi",
+   "https://www.haber7.com/yasam/haber/3683092-yemek-sonrasi-tuketin-vucuda-ilac-gibi-geliyor-aninda-etki-ediyor",
+   "https://www.haber7.com/guncel/haber/3683093-turkiyenin-konustugu-cinayet-bir-sehir-teyakkuzda-ihalar-havalandi-yollar-kapandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683094-borsa-gune-yukselisle-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2620,13 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "iğdırda göçmen kaçakçılığı operasyonu",
-  "kocaelideki operasyonda 20 ton etil alkol ele geçirildi",
-  "abd ordusunda akılalmaz hata irandan bomba f16 iddiası",
-  "amed sportif faaliyetler ile alanyaspor yenişemedi",
-  "amedsporu kendi sahasında ipten ballet aldı",
-  "bahçeşehir koleji aliağa petkimsporu yendi",
-  "muğlada u19 maçında kavga saha savaş alanına döndü",
   "manisa fk  bandırmaspor maçında gol sesi çıkmadı",
   "başakşehir  fenerbahçe maçının ilk 11leri",
   "kırıkkalenin karakeçili belediye başkanı hüseyin özçelik ve iki yakını tutuklandı",
@@ -4119,6 +4112,13 @@
   "aöf sonuç ekranı 2026 güz dönemi vize sonuçları sorgulama",
   "karganın allahu ekber dediği öne sürülen görüntüler gündem oldu",
   "gram altın 6 bin 210 liradan işlem görüyor",
-  "nvidia yatırımcısından jensen huang ve yönetim kuruluna dava"
+  "nvidia yatırımcısından jensen huang ve yönetim kuruluna dava",
+  "borsa güne yükselişle başladı",
+  "araç plakalarında yeni dönem hepsi bedavaya yenilenecek",
+  "fiat fastback ve grizzly için test sürüşü fırsatı işte fiyatları ve kampanya detayları",
+  "istanbulda baraj doluluk oranı yüzde 74e yükseldi",
+  "cevdet yılmazdan emekli maaşı açıklaması seçim tartışmalarına bağlanmamalı",
+  "hatayda masaj salonunda kitaplık görünümlü gizli fuhuş bölmesi ortaya çıkarıldı",
+  "melissa vargasla ilgili canlı yayında tepki çeken sakatlık şakası"
  ]
 }
