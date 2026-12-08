@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/lubnan-basbakani-nevvaf-selamdan-hizbullah-destekcilerine-cagri-askerleri-hedef-almayin-h1588735",
-   "https://www.ensonhaber.com/mardinde-22-kilo-uyusturucu-yakalandi-h1588736",
    "https://www.ensonhaber.com/kocaelide-otomobilin-carptigi-telefon-diregi-park-halindeki-aracin-uzerine-devrildi-h1588737",
    "https://www.ensonhaber.com/bolu-daginda-kar-yagisi-etkisini-surduruyor-ekipler-seferber-oldu-h1588738",
    "https://www.ensonhaber.com/elazigda-otomobiller-carpistigi-kazada-3-kisi-yaralandi-h1588739",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/72-ilde-kacakcilik-operasyonu-36-supheli-tutuklandi-h1589229",
    "https://www.ensonhaber.com/ozgur-ozelden-vefat-eden-bekir-bozdag-icin-taziye-mesaji-h1589230",
    "https://www.ensonhaber.com/mesut-ozil-ve-cristiano-ronaldo-havalimaninda-karsilasti-h1589231",
-   "https://www.ensonhaber.com/guney-kore-cezai-sorumluluk-yasini-14ten-13e-indirmeyi-planliyor-h1589232"
+   "https://www.ensonhaber.com/guney-kore-cezai-sorumluluk-yasini-14ten-13e-indirmeyi-planliyor-h1589232",
+   "https://www.ensonhaber.com/veyis-atesin-yargilandigi-davada-ara-karar-cikti-h1589233",
+   "https://www.ensonhaber.com/izmirde-arsa-almak-isterken-460-bin-liradan-oldular-h1589234"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor",
-   "https://www.haber7.com/medya/haber/3682669-bizim-giz-duygu-aydinin-elma-guzelleriyle-tanisti",
    "https://www.haber7.com/dunya/haber/3682670-turkiye-avrupa-ile-orta-koridorun-dijital-entegrasyonunda-kilit-rol-oynuyor",
    "https://www.haber7.com/guncel/haber/3682671-beklenen-goruntuler-geldi-istanbulda-kar-yagisi-basladi",
    "https://spor.haber7.com/spor/haber/3682672-milli-sporcu-emre-sakci-altin-madalyanin-sahibi-oldu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683121-4-ilde-1277-yerlesim-yerine-ulasilamiyor-kar-kalinligi-40-santimetreyi-gecti",
    "https://www.haber7.com/egitim/haber/3683122-yabanci-dil-bilgisi-seviye-tespit-sinavi-sonuclari-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683123-turkiyede-satilan-en-ucuz-elektrikli-otomobiller-belli-oldu-2-milyon-tl-altinda-12-model",
-   "https://www.haber7.com/guncel/haber/3683124-ankarada-hastane-onunde-silahli-kavga-4-yarali"
+   "https://www.haber7.com/guncel/haber/3683124-ankarada-hastane-onunde-silahli-kavga-4-yarali",
+   "https://www.haber7.com/yasam/haber/3683125-bu-besinler-bagirsaklari-tikir-tikir-calistiriyor-deneyen-tam-not-verdi",
+   "https://www.haber7.com/seyahat/haber/3683126-erzincanin-nefes-kesen-doga-harikasi-karanlik-kanyon-dunyanin-en-iyileri-arasina-girdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2054,7 +2054,6 @@
    "https://www.mynet.com/magazin/ne-spor-salonu-ne-detoks-61-yasinda-fit-gorunumun-sirri-sebze-130100608572"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/fransada-cezaevleri-kapasitesini-asti-mahkum-sayisi-rekor-seviyede-1110723559.html",
    "https://anlatilaninotesi.com.tr/20261201/fazil-say-yapay-zeka-muzikleri-komple-yasaklanmalidir-1110725631.html",
    "https://anlatilaninotesi.com.tr/20261201/gazeteci-dogan-fon-krizi-faiz-indirimi-ihtimalini-zayiflatti-1110726177.html",
    "https://anlatilaninotesi.com.tr/20261201/moritanya-aciklarinda-gocmen-teknesi-alabora-oldu-en-az-50-olu-1110725745.html",
@@ -2553,7 +2552,8 @@
    "https://anlatilaninotesi.com.tr/20261208/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-sonrasi-kapatildi-1110881486.html",
    "https://anlatilaninotesi.com.tr/20261208/turkiyenin-en-soguk-yeri-oldu-sicaklik-sifirin-altinda-191-derece-olculdu--1110881909.html",
    "https://anlatilaninotesi.com.tr/20261208/milyonlarca-insani-ilgilendiriyor-asgari-ucret-gorusmeleri-ne-zaman-baslayacak-1110882089.html",
-   "https://anlatilaninotesi.com.tr/20261208/aile-bakanindan-bakimevinde-hayatini-kaybeden-cocugun-olumune-iliskin-aciklama-en-agir-cezayi-icin-1110882218.html"
+   "https://anlatilaninotesi.com.tr/20261208/aile-bakanindan-bakimevinde-hayatini-kaybeden-cocugun-olumune-iliskin-aciklama-en-agir-cezayi-icin-1110882218.html",
+   "https://anlatilaninotesi.com.tr/20261208/avrupa-kamuoyunda-ukraynaya-silah-destegine-onay-azaliyor-oran-4-yilda-yuzde-18-dustu-1110882588.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2622,9 +2622,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçeye emre belözoğlundan kötü haber derbide kulübede olamayacak",
-  "fransa dışişleri bakanı barrot rus vatandaşlarına verilen turistik vize sayısı 2027de yarıya indirilecek",
-  "maç sonu olay emre belözoğlu çılgına döndü nuri şahin sakinleştirdi",
   "büyük hasret son buldu manchester united coventry cityye 3 attı",
   "mason greenwood en az 6 gol atabilirdik",
   "kadırov türkiye ile işbirliğini geliştirmek istiyoruz",
@@ -4121,6 +4118,9 @@
   "ankarada hastane önünde silahlı kavga 4 yaralı",
   "bu besinler bağırsakları tıkır tıkır çalıştırıyor deneyen tam not verdi",
   "güney kore cezai sorumluluk yaşını 14ten 13e indirmeyi planlıyor",
-  "veyis ateşin yargılandığı davada ara karar çıktı"
+  "veyis ateşin yargılandığı davada ara karar çıktı",
+  "erzincanın nefes kesen doğa harikası karanlık kanyon dünyanın en iyileri arasına girdi",
+  "izmirde arsa almak isterken 460 bin liradan oldular",
+  "avrupa kamuoyunda ukraynaya silah desteğine onay azalıyor oran 4 yılda yüzde 18 düştü"
  ]
 }
