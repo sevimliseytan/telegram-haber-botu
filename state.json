@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3682732-italianodan-6-gollu-zafere-yorum-sonucu-kirletti",
-   "https://spor.haber7.com/besiktas/haber/3682733-besiktasa-vlahovic-soku-sakatligi-italiano-acikladi",
-   "https://www.haber7.com/guncel/haber/3682734-manisada-korkunc-kaza-3-vatandas-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3682735-kocaelinin-ardindan-istanbul-kaldirim-bir-anda-coktu-altindan-cikanlar-soke-etti",
    "https://www.haber7.com/dunya/haber/3682736-riyaddaki-bir-gokdelen-belirlenemeyen-muhimmatla-hedef-alindi",
    "https://www.haber7.com/dunya/haber/3682737-kremlinden-ingiltere-ve-fransaya-suclama-nukleer-savas-planliyorlar",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683195-yapay-zeka-aek-galatasaray-macinin-skorunu-acikladi-gol-atacak-isimleri-de-verdi",
    "https://www.haber7.com/3sayfa/haber/3683196-sofbenden-sizan-gazla-zehirlenip-olen-anne-ve-kizinin-son-goruntuleri-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683197-savas-ve-kur-krizi-de-durduramadi-11-ayda-788-bin-iranli-turist-sehre-akti",
-   "https://www.haber7.com/yasam/haber/3679088-hafizayi-beton-gibi-yapiyor-en-faydali-4-balik-duyani-saskina-cevirdi"
+   "https://www.haber7.com/yasam/haber/3679088-hafizayi-beton-gibi-yapiyor-en-faydali-4-balik-duyani-saskina-cevirdi",
+   "https://spor.haber7.com/ikinci-lig/haber/3683198-kelechi-iheanacho-adim-adim-bursaspor-tarihine-gecmeye-hazirlaniyor",
+   "https://www.haber7.com/guncel/haber/3683199-anne-ve-6-yasindaki-kizi-yan-yana-topraga-verildi",
+   "https://www.haber7.com/guncel/haber/3683201-2-cocugunun-annesini-146-makas-darbesiyle-oldurmustu-cezasi-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2059,7 +2059,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-77-bolum-fragmani-seni-seviyorum-130100608584"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/ekonomist-oguz-demirden-merkez-bankasi-rezervleri-uyarisi-bir-bakmissiniz-altinizdaki-sandalyeyi-1110729224.html",
    "https://anlatilaninotesi.com.tr/20261201/kalp-krizine-iliskin-yeni-bulgu-bnp-hormonu-pihti-olusumunu-hizlandiriyor-1110728905.html",
    "https://anlatilaninotesi.com.tr/20261201/rus-ordusu-cerkassida-barut-ile-patlayici-maddelere-yonelik-bilesenler-ureten-azot-kimya-tesisini-1110729635.html",
    "https://anlatilaninotesi.com.tr/20261201/almanyada-otomotiv-sektorunde-yeni-kayip-abdli-otomotiv-devi-uretimi-sonlandiriyor-1110728524.html",
@@ -2558,7 +2557,8 @@
    "https://anlatilaninotesi.com.tr/20261208/kibrista-cozulmus-bir-sorun-tekrar-gundem-ediliyor-1110885694.html",
    "https://anlatilaninotesi.com.tr/20261208/ioc-baskani-coventry-musabakalari-boykot-etme-uygulamasini-elestirdi-1110885949.html",
    "https://anlatilaninotesi.com.tr/20261208/israil-basini-trump-netanyahunun-telefonuna-cikmadi-beyaz-saray-iddiayi-yalanladi-1110884636.html",
-   "https://anlatilaninotesi.com.tr/20261208/kremlinden-almanyaya-sert-tepki-ukraynaya-istihbarat-saglama-plani-dusmanca-bir-adim-1110886425.html"
+   "https://anlatilaninotesi.com.tr/20261208/kremlinden-almanyaya-sert-tepki-ukraynaya-istihbarat-saglama-plani-dusmanca-bir-adim-1110886425.html",
+   "https://anlatilaninotesi.com.tr/20261208/afd-ilk-kez-bir-alman-eyaletinin-basina-gecti-saksonya-anhaltta-ulrich-siegmund-eyalet-basbakani-1110887427.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2628,8 +2628,6 @@
   ]
  },
  "recent_titles": [
-  "potada dev maç fenerbahçetrabzonspor",
-  "neymar ampute oyuncuyu çalımladı",
   "mustafa armağan osmanlıdaki kız üniversitesini anlattı",
   "türkiyeye f35 satışı yunan lobisini harekete geçirdi israil için risk oluşturuyor",
   "istanbul dahil 11 il için sarı alarm üç tehlike bir arada kar kalınlığı 20 santimetreyi bulacak",
@@ -4127,6 +4125,8 @@
   "hafızayı beton gibi yapıyor en faydalı 4 balık duyanı şaşkına çevirdi",
   "kelechi iheanacho adım adım bursaspor tarihine geçmeye hazırlanıyor",
   "anne ve 6 yaşındaki kızı yan yana toprağa verildi",
-  "erzurumda mahalle yollarını açmak için traktörün arkasında ağırlık oldular"
+  "erzurumda mahalle yollarını açmak için traktörün arkasında ağırlık oldular",
+  "2 çocuğunun annesini 146 makas darbesiyle öldürmüştü cezası belli oldu",
+  "afd ilk kez bir alman eyaletinin başına geçti saksonyaanhaltta ulrich siegmund eyalet başbakanı seçildi"
  ]
 }
