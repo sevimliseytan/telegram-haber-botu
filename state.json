@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/genclerbirligi-eyupspor-macinda-gol-sesi-cikmadi-h1588768",
-   "https://www.ensonhaber.com/muglaspor-antalyaspor-macinda-kazanan-yok-h1588769",
-   "https://www.ensonhaber.com/galatasaray-kuzeyboruya-set-vermedi-h1588770",
-   "https://www.ensonhaber.com/hyeon-gyu-oh-5-hafta-sonra-golle-tanisti-h1588771",
    "https://www.ensonhaber.com/besiktasta-leandro-trossard-cezali-duruma-dustu-h1588772",
    "https://www.ensonhaber.com/dusan-vlahovic-durdurulamiyor-h1588773",
    "https://www.ensonhaber.com/turkiyeden-teror-saldirisinda-hayatini-kaybedenler-icin-pakistana-taziye-mesaji-h1588774",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/nadler-gazze-icin-soykirim-ifadesini-kullanmaktan-vazgecti-h1589262",
    "https://www.ensonhaber.com/fabio-miretti-karagumruk-vanspor-fk-macinda-goruldu-h1589263",
    "https://www.ensonhaber.com/besiktasa-bir-sok-daha-emmanuel-agbadou-h1589264",
-   "https://www.ensonhaber.com/afyonkarahisarda-kanser-tedavisi-goren-kadina-fibula-kemiginden-cene-yapildi-h1589265"
+   "https://www.ensonhaber.com/afyonkarahisarda-kanser-tedavisi-goren-kadina-fibula-kemiginden-cene-yapildi-h1589265",
+   "https://www.ensonhaber.com/hakan-fidan-kdp-lideri-mesud-barzani-ile-gorustu-h1589266",
+   "https://www.ensonhaber.com/abdulkadir-uraloglu-aydin-cildir-havalimanimizin-yillik-yolcu-kapasitesini-2-milyona-cikar-h1589267",
+   "https://www.ensonhaber.com/turkiyenin-en-soguk-yeri-nevsehirdeki-bir-koy-secildi-sifirin-altinda-191-derece-h1589268",
+   "https://www.ensonhaber.com/avustralyada-yapay-zeka-destekli-ask-dolandiriciligi-80-bin-dolarini-kaptirdi-h1589269"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682701-kurtlar-vadisinin-omer-babasi-kalp-krizi-gecirdi",
-   "https://www.haber7.com/teknoloji/haber/3682702-cin-yorungeden-fuze-vurdu-abd-altin-kubbeyi-oncelik-haline-getirdi",
-   "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-ilk-yari-canli",
    "https://www.haber7.com/teknoloji/haber/3682702-cin-yorungeden-fuzeye-ates-acti-abd-altin-kubbeyi-oncelik-haline-getirdi",
    "https://www.haber7.com/saglik/haber/3682703-internetten-takviye-alirken-bu-hataya-dusmeyin",
    "https://www.haber7.com/guncel/haber/3682704-elazigda-roket-gaz-tanki-suphesi-kbrn-ekipleri-harekete-gecti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3683154-beklenen-tatil-haberi-komsudan-geldi-iran-yarin-kapaniyor-iki-nedeni-var",
    "https://spor.haber7.com/besiktas/haber/3683155-yildiz-oyuncudan-besiktasa-kotu-haber-3-ay-forma-giyemeyecek",
    "https://www.haber7.com/guncel/haber/3683156-vefatindan-saatler-once-bekir-bozdag-ile-son-gorusen-isimdi-gokmen-cicek-anlatti",
-   "https://www.haber7.com/guncel/haber/3683158-mersinde-firtina-cati-ucurdu-agaci-kokunden-soktu"
+   "https://www.haber7.com/guncel/haber/3683158-mersinde-firtina-cati-ucurdu-agaci-kokunden-soktu",
+   "https://www.haber7.com/teknoloji/haber/3683157-yapay-zeka-caginda-markalarin-yeni-rekabet-gucu-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3683125-bagirsaklarinizi-tikir-tikir-calistiriyor-deneyenlerden-tam-not-aldi",
+   "https://www.haber7.com/medya/haber/3683159-bilmezler-ki-kalbimdesinde-aryan-imlieyi-ikinci-kez-kurtarabilecek-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2624,10 +2624,6 @@
   ]
  },
  "recent_titles": [
-  "yunan generalden f35 analizi yunanistan için uzun vadeli sorun",
-  "dışişleri bakanı fidan israil işleri karmaşık hale getiriyor",
-  "hakkaride sis nedeniyle görüş mesafesi 10 metreye düştü",
-  "israilde 6 milletvekili eisenkotun partisine katıldı",
   "cityye brentford deplasmanında şok",
   "kırıkkalede 2 firari hükümlü yakalandı",
   "sarıyerde karla karışık yağmur ve dolu yağdı",
@@ -4123,6 +4119,10 @@
   "afyonkarahisarda kanser tedavisi gören kadına fibula kemiğinden çene yapıldı",
   "hakan fidan kdp lideri mesud barzani ile görüştü",
   "abdulkadir uraloğlu aydın çıldır havalimanımızın yıllık yolcu kapasitesini 2 milyona çıkaracağız",
-  "türkiyenin en soğuk yeri nevşehirdeki bir köy seçildi sıfırın altında 191 derece"
+  "türkiyenin en soğuk yeri nevşehirdeki bir köy seçildi sıfırın altında 191 derece",
+  "bilmezler ki kalbimdesinde aryan imlieyi ikinci kez kurtarabilecek mi",
+  "hayvanlara usulsüz temiz rapor skandalı 3 veteriner açığa alındı",
+  "avustralyada yapay zeka destekli aşk dolandırıcılığı 80 bin dolarını kaptırdı",
+  "şanlıurfada trafikte kovaladığı motosikleti düşürmeye çalıştı"
  ]
 }
