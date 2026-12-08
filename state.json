@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/real-madride-athletic-bilbao-celmesi-h1588798",
    "https://www.ensonhaber.com/istanbulda-restorana-silahli-saldiri-harac-cetesi-yakalandi-h1588799",
    "https://www.ensonhaber.com/korfez-basket-cayirova-belediyesporu-yendi-h1588800",
    "https://www.ensonhaber.com/cevdet-yilmazdan-kktcdeki-secimlere-iliskin-aciklama-h1588801",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/samsunda-isci-servis-midibusu-devrildi-h1589292",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-suriyenin-hurriyet-gununu-tebrik-ederim-h1589293",
    "https://www.ensonhaber.com/20-yillik-haslanmis-yumurtaya-bakin-kan-kirmizisi-yakuta-donustu-h1589294",
-   "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-820ye-yukseldi-h1589295"
+   "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-820ye-yukseldi-h1589295",
+   "https://www.ensonhaber.com/israil-basini-netanyahu-ve-katz-savas-cikarabilir-h1589296"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682706-10-kisi-eyupspor-deplasmanda-puani-kurtardi",
-   "https://spor.haber7.com/super-lig/haber/3682696-fabio-miretti-sov-yapti-besiktas-8-gollu-macta-samsunsporu-dagitti",
-   "https://spor.haber7.com/super-lig/haber/3682726-trabzonspor-corum-fk-ilk-11ler-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3682727-bakan-fidan-norvecli-mevkidasi-eide-ile-gorustu",
    "https://spor.haber7.com/super-lig/haber/3682728-903te-zaferi-kaciran-hoca-cok-kiymetli-1-puan-aldik",
    "https://www.haber7.com/dunya/haber/3682729-iranda-kadinlarin-hakimlik-yapabilmesi-icin-calisma-baslatilmasi-talimati-verildi",
    "https://spor.haber7.com/besiktas/haber/3682730-besiktasta-6-gollu-zaferin-mimari-konustu-hic-yasamamistim",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3683186-trump-tehdit-etmisti-abdden-avrupayi-zorda-birakacak-taslak",
    "https://www.haber7.com/3sayfa/haber/3683187-ankarada-arazi-anlasmazligi-kanli-bitti-sokak-ortasinda-olduruldu",
    "https://www.haber7.com/guncel/haber/3683188-turk-f-16lari-somalide-hava-saldirisi-duzenledi-iddiasi-dmmden-aciklama",
-   "https://www.haber7.com/guncel/haber/3683190-bingolde-feci-kaza-1-kisi-oldu-2-kisi-yaralandi"
+   "https://www.haber7.com/guncel/haber/3683190-bingolde-feci-kaza-1-kisi-oldu-2-kisi-yaralandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683189-ankara-ve-rabattan-abye-otomotiv-ve-sanayi-cikarmasi-kritik-gorusme-gerceklesti",
+   "https://www.haber7.com/guncel/haber/3683191-erdogandan-suriye-mesaji-tebriklerini-iletti",
+   "https://www.haber7.com/dunya/haber/3683192-trump-isyan-etti-bu-cocuk-bir-hayvan-diyerek-tepki-gosterdi-dunya-bu-olayi-konusuyor",
+   "https://www.haber7.com/seyahat/haber/3683193-okul-insaatinda-bulunmustu-asilin-hikayesi-samsundaki-mozaikte-anlatiliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2628,11 +2628,6 @@
   ]
  },
  "recent_titles": [
-  "bakanlık onay verdi bölgede dengeleri altüst edecek gelişme",
-  "israilin ateşkese rağmen gazze kentinde apartmana düzenlediği saldırıda 3 filistinli hayatını kaybetti",
-  "istanbulda kontrolden çıkan taksi direğe çarptı motoru yerinden çıktı",
-  "yumurtayı geçti kendisi b12 vitamini yıldızı bir numaraya yerleşti",
-  "fırtına seriyi sürdürmek istiyor trabzonsporçorum fk muhtemel 11ler",
   "siyasetin nabzı başkent kulisinde atıyor",
   "kahve fiyatları dünyada yüzde 34 düştü türkiyede indirim olacak mı",
   "ringde korkunç ölüm boksör maçta hayatını kaybetti",
@@ -4127,6 +4122,11 @@
   "ankara ve rabattan abye otomotiv ve sanayi çıkarması kritik görüşme gerçekleşti",
   "erdoğandan suriye mesajı tebriklerini iletti",
   "trump isyan etti bu çocuk bir hayvan diyerek tepki gösterdi dünya bu olayı konuşuyor",
-  "uzak şehir 77 bölüm fragmanı seni seviyorum"
+  "uzak şehir 77 bölüm fragmanı seni seviyorum",
+  "okul inşaatında bulunmuştu aşilin hikayesi samsundaki mozaikte anlatılıyor",
+  "ne su var ne gübre ne de ilaç baraj dibinden çıkıyor 80 tlye kapışılıyor",
+  "yapay zeka aekgalatasaray maçının skorunu açıkladı gol atacak isimleri de verdi",
+  "israil basını netanyahu ve katz savaş çıkarabilir",
+  "emre dorman yanıtladı iyi bir müslüman nasıl olmalı"
  ]
 }
