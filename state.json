@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cenk-ozkacar-9da-9-yolumuza-devam-ediyoruz-h1588819",
-   "https://www.ensonhaber.com/arguvan-turkulerinin-usta-sesi-hasan-durak-hayatini-kaybetti-h1588820",
    "https://www.ensonhaber.com/valiliklerden-son-dakika-duyurusu-7-aralik-pazartesi-okullarin-tatil-edildigi-iller-h1588821",
    "https://www.ensonhaber.com/adanada-mahsur-kalan-36-dagci-icin-arama-kurtarma-calismasi-baslatildi-h1588822",
    "https://www.ensonhaber.com/agrida-bin-940-sikke-ve-bronz-bust-ele-gecirildi-2-gozalti-h1588823",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/avustralyanin-ulusal-posta-sirketine-siber-saldiri-5-milyondan-fazla-kisinin-verileri-cali-h1589313",
    "https://www.ensonhaber.com/richarlisonun-temsilcisi-transfer-gorusmeleri-icin-istanbula-geldi-h1589314",
    "https://www.ensonhaber.com/susuz-yazin-kotu-abisi-bakin-asil-kimmis-iste-gercek-hasan-h1589315",
-   "https://www.ensonhaber.com/omer-celik-bekir-bozdag-h1589316"
+   "https://www.ensonhaber.com/omer-celik-bekir-bozdag-h1589316",
+   "https://www.ensonhaber.com/ayakkabi-tabanina-birkac-damla-damlatin-buz-tutan-yolda-bile-kaymiyor-h1589317",
+   "https://www.ensonhaber.com/hbo-max-reklamli-paket-turkiyede-kullanima-sunuldu-iste-fiyati-h1589318"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682726-thomas-reis-bir-ilki-basardi-firtina-evinde-rahat-kazandi",
    "https://www.haber7.com/guncel/haber/3682718-son-dakika-bircok-ilde-egitime-bir-gun-ara-iste-kar-tatili-olan-iller",
    "https://www.haber7.com/guncel/haber/3682744-istanbulda-kar-alarmi-valilikten-son-dakika-aciklamasi-okullar-tatil-edilmeyecek",
    "https://spor.haber7.com/ikinci-lig/haber/3682750-zirvede-fark-aciliyor-bursaspor-evinde-gol-yagdirdi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683217-gram-altinda-2027-patlamasi-mi-geliyor-iki-dev-bankadan-dikkat-ceken-tahmin",
    "https://www.haber7.com/guncel/haber/3683218-ak-parti-sozcusu-celikten-bekir-bozdagin-vefatiyla-ilgili-aciklama",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683219-uefada-tarihi-karar-somalili-hakem-avrupa-futbolunda-ilki-yasatacak",
-   "https://www.haber7.com/dunya/haber/3683220-abdli-vekilden-soykirim-carki-lobi-baskisina-dayanamadi"
+   "https://www.haber7.com/dunya/haber/3683220-abdli-vekilden-soykirim-carki-lobi-baskisina-dayanamadi",
+   "https://www.haber7.com/guncel/haber/3683221-ak-partili-celik-bekir-bozdagin-15-temmuz-konusmasini-izlerken-gozyaslarina-boguldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2633,9 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "arda güler deplasman yolunda fenerbahçe maçını izlerken görüldü",
-  "altın neden düşüyor piyasaları şaşırtan üç kritik teori",
-  "başakşehir maçı sonrası fenerbahçeli yıldız için şok sözler babası bile oynatmaz",
   "temassız kartla ödeme yapanlar dikkat bu özelliği hemen aktif edin",
   "yargıtay evlat edinmek istememeyi boşanma sebebi saymadı",
   "hatayda zeytin toplamaya gidip geri dönmeyen adam evinin 2 km ötede yaralı bulundu",
@@ -4132,6 +4129,9 @@
   "susuz yazın kötü abisi bakın asıl kimmiş işte gerçek hasan",
   "ömer çelik bekir bozdağ",
   "ömer çelik basın toplantısı düzenliyor",
-  "ayakkabı tabanına birkaç damla damlatın buz tutan yolda bile kaymıyor"
+  "ayakkabı tabanına birkaç damla damlatın buz tutan yolda bile kaymıyor",
+  "ak partili çelik bekir bozdağın 15 temmuz konuşmasını izlerken gözyaşlarına boğuldu",
+  "ağzınıza sürmeden önce 2 kez düşünün dişleri kaybetmeye neden oluyor",
+  "hbo max reklamlı paket türkiyede kullanıma sunuldu işte fiyatı"
  ]
 }
