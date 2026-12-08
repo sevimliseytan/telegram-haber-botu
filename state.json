@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/valiliklerden-son-dakika-duyurusu-7-aralik-pazartesi-okullarin-tatil-edildigi-iller-h1588821",
    "https://www.ensonhaber.com/adanada-mahsur-kalan-36-dagci-icin-arama-kurtarma-calismasi-baslatildi-h1588822",
    "https://www.ensonhaber.com/agrida-bin-940-sikke-ve-bronz-bust-ele-gecirildi-2-gozalti-h1588823",
    "https://www.ensonhaber.com/cankirida-otomobiller-kafa-kafaya-carpisti-2-olu-4-yarali-h1588824",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/susuz-yazin-kotu-abisi-bakin-asil-kimmis-iste-gercek-hasan-h1589315",
    "https://www.ensonhaber.com/omer-celik-bekir-bozdag-h1589316",
    "https://www.ensonhaber.com/ayakkabi-tabanina-birkac-damla-damlatin-buz-tutan-yolda-bile-kaymiyor-h1589317",
-   "https://www.ensonhaber.com/hbo-max-reklamli-paket-turkiyede-kullanima-sunuldu-iste-fiyati-h1589318"
+   "https://www.ensonhaber.com/hbo-max-reklamli-paket-turkiyede-kullanima-sunuldu-iste-fiyati-h1589318",
+   "https://www.ensonhaber.com/turk-bilim-insanlarindan-agir-yanik-tedavisine-yonelik-yapay-deri-hamlesi-h1589319"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682718-son-dakika-bircok-ilde-egitime-bir-gun-ara-iste-kar-tatili-olan-iller",
-   "https://www.haber7.com/guncel/haber/3682744-istanbulda-kar-alarmi-valilikten-son-dakika-aciklamasi-okullar-tatil-edilmeyecek",
    "https://spor.haber7.com/ikinci-lig/haber/3682750-zirvede-fark-aciliyor-bursaspor-evinde-gol-yagdirdi",
    "https://spor.haber7.com/milli-takim/haber/3682751-haciosmanoglundan-kura-yorumu-sergen-yalcina-sorarsiniz",
    "https://www.haber7.com/dunya/haber/3682739-kktcde-secim-heyecani-ilk-sonuclar-aciklandi-iste-secimi-onde-goturen-parti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683218-ak-parti-sozcusu-celikten-bekir-bozdagin-vefatiyla-ilgili-aciklama",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683219-uefada-tarihi-karar-somalili-hakem-avrupa-futbolunda-ilki-yasatacak",
    "https://www.haber7.com/dunya/haber/3683220-abdli-vekilden-soykirim-carki-lobi-baskisina-dayanamadi",
-   "https://www.haber7.com/guncel/haber/3683221-ak-partili-celik-bekir-bozdagin-15-temmuz-konusmasini-izlerken-gozyaslarina-boguldu"
+   "https://www.haber7.com/guncel/haber/3683221-ak-partili-celik-bekir-bozdagin-15-temmuz-konusmasini-izlerken-gozyaslarina-boguldu",
+   "https://spor.haber7.com/uefa-konferans-ligi/haber/3683219-uefadan-tarihi-karar-somalili-hakem-avrupa-futbolunda-ilki-yasatacak",
+   "https://www.haber7.com/yasam/haber/3648497-agziniza-surmeden-once-2-kez-dusunun-disleri-kaybetmeye-neden-oluyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2061,7 +2061,6 @@
    "https://www.mynet.com/magazin/ezgi-eyuboglu-tarziyla-konusuldu-silikonlari-kucultturmeli-130100608590"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/ankarada-resmi-belgede-sahtecilik-sorusturmasi-11-kisi-gozaltina-alindi-1110731125.html",
    "https://anlatilaninotesi.com.tr/20261201/putin-ve-serif-moskovadaki-gorusmelerin-ardindan-ortak-bildiri-kabul-etti-1110731639.html",
    "https://anlatilaninotesi.com.tr/20261201/ankara-merkezli-13-ilde-kacak-botoks-operasyonu-50-kisi-gozaltina-alindi-1110731774.html",
    "https://anlatilaninotesi.com.tr/20261201/turkiye-ile-bulgaristan-yeni-sinir-kapisi-acilmasina-iliskin-mutabakat-zapti-imzalandi-1110731963.html",
@@ -2560,7 +2559,8 @@
    "https://anlatilaninotesi.com.tr/20261208/yunan-ve-yahudi-lobilerinden-turkiyenin-f-35-almasini-engelleme-cagrisi-s-400leri-elden-cikarmak-1110887908.html",
    "https://anlatilaninotesi.com.tr/20261208/app-plakasi-olanlar-dikkat-23-gun-sonra-yeni-duzenleme-hayata-geciyor-1110888470.html",
    "https://anlatilaninotesi.com.tr/20261208/almanyada-sanayi-uretiminde-sert-dusus-son-6-yilin-en-dusuk-seviyesi-1110888212.html",
-   "https://anlatilaninotesi.com.tr/20261208/duma-baskani-volodin-barisa-giden-tek-yok-ozel-askeri-harekatta-kazanilacak-zaferdir-1110888364.html"
+   "https://anlatilaninotesi.com.tr/20261208/duma-baskani-volodin-barisa-giden-tek-yok-ozel-askeri-harekatta-kazanilacak-zaferdir-1110888364.html",
+   "https://anlatilaninotesi.com.tr/20261208/pandemide-ortaya-cikti-dunyaya-yayildi-sessiz-yardim-isareti-1110888882.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2633,8 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "temassız kartla ödeme yapanlar dikkat bu özelliği hemen aktif edin",
-  "yargıtay evlat edinmek istememeyi boşanma sebebi saymadı",
   "hatayda zeytin toplamaya gidip geri dönmeyen adam evinin 2 km ötede yaralı bulundu",
   "tarihte ilk kez abd borsaları gece de açık olacak wall street artık uyumayacak küresel piyasalar nasıl etkilenir",
   "asiyede ilyastan asiyeye tavsiye kadın ona gerçekleri söyleyebilecek mi",
@@ -4132,6 +4130,8 @@
   "ayakkabı tabanına birkaç damla damlatın buz tutan yolda bile kaymıyor",
   "ak partili çelik bekir bozdağın 15 temmuz konuşmasını izlerken gözyaşlarına boğuldu",
   "ağzınıza sürmeden önce 2 kez düşünün dişleri kaybetmeye neden oluyor",
-  "hbo max reklamlı paket türkiyede kullanıma sunuldu işte fiyatı"
+  "hbo max reklamlı paket türkiyede kullanıma sunuldu işte fiyatı",
+  "türk bilim insanlarından ağır yanık tedavisine yönelik yapay deri hamlesi",
+  "pandemide ortaya çıktı dünyaya yayıldı sessiz yardım işareti"
  ]
 }
