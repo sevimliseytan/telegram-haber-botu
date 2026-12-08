@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-okullar-tatil-mi-7-8-aralik-kar-tatili-haberleri-h1588861",
    "https://www.ensonhaber.com/istanbul-sariyerde-15-personelin-mahsur-kaldigi-karaya-oturan-gemi-havadan-goruntulendi-h1588862",
    "https://www.ensonhaber.com/otomobilinizi-kisa-hazirlayin-iste-arac-bakimi-ve-guvenli-surus-rehberi-h1587522",
    "https://www.ensonhaber.com/euro-2028-elemeleri-ne-zaman-basliyor-iste-turkiyenin-rakipleri-ve-mac-takvimi-h1588863",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/manavgat-belediyesi-davasinda-verilen-kararlar-istinafta-onandi-h1589354",
    "https://www.ensonhaber.com/akin-gurlek-bekir-bozdag-bir-dava-adamiydi-h1589356",
    "https://www.ensonhaber.com/mersinde-parke-tasi-doseyen-ustalarin-hizi-sosyal-medyada-gundem-oldu-h1589357",
-   "https://www.ensonhaber.com/ankara-kahramankazanda-3-kilo-500-gram-metamfetamin-ele-gecirildi-h1589358"
+   "https://www.ensonhaber.com/ankara-kahramankazanda-3-kilo-500-gram-metamfetamin-ele-gecirildi-h1589358",
+   "https://www.ensonhaber.com/bursada-esini-olduren-sahsin-cezasi-belli-oldu-h1589359"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682777-arakciden-muzakere-aciklamasi-haziriz",
-   "https://www.haber7.com/seyahat/haber/3682786-erciyes-kayak-merkezi-yeni-sezona-hazir-yogun-turizm-hareketliligi-bekleniyor",
    "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgileri-iste-fb-sampiyonlar-ligi-takvimi",
    "https://www.haber7.com/guncel/haber/3682787-ingilizler-hadis-okuyorsa-hazir-olmak-gerekir",
    "https://www.haber7.com/guncel/haber/3682788-universite-diploma-ve-akademik-itibar",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683271-ikinci-dunya-savasindan-bu-yana-bir-ilk-almanyada-ezber-bozan-gelisme",
    "https://www.haber7.com/guncel/haber/3683270-zehirli-mantar-can-aldi-2-aydir-yasam-mucadelesi-veriyordu",
    "https://www.haber7.com/guncel/haber/3683272-zehir-tacirlerine-darbe-5-bin-252-sentetik-uyusturucu-ele-gecirildi",
-   "https://www.haber7.com/guncel/haber/3683265-bodrumda-viraja-hizli-giren-otomobil-kamyonete-carpti-kaza-ani-kamerada"
+   "https://www.haber7.com/guncel/haber/3683265-bodrumda-viraja-hizli-giren-otomobil-kamyonete-carpti-kaza-ani-kamerada",
+   "https://spor.haber7.com/trabzonspor/haber/3683267-trabzonsporlu-yildizdan-uefaya-carpici-aciklama-salahla-cogu-zaman-dusmandik",
+   "https://www.haber7.com/dunya/haber/3683274-cinde-otoyol-tunelinde-yangin-faciasi-26-kisi-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2634,14 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "evliliğin maliyeti 1843 milyon lira arasında",
-  "her gün tüketenlere acil uyarı mide kanseri riskini 2 katına çıkarıyor",
-  "bizim gız duygu aydının elma güzelleriyle tanıştı",
-  "evlilik maliyeti 18 milyon liradan 43 milyon liraya çıkıyor",
-  "milli yüzücü emre sakçı dünya şampiyonu oldu",
-  "türkiye avrupa ile orta koridorun dijital entegrasyonunda kilit rol oynuyor",
-  "ankarada 2 kardeş türkök aracılığıyla yapılan ilik nakliyle kurtuldu",
-  "merve dizdar anne oldu bebeğine metin adını verdi",
   "rusyada 60 büyüklüğünde deprem",
   "beklenen görüntüler geldi istanbulda kar yağışı başladı",
   "antalyada kışın ortasında denize girdiler",
@@ -4133,6 +4125,14 @@
   "mersinde parke taşı döşeyen ustaların hızı sosyal medyada gündem oldu",
   "bodrumda viraja hızlı giren otomobil kamyonete çarptı kaza anı kamerada",
   "ankara kahramankazanda 3 kilo 500 gram metamfetamin ele geçirildi",
-  "avustralyanın sosyal medya yasağında birinci yıl araştırmaya göre gençler hala platformlarda"
+  "avustralyanın sosyal medya yasağında birinci yıl araştırmaya göre gençler hala platformlarda",
+  "çinde otoyol tünelinde yangın faciası 26 kişi öldü",
+  "abden suriye mesajı bağları derinleştirmede kararlıyız",
+  "yahudiler ve rumlardan türkiyeye karşı ortak hamle",
+  "benzinli jeneratör patladı 1 kişi ağır yaralandı",
+  "bursada eşini öldüren şahsın cezası belli oldu",
+  "anlaşma sağlandı mercedes çalışanları aynı maaşla daha fazla çalışacak",
+  "bm son 2 yılda yaklaşık 4 milyon suriyeli evine döndü",
+  "lask teknik direktörü kühbauerden mason greenwood vurgusu"
  ]
 }
