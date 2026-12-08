@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-kufurlesme-sonrasi-silahli-yaralama-kamerada-senin-yuzunden-ne-cektik-h1588683",
-   "https://www.ensonhaber.com/erzurumda-4-aracli-zincirleme-trafik-kazasi-h1588684",
-   "https://www.ensonhaber.com/derekoyden-4-ayda-9-bin-770-ticari-arac-gecti-h1588685",
    "https://www.ensonhaber.com/oyuncu-merve-dizdar-anne-oldu-h1588686",
    "https://www.ensonhaber.com/kabine-yogun-gundemle-yarin-toplaniyor-h1588687",
    "https://www.ensonhaber.com/batmanin-ikonik-motosikleti-batpod-37-milyon-tlye-satildi-h1588688",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/istanbul-esenyurtta-babasinin-otomobilini-kaciran-cocuk-park-halindeki-7-araca-carparak-du-h1589176",
    "https://www.ensonhaber.com/kartinizda-bu-isaret-varsa-rahatsiniz-iste-faydasi-h1589177",
    "https://www.ensonhaber.com/ahmed-sara-suriye-devriminin-yil-donumunde-humusta-sabah-namazi-kildirdi-h1589178",
-   "https://www.ensonhaber.com/bekir-bozdagin-vefatinin-ardindan-siyasetcilerden-taziye-mesajlari-h1589179"
+   "https://www.ensonhaber.com/bekir-bozdagin-vefatinin-ardindan-siyasetcilerden-taziye-mesajlari-h1589179",
+   "https://www.ensonhaber.com/almanyada-afd-ilk-kez-eyalet-hukumetini-kuracak-h1589180",
+   "https://www.ensonhaber.com/bekir-bozdagin-hafizalara-kazinan-15-temmuz-konusmasi-h1589181",
+   "https://www.ensonhaber.com/galatasarayin-rakibi-aekya-yakindan-bakalim-h1589182"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682615-ozbekistanda-1991den-bu-yana-bir-ilk-sehrin-adi-turan-olacak",
    "https://www.haber7.com/medya/haber/3682616-memleket-gibisi-yok-sevilen-sanatci-maral-ile-memleketi-vanda",
    "https://spor.haber7.com/spor/haber/3682617-buz-pistinde-faciadan-donuldu-paten-bicagi-yuzunu-kesti",
    "https://www.haber7.com/teknoloji/haber/3682619-abd-istihbarati-icin-uydu-gonderdi-spacex-nrol-132-gorevini-gerceklestirdi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683065-11-aylik-karne-aciklandi-bakanlik-acimadi-11-ayda-32-milyar-lira-ceza-kesildi",
    "https://www.haber7.com/guncel/haber/3683066-eyupsultanda-zehir-tacirlerine-darbe",
    "https://ekonomi.haber7.com/ekonomi/haber/3683068-sanayide-6000-tl-yetkili-serviste-11-bin-750-tl-bakim-maliyetleri-artti",
-   "https://www.haber7.com/siyaset/haber/3683067-ekrem-imamoglunun-diplomasinin-turkiye-ve-belcika-ayagi-desifre-oldu"
+   "https://www.haber7.com/siyaset/haber/3683067-ekrem-imamoglunun-diplomasinin-turkiye-ve-belcika-ayagi-desifre-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683054-motorine-560-liralik-indirim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2620,13 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaraydan botaşa 30 sayılık fark",
-  "antalyada eski milli basketbolcunun eşinin öldüğü kaza kamerada",
-  "hollanda başbakanından abdnin çip ihracatını kısıtlama tasarısına tepki",
-  "vanda kar ve tipi ulaşımı vurdu 91 yerleşim yerinin yolu kapandı",
-  "fenerbahçe istanbul gençliksporu rahat geçti",
-  "malatyada yolda kalan kadın sürücünün imdadına zabıta koştu",
-  "bir işçinin yürek yakan feci ölümü",
   "eskişehirde sürü halindeki akbabalar görüntülendi",
   "polonezköy osmanlı hoşgörüsünün çarpıcı örneği",
   "asgari ücrette pazarlıklar başlıyor işte partilerin talepleri",
@@ -4119,6 +4112,13 @@
   "bkmnin kurucu ortağı necati akpınar hayatını kaybetti",
   "bekir bozdağın vefatının ardından siyasetçilerden taziye mesajları",
   "almanyada afd ilk kez eyalet hükümetini kuracak",
-  "bekir bozdağın hafızalara kazınan 15 temmuz konuşması"
+  "bekir bozdağın hafızalara kazınan 15 temmuz konuşması",
+  "motorine 560 liralık indirim",
+  "almanyada allahu ekber dediği duyulan karga görenleri şaşkına çevirdi",
+  "abdullah kavukcudan victor osimhen açıklaması",
+  "aslan devler liginde bir ilk için atinada aekgalatasaray muhtemel 11ler",
+  "çinin altın iştahı dinmiyor 25 aydır üst üste alım yapıyor",
+  "galatasarayın rakibi aekya yakından bakalım",
+  "ömer çelik bekir bozdağı anlatırken duygulandı sesi titreyerek konuştu"
  ]
 }
