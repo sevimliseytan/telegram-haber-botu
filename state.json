@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sivasta-kansere-yenik-dusen-emekli-astsubay-son-yolculuguna-ugurlandi-h1588733",
-   "https://www.ensonhaber.com/sanliurfada-dugun-yolunda-kaza-9-yarali-h1588734",
    "https://www.ensonhaber.com/lubnan-basbakani-nevvaf-selamdan-hizbullah-destekcilerine-cagri-askerleri-hedef-almayin-h1588735",
    "https://www.ensonhaber.com/mardinde-22-kilo-uyusturucu-yakalandi-h1588736",
    "https://www.ensonhaber.com/kocaelide-otomobilin-carptigi-telefon-diregi-park-halindeki-aracin-uzerine-devrildi-h1588737",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kameraya-evrensel-yardim-isareti-yapan-cocuk-karamanda-bulundu-devlet-korumasina-alindi-h1589227",
    "https://www.ensonhaber.com/audide-buyuk-isten-cikarma-ve-ucret-kesintisi-plani-h1589228",
    "https://www.ensonhaber.com/72-ilde-kacakcilik-operasyonu-36-supheli-tutuklandi-h1589229",
-   "https://www.ensonhaber.com/ozgur-ozelden-vefat-eden-bekir-bozdag-icin-taziye-mesaji-h1589230"
+   "https://www.ensonhaber.com/ozgur-ozelden-vefat-eden-bekir-bozdag-icin-taziye-mesaji-h1589230",
+   "https://www.ensonhaber.com/mesut-ozil-ve-cristiano-ronaldo-havalimaninda-karsilasti-h1589231",
+   "https://www.ensonhaber.com/guney-kore-cezai-sorumluluk-yasini-14ten-13e-indirmeyi-planliyor-h1589232"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682668-antalya-konya-karayolunda-yogun-kar-yagisi",
    "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor",
    "https://www.haber7.com/medya/haber/3682669-bizim-giz-duygu-aydinin-elma-guzelleriyle-tanisti",
    "https://www.haber7.com/dunya/haber/3682670-turkiye-avrupa-ile-orta-koridorun-dijital-entegrasyonunda-kilit-rol-oynuyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3683120-hava-savunmasinda-cifte-govde-gosterisi-siper-hem-karadan-hem-denizden-hedefi-vurdu",
    "https://www.haber7.com/guncel/haber/3683121-4-ilde-1277-yerlesim-yerine-ulasilamiyor-kar-kalinligi-40-santimetreyi-gecti",
    "https://www.haber7.com/egitim/haber/3683122-yabanci-dil-bilgisi-seviye-tespit-sinavi-sonuclari-aciklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683123-turkiyede-satilan-en-ucuz-elektrikli-otomobiller-belli-oldu-2-milyon-tl-altinda-12-model"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683123-turkiyede-satilan-en-ucuz-elektrikli-otomobiller-belli-oldu-2-milyon-tl-altinda-12-model",
+   "https://www.haber7.com/guncel/haber/3683124-ankarada-hastane-onunde-silahli-kavga-4-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2622,10 +2622,6 @@
   ]
  },
  "recent_titles": [
-  "muharrem incenin chp genel başkanı olmak istediği iddia edildi",
-  "trabzonspor maçında yok emre belözoğlu cezalı duruma düştü",
-  "başakşehir maçı sonrası olay fenerbahçe taraftarları takımı protesto etti",
-  "bu sene ucuz olmaz dediler kilosu 250 tl",
   "fenerbahçeye emre belözoğlundan kötü haber derbide kulübede olamayacak",
   "fransa dışişleri bakanı barrot rus vatandaşlarına verilen turistik vize sayısı 2027de yarıya indirilecek",
   "maç sonu olay emre belözoğlu çılgına döndü nuri şahin sakinleştirdi",
@@ -4121,6 +4117,10 @@
   "aile bakanından bakımevinde hayatını kaybeden çocuğun ölümüne ilişkin açıklama en ağır cezayı için müdahil olacağız",
   "türkiyede satılan en ucuz elektrikli otomobiller belli oldu 2 milyon tl altında 12 model",
   "özgür özelden vefat eden bekir bozdağ için taziye mesajı",
-  "mesut özil ve cristiano ronaldo havalimanında karşılaştı"
+  "mesut özil ve cristiano ronaldo havalimanında karşılaştı",
+  "ankarada hastane önünde silahlı kavga 4 yaralı",
+  "bu besinler bağırsakları tıkır tıkır çalıştırıyor deneyen tam not verdi",
+  "güney kore cezai sorumluluk yaşını 14ten 13e indirmeyi planlıyor",
+  "veyis ateşin yargılandığı davada ara karar çıktı"
  ]
 }
