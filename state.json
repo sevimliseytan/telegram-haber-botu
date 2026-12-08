@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonspor-maci-sonrasi-gergin-anlar-burak-yilmaz-basinla-tartisti-h1588814",
-   "https://www.ensonhaber.com/thomas-reisten-fenerbahce-maci-cevabi-h1588815",
    "https://www.ensonhaber.com/ali-habesoglu-hedefim-trabzonsporda-sampiyonluk-yasamak-h1588816",
    "https://www.ensonhaber.com/tottenham-arsenal-derbisinde-kazanan-yok-h1588817",
    "https://www.ensonhaber.com/gadi-eisenkot-israilde-hukumeti-kurdugunu-duyurdu-h1588818",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/adanada-temizlik-urunleri-imalathanesinde-yangin-h1589308",
    "https://www.ensonhaber.com/sevda-turkusev-birce-akalayin-vicdani-sinifta-kaldi-h1589309",
    "https://www.ensonhaber.com/adiyamanda-kuvvetli-ruzgar-reklam-tabelasi-ve-otobus-duragini-devirdi-h1589310",
-   "https://www.ensonhaber.com/istanbulda-iki-cagri-merkezine-dolandiricilik-operasyonu-16-gozalti-h1589311"
+   "https://www.ensonhaber.com/istanbulda-iki-cagri-merkezine-dolandiricilik-operasyonu-16-gozalti-h1589311",
+   "https://www.ensonhaber.com/chp-genel-baskani-kemal-kilicdaroglu-izmirde-h1589312",
+   "https://www.ensonhaber.com/avustralyanin-ulusal-posta-sirketine-siber-saldiri-5-milyondan-fazla-kisinin-verileri-cali-h1589313"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/milli-takim/haber/3682746-a-milli-takimin-euro-2028deki-rakipleri-belli-oldu",
-   "https://spor.haber7.com/super-lig/haber/3682726-cilgin-seri-devam-ediyor-firtina-evinde-rahat-kazandi",
    "https://www.haber7.com/guncel/haber/3682748-yapay-zekada-buyuk-tehlike-yeni-esitsizlikler-ve-yeni-hiyerarsiler-dayatiyor",
    "https://www.haber7.com/guncel/haber/3682749-aydogan-yapay-zeka-ile-ortaya-cikan-yeni-teknolojik-duzen-yeni-hiyerarsiler-dayatiyor",
    "https://spor.haber7.com/super-lig/haber/3682726-thomas-reis-bir-ilki-basardi-firtina-evinde-rahat-kazandi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683214-kirikkalede-4-firari-hukumlu-yakalandi",
    "https://www.haber7.com/guncel/haber/3683213-sehit-polis-seyda-yilmaz-davasinda-karar-3-polise-hapis-cezasi",
    "https://spor.haber7.com/super-lig/haber/3683215-amedde-surpriz-ayrilik-3-yildir-forma-giyiyordu",
-   "https://www.haber7.com/guncel/haber/3683216-mardinde-vefat-eden-uzman-cavus-memleketi-bartinda-defnedildi"
+   "https://www.haber7.com/guncel/haber/3683216-mardinde-vefat-eden-uzman-cavus-memleketi-bartinda-defnedildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683217-gram-altinda-2027-patlamasi-mi-geliyor-iki-dev-bankadan-dikkat-ceken-tahmin",
+   "https://www.haber7.com/guncel/haber/3683218-ak-parti-sozcusu-celikten-bekir-bozdagin-vefatiyla-ilgili-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2061,8 +2061,6 @@
    "https://www.mynet.com/magazin/ezgi-eyuboglu-tarziyla-konusuldu-silikonlari-kucultturmeli-130100608590"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/mourinhodan-arda-guler-aciklamasi-kararlari-ben-veririm-1110730469.html",
-   "https://anlatilaninotesi.com.tr/20261201/unlu-oyuncu-michael-caine-93-yasinda-hayatini-kaybetti-sd-1110730946.html",
    "https://anlatilaninotesi.com.tr/20261201/ankarada-resmi-belgede-sahtecilik-sorusturmasi-11-kisi-gozaltina-alindi-1110731125.html",
    "https://anlatilaninotesi.com.tr/20261201/putin-ve-serif-moskovadaki-gorusmelerin-ardindan-ortak-bildiri-kabul-etti-1110731639.html",
    "https://anlatilaninotesi.com.tr/20261201/ankara-merkezli-13-ilde-kacak-botoks-operasyonu-50-kisi-gozaltina-alindi-1110731774.html",
@@ -2560,7 +2558,9 @@
    "https://anlatilaninotesi.com.tr/20261208/tff-uzucu-bir-eylem-diyerek-duyurdu-rivadaki-hasan-dogan-tesislerine-saldiri-1110887155.html",
    "https://anlatilaninotesi.com.tr/20261208/yolcu-sayisi-artiyor-kazanclar-dusuyor-havayolu-sirketlerini-zor-bir-yil-bekliyor-1110887548.html",
    "https://anlatilaninotesi.com.tr/20261208/yunan-ve-yahudi-lobilerinden-turkiyenin-f-35-almasini-engelleme-cagrisi-s-400leri-elden-cikarmak-1110887908.html",
-   "https://anlatilaninotesi.com.tr/20261208/app-plakasi-olanlar-dikkat-23-gun-sonra-yeni-duzenleme-hayata-geciyor-1110888470.html"
+   "https://anlatilaninotesi.com.tr/20261208/app-plakasi-olanlar-dikkat-23-gun-sonra-yeni-duzenleme-hayata-geciyor-1110888470.html",
+   "https://anlatilaninotesi.com.tr/20261208/almanyada-sanayi-uretiminde-sert-dusus-son-6-yilin-en-dusuk-seviyesi-1110888212.html",
+   "https://anlatilaninotesi.com.tr/20261208/duma-baskani-volodin-barisa-giden-tek-yok-ozel-askeri-harekatta-kazanilacak-zaferdir-1110888364.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2633,13 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaşta dusan vlahovic endişesi alman devi kapıda",
-  "palamut ve hamsinin ardından istavrit bolluğu başladı kilosu 50 liraya düştü",
-  "komşulara ihracat 26 milyar doları aştı",
-  "hatayda atla denizde koşarken bir anda suya uçtu o anlar kamerada",
-  "küresel piyasalar fedin faiz kararına odaklandı",
-  "ehliyet almayı düşünenler için flaş karar yeni kurallar getiriliyor",
-  "antalya turizminde 2026 bilançosu belli oldu 156 milyon turist ağırlandı",
   "ak parti kadın kolları başkanı ercan türkiye pek çok ülkeden önce irade koydu",
   "istanbulda hem motosiklet kullandı hem araç sürücüsüyle tartıştı",
   "arda güler deplasman yolunda fenerbahçe maçını izlerken görüldü",
@@ -4132,6 +4125,13 @@
   "istanbulda iki çağrı merkezine dolandırıcılık operasyonu 16 gözaltı",
   "chp genel başkanı kemal kılıçdaroğlu izmirde",
   "app plakası olanlar dikkat 23 gün sonra yeni düzenleme hayata geçiyor",
-  "almanyada sanayi üretiminde sert düşüş son 6 yılın en düşük seviyesi"
+  "almanyada sanayi üretiminde sert düşüş son 6 yılın en düşük seviyesi",
+  "ak parti sözcüsü çelikten bekir bozdağın vefatıyla ilgili açıklama",
+  "uefada tarihi karar somalili hakem avrupa futbolunda ilki yaşatacak",
+  "abdli vekilden soykırım çarkı lobi baskısına dayanamadı",
+  "avustralyanın ulusal posta şirketine siber saldırı 5 milyondan fazla kişinin verileri çalındı",
+  "richarlisonun temsilcisi transfer görüşmeleri için istanbula geldi",
+  "susuz yazın kötü abisi bakın asıl kimmiş işte gerçek hasan",
+  "ömer çelik bekir bozdağ"
  ]
 }
