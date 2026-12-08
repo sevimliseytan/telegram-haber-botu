@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/balikesir-erdekte-cevreyi-kirletenlere-yaptirim-cagrisi-h1588701",
-   "https://www.ensonhaber.com/eskisehirde-iki-arac-carpisti-h1588702",
    "https://www.ensonhaber.com/sinopta-heyelan-tehlikesi-koy-konagi-yerinden-oynadi-h1588703",
    "https://www.ensonhaber.com/zonguldakta-takla-atan-otomobilde-bir-kisi-hayatini-kaybetti-h1588704",
    "https://www.ensonhaber.com/adiyamanda-park-halindeki-araca-carpip-kacti-gozaltinda-h1588705",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bartinda-maden-ocaginda-parlama-meydana-geldi-h1589195",
    "https://www.ensonhaber.com/anayasa-mahkemesi-yarin-baskanlik-secimi-icin-toplanacak-h1589194",
    "https://www.ensonhaber.com/covid-19un-yeni-varyanti-perijove-24-ulkede-tespit-edildi-h1589196",
-   "https://www.ensonhaber.com/gazzedeki-cadirda-kalan-kiz-cocugunun-sogukla-mucadelesi-yurek-burktu-h1589197"
+   "https://www.ensonhaber.com/gazzedeki-cadirda-kalan-kiz-cocugunun-sogukla-mucadelesi-yurek-burktu-h1589197",
+   "https://www.ensonhaber.com/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-sonrasi-kapatildi-h1589198",
+   "https://www.ensonhaber.com/reynmene-kuzey-isiklari-surprizi-yeni-yasini-finlandiyada-kutladi-h1589199"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682636-iran-casuslugu-ile-suclanan-6-kisiye-gozalti",
    "https://spor.haber7.com/spor/haber/3682635-tum-dunya-bu-goruntuleri-konusuyor-ringde-dalagina-darbe-aldi-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3682637-unutulmaya-yuz-tutmus-meslekler-kadinlarin-elinde-canlaniyor",
    "https://www.haber7.com/3sayfa/haber/3682638-izmirde-ak-partiye-uye-olan-700-gence-rozetleri-takildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683087-iki-yil-oldu-iste-esed-rejiminin-sednaya-hapishanesinde-uyguladigi-iskence-yontemleri",
    "https://www.haber7.com/guncel/haber/3683088-samsunda-buzlanma-kazaya-neden-oldu-2si-agir-23-yarali",
    "https://spor.haber7.com/fenerbahce/haber/3683089-fenerbahce-2-orta-saha-adayi-belirledi-arda-turan-detayi-dikkat-cekti",
-   "https://www.haber7.com/guncel/haber/3683091-aym-baskanligi-icin-secim-yarin-kadir-ozkaya-yeniden-aday-olamayacak"
+   "https://www.haber7.com/guncel/haber/3683091-aym-baskanligi-icin-secim-yarin-kadir-ozkaya-yeniden-aday-olamayacak",
+   "https://www.haber7.com/guncel/haber/3683091-aymde-kritik-secim-yarin-yeni-baskan-belli-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2052,7 +2052,6 @@
    "https://www.mynet.com/magazin/cemre-baysel-ve-emirhan-topcu-ayrildi-mi-birbirlerini-sildiler-130100608563"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/nvidia-ceosu-jensen-huang-kongrede-alice-huangin-cin-casusu-oldugunu-dusunmedim-1110724783.html",
    "https://anlatilaninotesi.com.tr/20261201/canakkale-bogazinda-gemi-trafigi-arizalanan-gemi-nedeniyle-cift-yonlu-askiya-alindi-1110725117.html",
    "https://anlatilaninotesi.com.tr/20261201/hak-arayan-iscilere-hakaret-eden-tekstil-patronuna-sorusturma-boyle-bir-rezillik-olabilir-mi-1110725227.html",
    "https://anlatilaninotesi.com.tr/20261201/turkiyede-80-ilde-faaliyet-gosteren-dev-ambalaj-sirketi-konkordato-ilan-etti-1110725354.html",
@@ -2551,7 +2550,8 @@
    "https://anlatilaninotesi.com.tr/20261208/vanceten-hurmuz-mesaji-genis-capli-operasyon-gundemde-degil-ama-gerekli-gorurse-trump-askeri-1110880834.html",
    "https://anlatilaninotesi.com.tr/20261208/seker-pinar-ozcan-gida-takviyesi-duzenlemesinde-saglik-meslek-orgutleri-yok-1110881016.html",
    "https://anlatilaninotesi.com.tr/20261208/yargitaydan-calisanlari-ilgilendiren-karar-hafta-sonu-tatilleri-yillik-izinden-dusulecek-1110880727.html",
-   "https://anlatilaninotesi.com.tr/20261208/ibbye-yeni-operasyon-suctan-elde-edilen-gelirin-kripto-para-ile-yurt-disina-aktarildigi-iddiasina-1110881284.html"
+   "https://anlatilaninotesi.com.tr/20261208/ibbye-yeni-operasyon-suctan-elde-edilen-gelirin-kripto-para-ile-yurt-disina-aktarildigi-iddiasina-1110881284.html",
+   "https://anlatilaninotesi.com.tr/20261208/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-sonrasi-kapatildi-1110881486.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2620,12 +2620,6 @@
   ]
  },
  "recent_titles": [
-  "41 yaşındaki kadının feci sonu tek motorlu uçaktan inerken hayatını kaybetti",
-  "istanbul balattaki fener rum lisesi ziyarete açıldı",
-  "dohada diplomasi trafiği bakan fidandan peş peşe görüşmeler",
-  "şara israille anlaşma şartını açıkladı",
-  "pezeşkiyan abd bunu ancak rüyasında görür",
-  "gaziantepte 15 saatte 6 bin tl toplayan dilenciyi zabıta yakaladı",
   "ahmed şara 3 milyondan fazla mülteci suriyeye gönüllü dönüş yaptı",
   "chelsea liverpoola 3 attı",
   "manchester uniteda kendi taraftarından akılalmaz tepki maç ertelendi",
@@ -4119,6 +4113,12 @@
   "fenerbahçe nasıl kurtulur taraftarın çilesi",
   "gazzedeki çadırda kalan kız çocuğunun soğukla mücadelesi yürek burktu",
   "abd dışişleri bakanlığının küresel ödeme sistemi siber saldırı sonrası kapatıldı",
-  "ibbye yeni operasyon suçtan elde edilen gelirin kripto para ile yurt dışına aktarıldığı iddiasına ilişkin 20 gözaltı"
+  "ibbye yeni operasyon suçtan elde edilen gelirin kripto para ile yurt dışına aktarıldığı iddiasına ilişkin 20 gözaltı",
+  "aymde kritik seçim yarın yeni başkan belli olacak",
+  "yemek sonrası tüketin vücuda ilaç gibi geliyor anında etki ediyor",
+  "türkiyenin konuştuğu cinayet bir şehir teyakkuzda ihalar havalandı yollar kapandı",
+  "reynmene kuzey işıkları sürprizi yeni yaşını finlandiyada kutladı",
+  "süleyman seba hatıra merkezi açıldı beşiktaştan rahmi koça büyük onur",
+  "aöf sonuç ekranı 2026 güz dönemi vize sonuçları sorgulama"
  ]
 }
