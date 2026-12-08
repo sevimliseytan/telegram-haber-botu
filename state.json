@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bagirsaklardaki-karanlik-madde-hastaliklarin-sirrini-cozebilir-h1588855",
-   "https://www.ensonhaber.com/deniz-ulasiminda-hava-engeli-cok-sayida-sefer-yapilamayacak-h1588856",
-   "https://www.ensonhaber.com/tuncelinin-4-ilcesinde-tasima-egitime-1-gun-ara-verildi-h1588857",
-   "https://www.ensonhaber.com/6-aralik-masterchefte-eleme-gecesi-10-olarak-veda-etti-h1588858",
    "https://www.ensonhaber.com/daha-17-oyuncusu-ata-yasat-allaha-sukurler-olsun-h1588859",
    "https://www.ensonhaber.com/aydinda-pamugun-yerini-aycicegi-aldi-h1588860",
    "https://www.ensonhaber.com/istanbulda-okullar-tatil-mi-7-8-aralik-kar-tatili-haberleri-h1588861",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/istanbul-barajlarina-kar-etkisi-son-10-yilin-zirvesi-goruldu-h1589349",
    "https://www.ensonhaber.com/istanbul-icin-lodos-alarmi-ruzgar-50-kilometreye-cikacak-h1589350",
    "https://www.ensonhaber.com/istanbulda-kar-manzarasi-mest-etti-beyaz-ortu-havadan-goruntulendi-h1589351",
-   "https://www.ensonhaber.com/sadece-16-taneydiler-3-yilda-ulkeyi-mest-ettiler-h1589352"
+   "https://www.ensonhaber.com/sadece-16-taneydiler-3-yilda-ulkeyi-mest-ettiler-h1589352",
+   "https://www.ensonhaber.com/fenerbahcenin-lask-linz-kadrosu-belli-oldu-h1589353",
+   "https://www.ensonhaber.com/ankarada-tofas-8-milyonluk-araca-carpti-zincirleme-kazaya-neden-oldu-h1589355",
+   "https://www.ensonhaber.com/manavgat-belediyesi-davasinda-verilen-kararlar-istinafta-onandi-h1589354",
+   "https://www.ensonhaber.com/akin-gurlek-bekir-bozdag-bir-dava-adamiydi-h1589356"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682770-kahramanmarasta-kaybolan-kisi-araniyor",
-   "https://www.haber7.com/guncel/haber/3682744-istanbulda-okullar-tatil-edilecek-mi-vali-gul-yeni-karari-duyurdu-son-dakika-aciklamasi",
-   "https://www.haber7.com/guncel/haber/3682744-istanbulda-kar-alarmi-valilikten-son-dakika-aciklamasi-2-ilcede-okullar-tatil-edildi",
-   "https://www.haber7.com/guncel/haber/3682771-ytb-baskani-turus-bati-trakya-turklerinin-kimliklerine-sahip-cikmalari-suc-sayilamaz",
-   "https://www.haber7.com/siyaset/haber/3682772-chp-icinde-kurultay-gerilimi-kilicdarogluna-acil-cagri",
-   "https://spor.haber7.com/spor/haber/3682773-yok-boyle-son-11-golluk-cilgin-mac-909da-atip-kazandilar",
    "https://www.haber7.com/dunya/haber/3682774-abd-ordusu-kendi-ucagini-vurdugunu-acikladi",
    "https://www.haber7.com/dunya/haber/3682777-arakciden-muzakere-aciklamasi-haziriz",
    "https://www.haber7.com/seyahat/haber/3682786-erciyes-kayak-merkezi-yeni-sezona-hazir-yogun-turizm-hareketliligi-bekleniyor",
@@ -1391,7 +1385,13 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683263-ab-ulkelerinin-ar-ge-harcamalari-gecen-yil-422-milyar-avroya-yukseldi",
    "https://www.haber7.com/egitim/haber/3683264-imam-hatipli-ogrencilere-togg-mujdesi",
    "https://www.haber7.com/guncel/haber/3683265-bodrumda-korkutan-kaza-viraji-alamayan-otomobil-kamyonete-carpti",
-   "https://www.haber7.com/guncel/haber/3683239-sener-usumezsoy-deprem-bekledigi-bolgeyi-acikladi-289-yildir-kirilma-olmadi"
+   "https://www.haber7.com/guncel/haber/3683239-sener-usumezsoy-deprem-bekledigi-bolgeyi-acikladi-289-yildir-kirilma-olmadi",
+   "https://spor.haber7.com/besiktas/haber/3683268-fabio-miretti-juventusta-106-macta-attigi-gol-sayisina-besiktasta-9-macta-ulasti",
+   "https://spor.haber7.com/trabzonspor/haber/3683267-trabzonsporlu-yildizdan-uefaya-carpici-aciklama-salah-ile-cogu-zaman-dusmandik",
+   "https://www.haber7.com/guncel/haber/3683269-silivride-annesinin-kucagindayken-balkondan-dusen-5-aylik-bebek-hayatini-kaybetti",
+   "https://www.haber7.com/dunya/haber/3683271-ikinci-dunya-savasindan-bu-yana-bir-ilk-almanyada-ezber-bozan-gelisme",
+   "https://www.haber7.com/guncel/haber/3683270-zehirli-mantar-can-aldi-2-aydir-yasam-mucadelesi-veriyordu",
+   "https://www.haber7.com/guncel/haber/3683272-zehir-tacirlerine-darbe-5-bin-252-sentetik-uyusturucu-ele-gecirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2062,7 +2062,6 @@
    "https://www.mynet.com/magazin/rtuk-susuz-yaz-dizisi-hakkinda-inceleme-baslatti-130100608593"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261201/spk-duyurdu-26-fon-yeniden-isleme-acildi-1110734339.html",
    "https://anlatilaninotesi.com.tr/20261201/rubio-abd-avrupadaki-askeri-konuslanma-planini-yakinda-aciklayacak-1110734502.html",
    "https://anlatilaninotesi.com.tr/20261202/ece-unerden-maas-aciklamasi-hepsi-belgelidir-1110734618.html",
    "https://anlatilaninotesi.com.tr/20261202/kallas-ab-askerleri-rusyayla-baglantili-oldugu-tahmin-edilen-tankere-cikti-1110734812.html",
@@ -2561,7 +2560,8 @@
    "https://anlatilaninotesi.com.tr/20261208/putin-rusyanin-gsyihsi-ucuncu-ceyrekte-yuzde-1-oraninda-buyudu-1110891366.html",
    "https://anlatilaninotesi.com.tr/20261208/istanbul-havalimanini-karistirdi-taksi-ucretini-odemedi-polise-saldirdi-1110891841.html",
    "https://anlatilaninotesi.com.tr/20261208/rtuk-duyurdu-susuz-yaz-dizisi-hakkinda-inceleme-karari-1110891970.html",
-   "https://anlatilaninotesi.com.tr/20261208/arastirma-yapay-zeka-calisanlari-neden-yoruyor-1110892098.html"
+   "https://anlatilaninotesi.com.tr/20261208/arastirma-yapay-zeka-calisanlari-neden-yoruyor-1110892098.html",
+   "https://anlatilaninotesi.com.tr/20261208/rostec-baskani-cemezov-yabanci-ortaklar-rusyanin-ozel-askeri-harekatta-kullandigi-silahlara-ilgi-1110891088.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2634,9 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "65 yaş üstü bireylere dijital okuryazarlık eğitimi başlıyor",
-  "izmirde kontrolden çıkan belediye otobüsü 3 araca çarptı 2 yaralı",
-  "fenerbahçenin penaltı karnesi şaşkına çevirdi",
   "antalyakonya karayolunda yoğun kar yağışı",
   "tokinin kiralık konutlarında en büyük kira farkı üsküdarda",
   "edirnede öldü sanılan kadın arkadaşıyla kahvaltıda çıktı",
@@ -4133,6 +4130,9 @@
   "ankarada tofaş 8 milyonluk araca çarptı zincirleme kazaya neden oldu",
   "manavgat belediyesi davasında verilen kararlar istinafta onandı",
   "araştırma yapay zeka çalışanları neden yoruyor",
-  "rostec başkanı çemezov yabancı ortaklar rusyanın özel askeri harekatta kullandığı silahlara ilgi gösteriyor"
+  "rostec başkanı çemezov yabancı ortaklar rusyanın özel askeri harekatta kullandığı silahlara ilgi gösteriyor",
+  "zehir tacirlerine darbe 5 bin 252 sentetik uyuşturucu ele geçirildi",
+  "akın gürlek bekir bozdağ bir dava adamıydı",
+  "mersinde parke taşı döşeyen ustaların hızı sosyal medyada gündem oldu"
  ]
 }
