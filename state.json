@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mehmet-cibaradan-victor-osimhen-cevabi-bu-konularda-pek-konusmuyorum-h1588917",
-   "https://www.ensonhaber.com/bakim-evindeki-skandal-sonucu-hayatini-kaybeden-umutun-babasi-boynundan-baglamislar-h1588918",
    "https://www.ensonhaber.com/meteoroloji-uyardi-5-il-icin-kuvvetli-kar-yagisi-bekleniyor-h1588919",
    "https://www.ensonhaber.com/uludagdan-bursa-yoluna-kayakla-indi-h1588920",
    "https://www.ensonhaber.com/tesla-model-y-standarta-dev-zam-turkiye-fiyati-32-milyon-tlyi-asti-h1588921",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/milli-savunma-bakani-yasar-guler-f-35ler-icin-abdden-olumlu-yanit-aldik-h1589412",
    "https://www.ensonhaber.com/cimerin-ekim-ayi-bulteni-yayimlandi-basvurularin-yuzde-90i-yanitlandi-h1589413",
    "https://www.ensonhaber.com/emre-belozoglu-camiamizda-son-senelerde-sabir-azalmis-durumda-h1589414",
-   "https://www.ensonhaber.com/ahmet-cakidan-galatasaray-maci-oncesi-aciklama-h1589415"
+   "https://www.ensonhaber.com/ahmet-cakidan-galatasaray-maci-oncesi-aciklama-h1589415",
+   "https://www.ensonhaber.com/frederic-dusart-kupaya-uzanan-taraf-olmak-istiyoruz-h1589416",
+   "https://www.ensonhaber.com/bahcesehir-koleji-balkan-botevgrada-40-sayi-fark-atti-h1589417"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682838-ilkokuldan-profesyonel-mutfaga-genc-sefler-icin-erzurumdaki-yeni-egitim-modeli",
    "https://www.haber7.com/guncel/haber/3682839-zonguldakta-78-yasindaki-kadinin-otobusun-altinda-kalarak-oldugu-anlar-ortaya-cikti",
    "https://www.haber7.com/teknoloji/haber/3682840-kimlikten-savunmaya-kadar-her-alanda-kullanilacak-2027de-uretim-basliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682841-arac-kiralamada-yeni-donem-1-ocakta-baslayacak",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683310-iatadan-kuresel-havacilikta-2050-net-sifir-emisyon-hedefine-baglilik-vurgusu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683311-dso-istanbulda-740-bin-tl-maasa-personel-ariyor",
    "https://www.haber7.com/dunya/haber/3683297-turkiye-ve-abdden-son-dakika-gorusmesi-f-35lerde-surpriz-gelisme-abdden-yanit-geldi",
-   "https://www.haber7.com/guncel/haber/3683313-marmara-icin-son-rapor-yeni-arastirma-sonucu-aciklandi-yuzde-64ten-yuzde-50ye-dustu"
+   "https://www.haber7.com/guncel/haber/3683313-marmara-icin-son-rapor-yeni-arastirma-sonucu-aciklandi-yuzde-64ten-yuzde-50ye-dustu",
+   "https://spor.haber7.com/fenerbahce/haber/3683314-emre-belozoglu-gelecekten-umutlu-ben-gelisimi-goruyorum"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2634,10 +2634,6 @@
   ]
  },
  "recent_titles": [
-  "tekirdağda ganos dağı ve etekleri beyaza büründü",
-  "nijeryada ölü sayısı 80e çıktı bize savaş ilan ettiler",
-  "israillilerin kiliseyi ateşe verdiği tayyibe beldesine kudüsten noel baba aracı geldi",
-  "dünya miras komitesi 2027de istanbulda toplanacak",
   "sivasta kansere yenik düşen emekli astsubay son yolculuğuna uğurlandı",
   "şanlıurfada düğün yolunda kaza 9 yaralı",
   "lübnan başbakanı nevvaf selamdan hizbullah destekçilerine çağrı askerleri hedef almayın",
@@ -4133,6 +4129,10 @@
   "türkiye ve abdden son dakika görüşmesi f35lerde sürpriz gelişme abdden yanıt geldi",
   "marmara için son rapor yeni araştırma sonucu açıklandı yüzde 64ten yüzde 50ye düştü",
   "ahmet çakıdan galatasaray maçı öncesi açıklama",
-  "frederic dusart kupaya uzanan taraf olmak istiyoruz"
+  "frederic dusart kupaya uzanan taraf olmak istiyoruz",
+  "emre belözoğlu gelecekten umutlu ben gelişimi görüyorum",
+  "performansımız iyiye gidiyor diyen ismail yüksek mağlubiyet yaşamadık",
+  "bahçeşehir koleji balkan botevgrada 40 sayı fark attı",
+  "ismail yüksek inşallah taraftarlarımızı mutlu ederiz"
  ]
 }
