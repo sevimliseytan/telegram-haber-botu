@@ -253,12 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/unutulan-meslegi-50-yildir-yasatiyor-kapisini-calanlar-cocuklugundan-bir-parca-getiriyor-h1588840",
-   "https://www.ensonhaber.com/antalyada-esinin-bicakladigi-kadin-oldu-h1588841",
-   "https://www.ensonhaber.com/amerikalilarin-yuzde-60i-iranla-savasa-destek-vermiyor-h1588842",
-   "https://www.ensonhaber.com/iran-hurmuz-bogazinin-batisinda-abdye-ait-iha-dusuruldu-h1588843",
-   "https://www.ensonhaber.com/soguk-ve-yagisli-havanin-etkisi-bu-hafta-da-devam-edecek-h1588844",
-   "https://www.ensonhaber.com/sahne-haberleri-kizdirdi-aleyna-kalaycioglundan-aciklama-var-h1588845",
    "https://www.ensonhaber.com/kayseride-komsu-dukkanlara-ates-acildi-h1588846",
    "https://www.ensonhaber.com/sarkici-laraya-artik-kiyafetleri-olmuyor-14-kilo-verdi-h1588847",
    "https://www.ensonhaber.com/aksarayda-kavga-edip-ates-acan-supheliler-polis-gelince-kacti-h1588848",
@@ -752,7 +746,13 @@
    "https://www.ensonhaber.com/sakaryada-uyusturucu-partisine-baskin-temin-eden-tutuklandi-20-kullaniciya-adli-islem-basl-h1589334",
    "https://www.ensonhaber.com/yeni-volkswagen-golf-9-geliyor-gti-versiyonu-340-beygire-ulasabilir-h1589335",
    "https://www.ensonhaber.com/hatayda-hafif-ticari-aracla-carpisan-16-yasindaki-motosiklet-surucusu-oldu-h1589336",
-   "https://www.ensonhaber.com/10-metrelik-kule-kurdular-elektrik-kullanmadan-havadan-su-topluyor-h1589337"
+   "https://www.ensonhaber.com/10-metrelik-kule-kurdular-elektrik-kullanmadan-havadan-su-topluyor-h1589337",
+   "https://www.ensonhaber.com/malatyada-bir-insaatta-cansiz-beden-bulundu-h1589338",
+   "https://www.ensonhaber.com/tuncelide-45-koy-yolu-ulasima-acildi-h1589339",
+   "https://www.ensonhaber.com/filistin-devlet-baskani-abbas-kaza-sonucu-alnindan-yaralandi-h1589340",
+   "https://www.ensonhaber.com/almanyada-bir-ilk-afdli-ulrich-siegmund-eyalet-basbakani-oldu-h1589341",
+   "https://www.ensonhaber.com/le-monde-besar-esadi-yazdi-dis-dunyadan-kopuk-bir-hayat-yasiyor-h1589342",
+   "https://www.ensonhaber.com/tuzlu-kahvenin-aybukesi-meger-evliymis-iste-mustakbel-esi-h1589343"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3682767-leverkusen-besiktas-maci-sosyal-medyada-basladi-2-takimin-atismasi-gundem-oldu",
    "https://www.haber7.com/resmi-ilanlar/haber/3681626-ankara-3-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682270-izmir-54-asliye-ceza-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682269-hinis-asliye-hukuk-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683254-kar-insan-boyunu-asti-iste-yollari-kapanan-bolgeler",
    "https://www.haber7.com/guncel/haber/3683256-degisen-savas-duzeninde-turkiye-savunma-testleriyle-fark-yaratiyor",
    "https://spor.haber7.com/futbol/haber/3683255-kadinlar-liginde-2-mac-ertelendi",
-   "https://www.haber7.com/3sayfa/haber/3683257-gurbulak-gumruk-kapisinda-kacak-52-bin-sustali-bicak-ele-gecirildi"
+   "https://www.haber7.com/3sayfa/haber/3683257-gurbulak-gumruk-kapisinda-kacak-52-bin-sustali-bicak-ele-gecirildi",
+   "https://spor.haber7.com/galatasaray/haber/3683258-galatasaray-u19-olayli-macta-aek-karsisinda-2-0dan-dondu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2633,9 +2633,6 @@
   ]
  },
  "recent_titles": [
-  "aekgalatasaray maçının hakemi belli oldu",
-  "aekgalatasaray maçının hakemi açıklandı",
-  "türk askerinin kültür ve sanat mirası masaya yatırılıyor",
   "hakan fidan suudi arabistana yardım etme taahhüdünde bulunduk",
   "rizede sağanak sonrası istinat duvarı çöktü 2 kişi tahliye edildi",
   "borcunu taksitlendirene araç muayenesinin yolu açılıyor",
@@ -4132,6 +4129,9 @@
   "tuncelide 45 köy yolu ulaşıma açıldı",
   "filistin devlet başkanı abbas kaza sonucu alnından yaralandı",
   "almanyada bir ilk afdli ulrich siegmund eyalet başbakanı oldu",
-  "le monde beşar esadı yazdı dış dünyadan kopuk bir hayat yaşıyor"
+  "le monde beşar esadı yazdı dış dünyadan kopuk bir hayat yaşıyor",
+  "galatasaray u19 olaylı maçta aek karşısında 20dan döndü",
+  "samsunda motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
+  "tuzlu kahvenin aybükesi meğer evliymiş işte müstakbel eşi"
  ]
 }
