@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/a-milli-futbol-takiminin-euro-2028-yolundaki-rakipleri-belli-oluyor-h1588794",
    "https://www.ensonhaber.com/manchester-city-hakkindaki-958-sayfalik-gerekceli-karar-yayinda-h1588795",
    "https://www.ensonhaber.com/hatayda-ucuruma-yuvarlanan-hafif-ticari-aracta-bir-kisi-hayatini-kaybetti-h1588796",
    "https://www.ensonhaber.com/besiktasin-hentbol-ehf-erkekler-avrupa-kupasindaki-rakibi-hc-alkaloid-oldu-h1588797",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/guney-korede-57-milyon-kullanicinin-verileri-calindi-h1589288",
    "https://www.ensonhaber.com/malatyada-kar-topu-isabet-eden-otobusun-soforunun-cocugu-dovdugu-anlar-kamerada-h1589289",
    "https://www.ensonhaber.com/trump-zelensky-ukraynadaki-savasi-bitirirse-g20ye-davet-edilen-ilk-kisi-olacak-h1589290",
-   "https://www.ensonhaber.com/gelin-olma-hazirliginda-sifanur-gul-dugun-oncesi-tatile-cikti-h1589291"
+   "https://www.ensonhaber.com/gelin-olma-hazirliginda-sifanur-gul-dugun-oncesi-tatile-cikti-h1589291",
+   "https://www.ensonhaber.com/samsunda-isci-servis-midibusu-devrildi-h1589292"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3682696-besiktas-samsunspor-mucadelede-6-gol-var-canli",
-   "https://www.haber7.com/3sayfa/haber/3682723-ehliyetsiz-surucu-kullandigi-ciple-magazanin-girisine-carpti",
-   "https://www.haber7.com/dunya/haber/3682725-savunma-sanayisini-gelistirmek-isteyenlerin-adresi-turkiye-israil-sadece-sikayet-ediyor",
    "https://www.haber7.com/guncel/haber/3682724-kuzey-marmara-otoyolunda-aci-olay-filistin-buyukelciligi-gorevlisi-hayatini-kaybetti",
    "https://spor.haber7.com/super-lig/haber/3682706-10-kisi-eyupspor-deplasmanda-puani-kurtardi",
    "https://spor.haber7.com/super-lig/haber/3682696-fabio-miretti-sov-yapti-besiktas-8-gollu-macta-samsunsporu-dagitti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3683181-turkiye-ile-sahada-tam-es-gudum-komsu-afad-ile-ortak-merkez-kuracak",
    "https://www.haber7.com/yasam/haber/3683183-elinizdeki-bu-goruntuye-dikkat-hastaligin-habercisi-simdi-kontrol-edin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683182-atmlerde-gunluk-100-bin-tl-firsati-kart-ve-karekod-birlesince-limit-rekor-kiriyor",
-   "https://www.haber7.com/guncel/haber/3683184-kar-yagisi-sonrasi-son-hali-gundem-oldu-gorenler-hayran-kaldi"
+   "https://www.haber7.com/guncel/haber/3683184-kar-yagisi-sonrasi-son-hali-gundem-oldu-gorenler-hayran-kaldi",
+   "https://www.haber7.com/dunya/haber/3683186-trump-tehdit-etmisti-abdden-avrupayi-zorda-birakacak-taslak",
+   "https://www.haber7.com/3sayfa/haber/3683187-ankarada-arazi-anlasmazligi-kanli-bitti-sokak-ortasinda-olduruldu",
+   "https://www.haber7.com/guncel/haber/3683188-turk-f-16lari-somalide-hava-saldirisi-duzenledi-iddiasi-dmmden-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2627,10 +2627,6 @@
   ]
  },
  "recent_titles": [
-  "gülşen bubikoğlu artık 72 yaşında bu berbat yılın",
-  "kara kartal taraftarlarının önünde sahne alıyor beşiktaşsamsunspor muhtemel 11ler",
-  "kktcde halk sandık başında oy verme işlemi başladı",
-  "seçme ve seçilme hakkı",
   "rizede katil aranıyor en son pazarda görüldü",
   "nijeryada düzenlenen silahlı saldırılarda ölü sayısı 62ye çıktı",
   "vaazında ayetleri anlattı kendisini mahkemede buldu raşit küçükün unutamadığı olay",
@@ -4126,6 +4122,10 @@
   "ankarada arazi anlaşmazlığı kanlı bitti sokak ortasında öldürüldü",
   "gelin olma hazırlığında şifanur gül düğün öncesi tatile çıktı",
   "cumhurbaşkanı erdoğan suriyenin hürriyet gününü tebrik ederim",
-  "kremlinden almanyaya sert tepki ukraynaya istihbarat sağlama planı düşmanca bir adım"
+  "kremlinden almanyaya sert tepki ukraynaya istihbarat sağlama planı düşmanca bir adım",
+  "türk f16ları somalide hava saldırısı düzenledi iddiası dmmden açıklama",
+  "samsunda işçi servis midibüsü devrildi",
+  "20 yıllık haşlanmış yumurtaya bakın kan kırmızısı yakuta dönüştü",
+  "gazzede can kaybı 74 bin 820ye yükseldi"
  ]
 }
