@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/jordan-pickforda-dikkatsiz-surus-cezasi-h1589057",
-   "https://www.ensonhaber.com/malatyada-sarampole-yuvarlanan-hafif-ticari-aractaki-2-kisi-yaralandi-h1589058",
    "https://www.ensonhaber.com/turkiye-ve-yunanistan-arasinda-siyasi-diyalog-toplantisi-ankarada-yapildi-h1589059",
    "https://www.ensonhaber.com/dogu-libyadan-turk-vatandaslarina-vize-ve-ikamet-ucreti-muafiyeti-h1589060",
    "https://www.ensonhaber.com/galatasaraydan-aciklama-super-kupaya-talibiz-h1589061",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/belcikanin-israile-silah-ambargosu-ihlal-iddialariyla-gundemde-h1589553",
    "https://www.ensonhaber.com/ailelere-yonelik-konut-destekleri-genisletiliyor-h1589554",
    "https://www.ensonhaber.com/irem-derici-hastaneden-taburcu-oldu-9-canim-vardi-kaldi-7-h1589555",
-   "https://www.ensonhaber.com/gazzede-menenjit-vakalari-dort-katina-cikti-dsoden-yeni-salgin-uyarisi-h1589556"
+   "https://www.ensonhaber.com/gazzede-menenjit-vakalari-dort-katina-cikti-dsoden-yeni-salgin-uyarisi-h1589556",
+   "https://www.ensonhaber.com/39-ilde-feto-operasyonu-60-tutuklama-h1589557",
+   "https://www.ensonhaber.com/ibrahim-izzet-ozilhanin-uyusturucu-testi-pozitif-cikti-h1589558"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682976-anadolu-otoyolunda-tanker-yangini-istanbul-istikameti-trafige-kapatildi",
    "https://www.haber7.com/egitim/haber/3682977-ogrenci-affi-basvurularinda-son-gun-belli-oldu",
    "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
    "https://www.haber7.com/guncel/haber/3682979-afad-duyurdu-vana-yakin-bolgede-43-buyuklugunde-deprem",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683422-israil-soykiriminin-ekonomik-perdesi-aralandi-gazzenin-enkazi-avrupaya-ihrac-ediliyor",
    "https://spor.haber7.com/spor/haber/3683421-sinan-bolatin-sampiyonlar-ligindeki-tarihi-golu-17-yasinda",
    "https://www.haber7.com/guncel/haber/3683423-denizlide-iki-aracla-uyusturucu-sevkiyati-12-kilo-580-gram-ele-gecirildi",
-   "https://www.haber7.com/guncel/haber/3683424-kent-universitesinde-esitlik-calistayi-berna-yilmazdan-onemli-mesajlar"
+   "https://www.haber7.com/guncel/haber/3683424-kent-universitesinde-esitlik-calistayi-berna-yilmazdan-onemli-mesajlar",
+   "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-savas-aciyor-bagisikligi-2-kat-guclendiriyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2074,7 +2074,6 @@
    "https://www.mynet.com/magazin/ali-sunal-necati-akpinar-in-tabutunun-basindan-bir-an-olsun-ayrilmadi-130100608650"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/rus-gucleri-odessada-askeri-malzemelerin-depolandigi-bir-lojistik-merkezini-vurdu-1110760239.html",
    "https://anlatilaninotesi.com.tr/20261202/londrada-tarihi-muzayede-300-yillik-gumus-corba-kabi-159-milyon-dolara-satildi-1110760006.html",
    "https://anlatilaninotesi.com.tr/20261202/euro-bolgesinde-issizlik-son-uc-yilin-zirvesinde-issiz-sayisi-116-milyonu-asti-1110761396.html",
    "https://anlatilaninotesi.com.tr/20261202/suriyenin-ankara-buyukelciligi-14-yil-aradan-sonra-yeniden-acildi-1110762557.html",
@@ -2573,7 +2572,8 @@
    "https://anlatilaninotesi.com.tr/20261209/zaharova-zelenskiyin-batili-liderleri-hava-savunma-sistemi-gibi-kullanmasini-angry-birds-oyununa-1110907749.html",
    "https://anlatilaninotesi.com.tr/20261209/brukselden-kieve-sert-uyari-reformlar-yavaslarsa-ab-uyeligi-tehlikeye-girecek-1110907898.html",
    "https://anlatilaninotesi.com.tr/20261209/putinin-yillik-canli-yayinina-2-milyon-basvuru-ulasti-1110908111.html",
-   "https://anlatilaninotesi.com.tr/20261209/yargitay-chpnin-mutlak-butlan-davasinda-kararini-verdi-1110908020.html"
+   "https://anlatilaninotesi.com.tr/20261209/yargitay-chpnin-mutlak-butlan-davasinda-kararini-verdi-1110908020.html",
+   "https://anlatilaninotesi.com.tr/20261209/ingilterede-16-yas-altina-sosyal-medya-siniri-geliyor-tarih-belli-oldu-1110908226.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2647,10 +2647,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda konteyner yatakhanede yangın 3 işçi dumandan etkilendi",
-  "4 gün arayla 2 gemi karaya oturdu tahliye anları nefesleri kesti",
-  "süreyi uzatmayın solunuma zarar veriyor nefes açlığı yapıyor",
-  "gadi eisenkot yeni hükümeti kurduğunu duyurdu acil bir fren yapmanın zamanı geldi",
   "demokratik sağlık sen genel başkanı togan demircan sistem kaynaklı sorunların faturasını sağlık çalışanları ödüyor",
   "meteoroloji duyurdu 46 il için son dakika uyarısı kuvvetli kar yağışı ve fırtınaya dikkat",
   "gebzede metro çalışmasında türbe yıkıldı içinden çıkan gerçek şaşırttı",
@@ -4146,6 +4142,10 @@
   "putinin yıllık canlı yayınına 2 milyon başvuru ulaştı",
   "kent üniversitesinde eşitlik çalıştayı berna yılmazdan önemli mesajlar",
   "kabuğuyla yiyin kansere savaş açıyor bağışıklığı 2 kat güçlendiriyor",
-  "gazzede menenjit vakaları dört katına çıktı dsöden yeni salgın uyarısı"
+  "gazzede menenjit vakaları dört katına çıktı dsöden yeni salgın uyarısı",
+  "ibrahim izzet özilhanın uyuşturucu testi pozitif çıktı",
+  "erzurumda tilki ailesi gezintide",
+  "necati akpınar için cenaze töreni düzenlendi duygu seli yaşandı",
+  "ingilterede 16 yaş altına sosyal medya sınırı geliyor tarih belli oldu"
  ]
 }
