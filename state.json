@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/a-milli-futbol-takiminin-fiksturu-belli-oldu-h1589021",
-   "https://www.ensonhaber.com/halil-umut-meler-psv-atletico-madrid-macinda-gorev-alacak-h1589022",
    "https://www.ensonhaber.com/iranda-yillar-suren-hukuki-belirsizlik-sona-erdi-kadinlara-sartli-motosiklet-ehliyeti-hakk-h1589023",
    "https://www.ensonhaber.com/adiyamanda-mevsimin-ilk-kar-yagisi-basladi-h1589024",
    "https://www.ensonhaber.com/yunanistan-gozunu-bu-defa-da-asureye-dikti-h1589025",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/lask-hangi-ulkenin-takimi-hangi-ligde-oynuyor-iste-basarilari-h1589517",
    "https://www.ensonhaber.com/azerbaycanli-spikerin-aekyla-ilgili-yaptigi-yorum-gundem-oldu-h1589518",
    "https://www.ensonhaber.com/tatile-doymadi-sila-turkoglu-karlar-icinde-poz-verdi-h1589519",
-   "https://www.ensonhaber.com/aym-baskanligina-muhterem-ince-secildi-h1589520"
+   "https://www.ensonhaber.com/aym-baskanligina-muhterem-ince-secildi-h1589520",
+   "https://www.ensonhaber.com/bursada-30-milyon-liralik-sahte-deterjan-operasyonu-4-gozalti-h1589521",
+   "https://www.ensonhaber.com/abdde-asiri-sagcilardan-islam-merkeziyle-ilgili-toplanti-oncesi-provokasyon-2si-darbedildi-h1589522"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682936-huzurevindeki-skandal-goruntuler-ulkeyi-ayaga-kaldirdi",
-   "https://www.haber7.com/yasam/haber/3668462-yesil-altin-olarak-biliniyor-limona-60-kat-fark-atti-vitamin-bombasi",
-   "https://www.haber7.com/guncel/haber/3682937-vefat-eden-eski-milletvekili-icin-tbmmde-toren-duzenlendi",
    "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682938-halil-umut-melere-sampiyonlar-liginde-kritik-mac",
    "https://www.haber7.com/dunya/haber/3682939-rusyada-trafik-polisi-durdurmak-istedigi-tirin-altinda-kaldi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683386-turk-kahve-zincirine-baeli-ortak-yuzde-70i-satildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683387-turkiyede-yilin-11-ayinda-53-ilin-ihracati-artti",
    "https://www.haber7.com/yasam/haber/3683388-ispanaga-rakip-cikti-demir-sampiyonu-oldu-kansizligi-onluyor",
-   "https://www.haber7.com/guncel/haber/3683390-son-dakika-anayasa-mahkemesi-baskanligina-muhterem-ince-secildi"
+   "https://www.haber7.com/guncel/haber/3683390-son-dakika-anayasa-mahkemesi-baskanligina-muhterem-ince-secildi",
+   "https://www.haber7.com/guncel/haber/3683389-bir-annenin-en-aci-imtihani-uyusturucu-kullanan-oglu-icin-gebersin-dedi",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683391-aek-baskanindan-okan-buruk-icin-skandal-sozler-palyaco",
+   "https://www.haber7.com/guncel/haber/3683392-sanat-dunyasindan-necati-akpinara-veda-bkmde-toren-duzenleniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2072,7 +2072,6 @@
    "https://www.mynet.com/magazin/tarik-menguc-un-oglu-baran-odul-toreninde-babasini-gecti-130100608644"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html",
    "https://anlatilaninotesi.com.tr/20261202/mit-95-yillik-gizli-belgeyi-acikladi-sabik-yunan-atesesini-izleyin-1110756646.html",
    "https://anlatilaninotesi.com.tr/20261202/rubio-abd-ukraynanin-catismanin-cografyasini-genisleten-saldirilarindan-endiseli-1110757461.html",
    "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1110757769.html",
@@ -2571,7 +2570,8 @@
    "https://anlatilaninotesi.com.tr/20261209/anayasa-mahkemesi-bugun-baskanini-sececek-1110904768.html",
    "https://anlatilaninotesi.com.tr/20261209/ergun-atalay-acikladi-turk-is-asgari-ucret-toplantisina-katilacak-mi-1110904986.html",
    "https://anlatilaninotesi.com.tr/20261209/uzayin-derinliklerinde-yeni-kesif-gunes-sisteminin-sinirinda-gizemli-yapi-tespit-edildi-1110905147.html",
-   "https://anlatilaninotesi.com.tr/20261209/zaharova-gorusme-dokumunun-sizmasindan-macronun-kendisi-sorumlu-1110905427.html"
+   "https://anlatilaninotesi.com.tr/20261209/zaharova-gorusme-dokumunun-sizmasindan-macronun-kendisi-sorumlu-1110905427.html",
+   "https://anlatilaninotesi.com.tr/20261209/rus-ordusu-ukraynaya-ait-ihalar-lazer-sistemleriyle-dusuruyor-1110905771.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2644,9 +2644,6 @@
   ]
  },
  "recent_titles": [
-  "kurretülayn matur eski eşi semih öztürke ateş püskürdü bu son uyarım",
-  "sarıyerde 6 bin 200 ton tahıl yüklü gemi karaya oturdu",
-  "kamu yetkisi kullananlara yatırım fonu yasağı gündemde",
   "iran duyurdu hürmüz boğazında petrol tankeri mayına çarparak patladı",
   "diyarbakırda düğün salonunda silahlar patladı 2 yaralı",
   "ceyda düvenci ismail ege şaşmaza açık açık sordu trt yanıtı",
@@ -4143,6 +4140,9 @@
   "sanat dünyasından necati akpınara veda bkmde tören düzenleniyor",
   "aym başkanlığına muhterem ince seçildi",
   "bursada 30 milyon liralık sahte deterjan operasyonu 4 gözaltı",
-  "tarık mengüçün oğlu baran ödül töreninde babasını geçti"
+  "tarık mengüçün oğlu baran ödül töreninde babasını geçti",
+  "abdde aşırı sağcılardan islam merkeziyle ilgili toplantı öncesi provokasyon 2si darbedildi",
+  "tek gecede 3 kadınla evlendi açıklaması daha da şaşırttı",
+  "rus ordusu ukraynaya ait ihalar lazer sistemleriyle düşürüyor"
  ]
 }
