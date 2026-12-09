@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-turkiyenin-savunma-doktrininde-caydiricilik-onceligimizdir-h1589096",
-   "https://www.ensonhaber.com/seferihisar-belediyesi-operasyonunda-iddianame-kabul-edildi-h1589097",
-   "https://www.ensonhaber.com/secil-erzan-48-yil-2-ay-5-gun-hapis-cezasina-carptirildi-h1589098",
    "https://www.ensonhaber.com/bartinda-maden-ocaginda-patlama-iceride-kalan-isciler-var-h1589099",
    "https://www.ensonhaber.com/serkan-kalemciler-medya-patronunun-diger-islerinin-onunu-acan-bir-araca-donusmemeli-h1589100",
    "https://www.ensonhaber.com/abdullah-ozdemir-liderlikte-en-onemlisi-yarinin-hesabini-yapmamak-h1589101",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/erzurumda-dondurucu-soguk-aziziyede-sicaklik-eksi-275-dereceye-dustu-h1589591",
    "https://www.ensonhaber.com/manisada-siddet-gordugunu-one-suren-3-cocuk-annesi-kadin-olmek-istemiyorum-h1589592",
    "https://www.ensonhaber.com/denizin-dibindeki-hazineyi-buldular-800-yil-sakli-kalmisti-h1589593",
-   "https://www.ensonhaber.com/turk-kahve-zinciri-espressolabin-hisseleri-103-milyon-dolara-satildi-h1589594"
+   "https://www.ensonhaber.com/turk-kahve-zinciri-espressolabin-hisseleri-103-milyon-dolara-satildi-h1589594",
+   "https://www.ensonhaber.com/erzurumda-babasini-kazada-kaybeden-genc-surucunun-serbest-birakilmasina-tepkili-h1589595",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-yol-arkadasimdi-vefasini-15-temmuzda-gosterdi-h1589596",
+   "https://www.ensonhaber.com/18-yil-sigortasiz-calistirilan-isciye-4-bin-660-gunluk-hizmet-tespiti-h1589597"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3683006-bakan-goktas-duyurdu-deprem-ve-sel-bolgelerine-ilk-etapta-5-milyon-tl-aktarildi",
-   "https://www.haber7.com/guncel/haber/3683007-bartinda-maden-ocagina-patlama-iceride-isciler-var",
-   "https://www.haber7.com/guncel/haber/3683008-bingolde-yolcu-otobusu-ile-yolcu-minibus-carpisti-1-olu-9-yarali",
    "https://spor.haber7.com/super-lig/haber/3683002-kasimpasa-goztepe-canli",
    "https://www.haber7.com/guncel/haber/3682999-bakan-fidandan-irakta-pes-pese-kritik-bulusma",
    "https://www.haber7.com/siyaset/haber/3683009-baskan-erdogandan-muhalefete-s-400-tepkisi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3683448-abdde-celik-yelekli-korkak-provokator-kuran-i-kerim-yakti",
    "https://spor.haber7.com/super-lig/haber/3683449-9-super-lig-ekibi-pfdkye-sevk-edildi-3-buyukler-de-iclerinde",
    "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenaze-torenine-katiliyor",
-   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenaze-torenine-konusuyor"
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenaze-torenine-konusuyor",
+   "https://www.haber7.com/dunya/haber/3683450-eski-abd-disisleri-bakani-rice-cin-olmadan-f-35-savas-ucagini-uretemiyoruz",
+   "https://www.haber7.com/yasam/haber/3683451-45-dakika-yapin-bunama-riskini-50-dusuruyor-denemeyen-kalmadi",
+   "https://spor.haber7.com/super-lig/haber/3683452-super-ligde-eyupspor-galatasaray-macinin-stadi-degisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2652,11 +2652,6 @@
   ]
  },
  "recent_titles": [
-  "17 il merkezli siber suç operasyonlarında 221 şüpheli yakalandı",
-  "her kayanın kendi adı var muğlada milyonlarca yıllık kayaların arasında yaşam",
-  "kabine bugün toplanıyor emekli zammı ve asgari ücret masada",
-  "timuçin esen istanbulu terk etmiş yıllardır bodrumda yaşıyor",
-  "muskın ütopyası insanlığın distopyası mı",
   "mussolininin torunu gol attı lazio taraftarı nazi selamı verdi",
   "cevdet yılmaz 2027 yılı bütçesi dayanıklılık refah ve dönüşüm bütçesidir",
   "istanbula kar yağdı araçlar yolda kaldı",
@@ -4151,6 +4146,11 @@
   "45 dakika yapın bunama riskini 50 düşürüyor denemeyen kalmadı",
   "erzurumda babasını kazada kaybeden genç sürücünün serbest bırakılmasına tepkili",
   "cumhurbaşkanı erdoğan yol arkadaşımdı vefasını 15 temmuzda gösterdi",
-  "türkiye fırıncılar federasyonu başkanı açıkladı ekmek fiyatlarına zam gelecek mi"
+  "türkiye fırıncılar federasyonu başkanı açıkladı ekmek fiyatlarına zam gelecek mi",
+  "süper ligde eyüpspor  galatasaray maçının stadı değişti",
+  "israil basınında tb2 ve akıncı endişesi alışılmadık deney",
+  "18 yıl sigortasız çalıştırılan işçiye 4 bin 660 günlük hizmet tespiti",
+  "az konuşuyorlar ayrıntıları kaçırmıyorlar astrolojiye göre en gözlemci 3 burç",
+  "burak bulutun eski hali ortaya çıktı yıllar öncek hali şaşırttı"
  ]
 }
