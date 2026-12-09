@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/orduda-atolyede-olu-bulundu-h1588987",
-   "https://www.ensonhaber.com/tokatta-kar-yagisi-nedeniyle-159-koy-yolu-ulasima-kapandi-h1588988",
    "https://www.ensonhaber.com/kadin-voleybolunda-dunyanin-en-buyugu-brezilyada-belirlenecek-h1588989",
    "https://www.ensonhaber.com/14-bin-personel-ile-karla-mucadele-h1588990",
    "https://www.ensonhaber.com/galatasaray-devler-liginde-bir-ilki-basarmaya-cok-yakin-h1588991",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/adanada-kaybolan-3-cocuk-otogarda-bulundu-h1589482",
    "https://www.ensonhaber.com/prenses-diananin-intikam-elbisesi-acik-artirmayla-satilacak-h1589484",
    "https://www.ensonhaber.com/ulke-genelinde-soguk-hava-ve-yagislar-etkili-olmaya-devam-edecek-h1589485",
-   "https://www.ensonhaber.com/turk-is-yonetimi-asgari-ucret-gundemiyle-bir-araya-geldi-h1589486"
+   "https://www.ensonhaber.com/turk-is-yonetimi-asgari-ucret-gundemiyle-bir-araya-geldi-h1589486",
+   "https://www.ensonhaber.com/regaip-kandili-orucu-persembe-mi-cuma-mi-tutulur-diyanetin-aciklamasi-h1589487",
+   "https://www.ensonhaber.com/mersinde-sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-h1589488"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3682892-piyasada-tutunamadilar-iste-otomobil-devlerinin-en-buyuk-fiyaskolari",
    "https://www.haber7.com/guncel/haber/3682895-kurtulmustan-tbmm-genel-kurulunda-kibris-mesaji",
    "https://www.haber7.com/guncel/haber/3682898-deniz-fenerinden-gazzede-hayat-kurtaran-yardim-seferberligi",
    "https://www.haber7.com/guncel/haber/3682897-arnavutkoyde-karla-mucadele-seferberligi-600-personel-110-arac-sahada",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683349-fransiz-basini-yazdi-besar-esad-rusyada-eski-meslegine-donuyor",
    "https://www.haber7.com/seyahat/haber/3683354-uludagda-yeni-sezon-hazirliklari-otel-ve-kayak-fiyatlari-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683356-akaryakitta-tabela-dun-gece-degisti-benzin-motorin-ve-lpgde-son-durum",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683358-kanarya-rekor-kirmak-icin-sahada-lask-linz-fenerbahce-muhtemel-11ler"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683358-kanarya-rekor-kirmak-icin-sahada-lask-linz-fenerbahce-muhtemel-11ler",
+   "https://www.haber7.com/guncel/haber/3683360-yeni-bir-sevr-kusatmasi-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2069,7 +2069,6 @@
    "https://www.mynet.com/magazin/wanda-nara-galatasaray-maci-oynanirken-paylasti-130100608632"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/sapanca-belediye-baskani-sahin-chpden-istifa-etti-sadakatimiz-sahislara-ve-makamlara-degil-1110750837.html",
    "https://anlatilaninotesi.com.tr/20261202/rus-basmuzakereci-medinskiy-rusya-esir-takasi-icin-ukraynadan-rus-askerlerinin-listelerini-hala-1110753924.html",
    "https://anlatilaninotesi.com.tr/20261202/soba-faciasi-anne-baba-ve-kizlari-hayatini-kaybetti-1110754299.html",
    "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
@@ -2568,7 +2567,8 @@
    "https://anlatilaninotesi.com.tr/20261209/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferleri-iptal-1110903927.html",
    "https://anlatilaninotesi.com.tr/20261209/yolcu-ucaklari-kuslar-gibi-ucacak-havacilikta-yeni-donem-1110904216.html",
    "https://anlatilaninotesi.com.tr/20261209/kremlin-abdli-gazeteciler-putinin-basin-toplantisina-katilmaktan-vazgecti-1110904494.html",
-   "https://anlatilaninotesi.com.tr/20261209/fsb-ukraynanin-rusyadan-mi-8-askeri-helikopteri-kacirma-operasyonunu-engelledi-1110904639.html"
+   "https://anlatilaninotesi.com.tr/20261209/fsb-ukraynanin-rusyadan-mi-8-askeri-helikopteri-kacirma-operasyonunu-engelledi-1110904639.html",
+   "https://anlatilaninotesi.com.tr/20261209/anayasa-mahkemesi-bugun-baskanini-sececek-1110904768.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2641,10 +2641,6 @@
   ]
  },
  "recent_titles": [
-  "çok iyi bir seri diyen thomas reis takımımla gurur duyuyorum",
-  "yemen ordusu husilere ait 17 hedef füze ve ihalarla vuruldu",
-  "burak yılmazdan kendi oyuncularına gönderme şov yapmayacaksın",
-  "cenk özkaçar 9da 9 yolumuza devam ediyoruz",
   "haliçte korku dolu anlar tekne su aldı yolcular tahliye edildi",
   "adanada 36 dağcı kayboldu bakan çiftçiden açıklama arama çalışması başlatıldı",
   "arguvan türkülerinin usta sesi hasan durak hayatını kaybetti",
@@ -4140,6 +4136,10 @@
   "kanarya rekor kırmak için sahada lask linzfenerbahçe muhtemel 11ler",
   "türkiş yönetimi asgari ücret gündemiyle bir araya geldi",
   "regaip kandili orucu perşembe mi cuma mı tutulur diyanetin açıklaması",
-  "wanda nara galatasaray maçı oynanırken paylaştı"
+  "wanda nara galatasaray maçı oynanırken paylaştı",
+  "yeni bir sevr kuşatması mı",
+  "bazı valilerimiz neden bu kadar pr yapma ihtiyacı hissetti ki",
+  "mersinde sıcaklık sıfırın altına indi sobalar yakıldı zirai don nöbeti başladı",
+  "hastane paylaşımıyla şaşırttı turabi çamkırandan survivor 2027 açıklaması"
  ]
 }
