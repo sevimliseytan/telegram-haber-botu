@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/12-yil-once-kaybolan-ucak-araniyor-odul-70-milyon-dolar-h1589075",
    "https://www.ensonhaber.com/kocaelinin-yuksek-kesimlerinde-karla-mucadele-h1589076",
    "https://www.ensonhaber.com/kocaelide-lojistik-deposunda-yangin-81454-h1589077",
    "https://www.ensonhaber.com/elazigda-kar-nedeniyle-surucu-direksiyon-hakimiyetini-kaybetti-arac-yol-kenarina-devrildi-h1589078",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/firincilar-federasyonu-yeni-yila-girerken-ekmege-yuzde-40-zam-istedi-h1589571",
    "https://www.ensonhaber.com/hz-mevlananin-753-vuslat-yildonumu-anma-torenleri-kapsaminda-sema-ayin-i-serifleri-basladi-h1589572",
    "https://www.ensonhaber.com/tarihi-dizilerden-yeraltina-gecti-ruzgarin-adami-geliyor-h1589573",
-   "https://www.ensonhaber.com/yazarlar/adem-metan/bekir-bozdagin-ardindan"
+   "https://www.ensonhaber.com/yazarlar/adem-metan/bekir-bozdagin-ardindan",
+   "https://www.ensonhaber.com/ne-inek-ne-keci-bu-sutu-sagmak-icin-masa-basini-terk-etti-litresi-1500-tl-h1589574"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682990-kabine-toplantisi-sona-erdi-cumhurbaskani-erdogan-aciklama-yapacak",
-   "https://www.haber7.com/dunya/haber/3682991-iran-ordusu-son-dakika-duyurdu-petrol-tankeri-alev-aldi",
    "https://www.haber7.com/guncel/haber/3682992-yokten-cifte-egitim-mujdesi-universiteye-donuste-yeni-duzenleme",
    "https://www.haber7.com/guncel/haber/3682993-secil-erzandan-yeni-arda-turan-mesaji-bana-fatih-terim-yonlendirdi",
    "https://www.haber7.com/guncel/haber/3682994-yarin-icin-ilk-kar-tatili-haberi-geldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/teknoloji/haber/3683435-google-2026-en-cok-arananlar-belli-oldu-liste-ters-kose-yapti",
    "https://www.haber7.com/guncel/haber/3683436-siyaset-dunyasini-yasa-bogan-veda-bekir-bozdag-icin-tbmmde-huzunlu-toren",
    "https://www.haber7.com/teknoloji/haber/3683435-google-2026-trendleri-belli-oldu-kimse-bu-sonucu-beklemiyordu",
-   "https://www.haber7.com/teknoloji/haber/3683437-yapay-zekada-yerli-ve-milli-donem-bilge-cuma-gunu-erisime-aciliyor"
+   "https://www.haber7.com/teknoloji/haber/3683437-yapay-zekada-yerli-ve-milli-donem-bilge-cuma-gunu-erisime-aciliyor",
+   "https://www.haber7.com/dunya/haber/3683438-bagdattan-kritik-imza-kalkinma-yoluna-ulusal-guvenlik-zirhi",
+   "https://spor.haber7.com/spor/haber/3683439-yunan-polisinden-galatasaray-taraftarina-coplu-saldiri-o-anlar-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2651,10 +2651,6 @@
   ]
  },
  "recent_titles": [
-  "fahriye evcen güzelliğinin sırrı açıklamıştı eski hali gündem oldu",
-  "esra bilgiç ezber bozdu düz saçlarını unutun",
-  "brezilyada helikopter elektrik hattına çarptı yola düşüp alev aldı",
-  "alperen şengünden phoenix suns potasına 35 sayı",
   "istanbulda iett otobüsü yolda kaldı",
   "sarıgül soruşturmasında yeni gelişme gözaltına alınan 9 kişi adliyeye sevk edildi",
   "bağcılar belediyesi karla mücadeleye hazır",
@@ -4150,6 +4146,10 @@
   "yapay zekada yerli ve milli dönem bilge cuma günü erişime açılıyor",
   "bağdattan kritik imza kalkınma yoluna ulusal güvenlik zırhı",
   "bekir bozdağın ardından",
-  "kurtlar vadisinin deli hikmeti erdem ergüney ödül töreninde ortaya çıktı"
+  "kurtlar vadisinin deli hikmeti erdem ergüney ödül töreninde ortaya çıktı",
+  "yunan polisinden galatasaray taraftarına coplu saldırı o anlar kamerada",
+  "ne inek ne keçi bu sütü sağmak için masa başını terk etti litresi 1500 tl",
+  "akademiye alınacak 15 bin öğretmen adayı için başvurular başladı",
+  "şanlıurfa merkezli yasa dışı bahis operasyonu 34 şüpheli yakalandı"
  ]
 }
