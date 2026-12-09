@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/18-ilde-alkollu-icki-kacakciligi-ve-sahteciligine-yonelik-operasyon-duzenlendi-h1589003",
    "https://www.ensonhaber.com/8000-mah-bataryali-oppo-a7-pro-turkiyede-satisa-cikti-iste-fiyati-ve-ozellikleri-h1589004",
    "https://www.ensonhaber.com/icisleri-bakanligi-talimat-verdi-valilerin-vedasi-veya-karsilamasinda-sadelik-esas-alinaca-h1589005",
    "https://www.ensonhaber.com/galatasaray-aek-macina-hazir-h1589006",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eskisehirde-kontrolden-cikan-otomobil-takla-atti-h1589499",
    "https://www.ensonhaber.com/erzincanda-kar-cilesini-dans-ederek-eglenceye-donusturduler-h1589500",
    "https://www.ensonhaber.com/olayli-aek-galatasaray-maci-yunan-basininda-mansetlerde-h1589501",
-   "https://www.ensonhaber.com/istanbulda-lodos-nedeniyle-bazi-deniz-seferleri-iptal-edildi-20739-h1589502"
+   "https://www.ensonhaber.com/istanbulda-lodos-nedeniyle-bazi-deniz-seferleri-iptal-edildi-20739-h1589502",
+   "https://www.ensonhaber.com/youtube-deepfake-tespit-ozelligini-herkese-acti-yuzunuzun-sahtesini-kaldirabileceksiniz-h1589503"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3682910-super-kupada-hangi-macin-hangi-sehirde-ve-tarihte-oynanacagi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3682914-18-ilde-operasyon-yaklasik-39-milyon-liralik-kacak-alkol-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3682918-meteoroloji-uzmanindan-yeni-tahmin-istanbul-bu-tarihte-kara-teslim-olacak",
    "https://www.haber7.com/medya/haber/3682920-yildiz-futbolcu-ekranlara-geliyor-unlu-diziyle-resmen-el-sikisti",
    "https://www.haber7.com/guncel/haber/3682921-istanbulda-kar-yagisi-kazalari-beraberinde-getirdi-araclar-birbirine-girdi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683367-suriyede-8-aralik-ozgurluk-gunu-coskusu-binlerce-kisi-meydanlara-akti",
    "https://www.haber7.com/guncel/haber/3683370-diploma-tartismasina-kemal-tahirli-gonderme-50-yil-once-uyarmis",
    "https://www.haber7.com/guncel/haber/3683369-kullanilabilir-turkiye-isteyenlere-firsat-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683371-brent-petrolun-varili-9061dolardan-islem-goruyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683371-brent-petrolun-varili-9061dolardan-islem-goruyor",
+   "https://www.haber7.com/guncel/haber/3683372-onlar-bu-hizmetleri-istemiyor-ki",
+   "https://www.haber7.com/guncel/haber/3683373-calis-kopek-sakasi-kanli-bitti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2067,7 +2067,8 @@
    "https://www.mynet.com/magazin/irem-derici-nobet-aninda-yasadiklarini-anlatti-konusamiyordum-nefesim-kesildi-130100608626",
    "https://www.mynet.com/magazin/ilhan-sen-e-biran-damla-yilmaz-ile-ask-yasiyor-musunuz-sorusu-kafa-karistiran-yanit-130100608623",
    "https://www.mynet.com/magazin/wanda-nara-galatasaray-maci-oynanirken-paylasti-130100608632",
-   "https://www.mynet.com/magazin/kizilcik-serbeti-150-bolum-2-fragmani-seyir-zevki-vermiyor-130100608635"
+   "https://www.mynet.com/magazin/kizilcik-serbeti-150-bolum-2-fragmani-seyir-zevki-vermiyor-130100608635",
+   "https://www.mynet.com/magazin/selcuk-tepeli-hangi-kanalla-anlasti-ekrana-mi-donuyor-130100608638"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
@@ -2642,11 +2643,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul esenlerde taksinin bagajında 73 kilogram uyuşturucu hap bulundu",
-  "ağrıda valizlere gizlenmiş 1 kilo 398 gram metamfetamin bulundu",
-  "dışişleri bakanlığı kurulacak yeni kktc hükümetiyle de yakın eş güdüm ve istişare içinde çalışmaya devam edeceğiz",
-  "kazdağlarında kar nedeniyle mahsur kalanlar kurtarıldı",
-  "kayseride 1 yaşındaki bebek ölü bulundu",
   "türkiye ve irana iraktan üçlü güvenlik konferansı çağrısı",
   "eisenkotun yeni hükümet duyurusuna netanyahudan tepki ortak olan herkes tarih önünde yargılanacak",
   "kktcdeki seçimleri cumhuriyetçi türk partisi kazandı",
@@ -4141,6 +4137,11 @@
   "erzincanda kar çilesini dans ederek eğlenceye dönüştürdüler",
   "olaylı aek  galatasaray maçı yunan basınında manşetlerde",
   "brent petrolün varili 9061dolardan işlem görüyor",
-  "onlar bu hizmetleri istemiyor ki"
+  "onlar bu hizmetleri istemiyor ki",
+  "çalış köpek şakası kanlı bitti",
+  "youtube deepfake tespit özelliğini herkese açtı yüzünüzün sahtesini kaldırabileceksiniz",
+  "izmirde fırtınaya yakalanan göçmen botları sürüklendi 44 kaçak göçmen kurtarıldı",
+  "recep ayı 1 günü ne zaman recep ayı tarihleri ve önemi",
+  "selçuk tepeli hangi kanalla anlaştı ekrana mı dönüyor"
  ]
 }
