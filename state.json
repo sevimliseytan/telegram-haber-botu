@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cindeki-cift-yonlu-dar-gecit-sosyal-medyada-viral-oldu-h1589165",
-   "https://www.ensonhaber.com/bmden-israilin-gazzeye-yardimlari-engellemeye-devam-ettigi-uyarisi-h1589166",
    "https://www.ensonhaber.com/meloni-biz-hukumette-oldugumuz-surece-italyayi-islamlastiramazsiniz-h1589167",
    "https://www.ensonhaber.com/usakta-kacakcilik-operasyonunda-40-litre-etil-alkol-ele-gecirildi-h1589168",
    "https://www.ensonhaber.com/gazzede-firtina-felaketi-103-bin-600-cadir-zarar-gordu-h1589169",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mhpde-cizre-teskilati-feshedildi-h1589660",
    "https://www.ensonhaber.com/kayseride-traktor-arkasinda-kar-keyfi-66570-h1589661",
    "https://www.ensonhaber.com/siyah-almak-yasak-bu-ulkede-herkes-beyaz-araba-kullaniyor-h1589662",
-   "https://www.ensonhaber.com/kocaelide-ogrencileriyle-klip-cekmisti-meb-ogretmene-inceleme-baslatti-h1589664"
+   "https://www.ensonhaber.com/kocaelide-ogrencileriyle-klip-cekmisti-meb-ogretmene-inceleme-baslatti-h1589664",
+   "https://www.ensonhaber.com/10-yil-bos-kalan-bankayi-eve-cevirdiler-yillik-gelir-40-bin-dolari-asti-h1589665",
+   "https://www.ensonhaber.com/bilecikte-arac-kaldirima-cikti-anne-ve-oglu-olumle-burun-buruna-geldi-h1589666"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683056-bekir-bozdagin-vefati-sonrasi-pes-pese-taziye-mesajlari",
    "https://www.haber7.com/guncel/haber/3683060-bekir-bozdagin-15-temmuz-gecesi-unutulmayacak-direnisi-bomba-da-atsaniz-buradayiz",
    "https://www.haber7.com/guncel/haber/3683055-son-dakika-bekir-bozdag-hayatini-kaybetti-vefati-oncesi-son-paylasimi-dikkat-cekti",
    "https://www.haber7.com/biyografi/haber/3683062-bekir-bozdag-kimdir-61-yasinda-hayatini-kaybetti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3683506-necati-akpinara-veda-coskun-yilmaz-derin-uzuntumuzu-ilettik",
    "https://www.haber7.com/guncel/haber/3683507-baskan-altay-240-bin-ogrencimize-sivlilik-hediyelerini-dagittik",
    "https://spor.haber7.com/galatasaray/haber/3683508-1-milyar-euro-deniyordu-gsarayin-borcu-aciklandi-3-ayda-10-milyar-artmis",
-   "https://www.haber7.com/3sayfa/haber/3683509-diyarbakirda-kadem-kadin-destek-merkezi-acildi"
+   "https://www.haber7.com/3sayfa/haber/3683509-diyarbakirda-kadem-kadin-destek-merkezi-acildi",
+   "https://www.haber7.com/teknoloji/haber/3683510-turkcell-teknolojinin-patent-sayisi-1200u-asti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2085,7 +2085,6 @@
    "https://www.mynet.com/magazin/istanbul-u-terk-edip-koye-yerlesmisti-burak-hakki-o-teklife-hayir-diyemedi-130100608629"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/medvedev-rusya-nukleer-silah-kullanirsa-avrupada-hicbir-sey-kalmaz-1110769831.html",
    "https://anlatilaninotesi.com.tr/20261203/sultangazide-rogarlardan-beyaz-kopuk-tasti-ekipler-harekete-gecti-1110770456.html",
    "https://anlatilaninotesi.com.tr/20261203/rus-senator-denisov-macron-ve-burnham-gibi-isimlerle-muhatap-olunamaz-1110770598.html",
    "https://anlatilaninotesi.com.tr/20261203/halk-tvnin-sahibi-cafer-mahirogluna-yonelik-sorusturmada-kursad-oguz-gozaltina-alindi-1110770845.html",
@@ -2584,7 +2583,8 @@
    "https://anlatilaninotesi.com.tr/20261209/son-dakika-haberleri-eisenkot-ultra-ortodoks-parti-ile-koalisyon-anlasmasi-imzaladi-netanyahunun-koltugu-1110917559.html",
    "https://anlatilaninotesi.com.tr/20261209/app-plaka-duzenlemesinde-yeni-donem-140-bin-lira-ceza-geliyor--1110917683.html",
    "https://anlatilaninotesi.com.tr/20261209/evinin-camina-kar-topu-geldi-camdan-atladi-ve-cocuklari-darbetti-gozaltina-alinan-kisi-adli-1110916291.html",
-   "https://anlatilaninotesi.com.tr/20261209/82-yasindaki-kadini-polisiz-diye-kandirdilar-3-kilo-altinini-aldilar--1110916531.html"
+   "https://anlatilaninotesi.com.tr/20261209/82-yasindaki-kadini-polisiz-diye-kandirdilar-3-kilo-altinini-aldilar--1110916531.html",
+   "https://anlatilaninotesi.com.tr/20261209/formula-1de-2027-yaris-saatleri-aciklandi-turkiye-gpsi-ne-zaman-1110918743.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2663,11 +2663,6 @@
   ]
  },
  "recent_titles": [
-  "8000 mah bataryalı oppo a7 pro türkiyede satışa çıktı işte fiyatı ve özellikleri",
-  "prof dr şen ve akomdan istanbul için kritik uyarı hava karardıktan sonra dışarıda kalmayın",
-  "18 ilde operasyon yaklaşık 39 milyon liralık kaçak alkol ele geçirildi",
-  "içişleri bakanlığı talimat verdi valilerin vedası veya karşılamasında sadelik esas alınacak",
-  "puşilin konstantinovka ve krasnoarmeyskten 5 bin kadar sivil tahliye edildi",
   "galatasaray aek maçına hazır",
   "dünya şampiyonu emre sakçı yurda döndü",
   "gazzede hayatını kaybedenlerin sayısı 74 bin 818e yükseldi",
@@ -4162,6 +4157,11 @@
   "diyarbakırda kadem kadın destek merkezi açıldı",
   "kocaelide öğrencileriyle klip çekmişti meb öğretmene inceleme başlattı",
   "umut erol soruşturması bakım merkezinin sahibi tutuklandı",
-  "10 yıl boş kalan bankayı eve çevirdiler yıllık gelir 40 bin doları aştı"
+  "10 yıl boş kalan bankayı eve çevirdiler yıllık gelir 40 bin doları aştı",
+  "turkcell teknolojinin patent sayısı 1200ü aştı",
+  "ziraat türkiye kupası 5 tur maçlarının programı belli oldu",
+  "maç öncesi patrik schickten beşiktaş açıklaması ilgilerini duymuştum",
+  "bilecikte araç kaldırıma çıktı anne ve oğlu ölümle burun buruna geldi",
+  "formula 1de 2027 yarış saatleri açıklandı türkiye gpsi ne zaman"
  ]
 }
