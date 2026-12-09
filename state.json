@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sakaryada-uyusturucu-operasyonu-9-tutuklama-h1589147",
-   "https://www.ensonhaber.com/asgari-ucrette-gozler-yarinki-ilk-toplantiya-cevrildi-h1589148",
    "https://www.ensonhaber.com/21-milyar-liralik-dolandiricilik-operasyonunda-29-kisi-tutuklandi-h1589149",
    "https://www.ensonhaber.com/kizilcik-serbeti-izleyicisi-bu-yuzu-taniyor-yeni-adresi-anne-yarisi-h1589150",
    "https://www.ensonhaber.com/nasa-uzayin-en-genis-goruntulerini-paylasti-h1589151",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/samsunda-market-sirasinda-onune-gecen-kisiyi-bicaklayan-sahis-tutuklandi-h1589642",
    "https://www.ensonhaber.com/christian-eriksen-34-yasinda-futbol-kariyerini-noktaladi-h1589643",
    "https://www.ensonhaber.com/turkiyede-zeytinyagi-uretiminin-yuzde-677-artmasi-bekleniyor-h1589644",
-   "https://www.ensonhaber.com/avustralyada-sosyal-medya-yasaginin-ilk-cezasi-tiktoka-kesildi-240-bin-dolar-odeyecek-h1589645"
+   "https://www.ensonhaber.com/avustralyada-sosyal-medya-yasaginin-ilk-cezasi-tiktoka-kesildi-240-bin-dolar-odeyecek-h1589645",
+   "https://www.ensonhaber.com/dmmden-deprem-bolgesindeki-tasinmazlara-el-konuldugu-iddialarina-yalanlama-h1589646",
+   "https://www.ensonhaber.com/tayfur-bingol-selcuk-inan-premier-lige-yakin-futbol-oynatiyor-h1589647"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683039-kayseride-mobilya-imalathanesinde-yangin",
    "https://www.haber7.com/otomobil/haber/3683040-togg-avrupanin-zorlu-testinden-tam-not-aldi-kaza-riskini-aninda-onledi",
    "https://www.haber7.com/3sayfa/haber/3683041-sanliurfada-torbacilara-safak-ablukasi-26-zehir-taciri-tutuklandi-firariler-yakalandi",
    "https://www.haber7.com/guncel/haber/3683042-acil-servis-onunde-kanli-hesaplasma-pompali-tufekli-saldiri-kameraya-boyle-yansidi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celikten-son-dakika-aciklamalar",
    "https://www.haber7.com/dunya/haber/3683490-f-35-icin-tarih-verdiler-imzalar-orada-atilacak-kongre-onayi-da-gerekmeyecek",
    "https://spor.haber7.com/super-lig/haber/3683491-gaziantep-fk-tarihinin-en-uzun-maglubiyet-serisini-yasiyor",
-   "https://www.haber7.com/guncel/haber/3683492-ihh-20-ulkede-kis-yardimi-yapacak"
+   "https://www.haber7.com/guncel/haber/3683492-ihh-20-ulkede-kis-yardimi-yapacak",
+   "https://www.haber7.com/kultur/haber/3683494-7-esenler-film-festivalinde-juri-ozel-odulu-ertem-egilmez-adina-verilecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2655,14 +2655,11 @@
    "https://www.turkiyehaberajansi.com/haberlesmeci-emekli-polisler-bulustu/131987/",
    "https://www.turkiyehaberajansi.com/polise-mutluluk-yeni-kiyafetle-degil-insanca-yasam-kosullariyla-gelir/131988/",
    "https://www.turkiyehaberajansi.com/bakan-ciftci-ye-cakarli-araclar-icin-cagri/131989/",
-   "https://www.turkiyehaberajansi.com/memur-emeklilerine-basin-aciklamasi-icin-davet/131990/"
+   "https://www.turkiyehaberajansi.com/memur-emeklilerine-basin-aciklamasi-icin-davet/131990/",
+   "https://www.turkiyehaberajansi.com/trafik-polisi-asmer-in-ilk-romani-menengic-kuslari-raflarda/131991/"
   ]
  },
  "recent_titles": [
-  "demet şener 49 yaşında 55 kilo bir günde neler yediğini gösterdi",
-  "başkan altay gençlerle buluştu ak parti gençlik kampı konyada başladı",
-  "kocaelisporun yenilmezlik serisi 6 maça yükseldi",
-  "tv yayıncılığında yeni dönem analog vericiler için kapatma kararı",
   "fetö finansörü olduğu iddia edilen hakmartatbak davasına 23 aralıkta devam edilecek",
   "yarım frenle sakın ilerlemeyin işte sebebi",
   "galatasaray avrupa kupalarında yunanistan takımlarına üstünlük sağladı",
@@ -4158,6 +4155,10 @@
   "gaziantep fk tarihinin en uzun mağlubiyet serisini yaşıyor",
   "türkiyede zeytinyağı üretiminin yüzde 677 artması bekleniyor",
   "avustralyada sosyal medya yasağının ilk cezası tiktoka kesildi 240 bin dolar ödeyecek",
-  "dmmden deprem bölgesindeki taşınmazlara el konulduğu iddialarına yalanlama"
+  "dmmden deprem bölgesindeki taşınmazlara el konulduğu iddialarına yalanlama",
+  "7 esenler film festivalinde jüri özel ödülü ertem eğilmez adına verilecek",
+  "evinde ölü bulundu",
+  "tayfur bingöl selçuk inan premier lige yakın futbol oynatıyor",
+  "trafik polisi aşmerin ilk romanı menengiç kuşları raflarda"
  ]
 }
