@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3683104-samsunda-isci-servisi-devrildi-2si-agir-23-yarali",
    "https://www.haber7.com/dunya/haber/3683103-meloniden-skandal-cikis-italyayi-islamlastiramazsiniz",
    "https://spor.haber7.com/basketbol/haber/3683105-nbade-haftaya-damga-vuran-alperen-sengune-buyuk-gurur",
    "https://ekonomi.haber7.com/ekonomi/haber/3683107-cogu-ev-sahibi-ve-kiracilar-bunu-bilmiyor-tek-bir-ifade-eksikse-yapilan-zam-gecersiz",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3683548-fenerbahce-tarfin-galatasaray-cagdas-faktoring-canli",
    "https://www.haber7.com/guncel/haber/3683549-cumhurbaskani-erdogan-aleksandr-stoyanogloyu-kutladi",
    "https://www.haber7.com/guncel/haber/3683550-uc-aylarin-mujdecisi-regaib-kandili-kanal-7de-karsilaniyor",
-   "https://spor.haber7.com/fenerbahce/haber/3683551-super-lig-ekibinden-mert-hakan-yandas-aciklamasi"
+   "https://spor.haber7.com/fenerbahce/haber/3683551-super-lig-ekibinden-mert-hakan-yandas-aciklamasi",
+   "https://www.haber7.com/dunya/haber/3683552-avrupada-gecim-sikintisinin-en-yuksek-oldugu-ulke-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,8 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/arjantinli-tarihci-kleimans-avrupali-liderler-rusya-konusunda-tarihten-ders-almiyor-1110776161.html",
-   "https://anlatilaninotesi.com.tr/20261203/istanbul-bogazi-donar-mi-uzmani-acikladi-akomdan-yeni-uyari-geldi-firtina-ile-kuvvetli-kar-yagisi-1110777024.html",
    "https://anlatilaninotesi.com.tr/20261203/kasim-ayi-enflasyonu-belli-oldu-1110776053.html",
    "https://anlatilaninotesi.com.tr/20261203/milyonlarin-gozu-bu-veride-aralik-ayi-kira-artis-orani-belli-oldu-1110776669.html",
    "https://anlatilaninotesi.com.tr/20261203/memur-ve-emekli-zamminda-5-aylik-tablo-ortaya-cikti-1110777305.html",
@@ -2585,7 +2583,9 @@
    "https://anlatilaninotesi.com.tr/20261209/prenses-diananin-intikam-elbisesi-58-milyon-dolara-satildi-1110922967.html",
    "https://anlatilaninotesi.com.tr/20261209/bakan-goktastan-81-ile-yeni-denetim-talimati-1110923265.html",
    "https://anlatilaninotesi.com.tr/20261209/nariskin-ab-askeri-urunleri-gelistirmeye-yonelik-finansmani-hizla-arttiriyor-1110922868.html",
-   "https://anlatilaninotesi.com.tr/20261209/omega-3-arastirmasinda-yeni-bulgu-ayni-dozda-yuzde-25-daha-fazla-emilim-1110919171.html"
+   "https://anlatilaninotesi.com.tr/20261209/omega-3-arastirmasinda-yeni-bulgu-ayni-dozda-yuzde-25-daha-fazla-emilim-1110919171.html",
+   "https://anlatilaninotesi.com.tr/20261209/fosil-yakit-kaynakli-karbon-saliminda-rekor-35-milyar-tona-ulasti-1110921303.html",
+   "https://anlatilaninotesi.com.tr/20261209/dsoden-sitma-aciklamasi-vaka-sayisi-287-milyona-ulasti-1110921621.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,8 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "ingiltere kağıt hisse sertifikalarını aralık 2027de kaldıracak",
-  "mbappeyi kaçırma operasyonu türk iş insanı da listelerindeymiş",
   "konyaspor süper kupayı tekrar almak istiyoruz",
   "gözde atasoy umuyorum ki sonunda kupayı trabzonspor kazansın",
   "oğuz çetin süper kupaya sahip olmak en büyük düşüncemiz",
@@ -4164,6 +4162,8 @@
   "narışkin ab askeri ürünleri geliştirmeye yönelik finansmanı hızla arttırıyor",
   "omega3 araştırmasında yeni bulgu aynı dozda yüzde 25 daha fazla emilim",
   "fosil yakıt kaynaklı karbon salımında rekor 35 milyar tona ulaştı",
-  "dsöden sıtma açıklaması vaka sayısı 287 milyona ulaştı"
+  "dsöden sıtma açıklaması vaka sayısı 287 milyona ulaştı",
+  "avrupada geçim sıkıntısının en yüksek olduğu ülke açıklandı",
+  "kenan yıldız aylar sonra antrenmana çıktı"
  ]
 }
