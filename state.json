@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tom-cruise-bes-yil-sonra-altin-kureye-yeniden-aday-gosterildi-h1589212",
-   "https://www.ensonhaber.com/sirnakta-yagmur-yerini-kara-birakti-h1589213",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-bekir-bozdag-icin-taziye-mesaji-h1589214",
-   "https://www.ensonhaber.com/aek-galatasaray-maci-oncesi-ayasofya-ve-istanbul-pankarti-hazirladi-h1589215",
    "https://www.ensonhaber.com/trumpin-yardimcisi-vanceten-hurmuz-mesaji-askeri-operasyon-asamasinda-degiliz-h1589216",
    "https://www.ensonhaber.com/uc-secim-anketinden-cikan-sonuc-ak-parti-yeni-partiye-fark-atti-h1589217",
    "https://www.ensonhaber.com/tarim-bakanligindan-ari-belgesi-operasyonu-usulsuzlukler-tespit-edildi-h1589218",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/almanya-basbakani-merz-mecliste-protesto-edildi-h1589707",
    "https://www.ensonhaber.com/galatasaray-haymanaspor-deplasmaninda-kazandi-h1589708",
    "https://www.ensonhaber.com/bakirkoy-kadin-futbol-giresun-sanayisporu-tek-golle-gecti-h1589709",
-   "https://www.ensonhaber.com/formula-1de-2027-sezonunun-yaris-baslangic-saatleri-duyuruldu-h1589710"
+   "https://www.ensonhaber.com/formula-1de-2027-sezonunun-yaris-baslangic-saatleri-duyuruldu-h1589710",
+   "https://www.ensonhaber.com/edirnede-12-kacak-gocmeni-tasiyan-arac-30-kilometrelik-takip-sonucu-yakalandi-h1589711",
+   "https://www.ensonhaber.com/adana-demirsporun-altyapi-tesisinde-yangin-cikti-h1589712",
+   "https://www.ensonhaber.com/besiktas-guneysusporu-yendi-h1589713",
+   "https://www.ensonhaber.com/milli-tekvandoculardan-cinde-3-madalya-geldi-h1589714"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3683092-yemek-sonrasi-tuketin-vucuda-ilac-gibi-geliyor-aninda-etki-ediyor",
    "https://www.haber7.com/guncel/haber/3683093-turkiyenin-konustugu-cinayet-bir-sehir-teyakkuzda-ihalar-havalandi-yollar-kapandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683094-borsa-gune-yukselisle-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683095-arac-plakalarinda-yeni-donem-hepsi-bedavaya-yenilenecek",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3683539-fikret-ormandan-yonetime-tam-destek-icinden-fesatlik-geciren",
    "https://www.haber7.com/dunya/haber/3683540-komsu-ulkeden-gta-6-karari-tum-ulkede-yasaklandi-sebebi-begeni-topladi",
    "https://www.haber7.com/guncel/haber/3683541-korkunc-cinayet-sonrasi-bir-sehir-o-katili-ariyor-cember-daraldi-iki-kritik-gelisme",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683542-trendyol-sanat-ve-baseden-genc-sanatcilara-guclu-destek"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683542-trendyol-sanat-ve-baseden-genc-sanatcilara-guclu-destek",
+   "https://www.haber7.com/guncel/haber/3683543-mekkede-40-yil-mahsur-kalmisti-ali-baybasa-anlamli-ziyaret"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/gram-altin-6-bin-tlyi-asti-piyasalar-iki-kritik-veriye-kilitlendi-1110773652.html",
    "https://anlatilaninotesi.com.tr/20261203/lpgye-indirim-motorine-zam-akaryakitta-tabelalar-degisti-1110774087.html",
    "https://anlatilaninotesi.com.tr/20261203/nobel-baris-odulunde-kriz-komite-baskani-odul-torenine-gunler-kala-gorevden-alindi-1110774570.html",
    "https://anlatilaninotesi.com.tr/20261203/edirnede-kar-engeli-motosikletlerin-trafige-cikisi-yasaklandi-1110774861.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261209/bartindaki-maden-kazasi-hayatini-kaybeden-isci-sayisi-2-oldu-1110920443.html",
    "https://anlatilaninotesi.com.tr/20261209/bati-medyasi-cia-cin-ile-rekabet-edebilmek-icin-gizli-verileri-abdli-yapay-zeka-sirketleriyle-1110920977.html",
    "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-japonyanin-hokkaidoya-fuze-konuslandirma-planini-hasmane-bir-adim-olarak-goruyoruz-1110921171.html",
-   "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-bazi-ulkelerde-rus-karsitligi-devlet-politikasina-donustu-1110921479.html"
+   "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-bazi-ulkelerde-rus-karsitligi-devlet-politikasina-donustu-1110921479.html",
+   "https://anlatilaninotesi.com.tr/20261209/yeni-partili-arslan-anlatti-elektrik-ve-dogal-gazda-vurgun-nasil-yapiliyor-1110921814.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,10 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "türk sanat müziğinin acı kaybı unutulmaz bestelere imza atan erol sayan hayatını kaybetti",
-  "yılmaz   2027 sonunda enflasyonun yüzde 21e düşürülmesini hedefliyoruz",
-  "bursa hayvanat bahçesinde kış hazırlıkları beslenme düzeni ve barınaklar düzenlendi",
-  "bir dönem türkiyede forma giyen amrabat kardeşler bu kez rakip oldular",
   "tarihi anlar eurofighter typhoon ile ilk yalnız uçuş gerçekleştirildi",
   "gaziantep belediyesinin düzenlediği organizasyonda 7nci kafile umreden döndü",
   "msb paylaştı türk pilottan eurofighter typhoon ile ilk yalnız uçuş",
@@ -4164,6 +4160,10 @@
   "formula 1de 2027 sezonunun yarış başlangıç saatleri duyuruldu",
   "edirnede 12 kaçak göçmeni taşıyan araç 30 kilometrelik takip sonucu yakalandı",
   "adana demirsporun altyapı tesisinde yangın çıktı",
-  "beşiktaş güneysusporu yendi"
+  "beşiktaş güneysusporu yendi",
+  "mekkede 40 yıl mahsur kalmıştı ali baybaşa anlamlı ziyaret",
+  "milli tekvandoculardan çinde 3 madalya geldi",
+  "türkiye kupası 5 eleme turu maç programı açıklandı",
+  "yeni partili arslan anlattı elektrik ve doğal gazda vurgun nasıl yapılıyor"
  ]
 }
