@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kocaelinin-yuksek-kesimlerinde-karla-mucadele-h1589076",
-   "https://www.ensonhaber.com/kocaelide-lojistik-deposunda-yangin-81454-h1589077",
-   "https://www.ensonhaber.com/elazigda-kar-nedeniyle-surucu-direksiyon-hakimiyetini-kaybetti-arac-yol-kenarina-devrildi-h1589078",
    "https://www.ensonhaber.com/uygun-fiyatli-elektrikli-otomobiller-carpisma-testine-girdi-iste-sonuclar-h1589079",
    "https://www.ensonhaber.com/anadolu-otoyolunda-tanker-alev-alev-yandi-istanbul-istikameti-ulasima-kapatildi-h1589080",
    "https://www.ensonhaber.com/antalyada-guvenlik-kamerasina-yardim-isareti-yapan-cocugun-bulunmasi-icin-sorusturma-basla-h1589081",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hz-mevlananin-753-vuslat-yildonumu-anma-torenleri-kapsaminda-sema-ayin-i-serifleri-basladi-h1589572",
    "https://www.ensonhaber.com/tarihi-dizilerden-yeraltina-gecti-ruzgarin-adami-geliyor-h1589573",
    "https://www.ensonhaber.com/yazarlar/adem-metan/bekir-bozdagin-ardindan",
-   "https://www.ensonhaber.com/ne-inek-ne-keci-bu-sutu-sagmak-icin-masa-basini-terk-etti-litresi-1500-tl-h1589574"
+   "https://www.ensonhaber.com/ne-inek-ne-keci-bu-sutu-sagmak-icin-masa-basini-terk-etti-litresi-1500-tl-h1589574",
+   "https://www.ensonhaber.com/akademiye-alinacak-15-bin-ogretmen-adayi-icin-basvurular-basladi-h1589575",
+   "https://www.ensonhaber.com/sanliurfa-merkezli-yasa-disi-bahis-operasyonu-34-supheli-yakalandi-h1589576",
+   "https://www.ensonhaber.com/zonguldakta-dev-dalgalar-7-metrelik-istinat-duvarini-asti-h1589577"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682992-yokten-cifte-egitim-mujdesi-universiteye-donuste-yeni-duzenleme",
    "https://www.haber7.com/guncel/haber/3682993-secil-erzandan-yeni-arda-turan-mesaji-bana-fatih-terim-yonlendirdi",
    "https://www.haber7.com/guncel/haber/3682994-yarin-icin-ilk-kar-tatili-haberi-geldi",
    "https://spor.haber7.com/birinci-lig/haber/3682995-1-lig-ekibi-99-gun-sonra-evinde-kaybetti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3683435-google-2026-trendleri-belli-oldu-kimse-bu-sonucu-beklemiyordu",
    "https://www.haber7.com/teknoloji/haber/3683437-yapay-zekada-yerli-ve-milli-donem-bilge-cuma-gunu-erisime-aciliyor",
    "https://www.haber7.com/dunya/haber/3683438-bagdattan-kritik-imza-kalkinma-yoluna-ulusal-guvenlik-zirhi",
-   "https://spor.haber7.com/spor/haber/3683439-yunan-polisinden-galatasaray-taraftarina-coplu-saldiri-o-anlar-kamerada"
+   "https://spor.haber7.com/spor/haber/3683439-yunan-polisinden-galatasaray-taraftarina-coplu-saldiri-o-anlar-kamerada",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683440-saha-ringe-dondu-galatasaray-maci-yunan-basinini-cildirtti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2651,10 +2651,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda iett otobüsü yolda kaldı",
-  "sarıgül soruşturmasında yeni gelişme gözaltına alınan 9 kişi adliyeye sevk edildi",
-  "bağcılar belediyesi karla mücadeleye hazır",
-  "imamoğluna 2 diploma soruşturması 3 kişi ifadeye çağrıldı",
   "sözün ağırlığı üslubun inceliği leyla şahin usta",
   "böyle tutmayın vücudu altüst ediyor ciddi yan etkilere yol açıyor",
   "ak parti istanbul milletvekillerinin esnaf ve vatandaş ziyaretleri devam ediyor",
@@ -4150,6 +4146,10 @@
   "yunan polisinden galatasaray taraftarına coplu saldırı o anlar kamerada",
   "ne inek ne keçi bu sütü sağmak için masa başını terk etti litresi 1500 tl",
   "akademiye alınacak 15 bin öğretmen adayı için başvurular başladı",
-  "şanlıurfa merkezli yasa dışı bahis operasyonu 34 şüpheli yakalandı"
+  "şanlıurfa merkezli yasa dışı bahis operasyonu 34 şüpheli yakalandı",
+  "saha ringe döndü galatasaray maçı yunan basınını çıldırttı",
+  "son dakika asgari ücrette ilk toplantı sona erdi işte gündemdeki konular",
+  "kalbim sana emanette diaz ve ikbal evleniyor sorunları nasıl çözecek",
+  "zonguldakta dev dalgalar 7 metrelik istinat duvarını aştı"
  ]
 }
