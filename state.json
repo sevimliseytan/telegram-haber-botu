@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-kadikoyde-denizde-kadin-cesedi-bulundu-h1589114",
-   "https://www.ensonhaber.com/batmanda-bir-haftada-196-aranan-sahis-yakalandi-h1589115",
    "https://www.ensonhaber.com/sanliurfada-uyardigi-surucu-is-yerine-kursun-yagdirdi-1-yarali-h1589116",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-erol-sayan-icin-taziye-mesaji-h1589117",
    "https://www.ensonhaber.com/kayseride-aranan-45-sahis-sok-uygulamada-yakalandi-h1589118",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/22-aralika-geri-sayim-basladi-tam-40-gun-titretecek-h1589609",
    "https://www.ensonhaber.com/kahramanmarasta-100-yillik-miras-ve-tapu-sorunu-cozuldu-h1589610",
    "https://www.ensonhaber.com/istanbulda-82-yasindaki-kadini-polis-yalaniyla-kandirip-3-kilo-altinini-caldilar-h1589611",
-   "https://www.ensonhaber.com/guney-sudanda-cumhurbaskani-adayindan-adaylik-ucretini-inekle-odeyelim-cikisi-h1589612"
+   "https://www.ensonhaber.com/guney-sudanda-cumhurbaskani-adayindan-adaylik-ucretini-inekle-odeyelim-cikisi-h1589612",
+   "https://www.ensonhaber.com/kinali-malkara-otoyolunun-yapimi-suruyor-istanbul-canakkale-arasi-2-saate-dusecek-h1589613",
+   "https://www.ensonhaber.com/istanbul-barajlarinda-son-10-yilin-aralik-ayi-rekoru-kirildi-h1589614"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682974-vali-gul-acikladi-okullar-yarin-tatil-degil",
-   "https://www.haber7.com/guncel/haber/3682974-vali-gul-acikladi-istanbulda-okullar-yarin-tatil-degil",
-   "https://www.haber7.com/guncel/haber/3683018-istanbulun-gelecegi-icin-39-ilcede-ortak-akil-bulusmasi",
-   "https://www.haber7.com/guncel/haber/3682993-son-dakika-gizli-fon-davasinda-secil-erzanin-cezasi-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683019-karsta-ekmege-zam",
    "https://www.haber7.com/guncel/haber/3683007-bartinda-maden-ocagina-patlama-46-isci-kurtarildi",
    "https://spor.haber7.com/super-lig/haber/3683002-goztepe-istanbulda-1-puani-88de-kurtardi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3683459-israilde-yeni-donem-icin-kritik-gun-eisenkotun-guvenoyu-sinavi-yarin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683460-emekli-duzenlemesinin-yeni-yilin-ilk-haftasi-meclise-sunulmasi-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683461-altinda-dengeleri-degistirecek-gelisme-beklenen-yukselis-erteleniyor-mu",
-   "https://www.haber7.com/guncel/haber/3683463-erdogan-gozyaslari-icinde-bekir-bozdagi-anlatti-dava-arkadasimdi"
+   "https://www.haber7.com/guncel/haber/3683463-erdogan-gozyaslari-icinde-bekir-bozdagi-anlatti-dava-arkadasimdi",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3683462-manchester-united-satiliga-cikiyor-dudak-ucuklatan-bedel",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683464-borsada-alim-firsati-mi-piyasalarin-gozu-o-kararda",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683465-borsa-yukselise-gecti",
+   "https://spor.haber7.com/fenerbahce/haber/3683466-fenerbahcenin-yildizi-barcelonanin-radarina-girdi-23-milyon-euroluk-opsiyon-detayi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2655,10 +2655,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaraydan victor osimhen açıklaması yalan",
-  "küçük kızın güvenlik kamerasına yansıyan yardım işareti polisi harekete geçirdi",
-  "polis darbedildi iddiası 1 kişi gözaltına alındı",
-  "mercedesbenzde krizi işçiler sırtladı ek mesaiye ücret yok ikramiyeler iptal",
   "silecekler donduysa zorlamayın işte zarar vermeden çözdürme yöntemi",
   "yargıtay karar verdi bekarlık sultanlıktır paylaşımı yapan erkeği tam kusurlu buldu",
   "gıda denetimlerinde ağır fatura bakanlık 1973 milyon tl ceza kesti",
@@ -4154,6 +4150,10 @@
   "borsada alım fırsatı mı piyasaların gözü o kararda",
   "borsa yükselişe geçti",
   "güney sudanda cumhurbaşkanı adayından adaylık ücretini inekle ödeyelim çıkışı",
-  "kınalımalkara otoyolunun yapımı sürüyor istanbulçanakkale arası 2 saate düşecek"
+  "kınalımalkara otoyolunun yapımı sürüyor istanbulçanakkale arası 2 saate düşecek",
+  "fenerbahçenin yıldızı barcelonanın radarına girdi 23 milyon euroluk opsiyon detayı",
+  "her gün yapın riski 50 azaltıyor beyni demir gibi güçlendiriyor",
+  "istanbul barajlarında son 10 yılın aralık ayı rekoru kırıldı",
+  "mesleki yeterlilik kurumundan 1100 kişilik uzman havuzu"
  ]
 }
