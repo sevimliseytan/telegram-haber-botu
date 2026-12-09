@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tarim-bakanligindan-ari-belgesi-operasyonu-usulsuzlukler-tespit-edildi-h1589218",
-   "https://www.ensonhaber.com/fahriye-evcen-ve-burak-ozcivitten-aile-paylasimi-ogullariyla-mutfaga-girdiler-h1589219",
    "https://www.ensonhaber.com/musteri-sikayet-etti-2-binden-fazla-sebze-konservesi-geri-cagrildi-h1589220",
    "https://www.ensonhaber.com/forbesun-2026-dunyanin-en-guclu-kadinlari-listesi-zirve-sanae-takaichinin-h1589221",
    "https://www.ensonhaber.com/japonyada-ayi-saldirilari-7-ayda-6-kisi-oldu-50-kisi-yaralandi-h1589222",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/besiktas-guneysusporu-yendi-h1589713",
    "https://www.ensonhaber.com/milli-tekvandoculardan-cinde-3-madalya-geldi-h1589714",
    "https://www.ensonhaber.com/turkiye-kupasi-5-eleme-turu-mac-programi-aciklandi-h1589715",
-   "https://www.ensonhaber.com/vakifbank-al-ahlyyi-rahat-gecti-h1589716"
+   "https://www.ensonhaber.com/vakifbank-al-ahlyyi-rahat-gecti-h1589716",
+   "https://www.ensonhaber.com/eyupspor-galatasaray-maci-kasimpasada-oynanacak-h1589717",
+   "https://www.ensonhaber.com/thomas-reis-adim-adim-ilerlemeyi-tercih-ediyorum-h1589718"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/lpgye-indirim-motorine-zam-akaryakitta-tabelalar-degisti-1110774087.html",
    "https://anlatilaninotesi.com.tr/20261203/nobel-baris-odulunde-kriz-komite-baskani-odul-torenine-gunler-kala-gorevden-alindi-1110774570.html",
    "https://anlatilaninotesi.com.tr/20261203/edirnede-kar-engeli-motosikletlerin-trafige-cikisi-yasaklandi-1110774861.html",
    "https://anlatilaninotesi.com.tr/20261203/rubio-ukraynaya-hava-savunma-fuzesi-sevkiyati-icin-avrupayla-temas-halindeyiz-1110775040.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261209/bati-medyasi-cia-cin-ile-rekabet-edebilmek-icin-gizli-verileri-abdli-yapay-zeka-sirketleriyle-1110920977.html",
    "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-japonyanin-hokkaidoya-fuze-konuslandirma-planini-hasmane-bir-adim-olarak-goruyoruz-1110921171.html",
    "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-bazi-ulkelerde-rus-karsitligi-devlet-politikasina-donustu-1110921479.html",
-   "https://anlatilaninotesi.com.tr/20261209/yeni-partili-arslan-anlatti-elektrik-ve-dogal-gazda-vurgun-nasil-yapiliyor-1110921814.html"
+   "https://anlatilaninotesi.com.tr/20261209/yeni-partili-arslan-anlatti-elektrik-ve-dogal-gazda-vurgun-nasil-yapiliyor-1110921814.html",
+   "https://anlatilaninotesi.com.tr/20261209/uc-aylar-basliyor-regaip-kandili-ne-zaman-1110922048.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,8 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "msb paylaştı türk pilottan eurofighter typhoon ile ilk yalnız uçuş",
-  "yök duyurdu öğrenci affı için başvurular 9 aralıkta sona eriyor",
   "tesla ve spacex birleşme görüşmelerini sonlandırdı",
   "istanbulda karın tadını yine çocuklar çıkardı",
   "mehmet nuri ersoy duyurdu mevlana dergahının 3 bin 988 eseri dijital erişime açıldı",
@@ -4164,6 +4162,8 @@
   "türkiye kupası 5 eleme turu maç programı açıklandı",
   "yeni partili arslan anlattı elektrik ve doğal gazda vurgun nasıl yapılıyor",
   "vakıfbank al ahlyyi rahat geçti",
-  "eyüpspor  galatasaray maçı kasımpaşada oynanacak"
+  "eyüpspor  galatasaray maçı kasımpaşada oynanacak",
+  "thomas reis adım adım ilerlemeyi tercih ediyorum",
+  "üç aylar başlıyor regaip kandili ne zaman"
  ]
 }
