@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aziz-yildirim-icin-yeniden-adaylik-iddiasi-h1588980",
-   "https://www.ensonhaber.com/universitelerde-biyometrik-yoklama-donemi-bitiyor-h1588981",
    "https://www.ensonhaber.com/istanbulda-kar-manzarasi-havadan-goruntulendi-h1588982",
    "https://www.ensonhaber.com/kocaelisporun-yenilmezlik-serisi-6-maca-yukseldi-h1588983",
    "https://www.ensonhaber.com/feto-finansoru-oldugu-iddia-edilen-hakmar-tatbak-davasina-23-aralikta-devam-edilecek-h1588984",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bekir-bozdag-bugun-son-yolculuguna-ugurlanacak-h1589476",
    "https://www.ensonhaber.com/lask-fenerbahce-muhtemel-11ler-h1589477",
    "https://www.ensonhaber.com/uc-aylarin-ilk-kandili-regaip-yarin-idrak-edilecek-h1589478",
-   "https://www.ensonhaber.com/ak-partiye-gececegi-konusulan-besim-dutluludan-aciklama-geldi-h1589479"
+   "https://www.ensonhaber.com/ak-partiye-gececegi-konusulan-besim-dutluludan-aciklama-geldi-h1589479",
+   "https://www.ensonhaber.com/iskur-araciligiyla-1-milyon-364-bin-kisi-ise-yerlesti-h1589480",
+   "https://www.ensonhaber.com/antalyada-ruslara-meydan-okuyan-yoruk-eksi-13-derecede-kar-banyosu-yapip-buz-gibi-golde-yu-h1589481"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3682891-israilde-irani-vurma-polemigi-katzdan-eisenkota-sert-suclama",
    "https://www.haber7.com/guncel/haber/3682894-6-darulmulk-islam-sanatlari-yarismasinda-oduller-sahiplerini-buldu",
    "https://www.haber7.com/guncel/haber/3682893-bakan-ciftciden-mulki-idare-amirlerine-fren-gosterisli-toren-ve-dron-cekimlerine-yasak",
    "https://www.haber7.com/otomobil/haber/3682892-piyasada-tutunamadilar-iste-otomobil-devlerinin-en-buyuk-fiyaskolari",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683346-diyarbakirda-asayis-uygulamalarinda-aranan-262-kisi-yakalandi",
    "https://www.haber7.com/guncel/haber/3683347-dmmden-dogal-gaz-iddialarina-yalanlama",
    "https://www.haber7.com/guncel/haber/3683348-adanada-2-gundur-kayip-3-cocuk-otogarda-bulundu",
-   "https://www.haber7.com/dunya/haber/3683349-fransiz-basini-yazdi-besar-esad-rusyada-eski-meslegine-donuyor"
+   "https://www.haber7.com/dunya/haber/3683349-fransiz-basini-yazdi-besar-esad-rusyada-eski-meslegine-donuyor",
+   "https://www.haber7.com/seyahat/haber/3683354-uludagda-yeni-sezon-hazirliklari-otel-ve-kayak-fiyatlari-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2640,10 +2640,6 @@
   ]
  },
  "recent_titles": [
-  "thomas reisten fenerbahçe maçı cevabı",
-  "ali habeşoğlu hedefim trabzonsporda şampiyonluk yaşamak",
-  "hacıosmanoğlundan kura yorumu istediği rakibi açıkladı",
-  "galatasaraya osimhenden kötü haber yurt dışına gidiyor",
   "tottenham  arsenal derbisinde kazanan yok",
   "alman basını avrupa abd ve ukrayna yeni bir çözüm önerisi üzerinde anlaştı",
   "israilde yeni dönem eisenkot hükümeti resmen kurdu netanyahu devri sona erdi",
@@ -4139,6 +4135,10 @@
   "fsb ukraynanın rusyadan mi8 askeri helikopteri kaçırma operasyonunu engelledi",
   "üç ayların ilk kandili regaip yarın idrak edilecek",
   "ak partiye geçeceği konuşulan besim dutluludan açıklama geldi",
-  "işkur aracılığıyla 1 milyon 364 bin kişi işe yerleşti"
+  "işkur aracılığıyla 1 milyon 364 bin kişi işe yerleşti",
+  "uludağda yeni sezon hazırlıkları otel ve kayak fiyatları belli oldu",
+  "antalyada ruslara meydan okuyan yörük eksi 13 derecede kar banyosu yapıp buz gibi gölde yüzdü",
+  "ihh 20 ülkede kış yardımı yapacak",
+  "adanada kaybolan 3 çocuk otogarda bulundu"
  ]
 }
