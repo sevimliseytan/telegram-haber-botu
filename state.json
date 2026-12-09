@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iki-kardes-tunel-acti-dev-kristallerle-karsilasti-h1589089",
-   "https://www.ensonhaber.com/aydinda-hali-saha-macinda-kalbine-yenik-dusen-jandarma-uzman-cavus-nazillide-topraga-veril-h1589090",
    "https://www.ensonhaber.com/gaziantepte-ogretmenden-hayat-kurtaran-heimlich-mudahalesi-h1589091",
    "https://www.ensonhaber.com/120-bin-agac-diktiler-terk-edilmis-komur-madeni-bakin-neye-evrildi-h1589092",
    "https://www.ensonhaber.com/orduda-18-ilcede-okullar-bir-gun-tatil-edildi-h1589093",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/asgari-ucret-komisyonunun-ikinci-toplantisi-15-aralik-h1589584",
    "https://www.ensonhaber.com/istanbul-basaksehirde-devrilen-demir-kapinin-altinda-kalan-kisi-hayatini-kaybetti-h1589585",
    "https://www.ensonhaber.com/turk-yapay-zekasi-bilge-kullanima-sunuluyor-veriler-kullanicinin-sisteminde-kalacak-h1589586",
-   "https://www.ensonhaber.com/kanseri-tedavisi-icin-kendi-basligini-yapti-simdi-tedavisi-bitenler-o-basliklari-bagisliyo-h1589587"
+   "https://www.ensonhaber.com/kanseri-tedavisi-icin-kendi-basligini-yapti-simdi-tedavisi-bitenler-o-basliklari-bagisliyo-h1589587",
+   "https://www.ensonhaber.com/android-telefonlara-airdrop-destegi-genisliyor-iste-desteklenen-70ten-fazla-cihaz-h1589588",
+   "https://www.ensonhaber.com/avustralyada-okullarda-akilli-gozluk-kullanimina-yasak-geliyor-h1589589"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3683002-kasimpasa-goztepe-ilk-11ler",
    "https://www.haber7.com/guncel/haber/3682990-cumhurbaskani-erdogandan-savunma-sanayii-mesaji-kendimizle-yarisiyoruz",
    "https://spor.haber7.com/ikinci-lig/haber/3683003-puan-almayi-unuttular-sivasspor-ligin-dibine-demir-atti",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683004-aeknin-hocasi-galatasarayli-yildiz-icin-konustu-14-yasindan-beri-taniyorum",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-savas-aciyor-bagisikligi-2-kat-kuvvetlendiriyor",
    "https://www.haber7.com/siyaset/haber/3683444-fezleke-rekortmeni-ozgur-ozele-adaylik-yolunda-buyuk-darbe-3-isim-alternatif-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683447-espressolabin-yuzde-70i-baeli-sirkete-satildi-iste-odenen-rakam",
-   "https://www.haber7.com/dunya/haber/3683446-yabanci-guclere-mesruiyet-ayari-libyada-tek-resmi-gucuz"
+   "https://www.haber7.com/dunya/haber/3683446-yabanci-guclere-mesruiyet-ayari-libyada-tek-resmi-gucuz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-asgari-ucrette-ilk-toplanti-sona-erdi-ikinci-toplantinin-tarihi-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2651,9 +2651,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye unescoda tarih yazıyor kültürel mirasta dünyanın zirvesine yürüyor",
-  "mersinde 5 yaşındaki eren motosiklet yeteneğiyle dikkat çekiyor",
-  "kvkk kararını açıkladı üniversiteleri biyometrik veri kullanımı için uyardı",
   "eski genelkurmay başkanı sırskiy ukrayna ordusu tükendi eğitim kalitesi düşüyor",
   "türk futbolunu sarsan maç sakaryaspordan açıklama geldi takipçisiyiz",
   "daha 17de şebnem ölecek mi diziden çıktı mı gözler nesrin cavadzadede",
@@ -4150,6 +4147,9 @@
   "türk yapay zekası bilge kullanıma sunuluyor veriler kullanıcının sisteminde kalacak",
   "asgari ücrete zamda ikinci toplantı tarihi belli oldu",
   "kanseri tedavisi için kendi başlığını yaptı şimdi tedavisi bitenler o başlıkları bağışlıyor",
-  "android telefonlara airdrop desteği genişliyor işte desteklenen 70ten fazla cihaz"
+  "android telefonlara airdrop desteği genişliyor işte desteklenen 70ten fazla cihaz",
+  "son dakika asgari ücrette ilk toplantı sona erdi ikinci toplantının tarihi belli oldu",
+  "abdde çelik yelekli korkak provokatör kuranı kerim yaktı",
+  "avustralyada okullarda akıllı gözlük kullanımına yasak geliyor"
  ]
 }
