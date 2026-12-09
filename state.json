@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iran-disisleri-bakani-arakci-her-an-savas-cikabilir-h1589128",
-   "https://www.ensonhaber.com/bmgk-saglik-hizmetlerinin-korunmasina-iliskin-karari-kabul-etti-h1589129",
    "https://www.ensonhaber.com/musta-kar-ve-tipi-nedeniyle-mahsur-kalan-230-kisi-kurtarildi-h1589130",
    "https://www.ensonhaber.com/motorine-560-lira-indirim-geldi-litresi-90-liranin-altina-indi-h1589131",
    "https://www.ensonhaber.com/aksarayda-otomobilin-carptigi-yaya-metrelerce-savruldu-h1589132",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/meksikada-ask-mauro-icardi-ve-nisanlisi-china-suarez-tatilde-h1589623",
    "https://www.ensonhaber.com/amazon-prime-uyelik-ucretine-zam-geldi-iste-yeni-aylik-fiyat-h1589624",
    "https://www.ensonhaber.com/tokatta-cocuklarin-tehlikesi-kartopu-oyunu-otobus-soforlerini-hedef-aldilar-h1589625",
-   "https://www.ensonhaber.com/izmirde-gorme-kaybi-sikayeti-uzerine-doktora-sorusturma-izni-h1589626"
+   "https://www.ensonhaber.com/izmirde-gorme-kaybi-sikayeti-uzerine-doktora-sorusturma-izni-h1589626",
+   "https://www.ensonhaber.com/irakta-gta-6-oyununa-yasak-getirildi-h1589627",
+   "https://www.ensonhaber.com/vanda-kar-nedeniyle-ulasima-kapanan-yollar-aciliyor-h1589628"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3683027-fenerbahcenin-eski-basketbolcusu-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3683028-sarigul-sorusturmasi-kapsaminda-4-supheli-tutuklandi",
    "https://www.haber7.com/guncel/haber/3683029-karakecili-belediye-baskani-huseyin-ozcelik-gorevden-uzaklastirildi",
    "https://www.haber7.com/guncel/haber/3683030-cumhurbaskani-erdogan-ctp-genel-baskani-incirliyi-kutladi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/diger-branslar/haber/3683471-bakan-baktan-genc-millilere-ovgu-gelecek-adina-umutlandiriyor",
    "https://www.haber7.com/guncel/haber/3683472-okul-kermesinden-sarma-yiyen-13-ogrenci-hastaneye-kaldirildi",
    "https://spor.haber7.com/galatasaray/haber/3683475-atinada-oynanan-aek-maci-uefaya-tasiniyor-galatasaray-sikayet-edecek",
-   "https://www.haber7.com/guncel/haber/3683476-cocuklarin-tehlikeli-oyunu-infial-yaratti"
+   "https://www.haber7.com/guncel/haber/3683476-cocuklarin-tehlikeli-oyunu-infial-yaratti",
+   "https://spor.haber7.com/galatasaray/haber/3683477-jose-mourinhodan-okan-burukun-dususune-flas-yanit"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2656,10 +2656,6 @@
   ]
  },
  "recent_titles": [
-  "kalbim sana emanette ikbal diaza yakalanıyor öğrenince ne yapacak",
-  "burcu köksaldan ekrem imamoğluna diploma tepkisi bir ben bilirim bir allah bilir",
-  "muğlada öğrenci yurdunda çıkan yangın 2 saatte söndürüldü",
-  "yozgatta meyve kasalarından kızak yapan çocuklar gönüllerince eğlendi",
   "antalyada tartıştığı eşini öldürdü",
   "bmden 37 milyar dolarlık yardım çağrısı 234 milyon insan acil destek bekliyor",
   "polis memurunu tokatlayıp tehdit eden şüpheli yakalandı",
@@ -4155,6 +4151,10 @@
   "hindistanda nipah virüsü salgını 400den fazla kişi karantinaya alındı",
   "memur emeklilerine basın açıklaması için davet",
   "izmirde görme kaybı şikayeti üzerine doktora soruşturma izni",
-  "irakta gta 6 oyununa yasak getirildi"
+  "irakta gta 6 oyununa yasak getirildi",
+  "jose mourinhodan okan burukun düşüşüne flaş yanıt",
+  "tarımsal yatırımlar organize bölgelere yönlendirilecek",
+  "vanda kar nedeniyle ulaşıma kapanan yollar açılıyor",
+  "dursun özbek galatasarayın borcunu açıkladı"
  ]
 }
