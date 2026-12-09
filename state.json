@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yapimci-necati-akpinar-hayatini-kaybetti-h1589153",
-   "https://www.ensonhaber.com/milli-voleybolcu-zehra-gunesin-yeni-imaji-h1589154",
    "https://www.ensonhaber.com/lubnan-israil-gorusmelerinin-yeniden-baslayacagi-one-suruldu-h1589155",
    "https://www.ensonhaber.com/diyarbakirda-feto-operasyonunda-4-supheli-tutuklandi-h1589156",
    "https://www.ensonhaber.com/bekir-bozdag-hayatini-kaybetti-h1589157",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/antalyada-gunesli-gunler-suruyor-h1589648",
    "https://www.ensonhaber.com/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti-h1589649",
    "https://www.ensonhaber.com/oto-tamirci-tek-tek-anlatti-otomatik-vitesli-araclarda-dogru-bilinen-yanlis-h1589650",
-   "https://www.ensonhaber.com/yenilenen-foton-tunland-g7-turkiyede-satista-iste-pikabin-fiyati-ve-ozellikleri-h1589651"
+   "https://www.ensonhaber.com/yenilenen-foton-tunland-g7-turkiyede-satista-iste-pikabin-fiyati-ve-ozellikleri-h1589651",
+   "https://www.ensonhaber.com/rizede-arama-calismalari-sirasinda-bir-canta-ve-mont-bulundu-ali-apara-ait-oldugu-degerlen-h1589652",
+   "https://www.ensonhaber.com/israilde-koalisyon-kurmak-icin-anlasma-resmen-imzalandi-h1589653"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683045-gazzeli-cocuklar-soguktan-agliyor",
-   "https://www.haber7.com/dunya/haber/3683046-bati-silah-vermedi-turkiyeye-yoneldiler-askerlerimiz-tasli-sopalarla-egitildi",
    "https://www.haber7.com/guncel/haber/3683047-esini-ve-4-yasindaki-cocugunu-darbedip-kendisini-eve-kilitledi",
    "https://www.haber7.com/dunya/haber/3683048-irandan-cok-sert-cikis-ne-zaman-istersek-zenginlestiririz",
    "https://www.haber7.com/guncel/haber/3683049-turkiye-onemli-bir-degerini-kaybetti-necati-akpinar-vefat-etti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celik-iraktaki-gelismeleri-yakindan-takip-ediyoruz",
    "https://www.haber7.com/dini-bilgiler/haber/3683495-uc-aylarin-kapisi-aralaniyor-recep-ayi-1-gunu-yapilacak-ibadetler-ve-dualar",
    "https://www.haber7.com/siyaset/haber/3683496-savas-senaryolarinda-secmen-oyunu-kullandi-sandiktan-acik-ara-farkla-cikan-erdogan",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683497-yapay-zeka-lask-fenerbahce-macinin-skorunu-acikladi"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683497-yapay-zeka-lask-fenerbahce-macinin-skorunu-acikladi",
+   "https://www.haber7.com/guncel/haber/3683498-devlet-depremzedelerin-mulklerine-el-koyuyor-iddiasi-dmmden-aciklama",
+   "https://www.haber7.com/guncel/haber/3683499-7-ilde-yasa-disi-bahis-operasyonu-29-supheli-tutuklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2080,10 +2080,10 @@
    "https://www.mynet.com/magazin/sukran-ovali-yilmaz-erdogan-in-kizi-berfin-in-yaninda-ayrilmadi-130100608674",
    "https://www.mynet.com/magazin/abbey-clancy-esi-call-of-duty-oynayinca-harekete-gecti-dikkatini-cekmek-icin-yaptigini-itiraf-etti-130100608662",
    "https://www.mynet.com/magazin/necati-akpinar-in-cenaze-toreninde-duygusal-anlar-ozge-ozacar-ve-berguzar-korel-gozyaslarini-tutamadi-130100608677",
-   "https://www.mynet.com/magazin/necati-akpinar-in-tabutuna-sezen-aksu-nun-cicegi-konuldu-130100608680"
+   "https://www.mynet.com/magazin/necati-akpinar-in-tabutuna-sezen-aksu-nun-cicegi-konuldu-130100608680",
+   "https://www.mynet.com/magazin/necati-akpinar-in-kardesi-tabuta-sarilip-hickira-hickira-agladi-hulya-avsar-annesini-teselli-etti-130100608683"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/macron-burnham-gorusmesine-atfedilen-dokumde-orbana-yonelik-operasyon-sozleri-1110768651.html",
    "https://anlatilaninotesi.com.tr/20261202/vali-gulden-sariyerde-karaya-oturan-gemiyle-ilgili-aciklama-hava-sartlari-kurtarmaya-cok-elverisli-1110768788.html",
    "https://anlatilaninotesi.com.tr/20261202/fransada-siber-saldiri-bankada-veri-sizintisi-yasandi-1110769103.html",
    "https://anlatilaninotesi.com.tr/20261202/real-madrid-4-0-kazandi-gollerden-biri-macin-oyuncusu-secilen-arda-gulerden-geldi--1110769316.html",
@@ -2582,7 +2582,8 @@
    "https://anlatilaninotesi.com.tr/20261209/kremlin-teyit-etti-usakov-8-aralikta-witkoff-ve-kushner-ile-gorustu-1110915852.html",
    "https://anlatilaninotesi.com.tr/20261209/dursun-ozbekten-aek-galatasaray-macindaki-hakem-kararlarina-ve-olaylara-tepki-icinden-cikilmaz-bir-1110916156.html",
    "https://anlatilaninotesi.com.tr/20261209/rus-helikopterini-kacirma-plani-akamete-ugratildi-kiev-agir-bir-fiyasko-yasadi-1110916421.html",
-   "https://anlatilaninotesi.com.tr/20261209/japonyada-havalimanlarinda-sistem-arizasi-ucuslar-iptal-edildi-binlerce-yolcu-etkilendi-1110917399.html"
+   "https://anlatilaninotesi.com.tr/20261209/japonyada-havalimanlarinda-sistem-arizasi-ucuslar-iptal-edildi-binlerce-yolcu-etkilendi-1110917399.html",
+   "https://anlatilaninotesi.com.tr/20261209/son-dakika-haberleri-eisenkot-ultra-ortodoks-parti-ile-koalisyon-anlasmasi-imzaladi-netanyahunun-koltugu-1110917559.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2661,15 +2662,6 @@
   ]
  },
  "recent_titles": [
-  "deniz fenerinden gazzede hayat kurtaran yardım seferberliği",
-  "arnavutköyde karla mücadele seferberliği 600 personel 110 araç sahada",
-  "gökyüzünde kaptan pilot yeryüzünde ralli tutkunu",
-  "malatyada esnaf lokantasında patlama 3 yaralı",
-  "14 bin personel ile karla mücadele",
-  "galatasaray devler liginde bir ilki başarmaya çok yakın",
-  "ukrayna rusyanın rassvet uydu sistemi ciddi bir tehdit",
-  "üç farklı meslek tek bir tutku gökyüzünde pilot rallide yarışçı sanayide usta",
-  "youtuber yalanıyla telefon çalıp 442 bin liralık harcama yaptılar 2 tutuklama",
   "rusyadan ukrayna açıklaması sanayi tesisi ve bir gemi hedef alındı",
   "tahran duyurdu abd ihası düşürüldü",
   "şebi arûs haftasında mevlânâ dergâhının 4 bine yakın yazma eseri erişime açıldı",
@@ -4160,6 +4152,15 @@
   "yenilenen foton tunland g7 türkiyede satışta işte pikabın fiyatı ve özellikleri",
   "rizede arama çalışmaları sırasında bir çanta ve mont bulundu ali apara ait olduğu değerlendiriliyor",
   "japonyada havalimanlarında sistem arızası uçuşlar iptal edildi binlerce yolcu etkilendi",
-  "atatürk şehir hastanesinde otopark çilesi"
+  "atatürk şehir hastanesinde otopark çilesi",
+  "7 ilde yasa dışı bahis operasyonu 29 şüpheli tutuklandı",
+  "enerjide tam bağımsızlık hamlesi büyüyor gabarda rekor rakamlar peş peşe geldi",
+  "baykar k2 gözükaradan dikkat çeken test selçuk bayraktar paylaştı",
+  "israilde koalisyon kurmak için anlaşma resmen imzalandı",
+  "emeklilere kademeli ek zam formülü",
+  "ömer çelikten cumhurbaşkanı erdoğanın suriye ziyaretine ilişkin açıklama",
+  "hükümet kadının çekildiği konak bakın neresi çıktı işte son hali",
+  "necati akpınarın kardeşi tabuta sarılıp hıçkıra hıçkıra ağladı hülya avşar annesini teselli etti",
+  "israilde eisenkot ultraortodoks parti ile koalisyon anlaşması imzaladı netanyahunun koltuğu sallanıyor"
  ]
 }
