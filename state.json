@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kayseride-kamyonla-carpisan-otomobilin-surucusu-oldu-h1589138",
-   "https://www.ensonhaber.com/edirnede-otomobil-yandi-yasli-adam-can-verdi-h1589139",
-   "https://www.ensonhaber.com/istanbul-eyupsultanda-restorana-silahli-saldiri-h1589140",
    "https://www.ensonhaber.com/ankarada-kugulu-parktaki-havuzun-yuzeyi-buz-tuttu-h1589141",
    "https://www.ensonhaber.com/adanada-coken-tavanin-altinda-kalan-isci-oldu-h1589142",
    "https://www.ensonhaber.com/istanbul-bagcilarda-esini-ve-cocugunu-darbeden-saldirgan-yakalandi-h1589143",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/kirmizi-bultenle-aranan-uyusturucu-taciri-istanbulda-yakalandi-h1589633",
    "https://www.ensonhaber.com/karsta-5-yasindaki-cocuk-icin-ekipler-seferber-oldu-h1589634",
    "https://www.ensonhaber.com/2-yil-suren-tadilat-bitti-cagla-sikel-sonunda-evine-kavustu-h1589635",
-   "https://www.ensonhaber.com/kemal-kilicdaroglu-kurultayin-onunde-engel-kalmadi-h1589636"
+   "https://www.ensonhaber.com/kemal-kilicdaroglu-kurultayin-onunde-engel-kalmadi-h1589636",
+   "https://www.ensonhaber.com/turizmcilerden-2027-yili-icin-kur-ve-kredi-destegi-talebi-h1589637",
+   "https://www.ensonhaber.com/cagla-tugaltay-cinayetinde-26-yil-sonra-operasyon-annesi-konustu-h1589638",
+   "https://www.ensonhaber.com/meryem-uzerli-olen-cocuklar-var-h1589639"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681988-espiye-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/dunya/haber/3683035-kardes-ulkeden-baraj-hamlesi-turkiyenin-tecrubesinden-yararlanacagiz",
    "https://www.haber7.com/medya/haber/3683010-asiye-hafta-sonu-her-gun-1900da-kanal-7-ekranlarinda",
    "https://www.haber7.com/guncel/haber/3683036-anne-ile-5-yasindaki-kizinin-evde-cansiz-bedenleri-bulundu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
    "https://www.haber7.com/guncel/haber/3683484-umutun-olumu-yasa-bogmustu-bakan-goktastan-81-ile-bakim-merkezi-talimati",
    "https://www.haber7.com/yasam/haber/3683485-babasindan-ogrendigi-meslekle-40-dakikada-uretiyor-kilosunu-2-bin-tlden-satiyor",
-   "https://www.haber7.com/guncel/haber/3683486-avcilarda-deniz-metrelerce-cekildi"
+   "https://www.haber7.com/guncel/haber/3683486-avcilarda-deniz-metrelerce-cekildi",
+   "https://www.haber7.com/dunya/haber/3683487-irakta-gta-6-yasaklandi-bagdat-2-neden-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2658,10 +2658,6 @@
   ]
  },
  "recent_titles": [
-  "lefkoşada yeni meclis tablosu netleşti ankaradan yeni hükümetle yakın istişare mesajı",
-  "zaharovadan steinmeiere tepki almanyadaki neonazizmden bizzat berlin sorumlu",
-  "aziz yıldırımın soyunma odasında futbolculara söylediği sözler ortaya çıktı",
-  "beşiktaştan vincenzo italiano ile son 10 sezonun en iyi performansı",
   "gaziantep kuzeyşehirde 1000 konut için başvurular başlıyor",
   "hayvancılık yapılmaz parayı faize yatırın diyen solakoğluna besiciden yanıt ya cahil ya hain",
   "elazığda adliye önünde tekmeli yumruklu kavga kamerada",
@@ -4157,6 +4153,10 @@
   "dursun özbekten aekgalatasaray maçındaki hakem kararlarına ve olaylara tepki içinden çıkılmaz bir hale getirdi",
   "kemal kılıçdaroğlu kurultayın önünde engel kalmadı",
   "çağla tuğaltay cinayetinde 26 yıl sonra operasyon annesi konuştu",
-  "rus helikopterini kaçırma planı akamete uğratıldı kiev ağır bir fiyasko yaşadı"
+  "rus helikopterini kaçırma planı akamete uğratıldı kiev ağır bir fiyasko yaşadı",
+  "irakta gta 6 yasaklandı bağdat 2 neden açıkladı",
+  "denizlide deprem meydana geldi",
+  "meryem uzerli ölen çocuklar var",
+  "ocakkasım döneminde 53 il ihracatını artırdı"
  ]
 }
