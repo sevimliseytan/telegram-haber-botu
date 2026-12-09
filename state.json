@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktastan-dusan-vlahovic-ve-amir-murillo-aciklamasi-h1589032",
-   "https://www.ensonhaber.com/avrupa-icin-gelistirilen-hongqi-ehs4-tanitildi-iste-menzili-ve-ozellikleri-h1589033",
-   "https://www.ensonhaber.com/hakan-fidan-irak-basbakani-zeydi-ile-gorustu-h1589034",
    "https://www.ensonhaber.com/ankarada-camlidere-benli-yaylasi-buyuledi-h1589035",
    "https://www.ensonhaber.com/dunyanin-en-buyuk-100-savunma-sirketi-listesine-5-turk-firmasi-girdi-h1589036",
    "https://www.ensonhaber.com/istanbulda-kar-nedeniyle-kayan-cipi-kaldirimda-yuruyen-bir-yaya-tutarak-durdurdu-h1589037",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/okan-burukun-dususu-dis-basinda-oscar-odullu-buruk-h1589528",
    "https://www.ensonhaber.com/rizede-otomobil-dereye-dustu-kar-nedeniyle-kaydi-h1589529",
    "https://www.ensonhaber.com/turkiyede-sarj-edilebilir-hibrit-otomobil-satislari-sert-dustu-h1589530",
-   "https://www.ensonhaber.com/istanbulda-14-katli-binada-yangin-h1589531"
+   "https://www.ensonhaber.com/istanbulda-14-katli-binada-yangin-h1589531",
+   "https://www.ensonhaber.com/figen-yuksekdaga-cumhurbaskanina-hakaret-davasinda-hapis-cezasi-h1589532",
+   "https://www.ensonhaber.com/kopek-gezdirirken-buldular-pasli-tenekeden-1427-altin-sikke-cikti-h1589533",
+   "https://www.ensonhaber.com/karadenizde-firtina-dalgalar-7-metreye-yukseldi-h1589534"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682945-konyada-bakimevinde-hayatini-kaybeden-umutun-annesiyle-duygulandiran-goruntuleri",
-   "https://spor.haber7.com/besiktas/haber/3682946-besiktasa-amir-murillo-ve-dusan-vlahovicten-kotu-haber",
-   "https://www.haber7.com/egitim/haber/3682925-universitelerde-yoklama-sistemi-degisiyor-biyometrik-veri-uygulamasi-kaldiriliyor",
-   "https://www.haber7.com/guncel/haber/3682947-gocup-giderken-eser-olarak-insan-birakmak-yusuf-ziya-kavakci-hoca",
    "https://spor.haber7.com/spor/haber/3682948-mussolininin-torunu-gol-atti-italyanlar-nazi-selami-verdi",
    "https://www.haber7.com/guncel/haber/3682949-mahkemenin-yurutmeyi-durdurma-karari-eyupsultan-belediyesine-ulasti",
    "https://www.haber7.com/guncel/haber/3682950-sabri-ulker-gida-vakfindan-erzurumda-dev-zirve-yemekte-denge-egitim-projesi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3683396-musta-tipiye-yakalanan-4-kisi-afad-ekiplerince-kurtarildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683397-bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek",
    "https://www.haber7.com/dunya/haber/3683398-husilerden-riyadda-fuzeli-saldiri-krallik-kulesi-hedef-alindi-yaralilar-var",
-   "https://www.haber7.com/dunya/haber/3683394-ciain-hamlesi-ifsa-oldu-skandal-is-birligi-ortaya-cikti-resmen-ifsa-oldu"
+   "https://www.haber7.com/dunya/haber/3683394-ciain-hamlesi-ifsa-oldu-skandal-is-birligi-ortaya-cikti-resmen-ifsa-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683399-insaat-maliyet-endeksi-ekimde-artti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683400-aciklamasiz-para-transferi-yapanlar-dikkat-yargitay-bankanin-kararini-onadi",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683401-okan-buruku-iten-lazaros-rotadan-aciklama-geldi-komik",
+   "https://spor.haber7.com/spor/haber/3683402-burun-buruna-gelip-parmak-salladi-okan-buruk-ile-aek-baskani-arasinda-gerilim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2645,11 +2645,6 @@
   ]
  },
  "recent_titles": [
-  "arakçiden müzakere açıklaması hazırız",
-  "victor osimhen istanbuldan ayrıldı fransaya gidiyor",
-  "israilin gazzeye düzenlediği saldırılarda 3 çocuk yaşamını yitirdi",
-  "tezgahlarda istavrit akını kilosu 50 tlye geriledi",
-  "belçikada kadın mahkum kızıyla yer değiştirerek cezaevinden kaçtı",
   "yasemin şefkatli 2026 yılını özetledi bazen içimiz acıdı",
   "birçok ilde eğitime kar engeli",
   "murat kurum istanbulda 544 bin konutu dönüştürüyoruz",
@@ -4144,6 +4139,11 @@
   "okan buruku iten lazaros rotadan açıklama geldi komik",
   "istanbulda 14 katlı binada yangın",
   "figen yüksekdağa cumhurbaşkanına hakaret davasında hapis cezası",
-  "köpek gezdirirken buldular paslı tenekeden 1427 altın sikke çıktı"
+  "köpek gezdirirken buldular paslı tenekeden 1427 altın sikke çıktı",
+  "burun buruna gelip parmak salladı okan buruk ile aek başkanı arasında gerilim",
+  "abdürrahim albayraktan atinada yaşananlara sert tepki canımızı zor kurtardık",
+  "içişleri bakanlığı paylaştı 39 ilde fetöye yönelik operasyonda 60 tutuklama",
+  "karadenizde fırtına dalgalar 7 metreye yükseldi",
+  "nasa sondası güneş sisteminin sınırında gizemli bir yapı keşfetti"
  ]
 }
