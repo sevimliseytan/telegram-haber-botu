@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/en-cok-guven-veren-renkler-belli-oldu-tek-kelime-etmeden-izlenim-birakiyor-h1589009",
    "https://www.ensonhaber.com/buz-gibi-banyolari-isitmanin-pratik-yolu-tek-bir-esya-yeterli-h1589010",
    "https://www.ensonhaber.com/cumhuriyet-yazarlari-arasinda-imamoglu-polemigi-suleymancilar-cemaatiyle-iliskili-h1589011",
    "https://www.ensonhaber.com/ipek-acardan-romantik-paylasim-esi-alper-komurcunun-dogum-gunu-kutladi-h1589012",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/recep-ayi-1-gunu-ne-zaman-recep-ayi-tarihleri-ve-onemi-h1589505",
    "https://www.ensonhaber.com/hakkaride-araclar-buz-tuttu-h1589506",
    "https://www.ensonhaber.com/mac-sonrasi-yunan-gazeteciden-yine-provokasyon-okan-buruka-turkce-sordu-h1589507",
-   "https://www.ensonhaber.com/dmm-dogal-gazin-kalitesi-ve-miktarinin-dusuruldugu-iddialarini-yalanladi-h1589508"
+   "https://www.ensonhaber.com/dmm-dogal-gazin-kalitesi-ve-miktarinin-dusuruldugu-iddialarini-yalanladi-h1589508",
+   "https://www.ensonhaber.com/mersinde-baba-olmayi-beklerken-motosiklet-kazasinda-hayatini-kaybetti-h1589509"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682921-istanbulda-kar-yagisi-kazalari-beraberinde-getirdi-araclar-birbirine-girdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682922-turkiye-cimento-ihracatinda-dunya-ikincisi",
-   "https://www.haber7.com/guncel/haber/3682923-cekmekoyde-otomobil-motosiklete-carpti-2-kisi-yere-savruldu",
-   "https://www.haber7.com/guncel/haber/3682925-kvkkdan-universitelere-net-uyari-biyometrik-veri-kullanimina-son-verilmeli",
-   "https://www.haber7.com/seyahat/haber/3682924-tekirdagda-deniz-cekildi-kral-yolu-gun-yuzune-cikti",
-   "https://www.haber7.com/guncel/haber/3682926-harac-alamayinca-restorani-kursunladilar-2-saldiriya-hazirlanirken-yakalandilar",
    "https://ekonomi.haber7.com/ekonomi/haber/3682928-turk-savunma-sanayisinden-tarihi-basari-5-sirketin-geliri-145-milyar-dolara-ulasti",
    "https://www.haber7.com/guncel/haber/3682927-izmirin-deprem-haritasi-sekilleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3682930-rusyaya-en-cok-borcu-olan-ulkeler-aciklandi-iste-listede-yer-alan-ulkeler",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3683372-onlar-bu-hizmetleri-istemiyor-ki",
    "https://www.haber7.com/guncel/haber/3683373-calis-kopek-sakasi-kanli-bitti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-turk-isten-asgari-ucret-karari-rakami-acikladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683377-yilin-son-faiz-karari-yarin-aciklanacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683377-yilin-son-faiz-karari-yarin-aciklanacak",
+   "https://www.haber7.com/teknoloji/haber/3683374-teknolojik-kiyametini-hazirlayan-insanlik",
+   "https://www.haber7.com/yasam/haber/3683375-marketten-tavuk-alanlar-dikkat-bu-renkte-gorurseniz-hemen-birakin",
+   "https://www.haber7.com/guncel/haber/3683376-meteoroloji-sehir-sehir-uyardi-sicaklik-eksi-21-dereceye-dusecek",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683379-hollandaya-bir-adim-daha-yaklastik-galatasaraydan-ulke-puanina-kritik-katki",
+   "https://spor.haber7.com/basketbol/haber/3683381-cumhurbaskanligi-kupasi-sahibini-bu-aksam-bulacak-fenerbahce-galatasaray",
+   "https://spor.haber7.com/spor/haber/3683382-yunanistanin-ayasofya-provokasyonuna-trt-spikerinden-tokat-gibi-yanit"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2071,7 +2071,6 @@
    "https://www.mynet.com/magazin/selcuk-tepeli-hangi-kanalla-anlasti-ekrana-mi-donuyor-130100608638"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
    "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html",
    "https://anlatilaninotesi.com.tr/20261202/mit-95-yillik-gizli-belgeyi-acikladi-sabik-yunan-atesesini-izleyin-1110756646.html",
    "https://anlatilaninotesi.com.tr/20261202/rubio-abd-ukraynanin-catismanin-cografyasini-genisleten-saldirilarindan-endiseli-1110757461.html",
@@ -2570,7 +2569,8 @@
    "https://anlatilaninotesi.com.tr/20261209/fsb-ukraynanin-rusyadan-mi-8-askeri-helikopteri-kacirma-operasyonunu-engelledi-1110904639.html",
    "https://anlatilaninotesi.com.tr/20261209/anayasa-mahkemesi-bugun-baskanini-sececek-1110904768.html",
    "https://anlatilaninotesi.com.tr/20261209/ergun-atalay-acikladi-turk-is-asgari-ucret-toplantisina-katilacak-mi-1110904986.html",
-   "https://anlatilaninotesi.com.tr/20261209/uzayin-derinliklerinde-yeni-kesif-gunes-sisteminin-sinirinda-gizemli-yapi-tespit-edildi-1110905147.html"
+   "https://anlatilaninotesi.com.tr/20261209/uzayin-derinliklerinde-yeni-kesif-gunes-sisteminin-sinirinda-gizemli-yapi-tespit-edildi-1110905147.html",
+   "https://anlatilaninotesi.com.tr/20261209/zaharova-gorusme-dokumunun-sizmasindan-macronun-kendisi-sorumlu-1110905427.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2643,14 +2643,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda çatalca ve silivride eğitime ara verildi",
-  "istanbulda okullar tatil edilecek mi vali gül yeni kararı duyurdu son dakika açıklaması",
-  "ytb başkanı turus batı trakya türklerinin kimliklerine sahip çıkmaları suç sayılamaz",
-  "istanbul sarıyerde kuru yük gemisi karaya oturdu",
-  "unutulan mesleği 50 yıldır yaşatıyor kapısını çalanlar çocukluğundan bir parça getiriyor",
-  "antalyada eşinin bıçakladığı kadın öldü",
-  "amerikalıların yüzde 60ı iranla savaşa destek vermiyor",
-  "iran hürmüz boğazının batısında abdye ait iha düşürüldü",
   "soğuk ve yağışlı havanın etkisi bu hafta da devam edecek",
   "chp içinde kurultay gerilimi kılıçdaroğluna acil çağrı",
   "yok böyle son 11 gollük çılgın maç 909da atıp kazandılar",
@@ -4142,6 +4134,14 @@
   "yılın son faiz kararı yarın açıklanacak",
   "meteoroloji şehir şehir uyardı sıcaklık eksi 21 dereceye düşecek",
   "hollandaya bir adım daha yaklaştık galatasaraydan ülke puanına kritik katkı",
-  "dmm doğal gazın kalitesi ve miktarının düşürüldüğü iddialarını yalanladı"
+  "dmm doğal gazın kalitesi ve miktarının düşürüldüğü iddialarını yalanladı",
+  "yunanistanın ayasofya provokasyonuna trt spikerinden tokat gibi yanıt",
+  "yunanistanda türkiye itirafı eski bakanlardan avrupa güvenliği ve türk ordusu vurgusu",
+  "mersinde baba olmayı beklerken motosiklet kazasında hayatını kaybetti",
+  "türkiye ekonomisinin yüzde 292si istanbuldan",
+  "susuz yaz 3 bölüm fragmanı osman köyüne dönüyor geliyorum baharım",
+  "hatayda şantiyeden 250 bin tllik kablo çalan 17 yaşında 42 suç kayıtlı hırsız yakalandı",
+  "bitliste çatılardaki karlar düştü",
+  "zaharova görüşme dökümünün sızmasından macronun kendisi sorumlu"
  ]
 }
