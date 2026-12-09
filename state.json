@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kizilcik-serbeti-izleyicisi-bu-yuzu-taniyor-yeni-adresi-anne-yarisi-h1589150",
-   "https://www.ensonhaber.com/nasa-uzayin-en-genis-goruntulerini-paylasti-h1589151",
    "https://www.ensonhaber.com/zlatan-ibrahimovic-oyuncu-oldu-unlu-dizide-fedai-oldu-h1589152",
    "https://www.ensonhaber.com/yapimci-necati-akpinar-hayatini-kaybetti-h1589153",
    "https://www.ensonhaber.com/milli-voleybolcu-zehra-gunesin-yeni-imaji-h1589154",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/avustralyada-sosyal-medya-yasaginin-ilk-cezasi-tiktoka-kesildi-240-bin-dolar-odeyecek-h1589645",
    "https://www.ensonhaber.com/dmmden-deprem-bolgesindeki-tasinmazlara-el-konuldugu-iddialarina-yalanlama-h1589646",
    "https://www.ensonhaber.com/tayfur-bingol-selcuk-inan-premier-lige-yakin-futbol-oynatiyor-h1589647",
-   "https://www.ensonhaber.com/antalyada-gunesli-gunler-suruyor-h1589648"
+   "https://www.ensonhaber.com/antalyada-gunesli-gunler-suruyor-h1589648",
+   "https://www.ensonhaber.com/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti-h1589649",
+   "https://www.ensonhaber.com/oto-tamirci-tek-tek-anlatti-otomatik-vitesli-araclarda-dogru-bilinen-yanlis-h1589650"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3683041-sanliurfada-torbacilara-safak-ablukasi-26-zehir-taciri-tutuklandi-firariler-yakalandi",
    "https://www.haber7.com/guncel/haber/3683042-acil-servis-onunde-kanli-hesaplasma-pompali-tufekli-saldiri-kameraya-boyle-yansidi",
    "https://www.haber7.com/dunya/haber/3683043-trumptan-netanyahuya-telefon-resti-yaptigi-hareket-gundem-oldu",
    "https://www.haber7.com/dunya/haber/3683044-iranda-kadinlar-icin-yeni-karar-artik-alabilecekler",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3683491-gaziantep-fk-tarihinin-en-uzun-maglubiyet-serisini-yasiyor",
    "https://www.haber7.com/guncel/haber/3683492-ihh-20-ulkede-kis-yardimi-yapacak",
    "https://www.haber7.com/kultur/haber/3683494-7-esenler-film-festivalinde-juri-ozel-odulu-ertem-egilmez-adina-verilecek",
-   "https://www.haber7.com/3sayfa/haber/3683493-evinde-olu-bulundu"
+   "https://www.haber7.com/3sayfa/haber/3683493-evinde-olu-bulundu",
+   "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celik-iraktaki-gelismeleri-yakindan-takip-ediyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2660,9 +2660,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyeden suriyeye elektrik ihracatı kapasite üç katına çıkıyor",
-  "rizede cinayet şüphelisi aranıyor 2 bin civarı ev kontrol edildi ihbarlar değerlendiriliyor",
-  "israilde iranı vurma polemiği katzdan eisenkota sert suçlama",
   "6 darülmülk islam sanatları yarışmasında ödüller sahiplerini buldu",
   "bakan çiftçiden mülki idare amirlerine fren gösterişli tören ve dron çekimlerine yasak",
   "piyasada tutunamadılar işte otomobil devlerinin en büyük fiyaskoları",
@@ -4159,6 +4156,9 @@
   "trafik polisi aşmerin ilk romanı menengiç kuşları raflarda",
   "antalyada güneşli günler sürüyor",
   "gabarda bugüne kadar üretilen petrol miktarı 75 milyon varili aştı",
-  "oto tamirci tek tek anlattı otomatik vitesli araçlarda doğru bilinen yanlış"
+  "oto tamirci tek tek anlattı otomatik vitesli araçlarda doğru bilinen yanlış",
+  "ak parti sözcüsü ömer çelik iraktaki gelişmeleri yakından takip ediyoruz",
+  "üç ayların kapısı aralanıyor recep ayı 1 günü yapılacak ibadetler ve dualar",
+  "savaş senaryolarında seçmen oyunu kullandı sandıktan açık ara farkla çıkan erdoğan"
  ]
 }
