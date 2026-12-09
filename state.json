@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/anadolu-otoyolunda-tanker-alev-alev-yandi-istanbul-istikameti-ulasima-kapatildi-h1589080",
    "https://www.ensonhaber.com/antalyada-guvenlik-kamerasina-yardim-isareti-yapan-cocugun-bulunmasi-icin-sorusturma-basla-h1589081",
    "https://www.ensonhaber.com/mardin-1969-spor-sariyer-maci-ertelendi-h1589082",
    "https://www.ensonhaber.com/corumda-surucu-direksiyon-hakimiyetini-kaybetti-arac-takla-atti-h1589083",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/akademiye-alinacak-15-bin-ogretmen-adayi-icin-basvurular-basladi-h1589575",
    "https://www.ensonhaber.com/sanliurfa-merkezli-yasa-disi-bahis-operasyonu-34-supheli-yakalandi-h1589576",
    "https://www.ensonhaber.com/zonguldakta-dev-dalgalar-7-metrelik-istinat-duvarini-asti-h1589577",
-   "https://www.ensonhaber.com/antalyada-5-milyon-liralik-dolandiricilik-operasyonu-13-supheli-yakalandi-h1589578"
+   "https://www.ensonhaber.com/antalyada-5-milyon-liralik-dolandiricilik-operasyonu-13-supheli-yakalandi-h1589578",
+   "https://www.ensonhaber.com/fenerbahcenin-rakibi-lask-linze-yakindan-bakalim-h1589579"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682994-yarin-icin-ilk-kar-tatili-haberi-geldi",
-   "https://spor.haber7.com/birinci-lig/haber/3682995-1-lig-ekibi-99-gun-sonra-evinde-kaybetti",
-   "https://www.haber7.com/guncel/haber/3682990-kabine-toplantisi-sona-erdi-cumhurbaskani-erdogan-aciklama-yapiyor",
-   "https://www.haber7.com/guncel/haber/3682996-sobaya-benzin-doken-isci-alev-alev-yandi-dehset-anlari-kamerada",
-   "https://spor.haber7.com/super-lig/haber/3682997-maca-saatler-kala-schreudere-annesinden-kotu-haber-saha-kenarinda-olmayacak",
-   "https://www.haber7.com/guncel/haber/3682994-egitime-kar-engeli-yarin-icin-tatil-haberleri-pes-pese-geldi",
    "https://spor.haber7.com/super-lig/haber/3682998-2-hafta-once-goreve-gelmisti-super-lig-ekibinde-surpriz-istifa",
    "https://www.haber7.com/guncel/haber/3682999-bakan-fidan-irak-devlet-bakani-agaoglu-ile-bir-araya-geldi",
    "https://spor.haber7.com/futbol/haber/3683000-uefadan-hamit-altintopa-gorev-sikeyle-mucadele-edecek",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/dunya/haber/3683438-bagdattan-kritik-imza-kalkinma-yoluna-ulusal-guvenlik-zirhi",
    "https://spor.haber7.com/spor/haber/3683439-yunan-polisinden-galatasaray-taraftarina-coplu-saldiri-o-anlar-kamerada",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683440-saha-ringe-dondu-galatasaray-maci-yunan-basinini-cildirtti",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683440-saha-ringe-dondu-aek-galatasaray-maci-yunan-basininda-ses-getirdi"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683440-saha-ringe-dondu-aek-galatasaray-maci-yunan-basininda-ses-getirdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-asgari-ucrette-ilk-toplanti-sona-erdi-iste-gundemdeki-konular",
+   "https://www.haber7.com/medya/haber/3683441-kalbim-sana-emanette-diaz-ve-ikbal-evleniyor-sorunlari-nasil-cozecek",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683442-galatasarayin-sampiyonlar-ligi-geliri-guncellendi",
+   "https://www.haber7.com/medya/haber/3683443-bilmezler-ki-kalbimdesinde-malininin-itirafi-bu-gercek-neleri-degistirecek",
+   "https://www.haber7.com/siyaset/haber/3683444-ozgur-ozele-adaylik-yolunda-buyuk-darbe-3-isim-alternatif-oldu",
+   "https://www.haber7.com/medya/haber/3683445-gelinde-iremin-plani-cihan-buyuk-bir-hata-yaptigini-fark-ediyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2077,8 +2077,6 @@
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-deli-hikmet-i-erdem-erguney-odul-toreninde-ortaya-cikti-130100608659"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/sislide-otomobil-ile-ozel-halk-otobusu-carpisti-yaralilari-var-1110763046.html",
-   "https://anlatilaninotesi.com.tr/20261202/ak-parti-siyasi-ve-hukuki-isler-baskanligi-gorevine-haydar-ali-yildiz-getirildi-1110763771.html",
    "https://anlatilaninotesi.com.tr/20261202/chpli-cevdet-akay-fondaki-kamu-kurumlarinin-kara-kutusu-takasbanktir-1110763921.html",
    "https://anlatilaninotesi.com.tr/20261202/son-dakika-haberleri-abdnin-new-jersey-eyaletinde-silahli-saldirgan-2-cocuk-ve-1-polis-memurunu-oldurdu-1110764739.html",
    "https://anlatilaninotesi.com.tr/20261202/misirli-uzman-putinin-mesaji-oncelikle-kuresel-guneye-yonelik-1110764954.html",
@@ -2576,7 +2574,9 @@
    "https://anlatilaninotesi.com.tr/20261209/ingilterede-16-yas-altina-sosyal-medya-siniri-geliyor-tarih-belli-oldu-1110908226.html",
    "https://anlatilaninotesi.com.tr/20261209/hastaneye-basvurdu-yuzde-90-gorme-kaybi-yasadigini-iddia-etti-doktor-hakkinda-sorusturma-izni-1110908382.html",
    "https://anlatilaninotesi.com.tr/20261209/abden-cinle-olasi-ticaret-savasi-icin-acil-durdurma-dugmesi-hazirligi-1110909089.html",
-   "https://anlatilaninotesi.com.tr/20261209/evinizin-ya-da-is-yerinizin-onune-duba-ya-saksi--koyuyorsaniz-dikkat-hapis-cezasi-bile-1110909228.html"
+   "https://anlatilaninotesi.com.tr/20261209/evinizin-ya-da-is-yerinizin-onune-duba-ya-saksi--koyuyorsaniz-dikkat-hapis-cezasi-bile-1110909228.html",
+   "https://anlatilaninotesi.com.tr/20261209/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1050den-fazla-asker-kaybetti-1110909937.html",
+   "https://anlatilaninotesi.com.tr/20261209/son-dakika-haberleri-israil-meclisi-netanyahunun-yargi-duzenlemesinin-kilit-ayagini-iptal-etti-1110909594.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2651,11 +2651,6 @@
   ]
  },
  "recent_titles": [
-  "ilkokuldan profesyonel mutfağa genç şefler için erzurumdaki yeni eğitim modeli",
-  "zonguldakta 78 yaşındaki kadının otobüsün altında kalarak öldüğü anlar ortaya çıktı",
-  "vahe kılıçarslan kızı audrean evlendi kanadadaki düğünden ilk kare",
-  "kimlikten savunmaya kadar her alanda kullanılacak 2027de üretim başlıyor",
-  "araç kiralamada yeni dönem 1 ocakta başlayacak",
   "bakım evindeki skandal sonucu hayatını kaybeden umutun babası boynundan bağlamışlar",
   "oğlunun kahreden görüntülerini izleyen acılı baba ilk kez konuştu",
   "kayseri büyükşehirden merkez ve kırsalda kış mesaisi",
@@ -4150,6 +4145,11 @@
   "galatasarayın şampiyonlar ligi geliri güncellendi",
   "bilmezler ki kalbimdesinde malininin itirafı bu gerçek neleri değiştirecek",
   "özgür özele adaylık yolunda büyük darbe 3 isim alternatif oldu",
-  "antalyada 5 milyon liralık dolandırıcılık operasyonu 13 şüpheli yakalandı"
+  "antalyada 5 milyon liralık dolandırıcılık operasyonu 13 şüpheli yakalandı",
+  "gelinde iremin planı cihan büyük bir hata yaptığını fark ediyor",
+  "fenerbahçenin rakibi lask linze yakından bakalım",
+  "zelensky trump ukraynanın savaşı kazanmasını istemiyor",
+  "aydında havalar soğudu ıspanağa olan ilgi arttı",
+  "israil meclisi netanyahunun yargı düzenlemesinin kilit ayağını iptal etti"
  ]
 }
