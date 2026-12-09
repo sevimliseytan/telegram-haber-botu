@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bu-bahar-baska-bahar-h1589015",
-   "https://www.ensonhaber.com/eskisehirde-gasbettikleri-cep-telefonundaki-bankacilik-uygulamasiyla-442-bin-lira-harcadil-h1589016",
    "https://www.ensonhaber.com/cia-direktoru-ratcliffe-ukrayna-kisi-atlatirsa-putin-masaya-oturmak-zorunda-kalabilir-h1589017",
    "https://www.ensonhaber.com/sivasta-buzlanma-kayan-otomobil-tunel-cikisinda-menfeze-uctu-h1589018",
    "https://www.ensonhaber.com/microsoft-2026da-alti-urune-veda-etti-listede-windows-office-ve-xbox-da-var-h1589019",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/susuz-yaz-3-bolum-fragmani-osman-koyune-donuyor-geliyorum-baharim-h1589511",
    "https://www.ensonhaber.com/hatayda-santiyeden-250-bin-tllik-kablo-calan-17-yasinda-42-suc-kayitli-hirsiz-yakalandi-h1589512",
    "https://www.ensonhaber.com/bitliste-catilardaki-karlar-dustu-h1589513",
-   "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-56685-h1589514"
+   "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-56685-h1589514",
+   "https://www.ensonhaber.com/azerbaycanda-muhalefet-liderine-17-yil-hapis-cezasi-h1589515",
+   "https://www.ensonhaber.com/bursada-kazada-baba-ve-oglu-yaralandi-h1589516"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682927-izmirin-deprem-haritasi-sekilleniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682930-rusyaya-en-cok-borcu-olan-ulkeler-aciklandi-iste-listede-yer-alan-ulkeler",
    "https://spor.haber7.com/milli-takim/haber/3682931-a-milli-takimin-euro-2028-elemeleri-fiksturu-aciklandi",
    "https://www.haber7.com/3sayfa/haber/3682932-istanbulda-masaj-salonlarina-fuhus-operasyonu-21-gozalti",
    "https://www.haber7.com/dunya/haber/3682933-yapay-zekadan-gazze-sansuru-buna-cevap-vermiyorum",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683379-hollandaya-bir-adim-daha-yaklastik-galatasaraydan-ulke-puanina-kritik-katki",
    "https://spor.haber7.com/basketbol/haber/3683381-cumhurbaskanligi-kupasi-sahibini-bu-aksam-bulacak-fenerbahce-galatasaray",
    "https://spor.haber7.com/spor/haber/3683382-yunanistanin-ayasofya-provokasyonuna-trt-spikerinden-tokat-gibi-yanit",
-   "https://www.haber7.com/dunya/haber/3683383-yunanistandan-turkiye-gercegini-itiraf-ettiler-zaman-onlarin-lehine-isliyor"
+   "https://www.haber7.com/dunya/haber/3683383-yunanistandan-turkiye-gercegini-itiraf-ettiler-zaman-onlarin-lehine-isliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683384-borsa-gune-dususle-basladi",
+   "https://www.haber7.com/guncel/haber/3683385-rizede-yurekler-agza-geldi-yokustan-kayan-otomobil-dereye-dustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2643,12 +2643,6 @@
   ]
  },
  "recent_titles": [
-  "sahne haberleri kızdırdı aleyna kalaycıoğlundan açıklama var",
-  "abd ordusu kendi uçağını vurduğunu açıkladı",
-  "kayseride komşu dükkanlara ateş açıldı",
-  "meteorolojiden yoğun kar ve fırtına uyarısı 90 kmyi bulacak",
-  "istanbul valiliği açıkladı iki ilçede okullar kar nedeniyle tatil edildi",
-  "şarkıcı laraya artık kıyafetleri olmuyor 14 kilo verdi",
   "6 aralıkta masterchefte elenen isim burçin mi ayşe mi seyirci sitem etti",
   "istanbulda fırtına engeli hava muhalefeti nedeniyle bazı seferler iptal edildi",
   "aksarayda kavga edip ateş açan şüpheliler polis gelince kaçtı",
@@ -4142,6 +4136,12 @@
   "zaharova görüşme dökümünün sızmasından macronun kendisi sorumlu",
   "yunanistandan türkiye gerçeğini itiraf ettiler zaman onların lehine işliyor",
   "küresel piyasalar fedin faiz kararına odaklandı",
-  "azerbaycanda muhalefet liderine 17 yıl hapis cezası"
+  "azerbaycanda muhalefet liderine 17 yıl hapis cezası",
+  "rizede yürekler ağza geldi yokuştan kayan otomobil dereye düştü",
+  "türk kahve zincirine baeli ortak yüzde 70i satıldı",
+  "türkiyede yılın 11 ayında 53 ilin ihracatı arttı",
+  "bursada kazada baba ve oğlu yaralandı",
+  "lask hangi ülkenin takımı hangi ligde oynuyor işte başarıları",
+  "azerbaycanlı spikerin aekyla ilgili yaptığı yorum gündem oldu"
  ]
 }
