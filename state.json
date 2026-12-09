@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vedat-isikhandan-asgari-ucret-aciklamasi-tum-taraflari-davet-ettik-h1589223",
    "https://www.ensonhaber.com/erzurum-ve-cevresi-icin-yogun-kar-yagisi-uyarisi-h1589224",
    "https://www.ensonhaber.com/canakkalede-kadinlar-yapay-zeka-yuzunden-sac-saca-bas-basa-kavga-etti-h1589225",
    "https://www.ensonhaber.com/nissan-nx7-tanitildi-1666-km-menzili-ve-fiyatiyla-dikkat-cekiyor-h1589226",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/thomas-reis-adim-adim-ilerlemeyi-tercih-ediyorum-h1589718",
    "https://www.ensonhaber.com/ernest-muciden-avrupada-final-mesaji-birbirimize-inaniyoruz-h1589719",
    "https://www.ensonhaber.com/kuveti-su-yerine-petrolle-dolduruyorlar-10-dakika-durup-dus-aliyorlar-h1589720",
-   "https://www.ensonhaber.com/cumhurbaskani-erdoganda-iki-onemli-telefon-gorusmesi-h1589721"
+   "https://www.ensonhaber.com/cumhurbaskani-erdoganda-iki-onemli-telefon-gorusmesi-h1589721",
+   "https://www.ensonhaber.com/ayak-bilegi-kirilan-emmanuel-agbadou-ameliyat-oldu-h1589722"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3683096-fiat-fastback-ve-grizzly-icin-test-surusu-firsati-iste-fiyatlari-ve-kampanya-detaylari",
-   "https://www.haber7.com/medya/haber/3683099-evlilikte-para-sorumluluk-ve-beklentilerin-iliskileri-nasil-etkiledigi-ulkede-hayatta",
-   "https://www.haber7.com/guncel/haber/3683097-son-dakika-gazeteci-veyis-ates-hakkinda-flas-gelisme",
    "https://www.haber7.com/guncel/haber/3683101-calinti-motosiklet-iddiasi-kanli-bitti-arkadan-carptigi-surucu-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3683100-evde-cikan-yanginda-olenlerin-sayisi-3-oldu",
    "https://spor.haber7.com/galatasaray/haber/3683102-okan-buruk-konusurken-kahkaha-atti-provoke-eden-aekdan-cikti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3683543-mekkede-40-yil-mahsur-kalmisti-ali-baybasa-anlamli-ziyaret",
    "https://www.haber7.com/dunya/haber/3683540-gta-6yi-tum-ulkede-yasakladilar-cezasi-20-bin-dolar-sebebi-begeni-topladi",
    "https://www.haber7.com/dunya/haber/3683540-gta-6yi-tum-ulkede-yasakladilar-cezasi-20-bin-dolar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683544-ticaret-bakanligi-11-ayda-440-binden-fazla-firma-ve-516-milyon-urun-denetledi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683544-ticaret-bakanligi-11-ayda-440-binden-fazla-firma-ve-516-milyon-urun-denetledi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683545-abd-kongresinde-hukumetin-kapanmasini-onlemek-icin-kisa-vadeli-butce-tasarilari-sunuldu",
+   "https://www.haber7.com/guncel/haber/3683546-cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu",
+   "https://spor.haber7.com/besiktas/haber/3683547-besiktas-yildiz-oyuncunun-ameliyat-oldugunu-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2665,9 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "daikin türkiye yetkili servisler zirvesini kktcde gerçekleştirdi",
-  "imamoğlunun ikinci sahte diplomasını ilk tanıyan belli oldu wikipedia",
-  "appledan kötü haber iphone 18 üretimi gecikecek",
   "jordan pickforda dikkatsiz sürüş cezası",
   "malatyada şarampole yuvarlanan hafif ticari araçtaki 2 kişi yaralandı",
   "türkiye ve yunanistan arasında siyasi diyalog toplantısı ankarada yapıldı",
@@ -4164,6 +4161,9 @@
   "zaharova abnin ukraynada cephe hattının donurulması önerileri kalıcı barış getirmez",
   "ticaret bakanlığı 11 ayda 440 binden fazla firma ve 516 milyon ürün denetledi",
   "abd kongresinde hükümetin kapanmasını önlemek için kısa vadeli bütçe tasarıları sunuldu",
-  "cumhurbaşkanı erdoğandan erol sayanın ailesine başsağlığı telefonu"
+  "cumhurbaşkanı erdoğandan erol sayanın ailesine başsağlığı telefonu",
+  "beşiktaş yıldız oyuncunun ameliyat olduğunu açıkladı",
+  "fenerbahçe tarfingalatasaray çağdaş faktoring  canli",
+  "ayak bileği kırılan emmanuel agbadou ameliyat oldu"
  ]
 }
