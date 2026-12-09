@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasaray-devler-liginde-bir-ilki-basarmaya-cok-yakin-h1588991",
-   "https://www.ensonhaber.com/turkiyeden-2-ekibin-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor-h1588992",
-   "https://www.ensonhaber.com/volkan-demirel-gaziantep-fkda-kariyerinin-en-kotu-baslangicini-yapti-h1588993",
-   "https://www.ensonhaber.com/gazzede-son-bes-gunde-144-bin-filistinli-siddetli-yagis-ve-firtinadan-etkilendi-h1588994",
-   "https://www.ensonhaber.com/istanbulda-seyir-halindeki-aracta-yangin-cikti-h1588995",
    "https://www.ensonhaber.com/bursaspor-kelechi-iheanacho-ile-zirve-yolculugunu-surduruyor-h1588996",
    "https://www.ensonhaber.com/barcelona-ispanyada-farki-8-puana-cikardi-h1588997",
    "https://www.ensonhaber.com/trabzonspor-thomas-reis-ile-iddiali-duruma-geldi-h1588998",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/regaip-kandili-orucu-persembe-mi-cuma-mi-tutulur-diyanetin-aciklamasi-h1589487",
    "https://www.ensonhaber.com/mersinde-sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-h1589488",
    "https://www.ensonhaber.com/hastane-paylasimiyla-sasirtti-turabi-camkirandan-survivor-2027-aciklamasi-h1589489",
-   "https://www.ensonhaber.com/yunan-polisi-galatasaray-taraftarina-saldirdi-h1589490"
+   "https://www.ensonhaber.com/yunan-polisi-galatasaray-taraftarina-saldirdi-h1589490",
+   "https://www.ensonhaber.com/altin-2026da-hem-rekora-hem-de-cokuse-sahne-oldu-h1589491",
+   "https://www.ensonhaber.com/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-acikladi-h1589492",
+   "https://www.ensonhaber.com/karsta-torbaci-operasyonu-elektrik-fisinden-uyusturucu-cikti-h1589493",
+   "https://www.ensonhaber.com/son-dakika-turk-is-asgari-ucret-tespit-komisyonuna-katilmayacak-h1589494",
+   "https://www.ensonhaber.com/cin-tehlikeli-gorevler-icin-gelistirdigi-insansi-robotu-tanitti-yerde-surunebiliyor-h1589495"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682897-arnavutkoyde-karla-mucadele-seferberligi-600-personel-110-arac-sahada",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682896-uc-farkli-meslek-tek-bir-tutku-gokyuzunde-pilot-rallide-yarisci-sanayide-usta",
-   "https://www.haber7.com/guncel/haber/3682899-malatyada-esnaf-lokantasinda-patlama-3-yarali",
    "https://www.haber7.com/guncel/haber/3682900-youtuber-yalaniyla-telefon-calip-442-bin-liralik-harcama-yaptilar-2-tutuklama",
    "https://www.haber7.com/dunya/haber/3682901-rusyadan-ukrayna-aciklamasi-sanayi-tesisi-ve-bir-gemi-hedef-alindi",
    "https://www.haber7.com/dunya/haber/3682904-tahran-duyurdu-abd-ihasi-dusuruldu",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683358-kanarya-rekor-kirmak-icin-sahada-lask-linz-fenerbahce-muhtemel-11ler",
    "https://www.haber7.com/guncel/haber/3683360-yeni-bir-sevr-kusatmasi-mi",
    "https://www.haber7.com/guncel/haber/3683359-bazi-valilerimiz-neden-bu-kadar-pr-yapma-ihtiyaci-hissetti-ki",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683364-dolar-ve-euroda-gunun-ilk-fiyatlari-iste-guncel-rakamlar"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683364-dolar-ve-euroda-gunun-ilk-fiyatlari-iste-guncel-rakamlar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683363-piyasalar-nefesini-tuttu-fedin-faiz-karari-bugun-altinda-iki-kritik-senaryo",
+   "https://spor.haber7.com/galatasaray/haber/3683365-sinir-bozan-puan-kaybi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683366-tuketicilerin-hak-arama-cilesine-kesin-cozum"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2070,7 +2070,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-150-bolum-2-fragmani-seyir-zevki-vermiyor-130100608635"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/rus-basmuzakereci-medinskiy-rusya-esir-takasi-icin-ukraynadan-rus-askerlerinin-listelerini-hala-1110753924.html",
    "https://anlatilaninotesi.com.tr/20261202/soba-faciasi-anne-baba-ve-kizlari-hayatini-kaybetti-1110754299.html",
    "https://anlatilaninotesi.com.tr/20261202/almanyada-cocuklari-hedef-alan-cevrimici-agin-lideri-oldugundan-suphelenilen-kisi-gozaltina-alindi-1110754956.html",
    "https://anlatilaninotesi.com.tr/20261202/sofralardaki-gizli-tehlike-bir-aileyi-yogun-bakimlik-etti-1110755326.html",
@@ -2569,7 +2568,8 @@
    "https://anlatilaninotesi.com.tr/20261209/yolcu-ucaklari-kuslar-gibi-ucacak-havacilikta-yeni-donem-1110904216.html",
    "https://anlatilaninotesi.com.tr/20261209/kremlin-abdli-gazeteciler-putinin-basin-toplantisina-katilmaktan-vazgecti-1110904494.html",
    "https://anlatilaninotesi.com.tr/20261209/fsb-ukraynanin-rusyadan-mi-8-askeri-helikopteri-kacirma-operasyonunu-engelledi-1110904639.html",
-   "https://anlatilaninotesi.com.tr/20261209/anayasa-mahkemesi-bugun-baskanini-sececek-1110904768.html"
+   "https://anlatilaninotesi.com.tr/20261209/anayasa-mahkemesi-bugun-baskanini-sececek-1110904768.html",
+   "https://anlatilaninotesi.com.tr/20261209/ergun-atalay-acikladi-turk-is-asgari-ucret-toplantisina-katilacak-mi-1110904986.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2642,11 +2642,6 @@
   ]
  },
  "recent_titles": [
-  "özel bakım merkezinde ihmal iddiası tekerlekli sandalyeye bağlanan umut hayatını kaybetti",
-  "abd hükümetine ait uçağın moskovaya indiği iddiası",
-  "leverkusenbeşiktaş maçı sosyal medyada başladı 2 takımın atışması gündem oldu",
-  "abd hürmüz boğazında kendi f16 savaş uçağını vurdu",
-  "zaharova dört avrupa ülkesinden gelen ateşkes çağrısını yorumladı başka bir performans",
   "izmir 54 asliye ceza mahkemesi hakimliği",
   "hınıs asliye hukuk mahkemesi",
   "bozkır 2 asliye hukuk mahkemesi hakimliği",
@@ -4141,6 +4136,11 @@
   "yeni corolla elektrikli mi olacak toyota kararını açıkladı",
   "karsta torbacı operasyonu elektrik fişinden uyuşturucu çıktı",
   "son dakika türkiş asgari ücret tespit komisyonuna katılmayacak",
-  "kızılcık şerbeti 150 bölüm 2 fragmanı seyir zevki vermiyor"
+  "kızılcık şerbeti 150 bölüm 2 fragmanı seyir zevki vermiyor",
+  "tüketicilerin hak arama çilesine kesin çözüm",
+  "çin tehlikeli görevler için geliştirdiği insansı robotu tanıttı yerde sürünebiliyor",
+  "istanbul ve antalyada suç örgütüne operasyon 3 gözaltı",
+  "ergün atalay açıkladı türkiş asgari ücret toplantısına katılacak mı",
+  "uzayın derinliklerinde yeni keşif güneş sisteminin sınırında gizemli yapı tespit edildi"
  ]
 }
