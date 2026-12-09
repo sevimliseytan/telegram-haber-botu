@@ -253,13 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dagin-uzerine-145-metrelik-celik-kopru-kurdular-topragi-alttan-isitiyor-h1589189",
-   "https://www.ensonhaber.com/chatgptnin-yeni-mobil-arayuzu-tepki-cekti-sohbet-dugmesi-geri-gelebilir-h1589190",
-   "https://www.ensonhaber.com/openai-arastirmacisi-istifa-etti-hedefi-insan-zekasini-yapay-zekanin-otesine-tasimak-h1589191",
-   "https://www.ensonhaber.com/turkiye-genelinde-kar-yagisi-ve-soguk-hava-etkili-olacak-h1589192",
-   "https://www.ensonhaber.com/bitliste-karda-mahsur-kalan-ogrenciler-ekiplerin-calismasiyla-kurtarildi-h1589193",
-   "https://www.ensonhaber.com/bartinda-maden-ocaginda-parlama-meydana-geldi-h1589195",
-   "https://www.ensonhaber.com/anayasa-mahkemesi-yarin-baskanlik-secimi-icin-toplanacak-h1589194",
    "https://www.ensonhaber.com/covid-19un-yeni-varyanti-perijove-24-ulkede-tespit-edildi-h1589196",
    "https://www.ensonhaber.com/gazzedeki-cadirda-kalan-kiz-cocugunun-sogukla-mucadelesi-yurek-burktu-h1589197",
    "https://www.ensonhaber.com/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-sonrasi-kapatildi-h1589198",
@@ -752,7 +745,14 @@
    "https://www.ensonhaber.com/samsunda-11-yasindaki-cocuk-evde-hayatini-kaybetmis-halde-bulundu-h1589684",
    "https://www.ensonhaber.com/manisada-epilepsi-nobeti-geciren-surucu-kaza-yapti-1-yarali-h1589685",
    "https://www.ensonhaber.com/super-ligden-9-kulup-pfdkya-sevk-edildi-42399-h1589686",
-   "https://www.ensonhaber.com/galatasaray-divan-kurulunda-gerginlik-bana-kimse-manipulasyon-yapiyorsun-diyemez-h1589687"
+   "https://www.ensonhaber.com/galatasaray-divan-kurulunda-gerginlik-bana-kimse-manipulasyon-yapiyorsun-diyemez-h1589687",
+   "https://www.ensonhaber.com/sivasspor-musah-muhammed-ile-yollari-ayirdi-h1589688",
+   "https://www.ensonhaber.com/amasyada-27-duzensiz-gocmen-yakalandi-4-gozalti-h1589689",
+   "https://www.ensonhaber.com/uefa-avrupa-liginde-6-hafta-maclari-oynanacak-91541-h1589690",
+   "https://www.ensonhaber.com/uefa-konferans-liginde-5-hafta-maclari-yapilacak-h1589691",
+   "https://www.ensonhaber.com/besiktas-avrupada-270-kez-sahaya-cikacak-h1589692",
+   "https://www.ensonhaber.com/trabzonspor-avrupa-kupalarinda-162-macina-cikacak-h1589693",
+   "https://www.ensonhaber.com/euroleaguede-16-hafta-heyecani-baslayacak-h1589694"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683084-michael-jacksonin-efsanevi-thriller-ceketi-rekor-fiyata-satildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683086-2027-asgari-ucretinde-uc-farkli-senaryo-milyonlarin-gozu-yarinki-toplantida",
    "https://www.haber7.com/seyahat/haber/3683085-kastamonuda-masalsi-manzara-kar-ve-sis-bulutlarinin-birlesimi-buyuledi",
    "https://www.haber7.com/guncel/haber/3683087-iki-yil-oldu-iste-esed-rejiminin-sednaya-hapishanesinde-uyguladigi-iskence-yontemleri",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683529-iranda-dogal-gaz-darbogazinda-kritik-nokta-gerceklesirse-abdnin-plani-bosa-cikacak",
    "https://spor.haber7.com/fenerbahce/haber/3683530-fenerbahce-genclik-liginde-dagildi-25-gol-yiyip-6da-0-yapti",
    "https://www.haber7.com/guncel/haber/3683531-10-cocuk-yapana-togg-sozu-vermisti-kumrulu-annelere-1-milyon-150-bin-tl-yardim",
-   "https://spor.haber7.com/spor/haber/3683533-baskan-ozbek-aek-macindaki-hakeme-ates-puskurdu"
+   "https://spor.haber7.com/spor/haber/3683533-baskan-ozbek-aek-macindaki-hakeme-ates-puskurdu",
+   "https://www.haber7.com/guncel/haber/3683532-son-dakika-istanbulda-5-katli-bir-binada-kismi-cokme-35-kisi-kurtarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2664,8 +2664,6 @@
   ]
  },
  "recent_titles": [
-  "içişleri bakanı çiftçiden şebiarus paylaşımı",
-  "konyada bakımevinde hayatını kaybeden umutun annesiyle duygulandıran görüntüleri",
   "beşiktaşa amir murillo ve dusan vlahovicten kötü haber",
   "avrupa için geliştirilen hongqi ehs4 tanıtıldı işte menzili ve özellikleri",
   "hakan fidan irak başbakanı zeydi ile görüştü",
@@ -4163,6 +4161,8 @@
   "uefa avrupa liginde 6 hafta maçları oynanacak",
   "uefa konferans liginde 5 hafta maçları yapılacak",
   "beşiktaş avrupada 270 kez sahaya çıkacak",
-  "trabzonspor avrupa kupalarında 162 maçına çıkacak"
+  "trabzonspor avrupa kupalarında 162 maçına çıkacak",
+  "son dakika istanbulda 5 katlı bir binada kısmi çökme 35 kişi kurtarıldı",
+  "euroleaguede 16 hafta heyecanı başlayacak"
  ]
 }
