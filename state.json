@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bartinda-maden-ocaginda-patlama-iceride-kalan-isciler-var-h1589099",
-   "https://www.ensonhaber.com/serkan-kalemciler-medya-patronunun-diger-islerinin-onunu-acan-bir-araca-donusmemeli-h1589100",
-   "https://www.ensonhaber.com/abdullah-ozdemir-liderlikte-en-onemlisi-yarinin-hesabini-yapmamak-h1589101",
    "https://www.ensonhaber.com/konyada-16-yasindaki-umut-erolun-olumune-iliskin-sorusturmada-4-kisi-tutuklandi-h1589102",
    "https://www.ensonhaber.com/istanbul-valisi-davut-gul-okullar-yarin-tatil-degil-h1589103",
    "https://www.ensonhaber.com/gokyuzunde-kaptan-pilot-yeryuzunde-ralli-tutkunu-h1589104",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/turk-kahve-zinciri-espressolabin-hisseleri-103-milyon-dolara-satildi-h1589594",
    "https://www.ensonhaber.com/erzurumda-babasini-kazada-kaybeden-genc-surucunun-serbest-birakilmasina-tepkili-h1589595",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-yol-arkadasimdi-vefasini-15-temmuzda-gosterdi-h1589596",
-   "https://www.ensonhaber.com/18-yil-sigortasiz-calistirilan-isciye-4-bin-660-gunluk-hizmet-tespiti-h1589597"
+   "https://www.ensonhaber.com/18-yil-sigortasiz-calistirilan-isciye-4-bin-660-gunluk-hizmet-tespiti-h1589597",
+   "https://www.ensonhaber.com/az-konusuyorlar-ayrintilari-kacirmiyorlar-astrolojiye-gore-en-gozlemci-3-burc-h1589598",
+   "https://www.ensonhaber.com/burak-bulutun-eski-hali-ortaya-cikti-yillar-oncek-hali-sasirtti-h1589599",
+   "https://www.ensonhaber.com/elazigda-kayip-kuzenler-davasi-savcidan-tore-saikiyle-cinayet-talebi-h1589600"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3683002-kasimpasa-goztepe-canli",
    "https://www.haber7.com/guncel/haber/3682999-bakan-fidandan-irakta-pes-pese-kritik-bulusma",
    "https://www.haber7.com/siyaset/haber/3683009-baskan-erdogandan-muhalefete-s-400-tepkisi",
    "https://www.haber7.com/guncel/haber/3683007-bartinda-maden-ocagina-patlama-14-isci-kurtarildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenaze-torenine-konusuyor",
    "https://www.haber7.com/dunya/haber/3683450-eski-abd-disisleri-bakani-rice-cin-olmadan-f-35-savas-ucagini-uretemiyoruz",
    "https://www.haber7.com/yasam/haber/3683451-45-dakika-yapin-bunama-riskini-50-dusuruyor-denemeyen-kalmadi",
-   "https://spor.haber7.com/super-lig/haber/3683452-super-ligde-eyupspor-galatasaray-macinin-stadi-degisti"
+   "https://spor.haber7.com/super-lig/haber/3683452-super-ligde-eyupspor-galatasaray-macinin-stadi-degisti",
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenazede-gozyaslarini-tutamadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2652,10 +2652,6 @@
   ]
  },
  "recent_titles": [
-  "mussolininin torunu gol attı lazio taraftarı nazi selamı verdi",
-  "cevdet yılmaz 2027 yılı bütçesi dayanıklılık refah ve dönüşüm bütçesidir",
-  "istanbula kar yağdı araçlar yolda kaldı",
-  "eşref tek daha başlamadan transferi yaptı güller ve günahların avukatı geliyor",
   "alman istihbaratı rusyadaki askeri hedeflerin koordinatlarını ukraynaya iletmeyi planlıyor",
   "atinada anma yürüyüşü çok sayıda gözaltı",
   "batının asırlık jeopolitik oyunu rusyaya bozkır türkiyeye dış kapı",
@@ -4151,6 +4147,10 @@
   "israil basınında tb2 ve akıncı endişesi alışılmadık deney",
   "18 yıl sigortasız çalıştırılan işçiye 4 bin 660 günlük hizmet tespiti",
   "az konuşuyorlar ayrıntıları kaçırmıyorlar astrolojiye göre en gözlemci 3 burç",
-  "burak bulutun eski hali ortaya çıktı yıllar öncek hali şaşırttı"
+  "burak bulutun eski hali ortaya çıktı yıllar öncek hali şaşırttı",
+  "bekir bozdağa veda cumhurbaşkanı erdoğan cenazede gözyaşlarını tutamadı",
+  "35 saatten 2 saate düşecek iki şehir arasına 127 kilometrelik yeni yol",
+  "elazığda kayıp kuzenler davası savcıdan töre saikiyle cinayet talebi",
+  "sürücülere buzlu yollarda hayat kurtaran tavsiyeler"
  ]
 }
