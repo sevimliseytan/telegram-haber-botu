@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gokyuzunde-kaptan-pilot-yeryuzunde-ralli-tutkunu-h1589104",
-   "https://www.ensonhaber.com/bingol-mus-kara-yolunda-otobus-ile-minibus-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1589105",
-   "https://www.ensonhaber.com/aek-teknik-direktoru-nikolic-galatasaray-cok-guclu-bir-takim-h1589106",
    "https://www.ensonhaber.com/ogrenci-ve-velilerin-gozu-kar-tatili-haberlerinde-valilikler-duyurmaya-basladi-h1589107",
    "https://www.ensonhaber.com/okan-buruktan-aek-aciklamasi-milli-mac-havasina-donusturulmeye-calisildigini-goruyoruz-h1589108",
    "https://www.ensonhaber.com/turk-musikisinin-usta-bestekari-erol-sayan-hayatini-kaybetti-h1589109",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/burak-bulutun-eski-hali-ortaya-cikti-yillar-oncek-hali-sasirtti-h1589599",
    "https://www.ensonhaber.com/elazigda-kayip-kuzenler-davasi-savcidan-tore-saikiyle-cinayet-talebi-h1589600",
    "https://www.ensonhaber.com/suruculere-buzlu-yollarda-hayat-kurtaran-tavsiyeler-h1589601",
-   "https://www.ensonhaber.com/emekli-duzenlemesi-yeni-yilin-ilk-haftasi-meclise-sunulacak-h1589602"
+   "https://www.ensonhaber.com/emekli-duzenlemesi-yeni-yilin-ilk-haftasi-meclise-sunulacak-h1589602",
+   "https://www.ensonhaber.com/eskisehirde-3-kisinin-oldugu-kazada-surucunun-cezasi-13-yildan-66-yila-cikarildi-h1589603",
+   "https://www.ensonhaber.com/besiktasta-leverkusen-maci-hazirliklari-tamamlandi-h1589604",
+   "https://www.ensonhaber.com/nba-kupasinda-finalin-adi-boston-celtics-san-antonio-spurs-oldu-h1589605"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683013-wall-streette-yeni-donem-artik-23-saat-acik-olacak",
    "https://spor.haber7.com/futbol/haber/3683012-hedefinde-tek-bir-yer-var-mauro-icardi-5-teklifi-reddetti",
    "https://www.haber7.com/guncel/haber/3683014-bakan-gurlekten-konyadaki-skandala-iliskin-son-dakika-aciklamasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683015-tzob-baskanindan-zeytin-ve-zeytinyagi-market-fiyatlarina-tepki",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683454-35-saatten-2-saate-dusecek-iki-sehir-arasina-127-kilometrelik-yeni-yol",
    "https://spor.haber7.com/besiktas/haber/3683455-besiktasta-vlahovic-icin-ayrilik-iddialarina-olay-yanit-market-mi-burasi",
    "https://www.haber7.com/guncel/haber/3683456-pendikte-kediye-tekme-atan-supheli-yakalandi",
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683457-besiktas-almanyada-sahne-alacak-iste-avrupa-liginde-6-haftanin-programi"
+   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683457-besiktas-almanyada-sahne-alacak-iste-avrupa-liginde-6-haftanin-programi",
+   "https://www.haber7.com/guncel/haber/3683456-pendikte-kediye-tekme-atan-adam-yakalandi-savunmasi-pes-dedirtti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2654,10 +2654,6 @@
   ]
  },
  "recent_titles": [
-  "her şeyi satıp ülkeyi terk ettiler aldıkları harabe servet kazandırdı",
-  "içişleri bakanlığı 1170 personel alımı başvuruları başladı başvuru nasıl yapılır şartlar neler",
-  "ak parti istanbul milletvekillerinden 3 ilçede esnaf ve vatandaş ziyareti",
-  "yunan korgeneral daskalakisten itiraf israil lobisi zayıfladı türk savunma sanayii devleşti",
   "asgari ücrette gözler çarşamba gününe çevrildi",
   "araç kiralamada yeni dönem depozito ve iptal şartları değişiyor",
   "antalyada 12 milyonluk dolandırıcılık operasyonunda şüpheli tutuklandı",
@@ -4153,6 +4149,10 @@
   "eskişehirde 3 kişinin öldüğü kazada sürücünün cezası 13 yıldan 66 yıla çıkarıldı",
   "adli kontrolle serbest kalmıştı izzet özilhanın uyuşturucu test sonucu çıktı",
   "istanbulçanakkale arası 2 saate düşecek bakan uraloğlu yeni otoyolun detaylarını açıkladı",
-  "bakan çiftçiye çakarlı araçlar için çağrı"
+  "bakan çiftçiye çakarlı araçlar için çağrı",
+  "pendikte kediye tekme atan adam yakalandı savunması pes dedirtti",
+  "isınmak için denize girdiler antalyada karlı dağ manzarasında deniz keyfi",
+  "israilde yeni dönem için kritik gün eisenkotun güvenoyu sınavı yarın",
+  "nba kupasında finalin adı boston celtics  san antonio spurs oldu"
  ]
 }
