@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aksarayda-otomobilin-carptigi-yaya-metrelerce-savruldu-h1589132",
-   "https://www.ensonhaber.com/kayseride-mobilya-atolyesinde-yangin-12898-h1589133",
-   "https://www.ensonhaber.com/ankarada-calinan-motosikleti-gorunce-otomobille-carptilar-1-olu-h1589134",
-   "https://www.ensonhaber.com/istanbulda-balikcilarin-teknesi-alabora-oldu-1-olu-1-kayip-h1589135",
    "https://www.ensonhaber.com/trump-demokratlari-abd-askerlerini-cekmekle-tehdit-etti-h1589136",
    "https://www.ensonhaber.com/istanbulda-park-halindeki-araclara-silahli-saldiri-h1589137",
    "https://www.ensonhaber.com/kayseride-kamyonla-carpisan-otomobilin-surucusu-oldu-h1589138",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/irakta-gta-6-oyununa-yasak-getirildi-h1589627",
    "https://www.ensonhaber.com/vanda-kar-nedeniyle-ulasima-kapanan-yollar-aciliyor-h1589628",
    "https://www.ensonhaber.com/dursun-ozbek-galatasarayin-borcunu-acikladi-h1589629",
-   "https://www.ensonhaber.com/cope-gitmesin-diye-tuttular-4-yilda-beklemedikleri-bir-sey-oldu-deri-gorevi-goruyor-h1589630"
+   "https://www.ensonhaber.com/cope-gitmesin-diye-tuttular-4-yilda-beklemedikleri-bir-sey-oldu-deri-gorevi-goruyor-h1589630",
+   "https://www.ensonhaber.com/rolls-royce-spectre-airspeed-tanitildi-sadece-24-adet-uretilecek-h1589631",
+   "https://www.ensonhaber.com/asgari-ucrette-zam-senaryolari-isverene-maliyet-56-bin-lirayi-asabilir-h1589632",
+   "https://www.ensonhaber.com/kirmizi-bultenle-aranan-uyusturucu-taciri-istanbulda-yakalandi-h1589633",
+   "https://www.ensonhaber.com/karsta-5-yasindaki-cocuk-icin-ekipler-seferber-oldu-h1589634"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3683031-fenerbahceden-melissa-vargas-aciklamasi-iddialara-sert-tepki",
-   "https://www.haber7.com/guncel/haber/3683033-evinde-cikan-yangini-sondurmeye-calisirken-yaralandi",
-   "https://spor.haber7.com/super-lig/haber/3683034-stanimir-stoilov-beraberlik-gercekci-bir-sonuc",
    "https://www.haber7.com/resmi-ilanlar/haber/3682256-aksaray-sulh-hukuk-mahkemesi-hakimligi-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682265-antalya-24-asliye-ceza-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681988-espiye-sulh-hukuk-mahkemesi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683478-tarimsal-yatirimlar-organize-bolgelere-yonlendirilecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3683481-myk-110-kisilik-ulusal-teknik-uzman-havuzu-olusturacak",
    "https://www.haber7.com/3sayfa/haber/3683480-sariyerde-yilbasi-oncesi-uyusturucu-operasyonu-2-gozalti",
-   "https://www.haber7.com/guncel/haber/3683482-polisi-darbeden-supheli-hak-ettigi-sekilde-mahkemeye-sevk-edildi"
+   "https://www.haber7.com/guncel/haber/3683482-polisi-darbeden-supheli-hak-ettigi-sekilde-mahkemeye-sevk-edildi",
+   "https://www.haber7.com/guncel/haber/3683483-kirmizi-bultenle-araniyordu-ismail-harek-istanbulda-yakalandi",
+   "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
+   "https://www.haber7.com/guncel/haber/3683484-umutun-olumu-yasa-bogmustu-bakan-goktastan-81-ile-bakim-merkezi-talimati"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2082,7 +2082,6 @@
    "https://www.mynet.com/magazin/necati-akpinar-in-cenaze-toreninde-duygusal-anlar-ozge-ozacar-ve-berguzar-korel-gozyaslarini-tutamadi-130100608677"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/sislide-gocmen-kacakciligi-icin-estetik-operasyon-iddiasi-2-kisi-gozaltina-alindi-1110767910.html",
    "https://anlatilaninotesi.com.tr/20261202/konyanin-14-ilcesi-ile-farkli-bolgelerden-ilcelerde-egitime-1-gunluk-ara-1110768027.html",
    "https://anlatilaninotesi.com.tr/20261202/zaharovadan-macron-burnham-gorusmesinin-dokumune-tepki-sinirlari-asan-sovenizm-1110768385.html",
    "https://anlatilaninotesi.com.tr/20261202/spkden-fon-sorusturmasi-kapsaminda-dolandiricilik-uyarisi-1110768504.html",
@@ -2581,7 +2580,8 @@
    "https://anlatilaninotesi.com.tr/20261209/nariskin-abd-ile-istihbarat-duzeyindeki-temaslar-suruyor-1110914531.html",
    "https://anlatilaninotesi.com.tr/20261209/irakta-amac-israile-karsi-direnis-cephesinin-bertaraf-edilmesi-1110914654.html",
    "https://anlatilaninotesi.com.tr/20261209/hindistanda-nipah-virusu-salgini-400den-fazla-kisi-karantinaya-alindi-1110911875.html",
-   "https://anlatilaninotesi.com.tr/20261209/emekli-maasina-uc-kalemde-zam-formulu-masada-1110915098.html"
+   "https://anlatilaninotesi.com.tr/20261209/emekli-maasina-uc-kalemde-zam-formulu-masada-1110915098.html",
+   "https://anlatilaninotesi.com.tr/20261209/kremlin-teyit-etti-usakov-8-aralikta-witkoff-ve-kushner-ile-gorustu-1110915852.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2658,10 +2658,6 @@
   ]
  },
  "recent_titles": [
-  "seküler isimler de tepki vermeye başladı",
-  "kim milyoner olmak isterde 300 bin tllik leroy sane sorusu",
-  "form sırrı merak ediliyordu demet şener günlük rutini paylaştı",
-  "uefa şampiyonlar liginde 6 hafta heyecanı başlayacak",
   "nevşehir kapadokya gelinlik giydi ortaya kartpostallık görüntüler çıktı",
   "kesilmiş limon nasıl saklanır bir haftaya kadar sulu tutan yöntem",
   "barış yarkadaş ile cemal enginyurt birbirine girdi müptezel çukur tip",
@@ -4157,6 +4153,10 @@
   "çöpe gitmesin diye tuttular 4 yılda beklemedikleri bir şey oldu deri görevi görüyor",
   "rollsroyce spectre airspeed tanıtıldı sadece 24 adet üretilecek",
   "asgari ücrette zam senaryoları işverene maliyet 56 bin lirayı aşabilir",
-  "kırmızı bültenle aranan uyuşturucu taciri istanbulda yakalandı"
+  "kırmızı bültenle aranan uyuşturucu taciri istanbulda yakalandı",
+  "umutun ölümü yasa boğmuştu bakan göktaştan 81 ile bakım merkezi talimatı",
+  "babasından öğrendiği meslekle 40 dakikada üretiyor kilosunu 2 bin tlden satıyor",
+  "karsta 5 yaşındaki çocuk için ekipler seferber oldu",
+  "kremlin teyit etti uşakov 8 aralıkta witkoff ve kushner ile görüştü"
  ]
 }
