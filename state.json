@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatayda-freni-arizalanan-kamyonet-bariyere-carparak-havada-asili-kaldi-h1589069",
-   "https://www.ensonhaber.com/mardinde-nefes-borusuna-kuru-uzum-kacan-ogrencisini-heimlich-manevrasiyla-kurtardi-h1589070",
    "https://www.ensonhaber.com/tika-baskani-abdullah-eren-irakta-5-bakanla-gorustu-h1589071",
    "https://www.ensonhaber.com/yok-duyurdu-ogrenci-affinda-iki-programa-birden-donus-imkani-h1589072",
    "https://www.ensonhaber.com/antalyada-mangal-kaynakli-cikan-yanginda-1-donum-orman-zarar-gordu-h1589073",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/arac-kiralamada-depozito-iptal-ve-hasar-kurallari-degisiyor-h1589565",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-bekir-bozdagin-cenaze-torenine-katildi-h1589566",
    "https://www.ensonhaber.com/fenerbahcenin-lask-maci-oncesi-dikkat-ceken-istatistigi-10-mactir-degismedi-h1589567",
-   "https://www.ensonhaber.com/teknoloji-dunyasinin-onde-gelen-isimlerinden-yapay-zeka-uyarisi-insan-denetimi-kaybolabili-h1589568"
+   "https://www.ensonhaber.com/teknoloji-dunyasinin-onde-gelen-isimlerinden-yapay-zeka-uyarisi-insan-denetimi-kaybolabili-h1589568",
+   "https://www.ensonhaber.com/yeni-parti-genel-baskani-ozgur-ozel-dem-parti-imrali-heyeti-ile-gorusecek-h1589569",
+   "https://www.ensonhaber.com/istanbulda-evinin-camina-kar-topu-gelen-oyuncu-reha-beyoglu-pencereden-atlayip-cocugu-darb-h1589570"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682985-minik-yetim-sahabe-filistinin-peygamberimizle-konusmasinda-gozyaslari-sel-oldu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3682987-ingiliz-kaleciye-86-bin-sterlinlik-trafik-cezasi",
    "https://spor.haber7.com/ikinci-lig/haber/3682986-1-lig-macina-sis-engeli-karsilasma-ertelendi",
    "https://spor.haber7.com/fenerbahce/haber/3682988-emre-belozoglu-faturayi-yildiz-isme-kesti-derbiye-yedek-baslayacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3682989-yem-kredilerinin-amaci-disinda-kullanimi-risk-olusturuyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683430-beylikduzunde-kartopu-dehseti-oyuncu-reha-beyoglu-14-yasindaki-cocugu-darbetti",
    "https://www.haber7.com/dunya/haber/3683433-washingtondan-tarihi-suriye-adimi-sam-icin-yollar-acik",
    "https://www.haber7.com/guncel/haber/3683432-unlu-is-adami-izzet-ozilhanin-uyusturucu-testi-pozitif-cikti",
-   "https://www.haber7.com/guncel/haber/3683434-ak-partiden-bekir-bozdag-icin-duygusal-video"
+   "https://www.haber7.com/guncel/haber/3683434-ak-partiden-bekir-bozdag-icin-duygusal-video",
+   "https://www.haber7.com/yasam/haber/3673400-suruculer-dikkat-e-devletten-simdi-bakin-aksi-halde-gecersiz-oluyor",
+   "https://www.haber7.com/teknoloji/haber/3683435-google-2026-en-cok-arananlar-belli-oldu-liste-ters-kose-yapti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2649,9 +2649,6 @@
   ]
  },
  "recent_titles": [
-  "borsa güne düşüşle başladı",
-  "burak yılmaz gazeteciyle tartıştı gazeteciye sorduğu soru akıllara yaşananları getirdi",
-  "2027 kobileri yaşatma ve dönüştürme yılı",
   "bursada makas attığı otomobiliyle savrulan sürücüye 93 bin tl ceza",
   "beşiktaşgalatasaray maçı öncesi işletmeye torpil attı",
   "spkdan kapsamlı düzenleme sermaye piyasası suçlarında cezalar ağırlaşacak hangi adımlar atılacak",
@@ -4148,6 +4145,9 @@
   "ak partiden bekir bozdağ için duygusal video",
   "sürücüler dikkat edevletten şimdi bakın aksi halde geçersiz oluyor",
   "teknoloji dünyasının önde gelen isimlerinden yapay zeka uyarısı insan denetimi kaybolabilir",
-  "yeni parti genel başkanı özgür özel dem parti imralı heyeti ile görüşecek"
+  "yeni parti genel başkanı özgür özel dem parti imralı heyeti ile görüşecek",
+  "google 2026 en çok arananlar belli oldu liste ters köşe yaptı",
+  "siyaset dünyasını yasa boğan veda bekir bozdağ için tbmmde hüzünlü tören",
+  "istanbulda evinin camına kar topu gelen oyuncu reha beyoğlu pencereden atlayıp çocuğu darbetti"
  ]
 }
