@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/konyada-16-yasindaki-umut-erolun-olumune-iliskin-sorusturmada-4-kisi-tutuklandi-h1589102",
    "https://www.ensonhaber.com/istanbul-valisi-davut-gul-okullar-yarin-tatil-degil-h1589103",
    "https://www.ensonhaber.com/gokyuzunde-kaptan-pilot-yeryuzunde-ralli-tutkunu-h1589104",
    "https://www.ensonhaber.com/bingol-mus-kara-yolunda-otobus-ile-minibus-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1589105",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/18-yil-sigortasiz-calistirilan-isciye-4-bin-660-gunluk-hizmet-tespiti-h1589597",
    "https://www.ensonhaber.com/az-konusuyorlar-ayrintilari-kacirmiyorlar-astrolojiye-gore-en-gozlemci-3-burc-h1589598",
    "https://www.ensonhaber.com/burak-bulutun-eski-hali-ortaya-cikti-yillar-oncek-hali-sasirtti-h1589599",
-   "https://www.ensonhaber.com/elazigda-kayip-kuzenler-davasi-savcidan-tore-saikiyle-cinayet-talebi-h1589600"
+   "https://www.ensonhaber.com/elazigda-kayip-kuzenler-davasi-savcidan-tore-saikiyle-cinayet-talebi-h1589600",
+   "https://www.ensonhaber.com/suruculere-buzlu-yollarda-hayat-kurtaran-tavsiyeler-h1589601"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682999-bakan-fidandan-irakta-pes-pese-kritik-bulusma",
-   "https://www.haber7.com/siyaset/haber/3683009-baskan-erdogandan-muhalefete-s-400-tepkisi",
-   "https://www.haber7.com/guncel/haber/3683007-bartinda-maden-ocagina-patlama-14-isci-kurtarildi",
    "https://www.haber7.com/medya/haber/3683010-asiye-her-gun-1900da-kanal-7-ekranlarinda",
    "https://www.haber7.com/guncel/haber/3683011-yargitaydan-calisan-emeklilere-iyi-haber-tazminat-hakki-onaylandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683013-wall-streette-yeni-donem-artik-23-saat-acik-olacak",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3683450-eski-abd-disisleri-bakani-rice-cin-olmadan-f-35-savas-ucagini-uretemiyoruz",
    "https://www.haber7.com/yasam/haber/3683451-45-dakika-yapin-bunama-riskini-50-dusuruyor-denemeyen-kalmadi",
    "https://spor.haber7.com/super-lig/haber/3683452-super-ligde-eyupspor-galatasaray-macinin-stadi-degisti",
-   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenazede-gozyaslarini-tutamadi"
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenazede-gozyaslarini-tutamadi",
+   "https://www.haber7.com/dunya/haber/3683453-israil-basininda-tb2-ve-akinci-endisesi-alisilmadik-deney",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683454-35-saatten-2-saate-dusecek-iki-sehir-arasina-127-kilometrelik-yeni-yol",
+   "https://spor.haber7.com/besiktas/haber/3683455-besiktasta-vlahovic-icin-ayrilik-iddialarina-olay-yanit-market-mi-burasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2078,7 +2078,6 @@
    "https://www.mynet.com/magazin/camina-kartopu-gelince-cileden-cikti-oyuncu-reha-beyoglu-cocugu-tekme-tokat-dovdu-130100608668"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/antalyada-kuyumcu-soygunu-yaklasik-3-kilogram-altin-calindi-1110765418.html",
    "https://anlatilaninotesi.com.tr/20261202/hangi-ulke-ne-kadar-dogal-gaz-faturasi-oduyor--1110700228.html",
    "https://anlatilaninotesi.com.tr/20261202/dunya-sehirleri-siralandi-turkiyenin-en-yasanabilir-sehri-belli-oldu-1110766291.html",
    "https://anlatilaninotesi.com.tr/20261202/putin-ermenistan-ayni-anda-hem-abye-hem-de-aebye-uye-olamaz-1110766492.html",
@@ -2577,7 +2576,8 @@
    "https://anlatilaninotesi.com.tr/20261209/lavrov-bati-tek-tarafli-ustunluk-saglamaya-ve-sorunlarini-baskalarinin-sirtindan-cozmeye-calisiyor-1110912108.html",
    "https://anlatilaninotesi.com.tr/20261209/kuantum-sonrasi-sifreleme-dunya-gundeminde-kuantum-bilgisayarlarda-ne-durumdayiz-q-day-ne-zaman-1110889368.html",
    "https://anlatilaninotesi.com.tr/20261209/15-bin-ogretmen-adayi-icin-basvurular-basladi-sartlar-neler-1110909445.html",
-   "https://anlatilaninotesi.com.tr/20261209/turkiye-firincilar-federasyonu-baskani-acikladi-ekmek-fiyatlarina-zam-gelecek-mi--1110912331.html"
+   "https://anlatilaninotesi.com.tr/20261209/turkiye-firincilar-federasyonu-baskani-acikladi-ekmek-fiyatlarina-zam-gelecek-mi--1110912331.html",
+   "https://anlatilaninotesi.com.tr/20261209/putin-rusya-genelkurmay-baskani-gerasimovla-gorustu-harekat-bolgesindeki-durum-ele-alindi-1110912494.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2652,9 +2652,6 @@
   ]
  },
  "recent_titles": [
-  "alman istihbaratı rusyadaki askeri hedeflerin koordinatlarını ukraynaya iletmeyi planlıyor",
-  "atinada anma yürüyüşü çok sayıda gözaltı",
-  "batının asırlık jeopolitik oyunu rusyaya bozkır türkiyeye dış kapı",
   "ortadoğuda güncellemeler",
   "mayası dostluk eseri insan olan bir ağabey fethi gemuhluoğlu",
   "piyasalarda kritik hafta altın ve borsada gözler merkez bankalarında",
@@ -4151,6 +4148,9 @@
   "bekir bozdağa veda cumhurbaşkanı erdoğan cenazede gözyaşlarını tutamadı",
   "35 saatten 2 saate düşecek iki şehir arasına 127 kilometrelik yeni yol",
   "elazığda kayıp kuzenler davası savcıdan töre saikiyle cinayet talebi",
-  "sürücülere buzlu yollarda hayat kurtaran tavsiyeler"
+  "sürücülere buzlu yollarda hayat kurtaran tavsiyeler",
+  "beşiktaşta vlahovic için ayrılık iddialarına olay yanıt market mi burası",
+  "pendikte kediye tekme atan şüpheli yakalandı",
+  "putin rusya genelkurmay başkanı gerasimovla görüştü harekat bölgesindeki durum ele alındı"
  ]
 }
