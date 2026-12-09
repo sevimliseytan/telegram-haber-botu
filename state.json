@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3683125-bu-besinler-bagirsaklari-tikir-tikir-calistiriyor-deneyen-tam-not-verdi",
    "https://www.haber7.com/seyahat/haber/3683126-erzincanin-nefes-kesen-doga-harikasi-karanlik-kanyon-dunyanin-en-iyileri-arasina-girdi",
    "https://www.haber7.com/guncel/haber/3683127-catalca-kar-yagisi-sonrasi-beyaza-burundu",
    "https://www.haber7.com/guncel/haber/3683075-ibb-davasinda-yeni-dalga-operasyon-cok-sayida-gozalti-imamogluna-kotu-haber",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683571-irandan-ingilterenin-casusluk-suclamasina-tepki",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683573-flas-iddia-okan-buruk-marios-iliopoulostan-ozur-diledi",
    "https://www.haber7.com/guncel/haber/3683572-usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi",
-   "https://spor.haber7.com/besiktas/haber/3683574-besiktasli-yildiza-burak-yilmaz-kancasi-corum-fkya-istiyor"
+   "https://spor.haber7.com/besiktas/haber/3683574-besiktasli-yildiza-burak-yilmaz-kancasi-corum-fkya-istiyor",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683575-arda-turanin-shakhtari-devler-liginde-farka-kostu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/sgk-basuzmani-isa-karakas-2027-asgari-ucretinin-36-bin-500-tl-civarinda-olmasini-bekliyorum-1110781785.html",
    "https://anlatilaninotesi.com.tr/20261203/netanyahu-iktidarinin-son-gunlerinde-bati-seriada-kiliselere-eszamanli-saldiri-1110782535.html",
    "https://anlatilaninotesi.com.tr/20261203/harekat-devam-ediyor-donetskte-bir-yerlesim-birimi-daha-rus-guclerinin-kontrolune-gecti-1110782999.html",
    "https://anlatilaninotesi.com.tr/20261203/samanyolunun-en-ayrintili-haritasi-yayimlandi-23-uyuyan-kara-delik-binlerce-olasi-yeni-gezegen-1110783300.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261209/abdde-yilin-son-faiz-karari-fed-faiz-artirimina-gitti-1110925529.html",
    "https://anlatilaninotesi.com.tr/20261209/bartinda-maden-ocagindaki-gocuk-4-isletme-sorumlusu-gozaltina-alindi-1110925868.html",
    "https://anlatilaninotesi.com.tr/20261209/siber-guvenlik-baskanligindan-kritik-guvenlik-uyarisi-1110925999.html",
-   "https://anlatilaninotesi.com.tr/20261209/egitime-kar-engeli-cok-sayida-il-ve-ilcede-okullar-tatil-1110926866.html"
+   "https://anlatilaninotesi.com.tr/20261209/egitime-kar-engeli-cok-sayida-il-ve-ilcede-okullar-tatil-1110926866.html",
+   "https://anlatilaninotesi.com.tr/20261209/zaharova-ingiltere-rusyayi-stratejik-yenilgiye-ugratma-hedefinden-vazgecmedi-1110927106.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,8 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "emre belözoğlu faturayı yıldız isme kesti derbiye yedek başlayacak",
-  "gaziantepte öğretmenden hayat kurtaran heimlich müdahalesi",
   "120 bin ağaç diktiler terk edilmiş kömür madeni bakın neye evrildi",
   "yem kredilerinin amacı dışında kullanımı risk oluşturuyor",
   "kabine toplantısı başladı",
@@ -4164,6 +4162,8 @@
   "birçok ilde okullarda kar tatili",
   "beşiktaşlı yıldıza burak yılmaz kancası çorum fkya istiyor",
   "arda turanın takımı shakhtar donetsk devler liginde kazandı",
-  "eğitime kar engeli çok sayıda il ve ilçede okullar tatil"
+  "eğitime kar engeli çok sayıda il ve ilçede okullar tatil",
+  "arda turanın shakhtarı devler liginde farka koştu",
+  "zaharova ingiltere rusyayı stratejik yenilgiye uğratma hedefinden vazgeçmedi"
  ]
 }
