@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iranda-yillar-suren-hukuki-belirsizlik-sona-erdi-kadinlara-sartli-motosiklet-ehliyeti-hakk-h1589023",
-   "https://www.ensonhaber.com/adiyamanda-mevsimin-ilk-kar-yagisi-basladi-h1589024",
    "https://www.ensonhaber.com/yunanistan-gozunu-bu-defa-da-asureye-dikti-h1589025",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-mac-bileti-ne-zaman-satisa-cikacak-iste-bilet-fiyatlari-h1589026",
    "https://www.ensonhaber.com/aydinda-trafik-kazasi-3-yarali-37305-h1589027",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/tatile-doymadi-sila-turkoglu-karlar-icinde-poz-verdi-h1589519",
    "https://www.ensonhaber.com/aym-baskanligina-muhterem-ince-secildi-h1589520",
    "https://www.ensonhaber.com/bursada-30-milyon-liralik-sahte-deterjan-operasyonu-4-gozalti-h1589521",
-   "https://www.ensonhaber.com/abdde-asiri-sagcilardan-islam-merkeziyle-ilgili-toplanti-oncesi-provokasyon-2si-darbedildi-h1589522"
+   "https://www.ensonhaber.com/abdde-asiri-sagcilardan-islam-merkeziyle-ilgili-toplanti-oncesi-provokasyon-2si-darbedildi-h1589522",
+   "https://www.ensonhaber.com/tek-gecede-3-kadinla-evlendi-aciklamasi-daha-da-sasirtti-h1589523",
+   "https://www.ensonhaber.com/asgari-ucret-tespit-komisyonu-toplantisi-basladi-h1589524"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682938-halil-umut-melere-sampiyonlar-liginde-kritik-mac",
    "https://www.haber7.com/dunya/haber/3682939-rusyada-trafik-polisi-durdurmak-istedigi-tirin-altinda-kaldi",
    "https://www.haber7.com/dunya/haber/3682940-komsu-yine-bildigimiz-gibi-bu-sefer-gozunu-meshur-tatlimiza-dikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683390-son-dakika-anayasa-mahkemesi-baskanligina-muhterem-ince-secildi",
    "https://www.haber7.com/guncel/haber/3683389-bir-annenin-en-aci-imtihani-uyusturucu-kullanan-oglu-icin-gebersin-dedi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683391-aek-baskanindan-okan-buruk-icin-skandal-sozler-palyaco",
-   "https://www.haber7.com/guncel/haber/3683392-sanat-dunyasindan-necati-akpinara-veda-bkmde-toren-duzenleniyor"
+   "https://www.haber7.com/guncel/haber/3683392-sanat-dunyasindan-necati-akpinara-veda-bkmde-toren-duzenleniyor",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683393-yunan-gazeteci-mac-sonrasi-yine-okan-buruku-provoke-etti-bu-kez-turkce-sordu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2644,11 +2644,6 @@
   ]
  },
  "recent_titles": [
-  "iran duyurdu hürmüz boğazında petrol tankeri mayına çarparak patladı",
-  "diyarbakırda düğün salonunda silahlar patladı 2 yaralı",
-  "ceyda düvenci ismail ege şaşmaza açık açık sordu trt yanıtı",
-  "altın haftaya sınırlı düşüşle başladı",
-  "daha 17 29 bölüm 1 fragmanı izle kesin tuzak kurmuştur",
   "bağırsaklardaki karanlık madde hastalıkların sırrını çözebilir",
   "deniz ulaşımında hava engeli çok sayıda sefer yapılamayacak",
   "tuncelinin 4 ilçesinde taşıma eğitime 1 gün ara verildi",
@@ -4143,6 +4138,11 @@
   "tarık mengüçün oğlu baran ödül töreninde babasını geçti",
   "abdde aşırı sağcılardan islam merkeziyle ilgili toplantı öncesi provokasyon 2si darbedildi",
   "tek gecede 3 kadınla evlendi açıklaması daha da şaşırttı",
-  "rus ordusu ukraynaya ait ihalar lazer sistemleriyle düşürüyor"
+  "rus ordusu ukraynaya ait ihalar lazer sistemleriyle düşürüyor",
+  "yunan gazeteci maç sonrası yine okan buruku provoke etti bu kez türkçe sordu",
+  "son dakika asgari ücret mesaisi başladı işte ilk toplantıda gündemdeki konular",
+  "asgari ücret tespit komisyonu toplantısı başladı",
+  "hatayda dron destekli uyuşturucu operasyonu 3 şüpheli tutuklandı",
+  "orduda karla kaplı meydanda horon ve halay"
  ]
 }
