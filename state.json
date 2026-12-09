@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/reynmene-kuzey-isiklari-surprizi-yeni-yasini-finlandiyada-kutladi-h1589199",
-   "https://www.ensonhaber.com/suleyman-seba-hatira-merkezi-acildi-besiktastan-rahmi-koca-buyuk-onur-h1589200",
-   "https://www.ensonhaber.com/gram-altin-6-bin-210-liradan-islem-goruyor-h1589201",
    "https://www.ensonhaber.com/istanbulda-balikci-teknesi-alabora-oldu-1-olu-1-kayip-h1589202",
    "https://www.ensonhaber.com/aof-sonuc-ekrani-2026-guz-donemi-vize-sonuclari-sorgulama-h1589203",
    "https://www.ensonhaber.com/nvidia-yatirimcisindan-jensen-huang-ve-yonetim-kuruluna-dava-h1589204",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/euroleaguede-16-hafta-heyecani-baslayacak-h1589694",
    "https://www.ensonhaber.com/turkiye-bilardoda-gelecek-yil-dunya-ve-avrupa-sampiyonalarina-ev-sahipligi-yapacak-h1589695",
    "https://www.ensonhaber.com/istanbulda-is-haninin-duvarinin-yikilma-ani-kamerada-h1589696",
-   "https://www.ensonhaber.com/soke-1970in-oyuncusu-arda-gulmez-arda-gulerin-formasina-gozu-gibi-bakiyor-h1589697"
+   "https://www.ensonhaber.com/soke-1970in-oyuncusu-arda-gulmez-arda-gulerin-formasina-gozu-gibi-bakiyor-h1589697",
+   "https://www.ensonhaber.com/sivassporun-olaganustu-genel-kurulu-26-aralikta-yapilacak-h1589698",
+   "https://www.ensonhaber.com/k2-gozukara-hedefleri-tam-isabetle-vurdu-h1589699",
+   "https://www.ensonhaber.com/samsunspor-kume-dusme-potasindan-cikmak-istiyor-h1589700"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683087-iki-yil-oldu-iste-esed-rejiminin-sednaya-hapishanesinde-uyguladigi-iskence-yontemleri",
    "https://www.haber7.com/guncel/haber/3683088-samsunda-buzlanma-kazaya-neden-oldu-2si-agir-23-yarali",
    "https://spor.haber7.com/fenerbahce/haber/3683089-fenerbahce-2-orta-saha-adayi-belirledi-arda-turan-detayi-dikkat-cekti",
    "https://www.haber7.com/guncel/haber/3683091-aym-baskanligi-icin-secim-yarin-kadir-ozkaya-yeniden-aday-olamayacak",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3683533-baskan-ozbek-aek-macindaki-hakeme-ates-puskurdu",
    "https://www.haber7.com/guncel/haber/3683532-son-dakika-istanbulda-5-katli-bir-binada-kismi-cokme-35-kisi-kurtarildi",
    "https://spor.haber7.com/galatasaray/haber/3683534-kirmizi-kart-gormustu-baris-alperi-bekleyen-buyuk-tehlike",
-   "https://www.haber7.com/guncel/haber/3683535-bilecikte-feci-kaza-beton-mikserinin-kamyonetin-uzerine-devrildi"
+   "https://www.haber7.com/guncel/haber/3683535-bilecikte-feci-kaza-beton-mikserinin-kamyonetin-uzerine-devrildi",
+   "https://spor.haber7.com/futbol/haber/3683536-aslan-atinadan-puanla-dondu-uefa-siralamasi-degisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2660,13 +2660,11 @@
    "https://www.turkiyehaberajansi.com/bakan-ciftci-ye-cakarli-araclar-icin-cagri/131989/",
    "https://www.turkiyehaberajansi.com/memur-emeklilerine-basin-aciklamasi-icin-davet/131990/",
    "https://www.turkiyehaberajansi.com/trafik-polisi-asmer-in-ilk-romani-menengic-kuslari-raflarda/131991/",
-   "https://www.turkiyehaberajansi.com/ataturk-sehir-hastanesi-nde-otopark-cilesi/131992/"
+   "https://www.turkiyehaberajansi.com/ataturk-sehir-hastanesi-nde-otopark-cilesi/131992/",
+   "https://www.turkiyehaberajansi.com/baskan-gulecyuz-den-uzman-jandarmalar-gunu-kutlama-mesaji/131993/"
   ]
  },
  "recent_titles": [
-  "şampiyona öncesi imaj tazeledi zehra güneşin son hali gündem oldu",
-  "sobaya benzin döktü bir anda alevler içinde kaldı",
-  "bahçelinin kanun teklifi çağrısına özgür özelden yanıt diplomanın geçerli olduğunu savunmak en doğrusu",
   "üniversitelerde yoklama sistemi değişiyor biyometrik veri uygulaması kaldırılıyor",
   "göçüp giderken eser olarak insan bırakmak yusuf ziya kavakçı hoca",
   "bakım merkezinde iple bağlanması nedeniyle hayatını kaybeden umutun annesiyle son videosu ortaya çıktı",
@@ -4163,6 +4161,9 @@
   "bilecikte feci kaza beton mikserinin kamyonetin üzerine devrildi",
   "söke 1970in oyuncusu arda gülmez arda gülerin formasına gözü gibi bakıyor",
   "sivassporun olağanüstü genel kurulu 26 aralıkta yapılacak",
-  "k2 gözükara hedefleri tam isabetle vurdu"
+  "k2 gözükara hedefleri tam isabetle vurdu",
+  "aslan atinadan puanla döndü uefa sıralaması değişti",
+  "samsunspor küme düşme potasından çıkmak istiyor",
+  "başkan güleçyüzden uzman jandarmalar günü kutlama mesajı"
  ]
 }
