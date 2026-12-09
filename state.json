@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/diyarbakirda-hapis-cezasiyla-aranan-109-kisi-yakalandi-h1589120",
-   "https://www.ensonhaber.com/malatyada-sahte-alkol-operasyonu-3-gozalti-h1589121",
    "https://www.ensonhaber.com/hurmuz-bogazinda-mayina-carpan-3-tankerde-patlama-oldu-h1589122",
    "https://www.ensonhaber.com/hatayda-silahli-saldiriya-ugrayan-otel-isletmecisi-yaralandi-h1589123",
    "https://www.ensonhaber.com/bursada-19-yasindaki-genc-kavgada-4-yerinden-bicaklandi-h1589124",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mesleki-yeterlilik-kurumundan-1100-kisilik-uzman-havuzu-h1589615",
    "https://www.ensonhaber.com/samsunda-37-yasindaki-adam-evinde-olu-bulundu-h1589616",
    "https://www.ensonhaber.com/dursun-ozbekten-diger-kuluplere-sitem-yanimizda-olmalarini-beklerdik-h1589617",
-   "https://www.ensonhaber.com/banksy-yeni-duvar-resminde-oscar-odullu-oyuncu-michael-cainei-andi-kameralari-goz-olarak-k-h1589618"
+   "https://www.ensonhaber.com/banksy-yeni-duvar-resminde-oscar-odullu-oyuncu-michael-cainei-andi-kameralari-goz-olarak-k-h1589618",
+   "https://www.ensonhaber.com/rizede-kar-yagisinin-ardindan-84-koy-yolu-ulasima-kapandi-h1589619",
+   "https://www.ensonhaber.com/ajet-kuresel-risklere-ragmen-buyumesini-surduruyor-h1589620"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3683002-goztepe-istanbulda-1-puani-88de-kurtardi",
-   "https://www.haber7.com/guncel/haber/3683020-usta-bestekar-erol-sayan-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3683021-emin-olcayin-saglik-durumuyla-ilgili-yeni-gelisme",
    "https://www.haber7.com/dunya/haber/3683022-trumptan-dunyayi-sarsan-aciklama-abd-askerlerini-cekmekle-tehdit-etti",
    "https://spor.haber7.com/futbol/haber/3683023-eski-dostlar-bir-arada-mesut-ozil-ve-ronaldo-havalimaninda-karsilasti",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683465-borsa-yukselise-gecti",
    "https://spor.haber7.com/fenerbahce/haber/3683466-fenerbahcenin-yildizi-barcelonanin-radarina-girdi-23-milyon-euroluk-opsiyon-detayi",
    "https://www.haber7.com/yasam/haber/3683451-her-gun-yapin-riski-50-azaltiyor-beyni-demir-gibi-guclendiriyor",
-   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-ankarada-cenaze-toreni-duzenlendi-dualarla-ugurlandi"
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-ankarada-cenaze-toreni-duzenlendi-dualarla-ugurlandi",
+   "https://spor.haber7.com/fenerbahce/haber/3683466-fenerbahcenin-yildizi-barcelonanin-radarina-girdi-23-milyon-euroluk-madde",
+   "https://www.haber7.com/siyaset/haber/3683467-mhpde-cizre-teskilati-feshedildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2655,9 +2655,6 @@
   ]
  },
  "recent_titles": [
-  "güvenlik kamerasını gören küçük kızdan yardım çağrısı polis harekete geçti",
-  "sanayide çalışan kişi başına üretim endeksi arttı",
-  "alperen şengün 35 sayı attı rockets sunsı mağlup etti",
   "mehmet günsürün oğlu ali babasının izinden gidiyor görenler aynı annesi dedi",
   "muhalif medya iddialara balıklama atlamıştı kırklareli üniversitesinden yalanlama geldi",
   "herkesi kapsıyor ücretsiz oldu para vermeden faydalanabileceksiniz",
@@ -4154,6 +4151,9 @@
   "narışkin abd ile istihbarat düzeyindeki temaslar sürüyor",
   "bekir bozdağa veda ankarada cenaze töreni düzenlendi dualarla uğurlandı",
   "banksy yeni duvar resminde oscar ödüllü oyuncu michael cainei andı kameraları göz olarak kullandı",
-  "irakta amaç israile karşı direniş cephesinin bertaraf edilmesi"
+  "irakta amaç israile karşı direniş cephesinin bertaraf edilmesi",
+  "mhpde cizre teşkilatı feshedildi",
+  "3 kritik eksik beşiktaş bayer leverkusen maçının kamp kadrosunu açıkladı",
+  "ajet küresel risklere rağmen büyümesini sürdürüyor"
  ]
 }
