@@ -892,20 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683137-bursada-nefes-kesen-kovalamaca-yakalandi-telefona-sarildi-arkadasi-inanmadi",
-   "https://www.haber7.com/guncel/haber/3683136-aksarayda-goz-gore-gore-gelen-kaza-29-yasindaki-genc-metrelerce-savruldu",
-   "https://www.haber7.com/guncel/haber/3683139-ozgur-ozel-ve-3-isme-sarigul-fezlekesi-bakanliga-gonderildi",
-   "https://www.haber7.com/guncel/haber/3683140-kara-saplanan-ambulansi-afad-ekipleri-cikardi",
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683141-son-dakika-avrupada-besiktasa-isvicreli-trabzonspora-ingiliz-hakem",
-   "https://spor.haber7.com/spor/haber/3683142-manchester-cityden-barcelona-maci-oncesi-esi-benzeri-gorulmemis-onlem",
-   "https://www.haber7.com/guncel/haber/3683143-bartindaki-maden-faciasindan-aci-haber-bir-isci-hayatini-kaybetti",
-   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683141-avrupada-besiktasa-isvicreli-trabzonspora-ingiliz-hakem",
-   "https://www.haber7.com/dunya/haber/3683145-hurriyet-gununde-birlik-mesaji-devrimin-ikinci-yilinda-suriye-ordusundan-gecit-toreni",
-   "https://www.haber7.com/guncel/haber/3683147-sanliurfada-servis-minibusunun-devrildi-13-ogrenci-yarali",
-   "https://www.haber7.com/guncel/haber/3683146-sanliurfada-servis-araci-devrildi-13-ogrenci-yaralandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683148-benzin-fiyatlarinin-en-cok-yukseldigi-ulkeler-aciklandi-ilk-sirada-yuzde-105-artti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683149-pasinyan-eski-ittifak-defterini-kapatti-askeri-donem-bitti-hatlar-aciliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683135-borsada-alim-firsati-mi-bekleme-zamani-mi",
    "https://spor.haber7.com/basketbol/haber/3683150-cumhurbaskanligi-kupasi-sahibini-buluyor-fenerbahce-galatasaray",
    "https://www.haber7.com/dunya/haber/3683152-erbilde-onemli-temas-fidan-kdp-baskani-barzani-ile-gorustu",
    "https://spor.haber7.com/super-lig/haber/3683151-zirvede-esitlik-bozuldu-super-ligde-gol-krali-degisti",
@@ -1391,7 +1377,21 @@
    "https://www.haber7.com/guncel/haber/3683583-siyaset-kulisinde-yeni-iddia-bir-buyuksehir-daha-ak-partiye-katilacak",
    "https://www.haber7.com/resmi-ilanlar/haber/3683223-soke-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682929-tosya-2-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3683473-istanbul-gayrimenkul-satis-icra-dairesi-mudurlugu"
+   "https://www.haber7.com/resmi-ilanlar/haber/3683473-istanbul-gayrimenkul-satis-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683470-istanbul-anadolu-6-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683468-istanbul-23-asliye-ceza-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683241-urla-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683240-diyarbakir-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683238-ankara-24-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683236-besni-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683235-istanbul-anadolu-18-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683232-beykoz-4-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683231-kucukcekmece-4-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683229-soke-3-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683227-elmali-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683225-izmir-gayrimenkul-satis-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683222-samsun-8-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/guncel/haber/3683584-icisleri-bakani-mustafa-ciftci-ulkesine-donen-suriyeli-sayisini-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/harekat-devam-ediyor-donetskte-bir-yerlesim-birimi-daha-rus-guclerinin-kontrolune-gecti-1110782999.html",
    "https://anlatilaninotesi.com.tr/20261203/samanyolunun-en-ayrintili-haritasi-yayimlandi-23-uyuyan-kara-delik-binlerce-olasi-yeni-gezegen-1110783300.html",
    "https://anlatilaninotesi.com.tr/20261203/asgari-ucrette-kritik-gun-belli-oldu-turk-is-kararini-verecek-1110784124.html",
    "https://anlatilaninotesi.com.tr/20261203/teknoloji-sirketlerinden-uyari-interneti-koruyan-sifreleme-tehlikede-olabilir-bu-artik-tatbikat-1110784504.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261209/siber-guvenlik-baskanligindan-kritik-guvenlik-uyarisi-1110925999.html",
    "https://anlatilaninotesi.com.tr/20261209/egitime-kar-engeli-cok-sayida-il-ve-ilcede-okullar-tatil-1110926866.html",
    "https://anlatilaninotesi.com.tr/20261209/zaharova-ingiltere-rusyayi-stratejik-yenilgiye-ugratma-hedefinden-vazgecmedi-1110927106.html",
-   "https://anlatilaninotesi.com.tr/20261209/rubio-bence-bu-rejim-olmasaydi-iran-daha-iyi-durumda-olurdu-ancak-bu-bunun-abdnin-politikasi-oldugu-1110927493.html"
+   "https://anlatilaninotesi.com.tr/20261209/rubio-bence-bu-rejim-olmasaydi-iran-daha-iyi-durumda-olurdu-ancak-bu-bunun-abdnin-politikasi-oldugu-1110927493.html",
+   "https://anlatilaninotesi.com.tr/20261210/dodon-ukrayna-iha-uretim-tesislerini-moldovaya-tasimak-istiyor-1110929048.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,8 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "bakan göktaş duyurdu deprem ve sel bölgelerine ilk etapta 5 milyon tl aktarıldı",
-  "bartında maden ocağına patlama",
   "seçil erzan 48 yıl 2 ay 5 gün hapis cezasına çarptırıldı",
   "bartında maden ocağında patlama içeride kalan işçiler var",
   "seçil erzanın cezası yeniden karara bağlandı",
@@ -4164,6 +4162,8 @@
   "ankara 24 asliye hukuk mahkemesi",
   "küçükçekmece 4 sulh hukuk mahkemesi",
   "elmalı sulh hukuk mahkemesi",
-  "aydında 35 kaçak göçmen yakalandı 3 tutuklama"
+  "aydında 35 kaçak göçmen yakalandı 3 tutuklama",
+  "içişleri bakanı mustafa çiftçi ülkesine dönen suriyeli sayısını açıkladı",
+  "dodon ukrayna iha üretim tesislerini moldovaya taşımak istiyor"
  ]
 }
