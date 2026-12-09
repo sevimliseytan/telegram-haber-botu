@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/evi-yenilemek-icin-kazdilar-190-yillik-sirla-karsilastilar-h1589239",
    "https://www.ensonhaber.com/meyveleri-tek-tek-torbaladilar-hasat-gunu-actilar-iste-nedeni-h1589240",
    "https://www.ensonhaber.com/suriye-ic-savasinin-sembolik-goruntusu-ali-mustafa-muhammedin-gozyaslari-h1589241",
    "https://www.ensonhaber.com/corum-fk-paul-onuachu-icin-yeniden-harekete-gecti-h1589242",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/jablonec-trabzonspor-macinin-hazirliklarini-tamamladi-h1589734",
    "https://www.ensonhaber.com/vincenzo-italiano-kesinlikle-savunmaya-bir-transfer-yapilacak-h1589735",
    "https://www.ensonhaber.com/besiktasta-kalacak-mi-fabio-mirettiden-gelecegi-hakkinda-aciklama-h1589736",
-   "https://www.ensonhaber.com/siber-guvenlik-baskanligindan-microsoft-net-frameworkte-guvenlik-acigi-uyarisi-h1589737"
+   "https://www.ensonhaber.com/siber-guvenlik-baskanligindan-microsoft-net-frameworkte-guvenlik-acigi-uyarisi-h1589737",
+   "https://www.ensonhaber.com/alperi-onar-hedefledigimiz-iki-kupayi-kazanarak-basladik-h1589738"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683069-sosyal-medya-karisti-kedi-konustu-karga-allahu-ekber-dedi-iddiasi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683118-fenerbahce-avrupada-avantaj-pesinde-lask-maci-oncesi-tek-eksik",
    "https://www.haber7.com/yasam/haber/3683092-yemekten-sonra-tuketin-vucuda-ilac-gibi-geliyor-aninda-etki-sagliyor",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683119-aekden-galatasaray-maci-icin-skandal-pankart",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683562-bakan-akin-gurlekten-son-dakika-aciklamasi-223-supheli-hakkinda-tutuklama-karari",
    "https://www.haber7.com/guncel/haber/3683556-son-dakika-bircok-ilimizden-haberler-pes-pese-geldi-okullar-tatil-edildi",
    "https://www.haber7.com/dunya/haber/3683564-hurmuz-bogazinda-petrol-transferi-yapan-iki-tankerde-yangin",
-   "https://www.haber7.com/guncel/haber/3683565-ucaga-biniyor-parasutle-atliyor-antik-kentte-baklava-ikram-ediyor"
+   "https://www.haber7.com/guncel/haber/3683565-ucaga-biniyor-parasutle-atliyor-antik-kentte-baklava-ikram-ediyor",
+   "https://www.haber7.com/guncel/haber/3683567-siber-guvenlik-baskanligindan-tum-kurumlara-acil-kodlu-uyari-ulusal-capta-alarm-verildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2665,9 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "abdli komutan paparo çinin askeri yığınak yapmasını durduramayız",
-  "tahranbakü hattında abd krizi büyükelçi bakanlığa çağrıldı",
-  "elazığda kar nedeniyle sürücü direksiyon hakimiyetini kaybetti araç yol kenarına devrildi",
   "uygun fiyatlı elektrikli otomobiller çarpışma testine girdi işte sonuçlar",
   "anadolu otoyolunda tanker alev alev yandı istanbul istikameti ulaşıma kapatıldı",
   "antalyada güvenlik kamerasına yardım işareti yapan çocuğun bulunması için soruşturma başlatıldı",
@@ -4164,6 +4161,9 @@
   "hürmüz boğazında petrol transferi yapan iki tankerde yangın",
   "uçağa biniyor paraşütle atlıyor antik kentte baklava ikram ediyor",
   "beşiktaşta kalacak mı fabio mirettiden geleceği hakkında açıklama",
-  "siber güvenlik başkanlığından microsoft net frameworkte güvenlik açığı uyarısı"
+  "siber güvenlik başkanlığından microsoft net frameworkte güvenlik açığı uyarısı",
+  "siber güvenlik başkanlığından tüm kurumlara acil kodlu uyarı ulusal çapta alarm verildi",
+  "çekicide çıkan yangın otomobile sıçradı iki araç küle döndü",
+  "alperi onar hedeflediğimiz iki kupayı kazanarak başladık"
  ]
 }
