@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/zlatan-ibrahimovic-oyuncu-oldu-unlu-dizide-fedai-oldu-h1589152",
    "https://www.ensonhaber.com/yapimci-necati-akpinar-hayatini-kaybetti-h1589153",
    "https://www.ensonhaber.com/milli-voleybolcu-zehra-gunesin-yeni-imaji-h1589154",
    "https://www.ensonhaber.com/lubnan-israil-gorusmelerinin-yeniden-baslayacagi-one-suruldu-h1589155",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/tayfur-bingol-selcuk-inan-premier-lige-yakin-futbol-oynatiyor-h1589647",
    "https://www.ensonhaber.com/antalyada-gunesli-gunler-suruyor-h1589648",
    "https://www.ensonhaber.com/gabarda-bugune-kadar-uretilen-petrol-miktari-75-milyon-varili-asti-h1589649",
-   "https://www.ensonhaber.com/oto-tamirci-tek-tek-anlatti-otomatik-vitesli-araclarda-dogru-bilinen-yanlis-h1589650"
+   "https://www.ensonhaber.com/oto-tamirci-tek-tek-anlatti-otomatik-vitesli-araclarda-dogru-bilinen-yanlis-h1589650",
+   "https://www.ensonhaber.com/yenilenen-foton-tunland-g7-turkiyede-satista-iste-pikabin-fiyati-ve-ozellikleri-h1589651"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683042-acil-servis-onunde-kanli-hesaplasma-pompali-tufekli-saldiri-kameraya-boyle-yansidi",
-   "https://www.haber7.com/dunya/haber/3683043-trumptan-netanyahuya-telefon-resti-yaptigi-hareket-gundem-oldu",
-   "https://www.haber7.com/dunya/haber/3683044-iranda-kadinlar-icin-yeni-karar-artik-alabilecekler",
    "https://www.haber7.com/dunya/haber/3683045-gazzeli-cocuklar-soguktan-agliyor",
    "https://www.haber7.com/dunya/haber/3683046-bati-silah-vermedi-turkiyeye-yoneldiler-askerlerimiz-tasli-sopalarla-egitildi",
    "https://www.haber7.com/guncel/haber/3683047-esini-ve-4-yasindaki-cocugunu-darbedip-kendisini-eve-kilitledi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3683492-ihh-20-ulkede-kis-yardimi-yapacak",
    "https://www.haber7.com/kultur/haber/3683494-7-esenler-film-festivalinde-juri-ozel-odulu-ertem-egilmez-adina-verilecek",
    "https://www.haber7.com/3sayfa/haber/3683493-evinde-olu-bulundu",
-   "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celik-iraktaki-gelismeleri-yakindan-takip-ediyoruz"
+   "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celik-iraktaki-gelismeleri-yakindan-takip-ediyoruz",
+   "https://www.haber7.com/dini-bilgiler/haber/3683495-uc-aylarin-kapisi-aralaniyor-recep-ayi-1-gunu-yapilacak-ibadetler-ve-dualar",
+   "https://www.haber7.com/siyaset/haber/3683496-savas-senaryolarinda-secmen-oyunu-kullandi-sandiktan-acik-ara-farkla-cikan-erdogan",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683497-yapay-zeka-lask-fenerbahce-macinin-skorunu-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2083,7 +2083,6 @@
    "https://www.mynet.com/magazin/necati-akpinar-in-tabutuna-sezen-aksu-nun-cicegi-konuldu-130100608680"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/spkden-fon-sorusturmasi-kapsaminda-dolandiricilik-uyarisi-1110768504.html",
    "https://anlatilaninotesi.com.tr/20261202/macron-burnham-gorusmesine-atfedilen-dokumde-orbana-yonelik-operasyon-sozleri-1110768651.html",
    "https://anlatilaninotesi.com.tr/20261202/vali-gulden-sariyerde-karaya-oturan-gemiyle-ilgili-aciklama-hava-sartlari-kurtarmaya-cok-elverisli-1110768788.html",
    "https://anlatilaninotesi.com.tr/20261202/fransada-siber-saldiri-bankada-veri-sizintisi-yasandi-1110769103.html",
@@ -2582,7 +2581,8 @@
    "https://anlatilaninotesi.com.tr/20261209/emekli-maasina-uc-kalemde-zam-formulu-masada-1110915098.html",
    "https://anlatilaninotesi.com.tr/20261209/kremlin-teyit-etti-usakov-8-aralikta-witkoff-ve-kushner-ile-gorustu-1110915852.html",
    "https://anlatilaninotesi.com.tr/20261209/dursun-ozbekten-aek-galatasaray-macindaki-hakem-kararlarina-ve-olaylara-tepki-icinden-cikilmaz-bir-1110916156.html",
-   "https://anlatilaninotesi.com.tr/20261209/rus-helikopterini-kacirma-plani-akamete-ugratildi-kiev-agir-bir-fiyasko-yasadi-1110916421.html"
+   "https://anlatilaninotesi.com.tr/20261209/rus-helikopterini-kacirma-plani-akamete-ugratildi-kiev-agir-bir-fiyasko-yasadi-1110916421.html",
+   "https://anlatilaninotesi.com.tr/20261209/japonyada-havalimanlarinda-sistem-arizasi-ucuslar-iptal-edildi-binlerce-yolcu-etkilendi-1110917399.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2656,16 +2656,11 @@
    "https://www.turkiyehaberajansi.com/polise-mutluluk-yeni-kiyafetle-degil-insanca-yasam-kosullariyla-gelir/131988/",
    "https://www.turkiyehaberajansi.com/bakan-ciftci-ye-cakarli-araclar-icin-cagri/131989/",
    "https://www.turkiyehaberajansi.com/memur-emeklilerine-basin-aciklamasi-icin-davet/131990/",
-   "https://www.turkiyehaberajansi.com/trafik-polisi-asmer-in-ilk-romani-menengic-kuslari-raflarda/131991/"
+   "https://www.turkiyehaberajansi.com/trafik-polisi-asmer-in-ilk-romani-menengic-kuslari-raflarda/131991/",
+   "https://www.turkiyehaberajansi.com/ataturk-sehir-hastanesi-nde-otopark-cilesi/131992/"
   ]
  },
  "recent_titles": [
-  "6 darülmülk islam sanatları yarışmasında ödüller sahiplerini buldu",
-  "bakan çiftçiden mülki idare amirlerine fren gösterişli tören ve dron çekimlerine yasak",
-  "piyasada tutunamadılar işte otomobil devlerinin en büyük fiyaskoları",
-  "orduda atölyede ölü bulundu",
-  "kadın voleybolunda dünyanın en büyüğü brezilyada belirlenecek",
-  "kurtulmuştan tbmm genel kurulunda kıbrıs mesajı",
   "deniz fenerinden gazzede hayat kurtaran yardım seferberliği",
   "arnavutköyde karla mücadele seferberliği 600 personel 110 araç sahada",
   "gökyüzünde kaptan pilot yeryüzünde ralli tutkunu",
@@ -4159,6 +4154,12 @@
   "oto tamirci tek tek anlattı otomatik vitesli araçlarda doğru bilinen yanlış",
   "ak parti sözcüsü ömer çelik iraktaki gelişmeleri yakından takip ediyoruz",
   "üç ayların kapısı aralanıyor recep ayı 1 günü yapılacak ibadetler ve dualar",
-  "savaş senaryolarında seçmen oyunu kullandı sandıktan açık ara farkla çıkan erdoğan"
+  "savaş senaryolarında seçmen oyunu kullandı sandıktan açık ara farkla çıkan erdoğan",
+  "yapay zeka laskfenerbahçe maçının skorunu açıkladı",
+  "devlet depremzedelerin mülklerine el koyuyor iddiası dmmden açıklama",
+  "yenilenen foton tunland g7 türkiyede satışta işte pikabın fiyatı ve özellikleri",
+  "rizede arama çalışmaları sırasında bir çanta ve mont bulundu ali apara ait olduğu değerlendiriliyor",
+  "japonyada havalimanlarında sistem arızası uçuşlar iptal edildi binlerce yolcu etkilendi",
+  "atatürk şehir hastanesinde otopark çilesi"
  ]
 }
