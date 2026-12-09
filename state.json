@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-esenyurtta-babasinin-otomobilini-kaciran-cocuk-park-halindeki-7-araca-carparak-du-h1589176",
    "https://www.ensonhaber.com/kartinizda-bu-isaret-varsa-rahatsiniz-iste-faydasi-h1589177",
    "https://www.ensonhaber.com/ahmed-sara-suriye-devriminin-yil-donumunde-humusta-sabah-namazi-kildirdi-h1589178",
    "https://www.ensonhaber.com/bekir-bozdagin-vefatinin-ardindan-siyasetcilerden-taziye-mesajlari-h1589179",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ozgur-ozel-dem-parti-imrali-heyeti-ile-bir-araya-geldi-h1589671",
    "https://www.ensonhaber.com/iste-2026nin-en-cok-aratilan-yemek-tarifi-pisirmeye-doyamadik-h1589672",
    "https://www.ensonhaber.com/barajin-cevresine-90-bin-panel-kurdular-50-binden-fazla-haneye-yetecek-elektrik-uretecek-h1589673",
-   "https://www.ensonhaber.com/imamogluna-belcika-diplomasi-sorusturmasinda-guner-ile-turan-ifade-verdi-h1589674"
+   "https://www.ensonhaber.com/imamogluna-belcika-diplomasi-sorusturmasinda-guner-ile-turan-ifade-verdi-h1589674",
+   "https://www.ensonhaber.com/iran-yakit-tasarrufu-icin-kamu-kurumlarini-kapatti-h1589675"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683064-meteorolojiden-yeni-uyari-19-il-icin-alarm-verildi-istanbulda-hava-degisiyor",
-   "https://www.haber7.com/guncel/haber/3683069-almanyada-allahu-ekber-dedigi-duyulan-karga-gorenleri-saskina-cevirdi",
-   "https://spor.haber7.com/galatasaray/haber/3683070-abdullah-kavukcudan-victor-osimhen-aciklamasi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683071-aslan-devler-liginde-bir-ilk-icin-atinada-aek-galatasaray-muhtemel-11ler",
    "https://ekonomi.haber7.com/ekonomi/haber/3683072-cinin-altin-istahi-dinmiyor-25-aydir-ust-uste-alim-yapiyor",
    "https://www.haber7.com/guncel/haber/3683073-develuasyon-bekleyenler-bosuna-bekliyor",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683514-abden-turkiyeye-dev-finansman-666-milyon-euroluk-kaynak",
    "https://www.haber7.com/dunya/haber/3683515-gazzede-cifte-zorluk-israil-zulmu-ve-kis-kabusu-bir-arada",
    "https://www.haber7.com/medya/haber/3683516-uc-aylarin-mujdecisi-regaib-kandili-kanal-7de-karsilaniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683517-18-yil-sigortasiz-calistirilip-kovuldu-yargitaydan-emeklilik-hesabini-degistiren-karar"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683517-18-yil-sigortasiz-calistirilip-kovuldu-yargitaydan-emeklilik-hesabini-degistiren-karar",
+   "https://www.haber7.com/dunya/haber/3683518-nepalde-feci-kaza-3-olu-en-az-40-yarali",
+   "https://www.haber7.com/guncel/haber/3683519-iste-cumhurbaskani-erdoganin-en-fazla-ziyaret-ettigi-ulkeler",
+   "https://www.haber7.com/guncel/haber/3683520-imamoglunun-diplomasina-iliskin-sorusturmada-yeni-gelisme"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2663,9 +2663,6 @@
   ]
  },
  "recent_titles": [
-  "sivasta buzlanmada kayan otomobil tünel çıkışında menfeze uçtu",
-  "anne yarısının zeynepi burcu özberk karın keyfini çıkardı beğeni yağdı",
-  "türk savunma sanayisinden tarihi başarı 5 şirketin geliri 145 milyar dolara ulaştı",
   "izmirin deprem haritası şekilleniyor",
   "rusyaya en çok borcu olan ülkeler açıklandı işte listede yer alan ülkeler",
   "microsoft 2026da altı ürüne veda etti listede windows office ve xbox da var",
@@ -4162,6 +4159,9 @@
   "18 yıl sigortasız çalıştırılıp kovuldu yargıtaydan emeklilik hesabını değiştiren karar",
   "nepalde feci kaza 3 ölü en az 40 yaralı",
   "işte cumhurbaşkanı erdoğanın en fazla ziyaret ettiği ülkeler",
-  "imamoğluna belçika diploması soruşturmasında güner ile turan ifade verdi"
+  "imamoğluna belçika diploması soruşturmasında güner ile turan ifade verdi",
+  "fransaya karşı türkeş 1995te kanal 7de ben gönderdim itirafı yeniden gündem oldu",
+  "samuray kılıçlı katilden kendisine cani diyen kişiye dava 20 bin lira istedi",
+  "iran yakıt tasarrufu için kamu kurumlarını kapattı"
  ]
 }
