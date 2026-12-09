@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/igdirda-kent-merkezine-inen-kurt-kebapciya-girdi-h1589029",
-   "https://www.ensonhaber.com/zeynep-mestanin-ikinci-macinda-olay-cikti-h1589030",
-   "https://www.ensonhaber.com/karsta-kar-yagisinin-ardindan-21-koy-yolu-ulasima-kapandi-h1589031",
    "https://www.ensonhaber.com/besiktastan-dusan-vlahovic-ve-amir-murillo-aciklamasi-h1589032",
    "https://www.ensonhaber.com/avrupa-icin-gelistirilen-hongqi-ehs4-tanitildi-iste-menzili-ve-ozellikleri-h1589033",
    "https://www.ensonhaber.com/hakan-fidan-irak-basbakani-zeydi-ile-gorustu-h1589034",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hatayda-dron-destekli-uyusturucu-operasyonu-3-supheli-tutuklandi-h1589525",
    "https://www.ensonhaber.com/orduda-karla-kapli-meydanda-horon-ve-halay-h1589526",
    "https://www.ensonhaber.com/aksarayin-yollari-buz-pistine-dondu-h1589527",
-   "https://www.ensonhaber.com/okan-burukun-dususu-dis-basinda-oscar-odullu-buruk-h1589528"
+   "https://www.ensonhaber.com/okan-burukun-dususu-dis-basinda-oscar-odullu-buruk-h1589528",
+   "https://www.ensonhaber.com/rizede-otomobil-dereye-dustu-kar-nedeniyle-kaydi-h1589529",
+   "https://www.ensonhaber.com/turkiyede-sarj-edilebilir-hibrit-otomobil-satislari-sert-dustu-h1589530",
+   "https://www.ensonhaber.com/istanbulda-14-katli-binada-yangin-h1589531"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682944-icisleri-bakani-ciftciden-sebiarus-paylasimi",
    "https://www.haber7.com/guncel/haber/3682945-konyada-bakimevinde-hayatini-kaybeden-umutun-annesiyle-duygulandiran-goruntuleri",
    "https://spor.haber7.com/besiktas/haber/3682946-besiktasa-amir-murillo-ve-dusan-vlahovicten-kotu-haber",
    "https://www.haber7.com/egitim/haber/3682925-universitelerde-yoklama-sistemi-degisiyor-biyometrik-veri-uygulamasi-kaldiriliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683394-cia-ve-yapay-zeka-sirketleri-arasinda-skandal-is-birligi-resmen-ifsa-oldu",
    "https://www.haber7.com/guncel/haber/3683396-musta-tipiye-yakalanan-4-kisi-afad-ekiplerince-kurtarildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683397-bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek",
-   "https://www.haber7.com/dunya/haber/3683398-husilerden-riyadda-fuzeli-saldiri-krallik-kulesi-hedef-alindi-yaralilar-var"
+   "https://www.haber7.com/dunya/haber/3683398-husilerden-riyadda-fuzeli-saldiri-krallik-kulesi-hedef-alindi-yaralilar-var",
+   "https://www.haber7.com/dunya/haber/3683394-ciain-hamlesi-ifsa-oldu-skandal-is-birligi-ortaya-cikti-resmen-ifsa-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2073,8 +2073,6 @@
    "https://www.mynet.com/magazin/necati-akpinar-cenazesinde-yilmaz-erdogan-ve-demet-akbag-in-zor-anlari-aglamaktan-konusamadi-130100608647"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/cumhurbaskani-erdogan-dem-parti-heyetini-kabul-etti-1110757769.html",
-   "https://anlatilaninotesi.com.tr/20261202/abdde-iki-camide-kundaklama-suphesi-faillerin-bulunmasi-icin-10-bin-dolar-odul-1110751894.html",
    "https://anlatilaninotesi.com.tr/20261202/ayda-tarim-icin-yeni-kesif-ay-topragi-benzeri-ortamda-patates-yetistirildi-1110752874.html",
    "https://anlatilaninotesi.com.tr/20261202/super-kupanin-oynanacagi-statlar-aciklandi-1110758421.html",
    "https://anlatilaninotesi.com.tr/20261202/soygu-nato-varolusunun-anlamini-yitirdi-1110758553.html",
@@ -2572,7 +2570,9 @@
    "https://anlatilaninotesi.com.tr/20261209/zaharova-gorusme-dokumunun-sizmasindan-macronun-kendisi-sorumlu-1110905427.html",
    "https://anlatilaninotesi.com.tr/20261209/rus-ordusu-ukraynaya-ait-ihalar-lazer-sistemleriyle-dusuruyor-1110905771.html",
    "https://anlatilaninotesi.com.tr/20261209/abdli-uzman-henningsen-ab-ve-ingilterenin-kirim-hesabi-coktu-1110905895.html",
-   "https://anlatilaninotesi.com.tr/20261209/gazeteci-ozlem-temena-turkiyeye-gelen-gocmen-isciler-borc-esareti-altinda-1110906196.html"
+   "https://anlatilaninotesi.com.tr/20261209/gazeteci-ozlem-temena-turkiyeye-gelen-gocmen-isciler-borc-esareti-altinda-1110906196.html",
+   "https://anlatilaninotesi.com.tr/20261209/asgari-ucret-icin-ilk-toplanti-basladi-bakan-isikhandan-aciklama-1110906409.html",
+   "https://anlatilaninotesi.com.tr/20261209/sifirin-altinda-275-dereceyle-turkiyenin-en-soguk-ili-belli-oldu--1110906618.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2645,11 +2645,6 @@
   ]
  },
  "recent_titles": [
-  "ekvadoru el nino kaynaklı sel vurdu 9 ölü",
-  "kayseride komşu iki dükkan kurşunlandı",
-  "dünyanın en dayanıklı hayvanlarından biri marsta 1000 yıldan fazla hayatta kalabilir",
-  "chloe loughnan anne oldu işte oğlu louis loughnan",
-  "insan hakları savunucularından microsofta suçlama israilin filistinlileri gözetlemesine yardım ediyor",
   "arakçiden müzakere açıklaması hazırız",
   "victor osimhen istanbuldan ayrıldı fransaya gidiyor",
   "israilin gazzeye düzenlediği saldırılarda 3 çocuk yaşamını yitirdi",
@@ -4144,6 +4139,11 @@
   "necati akpınar cenazesinde yılmaz erdoğan ve demet akbağın zor anları ağlamaktan konuşamadı",
   "gazeteci özlem temena türkiyeye gelen göçmen işçiler borç esareti altında",
   "asgari ücret için ilk toplantı başladı bakan işıkhandan açıklama",
-  "sıfırın altında 275 dereceyle türkiyenin en soğuk ili belli oldu"
+  "sıfırın altında 275 dereceyle türkiyenin en soğuk ili belli oldu",
+  "ciain hamlesi ifşa oldu skandal iş birliği ortaya çıktı resmen ifşa oldu",
+  "okan buruku iten lazaros rotadan açıklama geldi komik",
+  "istanbulda 14 katlı binada yangın",
+  "figen yüksekdağa cumhurbaşkanına hakaret davasında hapis cezası",
+  "köpek gezdirirken buldular paslı tenekeden 1427 altın sikke çıktı"
  ]
 }
