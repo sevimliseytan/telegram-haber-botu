@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nadler-gazze-icin-soykirim-ifadesini-kullanmaktan-vazgecti-h1589262",
    "https://www.ensonhaber.com/fabio-miretti-karagumruk-vanspor-fk-macinda-goruldu-h1589263",
    "https://www.ensonhaber.com/besiktasa-bir-sok-daha-emmanuel-agbadou-h1589264",
    "https://www.ensonhaber.com/afyonkarahisarda-kanser-tedavisi-goren-kadina-fibula-kemiginden-cene-yapildi-h1589265",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/samsunda-silahli-saldiri-1-yarali-57139-h1589757",
    "https://www.ensonhaber.com/hakan-demirden-rytas-vilnius-maci-degerlendirmesi-h1589758",
    "https://www.ensonhaber.com/elazigda-psikolojim-bozuldu-diyen-otobus-soforu-araci-birakip-indi-h1589759",
-   "https://www.ensonhaber.com/manisada-darbedilen-yasli-adam-can-verdi-h1589760"
+   "https://www.ensonhaber.com/manisada-darbedilen-yasli-adam-can-verdi-h1589760",
+   "https://www.ensonhaber.com/aydinda-35-kacak-gocmen-yakalandi-3-tutuklama-h1589761"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683135-borsada-alim-firsati-mi-bekleme-zamani-mi-uzman-isimden-carpici-yorum",
-   "https://www.haber7.com/guncel/haber/3683138-ankarada-korku-dolu-anlar-yolun-karsisina-gecmek-isteyen-cocuga-motosiklet-carpti",
    "https://www.haber7.com/guncel/haber/3683137-bursada-nefes-kesen-kovalamaca-yakalandi-telefona-sarildi-arkadasi-inanmadi",
    "https://www.haber7.com/guncel/haber/3683136-aksarayda-goz-gore-gore-gelen-kaza-29-yasindaki-genc-metrelerce-savruldu",
    "https://www.haber7.com/guncel/haber/3683139-ozgur-ozel-ve-3-isme-sarigul-fezlekesi-bakanliga-gonderildi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683578-piyasalarda-altin-hareketliligi-surpriz-karar-sonrasi-ibre-tersine-dondu",
    "https://www.haber7.com/guncel/haber/3683582-adanada-balikcilarin-agina-kimligi-belirlenemeyen-erkek-cesedi-takildi",
    "https://www.haber7.com/guncel/haber/3683583-siyaset-kulisinde-yeni-iddia-bir-buyuksehir-daha-ak-partiye-katilacak",
-   "https://www.haber7.com/resmi-ilanlar/haber/3683223-soke-3-asliye-hukuk-mahkemesi-hakimligi"
+   "https://www.haber7.com/resmi-ilanlar/haber/3683223-soke-3-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3682929-tosya-2-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683473-istanbul-gayrimenkul-satis-icra-dairesi-mudurlugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2665,15 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "kasımpaşa  göztepe ilk 11ler",
-  "cumhurbaşkanı erdoğandan savunma sanayii mesajı kendimizle yarışıyoruz",
-  "istanbulun 39 ilçesinde sıfır atık ve iklim çalıştayları düzenlenecek",
-  "alman otomotiv sektöründe karamsarlık derinleşiyor siparişler yüzde 8e yakın düştü",
-  "cumhurbaşkanı erdoğan türkiyenin savunma doktrininde caydırıcılık önceliğimizdir",
-  "puan almayı unuttular sivasspor ligin dibine demir attı",
-  "seferihisar belediyesi operasyonunda iddianame kabul edildi",
-  "aeknın hocası galatasaraylı yıldız için konuştu 14 yaşından beri tanıyorum",
-  "bakan göktaş deprem ve sel felaketinden etkilenenler için 5 milyon tl kaynak aktardık",
   "bakan göktaş duyurdu deprem ve sel bölgelerine ilk etapta 5 milyon tl aktarıldı",
   "bartında maden ocağına patlama",
   "seçil erzan 48 yıl 2 ay 5 gün hapis cezasına çarptırıldı",
@@ -4164,6 +4155,15 @@
   "elazığda psikolojim bozuldu diyen otobüs şoförü aracı bırakıp indi",
   "manisada darbedilen yaşlı adam can verdi",
   "söke 3 asliye hukuk mahkemesi hakimliği",
-  "samsun 8 asliye hukuk mahkemesi"
+  "samsun 8 asliye hukuk mahkemesi",
+  "istanbul gayrimenkul satış icra dairesi müdürlüğü",
+  "istanbul anadolu 6 sulh hukuk mahkemesi",
+  "istanbul 23 asliye ceza mahkemesi",
+  "urla icra dairesi müdürlüğü",
+  "diyarbakır icra dairesi müdürlüğü",
+  "ankara 24 asliye hukuk mahkemesi",
+  "küçükçekmece 4 sulh hukuk mahkemesi",
+  "elmalı sulh hukuk mahkemesi",
+  "aydında 35 kaçak göçmen yakalandı 3 tutuklama"
  ]
 }
