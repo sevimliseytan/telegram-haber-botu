@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/osimhen-ve-leao-yok-rakip-aek-yapay-zeka-macin-skorunu-tahmin-etti-h1589174",
    "https://www.ensonhaber.com/abdullah-guler-fon-soyguncularinin-allah-belasini-versin-h1589175",
    "https://www.ensonhaber.com/istanbul-esenyurtta-babasinin-otomobilini-kaciran-cocuk-park-halindeki-7-araca-carparak-du-h1589176",
    "https://www.ensonhaber.com/kartinizda-bu-isaret-varsa-rahatsiniz-iste-faydasi-h1589177",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/lucidin-50-bin-dolardan-ucuz-yeni-suvlari-geliyor-cosmos-ve-earth-2027de-tanitilacak-h1589669",
    "https://www.ensonhaber.com/bayer-leverkusen-cephesinde-besiktas-tedirginligi-dunyanin-her-tarafindalar-h1589670",
    "https://www.ensonhaber.com/ozgur-ozel-dem-parti-imrali-heyeti-ile-bir-araya-geldi-h1589671",
-   "https://www.ensonhaber.com/iste-2026nin-en-cok-aratilan-yemek-tarifi-pisirmeye-doyamadik-h1589672"
+   "https://www.ensonhaber.com/iste-2026nin-en-cok-aratilan-yemek-tarifi-pisirmeye-doyamadik-h1589672",
+   "https://www.ensonhaber.com/barajin-cevresine-90-bin-panel-kurdular-50-binden-fazla-haneye-yetecek-elektrik-uretecek-h1589673"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2085,7 +2085,6 @@
    "https://www.mynet.com/magazin/istanbul-u-terk-edip-koye-yerlesmisti-burak-hakki-o-teklife-hayir-diyemedi-130100608629"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/abd-ticaret-bakani-nvidia-ile-ilgili-olarak-senato-onunde-ifade-vermeyi-kabul-etti-1110771133.html",
    "https://anlatilaninotesi.com.tr/20261203/abd-senatosu-oyladi-epstein-dosyalarinin-gizlenmesi-yasaklandi-1110771263.html",
    "https://anlatilaninotesi.com.tr/20261203/turkiyeyi-soguk-hava-dalgasi-sardi-meteorolojiden-19-ile-sari-kodlu-uyari-istanbula-kar-geliyor-1110771374.html",
    "https://anlatilaninotesi.com.tr/20261203/istanbulda-deniz-ulasimina-hava-engeli-bazi-seferler-iptal-edildi-1110772187.html",
@@ -2584,7 +2583,8 @@
    "https://anlatilaninotesi.com.tr/20261209/formula-1de-2027-yaris-saatleri-aciklandi-turkiye-gpsi-ne-zaman-1110918743.html",
    "https://anlatilaninotesi.com.tr/20261209/istanbulda-bina-coktu-iceride-mahsur-kalanlar-oldugu-belirtiliyor-1110918880.html",
    "https://anlatilaninotesi.com.tr/20261209/tuzlu-atistirmaliklara-iliskin-yeni-arastirma-bagirsak-hastaligi-riski-yuzde-32-daha-yuksek-1110918549.html",
-   "https://anlatilaninotesi.com.tr/20261209/iraktan-iran-ve-abd-icin-yeni-girisim-bolgesel-heyet-onerisi-1110918083.html"
+   "https://anlatilaninotesi.com.tr/20261209/iraktan-iran-ve-abd-icin-yeni-girisim-bolgesel-heyet-onerisi-1110918083.html",
+   "https://anlatilaninotesi.com.tr/20261209/turkiye-kupasinda-5-eleme-turu-programi-belli-oldu-1110919379.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2663,8 +2663,6 @@
   ]
  },
  "recent_titles": [
-  "bu bahar başka bahar",
-  "kvkkdan üniversitelere net uyarı biyometrik veri kullanımına son verilmeli",
   "tekirdağda deniz çekildi kral yolu gün yüzüne çıktı",
   "haraç alamayınca restoranı kurşunladılar 2 saldırıya hazırlanırken yakalandılar",
   "eskişehirde gasbettikleri cep telefonundaki bankacılık uygulamasıyla 442 bin lira harcadılar 2 tutuklama",
@@ -4162,6 +4160,8 @@
   "özgür özel dem parti imralı heyeti ile bir araya geldi",
   "işte 2026nın en çok aratılan yemek tarifi pişirmeye doyamadık",
   "tuzlu atıştırmalıklara ilişkin yeni araştırma bağırsak hastalığı riski yüzde 32 daha yüksek",
-  "iraktan iran ve abd için yeni girişim bölgesel heyet önerisi"
+  "iraktan iran ve abd için yeni girişim bölgesel heyet önerisi",
+  "barajın çevresine 90 bin panel kurdular 50 binden fazla haneye yetecek elektrik üretecek",
+  "türkiye kupasında 5 eleme turu programı belli oldu"
  ]
 }
