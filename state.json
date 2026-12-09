@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiye-ve-yunanistan-arasinda-siyasi-diyalog-toplantisi-ankarada-yapildi-h1589059",
-   "https://www.ensonhaber.com/dogu-libyadan-turk-vatandaslarina-vize-ve-ikamet-ucreti-muafiyeti-h1589060",
-   "https://www.ensonhaber.com/galatasaraydan-aciklama-super-kupaya-talibiz-h1589061",
    "https://www.ensonhaber.com/tesla-sanghay-fabrikasinda-5-milyonuncu-otomobil-banttan-indi-h1589062",
    "https://www.ensonhaber.com/konyaspor-super-kupayi-tekrar-almak-istiyoruz-h1589063",
    "https://www.ensonhaber.com/gozde-atasoy-umuyorum-ki-sonunda-kupayi-trabzonspor-kazansin-h1589064",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/irem-derici-hastaneden-taburcu-oldu-9-canim-vardi-kaldi-7-h1589555",
    "https://www.ensonhaber.com/gazzede-menenjit-vakalari-dort-katina-cikti-dsoden-yeni-salgin-uyarisi-h1589556",
    "https://www.ensonhaber.com/39-ilde-feto-operasyonu-60-tutuklama-h1589557",
-   "https://www.ensonhaber.com/ibrahim-izzet-ozilhanin-uyusturucu-testi-pozitif-cikti-h1589558"
+   "https://www.ensonhaber.com/ibrahim-izzet-ozilhanin-uyusturucu-testi-pozitif-cikti-h1589558",
+   "https://www.ensonhaber.com/erzurumda-tilki-ailesi-gezintide-h1589559",
+   "https://www.ensonhaber.com/necati-akpinar-icin-cenaze-toreni-duzenlendi-duygu-seli-yasandi-h1589560",
+   "https://www.ensonhaber.com/2027-asgari-ucreti-aciklandi-mi-ne-kadar-1-toplanti-sonucu-h1589561"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/egitim/haber/3682977-ogrenci-affi-basvurularinda-son-gun-belli-oldu",
    "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
    "https://www.haber7.com/guncel/haber/3682979-afad-duyurdu-vana-yakin-bolgede-43-buyuklugunde-deprem",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682980-uefadan-fatih-terime-bir-gorev-daha",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3683421-sinan-bolatin-sampiyonlar-ligindeki-tarihi-golu-17-yasinda",
    "https://www.haber7.com/guncel/haber/3683423-denizlide-iki-aracla-uyusturucu-sevkiyati-12-kilo-580-gram-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3683424-kent-universitesinde-esitlik-calistayi-berna-yilmazdan-onemli-mesajlar",
-   "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-savas-aciyor-bagisikligi-2-kat-guclendiriyor"
+   "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-savas-aciyor-bagisikligi-2-kat-guclendiriyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683426-fosil-yakitin-tahti-sallaniyor-avrupada-elektrikli-araclar-benzin-ve-dizeli-gecti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2071,7 +2071,8 @@
    "https://www.mynet.com/magazin/selcuk-tepeli-hangi-kanalla-anlasti-ekrana-mi-donuyor-130100608638",
    "https://www.mynet.com/magazin/tarik-menguc-un-oglu-baran-odul-toreninde-babasini-gecti-130100608644",
    "https://www.mynet.com/magazin/necati-akpinar-cenazesinde-yilmaz-erdogan-ve-demet-akbag-in-zor-anlari-aglamaktan-konusamadi-130100608647",
-   "https://www.mynet.com/magazin/ali-sunal-necati-akpinar-in-tabutunun-basindan-bir-an-olsun-ayrilmadi-130100608650"
+   "https://www.mynet.com/magazin/ali-sunal-necati-akpinar-in-tabutunun-basindan-bir-an-olsun-ayrilmadi-130100608650",
+   "https://www.mynet.com/magazin/omer-turan-yeralti-nda-kadroya-girdi-130100608653"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261202/londrada-tarihi-muzayede-300-yillik-gumus-corba-kabi-159-milyon-dolara-satildi-1110760006.html",
@@ -2647,12 +2648,6 @@
   ]
  },
  "recent_titles": [
-  "demokratik sağlık sen genel başkanı togan demircan sistem kaynaklı sorunların faturasını sağlık çalışanları ödüyor",
-  "meteoroloji duyurdu 46 il için son dakika uyarısı kuvvetli kar yağışı ve fırtınaya dikkat",
-  "gebzede metro çalışmasında türbe yıkıldı içinden çıkan gerçek şaşırttı",
-  "spkdan yeni adımlar sermaye piyasalarında şeffaflık ve denetim artırılıyor",
-  "konyada özel gereksinimli çocuk bakım merkezinde hayatını kaybetti iple bağlanması nedeniyle nefessiz kaldı",
-  "abdulkadir selvi imamoğlu artık diplomalı olarak küresel güçlerin adamıdır",
   "japonyada patlama sonrası gökyüzü pembeye döndü o anlar kamerada",
   "milyonlarca mağdur için tarihi reform çağrısı",
   "gümüşte 2027 tahminleri yükseliş dalgası yeniden başlayabilir",
@@ -4146,6 +4141,12 @@
   "ibrahim izzet özilhanın uyuşturucu testi pozitif çıktı",
   "erzurumda tilki ailesi gezintide",
   "necati akpınar için cenaze töreni düzenlendi duygu seli yaşandı",
-  "ingilterede 16 yaş altına sosyal medya sınırı geliyor tarih belli oldu"
+  "ingilterede 16 yaş altına sosyal medya sınırı geliyor tarih belli oldu",
+  "fosil yakıtın tahtı sallanıyor avrupada elektrikli araçlar benzin ve dizeli geçti",
+  "serdal adalıdan leverkusen maçı öncesi gsaray ve transfer sözleri",
+  "2027 asgari ücreti açıklandı mı ne kadar 1 toplantı sonucu",
+  "ios 273 çıkış tarihi belli oldu sirinin yapay zeka özelliklerine türkçe geliyor",
+  "serdal adalıdan dusan vlahovic sözleri bir yere gitmiyor",
+  "ömer turan yeraltında kadroya girdi"
  ]
 }
