@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/michael-jacksonin-ikonik-thriller-ceketi-133-milyon-dolara-satildi-h1589186",
    "https://www.ensonhaber.com/istanbulda-calinti-arac-plaka-tanima-sistemine-takildi-supheli-yakalandi-h1589187",
    "https://www.ensonhaber.com/elon-musktan-refahi-ziyaret-eden-hamiltona-tepki-gazzedeki-acligi-inkar-etti-h1589188",
    "https://www.ensonhaber.com/dagin-uzerine-145-metrelik-celik-kopru-kurdular-topragi-alttan-isitiyor-h1589189",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bilal-erdogan-bu-topraklarda-birligimizi-yeniden-tahkim-etmemiz-gerekiyor-h1589681",
    "https://www.ensonhaber.com/edirnedeki-cami-yangininda-kuran-i-kerim-zarar-gormedi-h1589682",
    "https://www.ensonhaber.com/lahanayi-tek-seferde-yikama-yontemi-butun-yaprak-aralari-temizleniyor-h1589683",
-   "https://www.ensonhaber.com/samsunda-11-yasindaki-cocuk-evde-hayatini-kaybetmis-halde-bulundu-h1589684"
+   "https://www.ensonhaber.com/samsunda-11-yasindaki-cocuk-evde-hayatini-kaybetmis-halde-bulundu-h1589684",
+   "https://www.ensonhaber.com/manisada-epilepsi-nobeti-geciren-surucu-kaza-yapti-1-yarali-h1589685"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683063-ozgur-ozel-imamoglunun-velisi-olarak-kendini-tahkim-ediyor",
-   "https://www.haber7.com/siyaset/haber/3683081-3-baskan-daha-ak-partiye-katiliyor-iddiasi-surpriz-isimler",
    "https://www.haber7.com/siyaset/haber/3683081-siyaset-kulisi-hareketli-3-baskan-daha-ak-partiye-katiliyor-iddiasi-surpriz-isimler",
    "https://www.haber7.com/dunya/haber/3683084-michael-jacksonin-efsanevi-thriller-ceketi-rekor-fiyata-satildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683086-2027-asgari-ucretinde-uc-farkli-senaryo-milyonlarin-gozu-yarinki-toplantida",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/diger-branslar/haber/3683526-izmir-iki-yillik-aranin-ardindan-yeniden-dunyanin-vitrininde-olacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683527-istanbul-2025te-kisi-basina-gsyhde-ilk-sirada-yer-aldi",
    "https://www.haber7.com/dunya/haber/3683528-japonyada-havayolu-ulasimi-krizi-cok-sayida-gecikme-ve-iptal",
-   "https://www.haber7.com/guncel/haber/3683529-iranda-dogal-gaz-darbogazinda-kritik-nokta-gerceklesirse-abdnin-plani-bosa-cikacak"
+   "https://www.haber7.com/guncel/haber/3683529-iranda-dogal-gaz-darbogazinda-kritik-nokta-gerceklesirse-abdnin-plani-bosa-cikacak",
+   "https://spor.haber7.com/fenerbahce/haber/3683530-fenerbahce-genclik-liginde-dagildi-25-gol-yiyip-6da-0-yapti",
+   "https://www.haber7.com/guncel/haber/3683531-10-cocuk-yapana-togg-sozu-vermisti-kumrulu-annelere-1-milyon-150-bin-tl-yardim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/vergi-borclarina-72-ay-taksit-resmilesti-faiz-yuzde-18-oldu-1110772614.html",
    "https://anlatilaninotesi.com.tr/20261203/hastanede-2-yasindaki-kizini-tuvalet-suyu-ve-hava-enjekte-ederek-zehirlemekle-suclanan-anne-1110773245.html",
    "https://anlatilaninotesi.com.tr/20261203/kasim-ayi-enflasyonu-bugun-aciklaniyor-gozler-maas-zamminda-1110773421.html",
    "https://anlatilaninotesi.com.tr/20261203/gram-altin-6-bin-tlyi-asti-piyasalar-iki-kritik-veriye-kilitlendi-1110773652.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261209/abd-basini-cia-yeni-birim-kurdu-cok-gizli-istihbarati-yapay-zeka-sirketleriyle-paylasiyor-1110920076.html",
    "https://anlatilaninotesi.com.tr/20261208/o-gun-burasi-kapatilsaydi-bugun-umutumuz-olmeyecekti-1110920558.html",
    "https://anlatilaninotesi.com.tr/20261209/zaharova-almanya-ukraynaya-askeri-yardimla-kendisini-ve-abyi-krize-surukluyor-1110920319.html",
-   "https://anlatilaninotesi.com.tr/20261209/bartindaki-maden-kazasi-hayatini-kaybeden-isci-sayisi-2-oldu-1110920443.html"
+   "https://anlatilaninotesi.com.tr/20261209/bartindaki-maden-kazasi-hayatini-kaybeden-isci-sayisi-2-oldu-1110920443.html",
+   "https://anlatilaninotesi.com.tr/20261209/bati-medyasi-cia-cin-ile-rekabet-edebilmek-icin-gizli-verileri-abdli-yapay-zeka-sirketleriyle-1110920977.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2664,11 +2664,6 @@
   ]
  },
  "recent_titles": [
-  "vefat eden eski milletvekili için tbmmde tören düzenlendi",
-  "istanbulun burnunun dibinde köye yerleşene 1 milyon lira verilecek",
-  "fenerbahçe  trabzonspor maç bileti ne zaman satışa çıkacak işte bilet fiyatları",
-  "rize ayakta firari katil aranıyor",
-  "halil umut melere şampiyonlar liginde kritik maç",
   "aydında trafik kazası 3 yaralı",
   "zeynep mestanın ikinci maçında olay çıktı",
   "rusyada trafik polisi durdurmak istediği tırın altında kaldı",
@@ -4163,6 +4158,11 @@
   "lahanayı tek seferde yıkama yöntemi bütün yaprak araları temizleniyor",
   "iranda doğal gaz darboğazında kritik nokta gerçekleşirse abdnin planı boşa çıkacak",
   "fenerbahçe gençlik liginde dağıldı 25 gol yiyip 6da 0 yaptı",
-  "samsunda 11 yaşındaki çocuk evde hayatını kaybetmiş halde bulundu"
+  "samsunda 11 yaşındaki çocuk evde hayatını kaybetmiş halde bulundu",
+  "10 çocuk yapana togg sözü vermişti kumrulu annelere 1 milyon 150 bin tl yardım",
+  "manisada epilepsi nöbeti geçiren sürücü kaza yaptı 1 yaralı",
+  "süper ligden 9 kulüp pfdkya sevk edildi",
+  "batı medyası cia çin ile rekabet edebilmek için gizli verileri abdli yapay zeka şirketleriyle paylaşıyor",
+  "rusya dışişleri japonyanın hokkaidoya füze konuşlandırma planını hasmane bir adım olarak görüyoruz"
  ]
 }
