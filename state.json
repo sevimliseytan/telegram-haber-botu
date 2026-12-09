@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cia-direktoru-ratcliffe-ukrayna-kisi-atlatirsa-putin-masaya-oturmak-zorunda-kalabilir-h1589017",
-   "https://www.ensonhaber.com/sivasta-buzlanma-kayan-otomobil-tunel-cikisinda-menfeze-uctu-h1589018",
-   "https://www.ensonhaber.com/microsoft-2026da-alti-urune-veda-etti-listede-windows-office-ve-xbox-da-var-h1589019",
    "https://www.ensonhaber.com/gaziantepte-kazada-yaralanan-13-yasindaki-muhammed-kurtarilamadi-h1589020",
    "https://www.ensonhaber.com/a-milli-futbol-takiminin-fiksturu-belli-oldu-h1589021",
    "https://www.ensonhaber.com/halil-umut-meler-psv-atletico-madrid-macinda-gorev-alacak-h1589022",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/bitliste-catilardaki-karlar-dustu-h1589513",
    "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-56685-h1589514",
    "https://www.ensonhaber.com/azerbaycanda-muhalefet-liderine-17-yil-hapis-cezasi-h1589515",
-   "https://www.ensonhaber.com/bursada-kazada-baba-ve-oglu-yaralandi-h1589516"
+   "https://www.ensonhaber.com/bursada-kazada-baba-ve-oglu-yaralandi-h1589516",
+   "https://www.ensonhaber.com/lask-hangi-ulkenin-takimi-hangi-ligde-oynuyor-iste-basarilari-h1589517",
+   "https://www.ensonhaber.com/azerbaycanli-spikerin-aekyla-ilgili-yaptigi-yorum-gundem-oldu-h1589518",
+   "https://www.ensonhaber.com/tatile-doymadi-sila-turkoglu-karlar-icinde-poz-verdi-h1589519"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/milli-takim/haber/3682931-a-milli-takimin-euro-2028-elemeleri-fiksturu-aciklandi",
-   "https://www.haber7.com/3sayfa/haber/3682932-istanbulda-masaj-salonlarina-fuhus-operasyonu-21-gozalti",
-   "https://www.haber7.com/dunya/haber/3682933-yapay-zekadan-gazze-sansuru-buna-cevap-vermiyorum",
    "https://ekonomi.haber7.com/ekonomi/haber/3682935-rusyanin-ihracatinda-ulusal-para-birimlerinin-payi-yuzde-91e-cikti",
    "https://www.haber7.com/dunya/haber/3682936-huzurevindeki-skandal-goruntuler-ulkeyi-ayaga-kaldirdi",
    "https://www.haber7.com/yasam/haber/3668462-yesil-altin-olarak-biliniyor-limona-60-kat-fark-atti-vitamin-bombasi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/spor/haber/3683382-yunanistanin-ayasofya-provokasyonuna-trt-spikerinden-tokat-gibi-yanit",
    "https://www.haber7.com/dunya/haber/3683383-yunanistandan-turkiye-gercegini-itiraf-ettiler-zaman-onlarin-lehine-isliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683384-borsa-gune-dususle-basladi",
-   "https://www.haber7.com/guncel/haber/3683385-rizede-yurekler-agza-geldi-yokustan-kayan-otomobil-dereye-dustu"
+   "https://www.haber7.com/guncel/haber/3683385-rizede-yurekler-agza-geldi-yokustan-kayan-otomobil-dereye-dustu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683386-turk-kahve-zincirine-baeli-ortak-yuzde-70i-satildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683387-turkiyede-yilin-11-ayinda-53-ilin-ihracati-artti",
+   "https://www.haber7.com/yasam/haber/3683388-ispanaga-rakip-cikti-demir-sampiyonu-oldu-kansizligi-onluyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2643,8 +2643,6 @@
   ]
  },
  "recent_titles": [
-  "6 aralıkta masterchefte elenen isim burçin mi ayşe mi seyirci sitem etti",
-  "istanbulda fırtına engeli hava muhalefeti nedeniyle bazı seferler iptal edildi",
   "aksarayda kavga edip ateş açan şüpheliler polis gelince kaçtı",
   "kabine beştepede toplanıyor masada üç kritik başlık olacak",
   "boluda eski erkek arkadaşı tarafından darbedilen kadın yaralandı",
@@ -4142,6 +4140,8 @@
   "türkiyede yılın 11 ayında 53 ilin ihracatı arttı",
   "bursada kazada baba ve oğlu yaralandı",
   "lask hangi ülkenin takımı hangi ligde oynuyor işte başarıları",
-  "azerbaycanlı spikerin aekyla ilgili yaptığı yorum gündem oldu"
+  "azerbaycanlı spikerin aekyla ilgili yaptığı yorum gündem oldu",
+  "ispanağa rakip çıktı demir şampiyonu oldu kansızlığı önlüyor",
+  "tatile doymadı sıla türkoğlu karlar içinde poz verdi"
  ]
 }
