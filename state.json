@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tesla-sanghay-fabrikasinda-5-milyonuncu-otomobil-banttan-indi-h1589062",
-   "https://www.ensonhaber.com/konyaspor-super-kupayi-tekrar-almak-istiyoruz-h1589063",
-   "https://www.ensonhaber.com/gozde-atasoy-umuyorum-ki-sonunda-kupayi-trabzonspor-kazansin-h1589064",
    "https://www.ensonhaber.com/oguz-cetin-super-kupaya-sahip-olmak-en-buyuk-dusuncemiz-h1589065",
    "https://www.ensonhaber.com/bakan-mahinur-goktas-konyada-hayatini-kaybeden-cocugun-ailesini-aradi-h1589066",
    "https://www.ensonhaber.com/konyada-kar-yagisi-etkili-oluyor-19719-h1589067",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/ibrahim-izzet-ozilhanin-uyusturucu-testi-pozitif-cikti-h1589558",
    "https://www.ensonhaber.com/erzurumda-tilki-ailesi-gezintide-h1589559",
    "https://www.ensonhaber.com/necati-akpinar-icin-cenaze-toreni-duzenlendi-duygu-seli-yasandi-h1589560",
-   "https://www.ensonhaber.com/2027-asgari-ucreti-aciklandi-mi-ne-kadar-1-toplanti-sonucu-h1589561"
+   "https://www.ensonhaber.com/2027-asgari-ucreti-aciklandi-mi-ne-kadar-1-toplanti-sonucu-h1589561",
+   "https://www.ensonhaber.com/ios-273-cikis-tarihi-belli-oldu-sirinin-yapay-zeka-ozelliklerine-turkce-geliyor-h1589562",
+   "https://www.ensonhaber.com/serdal-adalidan-dusan-vlahovic-sozleri-bir-yere-gitmiyor-h1589563",
+   "https://www.ensonhaber.com/mukaddes-uc-aylar-yarin-basliyor-61237-h1589564"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682978-oto-tamirhanesinde-korkutan-olay-15-yasindaki-cocuk-alevler-icinde-kaldi",
    "https://www.haber7.com/guncel/haber/3682979-afad-duyurdu-vana-yakin-bolgede-43-buyuklugunde-deprem",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3682980-uefadan-fatih-terime-bir-gorev-daha",
    "https://www.haber7.com/dunya/haber/3682981-abdli-komutan-paparo-cinin-askeri-yiginak-yapmasini-durduramayiz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683423-denizlide-iki-aracla-uyusturucu-sevkiyati-12-kilo-580-gram-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3683424-kent-universitesinde-esitlik-calistayi-berna-yilmazdan-onemli-mesajlar",
    "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-savas-aciyor-bagisikligi-2-kat-guclendiriyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683426-fosil-yakitin-tahti-sallaniyor-avrupada-elektrikli-araclar-benzin-ve-dizeli-gecti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683426-fosil-yakitin-tahti-sallaniyor-avrupada-elektrikli-araclar-benzin-ve-dizeli-gecti",
+   "https://spor.haber7.com/besiktas/haber/3683427-besiktasta-transfer-bekleyenlere-baskan-serdal-adalidan-net-yanit"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2648,12 +2648,6 @@
   ]
  },
  "recent_titles": [
-  "japonyada patlama sonrası gökyüzü pembeye döndü o anlar kamerada",
-  "milyonlarca mağdur için tarihi reform çağrısı",
-  "gümüşte 2027 tahminleri yükseliş dalgası yeniden başlayabilir",
-  "şirketin sgk borçlarından dolayı üst düzey yöneticilerin sorumluluğu",
-  "batı trakyada neler oluyor",
-  "istanbulda gözler tatil haberindeydi çocuğu yıkayacağım diyen veli çocuğunu okula gönderdi",
   "windows xpnin efsane duvar kağıdı fotoğrafçısı charles orear hayatını kaybetti",
   "üniversitelilerin tercihi daha 17",
   "galatasaray aek deplasmanında cimbom 2 rekor birden kırabilir",
@@ -4147,6 +4141,12 @@
   "2027 asgari ücreti açıklandı mı ne kadar 1 toplantı sonucu",
   "ios 273 çıkış tarihi belli oldu sirinin yapay zeka özelliklerine türkçe geliyor",
   "serdal adalıdan dusan vlahovic sözleri bir yere gitmiyor",
-  "ömer turan yeraltında kadroya girdi"
+  "ömer turan yeraltında kadroya girdi",
+  "beşiktaşta transfer bekleyenlere başkan serdal adalıdan net yanıt",
+  "konut destekleri yeni uygulamalarla genişliyor",
+  "bayer leverkusende beşiktaş alarmı",
+  "beylikdüzünde kartopu dehşeti oyuncu reha beyoğlu 14 yaşındaki çocuğu darbetti",
+  "mukaddes üç aylar yarın başlıyor",
+  "araç kiralamada depozito iptal ve hasar kuralları değişiyor"
  ]
 }
