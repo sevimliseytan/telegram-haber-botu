@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyede-her-10-kisiden-yaklasik-4u-sporla-ilgilenmiyor-h1589249",
    "https://www.ensonhaber.com/siper-1d-advent-entegrasyonuyla-hedefi-tam-isabetle-vurdu-h1589250",
    "https://www.ensonhaber.com/3-hafta-yogun-bakimda-kalmisti-killa-hakandan-yeni-haber-var-h1589251",
    "https://www.ensonhaber.com/ticaret-bakanligi-paylasti-11-aylik-denetimlerde-322-milyar-tl-para-cezasi-uygulandi-h1589252",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/esenler-erokspor-scm-universitatea-craiova-deplasmaninda-kazandi-h1589744",
    "https://www.ensonhaber.com/denizli-basket-lions-de-geneveye-sans-tanimadi-h1589745",
    "https://www.ensonhaber.com/bircok-ilde-okullarda-kar-tatili-h1589746",
-   "https://www.ensonhaber.com/arda-turanin-takimi-shakhtar-donetsk-devler-liginde-kazandi-h1589747"
+   "https://www.ensonhaber.com/arda-turanin-takimi-shakhtar-donetsk-devler-liginde-kazandi-h1589747",
+   "https://www.ensonhaber.com/fedin-faiz-karari-sonrasi-altinda-son-durum-h1589748"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3683126-erzincanin-nefes-kesen-doga-harikasi-karanlik-kanyon-dunyanin-en-iyileri-arasina-girdi",
    "https://www.haber7.com/guncel/haber/3683127-catalca-kar-yagisi-sonrasi-beyaza-burundu",
    "https://www.haber7.com/guncel/haber/3683075-ibb-davasinda-yeni-dalga-operasyon-cok-sayida-gozalti-imamogluna-kotu-haber",
    "https://spor.haber7.com/besiktas/haber/3683128-besiktasin-transfer-hedefi-belli-oldu-onder-ozen-kesenin-agzini-acti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683573-flas-iddia-okan-buruk-marios-iliopoulostan-ozur-diledi",
    "https://www.haber7.com/guncel/haber/3683572-usta-bestekar-erol-sayan-son-yolculuguna-ugurlandi",
    "https://spor.haber7.com/besiktas/haber/3683574-besiktasli-yildiza-burak-yilmaz-kancasi-corum-fkya-istiyor",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683575-arda-turanin-shakhtari-devler-liginde-farka-kostu"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683575-arda-turanin-shakhtari-devler-liginde-farka-kostu",
+   "https://www.haber7.com/guncel/haber/3683576-bekir-bozdag-paylasimlarina-sorusturma-69-hesaba-erisim-engeli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2665,9 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "120 bin ağaç diktiler terk edilmiş kömür madeni bakın neye evrildi",
-  "yem kredilerinin amacı dışında kullanımı risk oluşturuyor",
-  "kabine toplantısı başladı",
   "kabine toplantısı sona erdi cumhurbaşkanı erdoğan açıklama yapacak",
   "iran ordusu son dakika duyurdu petrol tankeri alev aldı",
   "yökten çifte eğitim müjdesi üniversiteye dönüşte yeni düzenleme",
@@ -4164,6 +4161,9 @@
   "arda turanın takımı shakhtar donetsk devler liginde kazandı",
   "eğitime kar engeli çok sayıda il ve ilçede okullar tatil",
   "arda turanın shakhtarı devler liginde farka koştu",
-  "zaharova ingiltere rusyayı stratejik yenilgiye uğratma hedefinden vazgeçmedi"
+  "zaharova ingiltere rusyayı stratejik yenilgiye uğratma hedefinden vazgeçmedi",
+  "bekir bozdağ paylaşımlarına soruşturma 69 hesaba erişim engeli",
+  "bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
+  "fedin faiz kararı sonrası altında son durum"
  ]
 }
