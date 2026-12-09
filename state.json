@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/liverpoolun-yuzde-38lik-hisse-satisi-onaylandi-h1589048",
-   "https://www.ensonhaber.com/msb-paylasti-turk-pilottan-eurofighter-typhoon-ile-ilk-yalniz-ucus-h1589049",
    "https://www.ensonhaber.com/yok-duyurdu-ogrenci-affi-icin-basvurular-9-aralikta-sona-eriyor-h1589050",
    "https://www.ensonhaber.com/tesla-ve-spacex-birlesme-gorusmelerini-sonlandirdi-h1589051",
    "https://www.ensonhaber.com/istanbulda-karin-tadini-yine-cocuklar-cikardi-h1589052",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-h1589544",
    "https://www.ensonhaber.com/ekvadorda-el-nino-kaynakli-yagislar-can-aldi-47-olu-180-binden-fazla-kisi-etkilendi-h1589545",
    "https://www.ensonhaber.com/cia-yapay-zeka-sirketleriyle-gizli-istihbarat-paylasti-h1589546",
-   "https://www.ensonhaber.com/yargitay-chpnin-mutlak-butlan-itirazini-reddetti-h1589547"
+   "https://www.ensonhaber.com/yargitay-chpnin-mutlak-butlan-itirazini-reddetti-h1589547",
+   "https://www.ensonhaber.com/arac-kiralamada-yeni-donem-depozito-ve-ek-ucretlere-sinirlama-geliyor-h1589548",
+   "https://www.ensonhaber.com/her-kandilde-sofralara-geliyor-kandil-simidinin-az-bilinen-hikayesi-h1589549"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3682962-imamoglunun-ikinci-sahte-diplomasini-ilk-taniyan-belli-oldu-wikipedia",
-   "https://www.haber7.com/guncel/haber/3682964-istanbulun-hangi-ilcelerinde-kar-var-iste-tatil-olan-ilcelerde-son-durum",
-   "https://www.haber7.com/guncel/haber/3682966-freni-arizalanan-kamyonet-bariyere-carparak-havada-asili-kaldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3682967-ingiltere-kagit-hisse-sertifikalarini-aralik-2027de-kaldiracak",
    "https://www.haber7.com/dunya/haber/3682968-mbappeyi-kacirma-operasyonu-turk-is-insani-da-listelerindeymis",
    "https://www.haber7.com/siyaset/haber/3682969-imamoglu-kavgasi-zulal-kalkandelenin-sozleri-kavga-cikardi-basina-gelmeyen-kalmadi",
    "https://www.haber7.com/dunya/haber/3682968-mbappeyi-kacirma-plani-turk-is-insani-da-listelerindeymis",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3683414-egeliler-istanbulda-bulusuyor",
    "https://www.haber7.com/seyahat/haber/3683413-ispartanin-batik-koyunde-sasirtan-manzara-sular-koyu-yeniden-yuttu",
    "https://www.haber7.com/yasam/haber/3683375-marketten-tavuk-alanlar-dikkat-bu-renkle-karsilasirsaniz-acil-birakin",
-   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-tbmmdeki-torene-katildi"
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-tbmmdeki-torene-katildi",
+   "https://www.haber7.com/guncel/haber/3683412-son-dakika-chpnin-kurultay-davasina-yargitaydan-kritik-karar",
+   "https://www.haber7.com/yasam/haber/3651903-atmden-islem-yapanlara-uyari-yeni-tuzak-ifsa-oldu-para-buhar-oluyor",
+   "https://www.haber7.com/kitap/haber/3683415-gazeteci-yazar-ibrahim-karahandan-yeni-siir-kitabi-gulun-hatiri-kalmasin",
+   "https://www.haber7.com/guncel/haber/3683416-mecliste-bekir-bozdaga-veda-kurtulmus-iyi-bir-insan-saglam-bir-musluman"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2647,12 +2647,6 @@
   ]
  },
  "recent_titles": [
-  "dev bankada işlem krizi 24 saattir erişim yok",
-  "bayındırda zincirleme kaza 1 ölü 3 yaralı",
-  "araç kiralayacaklar dikkat sistem değişiyor",
-  "adanada kaçak tütün operasyonu çekiciden 3 ton 850 kilogram kaçak tütün çıktı",
-  "eski bir havuzla işe başladı 14 yılda geçim kaynağına dönüştürdü",
-  "ibrahim yumaklı paylaştı kasımda 125 bin 301 gıda denetimi",
   "berfin öztürkten taciz iddiası yeraltı oyuncusu erdal aynayı ifşa etti",
   "beyoğlunda metruk bina yerle bir oldu sokaktan kaçış anları güvenlik kamerasında",
   "apple watchta büyük tehlike konuşmaları dinliyor",
@@ -4146,6 +4140,12 @@
   "gazeteci yazar ibrahim karahandan yeni şiir kitabı gülün hatırı kalmasın",
   "yargıtay chpnin mutlak butlan itirazını reddetti",
   "araç kiralamada yeni dönem depozito ve ek ücretlere sınırlama geliyor",
-  "ali sunal necati akpınarın tabutunun başından bir an olsun ayrılmadı"
+  "ali sunal necati akpınarın tabutunun başından bir an olsun ayrılmadı",
+  "mecliste bekir bozdağa veda kurtulmuş iyi bir insan sağlam bir müslüman",
+  "her kandilde sofralara geliyor kandil simidinin az bilinen hikayesi",
+  "yeni audi a3 türkiyede satışa sunuldu işte fiyatı ve özellikleri",
+  "diyarbakırda 3 yıllık internet aşkında mutlu son havalimanında buluşup evlendiler",
+  "aekgalatasaray maçında ortalık karıştı okan buruk kenarda kaldı",
+  "belçikanın israile silah ambargosu ihlal iddialarıyla gündemde"
  ]
 }
