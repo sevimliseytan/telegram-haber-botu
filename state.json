@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-valisi-davut-gul-okullar-yarin-tatil-degil-h1589103",
    "https://www.ensonhaber.com/gokyuzunde-kaptan-pilot-yeryuzunde-ralli-tutkunu-h1589104",
    "https://www.ensonhaber.com/bingol-mus-kara-yolunda-otobus-ile-minibus-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1589105",
    "https://www.ensonhaber.com/aek-teknik-direktoru-nikolic-galatasaray-cok-guclu-bir-takim-h1589106",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/az-konusuyorlar-ayrintilari-kacirmiyorlar-astrolojiye-gore-en-gozlemci-3-burc-h1589598",
    "https://www.ensonhaber.com/burak-bulutun-eski-hali-ortaya-cikti-yillar-oncek-hali-sasirtti-h1589599",
    "https://www.ensonhaber.com/elazigda-kayip-kuzenler-davasi-savcidan-tore-saikiyle-cinayet-talebi-h1589600",
-   "https://www.ensonhaber.com/suruculere-buzlu-yollarda-hayat-kurtaran-tavsiyeler-h1589601"
+   "https://www.ensonhaber.com/suruculere-buzlu-yollarda-hayat-kurtaran-tavsiyeler-h1589601",
+   "https://www.ensonhaber.com/emekli-duzenlemesi-yeni-yilin-ilk-haftasi-meclise-sunulacak-h1589602"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3683010-asiye-her-gun-1900da-kanal-7-ekranlarinda",
-   "https://www.haber7.com/guncel/haber/3683011-yargitaydan-calisan-emeklilere-iyi-haber-tazminat-hakki-onaylandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683013-wall-streette-yeni-donem-artik-23-saat-acik-olacak",
    "https://spor.haber7.com/futbol/haber/3683012-hedefinde-tek-bir-yer-var-mauro-icardi-5-teklifi-reddetti",
    "https://www.haber7.com/guncel/haber/3683014-bakan-gurlekten-konyadaki-skandala-iliskin-son-dakika-aciklamasi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-cenazede-gozyaslarini-tutamadi",
    "https://www.haber7.com/dunya/haber/3683453-israil-basininda-tb2-ve-akinci-endisesi-alisilmadik-deney",
    "https://ekonomi.haber7.com/ekonomi/haber/3683454-35-saatten-2-saate-dusecek-iki-sehir-arasina-127-kilometrelik-yeni-yol",
-   "https://spor.haber7.com/besiktas/haber/3683455-besiktasta-vlahovic-icin-ayrilik-iddialarina-olay-yanit-market-mi-burasi"
+   "https://spor.haber7.com/besiktas/haber/3683455-besiktasta-vlahovic-icin-ayrilik-iddialarina-olay-yanit-market-mi-burasi",
+   "https://www.haber7.com/guncel/haber/3683456-pendikte-kediye-tekme-atan-supheli-yakalandi",
+   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683457-besiktas-almanyada-sahne-alacak-iste-avrupa-liginde-6-haftanin-programi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2075,10 +2075,10 @@
    "https://www.mynet.com/magazin/omer-turan-yeralti-nda-kadroya-girdi-130100608653",
    "https://www.mynet.com/magazin/jeffrey-epstein-dizisine-hollywood-dan-veto-laura-dern-li-proje-rafa-kalkti-130100608656",
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-deli-hikmet-i-erdem-erguney-odul-toreninde-ortaya-cikti-130100608659",
-   "https://www.mynet.com/magazin/camina-kartopu-gelince-cileden-cikti-oyuncu-reha-beyoglu-cocugu-tekme-tokat-dovdu-130100608668"
+   "https://www.mynet.com/magazin/camina-kartopu-gelince-cileden-cikti-oyuncu-reha-beyoglu-cocugu-tekme-tokat-dovdu-130100608668",
+   "https://www.mynet.com/magazin/adli-kontrolle-serbest-kalmisti-izzet-ozilhan-in-uyusturucu-test-sonucu-cikti-130100608671"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/hangi-ulke-ne-kadar-dogal-gaz-faturasi-oduyor--1110700228.html",
    "https://anlatilaninotesi.com.tr/20261202/dunya-sehirleri-siralandi-turkiyenin-en-yasanabilir-sehri-belli-oldu-1110766291.html",
    "https://anlatilaninotesi.com.tr/20261202/putin-ermenistan-ayni-anda-hem-abye-hem-de-aebye-uye-olamaz-1110766492.html",
    "https://anlatilaninotesi.com.tr/20261202/bakan-isikhandan-asgari-ucret-gorusmelerine-iliskin-aciklama-1110766618.html",
@@ -2577,7 +2577,8 @@
    "https://anlatilaninotesi.com.tr/20261209/kuantum-sonrasi-sifreleme-dunya-gundeminde-kuantum-bilgisayarlarda-ne-durumdayiz-q-day-ne-zaman-1110889368.html",
    "https://anlatilaninotesi.com.tr/20261209/15-bin-ogretmen-adayi-icin-basvurular-basladi-sartlar-neler-1110909445.html",
    "https://anlatilaninotesi.com.tr/20261209/turkiye-firincilar-federasyonu-baskani-acikladi-ekmek-fiyatlarina-zam-gelecek-mi--1110912331.html",
-   "https://anlatilaninotesi.com.tr/20261209/putin-rusya-genelkurmay-baskani-gerasimovla-gorustu-harekat-bolgesindeki-durum-ele-alindi-1110912494.html"
+   "https://anlatilaninotesi.com.tr/20261209/putin-rusya-genelkurmay-baskani-gerasimovla-gorustu-harekat-bolgesindeki-durum-ele-alindi-1110912494.html",
+   "https://anlatilaninotesi.com.tr/20261209/istanbul-canakkale-arasi-2-saate-dusecek-bakan-uraloglu-yeni-otoyolun-detaylarini-acikladi-1110912931.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2648,16 +2649,11 @@
    "https://www.turkiyehaberajansi.com/aillere-trafik-guvenligi-farkindalik-egitimi/131986/",
    "https://www.turkiyehaberajansi.com/cocuklara-ve-ailelere-trafik-guvenligi-farkindalik-egitimi/131986/",
    "https://www.turkiyehaberajansi.com/haberlesmeci-emekli-polisler-bulustu/131987/",
-   "https://www.turkiyehaberajansi.com/polise-mutluluk-yeni-kiyafetle-degil-insanca-yasam-kosullariyla-gelir/131988/"
+   "https://www.turkiyehaberajansi.com/polise-mutluluk-yeni-kiyafetle-degil-insanca-yasam-kosullariyla-gelir/131988/",
+   "https://www.turkiyehaberajansi.com/bakan-ciftci-ye-cakarli-araclar-icin-cagri/131989/"
   ]
  },
  "recent_titles": [
-  "ortadoğuda güncellemeler",
-  "mayası dostluk eseri insan olan bir ağabey fethi gemuhluoğlu",
-  "piyasalarda kritik hafta altın ve borsada gözler merkez bankalarında",
-  "sermayenin yeni rotası palandöken ekonomi forumunda çiziliyor",
-  "özgür özelden bahçelinin imamoğlu çağrısına yanıt",
-  "kırklareli üniversitesinden yalanlama geldi sınav notu 50den 85e çıkarıldı iddiası",
   "her şeyi satıp ülkeyi terk ettiler aldıkları harabe servet kazandırdı",
   "içişleri bakanlığı 1170 personel alımı başvuruları başladı başvuru nasıl yapılır şartlar neler",
   "ak parti istanbul milletvekillerinden 3 ilçede esnaf ve vatandaş ziyareti",
@@ -4151,6 +4147,12 @@
   "sürücülere buzlu yollarda hayat kurtaran tavsiyeler",
   "beşiktaşta vlahovic için ayrılık iddialarına olay yanıt market mi burası",
   "pendikte kediye tekme atan şüpheli yakalandı",
-  "putin rusya genelkurmay başkanı gerasimovla görüştü harekat bölgesindeki durum ele alındı"
+  "putin rusya genelkurmay başkanı gerasimovla görüştü harekat bölgesindeki durum ele alındı",
+  "beşiktaş almanyada sahne alacak işte avrupa liginde 6 haftanın programı",
+  "emekli düzenlemesi yeni yılın ilk haftası meclise sunulacak",
+  "eskişehirde 3 kişinin öldüğü kazada sürücünün cezası 13 yıldan 66 yıla çıkarıldı",
+  "adli kontrolle serbest kalmıştı izzet özilhanın uyuşturucu test sonucu çıktı",
+  "istanbulçanakkale arası 2 saate düşecek bakan uraloğlu yeni otoyolun detaylarını açıkladı",
+  "bakan çiftçiye çakarlı araçlar için çağrı"
  ]
 }
