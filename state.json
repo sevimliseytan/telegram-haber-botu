@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kadin-voleybolunda-dunyanin-en-buyugu-brezilyada-belirlenecek-h1588989",
-   "https://www.ensonhaber.com/14-bin-personel-ile-karla-mucadele-h1588990",
    "https://www.ensonhaber.com/galatasaray-devler-liginde-bir-ilki-basarmaya-cok-yakin-h1588991",
    "https://www.ensonhaber.com/turkiyeden-2-ekibin-katilacagi-cev-erkekler-sampiyonlar-liginin-68-sezonu-basliyor-h1588992",
    "https://www.ensonhaber.com/volkan-demirel-gaziantep-fkda-kariyerinin-en-kotu-baslangicini-yapti-h1588993",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ulke-genelinde-soguk-hava-ve-yagislar-etkili-olmaya-devam-edecek-h1589485",
    "https://www.ensonhaber.com/turk-is-yonetimi-asgari-ucret-gundemiyle-bir-araya-geldi-h1589486",
    "https://www.ensonhaber.com/regaip-kandili-orucu-persembe-mi-cuma-mi-tutulur-diyanetin-aciklamasi-h1589487",
-   "https://www.ensonhaber.com/mersinde-sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-h1589488"
+   "https://www.ensonhaber.com/mersinde-sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-h1589488",
+   "https://www.ensonhaber.com/hastane-paylasimiyla-sasirtti-turabi-camkirandan-survivor-2027-aciklamasi-h1589489",
+   "https://www.ensonhaber.com/yunan-polisi-galatasaray-taraftarina-saldirdi-h1589490"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682895-kurtulmustan-tbmm-genel-kurulunda-kibris-mesaji",
-   "https://www.haber7.com/guncel/haber/3682898-deniz-fenerinden-gazzede-hayat-kurtaran-yardim-seferberligi",
    "https://www.haber7.com/guncel/haber/3682897-arnavutkoyde-karla-mucadele-seferberligi-600-personel-110-arac-sahada",
    "https://ekonomi.haber7.com/ekonomi/haber/3682896-uc-farkli-meslek-tek-bir-tutku-gokyuzunde-pilot-rallide-yarisci-sanayide-usta",
    "https://www.haber7.com/guncel/haber/3682899-malatyada-esnaf-lokantasinda-patlama-3-yarali",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3683354-uludagda-yeni-sezon-hazirliklari-otel-ve-kayak-fiyatlari-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683356-akaryakitta-tabela-dun-gece-degisti-benzin-motorin-ve-lpgde-son-durum",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683358-kanarya-rekor-kirmak-icin-sahada-lask-linz-fenerbahce-muhtemel-11ler",
-   "https://www.haber7.com/guncel/haber/3683360-yeni-bir-sevr-kusatmasi-mi"
+   "https://www.haber7.com/guncel/haber/3683360-yeni-bir-sevr-kusatmasi-mi",
+   "https://www.haber7.com/guncel/haber/3683359-bazi-valilerimiz-neden-bu-kadar-pr-yapma-ihtiyaci-hissetti-ki",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683364-dolar-ve-euroda-gunun-ilk-fiyatlari-iste-guncel-rakamlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2066,7 +2066,8 @@
    "https://www.mynet.com/magazin/turabi-hastaneden-paylasti-survivor-baslamadan-hakaret-yagdirdi-130100608620",
    "https://www.mynet.com/magazin/irem-derici-nobet-aninda-yasadiklarini-anlatti-konusamiyordum-nefesim-kesildi-130100608626",
    "https://www.mynet.com/magazin/ilhan-sen-e-biran-damla-yilmaz-ile-ask-yasiyor-musunuz-sorusu-kafa-karistiran-yanit-130100608623",
-   "https://www.mynet.com/magazin/wanda-nara-galatasaray-maci-oynanirken-paylasti-130100608632"
+   "https://www.mynet.com/magazin/wanda-nara-galatasaray-maci-oynanirken-paylasti-130100608632",
+   "https://www.mynet.com/magazin/kizilcik-serbeti-150-bolum-2-fragmani-seyir-zevki-vermiyor-130100608635"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261202/rus-basmuzakereci-medinskiy-rusya-esir-takasi-icin-ukraynadan-rus-askerlerinin-listelerini-hala-1110753924.html",
@@ -2641,15 +2642,6 @@
   ]
  },
  "recent_titles": [
-  "haliçte korku dolu anlar tekne su aldı yolcular tahliye edildi",
-  "adanada 36 dağcı kayboldu bakan çiftçiden açıklama arama çalışması başlatıldı",
-  "arguvan türkülerinin usta sesi hasan durak hayatını kaybetti",
-  "adanada mahsur kalan 36 dağcı için arama kurtarma çalışması başlatıldı",
-  "burak yılmaz basın toplantısında gerildi sen beni hayatında ne kadar gördün",
-  "valiliklerden son dakika duyurusu 7 aralık pazartesi okulların tatil edildiği iller",
-  "ağrıda bin 940 sikke ve bronz büst ele geçirildi 2 gözaltı",
-  "adanada kaybolan 36 dağcıdan haber var bakan çiftçi duyurdu güvenli bölgeye alındılar",
-  "çankırıda otomobiller kafa kafaya çarpıştı 2 ölü 4 yaralı",
   "özel bakım merkezinde ihmal iddiası tekerlekli sandalyeye bağlanan umut hayatını kaybetti",
   "abd hükümetine ait uçağın moskovaya indiği iddiası",
   "leverkusenbeşiktaş maçı sosyal medyada başladı 2 takımın atışması gündem oldu",
@@ -4140,6 +4132,15 @@
   "yeni bir sevr kuşatması mı",
   "bazı valilerimiz neden bu kadar pr yapma ihtiyacı hissetti ki",
   "mersinde sıcaklık sıfırın altına indi sobalar yakıldı zirai don nöbeti başladı",
-  "hastane paylaşımıyla şaşırttı turabi çamkırandan survivor 2027 açıklaması"
+  "hastane paylaşımıyla şaşırttı turabi çamkırandan survivor 2027 açıklaması",
+  "dolar ve euroda günün ilk fiyatları işte güncel rakamlar",
+  "piyasalar nefesini tuttu fedin faiz kararı bugün altında iki kritik senaryo",
+  "sinir bozan puan kaybı",
+  "yunan polisi galatasaray taraftarına saldırdı",
+  "altın 2026da hem rekora hem de çöküşe sahne oldu",
+  "yeni corolla elektrikli mi olacak toyota kararını açıkladı",
+  "karsta torbacı operasyonu elektrik fişinden uyuşturucu çıktı",
+  "son dakika türkiş asgari ücret tespit komisyonuna katılmayacak",
+  "kızılcık şerbeti 150 bölüm 2 fragmanı seyir zevki vermiyor"
  ]
 }
