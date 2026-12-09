@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasarayin-aek-maci-kamp-kadrosu-belli-oldu-h1589047",
    "https://www.ensonhaber.com/liverpoolun-yuzde-38lik-hisse-satisi-onaylandi-h1589048",
    "https://www.ensonhaber.com/msb-paylasti-turk-pilottan-eurofighter-typhoon-ile-ilk-yalniz-ucus-h1589049",
    "https://www.ensonhaber.com/yok-duyurdu-ogrenci-affi-icin-basvurular-9-aralikta-sona-eriyor-h1589050",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/google-nano-banana-3u-yayinladi-gorsel-duzenleme-donemi-basliyor-h1589543",
    "https://www.ensonhaber.com/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-h1589544",
    "https://www.ensonhaber.com/ekvadorda-el-nino-kaynakli-yagislar-can-aldi-47-olu-180-binden-fazla-kisi-etkilendi-h1589545",
-   "https://www.ensonhaber.com/cia-yapay-zeka-sirketleriyle-gizli-istihbarat-paylasti-h1589546"
+   "https://www.ensonhaber.com/cia-yapay-zeka-sirketleriyle-gizli-istihbarat-paylasti-h1589546",
+   "https://www.ensonhaber.com/yargitay-chpnin-mutlak-butlan-itirazini-reddetti-h1589547"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3682963-daikin-turkiye-yetkili-servisler-zirvesini-kktcde-gerceklestirdi",
    "https://www.haber7.com/siyaset/haber/3682962-imamoglunun-ikinci-sahte-diplomasini-ilk-taniyan-belli-oldu-wikipedia",
    "https://www.haber7.com/guncel/haber/3682964-istanbulun-hangi-ilcelerinde-kar-var-iste-tatil-olan-ilcelerde-son-durum",
    "https://www.haber7.com/guncel/haber/3682966-freni-arizalanan-kamyonet-bariyere-carparak-havada-asili-kaldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683412-chpnin-kurultay-davasina-yargitaydan-kritik-karar",
    "https://www.haber7.com/guncel/haber/3683414-egeliler-istanbulda-bulusuyor",
    "https://www.haber7.com/seyahat/haber/3683413-ispartanin-batik-koyunde-sasirtan-manzara-sular-koyu-yeniden-yuttu",
-   "https://www.haber7.com/yasam/haber/3683375-marketten-tavuk-alanlar-dikkat-bu-renkle-karsilasirsaniz-acil-birakin"
+   "https://www.haber7.com/yasam/haber/3683375-marketten-tavuk-alanlar-dikkat-bu-renkle-karsilasirsaniz-acil-birakin",
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-tbmmdeki-torene-katildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2070,7 +2070,8 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-150-bolum-2-fragmani-seyir-zevki-vermiyor-130100608635",
    "https://www.mynet.com/magazin/selcuk-tepeli-hangi-kanalla-anlasti-ekrana-mi-donuyor-130100608638",
    "https://www.mynet.com/magazin/tarik-menguc-un-oglu-baran-odul-toreninde-babasini-gecti-130100608644",
-   "https://www.mynet.com/magazin/necati-akpinar-cenazesinde-yilmaz-erdogan-ve-demet-akbag-in-zor-anlari-aglamaktan-konusamadi-130100608647"
+   "https://www.mynet.com/magazin/necati-akpinar-cenazesinde-yilmaz-erdogan-ve-demet-akbag-in-zor-anlari-aglamaktan-konusamadi-130100608647",
+   "https://www.mynet.com/magazin/ali-sunal-necati-akpinar-in-tabutunun-basindan-bir-an-olsun-ayrilmadi-130100608650"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261202/uyku-apnesi-ve-horlama-tedavisinde-robotik-cerrahi-donemi-yeni-da-vinci-modeliyle-neler-degisiyor-1110758664.html",
@@ -2646,12 +2647,6 @@
   ]
  },
  "recent_titles": [
-  "brüksel üniversitesinin türkiyede ilgi duyduğu isimlerin ortak özelliği ne olabilir",
-  "dolar ve euroda haftanın ilk fiyatları",
-  "gazzede kış şartları hayatı zorlaştırıyor çadırlarda soğuk sel ve ısınma mücadelesi",
-  "rus şirket güvercinleri droneye dönüştürdüğünü iddia etti",
-  "imamoğluna ödevlerini ben götürdüm diyen özgür özelin 16 ziyarete de eli boş gittiği ortaya çıktı",
-  "yapay zeka şifreleri çözmeye başladı abd istihbaratı devreye girdi",
   "dev bankada işlem krizi 24 saattir erişim yok",
   "bayındırda zincirleme kaza 1 ölü 3 yaralı",
   "araç kiralayacaklar dikkat sistem değişiyor",
@@ -4145,6 +4140,12 @@
   "zaharova zelenskiyin batılı liderleri hava savunma sistemi gibi kullanmasını angry birds oyununa benzetti",
   "marketten tavuk alanlar dikkat bu renkle karşılaşırsanız acil bırakın",
   "cia yapay zeka şirketleriyle gizli istihbarat paylaştı",
-  "haberleşmeci emekli polisler buluştu"
+  "haberleşmeci emekli polisler buluştu",
+  "bekir bozdağa veda cumhurbaşkanı erdoğan tbmmdeki törene katıldı",
+  "atmden işlem yapanlara uyarı yeni tuzak ifşa oldu para buhar oluyor",
+  "gazeteci yazar ibrahim karahandan yeni şiir kitabı gülün hatırı kalmasın",
+  "yargıtay chpnin mutlak butlan itirazını reddetti",
+  "araç kiralamada yeni dönem depozito ve ek ücretlere sınırlama geliyor",
+  "ali sunal necati akpınarın tabutunun başından bir an olsun ayrılmadı"
  ]
 }
