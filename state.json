@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/3-hafta-yogun-bakimda-kalmisti-killa-hakandan-yeni-haber-var-h1589251",
-   "https://www.ensonhaber.com/ticaret-bakanligi-paylasti-11-aylik-denetimlerde-322-milyar-tl-para-cezasi-uygulandi-h1589252",
    "https://www.ensonhaber.com/istanbul-esenyurtta-yol-verme-kavgasi-sirasinda-kafasina-beyzbol-sopasiyla-vurdular-h1589253",
    "https://www.ensonhaber.com/bitliste-kar-kalinligi-75-santimetreye-ulasti-h1589254",
    "https://www.ensonhaber.com/samsunda-kopru-ustunde-buzdan-dolayi-zincirleme-kaza-1-yarali-h1589255",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bircok-ilde-okullarda-kar-tatili-h1589746",
    "https://www.ensonhaber.com/arda-turanin-takimi-shakhtar-donetsk-devler-liginde-kazandi-h1589747",
    "https://www.ensonhaber.com/fedin-faiz-karari-sonrasi-altinda-son-durum-h1589748",
-   "https://www.ensonhaber.com/adanada-balikcilarin-agina-erkek-cesedi-takildi-h1589749"
+   "https://www.ensonhaber.com/adanada-balikcilarin-agina-erkek-cesedi-takildi-h1589749",
+   "https://www.ensonhaber.com/trabzonspor-rytas-vilniusa-kaybetti-h1589750",
+   "https://www.ensonhaber.com/ankarada-menfeze-dusen-otomobilin-surucusu-oldu-h1589751"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3683128-besiktasin-transfer-hedefi-belli-oldu-onder-ozen-kesenin-agzini-acti",
-   "https://www.haber7.com/dunya/haber/3683130-trumptan-zelenskiye-acik-cek-g20-icin-tek-sart-sundu",
    "https://www.haber7.com/siyaset/haber/3683129-yalcin-topcudan-imamoglu-aciklamasi-tum-turkiye-olarak-hayretle-ogrendik",
    "https://www.haber7.com/guncel/haber/3683131-turkiyenin-en-soguk-yeri-belli-oldu-termometreler-sifirin-altinda-191-dereceyi-gosterdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683132-altinda-yeni-hedef-belli-oldu-2027-icin-5-bin-dolar-mesaji",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683575-arda-turanin-shakhtari-devler-liginde-farka-kostu",
    "https://www.haber7.com/guncel/haber/3683576-bekir-bozdag-paylasimlarina-sorusturma-69-hesaba-erisim-engeli",
    "https://ekonomi.haber7.com/ekonomi/haber/3683577-bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683578-piyasalarda-altin-depremi-surpriz-karar-sonrasi-ibre-tersine-dondu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683578-piyasalarda-altin-depremi-surpriz-karar-sonrasi-ibre-tersine-dondu",
+   "https://spor.haber7.com/basketbol/haber/3683579-tofas-sahasinda-jl-bourga-maglup-oldu",
+   "https://spor.haber7.com/fenerbahce/haber/3683568-lask-linz-fenerbahce-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2665,9 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "yarın için ilk kar tatili haberi geldi",
-  "1 lig ekibi 99 gün sonra evinde kaybetti",
-  "sobaya benzin döken işçi alev alev yandı dehşet anları kamerada",
   "maça saatler kala schreudere annesinden kötü haber saha kenarında olmayacak",
   "cumhurbaşkanı erdoğan kabine toplantısının ardından açıklamalarda bulunuyor",
   "cumhurbaşkanı erdoğan sürecin ilerletilmesine büyük önem veriyoruz",
@@ -4164,6 +4161,9 @@
   "piyasalarda altın depremi sürpriz karar sonrası ibre tersine döndü",
   "tofaş sahasında jl bourga mağlup oldu",
   "adanada balıkçıların ağına erkek cesedi takıldı",
-  "trabzonspor rytas vilniusa kaybetti"
+  "trabzonspor rytas vilniusa kaybetti",
+  "lask linz  fenerbahçe canli",
+  "ankarada menfeze düşen otomobilin sürücüsü öldü",
+  "spor toto jihostroj ceske budejoviceye mağlup oldu"
  ]
 }
