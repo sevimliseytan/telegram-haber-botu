@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-kar-nedeniyle-kayan-cipi-kaldirimda-yuruyen-bir-yaya-tutarak-durdurdu-h1589037",
-   "https://www.ensonhaber.com/1-milyar-tl-cikarsa-kusum-aydinin-buyuk-ikramiye-plani-h1589038",
    "https://www.ensonhaber.com/bakim-merkezinde-iple-baglanmasi-nedeniyle-hayatini-kaybeden-umutun-annesiyle-son-videosu-h1589039",
    "https://www.ensonhaber.com/istanbulda-akaryakit-istasyonu-yakininda-yer-alti-kablolari-yandi-h1589040",
    "https://www.ensonhaber.com/tuz-tasimak-icin-yaptilar-dunyada-bir-ilk-oldu-tekneler-asansorle-kanal-degistiriyor-h1589041",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kopek-gezdirirken-buldular-pasli-tenekeden-1427-altin-sikke-cikti-h1589533",
    "https://www.ensonhaber.com/karadenizde-firtina-dalgalar-7-metreye-yukseldi-h1589534",
    "https://www.ensonhaber.com/nasa-sondasi-gunes-sisteminin-sinirinda-gizemli-bir-yapi-kesfetti-h1589535",
-   "https://www.ensonhaber.com/abd-kongresinden-israile-savunma-ortakligi-darbesi-h1589537"
+   "https://www.ensonhaber.com/abd-kongresinden-israile-savunma-ortakligi-darbesi-h1589537",
+   "https://www.ensonhaber.com/kutahyada-banka-gorevlisi-telefon-dolandiriciligini-engelledi-h1589536",
+   "https://www.ensonhaber.com/insaat-maliyetleri-yillik-yuzde-3191-artti-h1589538"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3682952-istanbulda-ticari-taksiye-uyusturucu-baskini-73-kilo-captagon-ele-gecirildi",
-   "https://www.haber7.com/guncel/haber/3682953-bursa-hayvanat-bahcesinde-kis-hazirliklari-beslenme-duzeni-ve-barinaklar-duzenlendi",
-   "https://spor.haber7.com/spor/haber/3682954-bir-donem-turkiyede-forma-giyen-amrabat-kardesler-bu-kez-rakip-oldular",
    "https://www.haber7.com/guncel/haber/3682955-tarihi-anlar-eurofighter-typhoon-ile-ilk-yalniz-ucus-gerceklestirildi",
    "https://www.haber7.com/guncel/haber/3682956-gaziantep-belediyesinin-duzenledigi-organizasyonda-7nci-kafile-umreden-dondu",
    "https://www.haber7.com/3sayfa/haber/3682957-polatlida-53-bin-400-sentetik-uyusturucu-madde-ele-gecirildi-2-supheli-tutuklandi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/spor/haber/3683402-burun-buruna-gelip-parmak-salladi-okan-buruk-ile-aek-baskani-arasinda-gerilim",
    "https://spor.haber7.com/galatasaray/haber/3683403-abdurrahim-albayraktan-atinada-yasananlara-sert-tepki-canimizi-zor-kurtardik",
    "https://www.haber7.com/guncel/haber/3683404-icisleri-bakanligi-paylasti-39-ilde-fetoye-yonelik-operasyonda-60-tutuklama",
-   "https://www.haber7.com/dunya/haber/3683405-avustralyada-akilli-gozluk-karari-okullarda-kullanimina-yasak"
+   "https://www.haber7.com/dunya/haber/3683405-avustralyada-akilli-gozluk-karari-okullarda-kullanimina-yasak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683406-akaryakitta-400-milyar-lira-elektrik-ve-dogalgaz-faturalarinda-75-milyar-dolarlik-destek",
+   "https://www.haber7.com/guncel/haber/3683408-yaylada-kar-pencereye-dayandi-kar-kalinligi-1-metre-30-santimetreyi-asti",
+   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-tbmmde-toren-duzenleniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2073,7 +2073,6 @@
    "https://www.mynet.com/magazin/necati-akpinar-cenazesinde-yilmaz-erdogan-ve-demet-akbag-in-zor-anlari-aglamaktan-konusamadi-130100608647"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261202/super-kupanin-oynanacagi-statlar-aciklandi-1110758421.html",
    "https://anlatilaninotesi.com.tr/20261202/soygu-nato-varolusunun-anlamini-yitirdi-1110758553.html",
    "https://anlatilaninotesi.com.tr/20261202/uyku-apnesi-ve-horlama-tedavisinde-robotik-cerrahi-donemi-yeni-da-vinci-modeliyle-neler-degisiyor-1110758664.html",
    "https://anlatilaninotesi.com.tr/20261202/amerikan-savunma-sanayiinde-yolsuzluklar-ciddi-sikintilara-yol-aciyor-1110759449.html",
@@ -2572,7 +2571,8 @@
    "https://anlatilaninotesi.com.tr/20261209/gazeteci-ozlem-temena-turkiyeye-gelen-gocmen-isciler-borc-esareti-altinda-1110906196.html",
    "https://anlatilaninotesi.com.tr/20261209/asgari-ucret-icin-ilk-toplanti-basladi-bakan-isikhandan-aciklama-1110906409.html",
    "https://anlatilaninotesi.com.tr/20261209/sifirin-altinda-275-dereceyle-turkiyenin-en-soguk-ili-belli-oldu--1110906618.html",
-   "https://anlatilaninotesi.com.tr/20261209/turk-kahve-zincirinin-yuzde-70i-bae-merkezli-grubun-oldu-1026-milyon-dolarlik-satis--1110907395.html"
+   "https://anlatilaninotesi.com.tr/20261209/turk-kahve-zincirinin-yuzde-70i-bae-merkezli-grubun-oldu-1026-milyon-dolarlik-satis--1110907395.html",
+   "https://anlatilaninotesi.com.tr/20261209/israilde-eisenkot-hukumeti-yarin-guvenoyu-isteyecek-1110907558.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2645,10 +2645,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaştan bayer leverkusene hattrick yanıtı",
-  "dağ değil altın deposu çuval çuval çıkarıyorlar",
-  "bilecikte yoldan çıkan araçta 5 kişi mahsur kaldı",
-  "mehmet şimşek başımıza gelmeyen bir tek uzaylıların istilası kaldı",
   "üniversite diploma ve akademik itibar",
   "imamoğlu ekibinden ekran ambargosu cezaevi gerçeğini açıkladı ortalık karıştı",
   "aekgalatasaray şampiyonlar ligi maçının yayın bilgileri osimhen oynayacak mı",
@@ -4144,6 +4140,10 @@
   "yaylada kar pencereye dayandı kar kalınlığı 1 metre 30 santimetreyi aştı",
   "abd kongresinden israile savunma ortaklığı darbesi",
   "kütahyada banka görevlisi telefon dolandırıcılığını engelledi",
-  "türk kahve zincirinin yüzde 70i bae merkezli grubun oldu 1026 milyon dolarlık satış"
+  "türk kahve zincirinin yüzde 70i bae merkezli grubun oldu 1026 milyon dolarlık satış",
+  "bekir bozdağa veda tbmmde tören düzenleniyor",
+  "inşaat maliyetleri yıllık yüzde 3191 arttı",
+  "israil askerleri eski filistinli milletvekili halide cerrarı gözaltına aldı",
+  "israilde eisenkot hükümeti yarın güvenoyu isteyecek"
  ]
 }
