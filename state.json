@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/suriye-ic-savasinin-sembolik-goruntusu-ali-mustafa-muhammedin-gozyaslari-h1589241",
-   "https://www.ensonhaber.com/corum-fk-paul-onuachu-icin-yeniden-harekete-gecti-h1589242",
-   "https://www.ensonhaber.com/meryem-uzerli-konusmasiyla-gundem-oldu-bir-guruba-ait-degilim-h1589243",
    "https://www.ensonhaber.com/mehmet-sefin-kardesi-masterchefe-geldi-abisine-benzerligi-soke-etti-h1589244",
    "https://www.ensonhaber.com/ak-partiden-insan-haklari-gundemini-ele-alacak-turkiyeye-guven-insanliga-umut-programi-h1589245",
    "https://www.ensonhaber.com/ozgur-ozel-ve-mustafa-sarigulun-dokunulmazlik-fezlekeleri-adalet-bakanliginda-h1589246",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/besiktasta-kalacak-mi-fabio-mirettiden-gelecegi-hakkinda-aciklama-h1589736",
    "https://www.ensonhaber.com/siber-guvenlik-baskanligindan-microsoft-net-frameworkte-guvenlik-acigi-uyarisi-h1589737",
    "https://www.ensonhaber.com/alperi-onar-hedefledigimiz-iki-kupayi-kazanarak-basladik-h1589738",
-   "https://www.ensonhaber.com/lask-fenerbahce-macinin-ilk-11leri-h1589739"
+   "https://www.ensonhaber.com/lask-fenerbahce-macinin-ilk-11leri-h1589739",
+   "https://www.ensonhaber.com/bartindaki-maden-kazasinda-4-sirket-yoneticisi-gozaltinda-h1589740",
+   "https://www.ensonhaber.com/omer-onan-cumhurbaskanligi-kupasi-zaferini-degerlendirdi-h1589741",
+   "https://www.ensonhaber.com/ahmet-caki-mutluyuz-onemli-bir-kupa-h1589742"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/maydanozun-arasindan-baldiran-otu-cikti-ailece-yogun-bakima-kaldirildilar-1110779887.html",
    "https://anlatilaninotesi.com.tr/20261203/hazine-ve-maliye-bakani-mehmet-simsek-kasim-ayi-enflasyon-verilerini-degerlendirdi-1110780493.html",
    "https://anlatilaninotesi.com.tr/20261203/istanbula-su-saglayan-barajlardaki-ortalama-doluluk-orani-yuzde-70i-gecti-1110780608.html",
    "https://anlatilaninotesi.com.tr/20261203/rusyada-buro-1440-sirketine-ait-uydu-grubu-basariyla-yorungeye-yerlestirildi-1110781969.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261209/cumhurbaskanligi-kupasinda-sampiyon-fenerbahce-1110924360.html",
    "https://anlatilaninotesi.com.tr/20261209/belarus-genclik-tiyatrosundan-istanbul-ve-izmirde-bir-yeni-yil-masali-1110924693.html",
    "https://anlatilaninotesi.com.tr/20261209/rubiodan-zelenskiyye-abdyi-elestirmeme-cagrisi-1110924869.html",
-   "https://anlatilaninotesi.com.tr/20261209/bakan-gurlek-acikladi-26-yil-once-oldurulen-cagla-tugaltay-cinayetine-iliskin-sorusturmada-gozalti-1110925152.html"
+   "https://anlatilaninotesi.com.tr/20261209/bakan-gurlek-acikladi-26-yil-once-oldurulen-cagla-tugaltay-cinayetine-iliskin-sorusturmada-gozalti-1110925152.html",
+   "https://anlatilaninotesi.com.tr/20261209/istanbulda-polis-darp-edilmisti-5-zanli-tutuklandi-1110925405.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,9 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "mardin 1969 spor  sarıyer maçı ertelendi",
-  "usta besteci erol sayan hayatını kaybetti",
-  "çorumda sürücü direksiyon hakimiyetini kaybetti araç takla attı",
   "her gün 9 dakika ayırdı 28 kilo verdi değişimi şoke etti",
   "yeraltında ayrılık hanoğlu ailesinden biri eksiliyor",
   "teknoloji devleri neden acil şifreleme çağrısı yaptı",
@@ -4164,6 +4161,9 @@
   "lask linz  fenerbahçe ilk 11ler belli oldu",
   "lask  fenerbahçe maçının ilk 11leri",
   "bartındaki maden kazasında 4 şirket yöneticisi gözaltında",
-  "ömer onan cumhurbaşkanlığı kupası zaferini değerlendirdi"
+  "ömer onan cumhurbaşkanlığı kupası zaferini değerlendirdi",
+  "ahmet çakı mutluyuz önemli bir kupa",
+  "son dakika fed yılın son faiz kararını açıkladı",
+  "istanbulda polis darp edilmişti 5 zanlı tutuklandı"
  ]
 }
