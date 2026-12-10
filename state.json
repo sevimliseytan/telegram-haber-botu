@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aekin-sahibinden-okan-buruka-olay-sozler-bir-palyaco-h1589456",
    "https://www.ensonhaber.com/musta-tipiye-yakalanan-4-kisi-afad-ekiplerince-kurtarildi-h1589457",
    "https://www.ensonhaber.com/marko-nikolic-bizim-oyuncumuza-saldirdilar-h1589458",
    "https://www.ensonhaber.com/afganistandan-pakistana-hava-saldirisi-h1589459",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/boluda-buz-tutan-yolda-dengesini-kaybedip-dusen-vatandas-hastanelik-oldu-h1589972",
    "https://www.ensonhaber.com/kenan-yildiz-35-ay-sonra-antrenmana-cikti-h1589973",
    "https://www.ensonhaber.com/vanda-5-yasindaki-hamzanin-oldugu-kopek-saldirisinda-belediye-asli-kusurlu-bulundu-h1589974",
-   "https://www.ensonhaber.com/yesilcamin-unutulmaz-yuzu-adile-nasit-kahkahasi-ve-sefkatiyle-yasamaya-devam-ediyor-h1589975"
+   "https://www.ensonhaber.com/yesilcamin-unutulmaz-yuzu-adile-nasit-kahkahasi-ve-sefkatiyle-yasamaya-devam-ediyor-h1589975",
+   "https://www.ensonhaber.com/emre-belozoglundan-trabzonspor-macinda-rotasyon-olacak-mi-sorusuna-cevap-h1589976"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683322-alperen-ocaklarinda-yeni-genel-merkez-yonetimi-belli-oldu",
-   "https://spor.haber7.com/super-lig/haber/3683323-super-lig-ekibinde-hoca-ayriligi-resmen-aciklandi",
    "https://www.haber7.com/dunya/haber/3683324-abdden-tarihi-israil-hazirligi-washington-tel-aviv-hattinda-kriz",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683319-aek-galatasaray-canli",
    "https://www.haber7.com/dunya/haber/3683325-netanyahudan-sokaga-cikma-cagrisi-destekcilerine-videoyla-seslendi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683751-kultur-ve-sanatta-47-yillik-gelenek-2026-yili-ozel-odullerinin-sahipleri-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-yilin-son-faiz-kararini-acikladi",
    "https://www.haber7.com/guncel/haber/3683752-bursada-trafikte-tehlikeli-mucadele-hem-otomobilini-kullandi-hem-eliyle-camini-sildi",
-   "https://www.haber7.com/seyahat/haber/3683753-balikesirde-alaskayi-aratmayan-manzara-kazdaglari-ormanlari-buz-tuttu"
+   "https://www.haber7.com/seyahat/haber/3683753-balikesirde-alaskayi-aratmayan-manzara-kazdaglari-ormanlari-buz-tuttu",
+   "https://www.haber7.com/medya/haber/3683754-asiyede-ilyas-asiyeyi-korumak-istiyor-sirri-ogrenebilecek-mi",
+   "https://www.haber7.com/guncel/haber/3683755-dukkan-onune-duba-koyanlar-yandi-6-yil-hapis-soku"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2680,8 +2680,6 @@
   ]
  },
  "recent_titles": [
-  "abdulkadir uraloğlu aydın çıldır havalimanımızın yıllık yolcu kapasitesini 2 milyona çıkaracağız",
-  "türkiyenin en soğuk yeri nevşehirdeki bir köy seçildi sıfırın altında 191 derece",
   "bilmezler ki kalbimdesinde aryan imlieyi ikinci kez kurtarabilecek mi",
   "hayvanlara usulsüz temiz rapor skandalı 3 veteriner açığa alındı",
   "avustralyada yapay zeka destekli aşk dolandırıcılığı 80 bin dolarını kaptırdı",
@@ -4179,6 +4177,8 @@
   "vanda 5 yaşındaki hamzanın öldüğü köpek saldırısında belediye asli kusurlu bulundu",
   "balıkesirde alaskayı aratmayan manzara kazdağları ormanları buz tuttu",
   "asiyede ilyas asiyeyi korumak istiyor sırrı öğrenebilecek mi",
-  "yeşilçamın unutulmaz yüzü adile naşit kahkahası ve şefkatiyle yaşamaya devam ediyor"
+  "yeşilçamın unutulmaz yüzü adile naşit kahkahası ve şefkatiyle yaşamaya devam ediyor",
+  "dükkan önüne duba koyanlar yandı 6 yıl hapis şoku",
+  "beşiktaşta 10 yıllık acı şehitlerimiz dualarla anıldı"
  ]
 }
