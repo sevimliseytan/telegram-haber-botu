@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/uc-aylarin-ilk-kandili-regaip-yarin-idrak-edilecek-h1589478",
-   "https://www.ensonhaber.com/ak-partiye-gececegi-konusulan-besim-dutluludan-aciklama-geldi-h1589479",
    "https://www.ensonhaber.com/iskur-araciligiyla-1-milyon-364-bin-kisi-ise-yerlesti-h1589480",
    "https://www.ensonhaber.com/antalyada-ruslara-meydan-okuyan-yoruk-eksi-13-derecede-kar-banyosu-yapip-buz-gibi-golde-yu-h1589481",
    "https://www.ensonhaber.com/ihh-20-ulkede-kis-yardimi-yapacak-h1589483",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/milli-dayanisma-komisyonu-toplandi-h1589994",
    "https://www.ensonhaber.com/openai-chatgptnin-elektrik-ve-su-tuketimini-acikladi-h1589995",
    "https://www.ensonhaber.com/guney-korede-sinavda-yapay-zekayla-kopya-cekene-10-yil-sinav-yasagi-h1589996",
-   "https://www.ensonhaber.com/psikolog-tuna-tuner-cocugun-sana-saygi-duymuyorsa-aynaya-bak-h1589997"
+   "https://www.ensonhaber.com/psikolog-tuna-tuner-cocugun-sana-saygi-duymuyorsa-aynaya-bak-h1589997",
+   "https://www.ensonhaber.com/pinar-altugdan-reklam-iliskisi-aciklamasi-20-yillik-evliyiz-h1589998",
+   "https://www.ensonhaber.com/kurtlar-vadisi-hayranlarinin-bekledigi-fragman-geldi-iste-cerrahpasalilar-yayin-tarihi-h1589999"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3682919-istanbul-20-aile-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682917-odemis-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682916-istanbul-anadolu-29-aile-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682915-kucukcekmece-icra-dairesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682913-erzincan-sulh-hukuk-mahkemesi-hakimligi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683764-sosyal-konutta-2027-takvimi-aciklandi-106-bin-konut-yukseliyor-bakan-kurum-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683766-merkez-bankasi-rezervleri-aciklandi",
    "https://www.haber7.com/guncel/haber/3683767-iki-ili-birbirine-baglayan-kara-yolunda-heyelan-ulasim-durdu",
-   "https://www.haber7.com/guncel/haber/3683768-bakan-ciftci-acikladi-bu-yil-icerisinde-45-ulkeden-874-suclunun-iadesi-saglandi"
+   "https://www.haber7.com/guncel/haber/3683768-bakan-ciftci-acikladi-bu-yil-icerisinde-45-ulkeden-874-suclunun-iadesi-saglandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683769-sanayi-uretiminde-yukselis-suruyor-bakan-kacir-ekim-rakamlarini-duyurdu",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3683770-aston-villa-unai-emery-ile-uzatti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2097,7 +2097,8 @@
    "https://www.mynet.com/magazin/reha-beyoglu-nun-dovdugu-cocuk-o-anlari-anlatti-pencereden-atlayip-suratimi-tekmeledi-130100608725",
    "https://www.mynet.com/magazin/tamer-levent-iddiali-diziye-girdi-rolu-belli-oldu-130100608731",
    "https://www.mynet.com/magazin/sevdigim-sensin-28-bolum-2-fragman-izle-senarist-kendine-gel-artik-130100608734",
-   "https://www.mynet.com/magazin/kanal-d-fisini-cekti-haysiyet-13-bolumle-veda-ediyor-130100608737"
+   "https://www.mynet.com/magazin/kanal-d-fisini-cekti-haysiyet-13-bolumle-veda-ediyor-130100608737",
+   "https://www.mynet.com/magazin/esra-erol-da-tansiyon-yukseldi-terk-edilince-bombalari-pes-pese-patlatti-130100608740"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261203/gss-prim-borclari-siliniyor-kanun-teklifi-yasalasti-1110799079.html",
@@ -2682,10 +2683,6 @@
   ]
  },
  "recent_titles": [
-  "sultanahmet meydanında elektrikli araç yangını paniği",
-  "tffden açıklama tesisimiz basıldı ve personellerimiz darp edildi",
-  "sultanahmet meydanında ibbnin elektrikli aracı yandı",
-  "iranda grip salgını nedeniyle kamu kurumları yarın tatil ilan edildi",
   "dünya genelinde bel ağrısı şikayetleri yüzde 64 arttı",
   "tffnin rivadaki tesislerine saldırı personel darbedildi",
   "ceyda düvenci ilhan şene halefi sordu  teklifleri neden reddediyor",
@@ -4181,6 +4178,10 @@
   "sanayi üretiminde yükseliş sürüyor bakan kacır ekim rakamlarını duyurdu",
   "psikolog tuna tüner çocuğun sana saygı duymuyorsa aynaya bak",
   "pınar altuğdan reklam ilişkisi açıklaması 20 yıllık evliyiz",
-  "kurtlar vadisi hayranlarının beklediği fragman geldi işte cerrahpaşalılar yayın tarihi"
+  "kurtlar vadisi hayranlarının beklediği fragman geldi işte cerrahpaşalılar yayın tarihi",
+  "aston villa unai emery ile uzattı",
+  "koordinasyon kurulu üçüncü toplantısını gerçekleştirdi",
+  "22 ay önce inşaatta çivi çakıyordu şimdi şampiyonlar liginde parlıyor",
+  "esra erolda tansiyon yükseldi terk edilince bombaları peş peşe patlattı"
  ]
 }
