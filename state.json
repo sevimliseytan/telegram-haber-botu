@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683186-trump-tehdit-etmisti-abdden-avrupayi-zorda-birakacak-taslak",
-   "https://www.haber7.com/3sayfa/haber/3683187-ankarada-arazi-anlasmazligi-kanli-bitti-sokak-ortasinda-olduruldu",
-   "https://www.haber7.com/guncel/haber/3683188-turk-f-16lari-somalide-hava-saldirisi-duzenledi-iddiasi-dmmden-aciklama",
-   "https://www.haber7.com/guncel/haber/3683190-bingolde-feci-kaza-1-kisi-oldu-2-kisi-yaralandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683189-ankara-ve-rabattan-abye-otomotiv-ve-sanayi-cikarmasi-kritik-gorusme-gerceklesti",
-   "https://www.haber7.com/guncel/haber/3683191-erdogandan-suriye-mesaji-tebriklerini-iletti",
-   "https://www.haber7.com/dunya/haber/3683192-trump-isyan-etti-bu-cocuk-bir-hayvan-diyerek-tepki-gosterdi-dunya-bu-olayi-konusuyor",
-   "https://www.haber7.com/seyahat/haber/3683193-okul-insaatinda-bulunmustu-asilin-hikayesi-samsundaki-mozaikte-anlatiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683194-ne-su-var-ne-gubre-ne-de-ilac-baraj-dibinden-cikiyor-80-tlye-kapisiliyor",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683195-yapay-zeka-aek-galatasaray-macinin-skorunu-acikladi-gol-atacak-isimleri-de-verdi",
    "https://www.haber7.com/3sayfa/haber/3683196-sofbenden-sizan-gazla-zehirlenip-olen-anne-ve-kizinin-son-goruntuleri-ortaya-cikti",
@@ -1391,7 +1383,15 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-koklu-seker-sirketi-abdye-satildi",
    "https://www.haber7.com/3sayfa/haber/3683625-sultangazide-korkutan-yangin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683627-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-1993-yilinda-kurulan-seker-sirketi-abdye-satildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-1993-yilinda-kurulan-seker-sirketi-abdye-satildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683631-cin-turkiyeden-kanatli-eti-ve-urunleri-ihracatindaki-kisitlamalari-kaldirdi",
+   "https://www.haber7.com/guncel/haber/3683626-ekrem-imamoglunun-akrabasina-gozalti-karari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683628-enerji-piyasasinda-yeni-donem",
+   "https://www.haber7.com/guncel/haber/3683629-bekir-bozdag-devlet-tecrubesi-siyasi-nezaket-ve-guzel-bir-insan-olmanin-kiymeti",
+   "https://www.haber7.com/seyahat/haber/3683630-erzincanda-dondurucu-soguklar-tas-yolunun-zorlugu-buz-sarkitlariyla-katlandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683632-vergi-kayip-ve-kacagiyla-mucadelede-iki-ulkeye-yonelik-odemelere-kesinti-uygulanacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683633-dev-ceoya-tepki-maasi-1-dolara-dustu",
+   "https://www.haber7.com/yasam/haber/3683634-gecti-sanmayin-kalp-krizi-riskini-45-kat-artiriyor-kimse-bilmiyordu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2094,7 +2094,6 @@
    "https://www.mynet.com/magazin/berfin-ozturk-ifsa-etti-erdal-ayna-ya-cinsel-saldiri-sucundan-hapis-cezasi-bir-aciklama-daha-130100608716"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/abd-basini-nato-ulkeleri-ukrayna-semalarindaki-fuzeleri-vurma-konusunda-fikir-ayriligina-dustu-1110789811.html",
    "https://anlatilaninotesi.com.tr/20261203/corum-depremi-sonrasi-ankara-uyarisi-prof-dr-pampal-aktif-faylari-tek-tek-siraladi-1110790072.html",
    "https://anlatilaninotesi.com.tr/20261203/fedin-faiz-artirimi-beklentisi-dolari-21-ayin-zirvesine-tasidi-1110790394.html",
    "https://anlatilaninotesi.com.tr/20261203/merkez-bankasi-revervleri-bir-onceki-haftaya-gore-5-milyar-315-milyon-dolar-geriledi-1110791018.html",
@@ -2593,7 +2592,8 @@
    "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html",
    "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
    "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html",
-   "https://anlatilaninotesi.com.tr/20261210/yilin-son-faiz-karari-bugun-aciklanacak-beklentiler-ne-yonde-1110934169.html"
+   "https://anlatilaninotesi.com.tr/20261210/yilin-son-faiz-karari-bugun-aciklanacak-beklentiler-ne-yonde-1110934169.html",
+   "https://anlatilaninotesi.com.tr/20261210/harc-ve-ucretlerde-yeni-donem-yil-bitmeden-alan-daha-az-odeyecek-1110934818.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2673,13 +2673,6 @@
   ]
  },
  "recent_titles": [
-  "izmirin dikili ilçesi açıklarında 35 büyüklüğünde deprem",
-  "istanbul bağcılarda eşini ve çocuğunu darbeden saldırgan yakalandı",
-  "bursada dur ihtarına uymayan alkollü sürücü 600 bin lira ceza yedi",
-  "trabzonda belediye aracına kaya isabet etti 4 yaralı",
-  "eisenkotun mossad başkanını değiştirmeyi düşündüğü iddiası",
-  "sakaryada uyuşturucu operasyonu 9 tutuklama",
-  "türkiye önemli bir değerini kaybetti necati akpınar vefat etti",
   "asgari ücrette gözler yarınki ilk toplantıya çevrildi",
   "21 milyar liralık dolandırıcılık operasyonunda 29 kişi tutuklandı",
   "almanyadan ukraynaya rusya içinden istihbarat sağlama kararı",
@@ -4172,6 +4165,13 @@
   "çin türkiyeden kanatlı eti ve ürünleri ihracatındaki kısıtlamaları kaldırdı",
   "erzincanda dondurucu soğuklar taş yolunun zorluğu buz sarkıtlarıyla katlandı",
   "vergi kayıp ve kaçağıyla mücadelede iki ülkeye yönelik ödemelere kesinti uygulanacak",
-  "dev ceoya tepki maaşı 1 dolara düştü"
+  "dev ceoya tepki maaşı 1 dolara düştü",
+  "geçti sanmayın kalp krizi riskini 45 kat artırıyor kimse bilmiyordu",
+  "hindistanda kaplan alarmı firari bengal kaplanı için seferberlik",
+  "rizedeki cinayet zanlısının kaçış rotası kamerada yeni görüntüler ortaya çıktı",
+  "merkez bankası faiz kararı bugün açıklayacak",
+  "harç ve ücretlerde yeni dönem yıl bitmeden alan daha az ödeyecek",
+  "putin canlı yayında halkın ve gazetecilerin sorularını yanıtlayacak",
+  "gümrüklerde 2027 tarifesi belli oldu usulsüzlük cezası tutarı ve fazla çalışma ücretleri yeniden belirlendi"
  ]
 }
