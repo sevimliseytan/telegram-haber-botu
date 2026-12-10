@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonspor-jablonec-macinin-hazirliklarini-surdurdu-h1589396",
-   "https://www.ensonhaber.com/tffnin-tesislerine-zorla-giren-58-kisi-yakalandi-h1589397",
-   "https://www.ensonhaber.com/kemal-kilicdaroglu-tunc-soyeri-ziyaret-etti-h1589398",
    "https://www.ensonhaber.com/eskisehirde-aracla-polisten-kacan-supheli-kaza-yapti-yaya-olarak-kacamadi-h1589399",
    "https://www.ensonhaber.com/mikel-artetadan-real-madrid-maci-oncesi-aciklama-h1589400",
    "https://www.ensonhaber.com/huseyin-yayman-suriye-suriyelilerindir-kaynaklari-da-suriyelilere-aittir-h1589401",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/dunya-bankasindan-universite-hastanelerine-afet-hazirligi-icin-6037-milyon-euro-h1589912",
    "https://www.ensonhaber.com/burhanettin-duran-acikladi-slopaganda-icerikleri-yuzde-bin-oraninda-artti-h1589913",
    "https://www.ensonhaber.com/ispanyada-yangina-karsi-esekli-koruma-h1589914",
-   "https://www.ensonhaber.com/dogu-perincekten-asgari-ucret-yorumu-h1589915"
+   "https://www.ensonhaber.com/dogu-perincekten-asgari-ucret-yorumu-h1589915",
+   "https://www.ensonhaber.com/abdde-issizlik-yardimi-sistemlerine-siber-saldiri-h1589916",
+   "https://www.ensonhaber.com/1300-yillik-batiktan-bizans-hazinesi-cikti-600-gram-altin-saydilar-h1589917",
+   "https://www.ensonhaber.com/muglada-camide-tepki-ceken-olay-kuran-i-kerim-atese-verildi-h1589918"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683239-sener-usumezsoy-deprem-bekledigi-bolgeyi-acikladi-289-yildir-kirilma-olmadi",
-   "https://spor.haber7.com/besiktas/haber/3683268-fabio-miretti-juventusta-106-macta-attigi-gol-sayisina-besiktasta-9-macta-ulasti",
    "https://spor.haber7.com/trabzonspor/haber/3683267-trabzonsporlu-yildizdan-uefaya-carpici-aciklama-salah-ile-cogu-zaman-dusmandik",
    "https://www.haber7.com/guncel/haber/3683269-silivride-annesinin-kucagindayken-balkondan-dusen-5-aylik-bebek-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3683271-ikinci-dunya-savasindan-bu-yana-bir-ilk-almanyada-ezber-bozan-gelisme",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/futbol/haber/3683687-riza-calimbay-geri-donuyor-yeni-adresi-yurt-disi-olabilir",
    "https://www.haber7.com/yasam/haber/3683690-uzucu-haber-3-telefon-icin-yolun-sonu-geldi-bir-donem-sona-eriyor",
    "https://www.haber7.com/dunya/haber/3683651-tayvandan-cin-tehdidine-karsi-askeri-tatbikat",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683692-turkiye-ile-nijer-arasindaki-stratejik-isbirligi-derinlesiyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683692-turkiye-ile-nijer-arasindaki-stratejik-isbirligi-derinlesiyor",
+   "https://www.haber7.com/guncel/haber/3683693-dunyanin-en-iyi-50-ogretmeni-arasina-giren-ferda-ogretmen-ogrencilerinin-gururu-oldu",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683696-francesco-farioliden-tarihi-galibiyet"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2677,12 +2677,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika gazeteci veyis ateş hakkında flaş gelişme",
-  "çalıntı motosiklet iddiası kanlı bitti arkadan çarptığı sürücü hayatını kaybetti",
-  "evde çıkan yangında ölenlerin sayısı 3 oldu",
-  "bursada hareket halindeyken alev alan tır yandı",
-  "ulaş tuna astepeden salah esprisi trabzonda kimse yüzüme bakmıyor",
-  "okan buruk konuşurken kahkaha attı provoke eden aekdan çıktı",
   "diğer ekmekleri arkada bıraktı en sağlıklısı seçildi 1 dilim bile",
   "kütahyada domuz avında korku dolu anlar yaralı domuz avcıya saldırdı",
   "xiaomi 18 tanıtım tarihi belli oldu iki adet 200 mp kamerayla geliyor",
@@ -4176,6 +4170,12 @@
   "dünyanın en iyi 50 öğretmeni arasına giren ferda öğretmen öğrencilerinin gururu oldu",
   "doğu perinçekten asgari ücret yorumu",
   "abdde işsizlik yardımı sistemlerine siber saldırı",
-  "1300 yıllık batıktan bizans hazinesi çıktı 600 gram altın saydılar"
+  "1300 yıllık batıktan bizans hazinesi çıktı 600 gram altın saydılar",
+  "francesco farioliden tarihi galibiyet",
+  "emre belözoğlundan trabzonspor maçında rotasyon olacak mı sorusuna flaş cevap",
+  "muğlada camide tepki çeken olay kuranı kerim ateşe verildi",
+  "elazığda 147 iqlu mustafa kendi alfabesiyle yazıp okuyor",
+  "selin türkmenden dekolte açıklaması geld ben böyle bir şey demedim",
+  "canan kaftancıoğlu hakkında 1 yıl 2 ay hapis cezası kararı"
  ]
 }
