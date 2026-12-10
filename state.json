@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683293-son-dakika-cok-sayida-ilde-okullar-1-gun-tatil-edildi-valilikler-pes-pese-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683310-iatadan-kuresel-havacilikta-2050-net-sifir-emisyon-hedefine-baglilik-vurgusu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683311-dso-istanbulda-740-bin-tl-maasa-personel-ariyor",
    "https://www.haber7.com/dunya/haber/3683297-turkiye-ve-abdden-son-dakika-gorusmesi-f-35lerde-surpriz-gelisme-abdden-yanit-geldi",
    "https://www.haber7.com/guncel/haber/3683313-marmara-icin-son-rapor-yeni-arastirma-sonucu-aciklandi-yuzde-64ten-yuzde-50ye-dustu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3683654-koyu-komple-maviye-boyadilar-nedenini-duyan-turistler-akin-ediyor",
    "https://www.haber7.com/teknoloji/haber/3683742-2026-yilinin-en-cok-nefret-edilen-ulkeleri-aciklandi-bosuna-ilk-sirada-degil",
    "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-meydan-okuyor-bagisikligi-kuvvetlendiriyor",
-   "https://www.haber7.com/dunya/haber/3683743-putinden-hodri-meydan-oraya-silah-yigacagiz-atesle-oynamayin"
+   "https://www.haber7.com/dunya/haber/3683743-putinden-hodri-meydan-oraya-silah-yigacagiz-atesle-oynamayin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683744-guneydogu-asyaya-turk-imzasi-roketsan-ile-viettel-group-guclerini-birlestirdi",
+   "https://www.haber7.com/3sayfa/haber/3683745-yaya-gecidinde-feci-kaza-14-yasindaki-esatin-hayatini-kaybettigi-anlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2098,7 +2098,6 @@
    "https://www.mynet.com/magazin/tamer-levent-iddiali-diziye-girdi-rolu-belli-oldu-130100608731"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/serhat-ayan-kuantum-bilgisayarlar-sifreleri-kirabileceklerini-gosterdi-1110796609.html",
    "https://anlatilaninotesi.com.tr/20261203/egzersizin-beyin-uzerindeki-etkisi-20-dakikada-beyin-aktivitesini-degistiriyor-1110794766.html",
    "https://anlatilaninotesi.com.tr/20261203/meb-duyurdu-509-ogrenciye-yurt-disi-firsati-1110796847.html",
    "https://anlatilaninotesi.com.tr/20261203/maas-zamlari-oncesi-imfden-sikilasma-cagrisi-gerceklesen-enflasyonu-degil-hedefi-esas-alin-1110797381.html",
@@ -2597,7 +2596,8 @@
    "https://anlatilaninotesi.com.tr/20261210/ptt-memurlari-yeni-kurumlarina-geciyor-1110940298.html",
    "https://anlatilaninotesi.com.tr/20261210/turkiyeden-4-kadin-fizikci-dunyanin-ilk-100-kadin-bilim-insani-arasinda-yer-aldi-1110941098.html",
    "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html",
-   "https://anlatilaninotesi.com.tr/20261210/prof-dr-aziz-celik-2016daki-oran-korunsa-asgari-ucret-54-55-bin-lira-olabilir-1110942303.html"
+   "https://anlatilaninotesi.com.tr/20261210/prof-dr-aziz-celik-2016daki-oran-korunsa-asgari-ucret-54-55-bin-lira-olabilir-1110942303.html",
+   "https://anlatilaninotesi.com.tr/20261210/murat-gulibrahimoglu-hakkinda-kirmizi-bulten-talebi--1110942858.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2679,9 +2679,6 @@
   ]
  },
  "recent_titles": [
-  "tek kullanımlık plastiklere kademeli yasak",
-  "rojin kabaişin ailesi fethi kabir için başvuruda bulundu",
-  "12 yıl önce kaybolmuştu mh370 sefer sayılı uçağı için arama çalışmaları yeniden başladı",
   "paşinyan eski ittifak defterini kapattı askeri dönem bitti hatlar açılıyor",
   "cumhurbaşkanlığı kupası sahibini buluyor fenerbahçegalatasaray",
   "bağdatta önemli temas fidan kdp başkanı barzani ile görüştü",
@@ -4178,6 +4175,9 @@
   "tamer levent iddialı diziye girdi rolü belli oldu",
   "putinden hodri meydan oraya silah yığacağız ateşle oynamayın",
   "güneydoğu asyaya türk imzası roketsan ile viettel group güçlerini birleştirdi",
-  "rivian sürücüsüz taksisini tanıttı 2028de uberde yolcu taşıyacak"
+  "rivian sürücüsüz taksisini tanıttı 2028de uberde yolcu taşıyacak",
+  "yaya geçidinde feci kaza 14 yaşındaki esatın hayatını kaybettiği anlar",
+  "tbmmye gelen tek bir dilekçeyle milyonlara ulaştı",
+  "murat gülibrahimoğlu hakkında kırmızı bülten talebi"
  ]
 }
