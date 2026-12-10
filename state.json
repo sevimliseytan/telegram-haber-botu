@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abdde-asiri-sagcilardan-islam-merkeziyle-ilgili-toplanti-oncesi-provokasyon-2si-darbedildi-h1589522",
-   "https://www.ensonhaber.com/tek-gecede-3-kadinla-evlendi-aciklamasi-daha-da-sasirtti-h1589523",
-   "https://www.ensonhaber.com/asgari-ucret-tespit-komisyonu-toplantisi-basladi-h1589524",
-   "https://www.ensonhaber.com/hatayda-dron-destekli-uyusturucu-operasyonu-3-supheli-tutuklandi-h1589525",
    "https://www.ensonhaber.com/orduda-karla-kapli-meydanda-horon-ve-halay-h1589526",
    "https://www.ensonhaber.com/aksarayin-yollari-buz-pistine-dondu-h1589527",
    "https://www.ensonhaber.com/okan-burukun-dususu-dis-basinda-oscar-odullu-buruk-h1589528",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/secil-erzandan-anayasa-mahkemesine-basvuru-h1590037",
    "https://www.ensonhaber.com/ankarada-plak-sirketi-sahibi-11inci-kattan-duserek-can-verdi-h1590038",
    "https://www.ensonhaber.com/hatayda-freni-bosalan-vidanjor-otomobile-carpti-2-olu-h1590039",
-   "https://www.ensonhaber.com/bitliste-paletli-ambulans-takla-atti-5-saglik-personeli-yaralandi-h1590040"
+   "https://www.ensonhaber.com/bitliste-paletli-ambulans-takla-atti-5-saglik-personeli-yaralandi-h1590040",
+   "https://www.ensonhaber.com/abdde-enflasyon-kasimda-yillik-yuzde-37-oldu-h1590041",
+   "https://www.ensonhaber.com/sampiyonlar-liginde-en-cok-top-kazanan-isimler-tanidik-cikti-h1590042",
+   "https://www.ensonhaber.com/silikon-cip-yerine-bakteri-kullanan-canli-bilgisayar-gelistirildi-h1590043",
+   "https://www.ensonhaber.com/amasyada-yuk-asansorunun-halati-koptu-dukkan-sahibi-yaralandi-h1590044"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683367-suriyede-8-aralik-ozgurluk-gunu-coskusu-binlerce-kisi-meydanlara-akti",
-   "https://www.haber7.com/guncel/haber/3683370-diploma-tartismasina-kemal-tahirli-gonderme-50-yil-once-uyarmis",
-   "https://www.haber7.com/guncel/haber/3683369-kullanilabilir-turkiye-isteyenlere-firsat-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683371-brent-petrolun-varili-9061dolardan-islem-goruyor",
-   "https://www.haber7.com/guncel/haber/3683372-onlar-bu-hizmetleri-istemiyor-ki",
    "https://www.haber7.com/guncel/haber/3683373-calis-kopek-sakasi-kanli-bitti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-turk-isten-asgari-ucret-karari-rakami-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683377-yilin-son-faiz-karari-yarin-aciklanacak",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3683808-gaziantepe-dev-yatirim-akilli-meyve-sebze-hali-icin-basvuru-tarihleri-belli-oldu",
    "https://www.haber7.com/dunya/haber/3683809-israilde-38inci-hukumet-kuruldu-kabinede-sasirtan-surpriz",
    "https://www.haber7.com/teknoloji/haber/3683783-yunanistandan-itiraf-1974-ambargosu-ters-tepti-turkiye-kendi-savunma-ussunu-kurdu",
-   "https://www.haber7.com/dunya/haber/3683809-israilde-yeni-kabine-belli-oldu"
+   "https://www.haber7.com/dunya/haber/3683809-israilde-yeni-kabine-belli-oldu",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-napolide-noa-langdan-ayrilik-sinyali",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683812-il-il-en-cok-kazandiran-meslekler-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3683811-halati-kopan-yuk-asansoru-35-metreden-zemine-cakildi-dukkan-sahibi-yaralandi",
+   "https://spor.haber7.com/galatasaray/haber/3683810-galatasarayda-kap-bildirimi-geldi-yonetici-istifa-etti",
+   "https://spor.haber7.com/spor/haber/3683813-besiktasta-vincenzo-italianonun-dogum-gunu-kutlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2685,8 +2685,6 @@
   ]
  },
  "recent_titles": [
-  "somalide türk f16larına saldırı düzenlendiği iddialarına yalanlama",
-  "app plakada son 23 gün polisler uygulamaya başlıyor",
   "konyanın gururu selin beştav dünya ikincisi oldu",
   "nvidiaya ikinci darbe huanga dava açıldı",
   "ağrı dağında zorlu hava koşulları felakete dönüştü bir kişi hayatını kaybetti",
@@ -4184,6 +4182,8 @@
   "abdde enflasyon kasımda yıllık yüzde 37 oldu",
   "şampiyonlar liginde en çok top kazanan isimler tanıdık çıktı",
   "silikon çip yerine bakteri kullanan canlı bilgisayar geliştirildi",
-  "arjantinli uzman avrupa barış içinde bir arada yaşamak istiyorsa rusyanın taleplerini dikkate almalı"
+  "arjantinli uzman avrupa barış içinde bir arada yaşamak istiyorsa rusyanın taleplerini dikkate almalı",
+  "beşiktaşta vincenzo italianonun doğum günü kutlandı",
+  "amasyada yük asansörünün halatı koptu dükkan sahibi yaralandı"
  ]
 }
