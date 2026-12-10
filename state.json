@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3683171-fenerbahcede-ilk-yolcu-belli-oldu-belozoglu-sezon-sonunu-beklemeden-biletini-kesti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683173-yillik-izinde-hafta-tatili-karari-degisti-yargitaydan-emsal-nitelikte-hukum",
    "https://www.haber7.com/guncel/haber/3683172-malatyada-otobusune-kar-topu-atan-cocugu-doven-sofor-kamerada",
    "https://www.haber7.com/guncel/haber/3683174-erzincanda-407-koy-yolu-kar-nedeniyle-kapandi",
    "https://spor.haber7.com/galatasaray/haber/3683175-galatasaraydan-aek-macina-saatler-kala-taraftarlarina-uyari",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683603-trump-yeni-plani-duyurdu-halletmemiz-gereken-bir-yer-daha-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3683609-altin-fiyatlarinda-sert-hareketler-gozler-bugun-aciklanacak-veride",
    "https://www.haber7.com/seyahat/haber/3683611-cildir-golu-dondu-atli-kizaklar-buza-indi-simge-etkinlikte-heyecan-basladi",
-   "https://www.haber7.com/guncel/haber/3683613-genclerin-meslek-secimi-neye-gore-sekillenmeli"
+   "https://www.haber7.com/guncel/haber/3683613-genclerin-meslek-secimi-neye-gore-sekillenmeli",
+   "https://spor.haber7.com/uefa-konferans-ligi/haber/3683612-firtina-ilk-8-yolunda-hata-yapmak-istemiyor-trabzonspor-jablonec-muhtemel-11ler",
+   "https://www.haber7.com/guncel/haber/3683615-imamoglunun-yeminli-fedaileri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/galatasaray-universitesi-de-vrije-universiteit-brussel-ile-isbirligini-askiya-aldigini-duyurdu-1110789472.html",
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
    "https://anlatilaninotesi.com.tr/20261203/abd-basini-nato-ulkeleri-ukrayna-semalarindaki-fuzeleri-vurma-konusunda-fikir-ayriligina-dustu-1110789811.html",
    "https://anlatilaninotesi.com.tr/20261203/corum-depremi-sonrasi-ankara-uyarisi-prof-dr-pampal-aktif-faylari-tek-tek-siraladi-1110790072.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261210/japonyada-yazilim-krizi-110dan-fazla-ucus-iptal-edildi-1110932841.html",
    "https://anlatilaninotesi.com.tr/20261210/real-madrid-zirvede-sampiyonlar-liginde-26-gollu-gece-1110933052.html",
    "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html",
-   "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html"
+   "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
+   "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,9 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "anne ile 5 yaşındaki kızının evde cansız bedenleri bulundu",
-  "sağlık çalışanlarını darbeden karakeçili belediye başkanı görevden uzaklaştırıldı",
-  "iran dışişleri bakanı arakçi her an savaş çıkabilir",
   "milli takım tarih yazdı ilk kez dünya şampiyonu olduk",
   "türk silahlı kuvvetleri spor gücünden 2 madalya",
   "bmgk sağlık hizmetlerinin korunmasına ilişkin kararı kabul etti",
@@ -4164,6 +4161,9 @@
   "çıldır gölü dondu atlı kızaklar buza indi simge etkinlikte heyecan başladı",
   "sayıştaydan ibbnin reklam ihalelerine ilişkin kritik tespit 311 milyonluk fark",
   "gençlerin meslek seçimi neye göre şekillenmeli",
-  "fırtına ilk 8 yolunda hata yapmak istemiyor trabzonsporjablonec muhtemel 11ler"
+  "fırtına ilk 8 yolunda hata yapmak istemiyor trabzonsporjablonec muhtemel 11ler",
+  "imamoğlunun yeminli fedaileri",
+  "benzin fiyatlarına zam bekleniyor sektör kaynakları duyurdu",
+  "rusya olimpiyat komitesi heyeti hong kongdaki anoc genel kuruluna katıldı"
  ]
 }
