@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emre-belozoglu-camiamizda-son-senelerde-sabir-azalmis-durumda-h1589414",
-   "https://www.ensonhaber.com/ahmet-cakidan-galatasaray-maci-oncesi-aciklama-h1589415",
    "https://www.ensonhaber.com/frederic-dusart-kupaya-uzanan-taraf-olmak-istiyoruz-h1589416",
    "https://www.ensonhaber.com/bahcesehir-koleji-balkan-botevgrada-40-sayi-fark-atti-h1589417",
    "https://www.ensonhaber.com/ismail-yuksek-insallah-taraftarlarimizi-mutlu-ederiz-h1589418",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/asal-arastirma-sordu-asgari-ucret-ne-kadar-olmali-34658-h1589930",
    "https://www.ensonhaber.com/emine-erdogan-insanligin-ortak-sorumlulugu-haksizligi-durdurmak-h1589931",
    "https://www.ensonhaber.com/kirsehirde-koye-inen-kurtlar-kamerada-h1589932",
-   "https://www.ensonhaber.com/almanya-ordusunda-kapsamli-donusum-150-yeni-askeri-birlik-kurulacak-h1589933"
+   "https://www.ensonhaber.com/almanya-ordusunda-kapsamli-donusum-150-yeni-askeri-birlik-kurulacak-h1589933",
+   "https://www.ensonhaber.com/sayistay-denetiminde-ibbnin-reklam-ihalelerindeki-usulsuzlukler-ortaya-cikti-h1589934",
+   "https://www.ensonhaber.com/msb-s400lerle-ilgili-calismalar-suruyor-h1589935"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi",
-   "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgileri-iste-fb-sampiyonlar-ligi-takvimi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683278-fide-sektorunde-milyonluk-ceza-16-sirket-ve-birlige-814-milyon-lira-yaptirim",
-   "https://www.haber7.com/dunya/haber/3683275-bir-mektup-ortak-panik-abdden-turkiye-haberini-alinca-karsi-harekete-gectiler",
    "https://spor.haber7.com/basketbol/haber/3683277-israil-takimindan-ergin-atamana-teklif-aninda-cevap-verdi",
    "https://www.haber7.com/guncel/haber/3683279-batmanda-yolda-obruk-olustu-bulvar-trafige-kapatildi",
    "https://spor.haber7.com/spor/haber/3683280-sampiyonlar-liginde-tansiyon-yukseldi-yunan-ekibinden-provokatif-paylasim",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3683705-hindistanda-ayi-saldirisina-ugrayan-genc-kiz-kepenk-sayesinde-son-anda-kurtuldu",
    "https://www.haber7.com/guncel/haber/3683704-ankara-bilkent-sehir-hastanesinden-cikinca-olumle-yarisan-adimlar-arkana-bile-bakma",
    "https://www.haber7.com/guncel/haber/3683706-polis-jandarma-subay-ve-astsubay-alim-sartlari-degisti-resmi-gazetede-yayimlandi",
-   "https://www.haber7.com/saglik/haber/3683707-kis-aylarinda-eklem-agrilarini-soguga-baglayip-gecistirmeyin"
+   "https://www.haber7.com/saglik/haber/3683707-kis-aylarinda-eklem-agrilarini-soguga-baglayip-gecistirmeyin",
+   "https://www.haber7.com/guncel/haber/3683703-son-dakika-msbden-s-400-uyarisi-f-35-f-16-ve-caatsa-yaptirimlarinda-son-durum-ne",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683708-altin-fiyatlarinda-ezber-bozan-tahmin-yil-sonu-ve-2027-hedefi-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3683709-dogaya-saldigi-bildircin-saniyeler-sonra-kediye-yem-oldu-o-anlar-kamerada",
+   "https://www.haber7.com/guncel/haber/3683710-evinde-uyurken-olduruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2097,7 +2097,6 @@
    "https://www.mynet.com/magazin/reha-beyoglu-nun-dovdugu-cocuk-o-anlari-anlatti-pencereden-atlayip-suratimi-tekmeledi-130100608725"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/ak-parti-sozcusu-celik-uc-ana-noktayi-takip-ediyoruz-1110794348.html",
    "https://anlatilaninotesi.com.tr/20261203/prof-dr-gorurden-iskilip-depremi-sonrasi-kritik-uyari-fayin-deprem-uretme-kapasitesi-daha-fazla--1110794622.html",
    "https://anlatilaninotesi.com.tr/20261203/abdde-icein-sosyal-medya-planina-tepki-tum-platformlar-gercek-zamanli-izlenecek-1110794943.html",
    "https://anlatilaninotesi.com.tr/20261203/hatayda-hortum-buyuk-zarar-verdi--1110795673.html",
@@ -2596,7 +2595,8 @@
    "https://anlatilaninotesi.com.tr/20261210/koruma-altindaki-yaban-kecilerini-vurdular-kacak-avcilara-25-milyon-para-cezasi--1110936985.html",
    "https://anlatilaninotesi.com.tr/20261210/rusya-ordusu-hizla-ilerliyor-4-yerlesim-daha-kontrol-altina-alindi-1110937222.html",
    "https://anlatilaninotesi.com.tr/20261210/gomuldukten-4-yil-sonra-cikarilmisti-14-metrelik-fin-balinasinin-tum-parcalari-birlestirildi--1110938305.html",
-   "https://anlatilaninotesi.com.tr/20261210/dogu-perincek-turkiye-emperyalizme-karsi-mucadele-eden-halklarin-yaninda-yer-almalidir-1110938621.html"
+   "https://anlatilaninotesi.com.tr/20261210/dogu-perincek-turkiye-emperyalizme-karsi-mucadele-eden-halklarin-yaninda-yer-almalidir-1110938621.html",
+   "https://anlatilaninotesi.com.tr/20261210/msbden-s-400-ve-f-35-aciklamasi-abd-ile-temaslar-suruyor-1110938844.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2677,12 +2677,6 @@
   ]
  },
  "recent_titles": [
-  "erzurum ve çevresi için yoğun kar yağışı uyarısı",
-  "72 ilde nefes kesen operasyon çok sayıda tutuklama var",
-  "fenerbahçe avrupada avantaj peşinde lask maçı öncesi tek eksik",
-  "çanakkalede kadınlar yapay zeka yüzünden saç saça baş başa kavga etti",
-  "sosyal medya karıştı kedi konuştu karga allahu ekber dedi iddiası",
-  "aekden galatasaray maçı için skandal pankart",
   "hava savunmasında çifte gövde gösterisi siper hem karadan hem denizden hedefi vurdu",
   "4 ilde 1277 yerleşim yerine ulaşılamıyor kar kalınlığı 40 santimetreyi geçti",
   "yabancı dil bilgisi seviye tespit sınavı sonuçları açıklandı",
@@ -4176,6 +4170,12 @@
   "sayıştay denetiminde ibbnin reklam ihalelerindeki usulsüzlükler ortaya çıktı",
   "msb s400lerle ilgili çalışmalar sürüyor",
   "istanbulda trafikteki tartışmada minibüsün lastiğini kesti",
-  "doğu perinçek türkiye emperyalizme karşı mücadele eden halkların yanında yer almalıdır"
+  "doğu perinçek türkiye emperyalizme karşı mücadele eden halkların yanında yer almalıdır",
+  "evinde uyurken öldürüldü",
+  "sağlık bakanlığı 2027 bütçesini sundu bekleyen randevular eridi 46 hastane açılacak",
+  "msb f35 tedarikine yönelik girişimlerimiz sürdürülüyor",
+  "fenerbahçetrabzonspor derbisinin hakemi belli oldu",
+  "akın gürlek adalet hizmetlerini daha erişilebilir kılacağız",
+  "msbden s400 ve f35 açıklaması abd ile temaslar sürüyor"
  ]
 }
