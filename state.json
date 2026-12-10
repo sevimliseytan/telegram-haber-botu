@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yunan-polisi-galatasaray-taraftarina-saldirdi-h1589490",
    "https://www.ensonhaber.com/altin-2026da-hem-rekora-hem-de-cokuse-sahne-oldu-h1589491",
    "https://www.ensonhaber.com/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-acikladi-h1589492",
    "https://www.ensonhaber.com/karsta-torbaci-operasyonu-elektrik-fisinden-uyusturucu-cikti-h1589493",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/fenerbahcede-romelu-lukakuyla-yollar-ayrilabilir-h1590006",
    "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-yakalandi-h1590007",
    "https://www.ensonhaber.com/hakkari-soguktan-dondu-buz-sarkitlari-1-metreyi-gecti-h1590008",
-   "https://www.ensonhaber.com/rekabet-kurulu-beyaz-esya-firmasina-sorusturma-acti-h1590009"
+   "https://www.ensonhaber.com/rekabet-kurulu-beyaz-esya-firmasina-sorusturma-acti-h1590009",
+   "https://www.ensonhaber.com/diyarbakirda-yasak-ask-cinayetinde-karar-ese-beraat-onun-sevgilisine-muebbet-h1590010"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3683323-super-lig-ekibi-ayriligin-ardindan-yeni-hocasini-duyurdu",
-   "https://www.haber7.com/otomobil/haber/3683332-otomotiv-devi-audi-12-bin-500-kisiyi-isten-cikariyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683333-turkiyede-saglik-harcamalari-2025te-3-trilyon-422-milyar-lirayi-gecti",
    "https://www.haber7.com/dunya/haber/3683329-turkiyeden-son-dakika-suudi-arabistan-ve-katar-duyurusu",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683334-8-gollu-cilgin-macta-tarihi-surpriz-bayern-evinde-5-yedi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683777-dna-testi-gercegi-ortaya-cikardi-cenazeler-karismis",
    "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor",
    "https://spor.haber7.com/super-lig/haber/3683779-fenerbahceden-trabzonspora-karsi-agir-ustunluk",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-nukleer-santrali-aciklamasi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-nukleer-santrali-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3683774-sabikali-bakimevinde-ikinci-supheli-olum-agabeyin-yataktan-dustu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-ngs-aciklamasi-erdogan-belirli-gorevler-verdi-yerine-getiriliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2684,12 +2684,6 @@
   ]
  },
  "recent_titles": [
-  "erdoğandan suriye mesajı tebriklerini iletti",
-  "trump isyan etti bu çocuk bir hayvan diyerek tepki gösterdi dünya bu olayı konuşuyor",
-  "uzak şehir 77 bölüm fragmanı seni seviyorum",
-  "okul inşaatında bulunmuştu aşilin hikayesi samsundaki mozaikte anlatılıyor",
-  "ne su var ne gübre ne de ilaç baraj dibinden çıkıyor 80 tlye kapışılıyor",
-  "yapay zeka aekgalatasaray maçının skorunu açıkladı gol atacak isimleri de verdi",
   "israil basını netanyahu ve katz savaş çıkarabilir",
   "emre dorman yanıtladı iyi bir müslüman nasıl olmalı",
   "şofbenden sızan gazla zehirlenip ölen anne ve kızının son görüntüleri ortaya çıktı",
@@ -4183,6 +4177,12 @@
   "fenerbahçede romelu lukakuyla yollar ayrılabilir",
   "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş yakalandı",
   "hakkari soğuktan dondu buz sarkıtları 1 metreyi geçti",
-  "rekabet kurulu beyaz eşya firmasına soruşturma açtı"
+  "rekabet kurulu beyaz eşya firmasına soruşturma açtı",
+  "putinden akkuyu ngs açıklaması erdoğan belirli görevler verdi yerine getiriliyor",
+  "fenerbahçenin kalesi kadıköy trabzonspora karşı dikkat çeken üstünlük",
+  "gazzede insan var hakkı yok batı seyirci kaldı sesini türkiye yükseltti",
+  "diyarbakırda yasak aşk cinayetinde karar eşe beraat onun sevgilisine müebbet",
+  "fatih terime 3 kulüpten teklif geldi hepsini reddetti",
+  "ankarada kuvvetli kar yağışı bekleniyor"
  ]
 }
