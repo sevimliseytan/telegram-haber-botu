@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683194-ne-su-var-ne-gubre-ne-de-ilac-baraj-dibinden-cikiyor-80-tlye-kapisiliyor",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683195-yapay-zeka-aek-galatasaray-macinin-skorunu-acikladi-gol-atacak-isimleri-de-verdi",
-   "https://www.haber7.com/3sayfa/haber/3683196-sofbenden-sizan-gazla-zehirlenip-olen-anne-ve-kizinin-son-goruntuleri-ortaya-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683197-savas-ve-kur-krizi-de-durduramadi-11-ayda-788-bin-iranli-turist-sehre-akti",
    "https://www.haber7.com/yasam/haber/3679088-hafizayi-beton-gibi-yapiyor-en-faydali-4-balik-duyani-saskina-cevirdi",
    "https://spor.haber7.com/ikinci-lig/haber/3683198-kelechi-iheanacho-adim-adim-bursaspor-tarihine-gecmeye-hazirlaniyor",
    "https://www.haber7.com/guncel/haber/3683199-anne-ve-6-yasindaki-kizi-yan-yana-topraga-verildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/seyahat/haber/3683630-erzincanda-dondurucu-soguklar-tas-yolunun-zorlugu-buz-sarkitlariyla-katlandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683632-vergi-kayip-ve-kacagiyla-mucadelede-iki-ulkeye-yonelik-odemelere-kesinti-uygulanacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683633-dev-ceoya-tepki-maasi-1-dolara-dustu",
-   "https://www.haber7.com/yasam/haber/3683634-gecti-sanmayin-kalp-krizi-riskini-45-kat-artiriyor-kimse-bilmiyordu"
+   "https://www.haber7.com/yasam/haber/3683634-gecti-sanmayin-kalp-krizi-riskini-45-kat-artiriyor-kimse-bilmiyordu",
+   "https://www.haber7.com/dunya/haber/3683635-hindistanda-kaplan-alarmi-firari-bengal-kaplani-icin-seferberlik",
+   "https://www.haber7.com/guncel/haber/3683637-rizedeki-cinayet-zanlisinin-kacis-rotasi-kamerada-yeni-goruntuler-ortaya-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-faiz-karari-bugun-aciklayacak",
+   "https://spor.haber7.com/galatasaray/haber/3683638-galatasaray-uefaya-basvuruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2094,8 +2094,6 @@
    "https://www.mynet.com/magazin/berfin-ozturk-ifsa-etti-erdal-ayna-ya-cinsel-saldiri-sucundan-hapis-cezasi-bir-aciklama-daha-130100608716"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/corum-depremi-sonrasi-ankara-uyarisi-prof-dr-pampal-aktif-faylari-tek-tek-siraladi-1110790072.html",
-   "https://anlatilaninotesi.com.tr/20261203/fedin-faiz-artirimi-beklentisi-dolari-21-ayin-zirvesine-tasidi-1110790394.html",
    "https://anlatilaninotesi.com.tr/20261203/merkez-bankasi-revervleri-bir-onceki-haftaya-gore-5-milyar-315-milyon-dolar-geriledi-1110791018.html",
    "https://anlatilaninotesi.com.tr/20261203/korotcenko-kaliningradin-savunmasi-icin-iskender-fuzelerine-nukleer-baslik-sart-1110791165.html",
    "https://anlatilaninotesi.com.tr/20261203/abdli-yetkililer-ay-artik-bir-ulusal-guvenlik-onceligi-1110791298.html",
@@ -2593,7 +2591,9 @@
    "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
    "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html",
    "https://anlatilaninotesi.com.tr/20261210/yilin-son-faiz-karari-bugun-aciklanacak-beklentiler-ne-yonde-1110934169.html",
-   "https://anlatilaninotesi.com.tr/20261210/harc-ve-ucretlerde-yeni-donem-yil-bitmeden-alan-daha-az-odeyecek-1110934818.html"
+   "https://anlatilaninotesi.com.tr/20261210/harc-ve-ucretlerde-yeni-donem-yil-bitmeden-alan-daha-az-odeyecek-1110934818.html",
+   "https://anlatilaninotesi.com.tr/20261210/putin-canli-yayinda-halkin-ve-gazetecilerin-sorularini-yanitlayacak-1110935012.html",
+   "https://anlatilaninotesi.com.tr/20261210/gumruklerde-2027-tarifesi-belli-oldu-usulsuzluk-cezasi-tutari-ve-fazla-calisma-ucretleri-yeniden-1110935138.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2673,8 +2673,6 @@
   ]
  },
  "recent_titles": [
-  "asgari ücrette gözler yarınki ilk toplantıya çevrildi",
-  "21 milyar liralık dolandırıcılık operasyonunda 29 kişi tutuklandı",
   "almanyadan ukraynaya rusya içinden istihbarat sağlama kararı",
   "meteorolojiden kar ve fırtına alarmı soğuklar sertleşiyor sıcaklıklar 6 derece daha düşecek",
   "kızılcık şerbeti izleyicisi bu yüzü tanıyor yeni adresi anne yarısı",
@@ -4172,6 +4170,8 @@
   "merkez bankası faiz kararı bugün açıklayacak",
   "harç ve ücretlerde yeni dönem yıl bitmeden alan daha az ödeyecek",
   "putin canlı yayında halkın ve gazetecilerin sorularını yanıtlayacak",
-  "gümrüklerde 2027 tarifesi belli oldu usulsüzlük cezası tutarı ve fazla çalışma ücretleri yeniden belirlendi"
+  "gümrüklerde 2027 tarifesi belli oldu usulsüzlük cezası tutarı ve fazla çalışma ücretleri yeniden belirlendi",
+  "galatasaray uefaya başvuruyor",
+  "sednaya hapishanesindeki tahliye görüntülerinde gardiyanların kaçma iddiası gündem oldu"
  ]
 }
