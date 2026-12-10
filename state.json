@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/susuz-yaz-3-bolum-fragmani-osman-koyune-donuyor-geliyorum-baharim-h1589511",
-   "https://www.ensonhaber.com/hatayda-santiyeden-250-bin-tllik-kablo-calan-17-yasinda-42-suc-kayitli-hirsiz-yakalandi-h1589512",
    "https://www.ensonhaber.com/bitliste-catilardaki-karlar-dustu-h1589513",
    "https://www.ensonhaber.com/kuresel-piyasalar-fedin-faiz-kararina-odaklandi-56685-h1589514",
    "https://www.ensonhaber.com/azerbaycanda-muhalefet-liderine-17-yil-hapis-cezasi-h1589515",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kisi-basina-saglik-harcamasi-40-bin-liraya-dayandi-h1590027",
    "https://www.ensonhaber.com/kktcdeki-feribot-faciasinda-karisan-cenazeler-yeniden-defnedildi-aile-ayni-aciyi-ikinci-ke-h1590028",
    "https://www.ensonhaber.com/mardin-buyuksehir-belediye-baskani-ahmet-turk-gorevine-geri-dondu-h1590029",
-   "https://www.ensonhaber.com/galatasaray-baris-alper-yilmaz-icin-uefaya-gidiyor-h1590030"
+   "https://www.ensonhaber.com/galatasaray-baris-alper-yilmaz-icin-uefaya-gidiyor-h1590030",
+   "https://www.ensonhaber.com/balikesirde-otomobil-hareket-halinde-alev-aldi-h1590031",
+   "https://www.ensonhaber.com/samsun-valiliginden-karbonmonoksit-zehirlenmesi-uyarisi-h1590032"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683349-fransiz-basini-yazdi-besar-esad-rusyada-eski-meslegine-donuyor",
    "https://www.haber7.com/seyahat/haber/3683354-uludagda-yeni-sezon-hazirliklari-otel-ve-kayak-fiyatlari-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683356-akaryakitta-tabela-dun-gece-degisti-benzin-motorin-ve-lpgde-son-durum",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683358-kanarya-rekor-kirmak-icin-sahada-lask-linz-fenerbahce-muhtemel-11ler",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683795-piyasanin-bekledigi-haber-geldi-abdnin-enflasyon-verileri-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683797-abnin-uzun-vadeli-butce-gorusmeleri-ocak-ayina-ertelendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683799-zincir-marketlere-meyve-sebze-kurali-ureticiden-al",
-   "https://www.haber7.com/siyaset/haber/3683800-son-dakika-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi"
+   "https://www.haber7.com/siyaset/haber/3683800-son-dakika-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi",
+   "https://www.haber7.com/guncel/haber/3683801-kurtulmus-turkiye-somalinin-toprak-butunlugunu-desteklemeyi-surdurecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2685,8 +2685,6 @@
   ]
  },
  "recent_titles": [
-  "chp genel başkanı kemal kılıçdaroğlu izmirde",
-  "app plakası olanlar dikkat 23 gün sonra yeni düzenleme hayata geçiyor",
   "almanyada sanayi üretiminde sert düşüş son 6 yılın en düşük seviyesi",
   "ak parti sözcüsü çelikten bekir bozdağın vefatıyla ilgili açıklama",
   "uefada tarihi karar somalili hakem avrupa futbolunda ilki yaşatacak",
@@ -4184,6 +4182,8 @@
   "kurtulmuş türkiye somalinin toprak bütünlüğünü desteklemeyi sürdürecek",
   "galatasaray barış alper yılmaz için uefaya gidiyor",
   "balıkesirde otomobil hareket halinde alev aldı",
-  "içişleri bakanlığı duyurdu ahmet türk ve sofya alağaş göreve iade edildi"
+  "içişleri bakanlığı duyurdu ahmet türk ve sofya alağaş göreve iade edildi",
+  "samsun valiliğinden karbonmonoksit zehirlenmesi uyarısı",
+  "göztepede janderson gol atmayı unuttu"
  ]
 }
