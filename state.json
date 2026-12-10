@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3683180-tffden-aciklama-tesisimiz-basildi-ve-personellerimiz-darp-edildi",
-   "https://www.haber7.com/dunya/haber/3683181-turkiye-ile-sahada-tam-es-gudum-komsu-afad-ile-ortak-merkez-kuracak",
    "https://www.haber7.com/yasam/haber/3683183-elinizdeki-bu-goruntuye-dikkat-hastaligin-habercisi-simdi-kontrol-edin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683182-atmlerde-gunluk-100-bin-tl-firsati-kart-ve-karekod-birlesince-limit-rekor-kiriyor",
    "https://www.haber7.com/guncel/haber/3683184-kar-yagisi-sonrasi-son-hali-gundem-oldu-gorenler-hayran-kaldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683619-israilde-ne-degisecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3683620-bitcoinin-yukselisi-kisa-surdu-fed-etkisini-kaybetti",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683621-kara-kartal-almanyada-3-puan-pesinde-bayer-leverkusen-besiktas-muhtemel-11ler",
-   "https://www.haber7.com/guncel/haber/3683623-goklerin-rahmet-ve-magfiret-kapilari-ardina-kadar-acildi"
+   "https://www.haber7.com/guncel/haber/3683623-goklerin-rahmet-ve-magfiret-kapilari-ardina-kadar-acildi",
+   "https://www.haber7.com/guncel/haber/3683622-emeklilerin-refahi-icin-3-kritik-duzenleme",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-koklu-seker-sirketi-abdye-satildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2093,7 +2093,6 @@
    "https://www.mynet.com/magazin/susuz-yaz-in-bahar-i-lizge-comert-performansiyla-gundemde-izleyicilerden-ovgu-dolu-yorumlar-geldi-130100608713"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
    "https://anlatilaninotesi.com.tr/20261203/abd-basini-nato-ulkeleri-ukrayna-semalarindaki-fuzeleri-vurma-konusunda-fikir-ayriligina-dustu-1110789811.html",
    "https://anlatilaninotesi.com.tr/20261203/corum-depremi-sonrasi-ankara-uyarisi-prof-dr-pampal-aktif-faylari-tek-tek-siraladi-1110790072.html",
    "https://anlatilaninotesi.com.tr/20261203/fedin-faiz-artirimi-beklentisi-dolari-21-ayin-zirvesine-tasidi-1110790394.html",
@@ -2592,7 +2591,8 @@
    "https://anlatilaninotesi.com.tr/20261210/real-madrid-zirvede-sampiyonlar-liginde-26-gollu-gece-1110933052.html",
    "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html",
    "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
-   "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html"
+   "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html",
+   "https://anlatilaninotesi.com.tr/20261210/yilin-son-faiz-karari-bugun-aciklanacak-beklentiler-ne-yonde-1110934169.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2672,10 +2672,6 @@
   ]
  },
  "recent_titles": [
-  "iranda kadınlar için yeni karar artık alabilecekler",
-  "istanbulda park halindeki araçlara silahlı saldırı",
-  "gazzeli çocuklar soğuktan ağlıyor",
-  "kayseride kamyonla çarpışan otomobilin sürücüsü öldü",
   "arakçi carlsona konuştu bu savaşsızlık ve barışsızlık durumunun devam edebileceğini sanmıyorum",
   "batı silah vermedi türkiyeye yöneldiler askerlerimiz taşlı sopalarla eğitildi",
   "edirnede otomobil yandı yaşlı adam can verdi",
@@ -4171,6 +4167,10 @@
   "susuz yazın baharı lizge cömert performansıyla gündemde izleyicilerden övgü dolu yorumlar geldi",
   "göklerin rahmet ve mağfiret kapıları ardına kadar açıldı",
   "emeklilerin refahı için 3 kritik düzenleme",
-  "türkiyenin köklü şeker şirketi abdye satıldı ülker ve cerestar ortaklığıyla kurulmuştu"
+  "türkiyenin köklü şeker şirketi abdye satıldı ülker ve cerestar ortaklığıyla kurulmuştu",
+  "türkiyenin köklü şeker şirketi abdye satıldı",
+  "sultangazide korkutan yangın",
+  "ekrem imamoğlunun akrabasına gözaltı kararı",
+  "yılın son faiz kararı bugün açıklanacak beklentiler ne yönde"
  ]
 }
