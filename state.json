@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fenerbahce-ve-galatasaray-kupa-derbisine-hazir-h1589424",
-   "https://www.ensonhaber.com/galatasaray-panathinaikos-karsisinda-zorlanmadi-h1589425",
    "https://www.ensonhaber.com/super-ligde-bir-ayrilik-daha-genclerbirligi-bernd-storck-ile-yollari-ayirdi-h1589426",
    "https://www.ensonhaber.com/mersin-merkezli-25-ilde-yasa-disi-bahis-operasyonu-19-futbolcu-ve-5-hakem-gozaltinda-h1589427",
    "https://www.ensonhaber.com/spkden-4-sirketin-ortaklarinin-pay-satisina-ret-h1589428",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kahramanmarasta-esini-baska-erkekle-goren-adamdan-kanli-saldiri-hayati-tehlikesi-var-h1589940",
    "https://www.ensonhaber.com/ibb-sorusturmasinda-murat-gulibrahimoglu-hakkinda-kirmizi-bulten-talebi-h1589941",
    "https://www.ensonhaber.com/samsun-kizilirmak-deltasi-kus-cenneti-beyaza-burundu-h1589942",
-   "https://www.ensonhaber.com/8-bardak-cay-icti-felcten-suphelendi-nedeni-baska-cikti-h1589943"
+   "https://www.ensonhaber.com/8-bardak-cay-icti-felcten-suphelendi-nedeni-baska-cikti-h1589943",
+   "https://www.ensonhaber.com/turkiyede-her-10-kisiden-6si-futbol-taraftari-h1589944",
+   "https://www.ensonhaber.com/oyuncu-levent-uzumcunun-ev-hapsi-kaldirildi-h1589945"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-2-olu-15-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3683285-borsa-gunu-dususle-tamamladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683266-mehmetcige-yeni-yerli-tabanca-tam-30-bin-atis-omru-var",
    "https://www.haber7.com/dunya/haber/3683286-filistin-devlet-baskani-mahmud-abbas-kaza-gecirdi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683715-kadin-ve-genc-istihdamina-2205-milyar-liralik-butce",
    "https://www.haber7.com/dunya/haber/3683716-berlinden-savas-hazirligi-mi-alman-ordusu-teyakkuzda",
    "https://www.haber7.com/guncel/haber/3683717-son-dakika-ibb-sorusturmasinda-kirmizi-bulten-talebi-416-milyar-liralik-kripto-para",
-   "https://www.haber7.com/guncel/haber/3683719-dort-gundur-araliksiz-kar-yagiyor-koy-yollari-ulasima-kapandi"
+   "https://www.haber7.com/guncel/haber/3683719-dort-gundur-araliksiz-kar-yagiyor-koy-yollari-ulasima-kapandi",
+   "https://www.haber7.com/dunya/haber/3683720-eski-abd-istihbarat-subayi-scott-ritter-turkler-israili-32-saniye-icinde-silip-supurur"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2097,7 +2097,6 @@
    "https://www.mynet.com/magazin/reha-beyoglu-nun-dovdugu-cocuk-o-anlari-anlatti-pencereden-atlayip-suratimi-tekmeledi-130100608725"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/hatayda-hortum-buyuk-zarar-verdi--1110795673.html",
    "https://anlatilaninotesi.com.tr/20261203/fransiz-uzman-burnham-ve-macron-kendi-halklarini-nukleer-catisma-riskiyle-karsi-karsiya-1110796078.html",
    "https://anlatilaninotesi.com.tr/20261203/15-yil-sonra-bir-ilk-fenerbahce---trabzonspor-arasindaki-yasak-bitti-1110796230.html",
    "https://anlatilaninotesi.com.tr/20261203/nvidia-ceosu-huang-abd-senatosunda-ciplerimizin-bulundugu-bilgisayarlarin-kacirildigina-inaniyorum-1110796358.html",
@@ -2596,7 +2595,8 @@
    "https://anlatilaninotesi.com.tr/20261210/dogu-perincek-turkiye-emperyalizme-karsi-mucadele-eden-halklarin-yaninda-yer-almalidir-1110938621.html",
    "https://anlatilaninotesi.com.tr/20261210/msbden-s-400-ve-f-35-aciklamasi-abd-ile-temaslar-suruyor-1110938844.html",
    "https://anlatilaninotesi.com.tr/20261210/petrolun-ekonomik-ustunlugunu-yapay-zeka-aldi-turkiye-gelismeleri-takip-etmeli-1110939647.html",
-   "https://anlatilaninotesi.com.tr/20261210/irandan-abdnin-askeri-saldiri-ihtimali-sifir-degil-aciklamasi-amerikan-basinindan-yeni-risk-1110939832.html"
+   "https://anlatilaninotesi.com.tr/20261210/irandan-abdnin-askeri-saldiri-ihtimali-sifir-degil-aciklamasi-amerikan-basinindan-yeni-risk-1110939832.html",
+   "https://anlatilaninotesi.com.tr/20261210/ptt-memurlari-yeni-kurumlarina-geciyor-1110940298.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2678,9 +2678,6 @@
   ]
  },
  "recent_titles": [
-  "veyis ateşin yargılandığı davada ara karar çıktı",
-  "erzincanın nefes kesen doğa harikası karanlık kanyon dünyanın en iyileri arasına girdi",
-  "izmirde arsa almak isterken 460 bin liradan oldular",
   "avrupa kamuoyunda ukraynaya silah desteğine onay azalıyor oran 4 yılda yüzde 18 düştü",
   "hatayda hapis cezasıyla aranan şahıs yakalandı",
   "imamoğlunun yargılandığı bilirkişi davasında dosya mütalaa hazırlanması için savcılığa gönderildi",
@@ -4177,6 +4174,9 @@
   "dört gündür aralıksız kar yağıyor köy yolları ulaşıma kapandı",
   "8 bardak çay içti felçten şüphelendi nedeni başka çıktı",
   "türkiyede her 10 kişiden 6sı futbol taraftarı",
-  "oyuncu levent üzümcünün ev hapsi kaldırıldı"
+  "oyuncu levent üzümcünün ev hapsi kaldırıldı",
+  "eski abd istihbarat subayı scott ritter türkler israili 32 saniye içinde silip süpürür",
+  "kalbim sana emanette ikbal ve diazın zorlu sınavı tiara kurtulabilecek mi",
+  "ptt memurları yeni kurumlarına geçiyor"
  ]
 }
