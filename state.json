@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/regaip-kandili-orucu-persembe-mi-cuma-mi-tutulur-diyanetin-aciklamasi-h1589487",
-   "https://www.ensonhaber.com/mersinde-sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-h1589488",
-   "https://www.ensonhaber.com/hastane-paylasimiyla-sasirtti-turabi-camkirandan-survivor-2027-aciklamasi-h1589489",
    "https://www.ensonhaber.com/yunan-polisi-galatasaray-taraftarina-saldirdi-h1589490",
    "https://www.ensonhaber.com/altin-2026da-hem-rekora-hem-de-cokuse-sahne-oldu-h1589491",
    "https://www.ensonhaber.com/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-acikladi-h1589492",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/erzurumda-jandarmadan-siki-kis-lastigi-denetimi-h1590003",
    "https://www.ensonhaber.com/vladimir-putin-akkuyuda-cumhurbaskani-erdoganin-koydugu-hedeflere-ulasiliyor-h1590004",
    "https://www.ensonhaber.com/afyonkarahisarda-anne-ve-3-cocugu-sobadan-sizan-gazdan-zehirlendi-h1590005",
-   "https://www.ensonhaber.com/fenerbahcede-romelu-lukakuyla-yollar-ayrilabilir-h1590006"
+   "https://www.ensonhaber.com/fenerbahcede-romelu-lukakuyla-yollar-ayrilabilir-h1590006",
+   "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-yakalandi-h1590007",
+   "https://www.ensonhaber.com/hakkari-soguktan-dondu-buz-sarkitlari-1-metreyi-gecti-h1590008",
+   "https://www.ensonhaber.com/rekabet-kurulu-beyaz-esya-firmasina-sorusturma-acti-h1590009"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681958-kozan-3-asliye-hukuk-mahkemesi-hakimligi",
-   "https://spor.haber7.com/spor/haber/3683331-elon-muskin-alcak-gazze-sozlerine-hamiltondan-cevap",
    "https://spor.haber7.com/super-lig/haber/3683323-super-lig-ekibi-ayriligin-ardindan-yeni-hocasini-duyurdu",
    "https://www.haber7.com/otomobil/haber/3683332-otomotiv-devi-audi-12-bin-500-kisiyi-isten-cikariyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683333-turkiyede-saglik-harcamalari-2025te-3-trilyon-422-milyar-lirayi-gecti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/kultur/haber/3683775-bingolde-1-ton-212-kilogram-burma-kadayifi-ikram-edilecek",
    "https://www.haber7.com/seyahat/haber/3683776-sultanlarin-kuran-i-kerimleri-sergisi-mevlana-muzesinde-kapilarini-acti",
    "https://www.haber7.com/guncel/haber/3683777-dna-testi-gercegi-ortaya-cikardi-cenazeler-karismis",
-   "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor"
+   "https://www.haber7.com/yasam/haber/3652456-her-gun-tuketenlere-acil-uyari-mide-kanseri-riskini-2-katina-cikariyor",
+   "https://spor.haber7.com/super-lig/haber/3683779-fenerbahceden-trabzonspora-karsi-agir-ustunluk",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-nukleer-santrali-aciklamasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2684,7 +2684,6 @@
   ]
  },
  "recent_titles": [
-  "ankara ve rabattan abye otomotiv ve sanayi çıkarması kritik görüşme gerçekleşti",
   "erdoğandan suriye mesajı tebriklerini iletti",
   "trump isyan etti bu çocuk bir hayvan diyerek tepki gösterdi dünya bu olayı konuşuyor",
   "uzak şehir 77 bölüm fragmanı seni seviyorum",
@@ -4183,6 +4182,7 @@
   "putinden akkuyu nükleer santrali açıklaması",
   "fenerbahçede romelu lukakuyla yollar ayrılabilir",
   "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş yakalandı",
-  "hakkari soğuktan dondu buz sarkıtları 1 metreyi geçti"
+  "hakkari soğuktan dondu buz sarkıtları 1 metreyi geçti",
+  "rekabet kurulu beyaz eşya firmasına soruşturma açtı"
  ]
 }
