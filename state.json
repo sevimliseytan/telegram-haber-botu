@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/arsenalda-declan-ricein-sozlesmesi-yenilendi-h1589384",
-   "https://www.ensonhaber.com/a-milli-kadin-hentbol-takiminda-david-ginesta-montes-donemi-son-buldu-h1589385",
-   "https://www.ensonhaber.com/besiktas-bayer-leverkusen-maci-hazirliklarina-basladi-h1589386",
    "https://www.ensonhaber.com/aksarayda-hava-sicakliginin-eksi-8-dereceye-dustu-yeniden-kar-yagisi-basladi-h1589387",
    "https://www.ensonhaber.com/genclerbirligi-yonetimi-anitkabiri-ziyaret-etti-h1589388",
    "https://www.ensonhaber.com/bitliste-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-h1589389",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hurmuz-endisesi-petrol-fiyatlarini-yukseltti-h1589900",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-g20-zirvesi-icin-miamiye-gidiyor-h1589901",
    "https://www.ensonhaber.com/instagramdan-ailelere-santaj-uyarisi-cocugunuz-riskli-hesapla-yazisirsa-bildirim-gelecek-h1589902",
-   "https://www.ensonhaber.com/volkswagende-kriz-buyuyor-7-bin-500-kisi-daha-isten-cikarilacak-fabrikalar-riskte-h1589903"
+   "https://www.ensonhaber.com/volkswagende-kriz-buyuyor-7-bin-500-kisi-daha-isten-cikarilacak-fabrikalar-riskte-h1589903",
+   "https://www.ensonhaber.com/turkiyenin-gelir-haritasi-istanbul-zirvede-dogu-illeri-geride-h1589904",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-insan-haklari-gunu-mesaji-17283-h1589905",
+   "https://www.ensonhaber.com/sirnakta-112-gorevlisinin-telefondaki-yonlendirmesi-8-aylik-bebegin-hayatini-kurtardi-h1589906"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683256-degisen-savas-duzeninde-turkiye-savunma-testleriyle-fark-yaratiyor",
-   "https://spor.haber7.com/futbol/haber/3683255-kadinlar-liginde-2-mac-ertelendi",
-   "https://www.haber7.com/3sayfa/haber/3683257-gurbulak-gumruk-kapisinda-kacak-52-bin-sustali-bicak-ele-gecirildi",
-   "https://spor.haber7.com/galatasaray/haber/3683258-galatasaray-u19-olayli-macta-aek-karsisinda-2-0dan-dondu",
-   "https://spor.haber7.com/galatasaray/haber/3683258-galatasaray-u19-kavga-cikan-macta-aek-karsisinda-2-0dan-dondu",
    "https://www.haber7.com/guncel/haber/3683259-samsunda-motosiklet-ve-motorkuryelerin-trafige-cikisi-kisitlandi",
    "https://www.haber7.com/guncel/haber/3683260-susuz-yaz-dizisi-hakkinda-inceleme-baslatildi",
    "https://www.haber7.com/guncel/haber/3683212-kayseride-2-dagci-mahsur-kaldi-kurtarma-calismasindan-aci-haber-geldi",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3683678-uc-aylarda-okunacak-dualar-iste-regaip-gecesi-cekilecek-zikirler",
    "https://spor.haber7.com/spor/haber/3683679-sampiyonlar-liginde-geceye-turk-asilli-hakem-damga-vurdu-dunya-gole-tepkisini-konusuyor",
    "https://www.haber7.com/guncel/haber/3683680-emine-erdogandan-dunya-insan-haklari-gunu-mesaji",
-   "https://www.haber7.com/dunya/haber/3683681-mescid-i-aksaya-hanuka-baskini-440-israilli-gaspci-polis-korumalariyla-girdi"
+   "https://www.haber7.com/dunya/haber/3683681-mescid-i-aksaya-hanuka-baskini-440-israilli-gaspci-polis-korumalariyla-girdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683682-disa-bagimliliga-nester-tam-781-stratejik-urun-icin-dev-yatirim-cagrisi-acildi",
+   "https://www.haber7.com/yasam/haber/3683634-herkesi-kapsiyor-kalp-krizi-riskini-45-kat-artiriyor-kimse-bilmiyordu",
+   "https://www.haber7.com/guncel/haber/3683683-cumhurbaskani-erdogandan-insan-haklari-gunu-mesaji",
+   "https://www.haber7.com/yasam/haber/3683648-whatsappa-nihayet-dedirten-ozellik-geliyor-rahat-nefes-aldiracak",
+   "https://www.haber7.com/guncel/haber/3683686-boluda-traktorun-arkasina-bagladiklari-lastiklerle-gece-boyu-karin-tadini-cikardilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2676,8 +2676,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçe nasıl kurtulur taraftarın çilesi",
-  "gazzedeki çadırda kalan kız çocuğunun soğukla mücadelesi yürek burktu",
   "abd dışişleri bakanlığının küresel ödeme sistemi siber saldırı sonrası kapatıldı",
   "ibbye yeni operasyon suçtan elde edilen gelirin kripto para ile yurt dışına aktarıldığı iddiasına ilişkin 20 gözaltı",
   "aymde kritik seçim yarın yeni başkan belli olacak",
@@ -4175,6 +4173,8 @@
   "cumhurbaşkanı erdoğandan insan hakları günü mesajı",
   "volkswagende kriz büyüyor 7 bin 500 kişi daha işten çıkarılacak fabrikalar riskte",
   "türkiyenin gelir haritası istanbul zirvede doğu illeri geride",
-  "şırnakta 112 görevlisinin telefondaki yönlendirmesi 8 aylık bebeğin hayatını kurtardı"
+  "şırnakta 112 görevlisinin telefondaki yönlendirmesi 8 aylık bebeğin hayatını kurtardı",
+  "boluda traktörün arkasına bağladıkları lastiklerle gece boyu karın tadını çıkardılar",
+  "meteoroloji şehir şehir paylaşıp saat verdi 16 ilde sağanak 9 ilde kar yağışı var"
  ]
 }
