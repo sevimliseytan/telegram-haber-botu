@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/okan-buruk-koy-liginde-miyiz-h1589452",
-   "https://www.ensonhaber.com/almanya-savunma-bakani-pistorius-afd-ulkemizin-dis-guvenligi-icin-risk-h1589453",
-   "https://www.ensonhaber.com/galatasaraydan-aek-maci-sonrasi-aciklama-devletimiz-yanimizda-h1589454",
-   "https://www.ensonhaber.com/izmirde-uyusturucu-operasyonu-1-tutuklama-58879-h1589455",
    "https://www.ensonhaber.com/aekin-sahibinden-okan-buruka-olay-sozler-bir-palyaco-h1589456",
    "https://www.ensonhaber.com/musta-tipiye-yakalanan-4-kisi-afad-ekiplerince-kurtarildi-h1589457",
    "https://www.ensonhaber.com/marko-nikolic-bizim-oyuncumuza-saldirdilar-h1589458",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/sebze-ve-meyve-ticaretinde-yeni-donem-hal-duzenlemesi-meclise-geliyor-h1589968",
    "https://www.ensonhaber.com/nufusu-azalan-koyde-arsalari-277-liraya-sattilar-kapis-kapis-gitti-h1589969",
    "https://www.ensonhaber.com/singapurda-havalimanina-siber-saldiri-17-milyon-yolcunun-bilgileri-calindi-h1589970",
-   "https://www.ensonhaber.com/boluda-buzlanma-nedeniyle-dusen-vatandas-basindan-yaralandi-h1589971"
+   "https://www.ensonhaber.com/boluda-buzlanma-nedeniyle-dusen-vatandas-basindan-yaralandi-h1589971",
+   "https://www.ensonhaber.com/boluda-buz-tutan-yolda-dengesini-kaybedip-dusen-vatandas-hastanelik-oldu-h1589972",
+   "https://www.ensonhaber.com/kenan-yildiz-35-ay-sonra-antrenmana-cikti-h1589973",
+   "https://www.ensonhaber.com/vanda-5-yasindaki-hamzanin-oldugu-kopek-saldirisinda-belediye-asli-kusurlu-bulundu-h1589974",
+   "https://www.ensonhaber.com/yesilcamin-unutulmaz-yuzu-adile-nasit-kahkahasi-ve-sefkatiyle-yasamaya-devam-ediyor-h1589975"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-1-olu-22-yarali",
-   "https://www.haber7.com/sanliurfa/3683320-sanliurfada-cocuguna-10-gundur-salca-yediren-aileye-kira-destegi",
-   "https://spor.haber7.com/futbol/haber/3683321-yasa-disi-bahis-ve-sike-operasyonu-4u-hakem-19-futbolcu-55-supheli-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3683322-alperen-ocaklarinda-yeni-genel-merkez-yonetimi-belli-oldu",
    "https://spor.haber7.com/super-lig/haber/3683323-super-lig-ekibinde-hoca-ayriligi-resmen-aciklandi",
    "https://www.haber7.com/dunya/haber/3683324-abdden-tarihi-israil-hazirligi-washington-tel-aviv-hattinda-kriz",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/super-lig/haber/3683750-goztepe-iceride-ve-disarida-siyahla-beyaz-gibi",
    "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-tukettiginizde-faydalari-saymakla-bitmiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-faiz-kararini-acikladi",
-   "https://www.haber7.com/guncel/haber/3683751-kultur-ve-sanatta-47-yillik-gelenek-2026-yili-ozel-odullerinin-sahipleri-belli-oldu"
+   "https://www.haber7.com/guncel/haber/3683751-kultur-ve-sanatta-47-yillik-gelenek-2026-yili-ozel-odullerinin-sahipleri-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-yilin-son-faiz-kararini-acikladi",
+   "https://www.haber7.com/guncel/haber/3683752-bursada-trafikte-tehlikeli-mucadele-hem-otomobilini-kullandi-hem-eliyle-camini-sildi",
+   "https://www.haber7.com/seyahat/haber/3683753-balikesirde-alaskayi-aratmayan-manzara-kazdaglari-ormanlari-buz-tuttu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2680,9 +2680,6 @@
   ]
  },
  "recent_titles": [
-  "bağırsaklarınızı tıkır tıkır çalıştırıyor deneyenlerden tam not aldı",
-  "afyonkarahisarda kanser tedavisi gören kadına fibula kemiğinden çene yapıldı",
-  "hakan fidan kdp lideri mesud barzani ile görüştü",
   "abdulkadir uraloğlu aydın çıldır havalimanımızın yıllık yolcu kapasitesini 2 milyona çıkaracağız",
   "türkiyenin en soğuk yeri nevşehirdeki bir köy seçildi sıfırın altında 191 derece",
   "bilmezler ki kalbimdesinde aryan imlieyi ikinci kez kurtarabilecek mi",
@@ -4179,6 +4176,9 @@
   "bursada trafikte tehlikeli mücadele hem otomobilini kullandı hem eliyle camını sildi",
   "boluda buzlanma nedeniyle düşen vatandaş başından yaralandı",
   "boluda buz tutan yolda dengesini kaybedip düşen vatandaş hastanelik oldu",
-  "vanda 5 yaşındaki hamzanın öldüğü köpek saldırısında belediye asli kusurlu bulundu"
+  "vanda 5 yaşındaki hamzanın öldüğü köpek saldırısında belediye asli kusurlu bulundu",
+  "balıkesirde alaskayı aratmayan manzara kazdağları ormanları buz tuttu",
+  "asiyede ilyas asiyeyi korumak istiyor sırrı öğrenebilecek mi",
+  "yeşilçamın unutulmaz yüzü adile naşit kahkahası ve şefkatiyle yaşamaya devam ediyor"
  ]
 }
