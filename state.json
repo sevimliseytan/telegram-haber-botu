@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasaraydan-aek-macinda-penalti-tepkisi-h1589438",
-   "https://www.ensonhaber.com/disisleri-bakanligindan-katara-ait-lng-tankerine-yonelik-saldiriya-kinama-h1589439",
-   "https://www.ensonhaber.com/rizede-firari-cinayet-zanlisini-arama-calismalari-gece-boyu-surdu-h1589440",
    "https://www.ensonhaber.com/samsunda-uyusturucu-operasyonu-5-bin-913-hap-ele-gecirildi-h1589441",
    "https://www.ensonhaber.com/jose-mourinhodan-arsenal-sozleri-avrupada-20-mactir-kaybetmiyorlar-h1589442",
    "https://www.ensonhaber.com/alparslan-bayraktar-milletimize-yeni-bir-mujde-vermek-istiyoruz-h1589443",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/turk-el-sanatlari-102-milyar-dolarlik-ihracat-geliri-sagladi-h1589954",
    "https://www.ensonhaber.com/mugla-fethiyede-sahte-lahit-ve-tarihi-eser-operasyonu-4-supheli-tutuklandi-h1589955",
    "https://www.ensonhaber.com/hindistan-baykarin-ihalarini-kopyaladi-iddiasi-h1589956",
-   "https://www.ensonhaber.com/bayer-leverkusen-hangi-ulkenin-takimi-hangi-ligde-oynuyor-iste-besiktasin-rakibi-h1589957"
+   "https://www.ensonhaber.com/bayer-leverkusen-hangi-ulkenin-takimi-hangi-ligde-oynuyor-iste-besiktasin-rakibi-h1589957",
+   "https://www.ensonhaber.com/recep-ayinin-ilk-gecesi-okunacak-dua-uyumadan-mutlaka-okuyun-h1589958",
+   "https://www.ensonhaber.com/burkay-karatepeye-225-yil-hapis-cezasi-h1589959",
+   "https://www.ensonhaber.com/kibrista-hastanelik-olmustu-irem-derici-yasadigi-nobetin-perde-arkasini-anlatti-h1589960"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683293-son-dakika-bir-ilimizde-okullar-1-gun-tatil-edildi",
    "https://www.haber7.com/guncel/haber/3683294-aksarayda-zehir-tacirlerine-darbe-5-supheli-tutuklanarak-cezaevine-gonderildi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683295-fenerbahce-kafilesi-avusturyaya-geldi",
    "https://www.haber7.com/siyaset/haber/3683296-ak-partili-yayman-turkiye-suriye-iliskilerinde-tarihi-isbirligi-yasaniyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683727-esini-baska-erkekle-goren-sahistan-kanli-saldiri",
    "https://ekonomi.haber7.com/ekonomi/haber/3683728-11-gun-ceoluk-yapti-20-milyon-dolar-kazandi",
    "https://www.haber7.com/guncel/haber/3683729-sabiha-gokcen-havalimanindaki-ucak-kazasinda-pilotlara-istenen-ceza-belli-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683730-sosyal-guvenlik-sisteminin-gelecegi-icin-bagimsiz-denetim-talebi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683730-sosyal-guvenlik-sisteminin-gelecegi-icin-bagimsiz-denetim-talebi",
+   "https://www.haber7.com/guncel/haber/3683732-kucukcekmecede-yol-verme-kavgasinda-bicak-cekti-servisin-lastigini-boyle-kesti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2678,14 +2678,6 @@
   ]
  },
  "recent_titles": [
-  "özgür özel ve mustafa sarıgülün dokunulmazlık fezlekeleri adalet bakanlığında",
-  "borsada alım fırsatı mı bekleme zamanı mı uzman isimden çarpıcı yorum",
-  "ankarada korku dolu anlar yolun karşısına geçmek isteyen çocuğa motosiklet çarptı",
-  "bursada nefes kesen kovalamaca yakalandı telefona sarıldı arkadaşı inanmadı",
-  "aksarayda göz göre göre gelen kaza 29 yaşındaki genç metrelerce savruldu",
-  "antalyada yaya geçidinde ölüme 5 yıl ceza verildi",
-  "samsung galaxy s27 fiyatları sızdı bazı modellere zam yok",
-  "türkiyede her 10 kişiden yaklaşık 4ü sporla ilgilenmiyor",
   "özgür özel ve 3 isme sarıgül fezlekesi bakanlığa gönderildi",
   "siper1d advent entegrasyonuyla hedefi tam isabetle vurdu",
   "3 hafta yoğun bakımda kalmıştı killa hakandan yeni haber var",
@@ -4177,6 +4169,14 @@
   "hindistan baykarın ihalarını kopyaladı iddiası",
   "bayer leverkusen hangi ülkenin takımı hangi ligde oynuyor işte beşiktaşın rakibi",
   "recep ayının ilk gecesi okunacak dua uyumadan mutlaka okuyun",
-  "burkay karatepeye 225 yıl hapis cezası"
+  "burkay karatepeye 225 yıl hapis cezası",
+  "küçükçekmecede yol verme kavgasında bıçak çekti servisin lastiğini böyle kesti",
+  "türkiye ekonomisinin yarısından fazlası 5 ilde istanbul tek başına yüzde 292 aldı",
+  "erdoğana suikast girişimi timindeydi fetöcü burkay karatepenin cezası belli oldu",
+  "gsaray ve fbahçenin devler liginde karşılaşma ihtimali yükseldi işte olası rakipler",
+  "17 yıllık ünlü platform tamamen kapatılıyor resmen veda ediyor",
+  "bakan bolat arap ülkeleriyle hizmetler ticaretinde de güçlü ekonomik ortaklığımız var",
+  "nevşehirde siber suç operasyonu 2 tutuklama",
+  "kıbrısta hastanelik olmuştu irem derici yaşadığı nöbetin perde arkasını anlattı"
  ]
 }
