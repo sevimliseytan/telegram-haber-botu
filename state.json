@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/altin-2026da-hem-rekora-hem-de-cokuse-sahne-oldu-h1589491",
-   "https://www.ensonhaber.com/yeni-corolla-elektrikli-mi-olacak-toyota-kararini-acikladi-h1589492",
-   "https://www.ensonhaber.com/karsta-torbaci-operasyonu-elektrik-fisinden-uyusturucu-cikti-h1589493",
    "https://www.ensonhaber.com/son-dakika-turk-is-asgari-ucret-tespit-komisyonuna-katilmayacak-h1589494",
    "https://www.ensonhaber.com/cin-tehlikeli-gorevler-icin-gelistirdigi-insansi-robotu-tanitti-yerde-surunebiliyor-h1589495",
    "https://www.ensonhaber.com/istanbul-ve-antalyada-suc-orgutune-operasyon-3-gozalti-h1589496",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-yakalandi-h1590007",
    "https://www.ensonhaber.com/hakkari-soguktan-dondu-buz-sarkitlari-1-metreyi-gecti-h1590008",
    "https://www.ensonhaber.com/rekabet-kurulu-beyaz-esya-firmasina-sorusturma-acti-h1590009",
-   "https://www.ensonhaber.com/diyarbakirda-yasak-ask-cinayetinde-karar-ese-beraat-onun-sevgilisine-muebbet-h1590010"
+   "https://www.ensonhaber.com/diyarbakirda-yasak-ask-cinayetinde-karar-ese-beraat-onun-sevgilisine-muebbet-h1590010",
+   "https://www.ensonhaber.com/fatih-terime-3-kulupten-teklif-geldi-hepsini-reddetti-h1590011",
+   "https://www.ensonhaber.com/ankarada-kuvvetli-kar-yagisi-bekleniyor-h1590012",
+   "https://www.ensonhaber.com/mahalli-idare-sirketlerinin-veri-giris-sureleri-yeniden-duzenlendi-h1590013"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683333-turkiyede-saglik-harcamalari-2025te-3-trilyon-422-milyar-lirayi-gecti",
    "https://www.haber7.com/dunya/haber/3683329-turkiyeden-son-dakika-suudi-arabistan-ve-katar-duyurusu",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683334-8-gollu-cilgin-macta-tarihi-surpriz-bayern-evinde-5-yedi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683319-aslan-902de-yikildi-gol-duellosundan-1-puanla-cikti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3683779-fenerbahceden-trabzonspora-karsi-agir-ustunluk",
    "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-nukleer-santrali-aciklamasi",
    "https://www.haber7.com/guncel/haber/3683774-sabikali-bakimevinde-ikinci-supheli-olum-agabeyin-yataktan-dustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-ngs-aciklamasi-erdogan-belirli-gorevler-verdi-yerine-getiriliyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-ngs-aciklamasi-erdogan-belirli-gorevler-verdi-yerine-getiriliyor",
+   "https://spor.haber7.com/birinci-lig/haber/3683780-trendyol-1-ligde-18-haftanin-programi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2684,10 +2684,6 @@
   ]
  },
  "recent_titles": [
-  "israil basını netanyahu ve katz savaş çıkarabilir",
-  "emre dorman yanıtladı iyi bir müslüman nasıl olmalı",
-  "şofbenden sızan gazla zehirlenip ölen anne ve kızının son görüntüleri ortaya çıktı",
-  "dünyanın en iğrenç yemekleri müzesinde bir türk lezzeti tavukgöğsü",
   "savaş ve kur krizi de durduramadı 11 ayda 788 bin iranlı turist şehre aktı",
   "tam hibrit skoda octavia üretime girdi 100 kmde 46 litre yakıyor",
   "hafızayı beton gibi yapıyor en faydalı 4 balık duyanı şaşkına çevirdi",
@@ -4183,6 +4179,10 @@
   "gazzede insan var hakkı yok batı seyirci kaldı sesini türkiye yükseltti",
   "diyarbakırda yasak aşk cinayetinde karar eşe beraat onun sevgilisine müebbet",
   "fatih terime 3 kulüpten teklif geldi hepsini reddetti",
-  "ankarada kuvvetli kar yağışı bekleniyor"
+  "ankarada kuvvetli kar yağışı bekleniyor",
+  "trendyol 1 ligde 18 haftanın programı",
+  "erdoğan alevibektaşi kültür ve cemevi başkanını kabul etti",
+  "yunanistandan itiraf 1974 ambargosu ters tepki türkiye kendi savunma üssünü kurdu",
+  "mahalli idare şirketlerinin veri giriş süreleri yeniden düzenlendi"
  ]
 }
