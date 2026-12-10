@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3683175-galatasaraydan-aek-macina-saatler-kala-taraftarlarina-uyari",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683176-daskta-yeni-donem-basladi-69-milyon-kisiye-e-devlet-uzerinden-mesaj-gonderilecek",
-   "https://www.haber7.com/3sayfa/haber/3683177-erzurumda-feci-kaza-2-olu-1-yarali",
-   "https://www.haber7.com/guncel/haber/3683178-taksinin-parasini-eksik-odedi-havalimaninda-gozaltina-alindi",
-   "https://www.haber7.com/3sayfa/haber/3683179-antalya-merkezli-suc-orgutu-operasyonunda-19-tutuklama",
    "https://spor.haber7.com/futbol/haber/3683180-tffden-aciklama-tesisimiz-basildi-ve-personellerimiz-darp-edildi",
    "https://www.haber7.com/dunya/haber/3683181-turkiye-ile-sahada-tam-es-gudum-komsu-afad-ile-ortak-merkez-kuracak",
    "https://www.haber7.com/yasam/haber/3683183-elinizdeki-bu-goruntuye-dikkat-hastaligin-habercisi-simdi-kontrol-edin",
@@ -1391,7 +1386,12 @@
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683612-firtina-ilk-8-yolunda-hata-yapmak-istemiyor-trabzonspor-jablonec-muhtemel-11ler",
    "https://www.haber7.com/guncel/haber/3683615-imamoglunun-yeminli-fedaileri",
    "https://ekonomi.haber7.com/ekonomi/haber/3683614-benzin-fiyatlarina-zam-bekleniyor-sektor-kaynaklari-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683618-dogalgaz-faturasinda-5-bin-liranin-3-bin-450-lirasini-devlet-oduyor-iste-destek-orani"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683618-dogalgaz-faturasinda-5-bin-liranin-3-bin-450-lirasini-devlet-oduyor-iste-destek-orani",
+   "https://www.haber7.com/guncel/haber/3683616-diyarbakirda-sazan-sarmali-operasyonu-arac-satisinda-25-milyarlik-oyun",
+   "https://www.haber7.com/dunya/haber/3683619-israilde-ne-degisecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683620-bitcoinin-yukselisi-kisa-surdu-fed-etkisini-kaybetti",
+   "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683621-kara-kartal-almanyada-3-puan-pesinde-bayer-leverkusen-besiktas-muhtemel-11ler",
+   "https://www.haber7.com/guncel/haber/3683623-goklerin-rahmet-ve-magfiret-kapilari-ardina-kadar-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2084,7 +2084,13 @@
    "https://www.mynet.com/magazin/necati-akpinar-in-kardesi-tabuta-sarilip-hickira-hickira-agladi-hulya-avsar-annesini-teselli-etti-130100608683",
    "https://www.mynet.com/magazin/istanbul-u-terk-edip-koye-yerlesmisti-burak-hakki-o-teklife-hayir-diyemedi-130100608629",
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686",
-   "https://www.mynet.com/magazin/o-sozler-hizla-yayilinca-tepki-yagdi-selin-turkmen-den-aciklama-130100608692"
+   "https://www.mynet.com/magazin/o-sozler-hizla-yayilinca-tepki-yagdi-selin-turkmen-den-aciklama-130100608692",
+   "https://www.mynet.com/magazin/zara-sahnede-tarzini-degistirdi-beyaz-elbisesi-ve-dansina-yorum-yagdi-130100608695",
+   "https://www.mynet.com/magazin/yeralti-nin-ferhat-i-ekin-mert-daymaz-diziden-neden-ayrildi-veda-paylasimi-geldi-130100608701",
+   "https://www.mynet.com/magazin/ahu-yagtu-aska-geldi-sevgilisine-surpriz-dogum-gunu-130100608704",
+   "https://www.mynet.com/magazin/tasacak-bu-deniz-42-bolumde-neler-olacak-iste-yeni-bolum-fragmani-ve-kareleri-130100608707",
+   "https://www.mynet.com/magazin/ayca-aysin-turan-siyahlar-icinde-tam-not-aldi-gecenin-en-guzeli-130100608710",
+   "https://www.mynet.com/magazin/susuz-yaz-in-bahar-i-lizge-comert-performansiyla-gundemde-izleyicilerden-ovgu-dolu-yorumlar-geldi-130100608713"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
@@ -2666,9 +2672,6 @@
   ]
  },
  "recent_titles": [
-  "trumptan netanyahuya telefon resti yaptığı hareket gündem oldu",
-  "istanbulda balıkçıların teknesi alabora oldu 1 ölü 1 kayıp",
-  "trump demokratları abd askerlerini çekmekle tehdit etti",
   "iranda kadınlar için yeni karar artık alabilecekler",
   "istanbulda park halindeki araçlara silahlı saldırı",
   "gazzeli çocuklar soğuktan ağlıyor",
@@ -4165,6 +4168,9 @@
   "ahu yağtu aşka geldi sevgilisine sürpriz doğum günü",
   "taşacak bu deniz 42 bölümde neler olacak işte yeni bölüm fragmanı ve kareleri",
   "ayça ayşin turan siyahlar içinde tam not aldı gecenin en güzeli",
-  "susuz yazın baharı lizge cömert performansıyla gündemde izleyicilerden övgü dolu yorumlar geldi"
+  "susuz yazın baharı lizge cömert performansıyla gündemde izleyicilerden övgü dolu yorumlar geldi",
+  "göklerin rahmet ve mağfiret kapıları ardına kadar açıldı",
+  "emeklilerin refahı için 3 kritik düzenleme",
+  "türkiyenin köklü şeker şirketi abdye satıldı ülker ve cerestar ortaklığıyla kurulmuştu"
  ]
 }
