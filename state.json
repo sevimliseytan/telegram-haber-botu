@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/figen-yuksekdaga-cumhurbaskanina-hakaret-davasinda-hapis-cezasi-h1589532",
-   "https://www.ensonhaber.com/kopek-gezdirirken-buldular-pasli-tenekeden-1427-altin-sikke-cikti-h1589533",
-   "https://www.ensonhaber.com/karadenizde-firtina-dalgalar-7-metreye-yukseldi-h1589534",
    "https://www.ensonhaber.com/nasa-sondasi-gunes-sisteminin-sinirinda-gizemli-bir-yapi-kesfetti-h1589535",
    "https://www.ensonhaber.com/abd-kongresinden-israile-savunma-ortakligi-darbesi-h1589537",
    "https://www.ensonhaber.com/kutahyada-banka-gorevlisi-telefon-dolandiriciligini-engelledi-h1589536",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/istanbulu-dinliyoruz-bulusmalarinda-dokuzuncu-durak-catalca-oldu-h1590047",
    "https://www.ensonhaber.com/elektrikli-mercedes-amg-c-53-tanitildi-iste-fiyati-ve-ozellikleri-h1590048",
    "https://www.ensonhaber.com/corumda-kardan-kapanan-44-koy-yolu-ulasima-acildi-h1590049",
-   "https://www.ensonhaber.com/kokina-cicegine-yazilacak-notlar-sevgiliye-arkadasa-ve-aileye-en-guzel-kokina-mesajlari-h1590050"
+   "https://www.ensonhaber.com/kokina-cicegine-yazilacak-notlar-sevgiliye-arkadasa-ve-aileye-en-guzel-kokina-mesajlari-h1590050",
+   "https://www.ensonhaber.com/okul-hastane-ve-kamu-kurumlarinda-sarj-istasyonu-kurulabilecek-h1590052",
+   "https://www.ensonhaber.com/abd-askeri-morganin-namaz-kildigi-anlar-h1590051",
+   "https://www.ensonhaber.com/aydinda-25-milyon-lira-dolandirilmaktan-polis-kurtardi-h1590053"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683379-hollandaya-bir-adim-daha-yaklastik-galatasaraydan-ulke-puanina-kritik-katki",
-   "https://spor.haber7.com/basketbol/haber/3683381-cumhurbaskanligi-kupasi-sahibini-bu-aksam-bulacak-fenerbahce-galatasaray",
-   "https://spor.haber7.com/spor/haber/3683382-yunanistanin-ayasofya-provokasyonuna-trt-spikerinden-tokat-gibi-yanit",
-   "https://www.haber7.com/dunya/haber/3683383-yunanistandan-turkiye-gercegini-itiraf-ettiler-zaman-onlarin-lehine-isliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683384-borsa-gune-dususle-basladi",
    "https://www.haber7.com/guncel/haber/3683385-rizede-yurekler-agza-geldi-yokustan-kayan-otomobil-dereye-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683386-turk-kahve-zincirine-baeli-ortak-yuzde-70i-satildi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683816-il-il-en-cok-kazandiran-meslekler-belli-oldu",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683817-ngolo-kante-sampiyonlar-liginde-forma-giyen-en-yasli-fenerbahceli-oldu",
    "https://www.haber7.com/dunya/haber/3683818-trump-resmen-duyurdu-erdogan-miamide-olacak",
-   "https://www.haber7.com/guncel/haber/3683820-iblisin-oyunlari-iste-peygamberimizin-sorularina-seytanin-verdigi-cevaplar"
+   "https://www.haber7.com/guncel/haber/3683820-iblisin-oyunlari-iste-peygamberimizin-sorularina-seytanin-verdigi-cevaplar",
+   "https://www.haber7.com/guncel/haber/3683819-ankarada-kar-alarmi-agir-tonajli-araclarin-trafige-cikisi-yasaklandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683821-calisma-izni-olmadan-yabanci-calistirmanin-cezasi-102-bin-503-liraya-cikti",
+   "https://www.haber7.com/guncel/haber/3683822-sobadan-sizan-gaz-bir-aileyi-zehirledi-12-yasindaki-cocuktan-aci-haber",
+   "https://www.haber7.com/dunya/haber/3683823-abdde-hristodulidise-kotu-surpriz-new-yorkta-protesto-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2103,7 +2103,6 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-11-bolum-fragmani-yayinlandi-mi-final-oncesi-fragman-krizi-130100608749"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/kacak-avcilik-ihbarina-giden-ekibe-yonelik-saldirida-iki-gorevli-yaralandi-supheliler-yakalandi-1110802318.html",
    "https://anlatilaninotesi.com.tr/20261204/uyusturucudan-yapilmis-hoparlor-seti-ele-gecirildi-22-kilo-344-gram-kullanilmis-1110802665.html",
    "https://anlatilaninotesi.com.tr/20261204/meteoroloji-7-ili-sari-kodla-uyardi-kar-ve-saganak-geliyor-1110802772.html",
    "https://anlatilaninotesi.com.tr/20261204/bu-bir-tatbikat-degildir-yapay-zeka-banka-hesaplarinin-sifresini-kirabilir-mi-nsadan-kritik-uyari-1110803142.html",
@@ -2602,7 +2601,8 @@
    "https://anlatilaninotesi.com.tr/20261210/kuzey-kibristaki-gemi-kazasi-sonrasi-cenazeleri-karistirilan-2-kisinin-defin-yerleri-degistirildi-1110947931.html",
    "https://anlatilaninotesi.com.tr/20261210/israilin-eisenkot-liderligindeki-yeni-koalisyonunun-guvenlik-kabinesi-aciklandi-1110948156.html",
    "https://anlatilaninotesi.com.tr/20261210/arjantinli-uzman-avrupa-baris-icinde-bir-arada-yasamak-istiyorsa-rusyanin-taleplerini-dikkate-1110948342.html",
-   "https://anlatilaninotesi.com.tr/20261210/cocuklarin-sik-tukettigi-gidalar-mercek-altinda-kaygi-ve-hiperaktiviteyle-baglantili-1110948475.html"
+   "https://anlatilaninotesi.com.tr/20261210/cocuklarin-sik-tukettigi-gidalar-mercek-altinda-kaygi-ve-hiperaktiviteyle-baglantili-1110948475.html",
+   "https://anlatilaninotesi.com.tr/20261210/trump-erdogan-pazartesi-gunu-miamide-olacak-onunla-gorusmem-var-1110949405.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2685,10 +2685,6 @@
   ]
  },
  "recent_titles": [
-  "hazine iki ihaleyle 758 milyar lira borçlandı",
-  "yeni hyundai i20 avrupada görüntülendi hatchback kimliğini koruyacak",
-  "meteorolojiden yarın sabah için uyarı kar fırtınayla birlikte gelecek",
-  "istanbul valiliğinden kritik lodos uyarısı hızı 50 kilometreyi bulacak",
   "almanyaya açık tehdit savaşa müdahil oldu düşmanca bir adım bunun sonuçları olacak",
   "galatasaray kupa maçı için tffden cevap bekliyor",
   "kar insan boyunu aştı işte yolları kapanan bölgeler",
@@ -4184,6 +4180,10 @@
   "abdde hristodulidisa kötü sürpriz new yorkta protesto edildi",
   "kokina çiçeğine yazılacak notlar sevgiliye arkadaşa ve aileye en güzel kokina mesajları",
   "abd askeri morganın namaz kıldığı anlar",
-  "okul hastane ve kamu kurumlarında şarj istasyonu kurulabilecek"
+  "okul hastane ve kamu kurumlarında şarj istasyonu kurulabilecek",
+  "aydında 25 milyon lira dolandırılmaktan polis kurtardı",
+  "iki arabası da bozuldu çareyi çocuklarının odasında buldu ranzadan araba yaptı",
+  "izmirdeki ölümcül kumpir davasında yeniden bilirkişi raporu alınacak",
+  "trump erdoğan pazartesi günü miamide olacak onunla görüşmem var"
  ]
 }
