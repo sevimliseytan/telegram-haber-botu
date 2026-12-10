@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rusya-ukraynanin-enerji-tesislerine-yonelik-saldirilari-surdurduk-h1589435",
    "https://www.ensonhaber.com/15-ilde-dolandiricilik-sebekesine-operasyonu-20-gozalti-h1589436",
    "https://www.ensonhaber.com/karabukte-polisin-dur-ihtarina-uymayan-surucuye-225-bin-lira-ceza-h1589437",
    "https://www.ensonhaber.com/galatasaraydan-aek-macinda-penalti-tepkisi-h1589438",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/batmanda-minibuste-hirsizlik-yapan-supheli-tutuklandi-h1589951",
    "https://www.ensonhaber.com/balikesirde-esim-intihar-etti-dedi-gercek-baska-cikti-h1589952",
    "https://www.ensonhaber.com/turkiyede-2026nin-en-cok-indirilen-uygulamalari-belli-oldu-h1589953",
-   "https://www.ensonhaber.com/turk-el-sanatlari-102-milyar-dolarlik-ihracat-geliri-sagladi-h1589954"
+   "https://www.ensonhaber.com/turk-el-sanatlari-102-milyar-dolarlik-ihracat-geliri-sagladi-h1589954",
+   "https://www.ensonhaber.com/mugla-fethiyede-sahte-lahit-ve-tarihi-eser-operasyonu-4-supheli-tutuklandi-h1589955"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683290-ermenistandan-turkiye-aciklamasi-sinirda-tarihi-hareketlilik-resmen-ilan-ettiler",
-   "https://www.haber7.com/dunya/haber/3683292-iran-son-dakika-duyurdu-abdye-ait-cok-sayida-hava-araci-dusuruldu",
    "https://www.haber7.com/guncel/haber/3683293-son-dakika-bir-ilimizde-okullar-1-gun-tatil-edildi",
    "https://www.haber7.com/guncel/haber/3683294-aksarayda-zehir-tacirlerine-darbe-5-supheli-tutuklanarak-cezaevine-gonderildi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683295-fenerbahce-kafilesi-avusturyaya-geldi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/basketbol/haber/3683725-besiktas-dubai-deplasmaninda",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683726-real-madridin-4-2lik-arsenal-zaferi-sonrasi-arda-gulere-buyuk-ovgu-ne-oyuncu-ama",
    "https://www.haber7.com/guncel/haber/3683727-esini-baska-erkekle-goren-sahistan-kanli-saldiri",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683728-11-gun-ceoluk-yapti-20-milyon-dolar-kazandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683728-11-gun-ceoluk-yapti-20-milyon-dolar-kazandi",
+   "https://www.haber7.com/guncel/haber/3683729-sabiha-gokcen-havalimanindaki-ucak-kazasinda-pilotlara-istenen-ceza-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683730-sosyal-guvenlik-sisteminin-gelecegi-icin-bagimsiz-denetim-talebi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2678,9 +2678,6 @@
   ]
  },
  "recent_titles": [
-  "gözler yılın son faiz kararında beklentiler ne yönde",
-  "çorum fk paul onuachu için yeniden harekete geçti",
-  "meryem uzerli konuşmasıyla gündem oldu bir guruba ait değilim",
   "mehmet şefin kardeşi masterchefe geldi abisine benzerliği şoke etti",
   "kendi küçük kalbi büyük 3 yıldır uzattığı saçlarını lösemili çocuklara destek için kestirdi",
   "ak partiden insan hakları gündemini ele alacak türkiyeye güven insanlığa umut programı",
@@ -4177,6 +4174,9 @@
   "11 gün ceoluk yaptı 20 milyon dolar kazandı",
   "sabiha gökçen havalimanındaki uçak kazasında pilotlara istenen ceza belli oldu",
   "türk el sanatları 102 milyar dolarlık ihracat geliri sağladı",
-  "nvidia jensen huangın maaşını 15 milyon dolardan 1 dolara indirdi"
+  "nvidia jensen huangın maaşını 15 milyon dolardan 1 dolara indirdi",
+  "sosyal güvenlik sisteminin geleceği için bağımsız denetim talebi",
+  "muğla fethiyede sahte lahit ve tarihi eser operasyonu 4 şüpheli tutuklandı",
+  "hindistan baykarın ihalarını kopyaladı iddiası"
  ]
 }
