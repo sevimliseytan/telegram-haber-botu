@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eskisehirde-aracla-polisten-kacan-supheli-kaza-yapti-yaya-olarak-kacamadi-h1589399",
-   "https://www.ensonhaber.com/mikel-artetadan-real-madrid-maci-oncesi-aciklama-h1589400",
-   "https://www.ensonhaber.com/huseyin-yayman-suriye-suriyelilerindir-kaynaklari-da-suriyelilere-aittir-h1589401",
-   "https://www.ensonhaber.com/suriyede-esad-rejiminin-devrilmesinin-ikinci-yil-donumu-kutlandi-h1589402",
    "https://www.ensonhaber.com/antalyada-16-yasindaki-hamide-su-battaldan-29-gundur-haber-alinamiyor-h1589403",
    "https://www.ensonhaber.com/hakan-fidan-abdli-mevkidasi-marco-rubio-ile-gorustu-h1589404",
    "https://www.ensonhaber.com/lask-fenerbahce-maci-hazirliklarini-tamamladi-h1589405",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/dogu-perincekten-asgari-ucret-yorumu-h1589915",
    "https://www.ensonhaber.com/abdde-issizlik-yardimi-sistemlerine-siber-saldiri-h1589916",
    "https://www.ensonhaber.com/1300-yillik-batiktan-bizans-hazinesi-cikti-600-gram-altin-saydilar-h1589917",
-   "https://www.ensonhaber.com/muglada-camide-tepki-ceken-olay-kuran-i-kerim-atese-verildi-h1589918"
+   "https://www.ensonhaber.com/muglada-camide-tepki-ceken-olay-kuran-i-kerim-atese-verildi-h1589918",
+   "https://www.ensonhaber.com/elazigda-147-iqlu-mustafa-kendi-alfabesiyle-yazip-okuyor-h1589919",
+   "https://www.ensonhaber.com/selin-turkmenden-dekolte-aciklamasi-geld-ben-boyle-bir-sey-demedim-h1589920",
+   "https://www.ensonhaber.com/canan-kaftancioglu-hakkinda-1-yil-2-ay-hapis-cezasi-karari-h1589921",
+   "https://www.ensonhaber.com/35-metrelik-yapay-zeka-destekli-insansi-robot-turk-muhendislerin-imzasini-tasiyor-h1589922"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3683267-trabzonsporlu-yildizdan-uefaya-carpici-aciklama-salah-ile-cogu-zaman-dusmandik",
    "https://www.haber7.com/guncel/haber/3683269-silivride-annesinin-kucagindayken-balkondan-dusen-5-aylik-bebek-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3683271-ikinci-dunya-savasindan-bu-yana-bir-ilk-almanyada-ezber-bozan-gelisme",
    "https://www.haber7.com/guncel/haber/3683270-zehirli-mantar-can-aldi-2-aydir-yasam-mucadelesi-veriyordu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683651-tayvandan-cin-tehdidine-karsi-askeri-tatbikat",
    "https://ekonomi.haber7.com/ekonomi/haber/3683692-turkiye-ile-nijer-arasindaki-stratejik-isbirligi-derinlesiyor",
    "https://www.haber7.com/guncel/haber/3683693-dunyanin-en-iyi-50-ogretmeni-arasina-giren-ferda-ogretmen-ogrencilerinin-gururu-oldu",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683696-francesco-farioliden-tarihi-galibiyet"
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683696-francesco-farioliden-tarihi-galibiyet",
+   "https://www.haber7.com/guncel/haber/3683674-bakan-gurlekten-batiya-ismarlama-rapor-tepkisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2677,12 +2677,6 @@
   ]
  },
  "recent_titles": [
-  "diğer ekmekleri arkada bıraktı en sağlıklısı seçildi 1 dilim bile",
-  "kütahyada domuz avında korku dolu anlar yaralı domuz avcıya saldırdı",
-  "xiaomi 18 tanıtım tarihi belli oldu iki adet 200 mp kamerayla geliyor",
-  "tom cruise beş yıl sonra altın küreye yeniden aday gösterildi",
-  "şırnakta yağmur yerini kara bıraktı",
-  "samsunda işçi servisi devrildi 2si ağır 23 yaralı",
   "meloniden skandal çıkış italyayı islamlaştıramazsınız",
   "nbade haftaya damga vuran alperen şengüne büyük gurur",
   "çoğu ev sahibi ve kiracılar bunu bilmiyor tek bir ifade eksikse yapılan zam geçersiz",
@@ -4176,6 +4170,12 @@
   "muğlada camide tepki çeken olay kuranı kerim ateşe verildi",
   "elazığda 147 iqlu mustafa kendi alfabesiyle yazıp okuyor",
   "selin türkmenden dekolte açıklaması geld ben böyle bir şey demedim",
-  "canan kaftancıoğlu hakkında 1 yıl 2 ay hapis cezası kararı"
+  "canan kaftancıoğlu hakkında 1 yıl 2 ay hapis cezası kararı",
+  "bakan gürlekten batıya ısmarlama rapor tepkisi",
+  "rahmet ve bereket kapılarını aralayan gece üç ayların müjdecisi regaip kandili",
+  "trafik cezasında delil şartı 10 bin liralık yaptırım kaldırıldı",
+  "35 metrelik yapay zeka destekli insansı robot türk mühendislerin imzasını taşıyor",
+  "ab kümes hayvanlarının kafeste yetiştirilmesini yasaklamaya hazırlanıyor",
+  "oğlum bak git videosuyla tanınmıştı o gencin son hali ortaya çıktı"
  ]
 }
