@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aek-macinda-ortalik-karisti-baris-alper-yilmaza-yumruk-atildi-h1589445",
    "https://www.ensonhaber.com/lazarus-rota-okan-buruka-dirsek-atti-galatasaray-aek-macinda-saha-karisti-h1589446",
    "https://www.ensonhaber.com/lucas-torreira-sinirimi-anlatmak-cok-zor-h1589447",
    "https://www.ensonhaber.com/bursada-motosiklette-cikan-yangin-5-kisiyi-hastanelik-etti-h1589448",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ytb-37-ulkede-632-nefret-saldirisini-kayit-altina-aldi-h1589961",
    "https://www.ensonhaber.com/samsun-sahilinde-rusca-yazili-dron-parcalari-bulundu-h1589962",
    "https://www.ensonhaber.com/guney-korenin-nufusunun-50-yilda-yaklasik-yuzde-29-azalmasi-bekleniyor-h1589963",
-   "https://www.ensonhaber.com/universite-hastanelerine-afet-dayanikliligi-icin-6037-milyon-euro-finansman-h1589964"
+   "https://www.ensonhaber.com/universite-hastanelerine-afet-dayanikliligi-icin-6037-milyon-euro-finansman-h1589964",
+   "https://www.ensonhaber.com/rivian-surucusuz-taksisini-tanitti-2028de-uberde-yolcu-tasiyacak-h1589965"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683308-piyasalar-yarinki-fed-kararina-kilitlendi-kuresel-finans-devlerinin-tahminleri-belli-oldu",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683309-aek-provokasyonlari-suruyor-maca-ozel-formayla-cikacaklar",
    "https://www.haber7.com/guncel/haber/3683293-son-dakika-cok-sayida-ilde-okullar-1-gun-tatil-edildi-valilikler-pes-pese-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683310-iatadan-kuresel-havacilikta-2050-net-sifir-emisyon-hedefine-baglilik-vurgusu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683311-dso-istanbulda-740-bin-tl-maasa-personel-ariyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683740-ilerici-batidan-orta-cag-uygulamasi-21-yuzyilin-fransasi-basortusunu-tartisiyor",
    "https://www.haber7.com/guncel/haber/3683741-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-tahliye",
    "https://www.haber7.com/yasam/haber/3683654-koyu-komple-maviye-boyadilar-nedenini-duyan-turistler-akin-ediyor",
-   "https://www.haber7.com/teknoloji/haber/3683742-2026-yilinin-en-cok-nefret-edilen-ulkeleri-aciklandi-bosuna-ilk-sirada-degil"
+   "https://www.haber7.com/teknoloji/haber/3683742-2026-yilinin-en-cok-nefret-edilen-ulkeleri-aciklandi-bosuna-ilk-sirada-degil",
+   "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-meydan-okuyor-bagisikligi-kuvvetlendiriyor",
+   "https://www.haber7.com/dunya/haber/3683743-putinden-hodri-meydan-oraya-silah-yigacagiz-atesle-oynamayin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2679,9 +2679,6 @@
   ]
  },
  "recent_titles": [
-  "benzin fiyatlarının en çok yükseldiği ülkeler açıklandı ilk sırada yüzde 105 arttı",
-  "istanbul esenyurtta beyzbol sopalı yol verme kavgası kamerada",
-  "samsunda köprü üstünde buzdan dolayı zincirleme kaza 1 yaralı",
   "tek kullanımlık plastiklere kademeli yasak",
   "rojin kabaişin ailesi fethi kabir için başvuruda bulundu",
   "12 yıl önce kaybolmuştu mh370 sefer sayılı uçağı için arama çalışmaları yeniden başladı",
@@ -4178,6 +4175,9 @@
   "üniversite hastanelerine afet dayanıklılığı için 6037 milyon euro finansman",
   "2026 yılının en çok nefret edilen ülkeleri açıklandı boşuna ilk sırada değil",
   "kabuğuyla yiyin kansere meydan okuyor bağışıklığı kuvvetlendiriyor",
-  "tamer levent iddialı diziye girdi rolü belli oldu"
+  "tamer levent iddialı diziye girdi rolü belli oldu",
+  "putinden hodri meydan oraya silah yığacağız ateşle oynamayın",
+  "güneydoğu asyaya türk imzası roketsan ile viettel group güçlerini birleştirdi",
+  "rivian sürücüsüz taksisini tanıttı 2028de uberde yolcu taşıyacak"
  ]
 }
