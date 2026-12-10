@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fenerbahce-312-kez-avrupada-sahne-alacak-h1589373",
-   "https://www.ensonhaber.com/ucretsiz-ekmek-otomati-kurdular-gece-yarisi-bile-taze-ekmek-veriyor-h1589374",
-   "https://www.ensonhaber.com/teniste-artan-yatirimlar-ve-uluslararasi-organizasyonlar-ekonomik-buyumeye-katki-yapiyor-h1589375",
    "https://www.ensonhaber.com/kadin-oyuncu-antrenor-esiyle-hakkarigucusporun-basarisi-icin-ter-dokuyor-h1589376",
    "https://www.ensonhaber.com/trabzonspor-super-ligde-evinde-fire-vermiyor-h1589377",
    "https://www.ensonhaber.com/kadin-basketbolunda-cumhurbaskanligi-kupasi-derbiye-sahne-olacak-h1589378",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/izmirde-kacak-sigara-operasyonu-h1589889",
    "https://www.ensonhaber.com/sanliurfada-ters-yone-girip-kaza-yapan-otomobildekiler-gazeteciye-saldirdi-h1589890",
    "https://www.ensonhaber.com/karabukte-88-koy-yolu-ulasima-kapandi-h1589891",
-   "https://www.ensonhaber.com/tuncelide-koruma-altindaki-yaban-kecisini-avlayan-kisiye-ceza-h1589892"
+   "https://www.ensonhaber.com/tuncelide-koruma-altindaki-yaban-kecisini-avlayan-kisiye-ceza-h1589892",
+   "https://www.ensonhaber.com/google-meete-turkce-destegi-geldi-toplanti-notlarini-artik-yapay-zeka-tutacak-h1589893",
+   "https://www.ensonhaber.com/vance-2028-baskanlik-secimlerine-adayligi-ciddi-sekilde-degerlendirecek-h1589894",
+   "https://www.ensonhaber.com/yozgatta-aylik-100-bin-lirayi-birakti-koyune-dondu-baba-ocaginda-atolye-kurdu-h1589895"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683243-16-yasindaki-umutun-cenazesinde-yurek-yakan-feryat-aile-sinir-krizi-gecirdi",
    "https://www.haber7.com/guncel/haber/3683245-istanbula-kar-yagacak-mi-meteoroloji-uzmani-merak-edilen-tarihi-acikladi",
    "https://www.haber7.com/guncel/haber/3683246-bekir-bozdagin-maden-sehidinin-basinda-kuran-i-kerim-okudugu-anlar-tekrar-gundem-oldu",
    "https://www.haber7.com/guncel/haber/3683247-istanbul-valiligi-uyardi-bu-aksamdan-itibaren-baslayacak",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683668-lefkosada-yeni-yasama-donemi-basliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683667-ekim-ayi-dis-ticaret-verileri-aciklandi",
    "https://www.haber7.com/seyahat/haber/3683670-kayseride-doganin-ilginc-sanati-tuzla-palas-golundeki-izler-agaclari-andirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683671-sanayi-uretim-endeksi-ekimde-yillik-yuzde-26-artti-aylik-yuzde-05-azaldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683671-sanayi-uretim-endeksi-ekimde-yillik-yuzde-26-artti-aylik-yuzde-05-azaldi",
+   "https://www.haber7.com/guncel/haber/3683662-duran-yeni-tehdidi-duyurdu-slopaganda-milli-guvenlik-acisindan-ciddi-risk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2675,12 +2675,6 @@
   ]
  },
  "recent_titles": [
-  "ankarada deaş operasyonunda 9 şüpheliye gözaltı",
-  "michael jacksonın ikonik thriller ceketi 133 milyon dolara satıldı",
-  "istanbulda çalıntı araç plaka tanıma sistemine takıldı şüpheli yakalandı",
-  "3 başkan daha ak partiye katılıyor iddiası sürpriz isimler",
-  "elon musktan refahı ziyaret eden hamiltona tepki gazzedeki açlığı inkar etti",
-  "dağın üzerine 145 metrelik çelik köprü kurdular toprağı alttan ısıtıyor",
   "chatgptnin yeni mobil arayüzü tepki çekti sohbet düğmesi geri gelebilir",
   "openai araştırmacısı istifa etti hedefi insan zekasını yapay zekanın ötesine taşımak",
   "türkiye genelinde kar yağışı ve soğuk hava etkili olacak",
@@ -4174,6 +4168,12 @@
   "sanayi üretim endeksi ekimde yıllık yüzde 26 arttı aylık yüzde 05 azaldı",
   "tuncelide koruma altındaki yaban keçisini avlayan kişiye ceza",
   "google meete türkçe desteği geldi toplantı notlarını artık yapay zeka tutacak",
-  "vance 2028 başkanlık seçimlerine adaylığı ciddi şekilde değerlendirecek"
+  "vance 2028 başkanlık seçimlerine adaylığı ciddi şekilde değerlendirecek",
+  "duran yeni tehdidi duyurdu slopaganda milli güvenlik açısından ciddi risk",
+  "gsaray ve fbahçe ilk 8 fırsatını kaçırdı şampiyonlar liginde güncel puan durumu",
+  "bakan gürlekten son dakika açıklamalar",
+  "yozgatta aylık 100 bin lirayı bıraktı köyüne döndü baba ocağında atölye kurdu",
+  "istanbulda 14 yaşındaki çocuğu darbeden oyuncu reha beyoğlu ben de darbe aldım",
+  "regaip kandilinde hangi dualar okunur okunuşları ve türkçe anlamları"
  ]
 }
