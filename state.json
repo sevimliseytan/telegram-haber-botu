@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3683183-elinizdeki-bu-goruntuye-dikkat-hastaligin-habercisi-simdi-kontrol-edin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683182-atmlerde-gunluk-100-bin-tl-firsati-kart-ve-karekod-birlesince-limit-rekor-kiriyor",
    "https://www.haber7.com/guncel/haber/3683184-kar-yagisi-sonrasi-son-hali-gundem-oldu-gorenler-hayran-kaldi",
    "https://www.haber7.com/dunya/haber/3683186-trump-tehdit-etmisti-abdden-avrupayi-zorda-birakacak-taslak",
    "https://www.haber7.com/3sayfa/haber/3683187-ankarada-arazi-anlasmazligi-kanli-bitti-sokak-ortasinda-olduruldu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683621-kara-kartal-almanyada-3-puan-pesinde-bayer-leverkusen-besiktas-muhtemel-11ler",
    "https://www.haber7.com/guncel/haber/3683623-goklerin-rahmet-ve-magfiret-kapilari-ardina-kadar-acildi",
    "https://www.haber7.com/guncel/haber/3683622-emeklilerin-refahi-icin-3-kritik-duzenleme",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-koklu-seker-sirketi-abdye-satildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-koklu-seker-sirketi-abdye-satildi",
+   "https://www.haber7.com/3sayfa/haber/3683625-sultangazide-korkutan-yangin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683627-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2090,7 +2090,8 @@
    "https://www.mynet.com/magazin/ahu-yagtu-aska-geldi-sevgilisine-surpriz-dogum-gunu-130100608704",
    "https://www.mynet.com/magazin/tasacak-bu-deniz-42-bolumde-neler-olacak-iste-yeni-bolum-fragmani-ve-kareleri-130100608707",
    "https://www.mynet.com/magazin/ayca-aysin-turan-siyahlar-icinde-tam-not-aldi-gecenin-en-guzeli-130100608710",
-   "https://www.mynet.com/magazin/susuz-yaz-in-bahar-i-lizge-comert-performansiyla-gundemde-izleyicilerden-ovgu-dolu-yorumlar-geldi-130100608713"
+   "https://www.mynet.com/magazin/susuz-yaz-in-bahar-i-lizge-comert-performansiyla-gundemde-izleyicilerden-ovgu-dolu-yorumlar-geldi-130100608713",
+   "https://www.mynet.com/magazin/berfin-ozturk-ifsa-etti-erdal-ayna-ya-cinsel-saldiri-sucundan-hapis-cezasi-bir-aciklama-daha-130100608716"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261203/abd-basini-nato-ulkeleri-ukrayna-semalarindaki-fuzeleri-vurma-konusunda-fikir-ayriligina-dustu-1110789811.html",
@@ -2672,10 +2673,6 @@
   ]
  },
  "recent_titles": [
-  "arakçi carlsona konuştu bu savaşsızlık ve barışsızlık durumunun devam edebileceğini sanmıyorum",
-  "batı silah vermedi türkiyeye yöneldiler askerlerimiz taşlı sopalarla eğitildi",
-  "edirnede otomobil yandı yaşlı adam can verdi",
-  "istanbul eyüpsultanda restorana silahlı saldırı",
   "suudi arabistan husilerin riyada fırlattığı balistik füze imha edildi",
   "eşini ve 4 yaşındaki çocuğunu darbedip kendisini eve kilitledi",
   "ankarada kuğulu parktaki havuzun yüzeyi buz tuttu",
@@ -4171,6 +4168,10 @@
   "türkiyenin köklü şeker şirketi abdye satıldı",
   "sultangazide korkutan yangın",
   "ekrem imamoğlunun akrabasına gözaltı kararı",
-  "yılın son faiz kararı bugün açıklanacak beklentiler ne yönde"
+  "yılın son faiz kararı bugün açıklanacak beklentiler ne yönde",
+  "dolar ve euro kaç tl oldu işte güncel fiyatlar",
+  "enerji piyasasında yeni dönem",
+  "bekir bozdağ devlet tecrübesi siyasi nezaket ve güzel bir insan olmanın kıymeti",
+  "berfin öztürk ifşa etti erdal aynaya cinsel saldırı suçundan hapis cezası bir açıklama daha"
  ]
 }
