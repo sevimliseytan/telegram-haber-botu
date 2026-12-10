@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683172-malatyada-otobusune-kar-topu-atan-cocugu-doven-sofor-kamerada",
-   "https://www.haber7.com/guncel/haber/3683174-erzincanda-407-koy-yolu-kar-nedeniyle-kapandi",
    "https://spor.haber7.com/galatasaray/haber/3683175-galatasaraydan-aek-macina-saatler-kala-taraftarlarina-uyari",
    "https://ekonomi.haber7.com/ekonomi/haber/3683176-daskta-yeni-donem-basladi-69-milyon-kisiye-e-devlet-uzerinden-mesaj-gonderilecek",
    "https://www.haber7.com/3sayfa/haber/3683177-erzurumda-feci-kaza-2-olu-1-yarali",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3683611-cildir-golu-dondu-atli-kizaklar-buza-indi-simge-etkinlikte-heyecan-basladi",
    "https://www.haber7.com/guncel/haber/3683613-genclerin-meslek-secimi-neye-gore-sekillenmeli",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683612-firtina-ilk-8-yolunda-hata-yapmak-istemiyor-trabzonspor-jablonec-muhtemel-11ler",
-   "https://www.haber7.com/guncel/haber/3683615-imamoglunun-yeminli-fedaileri"
+   "https://www.haber7.com/guncel/haber/3683615-imamoglunun-yeminli-fedaileri",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683614-benzin-fiyatlarina-zam-bekleniyor-sektor-kaynaklari-duyurdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683618-dogalgaz-faturasinda-5-bin-liranin-3-bin-450-lirasini-devlet-oduyor-iste-destek-orani"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2083,7 +2083,8 @@
    "https://www.mynet.com/magazin/necati-akpinar-in-tabutuna-sezen-aksu-nun-cicegi-konuldu-130100608680",
    "https://www.mynet.com/magazin/necati-akpinar-in-kardesi-tabuta-sarilip-hickira-hickira-agladi-hulya-avsar-annesini-teselli-etti-130100608683",
    "https://www.mynet.com/magazin/istanbul-u-terk-edip-koye-yerlesmisti-burak-hakki-o-teklife-hayir-diyemedi-130100608629",
-   "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
+   "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686",
+   "https://www.mynet.com/magazin/o-sozler-hizla-yayilinca-tepki-yagdi-selin-turkmen-den-aciklama-130100608692"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
@@ -2665,18 +2666,6 @@
   ]
  },
  "recent_titles": [
-  "milli takım tarih yazdı ilk kez dünya şampiyonu olduk",
-  "türk silahlı kuvvetleri spor gücünden 2 madalya",
-  "bmgk sağlık hizmetlerinin korunmasına ilişkin kararı kabul etti",
-  "kayseride mobilya imalathanesinde yangın",
-  "togg avrupanın zorlu testinden tam not aldı kaza riskini anında önledi",
-  "şanlıurfada torbacılara şafak ablukası 26 zehir taciri tutuklandı firariler yakalandı",
-  "acil servis önünde kanlı hesaplaşma pompalı tüfekli saldırı kameraya böyle yansıdı",
-  "muşta kar ve tipi nedeniyle mahsur kalan 230 kişi kurtarıldı",
-  "motorine 560 lira indirim geldi litresi 90 liranın altına indi",
-  "empol genel başkanı idris aykul özel dedektiflik emekli polislerimizin hakkıdır yasa bir an önce çıkarılmalıdır",
-  "aksarayda otomobilin çarptığı yaya metrelerce savruldu",
-  "ankarada çalınan motosikleti görünce otomobille çarptılar 1 ölü",
   "trumptan netanyahuya telefon resti yaptığı hareket gündem oldu",
   "istanbulda balıkçıların teknesi alabora oldu 1 ölü 1 kayıp",
   "trump demokratları abd askerlerini çekmekle tehdit etti",
@@ -4164,6 +4153,18 @@
   "fırtına ilk 8 yolunda hata yapmak istemiyor trabzonsporjablonec muhtemel 11ler",
   "imamoğlunun yeminli fedaileri",
   "benzin fiyatlarına zam bekleniyor sektör kaynakları duyurdu",
-  "rusya olimpiyat komitesi heyeti hong kongdaki anoc genel kuruluna katıldı"
+  "rusya olimpiyat komitesi heyeti hong kongdaki anoc genel kuruluna katıldı",
+  "doğalgaz faturasında 5 bin liranın 3 bin 450 lirasını devlet ödüyor işte destek oranı",
+  "diyarbakırda sazan sarmalı operasyonu araç satışında 25 milyarlık oyun",
+  "israilde ne değişecek",
+  "bitcoinin yükselişi kısa sürdü fed etkisini kaybetti",
+  "kara kartal almanyada 3 puan peşinde bayer leverkusenbeşiktaş muhtemel 11ler",
+  "o sözler hızla yayılınca tepki yağdı selin türkmenden açıklama",
+  "zara sahnede tarzını değiştirdi beyaz elbisesi ve dansına yorum yağdı",
+  "yeraltının ferhatı ekin mert daymaz diziden neden ayrıldı veda paylaşımı geldi",
+  "ahu yağtu aşka geldi sevgilisine sürpriz doğum günü",
+  "taşacak bu deniz 42 bölümde neler olacak işte yeni bölüm fragmanı ve kareleri",
+  "ayça ayşin turan siyahlar içinde tam not aldı gecenin en güzeli",
+  "susuz yazın baharı lizge cömert performansıyla gündemde izleyicilerden övgü dolu yorumlar geldi"
  ]
 }
