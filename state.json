@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/anayasa-mahkemesi-bugun-baskanini-sececek-h1589475",
-   "https://www.ensonhaber.com/bekir-bozdag-bugun-son-yolculuguna-ugurlanacak-h1589476",
-   "https://www.ensonhaber.com/lask-fenerbahce-muhtemel-11ler-h1589477",
    "https://www.ensonhaber.com/uc-aylarin-ilk-kandili-regaip-yarin-idrak-edilecek-h1589478",
    "https://www.ensonhaber.com/ak-partiye-gececegi-konusulan-besim-dutluludan-aciklama-geldi-h1589479",
    "https://www.ensonhaber.com/iskur-araciligiyla-1-milyon-364-bin-kisi-ise-yerlesti-h1589480",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/universitelerde-sozlu-sinavlara-donus-basladi-h1589991",
    "https://www.ensonhaber.com/muglada-kacak-kazi-operasyonunda-4-tutuklama-h1589992",
    "https://www.ensonhaber.com/19-yasindaki-sevgilisi-ugruna-4-cocugunu-birakmisti-duyduklari-karsisinda-cileden-cikti-h1589993",
-   "https://www.ensonhaber.com/milli-dayanisma-komisyonu-toplandi-h1589994"
+   "https://www.ensonhaber.com/milli-dayanisma-komisyonu-toplandi-h1589994",
+   "https://www.ensonhaber.com/openai-chatgptnin-elektrik-ve-su-tuketimini-acikladi-h1589995",
+   "https://www.ensonhaber.com/guney-korede-sinavda-yapay-zekayla-kopya-cekene-10-yil-sinav-yasagi-h1589996",
+   "https://www.ensonhaber.com/psikolog-tuna-tuner-cocugun-sana-saygi-duymuyorsa-aynaya-bak-h1589997"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3682959-bodrum-1sulh-hukuk-mahkemesi-satis-memurlugu",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682934-maslak-vergi-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682919-istanbul-20-aile-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682917-odemis-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682916-istanbul-anadolu-29-aile-mahkemesi-hakimligi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683763-gozaltina-alinan-ibb-genel-sekreteri-volkan-demir-hakkinda-karar",
    "https://www.haber7.com/guncel/haber/3683765-14-yasindaki-cocugu-darbetmisti-reha-beyoglu-yeniden-gozaltina-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683764-sosyal-konutta-2027-takvimi-aciklandi-106-bin-konut-yukseliyor-bakan-kurum-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683766-merkez-bankasi-rezervleri-aciklandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683766-merkez-bankasi-rezervleri-aciklandi",
+   "https://www.haber7.com/guncel/haber/3683767-iki-ili-birbirine-baglayan-kara-yolunda-heyelan-ulasim-durdu",
+   "https://www.haber7.com/guncel/haber/3683768-bakan-ciftci-acikladi-bu-yil-icerisinde-45-ulkeden-874-suclunun-iadesi-saglandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2682,11 +2682,6 @@
   ]
  },
  "recent_titles": [
-  "ioc başkanı coventry müsabakaları boykot etme uygulamasını eleştirdi",
-  "erzurumda feci kaza 2 ölü 1 yaralı",
-  "taksinin parasını eksik ödedi havalimanında gözaltına alındı",
-  "antalya merkezli suç örgütü operasyonunda 19 tutuklama",
-  "istanbul havalimanında milyonlarca bagaj robotlara emanet",
   "sultanahmet meydanında elektrikli araç yangını paniği",
   "tffden açıklama tesisimiz basıldı ve personellerimiz darp edildi",
   "sultanahmet meydanında ibbnin elektrikli aracı yandı",
@@ -4181,6 +4176,11 @@
   "iki ili birbirine bağlayan kara yolunda heyelan",
   "milli dayanışma komisyonu 3 kez toplandı",
   "openai chatgptnin elektrik ve su tüketimini açıkladı",
-  "güney korede sınavda yapay zekayla kopya çekene 10 yıl sınav yasağı"
+  "güney korede sınavda yapay zekayla kopya çekene 10 yıl sınav yasağı",
+  "bakan çiftçi açıkladı bu yıl içerisinde 45 ülkeden 874 suçlunun iadesi sağlandı",
+  "sanayi üretiminde yükseliş sürüyor bakan kacır ekim rakamlarını duyurdu",
+  "psikolog tuna tüner çocuğun sana saygı duymuyorsa aynaya bak",
+  "pınar altuğdan reklam ilişkisi açıklaması 20 yıllık evliyiz",
+  "kurtlar vadisi hayranlarının beklediği fragman geldi işte cerrahpaşalılar yayın tarihi"
  ]
 }
