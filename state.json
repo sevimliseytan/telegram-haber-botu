@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/lask-hangi-ulkenin-takimi-hangi-ligde-oynuyor-iste-basarilari-h1589517",
-   "https://www.ensonhaber.com/azerbaycanli-spikerin-aekyla-ilgili-yaptigi-yorum-gundem-oldu-h1589518",
-   "https://www.ensonhaber.com/tatile-doymadi-sila-turkoglu-karlar-icinde-poz-verdi-h1589519",
    "https://www.ensonhaber.com/aym-baskanligina-muhterem-ince-secildi-h1589520",
    "https://www.ensonhaber.com/bursada-30-milyon-liralik-sahte-deterjan-operasyonu-4-gozalti-h1589521",
    "https://www.ensonhaber.com/abdde-asiri-sagcilardan-islam-merkeziyle-ilgili-toplanti-oncesi-provokasyon-2si-darbedildi-h1589522",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/goztepede-janderson-gol-atmayi-unuttu-h1590033",
    "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-826ya-yukseldi-h1590034",
    "https://www.ensonhaber.com/corumda-is-makinesi-operatorunun-turk-bayragi-hassasiyeti-takdir-topladi-h1590035",
-   "https://www.ensonhaber.com/yazarlar/fatih-yildirim/asgari-ucret-icin-ne-teklif-ettiler"
+   "https://www.ensonhaber.com/yazarlar/fatih-yildirim/asgari-ucret-icin-ne-teklif-ettiler",
+   "https://www.ensonhaber.com/eczacibasi-dunya-kulupler-sampiyonasinda-yari-finalde-h1590036",
+   "https://www.ensonhaber.com/secil-erzandan-anayasa-mahkemesine-basvuru-h1590037",
+   "https://www.ensonhaber.com/ankarada-plak-sirketi-sahibi-11inci-kattan-duserek-can-verdi-h1590038"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683366-tuketicilerin-hak-arama-cilesine-kesin-cozum",
    "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-turk-is-asgari-ucret-toplantisina-katilmiyor",
    "https://www.haber7.com/dunya/haber/3683367-suriyede-8-aralik-ozgurluk-gunu-coskusu-binlerce-kisi-meydanlara-akti",
    "https://www.haber7.com/guncel/haber/3683370-diploma-tartismasina-kemal-tahirli-gonderme-50-yil-once-uyarmis",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3683804-besiktasli-nubel-super-ligi-ovdu-ve-almanlara-cevap-verdi",
    "https://www.haber7.com/medya/haber/3683807-basin-ilan-kurumu-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-resmi-gazetede",
    "https://www.haber7.com/guncel/haber/3683808-gaziantepe-dev-yatirim-akilli-meyve-sebze-hali-icin-basvuru-tarihleri-belli-oldu",
-   "https://www.haber7.com/dunya/haber/3683809-israilde-38inci-hukumet-kuruldu-kabinede-sasirtan-surpriz"
+   "https://www.haber7.com/dunya/haber/3683809-israilde-38inci-hukumet-kuruldu-kabinede-sasirtan-surpriz",
+   "https://www.haber7.com/teknoloji/haber/3683783-yunanistandan-itiraf-1974-ambargosu-ters-tepti-turkiye-kendi-savunma-ussunu-kurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2685,8 +2685,6 @@
   ]
  },
  "recent_titles": [
-  "pandemide ortaya çıktı dünyaya yayıldı sessiz yardım işareti",
-  "süper ligde eyüpsporgalatasaray maçının oynanacağı stat belli oldu",
   "kaliforniyadaki büyük orman yangınının failine müebbet hapis",
   "hafik gölü buzla kaplandı sakarmekeler suyun donmadığı açıklıkta toplandı",
   "garajı boşaltıp eski eşyaları bağışladı duvarda asılı duran kağıt servet kazandırdı",
@@ -4184,6 +4182,8 @@
   "israilin eisenkot liderliğindeki yeni koalisyonunun güvenlik kabinesi açıklandı",
   "asgari ücret için ne teklif ettiler",
   "eczacıbaşı dünya kulüpler şampiyonasında yarı finalde",
-  "seçil erzandan anayasa mahkemesine başvuru"
+  "seçil erzandan anayasa mahkemesine başvuru",
+  "ankarada plak şirketi sahibi 11inci kattan düşerek can verdi",
+  "hatayda freni boşalan vidanjör otomobile çarptı 2 ölü"
  ]
 }
