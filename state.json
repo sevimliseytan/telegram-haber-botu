@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/jose-mourinhodan-arsenal-sozleri-avrupada-20-mactir-kaybetmiyorlar-h1589442",
-   "https://www.ensonhaber.com/alparslan-bayraktar-milletimize-yeni-bir-mujde-vermek-istiyoruz-h1589443",
    "https://www.ensonhaber.com/galatasaray-aek-macinda-yunan-taraftarlar-amedspor-bayragi-acti-h1589444",
    "https://www.ensonhaber.com/aek-macinda-ortalik-karisti-baris-alper-yilmaza-yumruk-atildi-h1589445",
    "https://www.ensonhaber.com/lazarus-rota-okan-buruka-dirsek-atti-galatasaray-aek-macinda-saha-karisti-h1589446",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/recep-ayinin-ilk-gecesi-okunacak-dua-uyumadan-mutlaka-okuyun-h1589958",
    "https://www.ensonhaber.com/burkay-karatepeye-225-yil-hapis-cezasi-h1589959",
    "https://www.ensonhaber.com/kibrista-hastanelik-olmustu-irem-derici-yasadigi-nobetin-perde-arkasini-anlatti-h1589960",
-   "https://www.ensonhaber.com/ytb-37-ulkede-632-nefret-saldirisini-kayit-altina-aldi-h1589961"
+   "https://www.ensonhaber.com/ytb-37-ulkede-632-nefret-saldirisini-kayit-altina-aldi-h1589961",
+   "https://www.ensonhaber.com/samsun-sahilinde-rusca-yazili-dron-parcalari-bulundu-h1589962",
+   "https://www.ensonhaber.com/guney-korenin-nufusunun-50-yilda-yaklasik-yuzde-29-azalmasi-bekleniyor-h1589963"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683301-serie-a-devini-bekleyen-tehlike-avrupadan-men-edilebilirler",
    "https://www.haber7.com/guncel/haber/3683302-konya-buyuksehire-afaddan-uc-ayri-afet-beslenme-akreditasyon-belgesi",
    "https://www.haber7.com/guncel/haber/3683303-hz-mevlananin-753-vuslat-yil-donumu-torenleri-basladi-bu-yilin-temasi-insan-vakti",
    "https://www.haber7.com/siyaset/haber/3683304-huda-par-genel-baskani-yapicioglu-silahlar-sartsiz-devreden-cikmali",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3683690-uzen-haber-3-telefon-birden-yolun-sonu-geldi-bir-donem-sona-eriyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683735-bakan-bolat-arap-ulkeleriyle-hizmetler-ticaretinde-de-guclu-ekonomik-ortakligimiz-var",
    "https://www.haber7.com/3sayfa/haber/3683736-nevsehirde-siber-suc-operasyonu-2-tutuklama",
-   "https://www.haber7.com/guncel/haber/3683737-5-yil-once-kiyiya-vuran-14-metrelik-dev-balinanin-iskeleti-bilim-dunyasina-kazandirildi"
+   "https://www.haber7.com/guncel/haber/3683737-5-yil-once-kiyiya-vuran-14-metrelik-dev-balinanin-iskeleti-bilim-dunyasina-kazandirildi",
+   "https://www.haber7.com/guncel/haber/3683737-5-yil-once-kiyiya-vurmustu-dev-balinanin-iskeleti-muzede-yerini-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2097,7 +2097,6 @@
    "https://www.mynet.com/magazin/reha-beyoglu-nun-dovdugu-cocuk-o-anlari-anlatti-pencereden-atlayip-suratimi-tekmeledi-130100608725"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/nvidia-ceosu-huang-abd-senatosunda-ciplerimizin-bulundugu-bilgisayarlarin-kacirildigina-inaniyorum-1110796358.html",
    "https://anlatilaninotesi.com.tr/20261203/serhat-ayan-kuantum-bilgisayarlar-sifreleri-kirabileceklerini-gosterdi-1110796609.html",
    "https://anlatilaninotesi.com.tr/20261203/egzersizin-beyin-uzerindeki-etkisi-20-dakikada-beyin-aktivitesini-degistiriyor-1110794766.html",
    "https://anlatilaninotesi.com.tr/20261203/meb-duyurdu-509-ogrenciye-yurt-disi-firsati-1110796847.html",
@@ -2596,7 +2595,8 @@
    "https://anlatilaninotesi.com.tr/20261210/irandan-abdnin-askeri-saldiri-ihtimali-sifir-degil-aciklamasi-amerikan-basinindan-yeni-risk-1110939832.html",
    "https://anlatilaninotesi.com.tr/20261210/ptt-memurlari-yeni-kurumlarina-geciyor-1110940298.html",
    "https://anlatilaninotesi.com.tr/20261210/turkiyeden-4-kadin-fizikci-dunyanin-ilk-100-kadin-bilim-insani-arasinda-yer-aldi-1110941098.html",
-   "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html"
+   "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html",
+   "https://anlatilaninotesi.com.tr/20261210/prof-dr-aziz-celik-2016daki-oran-korunsa-asgari-ucret-54-55-bin-lira-olabilir-1110942303.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2678,13 +2678,6 @@
   ]
  },
  "recent_titles": [
-  "sarıgül soruşturmasında yeni gelişme özgür özel ve 3 vekilin fezlekesi adalet bakanlığına gönderildi",
-  "kara saplanan ambulansı afad ekipleri çıkardı",
-  "son dakika avrupada beşiktaşa isviçreli trabzonspora ingiliz hakem",
-  "manchester cityden barcelona maçı öncesi eşi benzeri görülmemiş önlem",
-  "ticaret bakanlığı paylaştı 11 aylık denetimlerde 322 milyar tl para cezası uygulandı",
-  "istanbul esenyurtta yol verme kavgası sırasında kafasına beyzbol sopasıyla vurdular",
-  "bitliste kar kalınlığı 75 santimetreye ulaştı",
   "kural tanımaz sürücülere dokunulmazlık mı var",
   "bartındaki maden faciasından acı haber bir işçi hayatını kaybetti",
   "hürriyet gününde birlik mesajı devrimin ikinci yılında suriye ordusundan geçit töreni",
@@ -4177,6 +4170,13 @@
   "kıbrısta hastanelik olmuştu irem derici yaşadığı nöbetin perde arkasını anlattı",
   "5 yıl önce kıyıya vuran 14 metrelik dev balinanın iskeleti bilim dünyasına kazandırıldı",
   "ytb 37 ülkede 632 nefret saldırısını kayıt altına aldı",
-  "samsun sahilinde rusça yazılı dron parçaları bulundu"
+  "samsun sahilinde rusça yazılı dron parçaları bulundu",
+  "5 yıl önce kıyıya vurmuştu dev balinanın iskeleti müzede yerini aldı",
+  "levent üzümcünün ev hapsi kaldırıldı yurtdışı yasağı sürüyor",
+  "galatasarayda ilk 11i unutan yıldız için büyük iddia premier lig",
+  "ilerici batıdan orta çağ uygulaması 21 yüzyılın fransası başörtüsünü tartışıyor",
+  "antalyada oto galeriye silahlı saldırının davasında 5 tahliye",
+  "güney korenin nüfusunun 50 yılda yaklaşık yüzde 29 azalması bekleniyor",
+  "prof dr aziz çelik 2016daki oran korunsa asgari ücret 5455 bin lira olabilir"
  ]
 }
