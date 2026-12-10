@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/azerbaycanda-muhalefet-liderine-17-yil-hapis-cezasi-h1589515",
-   "https://www.ensonhaber.com/bursada-kazada-baba-ve-oglu-yaralandi-h1589516",
    "https://www.ensonhaber.com/lask-hangi-ulkenin-takimi-hangi-ligde-oynuyor-iste-basarilari-h1589517",
    "https://www.ensonhaber.com/azerbaycanli-spikerin-aekyla-ilgili-yaptigi-yorum-gundem-oldu-h1589518",
    "https://www.ensonhaber.com/tatile-doymadi-sila-turkoglu-karlar-icinde-poz-verdi-h1589519",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/balikesirde-otomobil-hareket-halinde-alev-aldi-h1590031",
    "https://www.ensonhaber.com/samsun-valiliginden-karbonmonoksit-zehirlenmesi-uyarisi-h1590032",
    "https://www.ensonhaber.com/goztepede-janderson-gol-atmayi-unuttu-h1590033",
-   "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-826ya-yukseldi-h1590034"
+   "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-826ya-yukseldi-h1590034",
+   "https://www.ensonhaber.com/corumda-is-makinesi-operatorunun-turk-bayragi-hassasiyeti-takdir-topladi-h1590035",
+   "https://www.ensonhaber.com/yazarlar/fatih-yildirim/asgari-ucret-icin-ne-teklif-ettiler"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683358-kanarya-rekor-kirmak-icin-sahada-lask-linz-fenerbahce-muhtemel-11ler",
-   "https://www.haber7.com/guncel/haber/3683360-yeni-bir-sevr-kusatmasi-mi",
-   "https://www.haber7.com/guncel/haber/3683359-bazi-valilerimiz-neden-bu-kadar-pr-yapma-ihtiyaci-hissetti-ki",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683364-dolar-ve-euroda-gunun-ilk-fiyatlari-iste-guncel-rakamlar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683363-piyasalar-nefesini-tuttu-fedin-faiz-karari-bugun-altinda-iki-kritik-senaryo",
-   "https://spor.haber7.com/galatasaray/haber/3683365-sinir-bozan-puan-kaybi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683366-tuketicilerin-hak-arama-cilesine-kesin-cozum",
    "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-turk-is-asgari-ucret-toplantisina-katilmiyor",
    "https://www.haber7.com/dunya/haber/3683367-suriyede-8-aralik-ozgurluk-gunu-coskusu-binlerce-kisi-meydanlara-akti",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/siyaset/haber/3683800-son-dakika-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi",
    "https://www.haber7.com/guncel/haber/3683801-kurtulmus-turkiye-somalinin-toprak-butunlugunu-desteklemeyi-surdurecek",
    "https://www.haber7.com/yasam/haber/3683654-koyu-komple-maviye-boyadilar-nedenini-duyanlar-akin-ediyor",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-napolide-noa-langdan-napoliden-ayrilik-sinyali"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-napolide-noa-langdan-napoliden-ayrilik-sinyali",
+   "https://www.haber7.com/egitim/haber/3683793-ogrenci-yurtlarinda-kampuse-yakinlik-ve-calisma-alanlari-onem-kazaniyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683805-rekabet-kurulu-elektroluxe-sorusturma-acti",
+   "https://spor.haber7.com/besiktas/haber/3683804-besiktasli-nubel-super-ligi-ovdu-ve-almanlara-cevap-verdi",
+   "https://www.haber7.com/medya/haber/3683807-basin-ilan-kurumu-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-resmi-gazetede",
+   "https://www.haber7.com/guncel/haber/3683808-gaziantepe-dev-yatirim-akilli-meyve-sebze-hali-icin-basvuru-tarihleri-belli-oldu",
+   "https://www.haber7.com/dunya/haber/3683809-israilde-38inci-hukumet-kuruldu-kabinede-sasirtan-surpriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2103,7 +2103,6 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-11-bolum-fragmani-yayinlandi-mi-final-oncesi-fragman-krizi-130100608749"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/ataturkun-sehri-samsun-ifadesi-tabeladan-kaldirildi-iddialarina-aciklama-1110801755.html",
    "https://anlatilaninotesi.com.tr/20261204/hskden-101-hakim-ve-savci-adayinin-atama-karari-1110801875.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-imzaladi-enerji-projelerinde-izin-surecleri-hizlanacak-1110802156.html",
    "https://anlatilaninotesi.com.tr/20261204/kacak-avcilik-ihbarina-giden-ekibe-yonelik-saldirida-iki-gorevli-yaralandi-supheliler-yakalandi-1110802318.html",
@@ -2602,7 +2601,8 @@
    "https://anlatilaninotesi.com.tr/20261210/mahkemeden-emsal-karar-anne-baba-ve-iki-cocugun-yaralandigi-kazada-araba-silah-sayildi--1110947076.html",
    "https://anlatilaninotesi.com.tr/20261210/son-dakika-haberleri-abdde-tuketici-fiyatlari-kasimda-geriledi-enflasyon-yuksek-seyrini-koruyor-1110947604.html",
    "https://anlatilaninotesi.com.tr/20261210/icisleri-bakanligi-duyurdu-ahmet-turk-ve-sofya-alagas-goreve-iade-edildi-1110947837.html",
-   "https://anlatilaninotesi.com.tr/20261210/kuzey-kibristaki-gemi-kazasi-sonrasi-cenazeleri-karistirilan-2-kisinin-defin-yerleri-degistirildi-1110947931.html"
+   "https://anlatilaninotesi.com.tr/20261210/kuzey-kibristaki-gemi-kazasi-sonrasi-cenazeleri-karistirilan-2-kisinin-defin-yerleri-degistirildi-1110947931.html",
+   "https://anlatilaninotesi.com.tr/20261210/israilin-eisenkot-liderligindeki-yeni-koalisyonunun-guvenlik-kabinesi-aciklandi-1110948156.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2685,9 +2685,6 @@
   ]
  },
  "recent_titles": [
-  "ağzınıza sürmeden önce 2 kez düşünün dişleri kaybetmeye neden oluyor",
-  "hbo max reklamlı paket türkiyede kullanıma sunuldu işte fiyatı",
-  "türk bilim insanlarından ağır yanık tedavisine yönelik yapay deri hamlesi",
   "pandemide ortaya çıktı dünyaya yayıldı sessiz yardım işareti",
   "süper ligde eyüpsporgalatasaray maçının oynanacağı stat belli oldu",
   "kaliforniyadaki büyük orman yangınının failine müebbet hapis",
@@ -4184,6 +4181,9 @@
   "gazzede can kaybı 74 bin 826ya yükseldi",
   "çorumda iş makinesi operatörünün türk bayrağı hassasiyeti takdir topladı",
   "kuzey kıbrıstaki gemi kazası sonrası cenazeleri karıştırılan 2 kişinin defin yerleri değiştirildi",
-  "israilin eisenkot liderliğindeki yeni koalisyonunun güvenlik kabinesi açıklandı"
+  "israilin eisenkot liderliğindeki yeni koalisyonunun güvenlik kabinesi açıklandı",
+  "asgari ücret için ne teklif ettiler",
+  "eczacıbaşı dünya kulüpler şampiyonasında yarı finalde",
+  "seçil erzandan anayasa mahkemesine başvuru"
  ]
 }
