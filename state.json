@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-ruslara-meydan-okuyan-yoruk-eksi-13-derecede-kar-banyosu-yapip-buz-gibi-golde-yu-h1589481",
-   "https://www.ensonhaber.com/ihh-20-ulkede-kis-yardimi-yapacak-h1589483",
    "https://www.ensonhaber.com/adanada-kaybolan-3-cocuk-otogarda-bulundu-h1589482",
    "https://www.ensonhaber.com/prenses-diananin-intikam-elbisesi-acik-artirmayla-satilacak-h1589484",
    "https://www.ensonhaber.com/ulke-genelinde-soguk-hava-ve-yagislar-etkili-olmaya-devam-edecek-h1589485",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/psikolog-tuna-tuner-cocugun-sana-saygi-duymuyorsa-aynaya-bak-h1589997",
    "https://www.ensonhaber.com/pinar-altugdan-reklam-iliskisi-aciklamasi-20-yillik-evliyiz-h1589998",
    "https://www.ensonhaber.com/kurtlar-vadisi-hayranlarinin-bekledigi-fragman-geldi-iste-cerrahpasalilar-yayin-tarihi-h1589999",
-   "https://www.ensonhaber.com/israilde-yeni-donemin-kabinesi-belli-oldu-eisenkot-koltuga-oturuyor-h1590000"
+   "https://www.ensonhaber.com/israilde-yeni-donemin-kabinesi-belli-oldu-eisenkot-koltuga-oturuyor-h1590000",
+   "https://www.ensonhaber.com/almanyadan-leroy-sane-icin-ingiltere-iddiasi-oynamazsa-ayrilabilir-h1590001",
+   "https://www.ensonhaber.com/vladimir-putin-zelensky-yuz-yuze-gorusmek-istiyorsa-moskovaya-gelsin-h1590002"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3682911-soke-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682909-birecik-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682907-manisa-2-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682906-milas-sulh-hukuk-mahkemesi-satis-memurlugu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683771-koordinasyon-kurulu-ucuncu-toplantisini-gerceklestirdi",
    "https://spor.haber7.com/spor/haber/3683772-22-ay-once-insaatta-civi-cakiyordu-simdi-sampiyonlar-liginde-parliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683773-mercedes-benzde-7-milyar-euroluk-anlasma-calisanlarin-mesaisi-uzatildi",
-   "https://www.haber7.com/guncel/haber/3683771-terorsuz-turkiye-sureci-milli-dayanisma-kurulu-ucuncu-toplantisini-gerceklestirdi"
+   "https://www.haber7.com/guncel/haber/3683771-terorsuz-turkiye-sureci-milli-dayanisma-kurulu-ucuncu-toplantisini-gerceklestirdi",
+   "https://www.haber7.com/guncel/haber/3683774-sabikali-bakim-evinde-ikinci-supheli-olum-agabeyin-yataktan-dustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2098,7 +2098,8 @@
    "https://www.mynet.com/magazin/tamer-levent-iddiali-diziye-girdi-rolu-belli-oldu-130100608731",
    "https://www.mynet.com/magazin/sevdigim-sensin-28-bolum-2-fragman-izle-senarist-kendine-gel-artik-130100608734",
    "https://www.mynet.com/magazin/kanal-d-fisini-cekti-haysiyet-13-bolumle-veda-ediyor-130100608737",
-   "https://www.mynet.com/magazin/esra-erol-da-tansiyon-yukseldi-terk-edilince-bombalari-pes-pese-patlatti-130100608740"
+   "https://www.mynet.com/magazin/esra-erol-da-tansiyon-yukseldi-terk-edilince-bombalari-pes-pese-patlatti-130100608740",
+   "https://www.mynet.com/magazin/14-yasindaki-cocugu-darbeden-oyuncu-reha-beyoglu-yeniden-gozaltina-alindi-130100608743"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261203/gss-prim-borclari-siliniyor-kanun-teklifi-yasalasti-1110799079.html",
@@ -2683,9 +2684,6 @@
   ]
  },
  "recent_titles": [
-  "malatyada kar topu isabet eden otobüsün şoförünün çocuğu dövdüğü anlar kamerada",
-  "trump zelensky ukraynadaki savaşı bitirirse g20ye davet edilen ilk kişi olacak",
-  "elinizdeki bu görüntüye dikkat hastalığın habercisi şimdi kontrol edin",
   "atmlerde günlük 100 bin tl fırsatı kart ve karekod birleşince limit rekor kırıyor",
   "israil basını trump netanyahunun telefonuna çıkmadı beyaz saray iddiayı yalanladı",
   "kar yağışı sonrası son hali gündem oldu görenler hayran kaldı",
@@ -4182,6 +4180,9 @@
   "mercedesbenzde 7 milyar euroluk anlaşma çalışanların mesaisi uzatıldı",
   "terörsüz türkiye süreci milli dayanışma kurulu üçüncü toplantısını gerçekleştirdi",
   "israilde yeni dönemin kabinesi belli oldu eisenkot koltuğa oturuyor",
-  "almanyadan leroy sane için ingiltere iddiası oynamazsa ayrılabilir"
+  "almanyadan leroy sane için ingiltere iddiası oynamazsa ayrılabilir",
+  "sabıkalı bakım evinde ikinci şüpheli ölüm ağabeyin yataktan düştü",
+  "vladimir putin zelensky yüz yüze görüşmek istiyorsa moskovaya gelsin",
+  "erzurumda jandarmadan sıkı kış lastiği denetimi"
  ]
 }
