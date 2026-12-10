@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/soner-sarikabadayidan-48-yas-paylasimi-iyi-ki-varim-h1589471",
-   "https://www.ensonhaber.com/altin-gecen-haftaki-dususun-ardindan-toparlandi-h1589472",
-   "https://www.ensonhaber.com/gazzede-56-binden-fazla-aile-olumsuz-hava-kosullarindan-etkilendi-h1589473",
-   "https://www.ensonhaber.com/boluda-kamyon-kasasinda-16-afganistanli-duzensiz-gocmen-yakalandi-h1589474",
    "https://www.ensonhaber.com/anayasa-mahkemesi-bugun-baskanini-sececek-h1589475",
    "https://www.ensonhaber.com/bekir-bozdag-bugun-son-yolculuguna-ugurlanacak-h1589476",
    "https://www.ensonhaber.com/lask-fenerbahce-muhtemel-11ler-h1589477",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdoganin-turk-dunyasina-katkilari-kitaplastirildi-h1589987",
    "https://www.ensonhaber.com/sanliurfada-parmagi-kopan-cocugu-hastaneye-motosiklet-surucusu-yetistirdi-h1589988",
    "https://www.ensonhaber.com/ibb-genel-sekreteri-volkan-demir-hakkinda-adli-kontrol-karari-h1589989",
-   "https://www.ensonhaber.com/okulda-uslu-evde-ofkeli-iste-nedeni-h1589990"
+   "https://www.ensonhaber.com/okulda-uslu-evde-ofkeli-iste-nedeni-h1589990",
+   "https://www.ensonhaber.com/universitelerde-sozlu-sinavlara-donus-basladi-h1589991",
+   "https://www.ensonhaber.com/muglada-kacak-kazi-operasyonunda-4-tutuklama-h1589992",
+   "https://www.ensonhaber.com/19-yasindaki-sevgilisi-ugruna-4-cocugunu-birakmisti-duyduklari-karsisinda-cileden-cikti-h1589993",
+   "https://www.ensonhaber.com/milli-dayanisma-komisyonu-toplandi-h1589994"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3683209-bayramic-sulh-hukuk-mahkemesi-satis-memurlugu",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682965-tomarza-sulh-hukuk-mah-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682959-bodrum-1sulh-hukuk-mahkemesi-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682934-maslak-vergi-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682919-istanbul-20-aile-mahkemesi-hakimligi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683760-ak-parti-sozcusu-celikten-insan-haklari-gununde-gazze-cagrisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683762-bakan-bayraktar-turkiyenin-kamu-eliyle-gerceklestirdigi-ilk-altin-uretimi-nijerde",
    "https://www.haber7.com/guncel/haber/3683763-gozaltina-alinan-ibb-genel-sekreteri-volkan-demir-hakkinda-karar",
-   "https://www.haber7.com/guncel/haber/3683765-14-yasindaki-cocugu-darbetmisti-reha-beyoglu-yeniden-gozaltina-alindi"
+   "https://www.haber7.com/guncel/haber/3683765-14-yasindaki-cocugu-darbetmisti-reha-beyoglu-yeniden-gozaltina-alindi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683764-sosyal-konutta-2027-takvimi-aciklandi-106-bin-konut-yukseliyor-bakan-kurum-duyurdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683766-merkez-bankasi-rezervleri-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2682,11 +2682,6 @@
   ]
  },
  "recent_titles": [
-  "herkesin çöpe attığı bisiklet parçalarını topladı 5 yılda kendi markasını kurdu",
-  "kıbrısta çözülmüş bir sorun tekrar gündem ediliyor",
-  "daskta yeni dönem başladı 69 milyon kişiye edevlet üzerinden mesaj gönderilecek",
-  "mehmet şimşekin yastık altı altın sözleri yeniden gündem oldu",
-  "rizede ekipler seferber oldu cinayet şüphelisi 500 personelle aranıyor",
   "ioc başkanı coventry müsabakaları boykot etme uygulamasını eleştirdi",
   "erzurumda feci kaza 2 ölü 1 yaralı",
   "taksinin parasını eksik ödedi havalimanında gözaltına alındı",
@@ -4181,6 +4176,11 @@
   "üniversitelerde sözlü sınavlara dönüş başladı",
   "muğlada kaçak kazı operasyonunda 4 tutuklama",
   "19 yaşındaki sevgilisi uğruna 4 çocuğunu bırakmıştı duydukları karşısında çileden çıktı",
-  "ankara için meteorolojiden kritik uyarı yarın sabah geliyor"
+  "ankara için meteorolojiden kritik uyarı yarın sabah geliyor",
+  "merkez bankası rezervleri açıklandı",
+  "iki ili birbirine bağlayan kara yolunda heyelan",
+  "milli dayanışma komisyonu 3 kez toplandı",
+  "openai chatgptnin elektrik ve su tüketimini açıkladı",
+  "güney korede sınavda yapay zekayla kopya çekene 10 yıl sınav yasağı"
  ]
 }
