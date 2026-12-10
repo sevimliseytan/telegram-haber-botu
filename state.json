@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/mukaddes-uc-aylar-yarin-basliyor-61237-h1589564",
-   "https://www.ensonhaber.com/arac-kiralamada-depozito-iptal-ve-hasar-kurallari-degisiyor-h1589565",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-bekir-bozdagin-cenaze-torenine-katildi-h1589566",
    "https://www.ensonhaber.com/fenerbahcenin-lask-maci-oncesi-dikkat-ceken-istatistigi-10-mactir-degismedi-h1589567",
    "https://www.ensonhaber.com/teknoloji-dunyasinin-onde-gelen-isimlerinden-yapay-zeka-uyarisi-insan-denetimi-kaybolabili-h1589568",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-yasamini-yitirdi-h1590079",
    "https://www.ensonhaber.com/trabzonspor-jablonec-macinin-ilk-11leri-h1590080",
    "https://www.ensonhaber.com/andy-burnham-manchester-city-ile-temaslarinda-dogru-hareket-ettigini-savundu-h1590081",
-   "https://www.ensonhaber.com/chpli-huseyin-yildiz-tbmmde-kalp-krizi-gecirdi-h1590082"
+   "https://www.ensonhaber.com/chpli-huseyin-yildiz-tbmmde-kalp-krizi-gecirdi-h1590082",
+   "https://www.ensonhaber.com/anthony-taylordan-dusan-vlahovicin-golu-icin-degerlendirme-iptal-edilmeliydi-h1590083",
+   "https://www.ensonhaber.com/regaip-kandili-camilerde-dualarla-idrak-edildi-h1590084"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kitap/haber/3683415-gazeteci-yazar-ibrahim-karahandan-yeni-siir-kitabi-gulun-hatiri-kalmasin",
    "https://www.haber7.com/guncel/haber/3683416-mecliste-bekir-bozdaga-veda-kurtulmus-iyi-bir-insan-saglam-bir-musluman",
    "https://www.haber7.com/guncel/haber/3683392-sanat-dunyasindan-necati-akpinara-veda-bkmde-toren-duzenlendi",
    "https://www.haber7.com/guncel/haber/3683404-39-ilde-feto-operasyonu-60-tutuklama",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/trabzonspor/haber/3683852-trabzonspor-jablonec-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3683853-icisleri-bakani-mustafa-ciftci-tbmmye-toggla-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683854-finans-devinden-2027-emtia-tahmini-altin-gumus-ve-petrol-ne-olacak",
-   "https://www.haber7.com/guncel/haber/3683855-bakan-ciftciden-turkiye-azerbaycan-gurcistan-icisleri-bakanlari-toplantisi-paylasimi"
+   "https://www.haber7.com/guncel/haber/3683855-bakan-ciftciden-turkiye-azerbaycan-gurcistan-icisleri-bakanlari-toplantisi-paylasimi",
+   "https://www.haber7.com/guncel/haber/3683856-cumhurbaskani-erdogandan-bozdag-ailesine-taziye-ziyareti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2687,9 +2687,6 @@
   ]
  },
  "recent_titles": [
-  "borsa son 13 ayın en düşük seviyesini gördü",
-  "cumhurbaşkanı erdoğan suriye cumhurbaşkanı ahmed şara ile telefonda görüştü",
-  "trabzonda aracın önünde koşan bozayı görüldü",
   "sivassporun galibiyet özlemi 8 maça yükseldi",
   "erdoğan şara ile telefonda görüştü",
   "rekoru egale etti nbade scottie barnestan 54 sayı",
@@ -4186,6 +4183,9 @@
   "andy burnham manchester city ile temaslarında doğru hareket ettiğini savundu",
   "bakan çiftçiden türkiyeazerbaycangürcistan içişleri bakanları toplantısı paylaşımı",
   "chpli hüseyin yıldız tbmmde kalp krizi geçirdi",
-  "anthony taylordan dusan vlahovicin golü için değerlendirme iptal edilmeliydi"
+  "anthony taylordan dusan vlahovicin golü için değerlendirme iptal edilmeliydi",
+  "cumhurbaşkanı erdoğandan bozdağ ailesine taziye ziyareti",
+  "tartıştığı ağabeyinin aracının camlarını kırıp ateşe verdi",
+  "regaip kandili camilerde dualarla idrak edildi"
  ]
 }
