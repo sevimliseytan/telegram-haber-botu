@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/genclerbirligi-yonetimi-anitkabiri-ziyaret-etti-h1589388",
    "https://www.ensonhaber.com/bitliste-yolcu-otobusu-sarampole-yuvarlandi-2-olu-15-yarali-h1589389",
    "https://www.ensonhaber.com/fenerbahce-hakkarigucu-ve-yuksekovaspor-sultanbeyligucu-maclari-ertelendi-h1589390",
    "https://www.ensonhaber.com/amed-sportif-faaliyetler-veysel-sapan-ile-yollarini-ayirdi-h1589391",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/turkiyenin-gelir-haritasi-istanbul-zirvede-dogu-illeri-geride-h1589904",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-insan-haklari-gunu-mesaji-17283-h1589905",
    "https://www.ensonhaber.com/sirnakta-112-gorevlisinin-telefondaki-yonlendirmesi-8-aylik-bebegin-hayatini-kurtardi-h1589906",
-   "https://www.ensonhaber.com/chpde-kurultay-hazirligi-onceligimiz-kilicdaroglunun-itibarini-iade-etmek-h1589907"
+   "https://www.ensonhaber.com/chpde-kurultay-hazirligi-onceligimiz-kilicdaroglunun-itibarini-iade-etmek-h1589907",
+   "https://www.ensonhaber.com/mustafa-desticinin-pervin-buldana-bakislari-gundem-oldu-h1589908"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683260-susuz-yaz-dizisi-hakkinda-inceleme-baslatildi",
-   "https://www.haber7.com/guncel/haber/3683212-kayseride-2-dagci-mahsur-kaldi-kurtarma-calismasindan-aci-haber-geldi",
    "https://www.haber7.com/dunya/haber/3683261-tahranda-ucuslara-gecici-kisitlama",
    "https://www.haber7.com/medya/haber/3683262-yillar-gectikce-evlilikte-sevgi-ve-ilginin-neden-azaldigi-ulkede-hayatta-ele-alinacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683263-ab-ulkelerinin-ar-ge-harcamalari-gecen-yil-422-milyar-avroya-yukseldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683683-cumhurbaskani-erdogandan-insan-haklari-gunu-mesaji",
    "https://www.haber7.com/yasam/haber/3683648-whatsappa-nihayet-dedirten-ozellik-geliyor-rahat-nefes-aldiracak",
    "https://www.haber7.com/guncel/haber/3683686-boluda-traktorun-arkasina-bagladiklari-lastiklerle-gece-boyu-karin-tadini-cikardilar",
-   "https://www.haber7.com/guncel/haber/3683685-meteoroloji-sehir-sehir-paylasip-saat-verdi-16-ilde-saganak-9-ilde-kar-yagisi-var"
+   "https://www.haber7.com/guncel/haber/3683685-meteoroloji-sehir-sehir-paylasip-saat-verdi-16-ilde-saganak-9-ilde-kar-yagisi-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683652-33-dakikalik-yol-9-dakikaya-dusuyor-milyonlarca-liralik-tasarruf-saglayacak",
+   "https://www.haber7.com/dunya/haber/3683689-abdde-dehsete-dusuren-goruntuler-polisin-uzerine-yanici-madde-dokerek-atese-verdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2676,12 +2676,6 @@
   ]
  },
  "recent_titles": [
-  "ibbye yeni operasyon suçtan elde edilen gelirin kripto para ile yurt dışına aktarıldığı iddiasına ilişkin 20 gözaltı",
-  "aymde kritik seçim yarın yeni başkan belli olacak",
-  "yemek sonrası tüketin vücuda ilaç gibi geliyor anında etki ediyor",
-  "türkiyenin konuştuğu cinayet bir şehir teyakkuzda ihalar havalandı yollar kapandı",
-  "reynmene kuzey işıkları sürprizi yeni yaşını finlandiyada kutladı",
-  "süleyman seba hatıra merkezi açıldı beşiktaştan rahmi koça büyük onur",
   "aöf sonuç ekranı 2026 güz dönemi vize sonuçları sorgulama",
   "karganın allahu ekber dediği öne sürülen görüntüler gündem oldu",
   "gram altın 6 bin 210 liradan işlem görüyor",
@@ -4175,6 +4169,12 @@
   "şırnakta 112 görevlisinin telefondaki yönlendirmesi 8 aylık bebeğin hayatını kurtardı",
   "boluda traktörün arkasına bağladıkları lastiklerle gece boyu karın tadını çıkardılar",
   "meteoroloji şehir şehir paylaşıp saat verdi 16 ilde sağanak 9 ilde kar yağışı var",
-  "chpde kurultay hazırlığı önceliğimiz kılıçdaroğlunun itibarını iade etmek"
+  "chpde kurultay hazırlığı önceliğimiz kılıçdaroğlunun itibarını iade etmek",
+  "abdde dehşete düşüren görüntüler polisin üzerine yanıcı madde dökerek ateşe verdi",
+  "anderson talisca fenerbahçeyi pişman etmeye devam ediyor",
+  "rıza çalımbay geri dönüyor yeni adresi yurt dışı olabilir",
+  "mustafa desticinin pervin buldana bakışları gündem oldu",
+  "benzine zam geliyor fiyatı 75 lirayı geçecek",
+  "türkiyede üretilen iki model euro ncap çarpışma testinde hyundai ioniq 3 ve dacia striker"
  ]
 }
