@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyede-sarj-edilebilir-hibrit-otomobil-satislari-sert-dustu-h1589530",
-   "https://www.ensonhaber.com/istanbulda-14-katli-binada-yangin-h1589531",
    "https://www.ensonhaber.com/figen-yuksekdaga-cumhurbaskanina-hakaret-davasinda-hapis-cezasi-h1589532",
    "https://www.ensonhaber.com/kopek-gezdirirken-buldular-pasli-tenekeden-1427-altin-sikke-cikti-h1589533",
    "https://www.ensonhaber.com/karadenizde-firtina-dalgalar-7-metreye-yukseldi-h1589534",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/cinden-zambiyanin-bakir-madenine-700-milyon-dolarlik-yatirim-h1590045",
    "https://www.ensonhaber.com/donald-trump-ben-turkiyenin-faniyim-h1590046",
    "https://www.ensonhaber.com/istanbulu-dinliyoruz-bulusmalarinda-dokuzuncu-durak-catalca-oldu-h1590047",
-   "https://www.ensonhaber.com/elektrikli-mercedes-amg-c-53-tanitildi-iste-fiyati-ve-ozellikleri-h1590048"
+   "https://www.ensonhaber.com/elektrikli-mercedes-amg-c-53-tanitildi-iste-fiyati-ve-ozellikleri-h1590048",
+   "https://www.ensonhaber.com/corumda-kardan-kapanan-44-koy-yolu-ulasima-acildi-h1590049",
+   "https://www.ensonhaber.com/kokina-cicegine-yazilacak-notlar-sevgiliye-arkadasa-ve-aileye-en-guzel-kokina-mesajlari-h1590050"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683376-meteoroloji-sehir-sehir-uyardi-sicaklik-eksi-21-dereceye-dusecek",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683379-hollandaya-bir-adim-daha-yaklastik-galatasaraydan-ulke-puanina-kritik-katki",
    "https://spor.haber7.com/basketbol/haber/3683381-cumhurbaskanligi-kupasi-sahibini-bu-aksam-bulacak-fenerbahce-galatasaray",
    "https://spor.haber7.com/spor/haber/3683382-yunanistanin-ayasofya-provokasyonuna-trt-spikerinden-tokat-gibi-yanit",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683815-elektrikli-arac-sarj-istasyonlarinin-kurulum-alanlari-genisletildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683816-il-il-en-cok-kazandiran-meslekler-belli-oldu",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683817-ngolo-kante-sampiyonlar-liginde-forma-giyen-en-yasli-fenerbahceli-oldu",
-   "https://www.haber7.com/dunya/haber/3683818-trump-resmen-duyurdu-erdogan-miamide-olacak"
+   "https://www.haber7.com/dunya/haber/3683818-trump-resmen-duyurdu-erdogan-miamide-olacak",
+   "https://www.haber7.com/guncel/haber/3683820-iblisin-oyunlari-iste-peygamberimizin-sorularina-seytanin-verdigi-cevaplar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2685,14 +2685,6 @@
   ]
  },
  "recent_titles": [
-  "konyada ihmal sonucu ölen umut gözyaşlarıyla toprağa verildi",
-  "new york timestan spacexin yapay zeka birimine telif davası",
-  "bekir bozdağın maden şehidinin başında kuranı kerim okuduğu anlar tekrar gündem oldu",
-  "istanbul valiliği uyardı bu gece etkisini artıracak",
-  "istanbul valiliği uyardı bu akşamdan itibaren başlayacak",
-  "izmirli çiftçinin yüzü mavi yemişle gülecek",
-  "malatyada inşaatta erkek cesedi bulundu",
-  "almanyaya tehdit düşmanca bir adım bunun sonuçları olacak",
   "hazine iki ihaleyle 758 milyar lira borçlandı",
   "yeni hyundai i20 avrupada görüntülendi hatchback kimliğini koruyacak",
   "meteorolojiden yarın sabah için uyarı kar fırtınayla birlikte gelecek",
@@ -4184,6 +4176,14 @@
   "istanbulu dinliyoruz buluşmalarında dokuzuncu durak çatalca oldu",
   "elektrikli mercedesamg c 53 tanıtıldı işte fiyatı ve özellikleri",
   "çorumda kardan kapanan 44 köy yolu ulaşıma açıldı",
-  "çocukların sık tükettiği gıdalar mercek altında kaygı ve hiperaktiviteyle bağlantılı"
+  "çocukların sık tükettiği gıdalar mercek altında kaygı ve hiperaktiviteyle bağlantılı",
+  "iblisin oyunları işte peygamberimizin sorularına şeytanın verdiği cevaplar",
+  "ankarada kar alarmı ağır tonajlı araçların trafiğe çıkışı yasaklandı",
+  "çalışma izni olmadan yabancı çalıştırmanın cezası 102 bin 503 liraya çıktı",
+  "sobadan sızan gaz bir aileyi zehirledi 12 yaşındaki çocuktan acı haber",
+  "abdde hristodulidisa kötü sürpriz new yorkta protesto edildi",
+  "kokina çiçeğine yazılacak notlar sevgiliye arkadaşa ve aileye en güzel kokina mesajları",
+  "abd askeri morganın namaz kıldığı anlar",
+  "okul hastane ve kamu kurumlarında şarj istasyonu kurulabilecek"
  ]
 }
