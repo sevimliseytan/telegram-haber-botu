@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-icin-lodos-alarmi-ruzgar-50-kilometreye-cikacak-h1589350",
-   "https://www.ensonhaber.com/istanbulda-kar-manzarasi-mest-etti-beyaz-ortu-havadan-goruntulendi-h1589351",
-   "https://www.ensonhaber.com/sadece-16-taneydiler-3-yilda-ulkeyi-mest-ettiler-h1589352",
-   "https://www.ensonhaber.com/fenerbahcenin-lask-linz-kadrosu-belli-oldu-h1589353",
-   "https://www.ensonhaber.com/ankarada-tofas-8-milyonluk-araca-carpti-zincirleme-kazaya-neden-oldu-h1589355",
    "https://www.ensonhaber.com/manavgat-belediyesi-davasinda-verilen-kararlar-istinafta-onandi-h1589354",
    "https://www.ensonhaber.com/akin-gurlek-bekir-bozdag-bir-dava-adamiydi-h1589356",
    "https://www.ensonhaber.com/mersinde-parke-tasi-doseyen-ustalarin-hizi-sosyal-medyada-gundem-oldu-h1589357",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/izmirde-cocuklara-kar-surprizi-erzurumdan-450-kilometre-yol-geldi-h1589866",
    "https://www.ensonhaber.com/kuresel-elektrikli-arac-satislari-kasimda-yilin-en-yuksek-seviyesine-cikti-h1589867",
    "https://www.ensonhaber.com/nvidia-ceosu-huangin-yillik-maasi-1-dolara-dusuruldu-h1589868",
-   "https://www.ensonhaber.com/sanayi-uretimi-yillik-yuzde-26-artti-92424-h1589869"
+   "https://www.ensonhaber.com/sanayi-uretimi-yillik-yuzde-26-artti-92424-h1589869",
+   "https://www.ensonhaber.com/abdli-senatorlerden-rubioya-gazze-cagrisi-israile-askeri-yardim-durdurulsun-h1589870",
+   "https://www.ensonhaber.com/sahnede-beyazlar-icinde-zara-tarziyla-yine-dikkat-cekti-h1589871",
+   "https://www.ensonhaber.com/avusturyada-gundem-fenerbahce-beraberlik-zafer-gibi-kutladilar-h1589872",
+   "https://www.ensonhaber.com/samsung-galaxy-s27-icin-surpriz-iddia-128-gb-depolama-geri-mi-donuyor-h1589873",
+   "https://www.ensonhaber.com/donald-trumpa-yonelik-azil-girisimi-engellendi-h1589874"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683208-turk-lirasiyla-ihracatta-dikkat-ceken-artis-11-ayda-yuzde-268-yukseldi",
    "https://www.haber7.com/dunya/haber/3683210-nasa-karina-bulutsusunun-daha-once-gorulmemis-goruntulerini-paylasti",
    "https://www.haber7.com/guncel/haber/3683212-kayseride-2-dagci-mahsur-kaldi-kurtarma-calismasi-basladi",
    "https://www.haber7.com/otomobil/haber/3683211-bursada-uretildi-baslangic-fiyatini-duyan-inanamiyor",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3683645-super-ligde-15-hafta-basliyor-iste-mac-programi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683428-tokiden-cocuklu-ciftlere-kira-mujdesi-3-yil-boyunca-zam-yapilmayacak",
    "https://www.haber7.com/guncel/haber/3683646-buzlanan-yolda-kayan-araci-tek-hamlede-kurtardi-usta-surucunun-rahatligi-sasirtti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683647-borsa-gune-dususle-basladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683647-borsa-gune-dususle-basladi",
+   "https://www.haber7.com/guncel/haber/3683640-devletin-kalbine-sizmislar-erdogani-arastirmislar-masaktaki-feto-agi-ifsa-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2094,7 +2094,6 @@
    "https://www.mynet.com/magazin/berfin-ozturk-ifsa-etti-erdal-ayna-ya-cinsel-saldiri-sucundan-hapis-cezasi-bir-aciklama-daha-130100608716"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/abdli-yetkililer-ay-artik-bir-ulusal-guvenlik-onceligi-1110791298.html",
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-ve-fransanin-catismayi-uzatmak-istemesi-avrupa-emperyalizminin-cokusunun-bir-tezahurudur-1110791480.html",
    "https://anlatilaninotesi.com.tr/20261203/karaya-oturan-gemide-mahsur-kalan-personel-kurtariliyor-35-saat-sonra-karaya-cikti--1110792549.html",
    "https://anlatilaninotesi.com.tr/20261203/bmden-yunanistan-ve-avrupaya-cagri-girite-ulasan-gocmenlere-destek-verin-1110792658.html",
@@ -2593,7 +2592,8 @@
    "https://anlatilaninotesi.com.tr/20261210/putin-canli-yayinda-halkin-ve-gazetecilerin-sorularini-yanitlayacak-1110935012.html",
    "https://anlatilaninotesi.com.tr/20261210/gumruklerde-2027-tarifesi-belli-oldu-usulsuzluk-cezasi-tutari-ve-fazla-calisma-ucretleri-yeniden-1110935138.html",
    "https://anlatilaninotesi.com.tr/20261210/yonetmelik-degisti-apartmanlarda-elektrikli-araclari-prizden-sarj-etmek-yasaklaniyor-neler-1110912265.html",
-   "https://anlatilaninotesi.com.tr/20261210/eski-nba-yildizindan-dikkat-ceken-itiraf-bahisciler-icin-mac-performansini-degistirdi-1110935680.html"
+   "https://anlatilaninotesi.com.tr/20261210/eski-nba-yildizindan-dikkat-ceken-itiraf-bahisciler-icin-mac-performansini-degistirdi-1110935680.html",
+   "https://anlatilaninotesi.com.tr/20261210/trumptan-irandaki-nukleer-tesise-olasi-saldiri-imasi-1110935910.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2673,15 +2673,6 @@
   ]
  },
  "recent_titles": [
-  "bekir bozdağın vefatı sonrası peş peşe taziye mesajları",
-  "kulisler hareketlendi üç belediye başkanı daha ak parti yolunda",
-  "aekden galatasaray maçı öncesi dikkat çeken hazırlık yunan bayrakları ayasofya vurgusu",
-  "çindeki çift yönlü dar geçit sosyal medyada viral oldu",
-  "cemre baysel ve emirhan topçu ayrıldı mı birbirlerini sildiler",
-  "bmden israilin gazzeye yardımları engellemeye devam ettiği uyarısı",
-  "meloni biz hükümette olduğumuz sürece italyayı islamlaştıramazsınız",
-  "uşakta kaçakçılık operasyonunda 40 litre etil alkol ele geçirildi",
-  "bekir bozdağın 15 temmuz gecesi unutulmayacak direnişi bomba da atsanız buradayız",
   "gazzede fırtına felaketi 103 bin 600 çadır zarar gördü",
   "istanbul büyükşehir belediyesine operasyon 32 gözaltı kararı",
   "son dakika bekir bozdağ hayatını kaybetti vefatı öncesi son paylaşımı dikkat çekti",
@@ -4172,6 +4163,15 @@
   "abdli senatörlerden rubioya gazze çağrısı israile askeri yardım durdurulsun",
   "sahnede beyazlar içinde zara tarzıyla yine dikkat çekti",
   "avusturyada gündem fenerbahçe beraberlik zafer gibi kutladılar",
-  "samsung galaxy s27 için sürpriz iddia 128 gb depolama geri mi dönüyor"
+  "samsung galaxy s27 için sürpriz iddia 128 gb depolama geri mi dönüyor",
+  "devletin kalbine sızmışlar erdoğanı araştırmışlar masaktaki fetö ağı ifşa oldu",
+  "whatsappa sevindiren özellik geliyor rahat bir nefes aldıracak",
+  "faiz kararı trumpı çıldırttı ilk açıklama geldi elinden geleni yapıyor",
+  "elektrikli araç satışları yüzde 11 artışla 226 milyona ulaştı",
+  "donald trumpa yönelik azil girişimi engellendi",
+  "istanbulda yangın paniği camdan sigara içerek izledi",
+  "abden kürk çiftliklerini 2033e kadar kapatma çağrısı",
+  "geminid meteor yağmuru ne zaman türkiyeden izlenir mi gözlem için en iyi saatler",
+  "trumptan irandaki nükleer tesise olası saldırı iması"
  ]
 }
