@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/balikesirde-tarlaya-atik-doken-tesise-105-milyon-lira-ceza-h1589432",
-   "https://www.ensonhaber.com/galatasarayin-aek-macinda-golu-ofsayt-nedeniyle-sayilmadi-h1589433",
-   "https://www.ensonhaber.com/budonun-yarinki-8-seferi-yapilamayacak-h1589434",
    "https://www.ensonhaber.com/rusya-ukraynanin-enerji-tesislerine-yonelik-saldirilari-surdurduk-h1589435",
    "https://www.ensonhaber.com/15-ilde-dolandiricilik-sebekesine-operasyonu-20-gozalti-h1589436",
    "https://www.ensonhaber.com/karabukte-polisin-dur-ihtarina-uymayan-surucuye-225-bin-lira-ceza-h1589437",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/dunya-en-sicak-kasim-ayini-yasadi-h1589948",
    "https://www.ensonhaber.com/ekvadorda-cetenin-iskence-merkezinde-12-timsah-bulundu-cansiz-bedenleri-yok-etmek-icin-h1589949",
    "https://www.ensonhaber.com/dunyanin-en-iyi-50-ogretmenlerinden-biri-ferda-ogretmen-ogrencilerinin-gururu-oldu-h1589950",
-   "https://www.ensonhaber.com/batmanda-minibuste-hirsizlik-yapan-supheli-tutuklandi-h1589951"
+   "https://www.ensonhaber.com/batmanda-minibuste-hirsizlik-yapan-supheli-tutuklandi-h1589951",
+   "https://www.ensonhaber.com/balikesirde-esim-intihar-etti-dedi-gercek-baska-cikti-h1589952",
+   "https://www.ensonhaber.com/turkiyede-2026nin-en-cok-indirilen-uygulamalari-belli-oldu-h1589953",
+   "https://www.ensonhaber.com/turk-el-sanatlari-102-milyar-dolarlik-ihracat-geliri-sagladi-h1589954"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683291-ankara-merkezli-19-ilde-dolandiricilik-operasyonu-33-gozalti",
    "https://www.haber7.com/dunya/haber/3683290-ermenistandan-turkiye-aciklamasi-sinirda-tarihi-hareketlilik-resmen-ilan-ettiler",
    "https://www.haber7.com/dunya/haber/3683292-iran-son-dakika-duyurdu-abdye-ait-cok-sayida-hava-araci-dusuruldu",
    "https://www.haber7.com/guncel/haber/3683293-son-dakika-bir-ilimizde-okullar-1-gun-tatil-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/medya/haber/3683724-bilmezler-ki-kalbimdesinde-imlienin-sakladigi-gercek-bu-karar-nelere-sebep-olacak",
    "https://spor.haber7.com/basketbol/haber/3683725-besiktas-dubai-deplasmaninda",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683726-real-madridin-4-2lik-arsenal-zaferi-sonrasi-arda-gulere-buyuk-ovgu-ne-oyuncu-ama",
-   "https://www.haber7.com/guncel/haber/3683727-esini-baska-erkekle-goren-sahistan-kanli-saldiri"
+   "https://www.haber7.com/guncel/haber/3683727-esini-baska-erkekle-goren-sahistan-kanli-saldiri",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683728-11-gun-ceoluk-yapti-20-milyon-dolar-kazandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2097,7 +2097,6 @@
    "https://www.mynet.com/magazin/reha-beyoglu-nun-dovdugu-cocuk-o-anlari-anlatti-pencereden-atlayip-suratimi-tekmeledi-130100608725"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/15-yil-sonra-bir-ilk-fenerbahce---trabzonspor-arasindaki-yasak-bitti-1110796230.html",
    "https://anlatilaninotesi.com.tr/20261203/nvidia-ceosu-huang-abd-senatosunda-ciplerimizin-bulundugu-bilgisayarlarin-kacirildigina-inaniyorum-1110796358.html",
    "https://anlatilaninotesi.com.tr/20261203/serhat-ayan-kuantum-bilgisayarlar-sifreleri-kirabileceklerini-gosterdi-1110796609.html",
    "https://anlatilaninotesi.com.tr/20261203/egzersizin-beyin-uzerindeki-etkisi-20-dakikada-beyin-aktivitesini-degistiriyor-1110794766.html",
@@ -2596,7 +2595,8 @@
    "https://anlatilaninotesi.com.tr/20261210/petrolun-ekonomik-ustunlugunu-yapay-zeka-aldi-turkiye-gelismeleri-takip-etmeli-1110939647.html",
    "https://anlatilaninotesi.com.tr/20261210/irandan-abdnin-askeri-saldiri-ihtimali-sifir-degil-aciklamasi-amerikan-basinindan-yeni-risk-1110939832.html",
    "https://anlatilaninotesi.com.tr/20261210/ptt-memurlari-yeni-kurumlarina-geciyor-1110940298.html",
-   "https://anlatilaninotesi.com.tr/20261210/turkiyeden-4-kadin-fizikci-dunyanin-ilk-100-kadin-bilim-insani-arasinda-yer-aldi-1110941098.html"
+   "https://anlatilaninotesi.com.tr/20261210/turkiyeden-4-kadin-fizikci-dunyanin-ilk-100-kadin-bilim-insani-arasinda-yer-aldi-1110941098.html",
+   "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2678,10 +2678,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçe avrupada 312 maçına çıkıyor",
-  "meyveleri tek tek torbaladılar hasat günü açtılar işte nedeni",
-  "suriye iç savaşının sembolik görüntüsü ali mustafa muhammedin gözyaşları",
-  "peynirin tahtını kaptı kemikleri çelik gibi yapıyor işte yeni favori",
   "gözler yılın son faiz kararında beklentiler ne yönde",
   "çorum fk paul onuachu için yeniden harekete geçti",
   "meryem uzerli konuşmasıyla gündem oldu bir guruba ait değilim",
@@ -4177,6 +4173,10 @@
   "eşini başka erkekle gören şahıstan kanlı saldırı",
   "batmanda minibüste hırsızlık yapan şüpheli tutuklandı",
   "balıkesirde eşim intihar etti dedi gerçek başka çıktı",
-  "türkiyede 2026nın en çok indirilen uygulamaları belli oldu"
+  "türkiyede 2026nın en çok indirilen uygulamaları belli oldu",
+  "11 gün ceoluk yaptı 20 milyon dolar kazandı",
+  "sabiha gökçen havalimanındaki uçak kazasında pilotlara istenen ceza belli oldu",
+  "türk el sanatları 102 milyar dolarlık ihracat geliri sağladı",
+  "nvidia jensen huangın maaşını 15 milyon dolardan 1 dolara indirdi"
  ]
 }
