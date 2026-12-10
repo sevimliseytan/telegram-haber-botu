@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683406-akaryakitta-400-milyar-lira-elektrik-ve-dogalgaz-faturalarinda-75-milyar-dolarlik-destek",
-   "https://www.haber7.com/guncel/haber/3683408-yaylada-kar-pencereye-dayandi-kar-kalinligi-1-metre-30-santimetreyi-asti",
-   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-tbmmde-toren-duzenleniyor",
    "https://www.haber7.com/dunya/haber/3683409-32-kisilik-film-gibi-baskin-pablo-escobar-icin-hastaneyi-savas-alanina-cevirdiler",
    "https://www.haber7.com/guncel/haber/3683411-otobuslere-atilan-kar-toplari-faciaya-davetiye-cikariyor",
    "https://spor.haber7.com/spor/haber/3683410-yunan-guvenliginden-okan-burukun-oglu-ali-yigite-skandal-mudahale",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3683842-ingilterede-basbakan-ile-muhalefet-arasinda-bbc-restlesmesi",
    "https://www.haber7.com/guncel/haber/3683843-bakan-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-katildi",
    "https://spor.haber7.com/birinci-lig/haber/3683844-yarida-kalan-1-lig-maci-2-ay-sonra-devam-etti-2-0dan-donup-3-2-kazandilar",
-   "https://www.haber7.com/guncel/haber/3683831-ankara-ve-eskisehirde-yarin-okullar-tatil-edildi"
+   "https://www.haber7.com/guncel/haber/3683831-ankara-ve-eskisehirde-yarin-okullar-tatil-edildi",
+   "https://spor.haber7.com/ikinci-lig/haber/3683845-ust-uste-3-sezon-lig-yukselmislerdi-1-lig-ekibinden-secim-karari",
+   "https://www.haber7.com/guncel/haber/3683846-meteorolojiden-22-il-icin-sari-kodlu-uyari-cok-sayida-ilde-kar-alarmi",
+   "https://www.haber7.com/guncel/haber/3683847-saglik-bakani-memisoglu-malta-cumhuriyet-gunu-resepsiyonuna-katildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2103,7 +2103,6 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-11-bolum-fragmani-yayinlandi-mi-final-oncesi-fragman-krizi-130100608749"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/dkmp-406-personel-alacak-kpssden-50-alan-da-basvurabilecek-1110804472.html",
    "https://anlatilaninotesi.com.tr/20261204/guatemalada-maya-tarihini-degistirebilecek-iki-mezar-kesfedildi-1110804983.html",
    "https://anlatilaninotesi.com.tr/20261204/lavrovdan-sizdirilan-gorusme-kaydina-tepki-bu-bir-ifsa-ve-itiraf-1110805229.html",
    "https://anlatilaninotesi.com.tr/20261204/abd-ozel-temsilcisi-witkoff-ukraynada-kalici-baris-icin-nato-ve-avrupa-ile-calismayi-surdurecegiz-1110805559.html",
@@ -2602,7 +2601,8 @@
    "https://anlatilaninotesi.com.tr/20261210/rus-ordusu-zaporojyedeki-dinyeper-hidroelektrik-santralinin-uzerindeki-viyadugu-vurdu-1110950137.html",
    "https://anlatilaninotesi.com.tr/20261210/vietnamli-uzman-rassvet-projesi-rusyanin-teknolojik-bagimsizligini-guclendirebilir-1110950300.html",
    "https://anlatilaninotesi.com.tr/20261210/son-dakika-haberleri-israilde-eisenkot-hukumeti-guvenoyu-aldi-netanyahu-donemi-sona-erdi-1110950428.html",
-   "https://anlatilaninotesi.com.tr/20261210/ankara-valiliginden-aciklama-okullar-tatil-edildi-1110950846.html"
+   "https://anlatilaninotesi.com.tr/20261210/ankara-valiliginden-aciklama-okullar-tatil-edildi-1110950846.html",
+   "https://anlatilaninotesi.com.tr/20261210/kredi-ve-kart-borclarinda-yeni-yapilandirma-kulisi-60-aya-varan-vade-gundemde-1110950954.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2687,7 +2687,6 @@
   ]
  },
  "recent_titles": [
-  "akın gürlek bekir bozdağ bir dava adamıydı",
   "mersinde parke taşı döşeyen ustaların hızı sosyal medyada gündem oldu",
   "bodrumda viraja hızlı giren otomobil kamyonete çarptı kaza anı kamerada",
   "ankara kahramankazanda 3 kilo 500 gram metamfetamin ele geçirildi",
@@ -4186,6 +4185,7 @@
   "meteorolojiden 22 il için sarı kodlu uyarı çok sayıda ilde kar alarmı",
   "sağlık bakanı memişoğlu malta cumhuriyet günü resepsiyonuna katıldı",
   "andreas zagklis nba avrupa liginin 20272028 sezonunda başlayacağını yineledi",
-  "ankara valiliğinden açıklama okullar tatil edildi"
+  "ankara valiliğinden açıklama okullar tatil edildi",
+  "kredi ve kart borçlarında yeni yapılandırma kulisi 60 aya varan vade gündemde"
  ]
 }
