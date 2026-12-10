@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/frederic-dusart-kupaya-uzanan-taraf-olmak-istiyoruz-h1589416",
-   "https://www.ensonhaber.com/bahcesehir-koleji-balkan-botevgrada-40-sayi-fark-atti-h1589417",
-   "https://www.ensonhaber.com/ismail-yuksek-insallah-taraftarlarimizi-mutlu-ederiz-h1589418",
-   "https://www.ensonhaber.com/25-ilde-yasa-disi-bahis-ve-sike-operasyonu-4-hakem-ve-19-futbolcu-gozaltinda-h1589419",
    "https://www.ensonhaber.com/turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddialarina-yalanlama-h1589420",
    "https://www.ensonhaber.com/aek-galatasaray-macinin-ilk-11leri-h1589421",
    "https://www.ensonhaber.com/muhammed-furkan-ozbek-dohada-iki-bronz-madalya-kazandi-h1589422",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/kirsehirde-koye-inen-kurtlar-kamerada-h1589932",
    "https://www.ensonhaber.com/almanya-ordusunda-kapsamli-donusum-150-yeni-askeri-birlik-kurulacak-h1589933",
    "https://www.ensonhaber.com/sayistay-denetiminde-ibbnin-reklam-ihalelerindeki-usulsuzlukler-ortaya-cikti-h1589934",
-   "https://www.ensonhaber.com/msb-s400lerle-ilgili-calismalar-suruyor-h1589935"
+   "https://www.ensonhaber.com/msb-s400lerle-ilgili-calismalar-suruyor-h1589935",
+   "https://www.ensonhaber.com/istanbulda-trafikteki-tartismada-minibusun-lastigini-kesti-h1589936",
+   "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinin-hakemi-belli-oldu-h1589937",
+   "https://www.ensonhaber.com/akin-gurlek-adalet-hizmetlerini-daha-erisilebilir-kilacagiz-h1589938",
+   "https://www.ensonhaber.com/fahri-trafik-mufettisinin-yazdigi-10-bin-liralik-ceza-mahkeme-karariyla-iptal-edildi-h1589939"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3683277-israil-takimindan-ergin-atamana-teklif-aninda-cevap-verdi",
    "https://www.haber7.com/guncel/haber/3683279-batmanda-yolda-obruk-olustu-bulvar-trafige-kapatildi",
    "https://spor.haber7.com/spor/haber/3683280-sampiyonlar-liginde-tansiyon-yukseldi-yunan-ekibinden-provokatif-paylasim",
    "https://ekonomi.haber7.com/ekonomi/haber/3683281-mobilya-tercihleri-aciklandi-korfezde-ihtisam-avrupada-sadelik-amerikada-konfor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683703-son-dakika-msbden-s-400-uyarisi-f-35-f-16-ve-caatsa-yaptirimlarinda-son-durum-ne",
    "https://ekonomi.haber7.com/ekonomi/haber/3683708-altin-fiyatlarinda-ezber-bozan-tahmin-yil-sonu-ve-2027-hedefi-belli-oldu",
    "https://www.haber7.com/yasam/haber/3683709-dogaya-saldigi-bildircin-saniyeler-sonra-kediye-yem-oldu-o-anlar-kamerada",
-   "https://www.haber7.com/guncel/haber/3683710-evinde-uyurken-olduruldu"
+   "https://www.haber7.com/guncel/haber/3683710-evinde-uyurken-olduruldu",
+   "https://www.haber7.com/yasam/haber/3683712-17-yillik-unlu-platform-kapatiliyor-artik-veda-ediyor-iste-tarih"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2677,10 +2677,6 @@
   ]
  },
  "recent_titles": [
-  "hava savunmasında çifte gövde gösterisi siper hem karadan hem denizden hedefi vurdu",
-  "4 ilde 1277 yerleşim yerine ulaşılamıyor kar kalınlığı 40 santimetreyi geçti",
-  "yabancı dil bilgisi seviye tespit sınavı sonuçları açıklandı",
-  "nissan nx7 tanıtıldı 1666 km menzili ve fiyatıyla dikkat çekiyor",
   "kameraya evrensel yardım işareti yapan çocuk karamanda bulundu devlet korumasına alındı",
   "audide büyük işten çıkarma ve ücret kesintisi planı",
   "72 ilde kaçakçılık operasyonu 36 şüpheli tutuklandı",
@@ -4176,6 +4172,10 @@
   "msb f35 tedarikine yönelik girişimlerimiz sürdürülüyor",
   "fenerbahçetrabzonspor derbisinin hakemi belli oldu",
   "akın gürlek adalet hizmetlerini daha erişilebilir kılacağız",
-  "msbden s400 ve f35 açıklaması abd ile temaslar sürüyor"
+  "msbden s400 ve f35 açıklaması abd ile temaslar sürüyor",
+  "17 yıllık ünlü platform kapatılıyor artık veda ediyor işte tarih",
+  "real madrid arda gülerin yakın arkadaşını statta unuttu",
+  "kadın ve genç istihdamına 2205 milyar liralık bütçe",
+  "fahri trafik müfettişinin yazdığı 10 bin liralık ceza mahkeme kararıyla iptal edildi"
  ]
 }
