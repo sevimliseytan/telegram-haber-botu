@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683166-ab-butcesinde-tarima-oncelik-vermeyi-surdurecek",
    "https://www.haber7.com/guncel/haber/3683165-2-kardesin-oyunu-kabusa-dondu-yanlislikla-fare-zehri-ictiler",
    "https://www.haber7.com/guncel/haber/3683167-bursada-ogmye-ait-gorev-araci-takla-atti-5-yarali",
    "https://www.haber7.com/guncel/haber/3683168-yapay-zeka-ile-hazirlanan-fotograf-koyu-birbirine-dusurdu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683597-turkiyedeki-s-400lerde-anlasma-hazir-deyip-duyurdular-alici-bae-ve-sarabistan-degil",
    "https://www.haber7.com/guncel/haber/3683598-son-dakika-akdenizde-korkutan-deprem",
    "https://www.haber7.com/otomobil/haber/3683599-cin-otomobilleriyle-ilgili-tarihi-hamle-ortalik-karisacak-ihlal-basi-77-milyon-tl-ceza",
-   "https://www.haber7.com/3sayfa/haber/3683600-balik-tutmak-icin-acildilar-aglarina-takilani-gorunce-soke-oldular"
+   "https://www.haber7.com/3sayfa/haber/3683600-balik-tutmak-icin-acildilar-aglarina-takilani-gorunce-soke-oldular",
+   "https://www.haber7.com/dunya/haber/3683601-ulkede-sarsici-gelisme-cumhurbaskanina-ihali-suikast-girisimi-olu-ve-yarali-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2086,7 +2086,6 @@
    "https://www.mynet.com/magazin/mazhar-alanson-yildizlilara-seslendi-hayat-saka-degil-130100608686"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/kutle-cekimi-entropiden-mi-doguyor-einstein-ile-kuantum-fizigini-bulusturan-yeni-teori-1110788773.html",
    "https://anlatilaninotesi.com.tr/20261203/filistinli-uzman-sizdirilan-macron-burnham-gorusmesi-avrupanin-ukraynadaki-savasi-uzatma-arzusunu-1110789013.html",
    "https://anlatilaninotesi.com.tr/20261203/galatasaray-universitesi-de-vrije-universiteit-brussel-ile-isbirligini-askiya-aldigini-duyurdu-1110789472.html",
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-basbakani-burnhamdan-yapay-zeka-ve-sifreleme-uyarisi-cihazlarinizi-guncel-tutun-1110789607.html",
@@ -2585,7 +2584,8 @@
    "https://anlatilaninotesi.com.tr/20261210/microsoftta-kritik-guvenlik-acigi-acil-mudahale-cagrisi-1110932491.html",
    "https://anlatilaninotesi.com.tr/20261210/gss-prim-borclari-silindi-yeni-duzenleme-yururluge-girdi-1110932665.html",
    "https://anlatilaninotesi.com.tr/20261210/japonyada-yazilim-krizi-110dan-fazla-ucus-iptal-edildi-1110932841.html",
-   "https://anlatilaninotesi.com.tr/20261210/real-madrid-zirvede-sampiyonlar-liginde-26-gollu-gece-1110933052.html"
+   "https://anlatilaninotesi.com.tr/20261210/real-madrid-zirvede-sampiyonlar-liginde-26-gollu-gece-1110933052.html",
+   "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2665,8 +2665,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda silahlı saldırıya uğrayan otel işletmecisi yaralandı",
-  "aksaray sulh hukuk mahkemesi hakimliği satış memurluğu",
   "antalya 24 asliye ceza mahkemesi",
   "espiye sulh hukuk mahkemesi",
   "bursada 19 yaşındaki genç kavgada 4 yerinden bıçaklandı",
@@ -4164,6 +4162,8 @@
   "microsoftta kritik güvenlik açığı acil müdahale çağrısı",
   "gss prim borçları silindi yeni düzenleme yürürlüğe girdi",
   "japonyada yazılım krizi 110dan fazla uçuş iptal edildi",
-  "real madrid zirvede şampiyonlar liginde 26 gollü gece"
+  "real madrid zirvede şampiyonlar liginde 26 gollü gece",
+  "ülkede sarsıcı gelişme cumhurbaşkanına ihalı suikast girişimi ölü ve yaralı var",
+  "james webbden tarihi keşif güneş sistemi dışında üç uydu izi"
  ]
 }
