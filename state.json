@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyede-kullanima-sunulan-dogal-gazin-kalitesinin-dusuruldugu-iddialarina-yalanlama-h1589420",
    "https://www.ensonhaber.com/aek-galatasaray-macinin-ilk-11leri-h1589421",
    "https://www.ensonhaber.com/muhammed-furkan-ozbek-dohada-iki-bronz-madalya-kazandi-h1589422",
    "https://www.ensonhaber.com/necip-memili-de-tartismaya-katildi-turk-sinemasi-degil-turkiye-sinemasi-h1589423",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/istanbulda-trafikteki-tartismada-minibusun-lastigini-kesti-h1589936",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinin-hakemi-belli-oldu-h1589937",
    "https://www.ensonhaber.com/akin-gurlek-adalet-hizmetlerini-daha-erisilebilir-kilacagiz-h1589938",
-   "https://www.ensonhaber.com/fahri-trafik-mufettisinin-yazdigi-10-bin-liralik-ceza-mahkeme-karariyla-iptal-edildi-h1589939"
+   "https://www.ensonhaber.com/fahri-trafik-mufettisinin-yazdigi-10-bin-liralik-ceza-mahkeme-karariyla-iptal-edildi-h1589939",
+   "https://www.ensonhaber.com/kahramanmarasta-esini-baska-erkekle-goren-adamdan-kanli-saldiri-hayati-tehlikesi-var-h1589940"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683279-batmanda-yolda-obruk-olustu-bulvar-trafige-kapatildi",
-   "https://spor.haber7.com/spor/haber/3683280-sampiyonlar-liginde-tansiyon-yukseldi-yunan-ekibinden-provokatif-paylasim",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683281-mobilya-tercihleri-aciklandi-korfezde-ihtisam-avrupada-sadelik-amerikada-konfor",
-   "https://www.haber7.com/siyaset/haber/3683282-erdogan-sara-ile-telefonda-gorustu",
-   "https://www.haber7.com/siyaset/haber/3683282-suriye-devriminin-ikinci-yil-donumu-erdogan-sara-ile-telefonda-gorustu",
    "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-1-olu-15-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3683284-thy-11-ayda-887-milyon-yolcuya-hizmet-verdi",
    "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-2-olu-15-yarali",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683708-altin-fiyatlarinda-ezber-bozan-tahmin-yil-sonu-ve-2027-hedefi-belli-oldu",
    "https://www.haber7.com/yasam/haber/3683709-dogaya-saldigi-bildircin-saniyeler-sonra-kediye-yem-oldu-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3683710-evinde-uyurken-olduruldu",
-   "https://www.haber7.com/yasam/haber/3683712-17-yillik-unlu-platform-kapatiliyor-artik-veda-ediyor-iste-tarih"
+   "https://www.haber7.com/yasam/haber/3683712-17-yillik-unlu-platform-kapatiliyor-artik-veda-ediyor-iste-tarih",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683711-saglik-bakanligi-2027-butcesini-sundu-bekleyen-randevular-eridi-46-hastane-acilacak",
+   "https://spor.haber7.com/super-lig/haber/3683713-fenerbahce-trabzonspor-macinin-hakemi-belli-oldu",
+   "https://spor.haber7.com/spor/haber/3683714-real-madrid-arda-gulerin-yakin-arkadasini-statta-unuttu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683715-kadin-ve-genc-istihdamina-2205-milyar-liralik-butce",
+   "https://www.haber7.com/dunya/haber/3683716-berlinden-savas-hazirligi-mi-alman-ordusu-teyakkuzda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2673,14 +2673,11 @@
    "https://www.turkiyehaberajansi.com/trafik-polisi-asmer-in-ilk-romani-menengic-kuslari-raflarda/131991/",
    "https://www.turkiyehaberajansi.com/ataturk-sehir-hastanesi-nde-otopark-cilesi/131992/",
    "https://www.turkiyehaberajansi.com/baskan-gulecyuz-den-uzman-jandarmalar-gunu-kutlama-mesaji/131993/",
-   "https://www.turkiyehaberajansi.com/okul-kolluk-gorevlilerine-bilgilendirme-semineri-verildi/131994/"
+   "https://www.turkiyehaberajansi.com/okul-kolluk-gorevlilerine-bilgilendirme-semineri-verildi/131994/",
+   "https://www.turkiyehaberajansi.com/dur-ihtarina-uymadi-308-bin-920-tl-ceza-araca-75-gun-men-surucuye-tutuklama/131995/"
   ]
  },
  "recent_titles": [
-  "kameraya evrensel yardım işareti yapan çocuk karamanda bulundu devlet korumasına alındı",
-  "audide büyük işten çıkarma ve ücret kesintisi planı",
-  "72 ilde kaçakçılık operasyonu 36 şüpheli tutuklandı",
-  "ne spor salonu ne detoks 61 yaşında fit görünümün sırrı sebze",
   "bakan işıkhan açıkladı asgari ücret görüşmeleri ne zaman başlayacak",
   "aile bakanından bakımevinde hayatını kaybeden çocuğun ölümüne ilişkin açıklama en ağır cezayı için müdahil olacağız",
   "türkiyede satılan en ucuz elektrikli otomobiller belli oldu 2 milyon tl altında 12 model",
@@ -4176,6 +4173,10 @@
   "17 yıllık ünlü platform kapatılıyor artık veda ediyor işte tarih",
   "real madrid arda gülerin yakın arkadaşını statta unuttu",
   "kadın ve genç istihdamına 2205 milyar liralık bütçe",
-  "fahri trafik müfettişinin yazdığı 10 bin liralık ceza mahkeme kararıyla iptal edildi"
+  "fahri trafik müfettişinin yazdığı 10 bin liralık ceza mahkeme kararıyla iptal edildi",
+  "berlinden savaş hazırlığı mı alman ordusu teyakkuzda",
+  "kahramanmaraşta eşini başka erkekle gören adamdan kanlı saldırı hayati tehlikesi var",
+  "ibb soruşturmasında murat gülibrahimoğlu hakkında kırmızı bülten talebi",
+  "dur ihtarına uymadı  308 bin 920 tl ceza araca 75 gün men sürücüye tutuklama"
  ]
 }
