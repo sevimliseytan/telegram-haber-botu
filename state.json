@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eczacibasi-nec-red-rockets-kawasakiye-set-vermedi-h1589410",
-   "https://www.ensonhaber.com/kutahyada-takla-atan-otomobilde-4-kisi-yaralandi-h1589411",
-   "https://www.ensonhaber.com/milli-savunma-bakani-yasar-guler-f-35ler-icin-abdden-olumlu-yanit-aldik-h1589412",
    "https://www.ensonhaber.com/cimerin-ekim-ayi-bulteni-yayimlandi-basvurularin-yuzde-90i-yanitlandi-h1589413",
    "https://www.ensonhaber.com/emre-belozoglu-camiamizda-son-senelerde-sabir-azalmis-durumda-h1589414",
    "https://www.ensonhaber.com/ahmet-cakidan-galatasaray-maci-oncesi-aciklama-h1589415",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/avustralyada-sosyal-medya-yasaginda-birinci-yil-cocuklarin-yuzde-81i-kullaniyor-h1589926",
    "https://www.ensonhaber.com/afrikada-sivillerin-temel-haklari-tehdit-altinda-h1589927",
    "https://www.ensonhaber.com/konya-cevre-yolunun-161-kilometrelik-kesimi-bugun-trafige-aciliyor-h1589928",
-   "https://www.ensonhaber.com/batmanda-iki-kez-hirsizlik-yapan-supheli-ucuncuyu-yapamadan-yakayi-ele-verdi-h1589929"
+   "https://www.ensonhaber.com/batmanda-iki-kez-hirsizlik-yapan-supheli-ucuncuyu-yapamadan-yakayi-ele-verdi-h1589929",
+   "https://www.ensonhaber.com/asal-arastirma-sordu-asgari-ucret-ne-kadar-olmali-34658-h1589930",
+   "https://www.ensonhaber.com/emine-erdogan-insanligin-ortak-sorumlulugu-haksizligi-durdurmak-h1589931",
+   "https://www.ensonhaber.com/kirsehirde-koye-inen-kurtlar-kamerada-h1589932"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683265-bodrumda-viraja-hizli-giren-otomobil-kamyonete-carpti-kaza-ani-kamerada",
-   "https://spor.haber7.com/trabzonspor/haber/3683267-trabzonsporlu-yildizdan-uefaya-carpici-aciklama-salahla-cogu-zaman-dusmandik",
-   "https://www.haber7.com/dunya/haber/3683274-cinde-otoyol-tunelinde-yangin-faciasi-26-kisi-oldu",
-   "https://www.haber7.com/dunya/haber/3683271-ikinci-dunya-savasindan-bu-yana-bir-ilk-almanyadan-ezber-bozan-haber-az-once-geldi",
-   "https://www.haber7.com/dunya/haber/3683273-abden-suriye-mesaji-baglari-derinlestirmede-kararliyiz",
    "https://www.haber7.com/dunya/haber/3683275-yahudiler-ve-rumlardan-turkiyeye-karsi-ortak-hamle",
    "https://www.haber7.com/guncel/haber/3683276-benzinli-jenerator-patladi-1-kisi-agir-yaralandi",
    "https://spor.haber7.com/spor/haber/3681314-lask-linz-fenerbahce-macinin-yayin-bilgileri-iste-fb-sampiyonlar-ligi-takvimi",
@@ -1391,7 +1386,12 @@
    "https://spor.haber7.com/fenerbahce/haber/3683697-emre-belozoglundan-trabzonspor-macinda-rotasyon-olacak-mi-sorusuna-flas-cevap",
    "https://www.haber7.com/guncel/haber/3683698-rahmet-ve-bereket-kapilarini-aralayan-gece-uc-aylarin-mujdecisi-regaip-kandili",
    "https://www.haber7.com/guncel/haber/3683699-trafik-cezasinda-delil-sarti-10-bin-liralik-yaptirim-kaldirildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683633-nvidiadan-huanga-tepki-maasi-1-dolara-dustu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683633-nvidiadan-huanga-tepki-maasi-1-dolara-dustu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683702-merkez-bankasinin-faiz-karari-borsayi-nasil-etkileyecek-uzman-isim-acikladi",
+   "https://www.haber7.com/dunya/haber/3683701-brezilyada-korkunc-kaza-motosikletinin-altinda-sikisan-surucu-oldu",
+   "https://www.haber7.com/dunya/haber/3683705-hindistanda-ayi-saldirisina-ugrayan-genc-kiz-kepenk-sayesinde-son-anda-kurtuldu",
+   "https://www.haber7.com/guncel/haber/3683704-ankara-bilkent-sehir-hastanesinden-cikinca-olumle-yarisan-adimlar-arkana-bile-bakma",
+   "https://www.haber7.com/guncel/haber/3683706-polis-jandarma-subay-ve-astsubay-alim-sartlari-degisti-resmi-gazetede-yayimlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2677,9 +2677,6 @@
   ]
  },
  "recent_titles": [
-  "forbesun 2026 dünyanın en güçlü kadınları listesi zirve sanae takaichinin",
-  "japonyada ayı saldırıları 7 ayda 6 kişi öldü 50 kişi yaralandı",
-  "son dakika erdoğandan hayatını kaybeden bekir bozdağ için başsağlığı mesajı",
   "yanan otomobilinde cesedi bulundu",
   "arakçiden hürmüz uyarısı her şey çok kırılgan her an savaş çıkabilir",
   "elon musktan alçak sözler gazzedeki dramla dalga geçti hamiltonu hedef aldı",
@@ -4176,6 +4173,9 @@
   "batmanda iki kez hırsızlık yapan şüpheli üçüncüyü yapamadan yakayı ele verdi",
   "asal araştırma sordu asgari ücret ne kadar olmalı",
   "emine erdoğan insanlığın ortak sorumluluğu haksızlığı durdurmak",
-  "gömüldükten 4 yıl sonra çıkarılmıştı 14 metrelik fin balinasının tüm parçaları birleştirildi"
+  "gömüldükten 4 yıl sonra çıkarılmıştı 14 metrelik fin balinasının tüm parçaları birleştirildi",
+  "polis jandarma subay ve astsubay alım şartları değişti resmi gazetede yayımlandı",
+  "son dakika msbden s400 uyarısı f35 f16 ve caatsa yaptırımlarında son durum ne",
+  "kırşehirde köye inen kurtlar kamerada"
  ]
 }
