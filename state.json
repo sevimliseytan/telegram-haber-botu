@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/suriye-devlet-baskani-es-sara-enkaz-sandiklari-halk-kullerinden-dogruldu-h1589430",
-   "https://www.ensonhaber.com/vakifbank-zhetysuya-set-vermedi-h1589431",
    "https://www.ensonhaber.com/balikesirde-tarlaya-atik-doken-tesise-105-milyon-lira-ceza-h1589432",
    "https://www.ensonhaber.com/galatasarayin-aek-macinda-golu-ofsayt-nedeniyle-sayilmadi-h1589433",
    "https://www.ensonhaber.com/budonun-yarinki-8-seferi-yapilamayacak-h1589434",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ukraynanin-savas-sonrasi-savunma-faturasi-900-milyar-dolara-ulasabilir-h1589946",
    "https://www.ensonhaber.com/whatsapp-sesli-cikartma-ozelligini-herkese-acti-h1589947",
    "https://www.ensonhaber.com/dunya-en-sicak-kasim-ayini-yasadi-h1589948",
-   "https://www.ensonhaber.com/ekvadorda-cetenin-iskence-merkezinde-12-timsah-bulundu-cansiz-bedenleri-yok-etmek-icin-h1589949"
+   "https://www.ensonhaber.com/ekvadorda-cetenin-iskence-merkezinde-12-timsah-bulundu-cansiz-bedenleri-yok-etmek-icin-h1589949",
+   "https://www.ensonhaber.com/dunyanin-en-iyi-50-ogretmenlerinden-biri-ferda-ogretmen-ogrencilerinin-gururu-oldu-h1589950",
+   "https://www.ensonhaber.com/batmanda-minibuste-hirsizlik-yapan-supheli-tutuklandi-h1589951"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683289-abdnin-yeni-yaptirim-listesi-ortaya-cikti-iste-kara-listeye-alinanlar",
    "https://www.haber7.com/guncel/haber/3683291-ankara-merkezli-19-ilde-dolandiricilik-operasyonu-33-gozalti",
    "https://www.haber7.com/dunya/haber/3683290-ermenistandan-turkiye-aciklamasi-sinirda-tarihi-hareketlilik-resmen-ilan-ettiler",
    "https://www.haber7.com/dunya/haber/3683292-iran-son-dakika-duyurdu-abdye-ait-cok-sayida-hava-araci-dusuruldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683718-turklerin-gururu-kitabi-rami-kutuphanesinde-tanitildi",
    "https://www.haber7.com/medya/haber/3683724-bilmezler-ki-kalbimdesinde-imlienin-sakladigi-gercek-bu-karar-nelere-sebep-olacak",
    "https://spor.haber7.com/basketbol/haber/3683725-besiktas-dubai-deplasmaninda",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683726-real-madridin-4-2lik-arsenal-zaferi-sonrasi-arda-gulere-buyuk-ovgu-ne-oyuncu-ama"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3683726-real-madridin-4-2lik-arsenal-zaferi-sonrasi-arda-gulere-buyuk-ovgu-ne-oyuncu-ama",
+   "https://www.haber7.com/guncel/haber/3683727-esini-baska-erkekle-goren-sahistan-kanli-saldiri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2678,10 +2678,6 @@
   ]
  },
  "recent_titles": [
-  "yalçın topçudan imamoğlu açıklaması tüm türkiye olarak hayretle öğrendik",
-  "türkiyenin en soğuk yeri belli oldu termometreler sıfırın altında 191 dereceyi gösterdi",
-  "altında yeni hedef belli oldu 2027 için 5 bin dolar mesajı",
-  "evi yenilemek için kazdılar 190 yıllık sırla karşılaştılar",
   "fenerbahçe avrupada 312 maçına çıkıyor",
   "meyveleri tek tek torbaladılar hasat günü açtılar işte nedeni",
   "suriye iç savaşının sembolik görüntüsü ali mustafa muhammedin gözyaşları",
@@ -4177,6 +4173,10 @@
   "dünya en sıcak kasım ayını yaşadı",
   "türkiyeden 4 kadın fizikçi dünyanın ilk 100 kadın bilim insanı arasında yer aldı",
   "real madridin 42lik arsenal zaferi sonrası arda gülere büyük övgü ne oyuncu ama",
-  "ekvadorda çetenin işkence merkezinde 12 timsah bulundu cansız bedenleri yok etmek için"
+  "ekvadorda çetenin işkence merkezinde 12 timsah bulundu cansız bedenleri yok etmek için",
+  "eşini başka erkekle gören şahıstan kanlı saldırı",
+  "batmanda minibüste hırsızlık yapan şüpheli tutuklandı",
+  "balıkesirde eşim intihar etti dedi gerçek başka çıktı",
+  "türkiyede 2026nın en çok indirilen uygulamaları belli oldu"
  ]
 }
