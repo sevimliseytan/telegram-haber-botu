@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/microsofttan-korkutan-yapay-zeka-uyarisi-kendi-aralarinda-gizli-dil-gelistirdiler-h1589462",
-   "https://www.ensonhaber.com/abddeki-yahudi-ve-rum-lobilerinden-turkiyeye-f-35-satisini-engelleme-girisimi-h1589463",
-   "https://www.ensonhaber.com/husiler-riyaddaki-kuleleri-hedef-aldi-13-kisi-yaralandi-h1589464",
-   "https://www.ensonhaber.com/adiyamanda-siddetli-ruzgar-agaclari-devirip-tabelalari-yerinden-soktu-h1589465",
    "https://www.ensonhaber.com/cankirida-aranan-31-sahis-yakalandi-h1589466",
    "https://www.ensonhaber.com/asgari-ucret-mesaisi-basliyor-ilk-toplanti-bugun-yapilacak-h1589467",
    "https://www.ensonhaber.com/bakan-gurlek-cagla-tugaltay-cinayetine-iliskin-5-supheli-gozaltina-alindi-h1589468",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/israilde-ben-gvir-donemi-sona-erdi-h1589978",
    "https://www.ensonhaber.com/masterchef-tolganin-esiyle-pozlarina-bakin-bir-ask-hikayesi-h1589979",
    "https://www.ensonhaber.com/kurtulmustan-izleme-komisyonuna-katilmayan-partilere-cagri-bu-mesele-siyasi-polemik-konusu-h1589980",
-   "https://www.ensonhaber.com/cekmekoyde-4-katli-binada-yangin-2-yarali-h1589981"
+   "https://www.ensonhaber.com/cekmekoyde-4-katli-binada-yangin-2-yarali-h1589981",
+   "https://www.ensonhaber.com/burhanettin-durandan-10-aralik-dunya-insan-haklari-gunu-paylasimi-h1589982",
+   "https://www.ensonhaber.com/sivasta-dehset-birsel-ogretmen-esi-tarafindan-olduruldu-h1589983",
+   "https://www.ensonhaber.com/igdirda-5-koyunu-calip-keserek-satan-zanli-tutuklandi-h1589984",
+   "https://www.ensonhaber.com/turkiyeden-suriyeye-en-ust-duzeyde-ziyaret-h1589985"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683329-turkiyeden-son-dakika-suudi-arabistan-duyurusu",
-   "https://www.haber7.com/guncel/haber/3683330-bekir-bozdagi-hedef-alan-sosyal-medya-paylasimlarina-inceleme-baslatildi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681963-kirsehir-cevre-sehircilik-ve-iklim-degisikligi-il-mudurlugu-milli-emlak-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682951-beyoglu-belediye-bsk",
    "https://www.haber7.com/resmi-ilanlar/haber/3683209-bayramic-sulh-hukuk-mahkemesi-satis-memurlugu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3683757-hamzanin-oldugu-kopek-saldirisinda-bilirkisi-raporu-saray-belediyesi-kusurlu-bulundu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683758-acun-ilicalidan-yillar-sonra-itiraf-1-yilda-iflas-ettim",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683759-fenerbahcenin-sampiyonlar-ligi-geliri-guncellendi",
-   "https://www.haber7.com/guncel/haber/3683761-bursada-gorenleri-saskina-ceviren-yontem-akan-trafikte-bakin-ne-yapti"
+   "https://www.haber7.com/guncel/haber/3683761-bursada-gorenleri-saskina-ceviren-yontem-akan-trafikte-bakin-ne-yapti",
+   "https://www.haber7.com/guncel/haber/3683760-ak-parti-sozcusu-celikten-insan-haklari-gununde-gazze-cagrisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683762-bakan-bayraktar-turkiyenin-kamu-eliyle-gerceklestirdigi-ilk-altin-uretimi-nijerde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2100,7 +2100,6 @@
    "https://www.mynet.com/magazin/kanal-d-fisini-cekti-haysiyet-13-bolumle-veda-ediyor-130100608737"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/avrupa-ulkelerinin-rusyayi-kaliningrad-ve-kirim-sinirlarinin-otesine-itme-dusunceleri-sadece-kotu-1110798430.html",
    "https://anlatilaninotesi.com.tr/20261203/samua-kecisini-vuran-avci-konustu-devlet-izin-verdi-vurdum-1110798695.html",
    "https://anlatilaninotesi.com.tr/20261203/vatan-partisi-genel-sekreteri-bursali-macron-ve-burnhamin-savasi-uzatma-plani-caresizliklerinin-1110798396.html",
    "https://anlatilaninotesi.com.tr/20261203/gss-prim-borclari-siliniyor-kanun-teklifi-yasalasti-1110799079.html",
@@ -2599,7 +2598,8 @@
    "https://anlatilaninotesi.com.tr/20261210/rus-uzman-korotcenko-ingiltere-ve-fransanin-nukleer-kapasitesi-rusyanin-ciddi-olcude-gerisinde-1110943585.html",
    "https://anlatilaninotesi.com.tr/20261210/merkez-bankasinin-faiz-karari-aciklandi-1110943499.html",
    "https://anlatilaninotesi.com.tr/20261210/bmden-gida-guvenligi-uyarisi-mikroplastikler-ve-kalici-kimyasallar-sofralara-ulasiyor-1110943911.html",
-   "https://anlatilaninotesi.com.tr/20261210/cumhurbaskani-erdogana-suikast-timinde-yer-aliyordu-eski-yuzbasi-karatepeye-4-kez-agirlastirilmis-1110944442.html"
+   "https://anlatilaninotesi.com.tr/20261210/cumhurbaskani-erdogana-suikast-timinde-yer-aliyordu-eski-yuzbasi-karatepeye-4-kez-agirlastirilmis-1110944442.html",
+   "https://anlatilaninotesi.com.tr/20261210/dis-politika-uzmani-cebi-putinin-oresnik-ve-guvenlik-garantisi-mesajlari-net-bir-kirmizi-cizgi-1110945488.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2682,8 +2682,6 @@
   ]
  },
  "recent_titles": [
-  "görkem sevindikin ödül töreni tarzı oldu mu bu şimdi",
-  "yapay zeka ile hazırlanan fotoğraf köyü birbirine düşürdü",
   "sednayada 13 yıl kalan esad muhalifi alevi aktivist korku düzenini islamcılar yıktı",
   "belçikada sıra dışı firar kızının kıyafetlerini giyerek cezaevinden kaçtı",
   "mardinde okulda yüreklerin ağza geldiği anlar",
@@ -4181,6 +4179,8 @@
   "sivasta dehşet birsel öğretmen eşi tarafından öldürüldü",
   "iğdırda 5 koyunu çalıp keserek satan zanlı tutuklandı",
   "türkiyeden suriyeye en üst düzeyde ziyaret",
-  "araç çekme zahmeti ne zaman son bulacak"
+  "araç çekme zahmeti ne zaman son bulacak",
+  "dış politika uzmanı çebi putinin oreşnik ve güvenlik garantisi mesajları net bir kırmızı çizgi",
+  "19 kardeşi olan ferda salık eğitimde yaşadığı zorlukları aştı dünyanın en iyi 50 öğretmeninden biri oldu"
  ]
 }
