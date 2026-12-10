@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/google-nano-banana-3u-yayinladi-gorsel-duzenleme-donemi-basliyor-h1589543",
    "https://www.ensonhaber.com/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-h1589544",
    "https://www.ensonhaber.com/ekvadorda-el-nino-kaynakli-yagislar-can-aldi-47-olu-180-binden-fazla-kisi-etkilendi-h1589545",
    "https://www.ensonhaber.com/cia-yapay-zeka-sirketleriyle-gizli-istihbarat-paylasti-h1589546",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bursada-112yi-arayip-dereye-dustum-diyerek-yardim-istedi-ekiplerin-cabasina-ragmen-kurtari-h1590058",
    "https://www.ensonhaber.com/turkiyede-her-100-kisiden-46si-yuzme-biliyor-h1590059",
    "https://www.ensonhaber.com/okan-buruktan-aek-macindaki-olaya-iliskin-aciklama-geldi-h1590060",
-   "https://www.ensonhaber.com/14-yasindaki-cocugu-darbeden-oyuncu-reha-beyoglu-tutuklandi-h1590061"
+   "https://www.ensonhaber.com/14-yasindaki-cocugu-darbeden-oyuncu-reha-beyoglu-tutuklandi-h1590061",
+   "https://www.ensonhaber.com/turkiyede-her-10-kisiden-4u-takim-desteklemiyor-h1590062"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683368-son-dakika-asgari-ucret-mesaisi-basladi-iste-ilk-toplantida-gundemdeki-konular",
-   "https://www.haber7.com/guncel/haber/3683395-bursada-yaban-hayvanlari-unutulmadi-belediye-ekipleri-harekete-gecti",
    "https://www.haber7.com/dunya/haber/3683394-cia-ve-yapay-zeka-sirketleri-arasinda-skandal-is-birligi-resmen-ifsa-oldu",
    "https://www.haber7.com/guncel/haber/3683396-musta-tipiye-yakalanan-4-kisi-afad-ekiplerince-kurtarildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683397-bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/birinci-lig/haber/3683828-1-lig-ekibinde-surpriz-gelisme-genel-kurul-karari-alindi",
    "https://www.haber7.com/guncel/haber/3683829-canan-kaftanciogluna-1-yil-2-ay-hapis-cezasi",
    "https://spor.haber7.com/futbol/haber/3683830-41-yasindaki-super-ligin-eski-golcusunden-rakip-kaleye-fuze",
-   "https://www.haber7.com/guncel/haber/3683831-yarin-icin-ilk-kar-tatili-haberi-geldi"
+   "https://www.haber7.com/guncel/haber/3683831-yarin-icin-ilk-kar-tatili-haberi-geldi",
+   "https://www.haber7.com/guncel/haber/3683832-is-makinesi-operatorunun-turk-bayragi-hassasiyeti-takdir-topladi",
+   "https://spor.haber7.com/futbol/haber/3683834-2-ligde-14-macta-10-gol-atti-super-ligin-2-devi-istiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2103,7 +2103,6 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-11-bolum-fragmani-yayinlandi-mi-final-oncesi-fragman-krizi-130100608749"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/yozgatta-okullar-tatil-edildi-valilikten-buzlanma-uyarisi-1110803502.html",
    "https://anlatilaninotesi.com.tr/20261204/kuresel-borsalarda-satis-dalgasi-sonrasi-sert-dusus-piyasalar-saat-1630a-kilitlendi-1110803653.html",
    "https://anlatilaninotesi.com.tr/20261204/vatikanda-istismar-alarmi-bir-yilda-24-bin-ihbar-ulasti-1110803930.html",
    "https://anlatilaninotesi.com.tr/20261204/fenerbahceden-mazraoui-hamlesi-amsterdamda-transfer-gorusmesi-1110804289.html",
@@ -2602,7 +2601,8 @@
    "https://anlatilaninotesi.com.tr/20261210/trump-erdogan-pazartesi-gunu-miamide-olacak-onunla-gorusmem-var-1110949405.html",
    "https://anlatilaninotesi.com.tr/20261210/libyali-eski-bakan-putin-batiya-cesaret-ve-kararlilikla-karsi-koyuyor-1110949646.html",
    "https://anlatilaninotesi.com.tr/20261210/katilimcilar-maskelerini-takip-geldi-projede-amacimiz-dislanmisligi-ortadan-kaldirmak-1110949770.html",
-   "https://anlatilaninotesi.com.tr/20261210/putinin-aciklamalari-akkuyunun-belirlenen-takvim-cercevesinde-ilerlemesi-onemli-bir-gelisme-1110949031.html"
+   "https://anlatilaninotesi.com.tr/20261210/putinin-aciklamalari-akkuyunun-belirlenen-takvim-cercevesinde-ilerlemesi-onemli-bir-gelisme-1110949031.html",
+   "https://anlatilaninotesi.com.tr/20261210/rus-ordusu-zaporojyedeki-dinyeper-hidroelektrik-santralinin-uzerindeki-viyadugu-vurdu-1110950137.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2686,12 +2686,6 @@
   ]
  },
  "recent_titles": [
-  "samsunda motosiklet ve motorkuryelerin trafiğe çıkışı kısıtlandı",
-  "tuzlu kahvenin aybükesi meğer evliymiş işte müstakbel eşi",
-  "susuz yaz dizisi hakkında inceleme başlatıldı",
-  "tahranda uçuşlara geçici kısıtlama",
-  "yıllar geçtikçe evlilikte sevgi ve ilginin neden azaldığı ülkede hayatta ele alınacak",
-  "şanlıurfada alışveriş merkezindeki depoda çıkan yangında 2 kişi dumandan etkilendi",
   "ocasiocortez schumerin koltuğu için 2028de senatoya aday olacak",
   "kayseride 2 dağcı mahsur kaldı kurtarma çalışmasından acı haber geldi",
   "ab ülkelerinin arge harcamaları geçen yıl 422 milyar avroya yükseldi",
@@ -4185,6 +4179,12 @@
   "41 yaşındaki süper ligin eski golcüsünden rakip kaleye füze",
   "14 yaşındaki çocuğu darbeden oyuncu reha beyoğlu tutuklandı",
   "yarın için ilk kar tatili haberi geldi",
-  "işçi servisi bariyere çarptı 1 ölü 18 yaralı"
+  "işçi servisi bariyere çarptı 1 ölü 18 yaralı",
+  "2 ligde 14 maçta 10 gol attı süper ligin 2 devi istiyor",
+  "trump netanyahuyu çok çabuk unuttu eisenkot harika iş çıkaracak",
+  "nevşehirde eğitim uçağı gövdesi üzerine iniş yaptı",
+  "türkiyede her 10 kişiden 4ü takım desteklemiyor",
+  "rizesporlu adedire mebudeden başakşehir maçı değerlendirmesi",
+  "rus ordusu zaporojyedeki dinyeper hidroelektrik santralinin üzerindeki viyadüğü vurdu"
  ]
 }
