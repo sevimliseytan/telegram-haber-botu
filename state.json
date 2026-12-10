@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/lucas-torreira-sinirimi-anlatmak-cok-zor-h1589447",
-   "https://www.ensonhaber.com/bursada-motosiklette-cikan-yangin-5-kisiyi-hastanelik-etti-h1589448",
    "https://www.ensonhaber.com/buyuk-surpriz-var-sampiyonlar-liginde-gecenin-sonuclari-h1589449",
    "https://www.ensonhaber.com/roland-sallai-son-dakika-golu-hayal-kirikligi-oldu-h1589450",
    "https://www.ensonhaber.com/ugurcan-cakir-bir-puan-da-kotu-degil-h1589451",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/guney-korenin-nufusunun-50-yilda-yaklasik-yuzde-29-azalmasi-bekleniyor-h1589963",
    "https://www.ensonhaber.com/universite-hastanelerine-afet-dayanikliligi-icin-6037-milyon-euro-finansman-h1589964",
    "https://www.ensonhaber.com/rivian-surucusuz-taksisini-tanitti-2028de-uberde-yolcu-tasiyacak-h1589965",
-   "https://www.ensonhaber.com/dunyanin-en-uzun-adami-sultan-kose-44-yasina-girdi-h1589966"
+   "https://www.ensonhaber.com/dunyanin-en-uzun-adami-sultan-kose-44-yasina-girdi-h1589966",
+   "https://www.ensonhaber.com/son-dakika-tcmb-yilin-son-faiz-kararini-acikladi-faiz-yuzde-36da-sabit-kaldi-h1589967",
+   "https://www.ensonhaber.com/sebze-ve-meyve-ticaretinde-yeni-donem-hal-duzenlemesi-meclise-geliyor-h1589968"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683313-marmara-icin-son-rapor-yeni-arastirma-sonucu-aciklandi-yuzde-64ten-yuzde-50ye-dustu",
-   "https://spor.haber7.com/fenerbahce/haber/3683314-emre-belozoglu-gelecekten-umutlu-ben-gelisimi-goruyorum",
-   "https://spor.haber7.com/fenerbahce/haber/3683315-performansimiz-iyiye-gidiyor-diyen-ismail-yuksek-maglubiyet-yasamadik",
-   "https://www.haber7.com/guncel/haber/3683316-edirnede-17-kilo-951-gram-uyusturucu-madde-ele-gecirildi",
-   "https://www.haber7.com/siirt/3683317-siirtte-koyde-havale-geciren-cocuk-4-saatlik-calismayla-hastaneye-ulastirildi",
    "https://www.haber7.com/guncel/haber/3683318-bogazicinde-provokasyon-devrimci-gencler-suriye-devriminden-rahatsiz-oldu",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683319-aek-galatasaray-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3683283-van-bitlis-yolunda-yolcu-otobusu-devrildi-1-olu-22-yarali",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683744-guneydogu-asyaya-turk-imzasi-roketsan-ile-viettel-group-guclerini-birlestirdi",
    "https://www.haber7.com/3sayfa/haber/3683745-yaya-gecidinde-feci-kaza-14-yasindaki-esatin-hayatini-kaybettigi-anlar",
    "https://www.haber7.com/siyaset/haber/3683746-tbmmye-gelen-tek-bir-dilekceyle-milyonlara-ulasti",
-   "https://www.haber7.com/dunya/haber/3683747-dunyanin-en-iyi-100-bilim-insani-listesi-aciklandi-turkiyeden-goz-dolduran-basari"
+   "https://www.haber7.com/dunya/haber/3683747-dunyanin-en-iyi-100-bilim-insani-listesi-aciklandi-turkiyeden-goz-dolduran-basari",
+   "https://www.haber7.com/dunya/haber/3683747-dunyanin-en-iyi-100-kadin-bilim-insani-aciklandi-turkiyeden-goz-dolduran-basari",
+   "https://www.haber7.com/guncel/haber/3683748-tbmm-baskani-kurtulmustan-dunya-insan-haklari-gunu-mesaji",
+   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683749-arda-turanin-yildizlari-shakhtara-100-milyon-euro-kazandirabilir",
+   "https://spor.haber7.com/super-lig/haber/3683750-goztepe-iceride-ve-disarida-siyahla-beyaz-gibi",
+   "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-tukettiginizde-faydalari-saymakla-bitmiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2095,11 +2095,10 @@
    "https://www.mynet.com/magazin/oglum-bak-git-videosundaki-cocuk-yillar-sonra-ortaya-cikti-sosyal-medya-onu-konusuyor-130100608719",
    "https://www.mynet.com/magazin/sozde-magazin-sayfasi-soylemedigi-sozleri-paylasti-genc-oyuncu-linc-edildi-ozur-dilerken-resmen-dalga-gectiler-130100608722",
    "https://www.mynet.com/magazin/reha-beyoglu-nun-dovdugu-cocuk-o-anlari-anlatti-pencereden-atlayip-suratimi-tekmeledi-130100608725",
-   "https://www.mynet.com/magazin/tamer-levent-iddiali-diziye-girdi-rolu-belli-oldu-130100608731"
+   "https://www.mynet.com/magazin/tamer-levent-iddiali-diziye-girdi-rolu-belli-oldu-130100608731",
+   "https://www.mynet.com/magazin/sevdigim-sensin-28-bolum-2-fragman-izle-senarist-kendine-gel-artik-130100608734"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261203/meb-duyurdu-509-ogrenciye-yurt-disi-firsati-1110796847.html",
-   "https://anlatilaninotesi.com.tr/20261203/maas-zamlari-oncesi-imfden-sikilasma-cagrisi-gerceklesen-enflasyonu-degil-hedefi-esas-alin-1110797381.html",
    "https://anlatilaninotesi.com.tr/20261203/kirmizi-bultenle-araniyordu-alaettin-onur-cavusoglu-sirbistandan-turkiyeye-getirildi-1110798063.html",
    "https://anlatilaninotesi.com.tr/20261203/avrupa-ulkelerinin-rusyayi-kaliningrad-ve-kirim-sinirlarinin-otesine-itme-dusunceleri-sadece-kotu-1110798430.html",
    "https://anlatilaninotesi.com.tr/20261203/samua-kecisini-vuran-avci-konustu-devlet-izin-verdi-vurdum-1110798695.html",
@@ -2597,7 +2596,9 @@
    "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html",
    "https://anlatilaninotesi.com.tr/20261210/prof-dr-aziz-celik-2016daki-oran-korunsa-asgari-ucret-54-55-bin-lira-olabilir-1110942303.html",
    "https://anlatilaninotesi.com.tr/20261210/murat-gulibrahimoglu-hakkinda-kirmizi-bulten-talebi--1110942858.html",
-   "https://anlatilaninotesi.com.tr/20261210/rus-uzman-korotcenko-ingiltere-ve-fransanin-nukleer-kapasitesi-rusyanin-ciddi-olcude-gerisinde-1110943585.html"
+   "https://anlatilaninotesi.com.tr/20261210/rus-uzman-korotcenko-ingiltere-ve-fransanin-nukleer-kapasitesi-rusyanin-ciddi-olcude-gerisinde-1110943585.html",
+   "https://anlatilaninotesi.com.tr/20261210/merkez-bankasinin-faiz-karari-aciklandi-1110943499.html",
+   "https://anlatilaninotesi.com.tr/20261210/bmden-gida-guvenligi-uyarisi-mikroplastikler-ve-kalici-kimyasallar-sofralara-ulasiyor-1110943911.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2679,14 +2680,6 @@
   ]
  },
  "recent_titles": [
-  "borsada alım fırsatı mı bekleme zamanı mı",
-  "bayer leverkusenbeşiktaş maçının hakemi belli oldu",
-  "fransız milyarder bollore adliyede tokat yedi sen bir hırsızsın",
-  "kalbim sana emanette renata bebeği kaçırıyor ayşe yeniden kavuşabilecek mi",
-  "beklenen tatil haberi komşudan geldi iran yarın kapanıyor iki nedeni var",
-  "yıldız oyuncudan beşiktaşa kötü haber 3 ay forma giyemeyecek",
-  "az zamanda çok istavrit bu yöntemle pişiren daha tavaya değdirmiyor",
-  "nadler gazze için soykırım ifadesini kullanmaktan vazgeçti",
   "fabio miretti karagümrükvanspor fk maçında görüldü",
   "vefatından saatler önce bekir bozdağ ile son görüşen isimdi gökmen çiçek anlattı",
   "beşiktaşa bir şok daha emmanuel agbadou",
@@ -4178,6 +4171,14 @@
   "göztepe içeride ve dışarıda siyahla beyaz gibi",
   "dünyanın en uzun adamı sultan köse 44 yaşına girdi",
   "son dakika tcmb yılın son faiz kararını açıkladı faiz yüzde 36da sabit kaldı",
-  "rus uzman korotçenko ingiltere ve fransanın nükleer kapasitesi rusyanın ciddi ölçüde gerisinde"
+  "rus uzman korotçenko ingiltere ve fransanın nükleer kapasitesi rusyanın ciddi ölçüde gerisinde",
+  "zihni güçlendiriyor düzenli tükettiğinizde faydaları saymakla bitmiyor",
+  "merkez bankası faiz kararını açıkladı",
+  "sebze ve meyve ticaretinde yeni dönem hal düzenlemesi meclise geliyor",
+  "nüfusu azalan köyde arsaları 277 liraya sattılar kapış kapış gitti",
+  "singapurda havalimanına siber saldırı 17 milyon yolcunun bilgileri çalındı",
+  "sevdiğim sensin 28 bölüm 2 fragman izle senarist kendine gel artık",
+  "bmden gıda güvenliği uyarısı mikroplastikler ve kalıcı kimyasallar sofralara ulaşıyor",
+  "cumhurbaşkanı erdoğana suikast timinde yer alıyordu eski yüzbaşı karatepeye 4 kez ağırlaştırılmış müebbet"
  ]
 }
