@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/trabzonspor-kadin-futbol-takimi-sampiyonluk-hedefiyle-yoluna-devam-ediyor-h1589372",
    "https://www.ensonhaber.com/fenerbahce-312-kez-avrupada-sahne-alacak-h1589373",
    "https://www.ensonhaber.com/ucretsiz-ekmek-otomati-kurdular-gece-yarisi-bile-taze-ekmek-veriyor-h1589374",
    "https://www.ensonhaber.com/teniste-artan-yatirimlar-ve-uluslararasi-organizasyonlar-ekonomik-buyumeye-katki-yapiyor-h1589375",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/adanada-motosiklet-hirsizindan-gezdikten-sonra-geri-verecektik-savunmasi-h1589888",
    "https://www.ensonhaber.com/izmirde-kacak-sigara-operasyonu-h1589889",
    "https://www.ensonhaber.com/sanliurfada-ters-yone-girip-kaza-yapan-otomobildekiler-gazeteciye-saldirdi-h1589890",
-   "https://www.ensonhaber.com/karabukte-88-koy-yolu-ulasima-kapandi-h1589891"
+   "https://www.ensonhaber.com/karabukte-88-koy-yolu-ulasima-kapandi-h1589891",
+   "https://www.ensonhaber.com/tuncelide-koruma-altindaki-yaban-kecisini-avlayan-kisiye-ceza-h1589892"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683228-arap-koalisyonu-duyurdu-suudi-arabistanda-gaz-tesisi-vuruldu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683230-arsenal-declan-ricein-sozlesmesini-uzatti",
-   "https://spor.haber7.com/diger-branslar/haber/3683234-konyanin-gururu-selin-bestav-dunya-ikincisi-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683233-nvidiaya-ikinci-darbe-huanga-dava-acildi",
-   "https://www.haber7.com/guncel/haber/3683237-agri-daginda-zorlu-hava-kosullari-felakete-donustu-bir-kisi-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3683239-sener-usumezsoy-deprem-bekledigi-bolgeyi-acikladi-son-kirilma-1737den-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683242-brukselden-cine-karsi-yeni-hamle-204-kritik-urun-icin-dugmeye-basildi",
    "https://www.haber7.com/guncel/haber/3683243-16-yasindaki-umutun-cenazesinde-yurek-yakan-feryat-aile-sinir-krizi-gecirdi",
    "https://www.haber7.com/guncel/haber/3683245-istanbula-kar-yagacak-mi-meteoroloji-uzmani-merak-edilen-tarihi-acikladi",
    "https://www.haber7.com/guncel/haber/3683246-bekir-bozdagin-maden-sehidinin-basinda-kuran-i-kerim-okudugu-anlar-tekrar-gundem-oldu",
@@ -1391,7 +1384,14 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683660-tarim-sigortalarinda-2027de-teminat-altina-alinacak-urun-ve-riskler-genisletildi",
    "https://www.haber7.com/guncel/haber/3683662-iletisim-baskani-duran-haklinin-guclu-oldugu-duzene-kadar-mucadele-edecegiz",
    "https://www.haber7.com/egitim/haber/3683663-meb-duyurup-uyardi-ogretmen-adaylari-icin-kritik-esik-hangi-bransa-kac-kontenjan-var",
-   "https://www.haber7.com/guncel/haber/3683662-durandan-slopaganda-uyarisi-milli-guvenlik-acisindan-ciddi-risk"
+   "https://www.haber7.com/guncel/haber/3683662-durandan-slopaganda-uyarisi-milli-guvenlik-acisindan-ciddi-risk",
+   "https://spor.haber7.com/galatasaray/haber/3683665-okan-burukun-dususu-avrupada-gundem-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683669-avrupa-turkiyeyi-dislarsa-kendi-sonunu-hizlandirir-musiaddan-made-in-eu-yorumu",
+   "https://www.haber7.com/dini-bilgiler/haber/3683495-uc-aylarin-kapisi-aralaniyor-recep-ayinda-yapilacak-ibadetler-ve-dualar",
+   "https://www.haber7.com/dunya/haber/3683668-lefkosada-yeni-yasama-donemi-basliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683667-ekim-ayi-dis-ticaret-verileri-aciklandi",
+   "https://www.haber7.com/seyahat/haber/3683670-kayseride-doganin-ilginc-sanati-tuzla-palas-golundeki-izler-agaclari-andirdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683671-sanayi-uretim-endeksi-ekimde-yillik-yuzde-26-artti-aylik-yuzde-05-azaldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2675,10 +2675,6 @@
   ]
  },
  "recent_titles": [
-  "abd dışişlerine siber şok küresel ödeme sistemi hedef alındı",
-  "özgür özel ve imamoğluna diploma tepkisi her şey diplomasız zelensky için",
-  "pentagondan kapanma planı avrupadan asker çekilecek",
-  "özgürlüğün 2yılında şara sabah namazı kıldırdı",
   "ankarada deaş operasyonunda 9 şüpheliye gözaltı",
   "michael jacksonın ikonik thriller ceketi 133 milyon dolara satıldı",
   "istanbulda çalıntı araç plaka tanıma sistemine takıldı şüpheli yakalandı",
@@ -4174,6 +4170,10 @@
   "lefkoşada yeni yasama dönemi başlıyor",
   "ekim ayı dış ticaret verileri açıklandı",
   "kayseride doğanın ilginç sanatı tuzla palas gölündeki izler ağaçları andırdı",
-  "sözde magazin sayfası söylemediği sözleri paylaştı genç oyuncu linç edildi özür dilerken resmen dalga geçtiler"
+  "sözde magazin sayfası söylemediği sözleri paylaştı genç oyuncu linç edildi özür dilerken resmen dalga geçtiler",
+  "sanayi üretim endeksi ekimde yıllık yüzde 26 arttı aylık yüzde 05 azaldı",
+  "tuncelide koruma altındaki yaban keçisini avlayan kişiye ceza",
+  "google meete türkçe desteği geldi toplantı notlarını artık yapay zeka tutacak",
+  "vance 2028 başkanlık seçimlerine adaylığı ciddi şekilde değerlendirecek"
  ]
 }
