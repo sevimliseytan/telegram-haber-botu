@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/izniniz-kaldiysa-dikkat-kullanilmayan-yillik-izinler-seneye-devreder-mi-h1589497",
-   "https://www.ensonhaber.com/eskisehirde-kontrolden-cikan-otomobil-takla-atti-h1589499",
-   "https://www.ensonhaber.com/erzincanda-kar-cilesini-dans-ederek-eglenceye-donusturduler-h1589500",
    "https://www.ensonhaber.com/olayli-aek-galatasaray-maci-yunan-basininda-mansetlerde-h1589501",
    "https://www.ensonhaber.com/istanbulda-lodos-nedeniyle-bazi-deniz-seferleri-iptal-edildi-20739-h1589502",
    "https://www.ensonhaber.com/youtube-deepfake-tespit-ozelligini-herkese-acti-yuzunuzun-sahtesini-kaldirabileceksiniz-h1589503",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/aydinda-24-yillik-faili-mechulu-itiraf-mektubu-aydinlatti-maktulun-kiyafetleri-ve-suc-alet-h1590014",
    "https://www.ensonhaber.com/belcikada-insan-haklari-konusunda-yasal-guvence-ile-uygulama-arasinda-ucurum-var-h1590015",
    "https://www.ensonhaber.com/cinde-tattilar-rizede-pisirdiler-pilava-bakin-ne-eklediler-h1590016",
-   "https://www.ensonhaber.com/31-araliktan-once-harclara-basvuranlar-binlerce-lira-kar-edecek-h1590017"
+   "https://www.ensonhaber.com/31-araliktan-once-harclara-basvuranlar-binlerce-lira-kar-edecek-h1590017",
+   "https://www.ensonhaber.com/genc-gazetecilerin-etik-sorgulamalari-uluslararasi-literature-girdi-h1590018",
+   "https://www.ensonhaber.com/12-saatlik-kar-alarmi-7-ilde-lapa-lapa-yagacak-h1590019",
+   "https://www.ensonhaber.com/financial-times-cumhurbaskani-erdogan-devreye-girdi-abd-ve-israilin-iran-plani-coktu-h1590020"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683338-husiler-riyadda-bir-gokdelene-saldirdi-13-yarali",
    "https://www.haber7.com/guncel/haber/3683340-kadikoyde-14-katli-binada-yangin",
    "https://www.haber7.com/guncel/haber/3683339-kadikoyde-14-katli-binada-yangin",
    "https://www.haber7.com/dunya/haber/3683341-dso-en-siddetli-salgini-duyurdu-6-bin-200den-fazla-kisi-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kitap/haber/3683784-avrupadaki-irkci-saldirilar-ortaya-cikti-37-ulkede-632-vaka",
    "https://www.haber7.com/guncel/haber/3683785-mamak-belediyesinde-ikramiye-sovu-krize-donustu-maaslar-45-ay-gecikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683786-560-milyar-dolarlik-dev-pazara-kapi-aralandi-kanada-ile-stada-ilk-tur-tamam",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-eski-takimini-oven-noa-lang-napoliden-ayrilik-sinyali-verdi"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-eski-takimini-oven-noa-lang-napoliden-ayrilik-sinyali-verdi",
+   "https://www.haber7.com/kultur/haber/3683788-ruhi-sari-tiyatro-diger-butun-alanlardan-daha-durust"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2684,8 +2684,6 @@
   ]
  },
  "recent_titles": [
-  "teklif yağıyordu engin akyürek atv ile anlaştı",
-  "tff üzücü bir eylem diyerek duyurdu rivadaki hasan doğan tesislerine saldırı",
   "yolcu sayısı artıyor kazançlar düşüyor havayolu şirketlerini zor bir yıl bekliyor",
   "dolandırıcıların planı bozuldu whatsapptan yeni dolandırıcılık uyarısı özelliği",
   "erzincanda kapanan köy yolu açıldı",
@@ -4183,6 +4181,8 @@
   "eski takımını öven noa lang napoliden ayrılık sinyali verdi",
   "31 aralıktan önce harçlara başvuranlar binlerce lira kar edecek",
   "genç gazetecilerin etik sorgulamaları uluslararası literatüre girdi",
-  "12 saatlik kar alarmı 7 ilde lapa lapa yağacak"
+  "12 saatlik kar alarmı 7 ilde lapa lapa yağacak",
+  "ruhi sarı tiyatro diğer bütün alanlardan daha dürüst",
+  "financial times cumhurbaşkanı erdoğan devreye girdi abd ve israilin iran planı çöktü"
  ]
 }
