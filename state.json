@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-esini-olduren-sahsin-cezasi-belli-oldu-h1589359",
-   "https://www.ensonhaber.com/anlasma-saglandi-mercedes-calisanlari-ayni-maasla-daha-fazla-calisacak-h1589360",
    "https://www.ensonhaber.com/bm-son-2-yilda-yaklasik-4-milyon-suriyeli-evine-dondu-h1589361",
    "https://www.ensonhaber.com/lask-teknik-direktoru-kuhbauerden-mason-greenwood-vurgusu-h1589362",
    "https://www.ensonhaber.com/kayseride-zirve-tirmanisi-donusunde-rahatsizlanan-dagci-oldu-h1589363",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-yangin-panigi-camdan-sigara-icerek-izledi-h1589875",
    "https://www.ensonhaber.com/abden-kurk-ciftliklerini-2033e-kadar-kapatma-cagrisi-h1589876",
    "https://www.ensonhaber.com/geminid-meteor-yagmuru-ne-zaman-turkiyeden-izlenir-mi-gozlem-icin-en-iyi-saatler-h1589877",
-   "https://www.ensonhaber.com/ithalat-birim-degerindeki-artis-ihracati-geride-birakti-h1589878"
+   "https://www.ensonhaber.com/ithalat-birim-degerindeki-artis-ihracati-geride-birakti-h1589878",
+   "https://www.ensonhaber.com/ab-dijital-euro-ve-nakit-odemeler-konusunda-uzlasti-h1589879",
+   "https://www.ensonhaber.com/abd-disisleri-bakani-rubiodan-vladimir-zelenskye-nankor-h1589880"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683213-sehit-polis-seyda-yilmaz-davasinda-karar-3-polise-hapis-cezasi",
-   "https://spor.haber7.com/super-lig/haber/3683215-amedde-surpriz-ayrilik-3-yildir-forma-giyiyordu",
    "https://www.haber7.com/guncel/haber/3683216-mardinde-vefat-eden-uzman-cavus-memleketi-bartinda-defnedildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683217-gram-altinda-2027-patlamasi-mi-geliyor-iki-dev-bankadan-dikkat-ceken-tahmin",
    "https://www.haber7.com/guncel/haber/3683218-ak-parti-sozcusu-celikten-bekir-bozdagin-vefatiyla-ilgili-aciklama",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3683648-whatsappa-sevindiren-ozellik-geliyor-rahat-bir-nefes-aldiracak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683649-faiz-karari-trumpi-cildirtti-ilk-aciklama-geldi-elinden-geleni-yapiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683650-elektrikli-arac-satislari-yuzde-11-artisla-226-milyona-ulasti",
-   "https://www.haber7.com/dunya/haber/3683651-tayvandan-cin-tehtidine-karsi-askeri-tatbikat"
+   "https://www.haber7.com/dunya/haber/3683651-tayvandan-cin-tehtidine-karsi-askeri-tatbikat",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683652-33-dakikalik-yol-9-dakikaya-dusuyor-milyonlarca-liralik-tasarruf-saglayacak-acilis",
+   "https://www.haber7.com/guncel/haber/3683653-3-kisiyi-vuran-saldirganin-yakalanma-hikayesi-sasirtti-otel-etiketi-yakayi-ele-verdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2091,7 +2091,8 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-42-bolumde-neler-olacak-iste-yeni-bolum-fragmani-ve-kareleri-130100608707",
    "https://www.mynet.com/magazin/ayca-aysin-turan-siyahlar-icinde-tam-not-aldi-gecenin-en-guzeli-130100608710",
    "https://www.mynet.com/magazin/susuz-yaz-in-bahar-i-lizge-comert-performansiyla-gundemde-izleyicilerden-ovgu-dolu-yorumlar-geldi-130100608713",
-   "https://www.mynet.com/magazin/berfin-ozturk-ifsa-etti-erdal-ayna-ya-cinsel-saldiri-sucundan-hapis-cezasi-bir-aciklama-daha-130100608716"
+   "https://www.mynet.com/magazin/berfin-ozturk-ifsa-etti-erdal-ayna-ya-cinsel-saldiri-sucundan-hapis-cezasi-bir-aciklama-daha-130100608716",
+   "https://www.mynet.com/magazin/oglum-bak-git-videosundaki-cocuk-yillar-sonra-ortaya-cikti-sosyal-medya-onu-konusuyor-130100608719"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261203/ingiltere-ve-fransanin-catismayi-uzatmak-istemesi-avrupa-emperyalizminin-cokusunun-bir-tezahurudur-1110791480.html",
@@ -2673,10 +2674,6 @@
   ]
  },
  "recent_titles": [
-  "sıla ile olan 6 yıllık ilişkisini bitirmişti ilker kaleliden ilk açıklama geldi",
-  "devlet bahçeliden bekir bozdağ için başsağlığı mesajı",
-  "suriyede devrimin 2nci yılı kutlanıyor",
-  "osimhen ve leao yok rakip aek yapay zeka maçın skorunu tahmin etti",
   "özgür özel imoğlunun velisi olarak kendini tahkim ediyor",
   "meteorolojiden yeni uyarı dalgası 19 il için alarm verildi istanbulda hava değişiyor",
   "abdullah güler fon soyguncularının allah belasını versin",
@@ -4172,6 +4169,10 @@
   "tayvandan çin tehtidine karşı askeri tatbikat",
   "33 dakikalık yol 9 dakikaya düşüyor milyonlarca liralık tasarruf sağlayacak açılış",
   "ithalat birim değerindeki artış ihracatı geride bıraktı",
-  "ab dijital euro ve nakit ödemeler konusunda uzlaştı"
+  "ab dijital euro ve nakit ödemeler konusunda uzlaştı",
+  "3 kişiyi vuran saldırganın yakalanma hikayesi şaşırttı otel etiketi yakayı ele verdi",
+  "film için maviye boyanan kasaba 15 yıldır eski haline dönmedi",
+  "abd dışişleri bakanı rubiodan vladimir zelenskye nankör",
+  "oğlum bak git videosundaki çocuk yıllar sonra ortaya çıktı sosyal medya onu konuşuyor"
  ]
 }
