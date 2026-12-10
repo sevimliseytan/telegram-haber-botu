@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ulke-genelinde-soguk-hava-ve-yagislar-etkili-olmaya-devam-edecek-h1589485",
    "https://www.ensonhaber.com/turk-is-yonetimi-asgari-ucret-gundemiyle-bir-araya-geldi-h1589486",
    "https://www.ensonhaber.com/regaip-kandili-orucu-persembe-mi-cuma-mi-tutulur-diyanetin-aciklamasi-h1589487",
    "https://www.ensonhaber.com/mersinde-sicaklik-sifirin-altina-indi-sobalar-yakildi-zirai-don-nobeti-basladi-h1589488",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/almanyadan-leroy-sane-icin-ingiltere-iddiasi-oynamazsa-ayrilabilir-h1590001",
    "https://www.ensonhaber.com/vladimir-putin-zelensky-yuz-yuze-gorusmek-istiyorsa-moskovaya-gelsin-h1590002",
    "https://www.ensonhaber.com/erzurumda-jandarmadan-siki-kis-lastigi-denetimi-h1590003",
-   "https://www.ensonhaber.com/vladimir-putin-akkuyuda-cumhurbaskani-erdoganin-koydugu-hedeflere-ulasiliyor-h1590004"
+   "https://www.ensonhaber.com/vladimir-putin-akkuyuda-cumhurbaskani-erdoganin-koydugu-hedeflere-ulasiliyor-h1590004",
+   "https://www.ensonhaber.com/afyonkarahisarda-anne-ve-3-cocugu-sobadan-sizan-gazdan-zehirlendi-h1590005"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3682907-manisa-2-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682906-milas-sulh-hukuk-mahkemesi-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682905-kesan-sulh-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3681958-kozan-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://spor.haber7.com/spor/haber/3683331-elon-muskin-alcak-gazze-sozlerine-hamiltondan-cevap",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683773-mercedes-benzde-7-milyar-euroluk-anlasma-calisanlarin-mesaisi-uzatildi",
    "https://www.haber7.com/guncel/haber/3683771-terorsuz-turkiye-sureci-milli-dayanisma-kurulu-ucuncu-toplantisini-gerceklestirdi",
    "https://www.haber7.com/guncel/haber/3683774-sabikali-bakim-evinde-ikinci-supheli-olum-agabeyin-yataktan-dustu",
-   "https://www.haber7.com/kultur/haber/3683775-bingolde-1-ton-212-kilogram-burma-kadayifi-ikram-edilecek"
+   "https://www.haber7.com/kultur/haber/3683775-bingolde-1-ton-212-kilogram-burma-kadayifi-ikram-edilecek",
+   "https://www.haber7.com/seyahat/haber/3683776-sultanlarin-kuran-i-kerimleri-sergisi-mevlana-muzesinde-kapilarini-acti",
+   "https://www.haber7.com/guncel/haber/3683777-dna-testi-gercegi-ortaya-cikardi-cenazeler-karismis"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2684,9 +2684,6 @@
   ]
  },
  "recent_titles": [
-  "ankarada arazi anlaşmazlığı kanlı bitti sokak ortasında öldürüldü",
-  "gelin olma hazırlığında şifanur gül düğün öncesi tatile çıktı",
-  "cumhurbaşkanı erdoğan suriyenin hürriyet gününü tebrik ederim",
   "kremlinden almanyaya sert tepki ukraynaya istihbarat sağlama planı düşmanca bir adım",
   "türk f16ları somalide hava saldırısı düzenledi iddiası dmmden açıklama",
   "samsunda işçi servis midibüsü devrildi",
@@ -4183,6 +4180,9 @@
   "bingölde 1 ton 212 kilogram burma kadayıfı ikram edilecek",
   "sultanların kuranı kerimleri sergisi mevlana müzesinde kapılarını açtı",
   "vladimir putin akkuyuda cumhurbaşkanı erdoğanın koyduğu hedeflere ulaşılıyor",
-  "putinden peskova türk basını esprisi ardından akkuyu mesajı geldi ekonomiye çok olumlu yansıyacak"
+  "putinden peskova türk basını esprisi ardından akkuyu mesajı geldi ekonomiye çok olumlu yansıyacak",
+  "dna testi gerçeği ortaya çıkardı cenazeler karışmış",
+  "putinden akkuyu açıklaması",
+  "afyonkarahisarda anne ve 3 çocuğu sobadan sızan gazdan zehirlendi"
  ]
 }
