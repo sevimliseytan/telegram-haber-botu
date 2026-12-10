@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/asgari-ucret-mesaisi-basliyor-ilk-toplanti-bugun-yapilacak-h1589467",
-   "https://www.ensonhaber.com/bakan-gurlek-cagla-tugaltay-cinayetine-iliskin-5-supheli-gozaltina-alindi-h1589468",
    "https://www.ensonhaber.com/ezgi-eyuboglu-dekolteli-elbisesiyle-dikkat-cekti-yeni-silikonlarina-yorum-yagdi-h1589469",
    "https://www.ensonhaber.com/istanbulda-lodos-nedeniyle-bazi-deniz-seferleri-iptal-edildi-h1589470",
    "https://www.ensonhaber.com/soner-sarikabadayidan-48-yas-paylasimi-iyi-ki-varim-h1589471",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sivasta-dehset-birsel-ogretmen-esi-tarafindan-olduruldu-h1589983",
    "https://www.ensonhaber.com/igdirda-5-koyunu-calip-keserek-satan-zanli-tutuklandi-h1589984",
    "https://www.ensonhaber.com/turkiyeden-suriyeye-en-ust-duzeyde-ziyaret-h1589985",
-   "https://www.ensonhaber.com/sevda-turkusevden-ozlem-gursese-yanlis-tarafta-oldugunuzu-umarim-anlamissinizdir-h1589986"
+   "https://www.ensonhaber.com/sevda-turkusevden-ozlem-gursese-yanlis-tarafta-oldugunuzu-umarim-anlamissinizdir-h1589986",
+   "https://www.ensonhaber.com/cumhurbaskani-erdoganin-turk-dunyasina-katkilari-kitaplastirildi-h1589987",
+   "https://www.ensonhaber.com/sanliurfada-parmagi-kopan-cocugu-hastaneye-motosiklet-surucusu-yetistirdi-h1589988"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3681963-kirsehir-cevre-sehircilik-ve-iklim-degisikligi-il-mudurlugu-milli-emlak-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682951-beyoglu-belediye-bsk",
    "https://www.haber7.com/resmi-ilanlar/haber/3683209-bayramic-sulh-hukuk-mahkemesi-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3682965-tomarza-sulh-hukuk-mah-satis-memurlugu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683759-fenerbahcenin-sampiyonlar-ligi-geliri-guncellendi",
    "https://www.haber7.com/guncel/haber/3683761-bursada-gorenleri-saskina-ceviren-yontem-akan-trafikte-bakin-ne-yapti",
    "https://www.haber7.com/guncel/haber/3683760-ak-parti-sozcusu-celikten-insan-haklari-gununde-gazze-cagrisi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683762-bakan-bayraktar-turkiyenin-kamu-eliyle-gerceklestirdigi-ilk-altin-uretimi-nijerde"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683762-bakan-bayraktar-turkiyenin-kamu-eliyle-gerceklestirdigi-ilk-altin-uretimi-nijerde",
+   "https://www.haber7.com/guncel/haber/3683763-gozaltina-alinan-ibb-genel-sekreteri-volkan-demir-hakkinda-karar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2682,9 +2682,6 @@
   ]
  },
  "recent_titles": [
-  "mardinde okulda yüreklerin ağza geldiği anlar",
-  "plastik devri resmen kapanıyor 2028 ve 2029da raflardan tamamen siliniyor",
-  "whatsapptan yeni özellik dolandırıcılık amaçlı mesajlara karşı uyaracak",
   "ford 56 bin aracı geri çağırıyor yangın riski var",
   "anya taylorjoy nude elbisesiyle dune part three galasında",
   "fenerbahçede ilk yolcu belli oldu belözoğlu sezon sonunu beklemeden biletini kesti",
@@ -4181,6 +4178,9 @@
   "dış politika uzmanı çebi putinin oreşnik ve güvenlik garantisi mesajları net bir kırmızı çizgi",
   "19 kardeşi olan ferda salık eğitimde yaşadığı zorlukları aştı dünyanın en iyi 50 öğretmeninden biri oldu",
   "sevda türküsevden özlem gürsese yanlış tarafta olduğunuzu umarım anlamışsınızdır",
-  "cumhurbaşkanı erdoğanın türk dünyasına katkıları kitaplaştırıldı"
+  "cumhurbaşkanı erdoğanın türk dünyasına katkıları kitaplaştırıldı",
+  "gözaltına alınan ibb genel sekreteri volkan demir hakkında karar",
+  "şanlıurfada parmağı kopan çocuğu hastaneye motosiklet sürücüsü yetiştirdi",
+  "ibb genel sekreteri volkan demir hakkında adli kontrol kararı"
  ]
 }
