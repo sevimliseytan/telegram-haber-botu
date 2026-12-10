@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/39-ilde-feto-operasyonu-60-tutuklama-h1589557",
    "https://www.ensonhaber.com/ibrahim-izzet-ozilhanin-uyusturucu-testi-pozitif-cikti-h1589558",
    "https://www.ensonhaber.com/erzurumda-tilki-ailesi-gezintide-h1589559",
    "https://www.ensonhaber.com/necati-akpinar-icin-cenaze-toreni-duzenlendi-duygu-seli-yasandi-h1589560",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/resmen-aciklandi-galatasarayda-bir-istifa-daha-h1590072",
    "https://www.ensonhaber.com/ankarada-yarin-okullar-tatil-edildi-h1590073",
    "https://www.ensonhaber.com/andreas-zagklis-nba-avrupa-liginin-2027-2028-sezonunda-baslayacagini-yineledi-h1590074",
-   "https://www.ensonhaber.com/gecen-yil-insaatta-calisiyordu-bayern-munihi-yikan-oskar-kubiakin-hikayesi-h1590075"
+   "https://www.ensonhaber.com/gecen-yil-insaatta-calisiyordu-bayern-munihi-yikan-oskar-kubiakin-hikayesi-h1590075",
+   "https://www.ensonhaber.com/mehmet-simsek-2027de-enflasyon-yuzde-20-23-seviyesine-dusecek-h1590076"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2103,7 +2103,6 @@
    "https://www.mynet.com/magazin/baskalarinin-hayati-11-bolum-fragmani-yayinlandi-mi-final-oncesi-fragman-krizi-130100608749"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/abd-ozel-temsilcisi-witkoff-ukraynada-kalici-baris-icin-nato-ve-avrupa-ile-calismayi-surdurecegiz-1110805559.html",
    "https://anlatilaninotesi.com.tr/20261204/misirli-milletvekili-bakriden-ingiltere-ve-fransaya-somurgecilik-ve-savasi-kiskirtma-suclamasi-1110805696.html",
    "https://anlatilaninotesi.com.tr/20261204/dunyanin-en-karanlik-yeri-maden-ocaklarinin-anatomisi-mevzuat-var-denetim-var-peki-kazalar-neden-1110521419.html",
    "https://anlatilaninotesi.com.tr/20261204/sirp-uzmanlardan-sizdirilan-macron-burnham-kaydi-degerlendirmesi-ab-ve-nato-savasa-hazirlaniyor-1110806268.html",
@@ -2602,7 +2601,8 @@
    "https://anlatilaninotesi.com.tr/20261210/ankara-valiliginden-aciklama-okullar-tatil-edildi-1110950846.html",
    "https://anlatilaninotesi.com.tr/20261210/kredi-ve-kart-borclarinda-yeni-yapilandirma-kulisi-60-aya-varan-vade-gundemde-1110950954.html",
    "https://anlatilaninotesi.com.tr/20261210/uykusuzlugun-gozden-kacan-nedeni-kusursuz-uyuma-cabasi-1110948661.html",
-   "https://anlatilaninotesi.com.tr/20261210/uniceften-763-milyar-dolarlik-yardim-cagrisi-203-milyon-cocuk-insani-yardima-ihtiyac-duyacak-1110948870.html"
+   "https://anlatilaninotesi.com.tr/20261210/uniceften-763-milyar-dolarlik-yardim-cagrisi-203-milyon-cocuk-insani-yardima-ihtiyac-duyacak-1110948870.html",
+   "https://anlatilaninotesi.com.tr/20261210/ingiltere-tarihinde-bir-ilk-bir-ulkenin-tum-vatandaslarina-vize-engeli-1110951393.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2687,9 +2687,6 @@
   ]
  },
  "recent_titles": [
-  "abden suriye mesajı bağları derinleştirmede kararlıyız",
-  "yahudiler ve rumlardan türkiyeye karşı ortak hamle",
-  "benzinli jeneratör patladı 1 kişi ağır yaralandı",
   "bursada eşini öldüren şahsın cezası belli oldu",
   "anlaşma sağlandı mercedes çalışanları aynı maaşla daha fazla çalışacak",
   "bm son 2 yılda yaklaşık 4 milyon suriyeli evine döndü",
@@ -4186,6 +4183,9 @@
   "uykusuzluğun gözden kaçan nedeni kusursuz uyuma çabası",
   "uniceften 763 milyar dolarlık yardım çağrısı 203 milyon çocuk insani yardıma ihtiyaç duyacak",
   "22 ildeki vatandaşlara peş peşe uyarı uyarı çok sayıda ilde alarm verildi",
-  "geçen yıl inşaatta çalışıyordu bayern münihi yıkan oskar kubiakın hikayesi"
+  "geçen yıl inşaatta çalışıyordu bayern münihi yıkan oskar kubiakın hikayesi",
+  "mehmet şimşek 2027de enflasyon yüzde 2023 seviyesine düşecek",
+  "ingiltere tarihinde bir ilk bir ülkenin tüm vatandaşlarına vize engeli",
+  "vietnamlı uzman nato bir tehdit kaynağı"
  ]
 }
