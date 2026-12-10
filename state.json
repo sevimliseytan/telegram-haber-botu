@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/her-kandilde-sofralara-geliyor-kandil-simidinin-az-bilinen-hikayesi-h1589549",
-   "https://www.ensonhaber.com/yeni-audi-a3-turkiyede-satisa-sunuldu-iste-fiyati-ve-ozellikleri-h1589550",
-   "https://www.ensonhaber.com/diyarbakirda-3-yillik-internet-askinda-mutlu-son-havalimaninda-bulusup-evlendiler-h1589551",
    "https://www.ensonhaber.com/aek-galatasaray-macinda-ortalik-karisti-okan-buruk-kenarda-kaldi-h1589552",
    "https://www.ensonhaber.com/belcikanin-israile-silah-ambargosu-ihlal-iddialariyla-gundemde-h1589553",
    "https://www.ensonhaber.com/ailelere-yonelik-konut-destekleri-genisletiliyor-h1589554",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/suat-celen-genc-milli-cimnastikcileri-ziyaret-etti-h1590064",
    "https://www.ensonhaber.com/ankarada-tartistigi-agabeyinin-aracini-yakti-h1590065",
    "https://www.ensonhaber.com/besiktas-bursaspor-macinin-ardindan-teror-saldirisinda-sehit-olanlar-anildi-h1590066",
-   "https://www.ensonhaber.com/nenad-bjelicanin-hedefi-ilk-yariyi-16-puanla-bitirmek-h1590067"
+   "https://www.ensonhaber.com/nenad-bjelicanin-hedefi-ilk-yariyi-16-puanla-bitirmek-h1590067",
+   "https://www.ensonhaber.com/eskisehirde-egitime-1-gun-ara-verildi-h1590068",
+   "https://www.ensonhaber.com/milli-tekvandocular-grand-slam-challenge-turnuvasinda-2-madalya-aldi-h1590069",
+   "https://www.ensonhaber.com/umraniyespor-erteleme-macinda-bolusporu-yendi-h1590070"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683400-aciklamasiz-para-transferi-yapanlar-dikkat-yargitay-bankanin-kararini-onadi",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683401-okan-buruku-iten-lazaros-rotadan-aciklama-geldi-komik",
    "https://spor.haber7.com/spor/haber/3683402-burun-buruna-gelip-parmak-salladi-okan-buruk-ile-aek-baskani-arasinda-gerilim",
    "https://spor.haber7.com/galatasaray/haber/3683403-abdurrahim-albayraktan-atinada-yasananlara-sert-tepki-canimizi-zor-kurtardik",
    "https://www.haber7.com/guncel/haber/3683404-icisleri-bakanligi-paylasti-39-ilde-fetoye-yonelik-operasyonda-60-tutuklama",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683836-putinden-yeni-tehdit-karsilik-verecegiz-ustelik-bu-kuresel-olcekte-olacak",
    "https://www.haber7.com/guncel/haber/3683838-chpli-milletvekili-tbmmde-kalp-krizi-gecirdi-hastaneye-kaldirildi",
    "https://www.haber7.com/guncel/haber/3683837-iletisim-baskani-durandan-regaib-kandili-mesaji",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683839-eyyup-kadir-inan-izmir-is-dunyasi-temsilcilerini-ak-parti-genel-merkezinde-agirladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683839-eyyup-kadir-inan-izmir-is-dunyasi-temsilcilerini-ak-parti-genel-merkezinde-agirladi",
+   "https://spor.haber7.com/super-lig/haber/3683840-anthony-taylor-tartismali-pozisyonu-yorumladi-iptal-edilmeliydi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683841-microsoftta-buyuk-isten-cikarma-binlerce-calisan-sirketten-ayrilabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2687,12 +2687,6 @@
   ]
  },
  "recent_titles": [
-  "rtük duyurdu susuz yaz dizisi hakkında inceleme kararı",
-  "şener üşümezsoy deprem beklediği bölgeyi açıkladı 289 yıldır kırılma olmadı",
-  "fabio miretti juventusta 106 maçta attığı gol sayısına beşiktaşta 9 maçta ulaştı",
-  "trabzonsporlu yıldızdan uefaya çarpıcı açıklama salah ile çoğu zaman düşmandık",
-  "silivride annesinin kucağındayken balkondan düşen 5 aylık bebek hayatını kaybetti",
-  "ikinci dünya savaşından bu yana bir ilk almanyada ezber bozan gelişme",
   "zehirli mantar can aldı 2 aydır yaşam mücadelesi veriyordu",
   "sadece 16 taneydiler 3 yılda ülkeyi mest ettiler",
   "fenerbahçenin lask linz kadrosu belli oldu",
@@ -4186,6 +4180,12 @@
   "nenad bjelicanın hedefi ilk yarıyı 16 puanla bitirmek",
   "eskişehirde eğitime 1 gün ara verildi",
   "milli tekvandocular grand slam challenge turnuvasında 2 madalya aldı",
-  "israil parlamentosu eisenkot hükümetinin güven oylaması için toplandı"
+  "israil parlamentosu eisenkot hükümetinin güven oylaması için toplandı",
+  "microsoftta büyük işten çıkarma binlerce çalışan şirketten ayrılabilir",
+  "ingilterede başbakan ile muhalefet arasında bbc restleşmesi",
+  "bakan memişoğlu sağlıklı çocuk sağlıklı gelecek etkinliğine katıldı",
+  "ümraniyespor erteleme maçında bolusporu yendi",
+  "edirnede 26 bin 884 litre sahte içki ele geçirildi",
+  "resmen açıklandı galatasarayda bir istifa daha"
  ]
 }
