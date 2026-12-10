@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israilde-eisenkot-hukumeti-icin-guven-oylamasi-yarin-yapilacak-h1589544",
-   "https://www.ensonhaber.com/ekvadorda-el-nino-kaynakli-yagislar-can-aldi-47-olu-180-binden-fazla-kisi-etkilendi-h1589545",
    "https://www.ensonhaber.com/cia-yapay-zeka-sirketleriyle-gizli-istihbarat-paylasti-h1589546",
    "https://www.ensonhaber.com/yargitay-chpnin-mutlak-butlan-itirazini-reddetti-h1589547",
    "https://www.ensonhaber.com/arac-kiralamada-yeni-donem-depozito-ve-ek-ucretlere-sinirlama-geliyor-h1589548",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/turkiyede-her-100-kisiden-46si-yuzme-biliyor-h1590059",
    "https://www.ensonhaber.com/okan-buruktan-aek-macindaki-olaya-iliskin-aciklama-geldi-h1590060",
    "https://www.ensonhaber.com/14-yasindaki-cocugu-darbeden-oyuncu-reha-beyoglu-tutuklandi-h1590061",
-   "https://www.ensonhaber.com/turkiyede-her-10-kisiden-4u-takim-desteklemiyor-h1590062"
+   "https://www.ensonhaber.com/turkiyede-her-10-kisiden-4u-takim-desteklemiyor-h1590062",
+   "https://www.ensonhaber.com/rizesporlu-adedire-mebudeden-basaksehir-maci-degerlendirmesi-h1590063",
+   "https://www.ensonhaber.com/suat-celen-genc-milli-cimnastikcileri-ziyaret-etti-h1590064"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683394-cia-ve-yapay-zeka-sirketleri-arasinda-skandal-is-birligi-resmen-ifsa-oldu",
-   "https://www.haber7.com/guncel/haber/3683396-musta-tipiye-yakalanan-4-kisi-afad-ekiplerince-kurtarildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683397-bakan-bayraktar-nijerde-bu-hafta-ilk-altin-dokumu-gerceklestirilecek",
    "https://www.haber7.com/dunya/haber/3683398-husilerden-riyadda-fuzeli-saldiri-krallik-kulesi-hedef-alindi-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3683394-ciain-hamlesi-ifsa-oldu-skandal-is-birligi-ortaya-cikti-resmen-ifsa-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683399-insaat-maliyet-endeksi-ekimde-artti",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/futbol/haber/3683830-41-yasindaki-super-ligin-eski-golcusunden-rakip-kaleye-fuze",
    "https://www.haber7.com/guncel/haber/3683831-yarin-icin-ilk-kar-tatili-haberi-geldi",
    "https://www.haber7.com/guncel/haber/3683832-is-makinesi-operatorunun-turk-bayragi-hassasiyeti-takdir-topladi",
-   "https://spor.haber7.com/futbol/haber/3683834-2-ligde-14-macta-10-gol-atti-super-ligin-2-devi-istiyor"
+   "https://spor.haber7.com/futbol/haber/3683834-2-ligde-14-macta-10-gol-atti-super-ligin-2-devi-istiyor",
+   "https://www.haber7.com/dunya/haber/3683833-trump-netanyahuyu-cok-cabuk-unuttu-eisenkot-harika-is-cikaracak",
+   "https://www.haber7.com/guncel/haber/3683835-nevsehirde-egitim-ucagi-govdesi-uzerine-inis-yapti",
+   "https://www.haber7.com/dunya/haber/3683836-putinden-yeni-tehdit-karsilik-verecegiz-ustelik-bu-kuresel-olcekte-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2682,13 +2682,11 @@
    "https://www.turkiyehaberajansi.com/okul-kolluk-gorevlilerine-bilgilendirme-semineri-verildi/131994/",
    "https://www.turkiyehaberajansi.com/dur-ihtarina-uymadi-308-bin-920-tl-ceza-araca-75-gun-men-surucuye-tutuklama/131995/",
    "https://www.turkiyehaberajansi.com/arac-cekme-zahmeti-ne-zaman-son-bulacak/131996/",
-   "https://www.turkiyehaberajansi.com/isci-servisi-bariyere-carpti-1-olu-18-yarali/131997/"
+   "https://www.turkiyehaberajansi.com/isci-servisi-bariyere-carpti-1-olu-18-yarali/131997/",
+   "https://www.turkiyehaberajansi.com/diyarbakir-da-cesitli-suclardan-aranan-262-kisi-yakalandi/131998/"
   ]
  },
  "recent_titles": [
-  "ocasiocortez schumerin koltuğu için 2028de senatoya aday olacak",
-  "kayseride 2 dağcı mahsur kaldı kurtarma çalışmasından acı haber geldi",
-  "ab ülkelerinin arge harcamaları geçen yıl 422 milyar avroya yükseldi",
   "imam hatipli öğrencilere togg müjdesi",
   "istanbul havalimanında teksi ücretini ödemeyen yabancı uyruklu yolcu deport edildi",
   "lamine yamal ehliyet sınavını 4 kez geçemedi akıllara arda güler geldi",
@@ -4185,6 +4183,9 @@
   "nevşehirde eğitim uçağı gövdesi üzerine iniş yaptı",
   "türkiyede her 10 kişiden 4ü takım desteklemiyor",
   "rizesporlu adedire mebudeden başakşehir maçı değerlendirmesi",
-  "rus ordusu zaporojyedeki dinyeper hidroelektrik santralinin üzerindeki viyadüğü vurdu"
+  "rus ordusu zaporojyedeki dinyeper hidroelektrik santralinin üzerindeki viyadüğü vurdu",
+  "putinden yeni tehdit karşılık vereceğiz üstelik bu küresel ölçekte olacak",
+  "suat çelen genç milli cimnastikçileri ziyaret etti",
+  "diyarbakırda çeşitli suçlardan aranan 262 kişi yakalandı"
  ]
 }
