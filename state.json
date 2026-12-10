@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/lask-teknik-direktoru-kuhbauerden-mason-greenwood-vurgusu-h1589362",
    "https://www.ensonhaber.com/kayseride-zirve-tirmanisi-donusunde-rahatsizlanan-dagci-oldu-h1589363",
    "https://www.ensonhaber.com/istanbulda-annesinin-balkondan-dusurdugu-bebek-hayatini-kaybetti-h1589364",
    "https://www.ensonhaber.com/manisada-traktore-arkadan-carpan-otomobilin-surucusu-oldu-h1589365",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ithalat-birim-degerindeki-artis-ihracati-geride-birakti-h1589878",
    "https://www.ensonhaber.com/ab-dijital-euro-ve-nakit-odemeler-konusunda-uzlasti-h1589879",
    "https://www.ensonhaber.com/abd-disisleri-bakani-rubiodan-vladimir-zelenskye-nankor-h1589880",
-   "https://www.ensonhaber.com/umutun-olumune-neden-olan-bakim-merkezinin-sahibi-ozgur-erol-bu-bir-ticaret-degil-gonul-hi-h1589881"
+   "https://www.ensonhaber.com/umutun-olumune-neden-olan-bakim-merkezinin-sahibi-ozgur-erol-bu-bir-ticaret-degil-gonul-hi-h1589881",
+   "https://www.ensonhaber.com/sirnakta-karli-mese-ormanlari-goruntulendi-h1589882"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683218-ak-parti-sozcusu-celikten-bekir-bozdagin-vefatiyla-ilgili-aciklama",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683219-uefada-tarihi-karar-somalili-hakem-avrupa-futbolunda-ilki-yasatacak",
    "https://www.haber7.com/dunya/haber/3683220-abdli-vekilden-soykirim-carki-lobi-baskisina-dayanamadi",
    "https://www.haber7.com/guncel/haber/3683221-ak-partili-celik-bekir-bozdagin-15-temmuz-konusmasini-izlerken-gozyaslarina-boguldu",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683652-33-dakikalik-yol-9-dakikaya-dusuyor-milyonlarca-liralik-tasarruf-saglayacak-acilis",
    "https://www.haber7.com/guncel/haber/3683653-3-kisiyi-vuran-saldirganin-yakalanma-hikayesi-sasirtti-otel-etiketi-yakayi-ele-verdi",
    "https://www.haber7.com/yasam/haber/3683654-film-icin-maviye-boyanan-kasaba-15-yildir-eski-haline-donmedi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683655-fed-karari-sonrasi-buyuk-kayip-uc-haftanin-zirvesinden-sert-dustu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683655-fed-karari-sonrasi-buyuk-kayip-uc-haftanin-zirvesinden-sert-dustu",
+   "https://www.haber7.com/guncel/haber/3683657-misinaya-takilan-martiyi-guvenlik-kurtardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2674,12 +2674,6 @@
   ]
  },
  "recent_titles": [
-  "abdullah güler fon soyguncularının allah belasını versin",
-  "istanbul esenyurtta babasının otomobilini kaçıran çocuk park halindeki 7 araca çarparak durabildi",
-  "terkos gölünde tekne alabora oldu balık tutmaya giden 3 kişiden birinin cansız bedeni bulundu",
-  "11 aylık karne açıklandı bakanlık acımadı 11 ayda 32 milyar lira ceza kesildi",
-  "eyüpsultanda zehir tacirlerine darbe",
-  "sanayide 6000 tl yetkili serviste 11 bin 750 tl bakım maliyetleri arttı",
   "ekrem imamoğlunun diplomasının türkiye ve belçika ayağı deşifre oldu",
   "kartınızda bu işaret varsa rahatsınız işte faydası",
   "ahmed şara suriye devriminin yıl dönümünde humusta sabah namazı kıldırdı",
@@ -4173,6 +4167,12 @@
   "abd dışişleri bakanı rubiodan vladimir zelenskye nankör",
   "oğlum bak git videosundaki çocuk yıllar sonra ortaya çıktı sosyal medya onu konuşuyor",
   "fed kararı sonrası büyük kayıp üç haftanın zirvesinden sert düştü",
-  "umutun ölümüne neden olan bakım merkezinin sahibi özgür erol bu bir ticaret değil gönül hikayesi"
+  "umutun ölümüne neden olan bakım merkezinin sahibi özgür erol bu bir ticaret değil gönül hikayesi",
+  "misinaya takılan martıyı güvenlik kurtardı",
+  "dünya bankasından üniversite hastanelerine 6037 milyon avro destek",
+  "abluka vahşeti senatoyu da harekete geçirdi rubioya dikkat çeken mektup",
+  "şırnakta karlı meşe ormanları görüntülendi",
+  "cumhuriyet savcısı ercan kayhan cinayetinde sanığa müebbet hapis cezası",
+  "tüsiaddan abye made in eu çağrısı türkiyeyi dışarıda bırakamazsınız"
  ]
 }
