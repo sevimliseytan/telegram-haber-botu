@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/2027-asgari-ucreti-aciklandi-mi-ne-kadar-1-toplanti-sonucu-h1589561",
-   "https://www.ensonhaber.com/ios-273-cikis-tarihi-belli-oldu-sirinin-yapay-zeka-ozelliklerine-turkce-geliyor-h1589562",
    "https://www.ensonhaber.com/serdal-adalidan-dusan-vlahovic-sozleri-bir-yere-gitmiyor-h1589563",
    "https://www.ensonhaber.com/mukaddes-uc-aylar-yarin-basliyor-61237-h1589564",
    "https://www.ensonhaber.com/arac-kiralamada-depozito-iptal-ve-hasar-kurallari-degisiyor-h1589565",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mehmet-simsek-2027de-enflasyon-yuzde-20-23-seviyesine-dusecek-h1590076",
    "https://www.ensonhaber.com/muglasporda-secimli-olaganustu-genel-kurul-karari-cikti-h1590077",
    "https://www.ensonhaber.com/mardin-buyuksehir-belediye-baskani-ahmet-turk-devlet-bahceliye-tesekkur-etti-h1590078",
-   "https://www.ensonhaber.com/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-yasamini-yitirdi-h1590079"
+   "https://www.ensonhaber.com/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-yasamini-yitirdi-h1590079",
+   "https://www.ensonhaber.com/trabzonspor-jablonec-macinin-ilk-11leri-h1590080",
+   "https://www.ensonhaber.com/andy-burnham-manchester-city-ile-temaslarinda-dogru-hareket-ettigini-savundu-h1590081"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3683375-marketten-tavuk-alanlar-dikkat-bu-renkle-karsilasirsaniz-acil-birakin",
-   "https://www.haber7.com/guncel/haber/3683345-bekir-bozdaga-veda-cumhurbaskani-erdogan-tbmmdeki-torene-katildi",
-   "https://www.haber7.com/guncel/haber/3683412-son-dakika-chpnin-kurultay-davasina-yargitaydan-kritik-karar",
    "https://www.haber7.com/yasam/haber/3651903-atmden-islem-yapanlara-uyari-yeni-tuzak-ifsa-oldu-para-buhar-oluyor",
    "https://www.haber7.com/kitap/haber/3683415-gazeteci-yazar-ibrahim-karahandan-yeni-siir-kitabi-gulun-hatiri-kalmasin",
    "https://www.haber7.com/guncel/haber/3683416-mecliste-bekir-bozdaga-veda-kurtulmus-iyi-bir-insan-saglam-bir-musluman",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3683846-22-ildeki-vatandaslara-pes-pese-uyari-uyari-cok-sayida-ilde-alarm-verildi",
    "https://spor.haber7.com/super-lig/haber/3683840-anthony-taylor-tartismali-pozisyonlari-yorumladi",
    "https://www.haber7.com/siyaset/haber/3683850-gorevine-iade-edilen-ahmet-turkten-son-dakika-bahceli-aciklamasi",
-   "https://spor.haber7.com/galatasaray/haber/3683851-aek-baskanindan-galatasaray-ve-okan-buruk-icin-olay-sozler"
+   "https://spor.haber7.com/galatasaray/haber/3683851-aek-baskanindan-galatasaray-ve-okan-buruk-icin-olay-sozler",
+   "https://spor.haber7.com/trabzonspor/haber/3683852-trabzonspor-jablonec-ilk-11ler-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3683853-icisleri-bakani-mustafa-ciftci-tbmmye-toggla-geldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683854-finans-devinden-2027-emtia-tahmini-altin-gumus-ve-petrol-ne-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2687,8 +2687,6 @@
   ]
  },
  "recent_titles": [
-  "batmanda yolda obruk oluştu bulvar trafiğe kapatıldı",
-  "manisada traktöre arkadan çarpan otomobilin sürücüsü öldü",
   "bir mektup ortak panik abdden türkiye haberini alınca karşı harekete geçtiler",
   "şampiyonlar liginde tansiyon yükseldi yunan ekibinden provokatif paylaşım",
   "mobilya tercihleri açıklandı körfezde ihtişam avrupada sadelik amerikada konfor",
@@ -4186,6 +4184,8 @@
   "trabzonspor  jablonec ilk 11ler belli oldu",
   "içişleri bakanı mustafa çiftçi tbmmye toggla geldi",
   "gazzede soğuk hava nedeniyle 11 günlük bebek yaşamını yitirdi",
-  "trabzonspor  jablonec maçının ilk 11leri"
+  "trabzonspor  jablonec maçının ilk 11leri",
+  "finans devinden 2027 emtia tahmini altın gümüş ve petrol ne olacak",
+  "andy burnham manchester city ile temaslarında doğru hareket ettiğini savundu"
  ]
 }
