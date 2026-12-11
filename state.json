@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/antalyada-motokuryenin-saldirisina-ugrayan-kadin-artik-kapimin-onune-cikamiyorum-h1589861",
-   "https://www.ensonhaber.com/bilecikte-kacak-tutun-operasyonu-17-bin-800-dolu-makaron-ele-gecirildi-h1589860",
    "https://www.ensonhaber.com/ayca-aysin-turan-siyahlar-icinde-dekoltesi-dikkat-cekti-h1589862",
    "https://www.ensonhaber.com/mhp-genel-baskani-devlet-bahceliden-regaip-kandili-mesaji-h1589863",
    "https://www.ensonhaber.com/makam-araclarinin-yas-ortalamasi-aciklandi-h1589864",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/feto-firarisi-eski-danistay-genel-sekreteri-hasan-demir-antalyada-yakalandi-h1590351",
    "https://www.ensonhaber.com/altindan-bile-degerli-yerin-2-bin-metre-altindan-cikariliyor-otomotiv-sektorunde-kullanili-h1590352",
    "https://www.ensonhaber.com/boluda-kafesteki-papaganlarin-deprem-aninda-panige-kapildigi-anlar-kamerada-h1590353",
-   "https://www.ensonhaber.com/donald-trump-duyurdu-rusya-ve-ukrayna-arasinda-yilbasi-ateskesi-uygulanacak-h1590354"
+   "https://www.ensonhaber.com/donald-trump-duyurdu-rusya-ve-ukrayna-arasinda-yilbasi-ateskesi-uygulanacak-h1590354",
+   "https://www.ensonhaber.com/israilde-goreve-baslayan-basbakan-eisenkot-aglama-duvarina-gitti-h1590355",
+   "https://www.ensonhaber.com/zambiyada-kolera-salgini-can-kaybi-106ya-yukseldi-h1590356"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683652-33-dakikalik-yol-9-dakikaya-dusuyor-milyonlarca-liralik-tasarruf-saglayacak-acilis",
-   "https://www.haber7.com/guncel/haber/3683653-3-kisiyi-vuran-saldirganin-yakalanma-hikayesi-sasirtti-otel-etiketi-yakayi-ele-verdi",
    "https://www.haber7.com/yasam/haber/3683654-film-icin-maviye-boyanan-kasaba-15-yildir-eski-haline-donmedi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683655-fed-karari-sonrasi-buyuk-kayip-uc-haftanin-zirvesinden-sert-dustu",
    "https://www.haber7.com/guncel/haber/3683657-misinaya-takilan-martiyi-guvenlik-kurtardi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3684105-corum-fk-amedspor-macta-2-gol-var-canli",
    "https://spor.haber7.com/super-lig/haber/3684105-corum-fk-amedspor-2-gol-1-kirmizi-kart-canli",
    "https://www.haber7.com/guncel/haber/3684110-feto-uyeliginden-hukumlu-eski-danistay-genel-sekreteri-hasan-demir-yakalandi",
-   "https://spor.haber7.com/besiktas/haber/3684115-besiktas-euroleaguede-103-sayiyla-kaybetti"
+   "https://spor.haber7.com/besiktas/haber/3684115-besiktas-euroleaguede-103-sayiyla-kaybetti",
+   "https://spor.haber7.com/super-lig/haber/3684105-corum-fk-amedspor-3-gol-1-kirmizi-kart-canli",
+   "https://www.haber7.com/kultur/haber/3684116-turk-dizileri-yaklasik-170-ulkede-1-milyara-yakin-izleyiciye-ulasiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2709,9 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "enerjide tam bağımsızlık hamlesi büyüyor gabarda rekor rakamlar peş peşe geldi",
-  "baykar k2 gözükaradan dikkat çeken test selçuk bayraktar paylaştı",
-  "israilde koalisyon kurmak için anlaşma resmen imzalandı",
   "emeklilere kademeli ek zam formülü",
   "ömer çelikten cumhurbaşkanı erdoğanın suriye ziyaretine ilişkin açıklama",
   "hükümet kadının çekildiği konak bakın neresi çıktı işte son hali",
@@ -4208,6 +4205,9 @@
   "boluda kafesteki papağanların deprem anında paniğe kapıldığı anlar kamerada",
   "beşiktaş euroleaguede 103 sayıyla kaybetti",
   "donald trump duyurdu rusya ve ukrayna arasında yılbaşı ateşkesi uygulanacak",
-  "israilde göreve başlayan başbakan eisenkot ağlama duvarına gitti"
+  "israilde göreve başlayan başbakan eisenkot ağlama duvarına gitti",
+  "türk dizileri yaklaşık 170 ülkede 1 milyara yakın izleyiciye ulaşıyor",
+  "zambiyada kolera salgını can kaybı 106ya yükseldi",
+  "istanbulda baraj doluluk oranlarında 1 ayda yüzde 9luk yükseliş"
  ]
 }
