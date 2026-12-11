@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-tartistigi-esini-cocugunun-yaninda-bicakla-yaraladi-h1589777",
-   "https://www.ensonhaber.com/sivasta-silahli-kavgada-1-kisi-yaralandi-h1589778",
    "https://www.ensonhaber.com/emre-belozoglu-10-puanla-kesin-tur-atlariz-h1589779",
    "https://www.ensonhaber.com/fenerbahce-lindemans-aalst-deplasmaninda-yenildi-h1589780",
    "https://www.ensonhaber.com/izmirde-uyusturucu-operasyonu-3-tutuklama-28054-h1589781",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israilin-yeni-basbakani-gadi-eisenkot-ayzenkot-kimdir-h1590289",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-maci-hazirliklarina-basladi-16002-h1590290",
    "https://www.ensonhaber.com/tufan-erhurman-rum-tarafina-oyun-degistirici-olarak-sundugu-oneriyi-acikladi-h1590291",
-   "https://www.ensonhaber.com/kisin-kalorifer-peteklerinin-uzerine-ceviz-diziyorlar-sebebini-duyan-sasiriyor-h1590292"
+   "https://www.ensonhaber.com/kisin-kalorifer-peteklerinin-uzerine-ceviz-diziyorlar-sebebini-duyan-sasiriyor-h1590292",
+   "https://www.ensonhaber.com/aydin-icin-kuvvetli-yagis-uyarisi-h1590293",
+   "https://www.ensonhaber.com/milastaki-sulak-alan-gocmen-kuslari-agirliyor-h1590294"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3683574-besiktasli-yildiza-burak-yilmaz-kancasi-corum-fkya-istiyor",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683575-arda-turanin-shakhtari-devler-liginde-farka-kostu",
    "https://www.haber7.com/guncel/haber/3683576-bekir-bozdag-paylasimlarina-sorusturma-69-hesaba-erisim-engeli",
    "https://ekonomi.haber7.com/ekonomi/haber/3683577-bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/seyahat/haber/3684018-kapisindan-tavanina-kadar-sanat-eseri-180-yillik-civisiz-cami-nakis-gibi-islendi",
    "https://www.haber7.com/guncel/haber/3684019-sifir-aldigi-elektrikli-arac-kusurlu-cikti-mahkemeden-emsal-niteliginde-karar",
    "https://spor.haber7.com/fenerbahce/haber/3684020-fenerbahceye-2-mujde-transferler-bedavaya-bitecek-gibi",
-   "https://www.haber7.com/teknoloji/haber/3683967-bakan-simsekten-cari-denge-mesaji-kalici-kazanimlar-saglaniyor"
+   "https://www.haber7.com/teknoloji/haber/3683967-bakan-simsekten-cari-denge-mesaji-kalici-kazanimlar-saglaniyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkuaz-kart-teslim-toreninde-bakanlardan-pes-pese-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2110,7 +2110,8 @@
    "https://www.mynet.com/magazin/kubilay-kaan-kundakci-cinayetinde-yeni-gelisme-whatsapp-mesajlari-silinmis-130100608788",
    "https://www.mynet.com/magazin/ece-uslu-imaj-tazeledi-son-hali-pek-begenilmedi-130100608791",
    "https://www.mynet.com/magazin/masterchef-gamze-tosun-igne-iplige-dondu-bambaska-biri-130100608794",
-   "https://www.mynet.com/magazin/ebru-salli-nin-oglu-beren-tan-gundem-oldu-abla-kardes-gibiler-130100608797"
+   "https://www.mynet.com/magazin/ebru-salli-nin-oglu-beren-tan-gundem-oldu-abla-kardes-gibiler-130100608797",
+   "https://www.mynet.com/magazin/daha-17-29-bolum-2-fragman-izle-buna-yuregimiz-dayanmaz-130100608800"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261204/icisleri-bakani-ciftciden-diploma-gondermesi-millet-yurt-disindan-siparis-veriyor-geliyor-1110823209.html",
@@ -2697,12 +2698,6 @@
   ]
  },
  "recent_titles": [
-  "hz mevlananın 753 vuslat yıldönümü anma törenleri kapsamında sema ayini şerifleri başladı",
-  "tarihi dizilerden yeraltına geçti rüzgarın adamı geliyor",
-  "abden çinle olası ticaret savaşı için acil durdurma düğmesi hazırlığı",
-  "evinizin ya da iş yerinizin önüne duba ya saksı koyuyorsanız dikkat hapis cezası bile alabilirsiniz",
-  "yapay zekada yerli ve milli dönem bilge cuma günü erişime açılıyor",
-  "bağdattan kritik imza kalkınma yoluna ulusal güvenlik zırhı",
   "bekir bozdağın ardından",
   "kurtlar vadisinin deli hikmeti erdem ergüney ödül töreninde ortaya çıktı",
   "yunan polisinden galatasaray taraftarına coplu saldırı o anlar kamerada",
@@ -4196,6 +4191,12 @@
   "fenerbahçe trabzonspor maçı hazırlıklarına başladı",
   "tufan erhürman rum tarafına oyun değiştirici olarak sunduğu öneriyi açıkladı",
   "kışın kalorifer peteklerinin üzerine ceviz diziyorlar sebebini duyan şaşırıyor",
-  "aydın için kuvvetli yağış uyarısı"
+  "aydın için kuvvetli yağış uyarısı",
+  "turkuaz kart teslim töreninde bakanlardan peş peşe açıklamalar",
+  "fitchten türkiye için 3 yıllık tahmin",
+  "sarıyerdeki bir sokakta çökme bölgeye ekipler sevk edildi",
+  "milastaki sulak alan göçmen kuşları ağırlıyor",
+  "kış şartlarına karşı 10 maddelik tedbir planı devrede",
+  "daha 17 29 bölüm 2 fragman izle buna yüreğimiz dayanmaz"
  ]
 }
