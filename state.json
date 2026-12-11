@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bartindaki-maden-kazasinda-4-sirket-yoneticisi-gozaltinda-h1589740",
-   "https://www.ensonhaber.com/omer-onan-cumhurbaskanligi-kupasi-zaferini-degerlendirdi-h1589741",
    "https://www.ensonhaber.com/ahmet-caki-mutluyuz-onemli-bir-kupa-h1589742",
    "https://www.ensonhaber.com/son-dakika-fed-yilin-son-faiz-kararini-acikladi-h1589743",
    "https://www.ensonhaber.com/esenler-erokspor-scm-universitatea-craiova-deplasmaninda-kazandi-h1589744",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/musta-pancar-ureticileri-kar-ve-dona-ragmen-hasat-mesaisini-surduruyor-h1590252",
    "https://www.ensonhaber.com/firari-feto-suphelisi-cevheri-guvene-bilgi-aktaran-9-supheliye-islem-h1590253",
    "https://www.ensonhaber.com/ingiliz-basinindan-eisenkot-yorumu-kimse-baris-yanlisi-oldugu-yanilgisina-kapilmasin-h1590254",
-   "https://www.ensonhaber.com/ismail-ozdemirden-sokak-roportajlari-icin-basin-karti-sarti-onerisi-h1590255"
+   "https://www.ensonhaber.com/ismail-ozdemirden-sokak-roportajlari-icin-basin-karti-sarti-onerisi-h1590255",
+   "https://www.ensonhaber.com/besiktas-ernest-pokuyla-yollari-ayiracak-h1590256",
+   "https://www.ensonhaber.com/sosyal-medya-fenomeni-maymun-punch-oldu-h1590257"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683557-son-dakika-karabukte-egitime-kar-engeli",
    "https://www.haber7.com/guncel/haber/3683558-bakan-gulerden-suudi-arabistan-savunma-bakani-ile-kritik-gorusme",
    "https://www.haber7.com/guncel/haber/3683559-150-koy-yolunda-ulasim-saglanamiyor",
    "https://www.haber7.com/guncel/haber/3683556-son-dakika-2-ilimizden-haber-geldi-yarin-okullar-tatil-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683995-bir-ilk-hayatini-chatgpt-kurtardi",
    "https://www.haber7.com/guncel/haber/3683996-istanbulda-korkutan-yangin-cok-sayida-ekip-bolgede",
    "https://www.haber7.com/guncel/haber/3683981-gonullere-dokunan-anlar-unutulmadi-cumhurbaskani-erdogandan-iki-cocuga-anlamli-hediye",
-   "https://spor.haber7.com/futbol/haber/3683997-uefa-kulupler-siralamasi-guncellendi-super-lig-devi-7-basamak-birden-yukseldi"
+   "https://spor.haber7.com/futbol/haber/3683997-uefa-kulupler-siralamasi-guncellendi-super-lig-devi-7-basamak-birden-yukseldi",
+   "https://www.haber7.com/dunya/haber/3683998-ciprastan-turkiye-yakarisi-onlar-uretiyor-biz-satin-aliyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2695,8 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "bekir bozdağ son yolculuğuna uğurlanıyor",
-  "okan burukun oğlunun darbedildiği anlar ortaya çıktı",
   "google nano banana 3ü yayınladı görsel düzenleme dönemi başlıyor",
   "israilde eisenkot hükümeti için güven oylaması yarın yapılacak",
   "ekvadorda el nino kaynaklı yağışlar can aldı 47 ölü 180 binden fazla kişi etkilendi",
@@ -4194,6 +4192,8 @@
   "kievin merkezinde otomobil infilak etti ölüler var",
   "bakan kacır duyurdu yerli yapay zeka bilge kullanıma sunuldu",
   "ismail özdemirden sokak röportajları için basın kartı şartı önerisi",
-  "beşiktaş ernest pokuyla yolları ayıracak"
+  "beşiktaş ernest pokuyla yolları ayıracak",
+  "çiprastan türkiye yakarışı onlar üretiyor biz satın alıyoruz",
+  "sosyal medya fenomeni maymun punch öldü"
  ]
 }
