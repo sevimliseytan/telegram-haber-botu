@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/borsada-takas-suresi-kisalacak-h1589832",
    "https://www.ensonhaber.com/gunes-sistemi-disinda-ilk-kez-uydu-kesfedilmis-olabilir-h1589833",
    "https://www.ensonhaber.com/kemal-memisoglu-acikladi-turkiyede-ortalama-yasam-suresi-uzadi-h1589834",
    "https://www.ensonhaber.com/abd-kongresi-trumpin-savas-bakanligi-isim-degisikligini-reddetti-h1589835",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogana-ozel-islemeli-gumus-kamci-takdim-edildi-h1590322",
    "https://www.ensonhaber.com/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-milyonlarca-izlenmeye-ulasti-h1590323",
    "https://www.ensonhaber.com/emmanuel-agbadoudan-sakatlik-sonrasi-mesaj-daha-guclu-donecegim-h1590324",
-   "https://www.ensonhaber.com/suriyede-yeni-atama-mustafa-kemal-esved-bakanlik-gorevine-getirildi-h1590325"
+   "https://www.ensonhaber.com/suriyede-yeni-atama-mustafa-kemal-esved-bakanlik-gorevine-getirildi-h1590325",
+   "https://www.ensonhaber.com/osmaniye-merkezli-silahli-suc-orgutu-operasyonu-57-tutuklama-h1590326"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683609-altin-fiyatlarinda-sert-hareketler-gozler-bugun-aciklanacak-veride",
-   "https://www.haber7.com/seyahat/haber/3683611-cildir-golu-dondu-atli-kizaklar-buza-indi-simge-etkinlikte-heyecan-basladi",
    "https://www.haber7.com/guncel/haber/3683613-genclerin-meslek-secimi-neye-gore-sekillenmeli",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683612-firtina-ilk-8-yolunda-hata-yapmak-istemiyor-trabzonspor-jablonec-muhtemel-11ler",
    "https://www.haber7.com/guncel/haber/3683615-imamoglunun-yeminli-fedaileri",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684072-basradan-avrupaya-yeni-hat-17-milyar-dolarlik-ticaret-koridoru",
    "https://www.haber7.com/guncel/haber/3684058-erdogandan-turk-dunyasi-icin-5-maddelik-yol-haritasi-bu-kardesligi-kimse-bozamayacak",
    "https://www.haber7.com/3sayfa/haber/3684074-edirnede-34-kacak-gocmen-yakalandi",
-   "https://spor.haber7.com/basketbol/haber/3684075-anadolu-efeste-buyuk-sok-yildiz-oyuncu-4-6-hafta-yok"
+   "https://spor.haber7.com/basketbol/haber/3684075-anadolu-efeste-buyuk-sok-yildiz-oyuncu-4-6-hafta-yok",
+   "https://www.haber7.com/siyaset/haber/3684076-yeni-partili-belediyede-odeme-krizi-parasini-alamayan-isciler-catiya-cikti",
+   "https://www.haber7.com/kultur/haber/3684077-cagri-filminin-bilinmeyen-yonleri-yarim-asirlik-basyapitin-sirri-ne"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2700,9 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "erdoğan gözyaşları içinde bekir bozdağı anlattı dava arkadaşımdı",
-  "manchester united satılığa çıkıyor dudak uçuklatan bedel",
-  "borsada alım fırsatı mı piyasaların gözü o kararda",
   "borsa yükselişe geçti",
   "güney sudanda cumhurbaşkanı adayından adaylık ücretini inekle ödeyelim çıkışı",
   "kınalımalkara otoyolunun yapımı sürüyor istanbulçanakkale arası 2 saate düşecek",
@@ -4199,6 +4196,9 @@
   "anadolu efeste büyük şok yıldız oyuncu 46 hafta yok",
   "yeni partili belediyede ödeme krizi parasını alamayan işçiler çatıya çıktı",
   "suriyede yeni atama mustafa kemal esved bakanlık görevine getirildi",
-  "ukrayna basını kievdeki patlamada ukraynalı tuğgeneral hayatını kaybetti"
+  "ukrayna basını kievdeki patlamada ukraynalı tuğgeneral hayatını kaybetti",
+  "çağrı filminin bilinmeyen yönleri yarım asırlık başyapıtın sırrı ne",
+  "arjantinde dev final di maria ve correa şampiyonluk için karşı karşıya",
+  "osmaniye merkezli silahlı suç örgütü operasyonu 57 tutuklama"
  ]
 }
