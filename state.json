@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/esenler-erokspor-scm-universitatea-craiova-deplasmaninda-kazandi-h1589744",
-   "https://www.ensonhaber.com/denizli-basket-lions-de-geneveye-sans-tanimadi-h1589745",
    "https://www.ensonhaber.com/bircok-ilde-okullarda-kar-tatili-h1589746",
    "https://www.ensonhaber.com/arda-turanin-takimi-shakhtar-donetsk-devler-liginde-kazandi-h1589747",
    "https://www.ensonhaber.com/fedin-faiz-karari-sonrasi-altinda-son-durum-h1589748",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/besiktas-ernest-pokuyla-yollari-ayiracak-h1590256",
    "https://www.ensonhaber.com/sosyal-medya-fenomeni-maymun-punch-oldu-h1590257",
    "https://www.ensonhaber.com/golet-kenarinda-buldu-siradan-bir-kaya-sandi-100-milyon-yillik-sir-cikti-h1590258",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-gorme-engelli-meryem-ve-elife-anlamli-hediye-h1590259"
+   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-gorme-engelli-meryem-ve-elife-anlamli-hediye-h1590259",
+   "https://www.ensonhaber.com/bursada-10-yillik-cinayet-firarisi-siginakta-yakalandi-h1590260",
+   "https://www.ensonhaber.com/ardahanda-soguklar-su-giderlerini-dondurdu-h1590261"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683556-son-dakika-2-ilimizden-haber-geldi-yarin-okullar-tatil-edildi",
    "https://www.haber7.com/kitap/haber/3683560-dergah-yayinlarinin-yeni-kitaplari-okurlarla-bulustu",
    "https://www.haber7.com/guncel/haber/3683561-milasta-camide-kuran-i-kerim-ve-halilar-atese-verildi",
    "https://spor.haber7.com/basketbol/haber/3683548-31-cumhurbaskanligi-kupasi-fenerbahcenin-derbide-galatasarayi-devirdi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/futbol/haber/3683997-uefa-kulupler-siralamasi-guncellendi-super-lig-devi-7-basamak-birden-yukseldi",
    "https://www.haber7.com/dunya/haber/3683998-ciprastan-turkiye-yakarisi-onlar-uretiyor-biz-satin-aliyoruz",
    "https://www.haber7.com/guncel/haber/3683999-feto-firarisi-cevheri-guvene-bilgi-sizdiranlara-operasyon-9-supheliye-islem",
-   "https://spor.haber7.com/super-lig/haber/3684001-fenerbahce-trabzonspor-maclarinda-golleri-yabancilar-atiyor"
+   "https://spor.haber7.com/super-lig/haber/3684001-fenerbahce-trabzonspor-maclarinda-golleri-yabancilar-atiyor",
+   "https://www.haber7.com/guncel/haber/3683999-feto-firarisi-cevheri-guvene-bilgi-akisi-iddiasi-9-supheliye-islem-yapildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2695,8 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "cia yapay zeka şirketleriyle gizli istihbarat paylaştı",
-  "haberleşmeci emekli polisler buluştu",
   "bekir bozdağa veda cumhurbaşkanı erdoğan tbmmdeki törene katıldı",
   "atmden işlem yapanlara uyarı yeni tuzak ifşa oldu para buhar oluyor",
   "gazeteci yazar ibrahim karahandan yeni şiir kitabı gülün hatırı kalmasın",
@@ -4194,6 +4192,8 @@
   "gölet kenarında buldu sıradan bir kaya sandı 100 milyon yıllık sır çıktı",
   "fenerbahçetrabzonspor maçlarında golleri yabancılar atıyor",
   "cumhurbaşkanı erdoğandan görme engelli meryem ve elife anlamlı hediye",
-  "bursada 10 yıllık cinayet firarisi sığınakta yakalandı"
+  "bursada 10 yıllık cinayet firarisi sığınakta yakalandı",
+  "fetö firarisi cevheri güvene bilgi akışı iddiası 9 şüpheliye işlem yapıldı",
+  "ardahanda soğuklar su giderlerini dondurdu"
  ]
 }
