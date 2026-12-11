@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdoganda-iki-onemli-telefon-gorusmesi-h1589721",
-   "https://www.ensonhaber.com/ayak-bilegi-kirilan-emmanuel-agbadou-ameliyat-oldu-h1589722",
-   "https://www.ensonhaber.com/zonguldakta-14-yil-once-oldurulen-adamin-katiline-muebbet-hapis-cezasi-verildi-h1589723",
    "https://www.ensonhaber.com/muglada-supheli-olum-yasli-kadinin-komsusu-tutuklandi-h1589724",
    "https://www.ensonhaber.com/trabzonspordan-fenerbahce-maci-biletlerine-iliskin-aciklama-h1589725",
    "https://www.ensonhaber.com/bakan-yasar-guler-suudi-arabistanli-mevkidasi-ile-telefonda-gorustu-h1589726",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/istanbul-emniyetinden-636-kiloluk-narkotik-vurgunu-bir-gecede-iki-operasyon-h1590233",
    "https://www.ensonhaber.com/bursada-20-aydir-yasam-mucadelesi-veren-genc-kizdan-aci-haber-h1590234",
    "https://www.ensonhaber.com/kilyos-sahilini-nohut-kapladi-karaya-oturan-gemi-yari-batik-hale-geldi-h1590235",
-   "https://www.ensonhaber.com/xiaomi-18-pro-ve-18-pro-max-turkiyede-on-satista-iste-fiyati-ve-ozellikleri-h1590236"
+   "https://www.ensonhaber.com/xiaomi-18-pro-ve-18-pro-max-turkiyede-on-satista-iste-fiyati-ve-ozellikleri-h1590236",
+   "https://www.ensonhaber.com/destek-programi-baslatildi-penceresini-degistirene-para-odenecek-h1590237",
+   "https://www.ensonhaber.com/imamoglu-insaat-sorusturmasi-mevlut-imamoglu-adliyeye-sevk-edildi-h1590238",
+   "https://www.ensonhaber.com/rizede-firari-cinayet-zanlisini-ele-veren-o-ev-goruntulendi-h1590239"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683540-komsu-ulkeden-gta-6-karari-tum-ulkede-yasaklandi-sebebi-begeni-topladi",
-   "https://www.haber7.com/guncel/haber/3683541-korkunc-cinayet-sonrasi-bir-sehir-o-katili-ariyor-cember-daraldi-iki-kritik-gelisme",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683542-trendyol-sanat-ve-baseden-genc-sanatcilara-guclu-destek",
-   "https://www.haber7.com/guncel/haber/3683543-mekkede-40-yil-mahsur-kalmisti-ali-baybasa-anlamli-ziyaret",
-   "https://www.haber7.com/dunya/haber/3683540-gta-6yi-tum-ulkede-yasakladilar-cezasi-20-bin-dolar-sebebi-begeni-topladi",
    "https://www.haber7.com/dunya/haber/3683540-gta-6yi-tum-ulkede-yasakladilar-cezasi-20-bin-dolar",
    "https://ekonomi.haber7.com/ekonomi/haber/3683544-ticaret-bakanligi-11-ayda-440-binden-fazla-firma-ve-516-milyon-urun-denetledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683545-abd-kongresinde-hukumetin-kapanmasini-onlemek-icin-kisa-vadeli-butce-tasarilari-sunuldu",
@@ -1391,7 +1386,12 @@
    "https://spor.haber7.com/besiktas/haber/3683977-almanlar-besiktasin-4-0lik-maglubiyetini-mansetlere-tasidi",
    "https://spor.haber7.com/galatasaray/haber/3683978-galatasarayda-osimhen-icin-geri-sayim-basladi-iste-donecegi-mac",
    "https://www.haber7.com/guncel/haber/3683979-kazada-yasamini-yitiren-2-uzman-cavusun-cenazesi-memleketlerine-ugurlandi",
-   "https://www.haber7.com/3sayfa/haber/3683980-kirikkalede-2-firari-hukumlu-yakalandi"
+   "https://www.haber7.com/3sayfa/haber/3683980-kirikkalede-2-firari-hukumlu-yakalandi",
+   "https://www.haber7.com/guncel/haber/3683981-duygu-dolu-goruntuler-gundem-olmustu-cumhurbaskani-erdogandan-meryem-ve-elife-surpriz",
+   "https://www.haber7.com/teknoloji/haber/3683976-turkiyenin-yerli-yapay-zekasi-bilge-erisime-acildi-5-farkli-modelle-geldi",
+   "https://spor.haber7.com/super-lig/haber/3683982-galatasaray-uc-eksikle-eyupspor-macina-cikacak",
+   "https://www.haber7.com/dunya/haber/3683983-yunanistandan-guney-kibrisa-iha-savar-sevkiyati",
+   "https://www.haber7.com/teknoloji/haber/3683984-turkceyi-iliklerine-kadar-anlayan-model-bilge-nedir-nasil-kullanilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2695,10 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "abdli uzman henningsen ab ve ingilterenin kırım hesabı çöktü",
-  "bursada yaban hayvanları unutulmadı belediye ekipleri harekete geçti",
-  "cia ve yapay zeka şirketleri arasında skandal iş birliği resmen ifşa oldu",
-  "bakan bayraktar nijerde bu hafta ilk altın dökümü gerçekleştirilecek",
   "husilerden riyadda füzeli saldırı krallık kulesi hedef alındı yaralılar var",
   "inşaat maliyet endeksi ekimde arttı",
   "açıklamasız para transferi yapanlar dikkat yargıtay bankanın kararını onadı",
@@ -4194,6 +4190,10 @@
   "xiaomi 18 pro ve 18 pro max türkiyede ön satışta işte fiyatı ve özellikleri",
   "destek programı başlatıldı penceresini değiştirene para ödenecek",
   "imamoğlu inşaat soruşturması mevlüt imamoğlu adliyeye sevk edildi",
-  "boyun masajı yaptırmayı seviyorsanız dikkat babasının yaptığı boyun masajının ardından beyin damarında yırtılma oluştu"
+  "boyun masajı yaptırmayı seviyorsanız dikkat babasının yaptığı boyun masajının ardından beyin damarında yırtılma oluştu",
+  "türkçeyi iliklerine kadar anlayan model bilge nedir nasıl kullanılır",
+  "rizede firari cinayet zanlısını ele veren o ev görüntülendi",
+  "bilecik merkezli yasa dışı bahis operasyonu 10 şüpheli tutuklandı",
+  "beykozda kaynakçılara göz açtırılmıyor"
  ]
 }
