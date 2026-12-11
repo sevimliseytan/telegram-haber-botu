@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/son-dakika-icisleri-ve-saglik-bakanliginin-butcesi-kabul-edildi-h1589769",
-   "https://www.ensonhaber.com/aydinda-kursun-isabet-eden-kisi-agir-yaralandi-h1589770",
    "https://www.ensonhaber.com/ngolo-kante-fenerbahce-tarihine-gecti-h1589771",
    "https://www.ensonhaber.com/real-madrid-zirvede-sampiyonlar-liginde-sonuclar-h1589772",
    "https://www.ensonhaber.com/mason-greenwood-gol-atmaktansa-3-puani-tercih-ederim-h1589773",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/resmi-ilan-ucretlerine-yuzde-40in-uzerinde-zam-yapildi-h1590281",
    "https://www.ensonhaber.com/israilde-arap-milletvekilinden-ben-gvire-tepki-cik-disari-kopek-h1590282",
    "https://www.ensonhaber.com/ido-tatlises-dogal-gaz-faturasina-isyan-etti-boyle-olmem-fuze-atin-h1590283",
-   "https://www.ensonhaber.com/fenerbahce-ve-trabzonsporda-gol-yukunu-kanatlar-cekiyor-h1590284"
+   "https://www.ensonhaber.com/fenerbahce-ve-trabzonsporda-gol-yukunu-kanatlar-cekiyor-h1590284",
+   "https://www.ensonhaber.com/altinda-8-bin-liradan-6-bin-100-liraya-kuyumcular-bombos-h1590285",
+   "https://www.ensonhaber.com/istanbul-sariyerde-yolda-cokme-meydana-geldi-h1590286"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3683568-lask-linz-fenerbahce-ilk-11ler-belli-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683569-abd-merkez-bankasi-fed-faiz-kararini-acikladi-yilin-son-ayinda-surpriz",
    "https://spor.haber7.com/besiktas/haber/3683570-italianodan-transfer-sozu-kesinlikle-yapilacak-diye-duyurdu",
    "https://www.haber7.com/dunya/haber/3683571-irandan-ingilterenin-casusluk-suclamasina-tepki",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683573-flas-iddia-okan-buruk-marios-iliopoulostan-ozur-diledi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/3sayfa/haber/3684011-balikesirde-feci-kaza-22-yasindaki-ayca-hayatini-kaybetti-teyzesi-yaralandi",
    "https://spor.haber7.com/trabzonspor/haber/3684013-fenerbahce-maci-oncesi-salahin-son-durumu-belli-oldu",
    "https://www.haber7.com/guncel/haber/3684014-tsknin-gucune-guc-katacak-elektrikli-zirhli-personel-tasiyicisi-envanterde",
-   "https://www.haber7.com/guncel/haber/3684015-aslihan-sinem-cicek-davasinda-cezalar-belli-oldu"
+   "https://www.haber7.com/guncel/haber/3684015-aslihan-sinem-cicek-davasinda-cezalar-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684016-cevdet-yilmazdan-onemli-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3684017-uc-aylar-ihsan-yolculugu-basin-aciklamasi-istanbulda-gerceklestirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2113,7 +2113,6 @@
    "https://www.mynet.com/magazin/ebru-salli-nin-oglu-beren-tan-gundem-oldu-abla-kardes-gibiler-130100608797"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/burnham-ve-macronun-irkci-ifadeleri-fasizmin-avrupada-tamamen-ezilmedigini-gosteriyor-1110823012.html",
    "https://anlatilaninotesi.com.tr/20261204/icisleri-bakani-ciftciden-diploma-gondermesi-millet-yurt-disindan-siparis-veriyor-geliyor-1110823209.html",
    "https://anlatilaninotesi.com.tr/20261204/italyada-genel-grev-isciler-silahlanma-politikalarina-karsi-sokaga-cikti-1110822137.html",
    "https://anlatilaninotesi.com.tr/20261204/mustafa-hos-fon-vurgununun-maliyeti-245-milyar-dolarla-neler-yapilabilecegini-anlatti-1110823329.html",
@@ -2612,7 +2611,8 @@
    "https://anlatilaninotesi.com.tr/20261211/italyan-ciftcilerden-brukselde-yapay-protein-protestosu-gida-egemenligimiz-tehlikede-1110963221.html",
    "https://anlatilaninotesi.com.tr/20261211/ahmet-turk-25-ay-sonra-mardin-buyuksehir-belediye-baskanligina-dondu-cumhurbaskani-erdogan-ile-1110967670.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-umraniye-atasehir-goztepe-metro-hattinin-acilis-tarihi-belli-oldu-yolculuk-suresini-21-1110967878.html",
-   "https://anlatilaninotesi.com.tr/20261211/cekyadan-cok-guclu-siber-saldiri-aciklamasi-kimlik-pasaport-ehliyet-islemleri-durdu-1110968045.html"
+   "https://anlatilaninotesi.com.tr/20261211/cekyadan-cok-guclu-siber-saldiri-aciklamasi-kimlik-pasaport-ehliyet-islemleri-durdu-1110968045.html",
+   "https://anlatilaninotesi.com.tr/20261211/bursada-marangoz-atolyesinde-patlama-yaralilar-var-araclar-hasar-gordu-1110968646.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2697,15 +2697,6 @@
   ]
  },
  "recent_titles": [
-  "araç kiralamada depozito iptal ve hasar kuralları değişiyor",
-  "washingtondan tarihi suriye adımı şam için yollar açık",
-  "fenerbahçenin lask maçı öncesi dikkat çeken istatistiği 10 maçtır değişmedi",
-  "jeffrey epstein dizisine hollywooddan vetolaura dernli proje rafa kalktı",
-  "ak partiden bekir bozdağ için duygusal video",
-  "sürücüler dikkat edevletten şimdi bakın aksi halde geçersiz oluyor",
-  "teknoloji dünyasının önde gelen isimlerinden yapay zeka uyarısı insan denetimi kaybolabilir",
-  "yeni parti genel başkanı özgür özel dem parti imralı heyeti ile görüşecek",
-  "google 2026 en çok arananlar belli oldu liste ters köşe yaptı",
   "siyaset dünyasını yasa boğan veda bekir bozdağ için tbmmde hüzünlü tören",
   "istanbulda evinin camına kar topu gelen oyuncu reha beyoğlu pencereden atlayıp çocuğu darbetti",
   "fırıncılar federasyonu yeni yıla girerken ekmeğe yüzde 40 zam istedi",
@@ -4196,6 +4187,15 @@
   "aslıhan sinem çiçek davasında cezalar belli oldu",
   "cevdet yılmazdan önemli açıklamalar",
   "fenerbahçe ve trabzonsporda gol yükünü kanatlar çekiyor",
-  "altında 8 bin liradan 6 bin 100 liraya kuyumcular bomboş"
+  "altında 8 bin liradan 6 bin 100 liraya kuyumcular bomboş",
+  "üç aylar ihsan yolculuğu basın açıklaması istanbulda gerçekleştirildi",
+  "kapısından tavanına kadar sanat eseri 180 yıllık çivisiz cami nakış gibi işlendi",
+  "sıfır aldığı elektrikli araç kusurlu çıktı mahkemeden emsal niteliğinde karar",
+  "fenerbahçeye 2 müjde transferler bedavaya bitecek gibi",
+  "istanbul sarıyerde yolda çökme meydana geldi",
+  "elektrikli rollsroyce cullinan ilk kez görüntülendi v12ye veda ediyor",
+  "burhanettin duran bölgesel güvenlik mimarisinin taşıyıcı kolonu adalet olmalıdır",
+  "israilin yeni başbakanı gadi eisenkot ayzenkot kimdir",
+  "bursada marangoz atölyesinde patlama yaralılar var araçlar hasar gördü"
  ]
 }
