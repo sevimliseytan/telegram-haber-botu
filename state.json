@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/uc-aylar-basladi-regaip-kandili-bugun-idrak-edilecek-h1589795",
    "https://www.ensonhaber.com/tofas-turkiyede-iki-yeni-suv-uretecek-iste-670-milyon-euroluk-yatirimin-detaylari-h1589817",
    "https://www.ensonhaber.com/regaip-kandili-namazi-20-rekatlik-regaip-namazi-nasil-kilinir-hangi-dualar-okunur-h1589818",
    "https://www.ensonhaber.com/cinde-akilli-yol-guvenligi-teknolojileri-robotlarla-saglaniyor-test-asamasinda-h1589820",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eski-hakem-arda-kardeslerin-yeni-meslegi-sasirtti-h1590307",
    "https://www.ensonhaber.com/palantir-ceosu-karp-ukrayna-ve-israile-destek-sagliyoruz-h1590308",
    "https://www.ensonhaber.com/gobeginizin-erimesini-zorlastiran-9-aliskanlik-cogu-kisi-farkinda-olmadan-yapiyor-h1590309",
-   "https://www.ensonhaber.com/susurluk-ve-gonen-caylarini-kirleten-tesislere-105-milyon-lira-ceza-h1590310"
+   "https://www.ensonhaber.com/susurluk-ve-gonen-caylarini-kirleten-tesislere-105-milyon-lira-ceza-h1590310",
+   "https://www.ensonhaber.com/izmirde-zehrayi-olduren-esinin-cezasi-bozulud-h1590311"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683588-dietmar-kuhbauer-1-puan-bizim-icin-onemliydi",
-   "https://spor.haber7.com/fenerbahce/haber/3683589-emre-belozoglu-sinirlendi-bana-ogretmeyin-isimi",
-   "https://www.haber7.com/guncel/haber/3683590-psikolojim-bozuldu-diyen-otobus-soforu-araci-birakip-indi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683591-guendouzi-cok-buyuk-bir-hayal-kirikligi-yasiyoruz",
    "https://www.haber7.com/guncel/haber/3683592-ankarada-kereste-palet-fabrikasinda-yangin",
    "https://www.haber7.com/dunya/haber/3683593-nato-ulkesinden-rusya-karari-sinirda-yeni-donem-basladi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684057-catalca-egitim-kampusu-yukseliyor-bin-ogrenciye-egitim-867-ogrenciye-barinma-imkani",
    "https://spor.haber7.com/besiktas/haber/3684056-uefadan-turk-takimlarina-96-milyon-euroluk-servet-en-cok-hangi-kulupler-para-aldi",
    "https://www.haber7.com/guncel/haber/3684058-cumhurbaskani-erdogandan-son-dakika-aciklamalar",
-   "https://www.haber7.com/medya/haber/3684061-firat-universitesinde-yeni-nesil-gazetecilik-ve-olasi-sorunlar-konferansi-duzenlendi"
+   "https://www.haber7.com/medya/haber/3684061-firat-universitesinde-yeni-nesil-gazetecilik-ve-olasi-sorunlar-konferansi-duzenlendi",
+   "https://www.haber7.com/dunya/haber/3684059-netanyahudan-irandan-halkina-endiselenmeyin-hicbir-yere-gitmiyorum",
+   "https://spor.haber7.com/fenerbahce/haber/3684060-fenerbahcede-kimsenin-aklina-gelmeyecek-ayrilik-iddiasi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkiye-kuresel-yetenek-yarisina-katildi-113-kisiye-teslim-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2115,7 +2115,6 @@
    "https://www.mynet.com/magazin/survivor-berna-keklikler-fenomen-sevgilisinden-evlilik-teklifi-aldi-130100608803"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/motosiklet-sahipleri-dikkat-yeni-uygulama-1-ocakta-basliyor-1110823503.html",
    "https://anlatilaninotesi.com.tr/20261204/peskov-miamideki-g20-zirvesinde-rus-heyetine-lavrov-baskanlik-edecek-1110823644.html",
    "https://anlatilaninotesi.com.tr/20261204/bakan-kurum-fenerbahce-kulubu-baskani-aziz-yildirim-ile-gorustu-1110823952.html",
    "https://anlatilaninotesi.com.tr/20261204/grusko-nato-ulkeleri-rusya-ile-askeri-catismaya-hazirlaniyor-1110824114.html",
@@ -2614,7 +2613,8 @@
    "https://anlatilaninotesi.com.tr/20261211/bursada-marangoz-atolyesinde-patlama-yaralilar-var-araclar-hasar-gordu-1110968646.html",
    "https://anlatilaninotesi.com.tr/20261211/resmi-ilan-fiyat-tarifesi-guncellendi-ucretler-ne-kadar-oldu-1110969188.html",
    "https://anlatilaninotesi.com.tr/20261211/zulfikar-dogana-50-sedat-simavi-odullerinde-radyo-odulu-1110969503.html",
-   "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-g20-ziyaretini-iptal-etti-1110969702.html"
+   "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-g20-ziyaretini-iptal-etti-1110969702.html",
+   "https://anlatilaninotesi.com.tr/20261211/cumhurbaskani-erdogan-turk-dunyasiyla-iliskilerimizde-yeni-sayfalar-actik-1110969865.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2700,8 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "45 dakika yapın bunama riskini 50 düşürüyor denemeyen kalmadı",
-  "erzurumda babasını kazada kaybeden genç sürücünün serbest bırakılmasına tepkili",
   "cumhurbaşkanı erdoğan yol arkadaşımdı vefasını 15 temmuzda gösterdi",
   "türkiye fırıncılar federasyonu başkanı açıkladı ekmek fiyatlarına zam gelecek mi",
   "süper ligde eyüpspor  galatasaray maçının stadı değişti",
@@ -4199,6 +4197,8 @@
   "göbeğinizin erimesini zorlaştıran 9 alışkanlık çoğu kişi farkında olmadan yapıyor",
   "fırat üniversitesinde yeni nesil gazetecilik ve olası sorunlar konferansı düzenlendi",
   "türkiye küresel yetenek yarışına katıldı 113 kişiye teslim edildi",
-  "susurluk ve gönen çaylarını kirleten tesislere 105 milyon lira ceza"
+  "susurluk ve gönen çaylarını kirleten tesislere 105 milyon lira ceza",
+  "izmirde zehrayı öldüren eşinin cezası bozuldu",
+  "cumhurbaşkanı erdoğan türk dünyasıyla ilişkilerimizde yeni sayfalar açtık"
  ]
 }
