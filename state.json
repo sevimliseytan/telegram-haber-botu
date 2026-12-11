@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bilim-insanlarindan-sira-disi-bulus-bakterilerle-calisan-canli-bilgisayar-gelistirdiler-h1589846",
    "https://www.ensonhaber.com/abddeki-camilere-yonelik-tehditler-icin-federal-sorusturma-cagrisi-h1589847",
    "https://www.ensonhaber.com/vergi-kacakciligiyla-mucadelede-iki-ulkeye-yapilan-odemelere-yuzde-30-kesinti-h1589848",
    "https://www.ensonhaber.com/prenses-diananin-intikam-elbisesinin-hikayesi-h1589849",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/hatayda-kazada-olen-cifte-veda-h1590337",
    "https://www.ensonhaber.com/bitliste-518-yerlesim-yerinin-yolu-ulasima-acildi-h1590338",
    "https://www.ensonhaber.com/buzlanan-yollara-pancar-suyu-ve-pekmez-dokmeye-basladilar-iste-sebebi-h1590339",
-   "https://www.ensonhaber.com/singapur-hava-yollari-ucagi-kahve-makinesinden-cikan-duman-nedeniyle-istanbula-acil-inis-y-h1590340"
+   "https://www.ensonhaber.com/singapur-hava-yollari-ucagi-kahve-makinesinden-cikan-duman-nedeniyle-istanbula-acil-inis-y-h1590340",
+   "https://www.ensonhaber.com/tuzu-eritip-elektrik-urettiler-faturalara-yansiyacak-h1590341"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2115,7 +2115,6 @@
    "https://www.mynet.com/magazin/survivor-berna-keklikler-fenomen-sevgilisinden-evlilik-teklifi-aldi-130100608803"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/bitcoin-50-bin-dolarin-altina-geriledi-kripto-piyasasinda-sert-satis-dalgasi-1110826037.html",
    "https://anlatilaninotesi.com.tr/20261204/ibb-meclisinde-siyasi-dengeler-degisti-2-uye-ak-partiye-gecti-1110826245.html",
    "https://anlatilaninotesi.com.tr/20261205/kushner-avrupali-muttefikler-ve-ukrayna-ile-sonraki-adimlari-belirledik-1110826370.html",
    "https://anlatilaninotesi.com.tr/20261205/bursada-apartman-dairesinde-patlama-1-agir-yarali-1110826661.html",
@@ -2614,7 +2613,8 @@
    "https://anlatilaninotesi.com.tr/20261211/sgk-uzmani-anlatti-asgari-ucrete-zam-gelse-de-hesap-degismiyor-1110972704.html",
    "https://anlatilaninotesi.com.tr/20261211/sariyerde-istinat-duvari-ve-yol-coktu--1110972852.html",
    "https://anlatilaninotesi.com.tr/20261211/avustralyada-siber-saldiri-dalgasi-suruyor-unlu-magaza-zincirinin-musteri-verileri-ele-gecirildi-1110972958.html",
-   "https://anlatilaninotesi.com.tr/20261211/rus-askeri-analist-kaliningradin-savunmasi-oresnik-ve-iskender-m-sistemleriyle-guclendirilebilir-1110973321.html"
+   "https://anlatilaninotesi.com.tr/20261211/rus-askeri-analist-kaliningradin-savunmasi-oresnik-ve-iskender-m-sistemleriyle-guclendirilebilir-1110973321.html",
+   "https://anlatilaninotesi.com.tr/20261211/gazzede-kis-firtinalari-cadirlari-su-basti-11-gunluk-bebek-soguktan-hayatini-kaybetti-1110973475.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2707,8 +2707,6 @@
   ]
  },
  "recent_titles": [
-  "kırmızı bültenle aranıyordu ismail harek istanbulda yakalandı",
-  "togg almak isteyenlere müjde 670 bin tl veren aracı kapıyor",
   "çöpe gitmesin diye tuttular 4 yılda beklemedikleri bir şey oldu deri görevi görüyor",
   "rollsroyce spectre airspeed tanıtıldı sadece 24 adet üretilecek",
   "asgari ücrette zam senaryoları işverene maliyet 56 bin lirayı aşabilir",
@@ -4206,6 +4204,8 @@
   "singapur uçağı zorunlu olarak istanbul havalimanına iniş yaptı",
   "mevlüt imamoğluna tutuklama talebi",
   "singapur hava yolları uçağı kahve makinesinden çıkan duman nedeniyle istanbula acil iniş yaptı",
-  "rus askeri analist kaliningradın savunması oreşnik ve iskenderm sistemleriyle güçlendirilebilir"
+  "rus askeri analist kaliningradın savunması oreşnik ve iskenderm sistemleriyle güçlendirilebilir",
+  "tuzu eritip elektrik ürettiler faturalara yansıyacak",
+  "gazzede kış fırtınaları çadırları su bastı 11 günlük bebek soğuktan hayatını kaybetti"
  ]
 }
