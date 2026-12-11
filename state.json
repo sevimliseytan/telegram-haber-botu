@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/makam-araclarinin-yas-ortalamasi-aciklandi-h1589864",
-   "https://www.ensonhaber.com/recep-ayi-tesbihleri-10ar-gun-boyunca-cekilecek-etkili-zikirler-h1589865",
    "https://www.ensonhaber.com/izmirde-cocuklara-kar-surprizi-erzurumdan-450-kilometre-yol-geldi-h1589866",
    "https://www.ensonhaber.com/kuresel-elektrikli-arac-satislari-kasimda-yilin-en-yuksek-seviyesine-cikti-h1589867",
    "https://www.ensonhaber.com/nvidia-ceosu-huangin-yillik-maasi-1-dolara-dusuruldu-h1589868",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israilde-goreve-baslayan-basbakan-eisenkot-aglama-duvarina-gitti-h1590355",
    "https://www.ensonhaber.com/zambiyada-kolera-salgini-can-kaybi-106ya-yukseldi-h1590356",
    "https://www.ensonhaber.com/istanbulda-baraj-doluluk-oranlarinda-1-ayda-yuzde-9luk-yukselis-h1590357",
-   "https://www.ensonhaber.com/diyarbakirda-makas-atan-iki-surucunun-ehliyetleri-daimi-olarak-iptal-edildi-h1590358"
+   "https://www.ensonhaber.com/diyarbakirda-makas-atan-iki-surucunun-ehliyetleri-daimi-olarak-iptal-edildi-h1590358",
+   "https://www.ensonhaber.com/somalide-askeri-helikopter-dustu-13-olu-h1590359",
+   "https://www.ensonhaber.com/donald-trumptan-netanyahuya-artik-zamani-gelmisti-h1590360"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683659-abluka-vahseti-senatoyu-da-harekete-gecirdi-rubioya-dikkat-ceken-mektup",
    "https://www.haber7.com/teknoloji/haber/3683661-yandex-turkiye-vites-yukseltti-arac-cagirma-agi-10-sehre-ulasti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683660-tarim-sigortalarinda-2027de-teminat-altina-alinacak-urun-ve-riskler-genisletildi",
    "https://www.haber7.com/guncel/haber/3683662-iletisim-baskani-duran-haklinin-guclu-oldugu-duzene-kadar-mucadele-edecegiz",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/trabzonspor/haber/3684106-fatih-tekkeden-mohamed-salah-itirafi-her-oyuncu-icin-bunu-soyleyemem",
    "https://www.haber7.com/egitim/haber/3684117-okullardaki-gruplasma-anasinifina-indi-uzmanlar-uyardi",
    "https://spor.haber7.com/super-lig/haber/3684105-corum-fk-amedspor-4-gol-1-kirmizi-kart-canli",
-   "https://www.haber7.com/dunya/haber/3684118-somalide-askeri-helikopter-dustu-13-olu"
+   "https://www.haber7.com/dunya/haber/3684118-somalide-askeri-helikopter-dustu-13-olu",
+   "https://www.haber7.com/guncel/haber/3684119-karamollaoglu-ve-ihsanoglu-ornekleri-imamoglu-cumhurbaskani-adayi-olabilecek-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2709,8 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "israilde eisenkot ultraortodoks parti ile koalisyon anlaşması imzaladı netanyahunun koltuğu sallanıyor",
-  "app plaka düzenlemesinde yeni dönem 140 bin lira ceza geliyor",
   "dirk kuyt ilk maçında takımını çeyrek finale çıkardı",
   "47 yıl sonra ilk kez tehlikede iranın en çok petrol sattığı ülkeler açıklandı",
   "fenerbahçe laskı yenerse turu garantiler mi şampiyonlar liginde ilk 8 ve playoff hesabı",
@@ -4208,6 +4206,8 @@
   "fatih tekkeden mohamed salah itirafı her oyuncu için bunu söyleyemem",
   "okullardaki gruplaşma anasınıfına indi uzmanlar uyardı",
   "diyarbakırda makas atan iki sürücünün ehliyetleri daimi olarak iptal edildi",
-  "somalide askeri helikopter düştü 13 ölü"
+  "somalide askeri helikopter düştü 13 ölü",
+  "karamollaoğlu ve ihsanoğlu örnekleri imamoğlu cumhurbaşkanı adayı olabilecek mi",
+  "donald trumptan netanyahuya artık zamanı gelmişti"
  ]
 }
