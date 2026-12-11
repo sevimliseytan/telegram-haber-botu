@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elazigda-yem-karma-makinesine-dusen-sahis-can-verdi-h1589792",
-   "https://www.ensonhaber.com/kayseride-alkollu-yakalanan-aday-surusunun-ehliyeti-daimi-iptal-edildi-h1589793",
-   "https://www.ensonhaber.com/cinin-yer-gozlem-uydulari-firlatildi-h1589794",
    "https://www.ensonhaber.com/uc-aylar-basladi-regaip-kandili-bugun-idrak-edilecek-h1589795",
    "https://www.ensonhaber.com/tofas-turkiyede-iki-yeni-suv-uretecek-iste-670-milyon-euroluk-yatirimin-detaylari-h1589817",
    "https://www.ensonhaber.com/regaip-kandili-namazi-20-rekatlik-regaip-namazi-nasil-kilinir-hangi-dualar-okunur-h1589818",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/maserati-tridente-konsepti-tanitildi-marti-kanat-kapili-dort-kisilik-gt-h1590304",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-halic-kongre-merkezinde-kitap-tanitim-programina-katildi-h1590305",
    "https://www.ensonhaber.com/rekabet-kurulu-universal-sony-music-ve-warner-music-hakkinda-sorusturma-baslatti-h1590306",
-   "https://www.ensonhaber.com/eski-hakem-arda-kardeslerin-yeni-meslegi-sasirtti-h1590307"
+   "https://www.ensonhaber.com/eski-hakem-arda-kardeslerin-yeni-meslegi-sasirtti-h1590307",
+   "https://www.ensonhaber.com/palantir-ceosu-karp-ukrayna-ve-israile-destek-sagliyoruz-h1590308",
+   "https://www.ensonhaber.com/gobeginizin-erimesini-zorlastiran-9-aliskanlik-cogu-kisi-farkinda-olmadan-yapiyor-h1590309",
+   "https://www.ensonhaber.com/susurluk-ve-gonen-caylarini-kirleten-tesislere-105-milyon-lira-ceza-h1590310"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3683587-besiktasta-rashica-surprizi-kadroya-dahil-edildi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683588-dietmar-kuhbauer-1-puan-bizim-icin-onemliydi",
    "https://spor.haber7.com/fenerbahce/haber/3683589-emre-belozoglu-sinirlendi-bana-ogretmeyin-isimi",
    "https://www.haber7.com/guncel/haber/3683590-psikolojim-bozuldu-diyen-otobus-soforu-araci-birakip-indi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yerel-secim/haber/3684054-konya-seb-i-arusa-hazirlaniyor-sehir-isil-isil-oldu",
    "https://www.haber7.com/guncel/haber/3684057-catalca-egitim-kampusu-yukseliyor-bin-ogrenciye-egitim-867-ogrenciye-barinma-imkani",
    "https://spor.haber7.com/besiktas/haber/3684056-uefadan-turk-takimlarina-96-milyon-euroluk-servet-en-cok-hangi-kulupler-para-aldi",
-   "https://www.haber7.com/guncel/haber/3684058-cumhurbaskani-erdogandan-son-dakika-aciklamalar"
+   "https://www.haber7.com/guncel/haber/3684058-cumhurbaskani-erdogandan-son-dakika-aciklamalar",
+   "https://www.haber7.com/medya/haber/3684061-firat-universitesinde-yeni-nesil-gazetecilik-ve-olasi-sorunlar-konferansi-duzenlendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2700,9 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "camına kartopu gelince çileden çıktı oyuncu reha beyoğlu çocuğu tekme tokat dövdü",
-  "bekir bozdağa veda cumhurbaşkanı erdoğan cenaze törenine konuşuyor",
-  "eski abd dışişleri bakanı rice çin olmadan f35 savaş uçağını üretemiyoruz",
   "45 dakika yapın bunama riskini 50 düşürüyor denemeyen kalmadı",
   "erzurumda babasını kazada kaybeden genç sürücünün serbest bırakılmasına tepkili",
   "cumhurbaşkanı erdoğan yol arkadaşımdı vefasını 15 temmuzda gösterdi",
@@ -4199,6 +4196,9 @@
   "fenerbahçede kimsenin aklına gelmeyecek ayrılık iddiası",
   "eski hakem arda kardeşlerin yeni mesleği şaşırttı",
   "palantir ceosu karp ukrayna ve israile destek sağlıyoruz",
-  "göbeğinizin erimesini zorlaştıran 9 alışkanlık çoğu kişi farkında olmadan yapıyor"
+  "göbeğinizin erimesini zorlaştıran 9 alışkanlık çoğu kişi farkında olmadan yapıyor",
+  "fırat üniversitesinde yeni nesil gazetecilik ve olası sorunlar konferansı düzenlendi",
+  "türkiye küresel yetenek yarışına katıldı 113 kişiye teslim edildi",
+  "susurluk ve gönen çaylarını kirleten tesislere 105 milyon lira ceza"
  ]
 }
