@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/genclerbirligi-yeni-teknik-direktoru-cagdas-atan-ile-ilk-idmanini-yapti-h1589727",
-   "https://www.ensonhaber.com/bekir-bozdagin-vefatina-iliskin-paylasim-yapan-69-sanal-medya-hesabina-erisim-engeli-h1589728",
    "https://www.ensonhaber.com/31-cumhurbaskanligi-kadinlar-basketbol-kupasinda-sampiyon-fenerbahce-h1589729",
    "https://www.ensonhaber.com/prenses-diananin-intikam-elbisesi-7-milyon-dolara-satildi-h1589730",
    "https://www.ensonhaber.com/cagla-tugaltay-cinayeti-sorusturmasinda-2-supheli-daha-gozaltina-alindi-h1589731",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/rizede-firari-cinayet-zanlisini-ele-veren-o-ev-goruntulendi-h1590239",
    "https://www.ensonhaber.com/bilecik-merkezli-yasa-disi-bahis-operasyonu-10-supheli-tutuklandi-h1590240",
    "https://www.ensonhaber.com/beykozda-kaynakcilara-goz-actirilmiyor-h1590241",
-   "https://www.ensonhaber.com/fenerbahcede-ilk-transfer-hamlesi-savunmaya-h1590242"
+   "https://www.ensonhaber.com/fenerbahcede-ilk-transfer-hamlesi-savunmaya-h1590242",
+   "https://www.ensonhaber.com/turkiyenin-su-urunleri-ihracati-rekor-tazeledi-h1590243",
+   "https://www.ensonhaber.com/eski-datca-dunyanin-en-iyi-turizm-koyleri-arasinda-h1590244"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683546-cumhurbaskani-erdogandan-erol-sayanin-ailesine-bassagligi-telefonu",
-   "https://spor.haber7.com/besiktas/haber/3683547-besiktas-yildiz-oyuncunun-ameliyat-oldugunu-acikladi",
    "https://spor.haber7.com/basketbol/haber/3683548-fenerbahce-tarfin-galatasaray-cagdas-faktoring-canli",
    "https://www.haber7.com/guncel/haber/3683549-cumhurbaskani-erdogan-aleksandr-stoyanogloyu-kutladi",
    "https://www.haber7.com/guncel/haber/3683550-uc-aylarin-mujdecisi-regaib-kandili-kanal-7de-karsilaniyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/teknoloji/haber/3683984-turkceyi-iliklerine-kadar-anlayan-model-bilge-nedir-nasil-kullanilir",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683985-cek-basini-trabzonsporun-galibiyetini-konusuyor-bir-ismi-on-plana-cikardilar",
    "https://www.haber7.com/guncel/haber/3683986-icisleri-bakani-mustafa-ciftci-gelecegimize-kasteden-kirli-elleri-kiracagiz-dedi",
-   "https://www.haber7.com/dunya/haber/3683987-time-dergisi-yilin-kisisini-secti"
+   "https://www.haber7.com/dunya/haber/3683987-time-dergisi-yilin-kisisini-secti",
+   "https://www.haber7.com/guncel/haber/3683988-nefes-kesen-kurtarma-operasyonu-helikopter-alamadi-7-saatte-snowtrackla-ulasildi",
+   "https://www.haber7.com/guncel/haber/3683989-rumeysadan-20-ay-sonra-kotu-haber-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2111,7 +2111,6 @@
    "https://www.mynet.com/magazin/ece-uslu-imaj-tazeledi-son-hali-pek-begenilmedi-130100608791"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/volodinden-macron-ve-burnhama-sert-tepki-nukleer-silah-tartismalari-insanliga-karsi-suc-1110819340.html",
    "https://anlatilaninotesi.com.tr/20261204/turkiye-kupasinda-dev-eslesmeler-galatasaray-fenerbahce-ve-besiktasin-rakipleri-belli-oldu-1110819464.html",
    "https://anlatilaninotesi.com.tr/20261204/sgk-uzmani-anlatti-iste-emekli-zammi-icin-konusulan-formul-1110819711.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-rusya-ve-cinin-miamideki-g20-zirvesinde-temsil-edilmesini-bekliyoruz-1110819868.html",
@@ -2610,7 +2609,8 @@
    "https://anlatilaninotesi.com.tr/20261211/iett-otobusu-ile-minibus-carpisti-yaralilar-var--1110963807.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbul-icin-yeniden-yagisli-ve-soguk-hava-uyarisi-kar-yagacak-mi-1110963925.html",
    "https://anlatilaninotesi.com.tr/20261211/gurdeniz-abnin-turkiye-libya-mutabakati-karari-dogu-akdenizde-yeni-bir-krizi-tetikleyebilir-1110939121.html",
-   "https://anlatilaninotesi.com.tr/20261211/boyun-masaji-yaptirmayi-seviyorsaniz-dikkat-babasinin-yaptigi-boyun-masajinin-ardindan-beyin-1110964377.html"
+   "https://anlatilaninotesi.com.tr/20261211/boyun-masaji-yaptirmayi-seviyorsaniz-dikkat-babasinin-yaptigi-boyun-masajinin-ardindan-beyin-1110964377.html",
+   "https://anlatilaninotesi.com.tr/20261211/avrupada-bir-ulke-daha-turkiye-icin-kapida-vize-uygulamasini-hayata-gecirecek-hazirliklar-suruyor-1110964656.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2695,11 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "necati akpınar cenazesinde yılmaz erdoğan ve demet akbağın zor anları ağlamaktan konuşamadı",
-  "gazeteci özlem temena türkiyeye gelen göçmen işçiler borç esareti altında",
-  "asgari ücret için ilk toplantı başladı bakan işıkhandan açıklama",
-  "sıfırın altında 275 dereceyle türkiyenin en soğuk ili belli oldu",
-  "ciain hamlesi ifşa oldu skandal iş birliği ortaya çıktı resmen ifşa oldu",
   "okan buruku iten lazaros rotadan açıklama geldi komik",
   "istanbulda 14 katlı binada yangın",
   "figen yüksekdağa cumhurbaşkanına hakaret davasında hapis cezası",
@@ -4194,6 +4189,11 @@
   "time dergisi yılın kişisini seçti",
   "nefes kesen kurtarma operasyonu helikopter alamadı 7 saatte snowtrackla ulaşıldı",
   "fenerbahçede ilk transfer hamlesi savunmaya",
-  "türkiyenin su ürünleri ihracatı rekor tazeledi"
+  "türkiyenin su ürünleri ihracatı rekor tazeledi",
+  "rümeysadan 20 ay sonra kötü haber geldi",
+  "eski datça dünyanın en iyi turizm köyleri arasında",
+  "mke 8inci elektrikli zırhlı personel taşıyıcısını kara kuvvetlerine teslim etti",
+  "ece uslu yeni imajını paylaştı hayranları çok beğendi",
+  "avrupada bir ülke daha türkiye için kapıda vize uygulamasını hayata geçirecek hazırlıklar sürüyor"
  ]
 }
