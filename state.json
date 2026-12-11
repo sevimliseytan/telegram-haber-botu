@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yunan-basininda-gundem-turkiye-f-35in-onundeki-engel-14-aralika-kadar-kalkacak-h1589785",
    "https://www.ensonhaber.com/merkez-bankasi-yilin-son-faiz-kararini-bugun-aciklayacak-32765-h1589786",
    "https://www.ensonhaber.com/abd-baskani-trumptan-fede-faiz-indirimi-cagrisi-h1589787",
    "https://www.ensonhaber.com/ankarada-palet-imalathanesinde-yangin-h1589788",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/makyajli-genesis-g90-gorucuye-cikti-on-izgara-tamamen-degisti-h1590297",
    "https://www.ensonhaber.com/netanyahu-iran-halkina-seslendi-endiselenmeyin-hicbir-yere-gitmiyorum-h1590298",
    "https://www.ensonhaber.com/elazigda-kar-nedeniyle-19-koy-yolu-ulasima-kapandi-h1590299",
-   "https://www.ensonhaber.com/fenerbahce-trabzonspor-maclarinda-goller-yabancilardan-h1590300"
+   "https://www.ensonhaber.com/fenerbahce-trabzonspor-maclarinda-goller-yabancilardan-h1590300",
+   "https://www.ensonhaber.com/ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artirilmasinda-anlasti-h1590301"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683581-suriyede-savasta-buyuyen-gencler-gozyaslarimiz-bugun-sevinc-icin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683578-piyasalarda-altin-hareketliligi-surpriz-karar-sonrasi-ibre-tersine-dondu",
-   "https://www.haber7.com/guncel/haber/3683582-adanada-balikcilarin-agina-kimligi-belirlenemeyen-erkek-cesedi-takildi",
    "https://www.haber7.com/guncel/haber/3683583-siyaset-kulisinde-yeni-iddia-bir-buyuksehir-daha-ak-partiye-katilacak",
    "https://www.haber7.com/resmi-ilanlar/haber/3683223-soke-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3682929-tosya-2-asliye-hukuk-mahkemesi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3684027-netanyahu-doneminin-sona-ermesine-trumptan-carpici-yorum-artik-zamani-gelmisti",
    "https://www.haber7.com/guncel/haber/3684029-hurda-otomobiline-4-hgs-cezasi-geldi-neye-ugradigini-sasirdi",
    "https://www.haber7.com/guncel/haber/3684030-boludaki-43luk-depremde-1999-duzce-detayi-usumezsoy-balyozla-vurulmus-gibi",
-   "https://www.haber7.com/dunya/haber/3684027-ilk-satan-o-oldu-netanyahu-donemi-sona-erdi-trumptan-olay-ilk-yorum"
+   "https://www.haber7.com/dunya/haber/3684027-ilk-satan-o-oldu-netanyahu-donemi-sona-erdi-trumptan-olay-ilk-yorum",
+   "https://www.haber7.com/guncel/haber/3684030-boludaki-43luk-depremde-1999-detayi-usumezsoy-balyozla-vurulmus-gibi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684033-tpaonun-72nci-kurulus-yil-donumu-ankarada-kutlandi",
+   "https://spor.haber7.com/fenerbahce/haber/3684034-fenerbahcede-trabzonspor-mesaisi-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2698,8 +2698,6 @@
   ]
  },
  "recent_titles": [
-  "zonguldakta dev dalgalar 7 metrelik istinat duvarını aştı",
-  "saha ringe döndü aek  galatasaray maçı yunan basınında ses getirdi",
   "galatasarayın şampiyonlar ligi geliri güncellendi",
   "bilmezler ki kalbimdesinde malininin itirafı bu gerçek neleri değiştirecek",
   "özgür özele adaylık yolunda büyük darbe 3 isim alternatif oldu",
@@ -4197,6 +4195,8 @@
   "boludaki 43lük depremde 1999 düzce detayı üşümezsoy balyozla vurulmuş gibi",
   "elazığda kar nedeniyle 19 köy yolu ulaşıma kapandı",
   "ilk satan o oldu netanyahu dönemi sona erdi trumptan olay ilk yorum",
-  "tpaonun 72nci kuruluş yıl dönümü ankarada kutlandı"
+  "tpaonun 72nci kuruluş yıl dönümü ankarada kutlandı",
+  "fenerbahçede trabzonspor mesaisi başladı",
+  "ab ülkeleri sigaradan alınan asgari verginin iki katından fazla artırılmasında anlaştı"
  ]
 }
