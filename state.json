@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/imamogluna-belcika-diplomasi-sorusturmasinda-guner-ile-turan-ifade-verdi-h1589674",
    "https://www.ensonhaber.com/iran-yakit-tasarrufu-icin-kamu-kurumlarini-kapatti-h1589675",
    "https://www.ensonhaber.com/istanbulda-bir-binada-kismi-cokme-yasandi-mahsur-kalanlar-var-h1589676",
    "https://www.ensonhaber.com/bartindaki-metan-parlamasinda-olu-sayisi-2ye-cikti-h1589677",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kayseride-erciyeste-tanisan-cift-evlendi-ayni-pistte-gelinlik-ve-damatlikla-kayak-yaptilar-h1590186",
    "https://www.ensonhaber.com/hatayda-fabrika-bahcesinde-yangin-cikti-h1590187",
    "https://www.ensonhaber.com/kirmizi-bultenle-aranan-ozdemir-davran-turkiyeye-getirildi-h1590188",
-   "https://www.ensonhaber.com/the-game-awards-2026-gta-6-yilin-oyunu-secildi-h1590189"
+   "https://www.ensonhaber.com/the-game-awards-2026-gta-6-yilin-oyunu-secildi-h1590189",
+   "https://www.ensonhaber.com/musta-mahsur-kalan-2-coban-ve-hayvanlari-kurtarildi-h1590190"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683504-rizede-cinayet-suphelisi-araniyor-montu-ve-cantasi-bulundu",
-   "https://www.haber7.com/guncel/haber/3683505-gaziantepin-oyunu-berlinde-perde-acacak",
    "https://www.haber7.com/kultur/haber/3683506-necati-akpinara-veda-coskun-yilmaz-derin-uzuntumuzu-ilettik",
    "https://www.haber7.com/guncel/haber/3683507-baskan-altay-240-bin-ogrencimize-sivlilik-hediyelerini-dagittik",
    "https://spor.haber7.com/galatasaray/haber/3683508-1-milyar-euro-deniyordu-gsarayin-borcu-aciklandi-3-ayda-10-milyar-artmis",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683942-ekvadorda-timsahli-iskence-merkezi-cetenin-korkunc-yontemi-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683941-borsa-gune-dususle-basladi",
    "https://spor.haber7.com/spor/haber/3683943-almanyada-yasanan-hezimet-sonrasi-italiano-taraftardan-ozur-diledi",
-   "https://www.haber7.com/siyaset/haber/3683896-yeni-partide-deprem-deniz-yavuzyilmaz-istifa-etti-ozgur-ozelle-sert-tartisma"
+   "https://www.haber7.com/siyaset/haber/3683896-yeni-partide-deprem-deniz-yavuzyilmaz-istifa-etti-ozgur-ozelle-sert-tartisma",
+   "https://www.haber7.com/dunya/haber/3683944-brezilyada-kaldirim-coktu-2-kisi-cukura-dustu",
+   "https://www.haber7.com/dunya/haber/3683946-abdde-alev-alan-aracta-patlama-polis-surucuyu-son-anda-kurtardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2693,12 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "adanada 2 gündür kayıp 3 çocuk otogarda bulundu",
-  "altın geçen haftaki düşüşün ardından toparlandı",
-  "gazzede 56 binden fazla aile olumsuz hava koşullarından etkilendi",
-  "boluda kamyon kasasında 16 afganistanlı düzensiz göçmen yakalandı",
-  "fransız basını yazdı beşar esad rusyada eski mesleğine dönüyor",
-  "anayasa mahkemesi bugün başkanını seçecek",
   "bekir bozdağ bugün son yolculuğuna uğurlanacak",
   "lask  fenerbahçe muhtemel 11ler",
   "fsb ukraynanın rusyadan mi8 askeri helikopteri kaçırma operasyonunu engelledi",
@@ -4192,6 +4186,12 @@
   "demet özdemir siyahlar içinde tam not aldı transparan seçimi çok beğenildi",
   "yeni partide deprem deniz yavuzyılmaz istifa etti özgür özelle sert tartışma",
   "brezilyada kaldırım çöktü 2 kişi çukura düştü",
-  "the game awards 2026 gta 6 yılın oyunu seçildi"
+  "the game awards 2026 gta 6 yılın oyunu seçildi",
+  "abdde alev alan araçta patlama polis sürücüyü son anda kurtardı",
+  "merkez bankası anketi açıklandı yıl sonu enflasyon beklentisi geriledi",
+  "burhanettin durandan önemli açıklamalar",
+  "muşta mahsur kalan 2 çoban ve hayvanları kurtarıldı",
+  "hatayda 14 yaşındaki çırak göz dolduruyor",
+  "beşiktaşta sakatlık kabusu bir haftada 5 futbolcudan kötü haber geldi"
  ]
 }
