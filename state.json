@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dunyanin-en-zorlu-yollari-arasinda-erzincandaki-tas-yolu-buz-tuttu-h1589843",
    "https://www.ensonhaber.com/gazzede-cocuklar-zor-sartlarin-altinda-hayata-tutunmaya-calisiyor-h1589844",
    "https://www.ensonhaber.com/yeni-covid-19-varyanti-perijove-pj21-yayilmaya-basladi-iste-ilk-belirtisi-h1589845",
    "https://www.ensonhaber.com/bilim-insanlarindan-sira-disi-bulus-bakterilerle-calisan-canli-bilgisayar-gelistirdiler-h1589846",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/abde-made-in-europe-krizi-turkiye-icin-belirsizlik-suruyor-h1590334",
    "https://www.ensonhaber.com/masterchefte-konuk-juri-tartismasi-mehmet-sefi-cileden-cikaran-sozler-h1590335",
    "https://www.ensonhaber.com/trabzon-uzungolde-otel-restoraninda-yangin-cikti-h1590336",
-   "https://www.ensonhaber.com/hatayda-kazada-olen-cifte-veda-h1590337"
+   "https://www.ensonhaber.com/hatayda-kazada-olen-cifte-veda-h1590337",
+   "https://www.ensonhaber.com/bitliste-518-yerlesim-yerinin-yolu-ulasima-acildi-h1590338"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-koklu-seker-sirketi-abdye-satildi",
    "https://www.haber7.com/3sayfa/haber/3683625-sultangazide-korkutan-yangin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683627-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3683624-turkiyenin-1993-yilinda-kurulan-seker-sirketi-abdye-satildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684086-altin-hamlesinin-ardindan-nijer-cumhurbaskanindan-turkiye-aciklamasi",
    "https://www.haber7.com/guncel/haber/3684087-yanan-iett-otobusune-motosikletli-mudahalesi-kaskini-cikarmadan-uzerine-cikti",
    "https://www.haber7.com/guncel/haber/3684088-genelkurmay-baskani-bayraktaroglu-suudi-mevkidasiyla-gorustu",
-   "https://spor.haber7.com/galatasaray/haber/3684089-okan-buruk-icin-gundemi-sarsacak-iddia-premier-lig-devi-onu-istiyor"
+   "https://spor.haber7.com/galatasaray/haber/3684089-okan-buruk-icin-gundemi-sarsacak-iddia-premier-lig-devi-onu-istiyor",
+   "https://www.haber7.com/guncel/haber/3684090-netanyahu-gitti-eisenkot-geldi-israilde-neler-degisecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2696,19 +2696,11 @@
    "https://www.turkiyehaberajansi.com/arac-cekme-zahmeti-ne-zaman-son-bulacak/131996/",
    "https://www.turkiyehaberajansi.com/isci-servisi-bariyere-carpti-1-olu-18-yarali/131997/",
    "https://www.turkiyehaberajansi.com/diyarbakir-da-cesitli-suclardan-aranan-262-kisi-yakalandi/131998/",
-   "https://www.turkiyehaberajansi.com/cumhurbaskani-koruma-muduru-muhsin-kose-simdi-genel-mudur-oldu/131999/"
+   "https://www.turkiyehaberajansi.com/cumhurbaskani-koruma-muduru-muhsin-kose-simdi-genel-mudur-oldu/131999/",
+   "https://www.turkiyehaberajansi.com/izmir-den-temiz-enerjiyle-dogaya-ve-butceye-katki/132006/"
   ]
  },
  "recent_titles": [
-  "meksikada aşk mauro icardi ve nişanlısı china suarez tatilde",
-  "atinada oynanan aek maçı uefaya taşınıyor galatasaray şikayet edecek",
-  "çocukların tehlikeli oyunu infial yarattı",
-  "amazon prime üyelik ücretine zam geldi işte yeni aylık fiyat",
-  "tokatta çocukların tehlikesi kartopu oyunu otobüs şoförlerini hedef aldılar",
-  "hindistanda nipah virüsü salgını 400den fazla kişi karantinaya alındı",
-  "memur emeklilerine basın açıklaması için davet",
-  "izmirde görme kaybı şikayeti üzerine doktora soruşturma izni",
-  "irakta gta 6 oyununa yasak getirildi",
   "jose mourinhodan okan burukun düşüşüne flaş yanıt",
   "tarımsal yatırımlar organize bölgelere yönlendirilecek",
   "vanda kar nedeniyle ulaşıma kapanan yollar açılıyor",
@@ -4199,6 +4191,15 @@
   "okan buruk için gündemi sarsacak iddia premier lig devi onu istiyor",
   "masterchefte konuk jüri tartışması mehmet şefi çileden çıkaran sözler",
   "trabzon uzungölde otel restoranında yangın çıktı",
-  "hatayda kazada ölen çifte veda"
+  "hatayda kazada ölen çifte veda",
+  "netanyahu gitti eisenkot geldi israilde neler değişecek",
+  "bitliste 518 yerleşim yerinin yolu ulaşıma açıldı",
+  "izmirden temiz enerjiyle doğaya ve bütçeye katkı",
+  "btso 22 meslek komitesi inşaat sektörünün sorunlarını masaya yatırdı",
+  "busiaddan abye çağrı made in europe made with europe ruhuyla tanımlanmalı",
+  "iflytek orta doğudaki uzun vadeli ortaklıklar için üç öncelik belirledi",
+  "rekabet ihlallerinde 2027 tarifesi belli oldu ceza alt sınırı 386 bin tlyi aştı",
+  "araç sigortalarında hasar ve tazminat işlemlerine asgari kurallar",
+  "hisarcıklıoğlundan abye çağrı türkiye dışarıda bırakılamaz"
  ]
 }
