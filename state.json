@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/donald-trumpa-yonelik-azil-girisimi-engellendi-h1589874",
-   "https://www.ensonhaber.com/istanbulda-yangin-panigi-camdan-sigara-icerek-izledi-h1589875",
-   "https://www.ensonhaber.com/abden-kurk-ciftliklerini-2033e-kadar-kapatma-cagrisi-h1589876",
    "https://www.ensonhaber.com/geminid-meteor-yagmuru-ne-zaman-turkiyeden-izlenir-mi-gozlem-icin-en-iyi-saatler-h1589877",
    "https://www.ensonhaber.com/ithalat-birim-degerindeki-artis-ihracati-geride-birakti-h1589878",
    "https://www.ensonhaber.com/ab-dijital-euro-ve-nakit-odemeler-konusunda-uzlasti-h1589879",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/omer-bolat-israil-ile-ticaret-2024te-tamamen-durduruldu-h1590365",
    "https://www.ensonhaber.com/corumda-merdivenden-dusen-isci-agir-yaralandi-h1590366",
    "https://www.ensonhaber.com/rusya-ukraynada-belediye-otobusunu-vurdu-20-olu-h1590367",
-   "https://www.ensonhaber.com/artvinde-dere-yatagina-dusen-kamyonun-surucusu-oldu-h1590368"
+   "https://www.ensonhaber.com/artvinde-dere-yatagina-dusen-kamyonun-surucusu-oldu-h1590368",
+   "https://www.ensonhaber.com/istanbulda-yolcu-dolmusuna-silahli-saldiri-h1590369",
+   "https://www.ensonhaber.com/besiktas-deplasmanda-dubaiye-farkli-kaybetti-h1590370",
+   "https://www.ensonhaber.com/ekrem-imamoglunun-kuzeni-mevlut-imamoglu-tutuklandi-h1590371"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683673-gsaray-ve-fbahce-ilk-8-firsatini-kacirdi-sampiyonlar-liginde-guncel-puan-durumu",
    "https://www.haber7.com/guncel/haber/3683674-bakan-gurlekten-son-dakika-aciklamalar",
    "https://www.haber7.com/guncel/haber/3683677-bir-guzel-insan-hocalarin-hocasi-prof-dr-sabahattin-zaim",
    "https://ekonomi.haber7.com/ekonomi/haber/3683632-ab-dijital-euro-konusunda-anlasti-odemelerde-yeni-donem-basliyor",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3684129-filistin-basketbol-milli-takiminin-eski-oyuncusu-israil-saldirisinda-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3684130-ak-partili-yuceden-ibbye-yurt-ve-ulasim-tepkisi-genclere-verdiginiz-sozler-nerede",
    "https://spor.haber7.com/super-lig/haber/3684131-burak-yilmaz-4-0lik-yenilgi-sonrasi-konustu-sozumu-tutacagim",
-   "https://spor.haber7.com/besiktas/haber/3684132-besiktastan-trossard-ve-ndidi-icin-sakatlik-aciklamasi"
+   "https://spor.haber7.com/besiktas/haber/3684132-besiktastan-trossard-ve-ndidi-icin-sakatlik-aciklamasi",
+   "https://www.haber7.com/dunya/haber/3684133-abdde-islami-merkeze-silahli-saldiri-cok-sayida-kisi-vuruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2709,8 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "elon musk hedefte emeğimizi çaldı dedi nyt milyarlarca dolar tazminat istiyor",
-  "karabükte 76 köy yolu ulaşıma kapandı",
   "lucidin 50 bin dolardan ucuz yeni suvları geliyor cosmos ve earth 2027de tanıtılacak",
   "bayer leverkusen cephesinde beşiktaş tedirginliği dünyanın her tarafındalar",
   "türkiye kupası 5 tur maçlarının programı belli oldu 4 büyükler de sahne alacak",
@@ -4208,6 +4206,8 @@
   "avrupa parlamentosu milletvekillerinden rusya ile diyalog için çalışma grubu önerisi",
   "artvinde dere yatağına düşen kamyonun sürücüsü öldü",
   "istanbulda yolcu dolmuşuna silahlı saldırı",
-  "beşiktaş deplasmanda dubaiye farklı kaybetti"
+  "beşiktaş deplasmanda dubaiye farklı kaybetti",
+  "abdde islami merkeze silahlı saldırı çok sayıda kişi vuruldu",
+  "imamoğlu inşaat soruşturması mevlüt imamoğlu tutuklandı"
  ]
 }
