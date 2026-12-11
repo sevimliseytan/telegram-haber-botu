@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-7-katli-binanin-bodrum-katindaki-is-yerinde-yangin-h1589825",
-   "https://www.ensonhaber.com/nukleer-duzenleme-kurumu-7-personel-istihdam-edecek-h1589826",
    "https://www.ensonhaber.com/bitliste-besicilerin-zorlu-kis-mesaisi-basladi-h1589827",
    "https://www.ensonhaber.com/istanbul-atasehirde-seyir-halindeki-arac-alevlere-teslim-oldu-h1589828",
    "https://www.ensonhaber.com/araziye-40-koyun-biraktilar-cimlerden-kurtuldular-ama-beklenmedik-bir-faydayla-karsilastil-h1589829",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sislide-rus-atasenin-carptigi-motosiklet-surucusu-oldu-h1590315",
    "https://www.ensonhaber.com/kievin-merkezinde-aracta-patlama-4-kisi-hayatini-kaybetti-h1590316",
    "https://www.ensonhaber.com/meb-duyurdu-ogretmenlerin-mazerete-bagli-tayin-basvurulari-21-aralikta-basliyor-h1590317",
-   "https://www.ensonhaber.com/mhknin-aralik-ayi-hakem-semineri-tamamlandi-h1590318"
+   "https://www.ensonhaber.com/mhknin-aralik-ayi-hakem-semineri-tamamlandi-h1590318",
+   "https://www.ensonhaber.com/tbmm-heyetinden-sama-ziyaret-yeni-parti-yer-almadi-h1590319",
+   "https://www.ensonhaber.com/gol-atarken-disini-kirdi-takimin-maskotu-sahada-dis-aradi-h1590320"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3683599-cin-otomobilleriyle-ilgili-tarihi-hamle-ortalik-karisacak-ihlal-basi-77-milyon-tl-ceza",
    "https://www.haber7.com/3sayfa/haber/3683600-balik-tutmak-icin-acildilar-aglarina-takilani-gorunce-soke-oldular",
    "https://www.haber7.com/dunya/haber/3683601-ulkede-sarsici-gelisme-cumhurbaskanina-ihali-suikast-girisimi-olu-ve-yarali-var",
    "https://www.haber7.com/guncel/haber/3683602-mahkemeden-tazminat-karari",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/fenerbahce/haber/3684068-fbahce-25-milyon-euroya-anlasmisti-transfer-son-3-gunde-yatmis-baskan-ilk-kez-acikladi",
    "https://spor.haber7.com/super-lig/haber/3684069-volkan-demirelden-besiktas-aciklamasi-ekstra-motivasyon",
    "https://www.haber7.com/ekonomi/haber/3684070-siber-savasin-faturasi-5-milyon-dolara-dayandi-tum-kurumlara-kritik-cagri",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684071-vakifbanka-the-bankerdan-2-kez-turkiyede-yilin-bankasi-odulu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684071-vakifbanka-the-bankerdan-2-kez-turkiyede-yilin-bankasi-odulu",
+   "https://www.haber7.com/dunya/haber/3684051-kurtulmus-emevi-camiinde-cuma-namazi-kilip-kuran-i-kerim-okudu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2115,7 +2115,6 @@
    "https://www.mynet.com/magazin/survivor-berna-keklikler-fenomen-sevgilisinden-evlilik-teklifi-aldi-130100608803"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-trumpin-eski-ulusal-guvenlik-danismani-john-boltona-6-ay-hapis-cezasi-1110824606.html",
    "https://anlatilaninotesi.com.tr/20261204/zaharova-ingiltere-ve-fransa-buyukelcileri-yakisiksiz-tutumlarini-bir-kez-daha-teyit-etti-1110824743.html",
    "https://anlatilaninotesi.com.tr/20261204/galatasaray-caykur-rizesporu-3-golle-maglup-etti-1110825184.html",
    "https://anlatilaninotesi.com.tr/20261204/centcom-devrim-muhafizlarinin-deniz-araci-imha-edildi-1110825328.html",
@@ -2614,7 +2613,8 @@
    "https://anlatilaninotesi.com.tr/20261211/fransiz-uzman-pele-kiev-muzakereleri-uc-nedenle-reddetti-avrupa-ekonomik-olarak-tukendi-1110970347.html",
    "https://anlatilaninotesi.com.tr/20261211/yapay-zeka-uretimi-eserler-neden-daha-az-begeniliyor-1110970498.html",
    "https://anlatilaninotesi.com.tr/20261211/epsteinin-defterindeki-ismin-turkiyedeki-ortagi-1110970689.html",
-   "https://anlatilaninotesi.com.tr/20261211/son-dakika-ekonomi-haberleri-piyasalarda-yapay-zeka-kaygisi-yatirimcilar-hisse-senetlerinden-uzaklasip-dolara-yoneldi-1110970942.html"
+   "https://anlatilaninotesi.com.tr/20261211/son-dakika-ekonomi-haberleri-piyasalarda-yapay-zeka-kaygisi-yatirimcilar-hisse-senetlerinden-uzaklasip-dolara-yoneldi-1110970942.html",
+   "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-6-ulkenin-goc-sistemleri-hacklendi-harry-meghan-sam-altman-ve-dunya-liderlerinin-pasaport-bilgileri-1110971131.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2700,10 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "pendikte kediye tekme atan adam yakalandı savunması pes dedirtti",
-  "isınmak için denize girdiler antalyada karlı dağ manzarasında deniz keyfi",
-  "israilde yeni dönem için kritik gün eisenkotun güvenoyu sınavı yarın",
-  "nba kupasında finalin adı boston celtics  san antonio spurs oldu",
   "bina ve iş yeri önüne duba koyanlara hapis cezası verilebilir",
   "istanbuldan atinaya yerleşen rumların kurduğu aek fahri başkanı venizelos",
   "adanada doğum günü sürprizinde öldü",
@@ -4199,6 +4195,10 @@
   "piyasalarda yapay zeka kaygısı dolar yılbaşından bu yana yüzde 7 değer kazandı",
   "vakıfbanka the bankerdan 2 kez türkiyede yılın bankası ödülü",
   "mhknin aralık ayı hakem semineri tamamlandı",
-  "tbmm heyetinden şama ziyaret yeni parti yer almadı"
+  "tbmm heyetinden şama ziyaret yeni parti yer almadı",
+  "kurtulmuş emevi camiinde cuma namazı kılıp kuranı kerim okudu",
+  "basradan avrupaya yeni hat 17 milyar dolarlık ticaret koridoru",
+  "gol atarken dişini kırdı takımın maskotu sahada diş aradı",
+  "6 ülkenin göç sistemleri hacklendi harry meghan sam altman ve dünya liderlerinin pasaport bilgileri internete sızdı"
  ]
 }
