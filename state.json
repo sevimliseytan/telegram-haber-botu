@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/elazigda-is-makinesi-alevlere-teslim-oldu-h1589791",
    "https://www.ensonhaber.com/elazigda-yem-karma-makinesine-dusen-sahis-can-verdi-h1589792",
    "https://www.ensonhaber.com/kayseride-alkollu-yakalanan-aday-surusunun-ehliyeti-daimi-iptal-edildi-h1589793",
    "https://www.ensonhaber.com/cinin-yer-gozlem-uydulari-firlatildi-h1589794",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/fbi-abd-baskani-trumpa-fahri-ozel-ajan-unvani-verdi-h1590303",
    "https://www.ensonhaber.com/maserati-tridente-konsepti-tanitildi-marti-kanat-kapili-dort-kisilik-gt-h1590304",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-halic-kongre-merkezinde-kitap-tanitim-programina-katildi-h1590305",
-   "https://www.ensonhaber.com/rekabet-kurulu-universal-sony-music-ve-warner-music-hakkinda-sorusturma-baslatti-h1590306"
+   "https://www.ensonhaber.com/rekabet-kurulu-universal-sony-music-ve-warner-music-hakkinda-sorusturma-baslatti-h1590306",
+   "https://www.ensonhaber.com/eski-hakem-arda-kardeslerin-yeni-meslegi-sasirtti-h1590307"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3683568-laski-elimizden-kacirdik-fenerbahce-avusturyada-1-puana-razi-oldu",
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683586-ilk-yarida-tam-6-gol-mbappe-arsenali-darmadagin-etti",
    "https://spor.haber7.com/besiktas/haber/3683587-besiktasta-rashica-surprizi-kadroya-dahil-edildi",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683588-dietmar-kuhbauer-1-puan-bizim-icin-onemliydi",
    "https://spor.haber7.com/fenerbahce/haber/3683589-emre-belozoglu-sinirlendi-bana-ogretmeyin-isimi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684053-pes-pese-uyarilarin-ardindan-10-maddelik-onlem-81-ile-gonderildi-tedbir-plani-devrede",
    "https://www.haber7.com/guncel/haber/3684055-cennet-vatanimizin-essiz-manzarasi-buyuledi",
    "https://www.haber7.com/yerel-secim/haber/3684054-konya-seb-i-arusa-hazirlaniyor-sehir-isil-isil-oldu",
-   "https://www.haber7.com/guncel/haber/3684057-catalca-egitim-kampusu-yukseliyor-bin-ogrenciye-egitim-867-ogrenciye-barinma-imkani"
+   "https://www.haber7.com/guncel/haber/3684057-catalca-egitim-kampusu-yukseliyor-bin-ogrenciye-egitim-867-ogrenciye-barinma-imkani",
+   "https://spor.haber7.com/besiktas/haber/3684056-uefadan-turk-takimlarina-96-milyon-euroluk-servet-en-cok-hangi-kulupler-para-aldi",
+   "https://www.haber7.com/guncel/haber/3684058-cumhurbaskani-erdogandan-son-dakika-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2700,11 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "kuantum sonrası şifreleme dünya gündeminde kuantum bilgisayarlarda ne durumdayız q day ne zaman",
-  "erzurumda dondurucu soğuk aziziyede sıcaklık eksi 275 dereceye düştü",
-  "manisada şiddet gördüğünü öne süren 3 çocuk annesi kadın ölmek istemiyorum",
-  "15 bin öğretmen adayı için başvurular başladı şartlar neler",
-  "denizin dibindeki hazineyi buldular 800 yıl saklı kalmıştı",
   "camına kartopu gelince çileden çıktı oyuncu reha beyoğlu çocuğu tekme tokat dövdü",
   "bekir bozdağa veda cumhurbaşkanı erdoğan cenaze törenine konuşuyor",
   "eski abd dışişleri bakanı rice çin olmadan f35 savaş uçağını üretemiyoruz",
@@ -4199,6 +4194,11 @@
   "maserati tridente konsepti tanıtıldı martı kanat kapılı dört kişilik gt",
   "cumhurbaşkanı erdoğan haliç kongre merkezinde kitap tanıtım programına katıldı",
   "survivor berna keklikler fenomen sevgilisinden evlilik teklifi aldı",
-  "uefadan türk takımlarına 96 milyon euroluk servet en çok hangi kulüpler para aldı"
+  "uefadan türk takımlarına 96 milyon euroluk servet en çok hangi kulüpler para aldı",
+  "cumhurbaşkanı erdoğandan son dakika açıklamalar",
+  "fenerbahçede kimsenin aklına gelmeyecek ayrılık iddiası",
+  "eski hakem arda kardeşlerin yeni mesleği şaşırttı",
+  "palantir ceosu karp ukrayna ve israile destek sağlıyoruz",
+  "göbeğinizin erimesini zorlaştıran 9 alışkanlık çoğu kişi farkında olmadan yapıyor"
  ]
 }
