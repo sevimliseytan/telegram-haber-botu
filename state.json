@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktasin-bayer-leverkusen-macinin-kamp-kadrosu-belirlendi-h1589704",
-   "https://www.ensonhaber.com/alanya-belediyesporlu-voleybolcular-ogrencilerle-bulustu-h1589705",
-   "https://www.ensonhaber.com/trabzonspor-jablonec-maci-hazirliklarini-tamamladi-h1589706",
    "https://www.ensonhaber.com/almanya-basbakani-merz-mecliste-protesto-edildi-h1589707",
    "https://www.ensonhaber.com/galatasaray-haymanaspor-deplasmaninda-kazandi-h1589708",
    "https://www.ensonhaber.com/bakirkoy-kadin-futbol-giresun-sanayisporu-tek-golle-gecti-h1589709",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/adanada-atmde-sikisan-51-bin-lirayi-caldi-yaptigimin-suc-oldugunu-bilmiyordum-h1590216",
    "https://www.ensonhaber.com/londra-kulesinde-bulunan-20den-fazla-iskelet-600-yillik-tarihin-sirlarini-aydinlatacak-h1590217",
    "https://www.ensonhaber.com/interpol-tarafindan-kirmizi-bultenle-aranan-eski-rus-bakan-turkiyede-yakalandi-h1590218",
-   "https://www.ensonhaber.com/sayistaytan-ibbde-fazladan-maas-tespiti-fiilen-gorevi-yok-maasi-var-h1590219"
+   "https://www.ensonhaber.com/sayistaytan-ibbde-fazladan-maas-tespiti-fiilen-gorevi-yok-maasi-var-h1590219",
+   "https://www.ensonhaber.com/abd-hava-kuvvetlerinin-yaziliminda-cin-kodlari-tespit-edildi-h1590220",
+   "https://www.ensonhaber.com/burdurda-yikim-ani-sinemaya-dondu-h1590221",
+   "https://www.ensonhaber.com/odul-toreninde-karsilastilar-selda-bagcan-ile-rahmi-kocun-sohbeti-gundem-oldu-h1590222"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683528-japonyada-havayolu-ulasimi-krizi-cok-sayida-gecikme-ve-iptal",
    "https://www.haber7.com/guncel/haber/3683529-iranda-dogal-gaz-darbogazinda-kritik-nokta-gerceklesirse-abdnin-plani-bosa-cikacak",
    "https://spor.haber7.com/fenerbahce/haber/3683530-fenerbahce-genclik-liginde-dagildi-25-gol-yiyip-6da-0-yapti",
    "https://www.haber7.com/guncel/haber/3683531-10-cocuk-yapana-togg-sozu-vermisti-kumrulu-annelere-1-milyon-150-bin-tl-yardim",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3683964-alperenden-nbade-triple-double-sov-rockets-seriye-bagladi",
    "https://www.haber7.com/teknoloji/haber/3683967-turkiyenin-yerli-beyin-cipi-gun-yuzune-cikti-hedefte-3-hastalik-var",
    "https://www.haber7.com/3sayfa/haber/3683966-erzurumda-duzensiz-gocmenlere-248-milyon-tl-ceza",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683968-turk-bogazlarindan-259-milyon-dolar-gelir"
+   "https://ekonomi.haber7.com/ekonomi/haber/3683968-turk-bogazlarindan-259-milyon-dolar-gelir",
+   "https://www.haber7.com/guncel/haber/3683969-8inci-e-zpt-kara-kuvvetlerine-teslim-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2694,11 +2694,6 @@
   ]
  },
  "recent_titles": [
-  "hollandaya bir adım daha yaklaştık galatasaraydan ülke puanına kritik katkı",
-  "dmm doğal gazın kalitesi ve miktarının düşürüldüğü iddialarını yalanladı",
-  "yunanistanın ayasofya provokasyonuna trt spikerinden tokat gibi yanıt",
-  "yunanistanda türkiye itirafı eski bakanlardan avrupa güvenliği ve türk ordusu vurgusu",
-  "mersinde baba olmayı beklerken motosiklet kazasında hayatını kaybetti",
   "türkiye ekonomisinin yüzde 292si istanbuldan",
   "susuz yaz 3 bölüm fragmanı osman köyüne dönüyor geliyorum baharım",
   "hatayda şantiyeden 250 bin tllik kablo çalan 17 yaşında 42 suç kayıtlı hırsız yakalandı",
@@ -4193,6 +4188,11 @@
   "sayıştaytan ibbde fazladan maaş tespiti fiilen görevi yok maaşı var",
   "abd hava kuvvetlerinin yazılımında çin kodları tespit edildi",
   "burdurda yıkım anı sinemaya döndü",
-  "boluda 30lık bir deprem daha meydana geldi afad verileri paylaştı"
+  "boluda 30lık bir deprem daha meydana geldi afad verileri paylaştı",
+  "8inci ezpt kara kuvvetlerine teslim edildi",
+  "iett otobüsü ile minibüs çarpıştı 6 yaralı",
+  "ödül töreninde karşılaştılar selda bağcan ile rahmi koçun sohbeti gündem oldu",
+  "nijer cumhurbaşkanı tchiani türkiye ile ortak projelerimiz somut sonuçlar veriyor",
+  "yerli malı haftasında ne yapacağını düşünen velilere 5 pratik tarif hem ekonomik hem lezzetli"
  ]
 }
