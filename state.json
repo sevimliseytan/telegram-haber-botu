@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-atasehirde-seyir-halindeki-arac-alevlere-teslim-oldu-h1589828",
-   "https://www.ensonhaber.com/araziye-40-koyun-biraktilar-cimlerden-kurtuldular-ama-beklenmedik-bir-faydayla-karsilastil-h1589829",
-   "https://www.ensonhaber.com/sampiyonlar-liginde-derbi-ihtimali-artti-h1589830",
    "https://www.ensonhaber.com/israil-gazzeye-yonelik-saldirilarini-surduruyor-49709-h1589831",
    "https://www.ensonhaber.com/borsada-takas-suresi-kisalacak-h1589832",
    "https://www.ensonhaber.com/gunes-sistemi-disinda-ilk-kez-uydu-kesfedilmis-olabilir-h1589833",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/mhknin-aralik-ayi-hakem-semineri-tamamlandi-h1590318",
    "https://www.ensonhaber.com/tbmm-heyetinden-sama-ziyaret-yeni-parti-yer-almadi-h1590319",
    "https://www.ensonhaber.com/gol-atarken-disini-kirdi-takimin-maskotu-sahada-dis-aradi-h1590320",
-   "https://www.ensonhaber.com/ingiltere-eritre-vatandaslarinin-ulkeye-girisini-yasakladi-h1590321"
+   "https://www.ensonhaber.com/ingiltere-eritre-vatandaslarinin-ulkeye-girisini-yasakladi-h1590321",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogana-ozel-islemeli-gumus-kamci-takdim-edildi-h1590322",
+   "https://www.ensonhaber.com/israilin-gazzedeki-katliamini-anlatan-naza-belgeseli-milyonlarca-izlenmeye-ulasti-h1590323",
+   "https://www.ensonhaber.com/emmanuel-agbadoudan-sakatlik-sonrasi-mesaj-daha-guclu-donecegim-h1590324"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683601-ulkede-sarsici-gelisme-cumhurbaskanina-ihali-suikast-girisimi-olu-ve-yarali-var",
    "https://www.haber7.com/guncel/haber/3683602-mahkemeden-tazminat-karari",
    "https://www.haber7.com/dunya/haber/3683603-trump-yeni-plani-duyurdu-halletmemiz-gereken-bir-yer-daha-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3683609-altin-fiyatlarinda-sert-hareketler-gozler-bugun-aciklanacak-veride",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/ekonomi/haber/3684070-siber-savasin-faturasi-5-milyon-dolara-dayandi-tum-kurumlara-kritik-cagri",
    "https://ekonomi.haber7.com/ekonomi/haber/3684071-vakifbanka-the-bankerdan-2-kez-turkiyede-yilin-bankasi-odulu",
    "https://www.haber7.com/dunya/haber/3684051-kurtulmus-emevi-camiinde-cuma-namazi-kilip-kuran-i-kerim-okudu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684072-basradan-avrupaya-yeni-hat-17-milyar-dolarlik-ticaret-koridoru"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684072-basradan-avrupaya-yeni-hat-17-milyar-dolarlik-ticaret-koridoru",
+   "https://www.haber7.com/guncel/haber/3684058-erdogandan-turk-dunyasi-icin-5-maddelik-yol-haritasi-bu-kardesligi-kimse-bozamayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2700,9 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "pendikte kaldırımdaki kediye tekme atan kişi yakalandı",
-  "abd kongresi raporu cia havana sendromu mağdurlarındaki beyin hasarını örtbas etti",
-  "altında dengeleri değiştirecek gelişme beklenen yükseliş erteleniyor mu",
   "22 aralıka geri sayım başladı tam 40 gün titretecek",
   "kahramanmaraşta 100 yıllık miras ve tapu sorunu çözüldü",
   "istanbulda 82 yaşındaki kadını polis yalanıyla kandırıp 3 kilo altınını çaldılar",
@@ -4199,6 +4196,9 @@
   "6 ülkenin göç sistemleri hacklendi harry meghan sam altman ve dünya liderlerinin pasaport bilgileri internete sızdı",
   "ingiltere eritre vatandaşlarının ülkeye girişini yasakladı",
   "cumhurbaşkanı erdoğana özel işlemeli gümüş kamçı takdim edildi",
-  "israilin gazzedeki katliamını anlatan naza belgeseli milyonlarca izlenmeye ulaştı"
+  "israilin gazzedeki katliamını anlatan naza belgeseli milyonlarca izlenmeye ulaştı",
+  "erdoğandan türk dünyası için 5 maddelik yol haritası bu kardeşliği kimse bozamayacak",
+  "edirnede 34 kaçak göçmen yakalandı",
+  "emmanuel agbadoudan sakatlık sonrası mesaj daha güçlü döneceğim"
  ]
 }
