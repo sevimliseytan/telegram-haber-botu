@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/muglada-manevra-yaparken-kaza-yapti-h1589678",
-   "https://www.ensonhaber.com/eskisehirde-ayni-caddede-1-saat-arayla-ikinci-kaza-3-yarali-h1589679",
    "https://www.ensonhaber.com/tesla-2026-tatil-guncellemesini-yayinladi-fsd-v15-grok-ve-noel-baba-modu-h1589680",
    "https://www.ensonhaber.com/bilal-erdogan-bu-topraklarda-birligimizi-yeniden-tahkim-etmemiz-gerekiyor-h1589681",
    "https://www.ensonhaber.com/edirnedeki-cami-yangininda-kuran-i-kerim-zarar-gormedi-h1589682",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/musta-mahsur-kalan-2-coban-ve-hayvanlari-kurtarildi-h1590190",
    "https://www.ensonhaber.com/hatayda-14-yasindaki-cirak-goz-dolduruyor-h1590191",
    "https://www.ensonhaber.com/besiktasta-sakatlik-kabusu-bir-haftada-5-futbolcudan-kotu-haber-geldi-h1590192",
-   "https://www.ensonhaber.com/yagislar-ulke-genelinde-surecek-bir-tarafta-kar-bir-tarafta-yagmur-gorulecek-h1590193"
+   "https://www.ensonhaber.com/yagislar-ulke-genelinde-surecek-bir-tarafta-kar-bir-tarafta-yagmur-gorulecek-h1590193",
+   "https://www.ensonhaber.com/aralik-ayinda-herkes-cuzdanina-1-tane-koymaya-basladi-koruma-sagliyor-h1590194",
+   "https://www.ensonhaber.com/istanbullu-hazirlan-kar-geri-donuyor-h1590195"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3683508-1-milyar-euro-deniyordu-gsarayin-borcu-aciklandi-3-ayda-10-milyar-artmis",
    "https://www.haber7.com/3sayfa/haber/3683509-diyarbakirda-kadem-kadin-destek-merkezi-acildi",
    "https://www.haber7.com/teknoloji/haber/3683510-turkcell-teknolojinin-patent-sayisi-1200u-asti",
    "https://spor.haber7.com/turkiye-kupasi/haber/3683511-ziraat-turkiye-kupasi-5-tur-maclarinin-programi-belli-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3683944-brezilyada-kaldirim-coktu-2-kisi-cukura-dustu",
    "https://www.haber7.com/dunya/haber/3683946-abdde-alev-alan-aracta-patlama-polis-surucuyu-son-anda-kurtardi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683945-merkez-bankasi-anketi-aciklandi-yil-sonu-enflasyon-beklentisi-geriledi",
-   "https://www.haber7.com/guncel/haber/3683947-burhanettin-durandan-onemli-aciklamalar"
+   "https://www.haber7.com/guncel/haber/3683947-burhanettin-durandan-onemli-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3683949-tanistiklari-dagda-gelinlik-ve-damatlikla-kaydilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2693,12 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "fsb ukraynanın rusyadan mi8 askeri helikopteri kaçırma operasyonunu engelledi",
-  "üç ayların ilk kandili regaip yarın idrak edilecek",
-  "ak partiye geçeceği konuşulan besim dutluludan açıklama geldi",
-  "işkur aracılığıyla 1 milyon 364 bin kişi işe yerleşti",
-  "uludağda yeni sezon hazırlıkları otel ve kayak fiyatları belli oldu",
-  "antalyada ruslara meydan okuyan yörük eksi 13 derecede kar banyosu yapıp buz gibi gölde yüzdü",
   "ihh 20 ülkede kış yardımı yapacak",
   "adanada kaybolan 3 çocuk otogarda bulundu",
   "akaryakıtta tabela dün gece değişti benzin motorin ve lpgde son durum",
@@ -4192,6 +4186,12 @@
   "hatayda 14 yaşındaki çırak göz dolduruyor",
   "beşiktaşta sakatlık kabusu bir haftada 5 futbolcudan kötü haber geldi",
   "yağışlar ülke genelinde sürecek bir tarafta kar bir tarafta yağmur görülecek",
-  "aralık ayında herkes cüzdanına 1 tane koymaya başladı koruma sağlıyor"
+  "aralık ayında herkes cüzdanına 1 tane koymaya başladı koruma sağlıyor",
+  "tanıştıkları dağda gelinlik ve damatlıkla kaydılar",
+  "bakan fidandan önemli açıklamalar",
+  "istanbullu hazırlan kar geri dönüyor",
+  "nijerde ilk türk altını döküldü",
+  "mersinde kış günü denize girdi gören ünlü oyuncu zannetti",
+  "ibb soruşturmasında 19 şüpheli adliyeye sevk edildi"
  ]
 }
