@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/murat-kurum-paylasti-tokatimizi-cehresini-degistiren-projelerle-gelecege-tasiyoruz-h1589821",
-   "https://www.ensonhaber.com/diyarbakir-merkezli-8-ilde-sazan-sarmali-operasyonu-15-supheli-tutuklandi-h1589822",
    "https://www.ensonhaber.com/baris-yarkadas-ozgur-ozel-ile-besim-dutlulu-arasindaki-gerginligi-anlatti-h1589819",
    "https://www.ensonhaber.com/mert-hakan-yandasa-surpriz-talip-h1589823",
    "https://www.ensonhaber.com/istanbulda-7-katli-binanin-bodrum-katindaki-is-yerinde-yangin-h1589825",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/izmirde-zehrayi-olduren-esinin-cezasi-bozulud-h1590311",
    "https://www.ensonhaber.com/elazigda-hayvanlarini-beslemeye-gitti-bir-daha-haber-alinamadi-yuzlerce-ekip-sahada-h1590312",
    "https://www.ensonhaber.com/ingilterede-tum-sokagi-satisa-cikardilar-yillik-12-milyon-lira-kira-getirisi-h1590313",
-   "https://www.ensonhaber.com/yatakta-donup-durmayin-bu-kadim-teknik-geceleri-degistiriyor-h1590314"
+   "https://www.ensonhaber.com/yatakta-donup-durmayin-bu-kadim-teknik-geceleri-degistiriyor-h1590314",
+   "https://www.ensonhaber.com/sislide-rus-atasenin-carptigi-motosiklet-surucusu-oldu-h1590315",
+   "https://www.ensonhaber.com/kievin-merkezinde-aracta-patlama-4-kisi-hayatini-kaybetti-h1590316"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683594-gorevden-uzaklastirilmisti-eski-baskan-balcioglu-tahliye-edildi",
    "https://www.haber7.com/dunya/haber/3683595-almanyadan-askeri-hamle-150-yeni-askeri-birlik-kurulacak",
    "https://www.haber7.com/guncel/haber/3683596-son-dakika-ve-resmi-gazetede-yayimlandi-milyonlar-bu-haberi-bekliyordu-borclar-silindi",
    "https://www.haber7.com/dunya/haber/3683597-turkiyedeki-s-400lerde-anlasma-hazir-deyip-duyurdular-alici-bae-ve-sarabistan-degil",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkiye-kuresel-yetenek-yarisina-katildi-113-kisiye-teslim-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684062-icisleri-bakanligi-ile-spk-arasinda-finansal-okuryazarlik-protokolu-imzalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684064-gobbler-istif-makinelerinde-ithalata-bagimliligi-yerli-muhendislikle-azaltmayi-hedefliyor",
-   "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-tayin-basvurulari-21-aralikta-basliyor"
+   "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-tayin-basvurulari-21-aralikta-basliyor",
+   "https://www.haber7.com/guncel/haber/3684067-cumhurbaskani-erdogan-icin-bestelenen-yeni-sarki-ilk-kez-dinleyiciyle-bulustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2115,7 +2115,6 @@
    "https://www.mynet.com/magazin/survivor-berna-keklikler-fenomen-sevgilisinden-evlilik-teklifi-aldi-130100608803"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/grusko-nato-ulkeleri-rusya-ile-askeri-catismaya-hazirlaniyor-1110824114.html",
    "https://anlatilaninotesi.com.tr/20261204/izmirdeki-kooperatif-davasi-tunc-soyer-dahil-14-sanik-tahliye-edildi-1110824242.html",
    "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-dunya-ekonomik-forumunun-yeni-baskani-lagarde-oldu-dunya-kritik-bir-noktada-1110824389.html",
    "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-trumpin-eski-ulusal-guvenlik-danismani-john-boltona-6-ay-hapis-cezasi-1110824606.html",
@@ -2614,7 +2613,8 @@
    "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-g20-ziyaretini-iptal-etti-1110969702.html",
    "https://anlatilaninotesi.com.tr/20261211/cumhurbaskani-erdogan-turk-dunyasiyla-iliskilerimizde-yeni-sayfalar-actik-1110969865.html",
    "https://anlatilaninotesi.com.tr/20261211/hgs-gecis-ihlallerinde-sms-donemi-yeni-odeme-sistemi-geliyor-1110970162.html",
-   "https://anlatilaninotesi.com.tr/20261211/fransiz-uzman-pele-kiev-muzakereleri-uc-nedenle-reddetti-avrupa-ekonomik-olarak-tukendi-1110970347.html"
+   "https://anlatilaninotesi.com.tr/20261211/fransiz-uzman-pele-kiev-muzakereleri-uc-nedenle-reddetti-avrupa-ekonomik-olarak-tukendi-1110970347.html",
+   "https://anlatilaninotesi.com.tr/20261211/yapay-zeka-uretimi-eserler-neden-daha-az-begeniliyor-1110970498.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2700,11 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "elazığda kayıp kuzenler davası savcıdan töre saikiyle cinayet talebi",
-  "sürücülere buzlu yollarda hayat kurtaran tavsiyeler",
-  "beşiktaşta vlahovic için ayrılık iddialarına olay yanıt market mi burası",
-  "pendikte kediye tekme atan şüpheli yakalandı",
-  "putin rusya genelkurmay başkanı gerasimovla görüştü harekat bölgesindeki durum ele alındı",
   "beşiktaş almanyada sahne alacak işte avrupa liginde 6 haftanın programı",
   "emekli düzenlemesi yeni yılın ilk haftası meclise sunulacak",
   "eskişehirde 3 kişinin öldüğü kazada sürücünün cezası 13 yıldan 66 yıla çıkarıldı",
@@ -4199,6 +4194,11 @@
   "hgs geçiş ihlallerinde sms dönemi yeni ödeme sistemi geliyor",
   "fransız uzman pele kiev müzakereleri üç nedenle reddetti avrupa ekonomik olarak tükendi",
   "yatakta dönüp durmayın bu kadim teknik geceleri değiştiriyor",
-  "şişlide rus ataşenin çarptığı motosiklet sürücüsü öldü"
+  "şişlide rus ataşenin çarptığı motosiklet sürücüsü öldü",
+  "cumhurbaşkanı erdoğan için bestelenen yeni şarkı ilk kez dinleyiciyle buluştu",
+  "fbahçe 25 milyon euroya anlaşmıştı transfer son 3 günde yatmış başkan ilk kez açıkladı",
+  "kievin merkezinde araçta patlama 4 kişi hayatını kaybetti",
+  "yapay zeka üretimi eserler neden daha az beğeniliyor",
+  "epsteinin defterindeki ismin türkiyedeki ortağı"
  ]
 }
