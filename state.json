@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bayer-leverkusen-cephesinde-besiktas-tedirginligi-dunyanin-her-tarafindalar-h1589670",
-   "https://www.ensonhaber.com/ozgur-ozel-dem-parti-imrali-heyeti-ile-bir-araya-geldi-h1589671",
-   "https://www.ensonhaber.com/iste-2026nin-en-cok-aratilan-yemek-tarifi-pisirmeye-doyamadik-h1589672",
-   "https://www.ensonhaber.com/barajin-cevresine-90-bin-panel-kurdular-50-binden-fazla-haneye-yetecek-elektrik-uretecek-h1589673",
    "https://www.ensonhaber.com/imamogluna-belcika-diplomasi-sorusturmasinda-guner-ile-turan-ifade-verdi-h1589674",
    "https://www.ensonhaber.com/iran-yakit-tasarrufu-icin-kamu-kurumlarini-kapatti-h1589675",
    "https://www.ensonhaber.com/istanbulda-bir-binada-kismi-cokme-yasandi-mahsur-kalanlar-var-h1589676",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/kilosuna-degil-once-burasina-bakin-hamsinin-bayat-oldugunu-ele-veren-ayrinti-h1590182",
    "https://www.ensonhaber.com/napolyonun-tarihi-savastaki-kilici-32-milyon-euroya-satildi-h1590183",
    "https://www.ensonhaber.com/ask-iddialari-vardi-lucas-torreira-ile-hadise-yemekte-bulustu-h1590184",
-   "https://www.ensonhaber.com/trabzonsporda-fenerbahce-derbisi-onces-muhammed-salah-endisesi-h1590185"
+   "https://www.ensonhaber.com/trabzonsporda-fenerbahce-derbisi-onces-muhammed-salah-endisesi-h1590185",
+   "https://www.ensonhaber.com/kayseride-erciyeste-tanisan-cift-evlendi-ayni-pistte-gelinlik-ve-damatlikla-kayak-yaptilar-h1590186",
+   "https://www.ensonhaber.com/hatayda-fabrika-bahcesinde-yangin-cikti-h1590187",
+   "https://www.ensonhaber.com/kirmizi-bultenle-aranan-ozdemir-davran-turkiyeye-getirildi-h1590188",
+   "https://www.ensonhaber.com/the-game-awards-2026-gta-6-yilin-oyunu-secildi-h1590189"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683503-47-yil-sonra-ilk-kez-tehlikede-iranin-en-cok-petrol-sattigi-ulkeler-aciklandi",
    "https://www.haber7.com/guncel/haber/3683504-rizede-cinayet-suphelisi-araniyor-montu-ve-cantasi-bulundu",
    "https://www.haber7.com/guncel/haber/3683505-gaziantepin-oyunu-berlinde-perde-acacak",
    "https://www.haber7.com/kultur/haber/3683506-necati-akpinara-veda-coskun-yilmaz-derin-uzuntumuzu-ilettik",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683940-chp-adana-il-baskani-gozaltina-alindi",
    "https://www.haber7.com/dunya/haber/3683942-ekvadorda-timsahli-iskence-merkezi-cetenin-korkunc-yontemi-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683941-borsa-gune-dususle-basladi",
-   "https://spor.haber7.com/spor/haber/3683943-almanyada-yasanan-hezimet-sonrasi-italiano-taraftardan-ozur-diledi"
+   "https://spor.haber7.com/spor/haber/3683943-almanyada-yasanan-hezimet-sonrasi-italiano-taraftardan-ozur-diledi",
+   "https://www.haber7.com/siyaset/haber/3683896-yeni-partide-deprem-deniz-yavuzyilmaz-istifa-etti-ozgur-ozelle-sert-tartisma"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2693,9 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "ilhan şene biran damla yılmaz ile aşk yaşıyor musunuz sorusu kafa karıştıran yanıt",
-  "dmmden doğal gaz iddialarına yalanlama",
-  "soner sarıkabadayıdan 48 yaş paylaşımı iyi ki varım",
   "adanada 2 gündür kayıp 3 çocuk otogarda bulundu",
   "altın geçen haftaki düşüşün ardından toparlandı",
   "gazzede 56 binden fazla aile olumsuz hava koşullarından etkilendi",
@@ -4192,6 +4189,9 @@
   "kayseride erciyeste tanışan çift evlendi aynı pistte gelinlik ve damatlıkla kayak yaptılar",
   "hatayda fabrika bahçesinde yangın çıktı",
   "kırmızı bültenle aranan özdemir davran türkiyeye getirildi",
-  "demet özdemir siyahlar içinde tam not aldı transparan seçimi çok beğenildi"
+  "demet özdemir siyahlar içinde tam not aldı transparan seçimi çok beğenildi",
+  "yeni partide deprem deniz yavuzyılmaz istifa etti özgür özelle sert tartışma",
+  "brezilyada kaldırım çöktü 2 kişi çukura düştü",
+  "the game awards 2026 gta 6 yılın oyunu seçildi"
  ]
 }
