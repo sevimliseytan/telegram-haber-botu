@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emre-belozoglu-10-puanla-kesin-tur-atlariz-h1589779",
-   "https://www.ensonhaber.com/fenerbahce-lindemans-aalst-deplasmaninda-yenildi-h1589780",
    "https://www.ensonhaber.com/izmirde-uyusturucu-operasyonu-3-tutuklama-28054-h1589781",
    "https://www.ensonhaber.com/fbi-direktorunun-rusyayi-gizlice-ziyaret-ettigi-belirtildi-h1589782",
    "https://www.ensonhaber.com/emre-belozoglu-basin-mensubuyla-tartisti-bana-isimi-ogretmeyin-h1589783",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/tufan-erhurman-rum-tarafina-oyun-degistirici-olarak-sundugu-oneriyi-acikladi-h1590291",
    "https://www.ensonhaber.com/kisin-kalorifer-peteklerinin-uzerine-ceviz-diziyorlar-sebebini-duyan-sasiriyor-h1590292",
    "https://www.ensonhaber.com/aydin-icin-kuvvetli-yagis-uyarisi-h1590293",
-   "https://www.ensonhaber.com/milastaki-sulak-alan-gocmen-kuslari-agirliyor-h1590294"
+   "https://www.ensonhaber.com/milastaki-sulak-alan-gocmen-kuslari-agirliyor-h1590294",
+   "https://www.ensonhaber.com/kis-sartlarina-karsi-10-maddelik-tedbir-plani-devrede-h1590295",
+   "https://www.ensonhaber.com/hollanda-rotterdam-limanindaki-yanginda-sabotaj-ihtimalini-arastiriyor-h1590296"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683575-arda-turanin-shakhtari-devler-liginde-farka-kostu",
-   "https://www.haber7.com/guncel/haber/3683576-bekir-bozdag-paylasimlarina-sorusturma-69-hesaba-erisim-engeli",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683577-bitcoin-toparlanmasini-surdurerek-50-bin-dolarin-uzerine-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683578-piyasalarda-altin-depremi-surpriz-karar-sonrasi-ibre-tersine-dondu",
    "https://spor.haber7.com/basketbol/haber/3683579-tofas-sahasinda-jl-bourga-maglup-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3683568-lask-linz-fenerbahce-canli",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684019-sifir-aldigi-elektrikli-arac-kusurlu-cikti-mahkemeden-emsal-niteliginde-karar",
    "https://spor.haber7.com/fenerbahce/haber/3684020-fenerbahceye-2-mujde-transferler-bedavaya-bitecek-gibi",
    "https://www.haber7.com/teknoloji/haber/3683967-bakan-simsekten-cari-denge-mesaji-kalici-kazanimlar-saglaniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkuaz-kart-teslim-toreninde-bakanlardan-pes-pese-aciklamalar"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkuaz-kart-teslim-toreninde-bakanlardan-pes-pese-aciklamalar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684024-fitchten-turkiye-icin-3-yillik-tahmin",
+   "https://www.haber7.com/guncel/haber/3684025-sariyerdeki-bir-sokakta-cokme-bolgeye-ekipler-sevk-edildi",
+   "https://www.haber7.com/dunya/haber/3684027-netanyahu-donemi-sona-ermesine-trumptan-carpici-yorum-artik-zamani-gelmisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2698,9 +2698,6 @@
   ]
  },
  "recent_titles": [
-  "bekir bozdağın ardından",
-  "kurtlar vadisinin deli hikmeti erdem ergüney ödül töreninde ortaya çıktı",
-  "yunan polisinden galatasaray taraftarına coplu saldırı o anlar kamerada",
   "ne inek ne keçi bu sütü sağmak için masa başını terk etti litresi 1500 tl",
   "akademiye alınacak 15 bin öğretmen adayı için başvurular başladı",
   "şanlıurfa merkezli yasa dışı bahis operasyonu 34 şüpheli yakalandı",
@@ -4197,6 +4194,9 @@
   "sarıyerdeki bir sokakta çökme bölgeye ekipler sevk edildi",
   "milastaki sulak alan göçmen kuşları ağırlıyor",
   "kış şartlarına karşı 10 maddelik tedbir planı devrede",
-  "daha 17 29 bölüm 2 fragman izle buna yüreğimiz dayanmaz"
+  "daha 17 29 bölüm 2 fragman izle buna yüreğimiz dayanmaz",
+  "netanyahu dönemi sona ermesine trumptan çarpıcı yorum artık zamanı gelmişti",
+  "hollanda rotterdam limanındaki yangında sabotaj ihtimalini araştırıyor",
+  "makyajlı genesis g90 görücüye çıktı ön ızgara tamamen değişti"
  ]
 }
