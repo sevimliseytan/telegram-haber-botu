@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/samsunda-11-yasindaki-cocuk-evde-hayatini-kaybetmis-halde-bulundu-h1589684",
-   "https://www.ensonhaber.com/manisada-epilepsi-nobeti-geciren-surucu-kaza-yapti-1-yarali-h1589685",
    "https://www.ensonhaber.com/super-ligden-9-kulup-pfdkya-sevk-edildi-42399-h1589686",
    "https://www.ensonhaber.com/galatasaray-divan-kurulunda-gerginlik-bana-kimse-manipulasyon-yapiyorsun-diyemez-h1589687",
    "https://www.ensonhaber.com/sivasspor-musah-muhammed-ile-yollari-ayirdi-h1589688",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/nijerde-ilk-turk-altini-dokuldu-h1590196",
    "https://www.ensonhaber.com/mersinde-kis-gunu-denize-girdi-goren-unlu-oyuncu-zannetti-h1590197",
    "https://www.ensonhaber.com/ibb-sorusturmasinda-19-supheli-adliyeye-sevk-edildi-h1590198",
-   "https://www.ensonhaber.com/aydinda-trafik-kazasi-1i-agir-8-yarali-h1590199"
+   "https://www.ensonhaber.com/aydinda-trafik-kazasi-1i-agir-8-yarali-h1590199",
+   "https://www.ensonhaber.com/aek-galatasaray-macindaki-olaylarin-tribun-goruntuleri-ortaya-cikti-h1590200",
+   "https://www.ensonhaber.com/trabzonda-heyelan-nedeniyle-kapanan-yola-panel-kopru-kuruluyor-h1590201"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3683510-turkcell-teknolojinin-patent-sayisi-1200u-asti",
    "https://spor.haber7.com/turkiye-kupasi/haber/3683511-ziraat-turkiye-kupasi-5-tur-maclarinin-programi-belli-oldu",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683512-mac-oncesi-patrik-schickten-besiktas-aciklamasi-ilgilerini-duymustum",
    "https://ekonomi.haber7.com/ekonomi/haber/3683397-bakan-bayraktardan-altin-mujdesi-nijerde-ilk-uretim-basliyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683945-merkez-bankasi-anketi-aciklandi-yil-sonu-enflasyon-beklentisi-geriledi",
    "https://www.haber7.com/guncel/haber/3683947-burhanettin-durandan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3683949-tanistiklari-dagda-gelinlik-ve-damatlikla-kaydilar",
-   "https://www.haber7.com/guncel/haber/3683947-burhanettin-duran-yeni-bir-bolgesel-guvenlik-mimarisi-insa-etmeliyiz"
+   "https://www.haber7.com/guncel/haber/3683947-burhanettin-duran-yeni-bir-bolgesel-guvenlik-mimarisi-insa-etmeliyiz",
+   "https://www.haber7.com/guncel/haber/3683948-bakan-fidan-kuresel-mevcut-duzen-yetersiz-kalmakta"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2693,9 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "türkiş yönetimi asgari ücret gündemiyle bir araya geldi",
-  "regaip kandili orucu perşembe mi cuma mı tutulur diyanetin açıklaması",
-  "wanda nara galatasaray maçı oynanırken paylaştı",
   "yeni bir sevr kuşatması mı",
   "bazı valilerimiz neden bu kadar pr yapma ihtiyacı hissetti ki",
   "mersinde sıcaklık sıfırın altına indi sobalar yakıldı zirai don nöbeti başladı",
@@ -4192,6 +4189,9 @@
   "eski datça dünyanın en iyi turizm köyleri arasında 65 ülke arasından seçildi",
   "trabzonspor kazandı ve avantajı kaptı beşiktaş ise kaybetti puan durumunda kaçıncılar",
   "aydında trafik kazası 1i ağır 8 yaralı",
-  "aekgalatasaray maçındaki olayların tribün görüntüleri ortaya çıktı"
+  "aekgalatasaray maçındaki olayların tribün görüntüleri ortaya çıktı",
+  "bakan fidan küresel mevcut düzen yetersiz kalmakta",
+  "uludağda kayak heyecanı başladı pistler erken açıldı",
+  "trabzonda heyelan nedeniyle kapanan yola panel köprü kuruluyor"
  ]
 }
