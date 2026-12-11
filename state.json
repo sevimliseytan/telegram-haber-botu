@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/karabukte-76-koy-yolu-ulasima-kapandi-h1589668",
-   "https://www.ensonhaber.com/lucidin-50-bin-dolardan-ucuz-yeni-suvlari-geliyor-cosmos-ve-earth-2027de-tanitilacak-h1589669",
    "https://www.ensonhaber.com/bayer-leverkusen-cephesinde-besiktas-tedirginligi-dunyanin-her-tarafindalar-h1589670",
    "https://www.ensonhaber.com/ozgur-ozel-dem-parti-imrali-heyeti-ile-bir-araya-geldi-h1589671",
    "https://www.ensonhaber.com/iste-2026nin-en-cok-aratilan-yemek-tarifi-pisirmeye-doyamadik-h1589672",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yeni-zelanda-merkez-bankasi-siber-guvenlik-tehdidi-nedeniyle-internet-sitesini-kapatti-h1590180",
    "https://www.ensonhaber.com/borsa-gune-dususle-basladi-28154-h1590181",
    "https://www.ensonhaber.com/kilosuna-degil-once-burasina-bakin-hamsinin-bayat-oldugunu-ele-veren-ayrinti-h1590182",
-   "https://www.ensonhaber.com/napolyonun-tarihi-savastaki-kilici-32-milyon-euroya-satildi-h1590183"
+   "https://www.ensonhaber.com/napolyonun-tarihi-savastaki-kilici-32-milyon-euroya-satildi-h1590183",
+   "https://www.ensonhaber.com/ask-iddialari-vardi-lucas-torreira-ile-hadise-yemekte-bulustu-h1590184",
+   "https://www.ensonhaber.com/trabzonsporda-fenerbahce-derbisi-onces-muhammed-salah-endisesi-h1590185"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683498-devlet-depremzedelerin-mulklerine-el-koyuyor-iddiasi-dmmden-aciklama",
-   "https://www.haber7.com/guncel/haber/3683499-7-ilde-yasa-disi-bahis-operasyonu-29-supheli-tutuklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683500-enerjide-tam-bagimsizlik-hamlesi-buyuyor-gabarda-rekor-rakamlar-pes-pese-geldi",
-   "https://www.haber7.com/teknoloji/haber/3683501-baykar-k2-gozukaradan-dikkat-ceken-test-selcuk-bayraktar-paylasti",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683502-dirk-kuyt-ilk-macinda-takimini-ceyrek-finale-cikardi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683503-47-yil-sonra-ilk-kez-tehlikede-iranin-en-cok-petrol-sattigi-ulkeler-aciklandi",
    "https://www.haber7.com/guncel/haber/3683504-rizede-cinayet-suphelisi-araniyor-montu-ve-cantasi-bulundu",
    "https://www.haber7.com/guncel/haber/3683505-gaziantepin-oyunu-berlinde-perde-acacak",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3683936-kirmizi-bultenle-aranan-eski-rus-bakan-turkiyede-yakalandi",
    "https://www.haber7.com/guncel/haber/3683937-turkiye-nasil-global-bir-vizyon-ortaya-koyabilir",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683938-avrupada-trabzonspor-tesellisi-ulke-puaninda-yunanistan-ile-makasi-actik",
-   "https://www.haber7.com/guncel/haber/3683934-butun-rize-bu-katili-ariyordu-cinayet-zanlisi-ali-apari-bakin-ne-ele-vermis"
+   "https://www.haber7.com/guncel/haber/3683934-butun-rize-bu-katili-ariyordu-cinayet-zanlisi-ali-apari-bakin-ne-ele-vermis",
+   "https://www.haber7.com/guncel/haber/3683939-son-dakika-kirmizi-bultenle-aranan-ozdemir-davran-sirbistandan-turkiyeye-getirildi",
+   "https://www.haber7.com/guncel/haber/3683940-chp-adana-il-baskani-gozaltina-alindi",
+   "https://www.haber7.com/dunya/haber/3683942-ekvadorda-timsahli-iskence-merkezi-cetenin-korkunc-yontemi-ortaya-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683941-borsa-gune-dususle-basladi",
+   "https://spor.haber7.com/spor/haber/3683943-almanyada-yasanan-hezimet-sonrasi-italiano-taraftardan-ozur-diledi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2105,7 +2105,8 @@
    "https://www.mynet.com/magazin/beril-pozam-saclarini-kisacik-kestirdi-son-hali-tam-not-aldi-130100608767",
    "https://www.mynet.com/magazin/ido-tatlises-dogal-gaz-faturasini-gorunce-isyan-etti-boyle-olmem-fuze-atin-130100608773",
    "https://www.mynet.com/magazin/esra-erol-da-gulsah-i-terk-edip-tiktok-ta-yayina-basladi-enes-sevket-aslan-ilk-yayinda-425-bin-tl-topladi-130100608776",
-   "https://www.mynet.com/magazin/erdal-ayna-nin-kaset-iddiasina-berfin-ozturk-kayitsiz-kalmadi-son-kez-anlatiyorum-130100608782"
+   "https://www.mynet.com/magazin/erdal-ayna-nin-kaset-iddiasina-berfin-ozturk-kayitsiz-kalmadi-son-kez-anlatiyorum-130100608782",
+   "https://www.mynet.com/magazin/demet-ozdemir-siyahlar-icinde-tam-not-aldi-transparan-secimi-cok-begenildi-130100608785"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261204/harkovda-seferberlik-kapsamindaki-bir-grup-ukrayna-askeri-firar-etti-1110816596.html",
@@ -2692,12 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "ezgi eyüboğlu dekolteli elbisesiyle dikkat çekti yeni silikonlarına yorum yağdı",
-  "turabi hastaneden paylaştı  survivor başlamadan hakaret yağdırdı",
-  "istanbulda lodos nedeniyle bazı deniz seferleri iptal edildi",
-  "diyarbakırda asayiş uygulamalarında aranan 262 kişi yakalandı",
-  "irem derici nöbet anında yaşadıklarını anlattı konuşamıyordum nefesim kesildi",
-  "kremlin abdli gazeteciler putinin basın toplantısına katılmaktan vazgeçti",
   "ilhan şene biran damla yılmaz ile aşk yaşıyor musunuz sorusu kafa karıştıran yanıt",
   "dmmden doğal gaz iddialarına yalanlama",
   "soner sarıkabadayıdan 48 yaş paylaşımı iyi ki varım",
@@ -4191,6 +4186,12 @@
   "bütün rize bu katili arıyordu cinayet zanlısı ali aparı bakın ne ele vermiş",
   "ekvadorda timsahlı işkence merkezi çetenin korkunç yöntemi ortaya çıktı",
   "napolyonun tarihi savaştaki kılıcı 32 milyon euroya satıldı",
-  "aşk iddiaları vardı lucas torreira ile hadise yemekte buluştu"
+  "aşk iddiaları vardı lucas torreira ile hadise yemekte buluştu",
+  "almanyada yaşanan hezimet sonrası italiano taraftardan özür diledi",
+  "trabzonsporda fenerbahçe derbisi önces muhammed salah endişesi",
+  "kayseride erciyeste tanışan çift evlendi aynı pistte gelinlik ve damatlıkla kayak yaptılar",
+  "hatayda fabrika bahçesinde yangın çıktı",
+  "kırmızı bültenle aranan özdemir davran türkiyeye getirildi",
+  "demet özdemir siyahlar içinde tam not aldı transparan seçimi çok beğenildi"
  ]
 }
