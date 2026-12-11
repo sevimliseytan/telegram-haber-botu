@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/uefa-avrupa-liginde-6-hafta-maclari-oynanacak-91541-h1589690",
-   "https://www.ensonhaber.com/uefa-konferans-liginde-5-hafta-maclari-yapilacak-h1589691",
    "https://www.ensonhaber.com/besiktas-avrupada-270-kez-sahaya-cikacak-h1589692",
    "https://www.ensonhaber.com/trabzonspor-avrupa-kupalarinda-162-macina-cikacak-h1589693",
    "https://www.ensonhaber.com/euroleaguede-16-hafta-heyecani-baslayacak-h1589694",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/aralik-ayinda-gokyuzu-soleni-meteor-yagmurlari-ve-yilin-son-super-ayi-izlenebilecek-h1590202",
    "https://www.ensonhaber.com/ufuk-beydemir-kizi-ruby-umayin-saglik-durumuyla-hakkinda-konustu-h1590203",
    "https://www.ensonhaber.com/asgari-ucrette-2-toplanti-ne-zaman-saat-kacta-karar-tarihi-h1590204",
-   "https://www.ensonhaber.com/time-2026-yilin-kisisi-belli-oldu-anthropic-ceosu-dario-amodei-h1590205"
+   "https://www.ensonhaber.com/time-2026-yilin-kisisi-belli-oldu-anthropic-ceosu-dario-amodei-h1590205",
+   "https://www.ensonhaber.com/iranda-enerji-krizi-5-eyalette-okullar-ve-universiteler-kapatiliyor-h1590206",
+   "https://www.ensonhaber.com/irak-yeni-hava-savunma-sistemleri-alimi-icin-butce-disi-ozel-finansman-ayirdi-h1590207"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2109,7 +2109,6 @@
    "https://www.mynet.com/magazin/demet-ozdemir-siyahlar-icinde-tam-not-aldi-transparan-secimi-cok-begenildi-130100608785"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/ceyhan-mumcunun-avukati-acikladi-mahkeme-ugur-mumcu-cinayetinde-mossad-izini-surmeye-karar-verdi-1110817281.html",
    "https://anlatilaninotesi.com.tr/20261204/bakan-uraloglu-istanbulda-uc-bolgeye-daha-marmaray-geliyor-1110817436.html",
    "https://anlatilaninotesi.com.tr/20261204/macron-burnham-gorusmesi-caresizlikleri-iktidarlarini-kaybetmemek-icin-her-turlu-maceraya-1110817569.html",
    "https://anlatilaninotesi.com.tr/20261204/akom-istanbulda-beklenen-kar-yagisi-icin-saat-verdi-pazartesi-ve-sali-gunlerine-dikkat--1110818152.html",
@@ -2608,7 +2607,8 @@
    "https://anlatilaninotesi.com.tr/20261211/bartinda-maden-ocagindaki-parlamada-hayatini-kaybedenlerin-sayisi-3e-cikti-1110960270.html",
    "https://anlatilaninotesi.com.tr/20261211/bakan-gurlek-duyurdu-12-ilde-yasa-disi-bahis-operasyonu-duzenlendi-18-supheli-gozaltinda-1110960646.html",
    "https://anlatilaninotesi.com.tr/20261211/american-pie-sarkisiyla-taninan-sarkici-don-mclean-hayatini-kaybetti-1110960846.html",
-   "https://anlatilaninotesi.com.tr/20261211/donetskte-yabanci-gazeteci-grubuna-ihali-saldiri-girisimi-1110961224.html"
+   "https://anlatilaninotesi.com.tr/20261211/donetskte-yabanci-gazeteci-grubuna-ihali-saldiri-girisimi-1110961224.html",
+   "https://anlatilaninotesi.com.tr/20261211/von-der-leyenin-tartismalarla-gecen-baskanligi-sona-erecek-tarihi-aciklandi-1110962372.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2693,9 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika türkiş asgari ücret tespit komisyonuna katılmayacak",
-  "kızılcık şerbeti 150 bölüm 2 fragmanı seyir zevki vermiyor",
-  "tüketicilerin hak arama çilesine kesin çözüm",
   "çin tehlikeli görevler için geliştirdiği insansı robotu tanıttı yerde sürünebiliyor",
   "istanbul ve antalyada suç örgütüne operasyon 3 gözaltı",
   "ergün atalay açıkladı türkiş asgari ücret toplantısına katılacak mı",
@@ -4192,6 +4189,9 @@
   "donetskte yabancı gazeteci grubuna ihalı saldırı girişimi",
   "2027de yatırımcının rotası değişiyor uzman isim tl için beklentisini açıkladı",
   "time 2026 yılın kişisi belli oldu anthropic ceosu dario amodei",
-  "iranda enerji krizi 5 eyalette okullar ve üniversiteler kapatılıyor"
+  "iranda enerji krizi 5 eyalette okullar ve üniversiteler kapatılıyor",
+  "irak yeni hava savunma sistemleri alımı için bütçe dışı özel finansman ayırdı",
+  "von der leyenin tartışmalarla geçen başkanlığı sona erecek tarihi açıklandı",
+  "eski datça dünyanın iyi turizm köyü oldu 65 ülkeden 260 adayı geride bıraktı"
  ]
 }
