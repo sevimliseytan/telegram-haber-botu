@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3683630-erzincanda-dondurucu-soguklar-tas-yolunun-zorlugu-buz-sarkitlariyla-katlandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683632-vergi-kayip-ve-kacagiyla-mucadelede-iki-ulkeye-yonelik-odemelere-kesinti-uygulanacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3683633-dev-ceoya-tepki-maasi-1-dolara-dustu",
    "https://www.haber7.com/yasam/haber/3683634-gecti-sanmayin-kalp-krizi-riskini-45-kat-artiriyor-kimse-bilmiyordu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3684092-evinde-sakatlanan-emmanuel-agbadoudan-aciklama",
    "https://www.haber7.com/dunya/haber/3684093-singapur-ucagi-zorunlu-olarak-istanbul-havalimanina-inis-yapti",
    "https://www.haber7.com/guncel/haber/3684094-mevlut-imamogluna-tutuklama-talebi",
-   "https://spor.haber7.com/birinci-lig/haber/3684095-1-lig-ekibi-kar-altinda-antrenman-yapti"
+   "https://spor.haber7.com/birinci-lig/haber/3684095-1-lig-ekibi-kar-altinda-antrenman-yapti",
+   "https://spor.haber7.com/super-lig/haber/3684096-caykur-rizesporun-eski-baskani-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2115,7 +2115,6 @@
    "https://www.mynet.com/magazin/survivor-berna-keklikler-fenomen-sevgilisinden-evlilik-teklifi-aldi-130100608803"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/ibb-meclisinde-siyasi-dengeler-degisti-2-uye-ak-partiye-gecti-1110826245.html",
    "https://anlatilaninotesi.com.tr/20261205/kushner-avrupali-muttefikler-ve-ukrayna-ile-sonraki-adimlari-belirledik-1110826370.html",
    "https://anlatilaninotesi.com.tr/20261205/bursada-apartman-dairesinde-patlama-1-agir-yarali-1110826661.html",
    "https://anlatilaninotesi.com.tr/20261205/manisada-apartman-yangini-3-kisi-hayatini-kaybetti-1110827002.html",
@@ -2614,7 +2613,8 @@
    "https://anlatilaninotesi.com.tr/20261211/sariyerde-istinat-duvari-ve-yol-coktu--1110972852.html",
    "https://anlatilaninotesi.com.tr/20261211/avustralyada-siber-saldiri-dalgasi-suruyor-unlu-magaza-zincirinin-musteri-verileri-ele-gecirildi-1110972958.html",
    "https://anlatilaninotesi.com.tr/20261211/rus-askeri-analist-kaliningradin-savunmasi-oresnik-ve-iskender-m-sistemleriyle-guclendirilebilir-1110973321.html",
-   "https://anlatilaninotesi.com.tr/20261211/gazzede-kis-firtinalari-cadirlari-su-basti-11-gunluk-bebek-soguktan-hayatini-kaybetti-1110973475.html"
+   "https://anlatilaninotesi.com.tr/20261211/gazzede-kis-firtinalari-cadirlari-su-basti-11-gunluk-bebek-soguktan-hayatini-kaybetti-1110973475.html",
+   "https://anlatilaninotesi.com.tr/20261211/beysehir-golunde-buz-kirildi-suya-dusen-kadin-hayatini-kaybetti-1110974154.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2707,8 +2707,6 @@
   ]
  },
  "recent_titles": [
-  "asgari ücrette zam senaryoları işverene maliyet 56 bin lirayı aşabilir",
-  "kırmızı bültenle aranan uyuşturucu taciri istanbulda yakalandı",
   "umutun ölümü yasa boğmuştu bakan göktaştan 81 ile bakım merkezi talimatı",
   "babasından öğrendiği meslekle 40 dakikada üretiyor kilosunu 2 bin tlden satıyor",
   "karsta 5 yaşındaki çocuk için ekipler seferber oldu",
@@ -4206,6 +4204,8 @@
   "tuzu eritip elektrik ürettiler faturalara yansıyacak",
   "gazzede kış fırtınaları çadırları su bastı 11 günlük bebek soğuktan hayatını kaybetti",
   "1 lig ekibi kar altında antrenman yaptı",
-  "fransada hükümete karşı sunulan gensoru önergeleri reddedildi"
+  "fransada hükümete karşı sunulan gensoru önergeleri reddedildi",
+  "çaykur rizesporun eski başkanı hayatını kaybetti",
+  "beyşehir gölünde buz kırıldı suya düşen kadın hayatını kaybetti"
  ]
 }
