@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bursada-oto-galeriye-silahli-saldiri-guvenlik-kameralari-inceleniyor-h1589886",
    "https://www.ensonhaber.com/artvinde-kayan-araci-sogukkanlilikla-kontrol-altina-aldi-h1589887",
    "https://www.ensonhaber.com/adanada-motosiklet-hirsizindan-gezdikten-sonra-geri-verecektik-savunmasi-h1589888",
    "https://www.ensonhaber.com/izmirde-kacak-sigara-operasyonu-h1589889",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/okullarda-guvenlik-onlemlerini-artirmaya-yonelik-cumhurbaskanligi-genelgesi-yayimlandi-h1590377",
    "https://www.ensonhaber.com/muglada-248-milyon-liralik-telefon-dolandiriciligi-operasyonu-6-tutuklama-h1590378",
    "https://www.ensonhaber.com/besiktastan-trossard-ve-ndidi-icin-sakatlik-aciklamasi-h1590379",
-   "https://www.ensonhaber.com/igdirda-66-kacak-gocmen-yakalandi-h1590380"
+   "https://www.ensonhaber.com/igdirda-66-kacak-gocmen-yakalandi-h1590380",
+   "https://www.ensonhaber.com/suudi-arabistanda-erken-uyari-sistemleri-devreye-girdi-h1590381"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683686-boluda-traktorun-arkasina-bagladiklari-lastiklerle-gece-boyu-karin-tadini-cikardilar",
-   "https://www.haber7.com/guncel/haber/3683685-meteoroloji-sehir-sehir-paylasip-saat-verdi-16-ilde-saganak-9-ilde-kar-yagisi-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3683652-33-dakikalik-yol-9-dakikaya-dusuyor-milyonlarca-liralik-tasarruf-saglayacak",
    "https://www.haber7.com/dunya/haber/3683689-abdde-dehsete-dusuren-goruntuler-polisin-uzerine-yanici-madde-dokerek-atese-verdi",
    "https://spor.haber7.com/futbol/haber/3683688-anderson-talisca-fenerbahceyi-pisman-etmeye-devam-ediyor",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3684135-besnik-hasiden-oyuncusuna-cok-sinirlendim-bir-dahaki-mac-olmayacak",
    "https://spor.haber7.com/super-lig/haber/3684136-mac-sonu-flas-tepki-burak-yilmaz-salona-girdi-gazeteciler-disari-cikti",
    "https://www.haber7.com/dunya/haber/3684137-suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-alindi",
-   "https://www.haber7.com/guncel/haber/3684138-muglada-rusvet-ve-resmi-belgede-sahtecilik-operasyonu-8-supheli-tutuklandi"
+   "https://www.haber7.com/guncel/haber/3684138-muglada-rusvet-ve-resmi-belgede-sahtecilik-operasyonu-8-supheli-tutuklandi",
+   "https://www.haber7.com/dunya/haber/3684133-abdde-camiye-silahli-saldiri-cok-sayida-kisi-vuruldu",
+   "https://www.haber7.com/dunya/haber/3684139-polonya-alkol-reklamlarini-ve-gece-satisini-yasakliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2117,7 +2117,6 @@
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/koc-firtinasi-kutup-girdabi-bomba-siklon-gokyuzunun-dilini-ne-kadar-biliyoruz-1110727288.html",
    "https://anlatilaninotesi.com.tr/20261205/icra-takibi-yoktu-11-kez-mesaj-geldi-yargitay-son-noktayi-koydu-1110829669.html",
    "https://anlatilaninotesi.com.tr/20261205/sofradaki-tehlikeye-dikkat-maydanoz-saniliyor-bakanlik-nasil-ayirt-edilecegini-acikladi-1110829883.html",
    "https://anlatilaninotesi.com.tr/20261205/lavrov-doha-forumuna-katiliyor-1110830286.html",
@@ -2616,7 +2615,8 @@
    "https://anlatilaninotesi.com.tr/20261211/avrupa-parlamentosu-milletvekillerinden-rusya-ile-diyalog-icin-calisma-grubu-onerisi-1110976747.html",
    "https://anlatilaninotesi.com.tr/20261211/imamoglu-insaata-sorusturma-mevlut-imamoglu-gozaltina-alindi-1110936037.html",
    "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html",
-   "https://anlatilaninotesi.com.tr/20261211/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-var-1110977219.html"
+   "https://anlatilaninotesi.com.tr/20261211/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-var-1110977219.html",
+   "https://anlatilaninotesi.com.tr/20261212/abdnin-nato-daimi-temsilcisi-whitaker-ukrayna-konusunda-onumuzdeki-aylarda-anlasma-saglanabilir-1110977376.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2709,8 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "iran yakıt tasarrufu için kamu kurumlarını kapattı",
-  "baş ağrıtmayan otomobiller işte 700 bin tlye alınabilecek 7 bütçe dostu model",
   "onlar tv hesaplarına erişim engeli",
   "istanbulda bir binada kısmi çökme yaşandı mahsur kalanlar var",
   "bartındaki metan parlamasında ölü sayısı 2ye çıktı",
@@ -4208,6 +4206,8 @@
   "muğlada 248 milyon liralık telefon dolandırıcılığı operasyonu 6 tutuklama",
   "muğlada rüşvet ve resmi belgede sahtecilik operasyonu 8 şüpheli tutuklandı",
   "polonya alkol reklamlarını ve gece satışını yasaklıyor",
-  "iğdırda 66 kaçak göçmen yakalandı"
+  "iğdırda 66 kaçak göçmen yakalandı",
+  "suudi arabistanda erken uyarı sistemleri devreye girdi",
+  "abdnin nato daimi temsilcisi whitaker ukrayna konusunda önümüzdeki aylarda anlaşma sağlanabilir"
  ]
 }
