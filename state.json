@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/christian-eriksen-34-yasinda-futbol-kariyerini-noktaladi-h1589643",
-   "https://www.ensonhaber.com/turkiyede-zeytinyagi-uretiminin-yuzde-677-artmasi-bekleniyor-h1589644",
    "https://www.ensonhaber.com/avustralyada-sosyal-medya-yasaginin-ilk-cezasi-tiktoka-kesildi-240-bin-dolar-odeyecek-h1589645",
    "https://www.ensonhaber.com/dmmden-deprem-bolgesindeki-tasinmazlara-el-konuldugu-iddialarina-yalanlama-h1589646",
    "https://www.ensonhaber.com/tayfur-bingol-selcuk-inan-premier-lige-yakin-futbol-oynatiyor-h1589647",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yazarlar/mustafa-armagan/tarihimiz-calindi-peki-hirsiz-kim",
    "https://www.ensonhaber.com/bitliste-stadyumdan-bin-kamyon-dolusu-kar-cikarildi-h1590156",
    "https://www.ensonhaber.com/israilde-netanyahu-donemi-bitti-halk-kutlamak-icin-sokaklara-dokuldu-h1590157",
-   "https://www.ensonhaber.com/ankarada-kar-yagisi-31751-h1590158"
+   "https://www.ensonhaber.com/ankarada-kar-yagisi-31751-h1590158",
+   "https://www.ensonhaber.com/karabukte-tarihi-konagin-bahce-duvari-coktu-bitisikteki-evde-mahsur-kalanlari-itfaiye-kurt-h1590159",
+   "https://www.ensonhaber.com/altin-piyasasinda-sert-geri-cekilme-gramda-6-bin-tl-esigi-test-ediliyor-h1590160"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/diger-branslar/haber/3683471-bakan-baktan-genc-millilere-ovgu-gelecek-adina-umutlandiriyor",
    "https://www.haber7.com/guncel/haber/3683472-okul-kermesinden-sarma-yiyen-13-ogrenci-hastaneye-kaldirildi",
    "https://spor.haber7.com/galatasaray/haber/3683475-atinada-oynanan-aek-maci-uefaya-tasiniyor-galatasaray-sikayet-edecek",
    "https://www.haber7.com/guncel/haber/3683476-cocuklarin-tehlikeli-oyunu-infial-yaratti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/seyahat/haber/3683908-eksi-19-derecede-buz-uzerinde-atli-kizak-keyfi-cildir-golunde-sezon-hareketlendi",
    "https://www.haber7.com/siyaset/haber/3683896-sabaha-karsi-duyurdu-deniz-yavuzyilmaz-yeni-partiden-istifa-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683912-akaryakitta-tabela-degisti-iste-guncel-fiyatlar",
-   "https://www.haber7.com/guncel/haber/3683914-bakan-duyurdu-avrupada-bir-ulkeyle-daha-kapida-vize-geliyor"
+   "https://www.haber7.com/guncel/haber/3683914-bakan-duyurdu-avrupada-bir-ulkeyle-daha-kapida-vize-geliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683913-altin-ve-gumus-cakildi-yatirimcilar-dikkat"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2107,7 +2107,6 @@
    "https://www.mynet.com/magazin/esra-erol-da-gulsah-i-terk-edip-tiktok-ta-yayina-basladi-enes-sevket-aslan-ilk-yayinda-425-bin-tl-topladi-130100608776"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/trump-ukrayna-semalarindaki-fuzelerin-dusurulmesi-karari-polonyaya-ait-1110815680.html",
    "https://anlatilaninotesi.com.tr/20261204/rekabet-kurumundan-vize-sirketi-vfs-hakkinda-sorusturma-hakim-durumunu-kotuye-kullanma-iddiasi--1110815988.html",
    "https://anlatilaninotesi.com.tr/20261204/son-dakika-haberleri-yunanistanda-devlet-bilgi-sistemlerine-siber-saldiri-1110815811.html",
    "https://anlatilaninotesi.com.tr/20261204/rusya-disisleri-bakanligi-macron-burnham-gorusmesine-iliskin-net-bir-yalanlama-gelmedi-1110816200.html",
@@ -2606,7 +2605,8 @@
    "https://anlatilaninotesi.com.tr/20261211/melania-trump-alyoskideki-insani-yardim-misyonu-harika-bir-basariydi-1110959020.html",
    "https://anlatilaninotesi.com.tr/20261211/rusyadan-ukraynanin-enerji-ve-savunma-altyapisina-gece-saldirisi-1110959174.html",
    "https://anlatilaninotesi.com.tr/20261211/boluda-43-buyuklugunde-deprem-cevre-illerde-de-hissedildi-1110959341.html",
-   "https://anlatilaninotesi.com.tr/20261211/benzindeki-artis-tabelaya-yansidi-son-fiyatlar-ne-1110959541.html"
+   "https://anlatilaninotesi.com.tr/20261211/benzindeki-artis-tabelaya-yansidi-son-fiyatlar-ne-1110959541.html",
+   "https://anlatilaninotesi.com.tr/20261211/rekabet-cezalarinda-alt-sinir-386-bin-666-liraya-yukseldi-1110959677.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2691,8 +2691,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyede sağlık harcamaları 2025te 3 trilyon 422 milyar lirayı geçti",
-  "ünlü çizgi roman yazarı frank miller hayatını kaybetti",
   "8 gollü çılgın maçta tarihi sürpriz bayern evinde 5 yedi",
   "alparslan bayraktar milletimize yeni bir müjde vermek istiyoruz",
   "aslan 902de yıkıldı gol düellosundan 1 puanla çıktı",
@@ -4190,6 +4188,8 @@
   "altın ve gümüş çakıldı yatırımcılar dikkat",
   "ankarada kar yağışı",
   "karabükte tarihi konağın bahçe duvarı çöktü bitişikteki evde mahsur kalanları itfaiye kurtardı",
-  "esra erolda gülşahı terk edip tiktokta yayına başladı enes şevket aslan ilk yayında 425 bin tl topladı"
+  "esra erolda gülşahı terk edip tiktokta yayına başladı enes şevket aslan ilk yayında 425 bin tl topladı",
+  "altın piyasasında sert geri çekilme gramda 6 bin tl eşiği test ediliyor",
+  "rekabet cezalarında alt sınır 386 bin 666 liraya yükseldi"
  ]
 }
