@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iran-yakit-tasarrufu-icin-kamu-kurumlarini-kapatti-h1589675",
-   "https://www.ensonhaber.com/istanbulda-bir-binada-kismi-cokme-yasandi-mahsur-kalanlar-var-h1589676",
-   "https://www.ensonhaber.com/bartindaki-metan-parlamasinda-olu-sayisi-2ye-cikti-h1589677",
    "https://www.ensonhaber.com/muglada-manevra-yaparken-kaza-yapti-h1589678",
    "https://www.ensonhaber.com/eskisehirde-ayni-caddede-1-saat-arayla-ikinci-kaza-3-yarali-h1589679",
    "https://www.ensonhaber.com/tesla-2026-tatil-guncellemesini-yayinladi-fsd-v15-grok-ve-noel-baba-modu-h1589680",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hatayda-fabrika-bahcesinde-yangin-cikti-h1590187",
    "https://www.ensonhaber.com/kirmizi-bultenle-aranan-ozdemir-davran-turkiyeye-getirildi-h1590188",
    "https://www.ensonhaber.com/the-game-awards-2026-gta-6-yilin-oyunu-secildi-h1590189",
-   "https://www.ensonhaber.com/musta-mahsur-kalan-2-coban-ve-hayvanlari-kurtarildi-h1590190"
+   "https://www.ensonhaber.com/musta-mahsur-kalan-2-coban-ve-hayvanlari-kurtarildi-h1590190",
+   "https://www.ensonhaber.com/hatayda-14-yasindaki-cirak-goz-dolduruyor-h1590191",
+   "https://www.ensonhaber.com/besiktasta-sakatlik-kabusu-bir-haftada-5-futbolcudan-kotu-haber-geldi-h1590192",
+   "https://www.ensonhaber.com/yagislar-ulke-genelinde-surecek-bir-tarafta-kar-bir-tarafta-yagmur-gorulecek-h1590193"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3683506-necati-akpinara-veda-coskun-yilmaz-derin-uzuntumuzu-ilettik",
-   "https://www.haber7.com/guncel/haber/3683507-baskan-altay-240-bin-ogrencimize-sivlilik-hediyelerini-dagittik",
    "https://spor.haber7.com/galatasaray/haber/3683508-1-milyar-euro-deniyordu-gsarayin-borcu-aciklandi-3-ayda-10-milyar-artmis",
    "https://www.haber7.com/3sayfa/haber/3683509-diyarbakirda-kadem-kadin-destek-merkezi-acildi",
    "https://www.haber7.com/teknoloji/haber/3683510-turkcell-teknolojinin-patent-sayisi-1200u-asti",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/spor/haber/3683943-almanyada-yasanan-hezimet-sonrasi-italiano-taraftardan-ozur-diledi",
    "https://www.haber7.com/siyaset/haber/3683896-yeni-partide-deprem-deniz-yavuzyilmaz-istifa-etti-ozgur-ozelle-sert-tartisma",
    "https://www.haber7.com/dunya/haber/3683944-brezilyada-kaldirim-coktu-2-kisi-cukura-dustu",
-   "https://www.haber7.com/dunya/haber/3683946-abdde-alev-alan-aracta-patlama-polis-surucuyu-son-anda-kurtardi"
+   "https://www.haber7.com/dunya/haber/3683946-abdde-alev-alan-aracta-patlama-polis-surucuyu-son-anda-kurtardi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3683945-merkez-bankasi-anketi-aciklandi-yil-sonu-enflasyon-beklentisi-geriledi",
+   "https://www.haber7.com/guncel/haber/3683947-burhanettin-durandan-onemli-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2693,8 +2693,6 @@
   ]
  },
  "recent_titles": [
-  "bekir bozdağ bugün son yolculuğuna uğurlanacak",
-  "lask  fenerbahçe muhtemel 11ler",
   "fsb ukraynanın rusyadan mi8 askeri helikopteri kaçırma operasyonunu engelledi",
   "üç ayların ilk kandili regaip yarın idrak edilecek",
   "ak partiye geçeceği konuşulan besim dutluludan açıklama geldi",
@@ -4192,6 +4190,8 @@
   "burhanettin durandan önemli açıklamalar",
   "muşta mahsur kalan 2 çoban ve hayvanları kurtarıldı",
   "hatayda 14 yaşındaki çırak göz dolduruyor",
-  "beşiktaşta sakatlık kabusu bir haftada 5 futbolcudan kötü haber geldi"
+  "beşiktaşta sakatlık kabusu bir haftada 5 futbolcudan kötü haber geldi",
+  "yağışlar ülke genelinde sürecek bir tarafta kar bir tarafta yağmur görülecek",
+  "aralık ayında herkes cüzdanına 1 tane koymaya başladı koruma sağlıyor"
  ]
 }
