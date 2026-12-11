@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kayseride-traktor-arkasinda-kar-keyfi-66570-h1589661",
-   "https://www.ensonhaber.com/siyah-almak-yasak-bu-ulkede-herkes-beyaz-araba-kullaniyor-h1589662",
    "https://www.ensonhaber.com/kocaelide-ogrencileriyle-klip-cekmisti-meb-ogretmene-inceleme-baslatti-h1589664",
    "https://www.ensonhaber.com/10-yil-bos-kalan-bankayi-eve-cevirdiler-yillik-gelir-40-bin-dolari-asti-h1589665",
    "https://www.ensonhaber.com/bilecikte-arac-kaldirima-cikti-anne-ve-oglu-olumle-burun-buruna-geldi-h1589666",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mediamarkt-turkiyede-veri-ihlali-86-bin-kisinin-bilgileri-ele-gecirildi-h1590173",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-ahmet-turk-ile-telefonda-gorustu-h1590174",
    "https://www.ensonhaber.com/yunan-adalarindaki-kapida-vize-ayricaligi-bulgaristana-da-tasinabilir-h1590175",
-   "https://www.ensonhaber.com/mustafa-desticiden-pervin-buldana-ya-da-ayri-yazilir-h1590176"
+   "https://www.ensonhaber.com/mustafa-desticiden-pervin-buldana-ya-da-ayri-yazilir-h1590176",
+   "https://www.ensonhaber.com/turkiye-otomatik-vites-seviyor-pazar-payi-yuzde-98i-asti-h1590177",
+   "https://www.ensonhaber.com/istanbulun-2-ilcesinde-narkotik-operasyonu-2-zehir-taciri-yakalandi-h1590178"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683486-avcilarda-deniz-metrelerce-cekildi",
-   "https://www.haber7.com/dunya/haber/3683487-irakta-gta-6-yasaklandi-bagdat-2-neden-acikladi",
-   "https://www.haber7.com/guncel/haber/3683488-denizlide-deprem-meydana-geldi",
-   "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celikten-son-dakika-aciklamalar",
-   "https://www.haber7.com/dunya/haber/3683490-f-35-icin-tarih-verdiler-imzalar-orada-atilacak-kongre-onayi-da-gerekmeyecek",
-   "https://spor.haber7.com/super-lig/haber/3683491-gaziantep-fk-tarihinin-en-uzun-maglubiyet-serisini-yasiyor",
-   "https://www.haber7.com/guncel/haber/3683492-ihh-20-ulkede-kis-yardimi-yapacak",
    "https://www.haber7.com/kultur/haber/3683494-7-esenler-film-festivalinde-juri-ozel-odulu-ertem-egilmez-adina-verilecek",
    "https://www.haber7.com/3sayfa/haber/3683493-evinde-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3683489-ak-parti-sozcusu-omer-celik-iraktaki-gelismeleri-yakindan-takip-ediyoruz",
@@ -1391,7 +1384,14 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3683924-finans-devinde-veri-skandali-musteri-bilgileri-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3683926-son-dakika-81-milyar-tllik-operasyon-cok-sayida-gozalti-var",
    "https://www.haber7.com/guncel/haber/3683923-kripto-para-uzerinden-yasa-disi-bahis-agina-darbe-81-milyar-liralik-islem-hacmi",
-   "https://www.haber7.com/3sayfa/haber/3683926-arnavutkoyde-2-hafriyat-kamyonu-carpisti-2-yarali"
+   "https://www.haber7.com/3sayfa/haber/3683926-arnavutkoyde-2-hafriyat-kamyonu-carpisti-2-yarali",
+   "https://www.haber7.com/seyahat/haber/3683927-8-saat-pisiyor-kis-aylarinda-yogun-ilgi-goruyor-gaziantepte-paca-sezonu-acildi",
+   "https://www.haber7.com/dunya/haber/3683928-hindistanda-virus-alarmi-olum-orani-yuzde-75",
+   "https://www.haber7.com/guncel/haber/3683929-son-dakika-22-il-icin-alarm-verildi-hem-kar-hem-saganak-ayni-anda-geliyor",
+   "https://www.haber7.com/dunya/haber/3683930-irandan-ilk-tepki-gazze-kasabi-yenilgiye-ugradi",
+   "https://www.haber7.com/egitim/haber/3683931-yoke-reform-cagrisi-akademinin-sorunlari-siralandi",
+   "https://www.haber7.com/dunya/haber/3683932-gazze-baris-kurulundan-eisenkota-tebrik-netanyahuya-tesekkur",
+   "https://www.haber7.com/guncel/haber/3683934-rizede-gunlerce-aranan-cinayet-zanlisi-ali-apari-bakin-ne-ele-vermis"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2692,12 +2692,6 @@
   ]
  },
  "recent_titles": [
-  "çankırıda aranan 31 şahıs yakalandı",
-  "asgari ücret için kritik gün zam görüşmeleri bugün başlıyor",
-  "asgari ücret mesaisi başlıyor ilk toplantı bugün yapılacak",
-  "yunan ve yahudi lobilerinden trumpa f35 mektubu",
-  "türkiyede dondurucu soğuklar kar yağışı nerelerde etkili olacak",
-  "merkez bankası yılın son faiz kararını yarın açıklayacak",
   "rtükten susuz yaz dizisine inceleme işte gerekçesi",
   "asgari ücrette kritik süreç başladı ilk toplantı bugün",
   "26 yıllık sır cinayet çağla tuğaltay dosyası açıldı 5 şüpheli gözaltına alındı",
@@ -4191,6 +4185,12 @@
   "yöke reform çağrısı akademinin sorunları sıralandı",
   "gazze barış kurulundan eisenkota tebrik netanyahuya teşekkür",
   "mustafa desticiden pervin buldana ya da ayrı yazılır",
-  "türkiye otomatik vites seviyor pazar payı yüzde 98i aştı"
+  "türkiye otomatik vites seviyor pazar payı yüzde 98i aştı",
+  "rizede günlerce aranan cinayet zanlısı ali aparı bakın ne ele vermiş",
+  "safranboluda tarih ve kış güzelliği bir arada",
+  "netenyahunun seçim hazımsızlığı eisenkotun elini sıkmadı",
+  "istanbulun 2 ilçesinde narkotik operasyonu 2 zehir taciri yakalandı",
+  "alman otomobil yorumcusu çin menşeli aracı sürerken ağladı sektördeki çöküşe isyan etti",
+  "yeni zelanda merkez bankası siber güvenlik tehdidi nedeniyle internet sitesini kapattı"
  ]
 }
