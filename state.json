@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tofas-turkiyede-iki-yeni-suv-uretecek-iste-670-milyon-euroluk-yatirimin-detaylari-h1589817",
    "https://www.ensonhaber.com/regaip-kandili-namazi-20-rekatlik-regaip-namazi-nasil-kilinir-hangi-dualar-okunur-h1589818",
    "https://www.ensonhaber.com/cinde-akilli-yol-guvenligi-teknolojileri-robotlarla-saglaniyor-test-asamasinda-h1589820",
    "https://www.ensonhaber.com/murat-kurum-paylasti-tokatimizi-cehresini-degistiren-projelerle-gelecege-tasiyoruz-h1589821",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/palantir-ceosu-karp-ukrayna-ve-israile-destek-sagliyoruz-h1590308",
    "https://www.ensonhaber.com/gobeginizin-erimesini-zorlastiran-9-aliskanlik-cogu-kisi-farkinda-olmadan-yapiyor-h1590309",
    "https://www.ensonhaber.com/susurluk-ve-gonen-caylarini-kirleten-tesislere-105-milyon-lira-ceza-h1590310",
-   "https://www.ensonhaber.com/izmirde-zehrayi-olduren-esinin-cezasi-bozulud-h1590311"
+   "https://www.ensonhaber.com/izmirde-zehrayi-olduren-esinin-cezasi-bozulud-h1590311",
+   "https://www.ensonhaber.com/elazigda-hayvanlarini-beslemeye-gitti-bir-daha-haber-alinamadi-yuzlerce-ekip-sahada-h1590312"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683591-guendouzi-cok-buyuk-bir-hayal-kirikligi-yasiyoruz",
    "https://www.haber7.com/guncel/haber/3683592-ankarada-kereste-palet-fabrikasinda-yangin",
    "https://www.haber7.com/dunya/haber/3683593-nato-ulkesinden-rusya-karari-sinirda-yeni-donem-basladi",
    "https://www.haber7.com/guncel/haber/3683594-gorevden-uzaklastirilmisti-eski-baskan-balcioglu-tahliye-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/medya/haber/3684061-firat-universitesinde-yeni-nesil-gazetecilik-ve-olasi-sorunlar-konferansi-duzenlendi",
    "https://www.haber7.com/dunya/haber/3684059-netanyahudan-irandan-halkina-endiselenmeyin-hicbir-yere-gitmiyorum",
    "https://spor.haber7.com/fenerbahce/haber/3684060-fenerbahcede-kimsenin-aklina-gelmeyecek-ayrilik-iddiasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkiye-kuresel-yetenek-yarisina-katildi-113-kisiye-teslim-edildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkiye-kuresel-yetenek-yarisina-katildi-113-kisiye-teslim-edildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684062-icisleri-bakanligi-ile-spk-arasinda-finansal-okuryazarlik-protokolu-imzalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2700,11 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğan yol arkadaşımdı vefasını 15 temmuzda gösterdi",
-  "türkiye fırıncılar federasyonu başkanı açıkladı ekmek fiyatlarına zam gelecek mi",
-  "süper ligde eyüpspor  galatasaray maçının stadı değişti",
-  "israil basınında tb2 ve akıncı endişesi alışılmadık deney",
-  "18 yıl sigortasız çalıştırılan işçiye 4 bin 660 günlük hizmet tespiti",
   "az konuşuyorlar ayrıntıları kaçırmıyorlar astrolojiye göre en gözlemci 3 burç",
   "burak bulutun eski hali ortaya çıktı yıllar öncek hali şaşırttı",
   "bekir bozdağa veda cumhurbaşkanı erdoğan cenazede gözyaşlarını tutamadı",
@@ -4199,6 +4194,11 @@
   "türkiye küresel yetenek yarışına katıldı 113 kişiye teslim edildi",
   "susurluk ve gönen çaylarını kirleten tesislere 105 milyon lira ceza",
   "izmirde zehrayı öldüren eşinin cezası bozuldu",
-  "cumhurbaşkanı erdoğan türk dünyasıyla ilişkilerimizde yeni sayfalar açtık"
+  "cumhurbaşkanı erdoğan türk dünyasıyla ilişkilerimizde yeni sayfalar açtık",
+  "içişleri bakanlığı ile spk arasında finansal okuryazarlık protokolü imzalandı",
+  "göbbler istif makinelerinde ithalata bağımlılığı yerli mühendislikle azaltmayı hedefliyor",
+  "öğretmenlerin mazeret tayin başvuruları 21 aralıkta başlıyor",
+  "elazığda hayvanlarını beslemeye gitti bir daha haber alınamadı yüzlerce ekip sahada",
+  "ingilterede tüm sokağı satışa çıkardılar yıllık 12 milyon lira kira getirisi"
  ]
 }
