@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/vakifbank-al-ahlyyi-rahat-gecti-h1589716",
-   "https://www.ensonhaber.com/eyupspor-galatasaray-maci-kasimpasada-oynanacak-h1589717",
    "https://www.ensonhaber.com/thomas-reis-adim-adim-ilerlemeyi-tercih-ediyorum-h1589718",
    "https://www.ensonhaber.com/ernest-muciden-avrupada-final-mesaji-birbirimize-inaniyoruz-h1589719",
    "https://www.ensonhaber.com/kuveti-su-yerine-petrolle-dolduruyorlar-10-dakika-durup-dus-aliyorlar-h1589720",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/alperen-sengunden-clippers-karsisinda-triple-double-h1590228",
    "https://www.ensonhaber.com/rusyanin-ukraynadaki-hava-saldirilarinda-can-kaybi-6ya-yukseldi-h1590229",
    "https://www.ensonhaber.com/icini-gormedikleri-eve-servet-yatirdilar-kapiyi-acinca-karsilastiklari-manzara-sasirtti-h1590230",
-   "https://www.ensonhaber.com/abd-gozunu-aya-dikti-300-milyar-dolarlik-maden-var-h1590231"
+   "https://www.ensonhaber.com/abd-gozunu-aya-dikti-300-milyar-dolarlik-maden-var-h1590231",
+   "https://www.ensonhaber.com/samsunda-yagislar-barajlara-yaradi-doluluk-orani-ortalama-yuzde-767-oldu-h1590232",
+   "https://www.ensonhaber.com/istanbul-emniyetinden-636-kiloluk-narkotik-vurgunu-bir-gecede-iki-operasyon-h1590233"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3683536-aslan-atinadan-puanla-dondu-uefa-siralamasi-degisti",
-   "https://spor.haber7.com/trabzonspor/haber/3683537-thomas-reistan-konferansta-final-yorumlarina-cevap",
    "https://www.haber7.com/guncel/haber/3683538-bakan-fidan-emniyet-teskilati-ulkemizi-ayakta-tutan-en-guclu-sutunlardan-biridir",
    "https://spor.haber7.com/besiktas/haber/3683539-fikret-ormandan-yonetime-tam-destek-icinden-fesatlik-geciren",
    "https://www.haber7.com/dunya/haber/3683540-komsu-ulkeden-gta-6-karari-tum-ulkede-yasaklandi-sebebi-begeni-topladi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3683972-iktidar-devrildi-meclis-karisti-arap-vekil-ben-gviri-salondan-kopek-diye-kovdu",
    "https://www.haber7.com/guncel/haber/3683974-kemoterapi-surecinde-her-takviye-masum-degil-uzman-isim-tek-tek-uyardi",
    "https://www.haber7.com/guncel/haber/3683975-sariyerde-sasirtan-goruntu-karaya-oturan-yuk-gemisinden-dokulenler-sahili-kapladi",
-   "https://www.haber7.com/dunya/haber/3683972-koltugunu-kaybeden-ben-gvire-arap-vekil-kopek-diye-boyle-seslendi"
+   "https://www.haber7.com/dunya/haber/3683972-koltugunu-kaybeden-ben-gvire-arap-vekil-kopek-diye-boyle-seslendi",
+   "https://spor.haber7.com/besiktas/haber/3683977-almanlar-besiktasin-4-0lik-maglubiyetini-mansetlere-tasidi",
+   "https://spor.haber7.com/galatasaray/haber/3683978-galatasarayda-osimhen-icin-geri-sayim-basladi-iste-donecegi-mac"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2695,7 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "aek başkanından okan buruk için skandal sözler palyaço",
   "sanat dünyasından necati akpınara veda bkmde tören düzenleniyor",
   "aym başkanlığına muhterem ince seçildi",
   "bursada 30 milyon liralık sahte deterjan operasyonu 4 gözaltı",
@@ -4194,6 +4193,7 @@
   "samsunda yağışlar barajlara yaradı doluluk oranı ortalama yüzde 767 oldu",
   "istanbul emniyetinden 636 kiloluk narkotik vurgunu bir gecede iki operasyon",
   "ece uslu imaj tazeledi son hali pek beğenilmedi",
-  "istanbul için yeniden yağışlı ve soğuk hava uyarısı kar yağacak mı"
+  "istanbul için yeniden yağışlı ve soğuk hava uyarısı kar yağacak mı",
+  "galatasarayda osimhen için geri sayım başladı işte döneceği maç"
  ]
 }
