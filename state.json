@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/31-cumhurbaskanligi-kadinlar-basketbol-kupasinda-sampiyon-fenerbahce-h1589729",
-   "https://www.ensonhaber.com/prenses-diananin-intikam-elbisesi-7-milyon-dolara-satildi-h1589730",
-   "https://www.ensonhaber.com/cagla-tugaltay-cinayeti-sorusturmasinda-2-supheli-daha-gozaltina-alindi-h1589731",
    "https://www.ensonhaber.com/ziraat-bankkart-montpelliere-set-vermedi-h1589732",
    "https://www.ensonhaber.com/lubos-kozel-trabzonsporun-kalitesinin-ve-gucunun-farkindayiz-h1589733",
    "https://www.ensonhaber.com/jablonec-trabzonspor-macinin-hazirliklarini-tamamladi-h1589734",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/beykozda-kaynakcilara-goz-actirilmiyor-h1590241",
    "https://www.ensonhaber.com/fenerbahcede-ilk-transfer-hamlesi-savunmaya-h1590242",
    "https://www.ensonhaber.com/turkiyenin-su-urunleri-ihracati-rekor-tazeledi-h1590243",
-   "https://www.ensonhaber.com/eski-datca-dunyanin-en-iyi-turizm-koyleri-arasinda-h1590244"
+   "https://www.ensonhaber.com/eski-datca-dunyanin-en-iyi-turizm-koyleri-arasinda-h1590244",
+   "https://www.ensonhaber.com/mke-8inci-elektrikli-zirhli-personel-tasiyicisini-kara-kuvvetlerine-teslim-etti-h1590245",
+   "https://www.ensonhaber.com/ece-uslu-yeni-imajini-paylasti-hayranlari-cok-begendi-h1590246",
+   "https://www.ensonhaber.com/izmirde-unutulmaya-yuz-tutan-geleneksel-oyunlar-yeniden-hayat-buldu-h1590247"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3683548-fenerbahce-tarfin-galatasaray-cagdas-faktoring-canli",
    "https://www.haber7.com/guncel/haber/3683549-cumhurbaskani-erdogan-aleksandr-stoyanogloyu-kutladi",
    "https://www.haber7.com/guncel/haber/3683550-uc-aylarin-mujdecisi-regaib-kandili-kanal-7de-karsilaniyor",
    "https://spor.haber7.com/fenerbahce/haber/3683551-super-lig-ekibinden-mert-hakan-yandas-aciklamasi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3683986-icisleri-bakani-mustafa-ciftci-gelecegimize-kasteden-kirli-elleri-kiracagiz-dedi",
    "https://www.haber7.com/dunya/haber/3683987-time-dergisi-yilin-kisisini-secti",
    "https://www.haber7.com/guncel/haber/3683988-nefes-kesen-kurtarma-operasyonu-helikopter-alamadi-7-saatte-snowtrackla-ulasildi",
-   "https://www.haber7.com/guncel/haber/3683989-rumeysadan-20-ay-sonra-kotu-haber-geldi"
+   "https://www.haber7.com/guncel/haber/3683989-rumeysadan-20-ay-sonra-kotu-haber-geldi",
+   "https://www.haber7.com/dunya/haber/3683991-ermenistan-yeni-silahini-denedi-ateslendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2111,7 +2111,6 @@
    "https://www.mynet.com/magazin/ece-uslu-imaj-tazeledi-son-hali-pek-begenilmedi-130100608791"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/turkiye-kupasinda-dev-eslesmeler-galatasaray-fenerbahce-ve-besiktasin-rakipleri-belli-oldu-1110819464.html",
    "https://anlatilaninotesi.com.tr/20261204/sgk-uzmani-anlatti-iste-emekli-zammi-icin-konusulan-formul-1110819711.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-rusya-ve-cinin-miamideki-g20-zirvesinde-temsil-edilmesini-bekliyoruz-1110819868.html",
    "https://anlatilaninotesi.com.tr/20261204/trump-sahane-hayat-filminin-yapay-zekayla-uretilmis-parodisini-paylasti-melek-rolunde-reagan-1110820598.html",
@@ -2610,7 +2609,8 @@
    "https://anlatilaninotesi.com.tr/20261211/istanbul-icin-yeniden-yagisli-ve-soguk-hava-uyarisi-kar-yagacak-mi-1110963925.html",
    "https://anlatilaninotesi.com.tr/20261211/gurdeniz-abnin-turkiye-libya-mutabakati-karari-dogu-akdenizde-yeni-bir-krizi-tetikleyebilir-1110939121.html",
    "https://anlatilaninotesi.com.tr/20261211/boyun-masaji-yaptirmayi-seviyorsaniz-dikkat-babasinin-yaptigi-boyun-masajinin-ardindan-beyin-1110964377.html",
-   "https://anlatilaninotesi.com.tr/20261211/avrupada-bir-ulke-daha-turkiye-icin-kapida-vize-uygulamasini-hayata-gecirecek-hazirliklar-suruyor-1110964656.html"
+   "https://anlatilaninotesi.com.tr/20261211/avrupada-bir-ulke-daha-turkiye-icin-kapida-vize-uygulamasini-hayata-gecirecek-hazirliklar-suruyor-1110964656.html",
+   "https://anlatilaninotesi.com.tr/20261211/abd-siyasetinde-2028-hareketliligi-rubio-baskanlik-yarisi-icin-trumpa-veda-etmeye-hazirlaniyor-1110965156.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2695,11 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "okan buruku iten lazaros rotadan açıklama geldi komik",
-  "istanbulda 14 katlı binada yangın",
-  "figen yüksekdağa cumhurbaşkanına hakaret davasında hapis cezası",
-  "köpek gezdirirken buldular paslı tenekeden 1427 altın sikke çıktı",
-  "burun buruna gelip parmak salladı okan buruk ile aek başkanı arasında gerilim",
   "abdürrahim albayraktan atinada yaşananlara sert tepki canımızı zor kurtardık",
   "içişleri bakanlığı paylaştı 39 ilde fetöye yönelik operasyonda 60 tutuklama",
   "karadenizde fırtına dalgalar 7 metreye yükseldi",
@@ -4194,6 +4189,11 @@
   "eski datça dünyanın en iyi turizm köyleri arasında",
   "mke 8inci elektrikli zırhlı personel taşıyıcısını kara kuvvetlerine teslim etti",
   "ece uslu yeni imajını paylaştı hayranları çok beğendi",
-  "avrupada bir ülke daha türkiye için kapıda vize uygulamasını hayata geçirecek hazırlıklar sürüyor"
+  "avrupada bir ülke daha türkiye için kapıda vize uygulamasını hayata geçirecek hazırlıklar sürüyor",
+  "ermenistan yeni silahını denedi ateşlendi",
+  "numan kurtulmuş şamdan seslendi bölme planlarına müsaade etmeyeceğiz",
+  "izmirde unutulmaya yüz tutan geleneksel oyunlar yeniden hayat buldu",
+  "abd siyasetinde 2028 hareketliliği rubio başkanlık yarışı için trumpa veda etmeye hazırlanıyor",
+  "fidan orta doğudaki savaşın küresel etkilerini görüyoruz"
  ]
 }
