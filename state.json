@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/merkez-bankasi-yilin-son-faiz-kararini-bugun-aciklayacak-32765-h1589786",
    "https://www.ensonhaber.com/abd-baskani-trumptan-fede-faiz-indirimi-cagrisi-h1589787",
    "https://www.ensonhaber.com/ankarada-palet-imalathanesinde-yangin-h1589788",
    "https://www.ensonhaber.com/dijital-euro-hesaplarinda-3-bin-euro-bakiye-siniri-h1589789",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/netanyahu-iran-halkina-seslendi-endiselenmeyin-hicbir-yere-gitmiyorum-h1590298",
    "https://www.ensonhaber.com/elazigda-kar-nedeniyle-19-koy-yolu-ulasima-kapandi-h1590299",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-maclarinda-goller-yabancilardan-h1590300",
-   "https://www.ensonhaber.com/ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artirilmasinda-anlasti-h1590301"
+   "https://www.ensonhaber.com/ab-ulkeleri-sigaradan-alinan-asgari-verginin-iki-katindan-fazla-artirilmasinda-anlasti-h1590301",
+   "https://www.ensonhaber.com/milli-tekvandocular-grand-slam-challenge-turnuvasini-5-madalyayla-tamamladi-h1590302"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3683223-soke-3-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3682929-tosya-2-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3683473-istanbul-gayrimenkul-satis-icra-dairesi-mudurlugu",
-   "https://www.haber7.com/resmi-ilanlar/haber/3683470-istanbul-anadolu-6-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3683468-istanbul-23-asliye-ceza-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3683241-urla-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3683240-diyarbakir-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3683238-ankara-24-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3683236-besni-sulh-hukuk-mahkemesi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3684030-boludaki-43luk-depremde-1999-detayi-usumezsoy-balyozla-vurulmus-gibi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684033-tpaonun-72nci-kurulus-yil-donumu-ankarada-kutlandi",
    "https://spor.haber7.com/fenerbahce/haber/3684034-fenerbahcede-trabzonspor-mesaisi-basladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684037-nitelikli-yatirimin-ve-nitelikli-isgucunun-yeni-rotasi-turkiye"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684037-nitelikli-yatirimin-ve-nitelikli-isgucunun-yeni-rotasi-turkiye",
+   "https://www.haber7.com/otomobil/haber/3684036-toyotanin-tahtini-solladi-1468-kilometre-menzilli-araciyla-rekorlari-altust-etti",
+   "https://www.haber7.com/guncel/haber/3684039-konya-buyuksehirin-irfada-duzenledigi-mevlanayi-anma-etkinlikleri-gonullere-dokunuyor",
+   "https://www.haber7.com/guncel/haber/3684042-ruhi-sari-tiyatro-diger-butun-alanlardan-daha-durust",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684041-uzmanlardan-bruksele-made-in-europe-cagrisi-olan-avrupanin-guvenlik-mimarisine-olur",
+   "https://www.haber7.com/guncel/haber/3684040-sivilce-gibi-gorulen-sislikler-kalici-doku-kaybina-neden-olabiliyor",
+   "https://www.haber7.com/egitim/haber/3684043-turkiye-yuzyilinda-imam-hatipler-icin-100-proje-hamlesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2114,7 +2114,6 @@
    "https://www.mynet.com/magazin/daha-17-29-bolum-2-fragman-izle-buna-yuregimiz-dayanmaz-130100608800"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/icisleri-bakani-ciftciden-diploma-gondermesi-millet-yurt-disindan-siparis-veriyor-geliyor-1110823209.html",
    "https://anlatilaninotesi.com.tr/20261204/italyada-genel-grev-isciler-silahlanma-politikalarina-karsi-sokaga-cikti-1110822137.html",
    "https://anlatilaninotesi.com.tr/20261204/mustafa-hos-fon-vurgununun-maliyeti-245-milyar-dolarla-neler-yapilabilecegini-anlatti-1110823329.html",
    "https://anlatilaninotesi.com.tr/20261204/motosiklet-sahipleri-dikkat-yeni-uygulama-1-ocakta-basliyor-1110823503.html",
@@ -2613,7 +2612,8 @@
    "https://anlatilaninotesi.com.tr/20261211/ahmet-turk-25-ay-sonra-mardin-buyuksehir-belediye-baskanligina-dondu-cumhurbaskani-erdogan-ile-1110967670.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-umraniye-atasehir-goztepe-metro-hattinin-acilis-tarihi-belli-oldu-yolculuk-suresini-21-1110967878.html",
    "https://anlatilaninotesi.com.tr/20261211/cekyadan-cok-guclu-siber-saldiri-aciklamasi-kimlik-pasaport-ehliyet-islemleri-durdu-1110968045.html",
-   "https://anlatilaninotesi.com.tr/20261211/bursada-marangoz-atolyesinde-patlama-yaralilar-var-araclar-hasar-gordu-1110968646.html"
+   "https://anlatilaninotesi.com.tr/20261211/bursada-marangoz-atolyesinde-patlama-yaralilar-var-araclar-hasar-gordu-1110968646.html",
+   "https://anlatilaninotesi.com.tr/20261211/resmi-ilan-fiyat-tarifesi-guncellendi-ucretler-ne-kadar-oldu-1110969188.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2699,12 +2699,6 @@
   ]
  },
  "recent_titles": [
-  "zelensky trump ukraynanın savaşı kazanmasını istemiyor",
-  "aydında havalar soğudu ıspanağa olan ilgi arttı",
-  "israil meclisi netanyahunun yargı düzenlemesinin kilit ayağını iptal etti",
-  "japonyada havalimanlarındaki sistem arızaları uçuş trafiğini aksattı",
-  "bursada sağlık ekipleri değil annesinin serzenişi ayılttı",
-  "asgari ücret komisyonunun ikinci toplantısı 15 aralık",
   "ünlü yapımcı necati akpınara veda yılmaz erdoğan vasiyetini okudu gözyaşlarını tutamadı",
   "espressolabin yüzde 70i baeli şirkete satıldı işte ödenen rakam",
   "yabancı güçlere meşruiyet ayarı libyada tek resmi gücüz",
@@ -4198,6 +4192,12 @@
   "konya büyükşehirin irfada düzenlediği mevlanayı anma etkinlikleri gönüllere dokunuyor",
   "uzmanlardan brüksele made in europe çağrısı olan avrupanın güvenlik mimarisine olur",
   "sivilce gibi görülen şişlikler kalıcı doku kaybına neden olabiliyor",
-  "cumhurbaşkanı koruma müdürü muhsin köse şimdi genel müdür oldu"
+  "cumhurbaşkanı koruma müdürü muhsin köse şimdi genel müdür oldu",
+  "türkiye yüzyılında imam hatipler için 100 proje hamlesi",
+  "ito başkanı avdagiçten şirketlerin üretimden kopmaması için tedbir çağrısı",
+  "gaziantep büyükşehir kar yağışına tam donanımlı hazır",
+  "konyada mevlânânın hayat yolculuğunu anlatan özel sergi başkan altaydan davet",
+  "resmi ilan fiyat tarifesi güncellendi ücretler ne kadar oldu",
+  "zülfikar doğana 50 sedat simavi ödüllerinde radyo ödülü"
  ]
 }
