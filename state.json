@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3683661-yandex-turkiye-vites-yukseltti-arac-cagirma-agi-10-sehre-ulasti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683660-tarim-sigortalarinda-2027de-teminat-altina-alinacak-urun-ve-riskler-genisletildi",
    "https://www.haber7.com/guncel/haber/3683662-iletisim-baskani-duran-haklinin-guclu-oldugu-duzene-kadar-mucadele-edecegiz",
    "https://www.haber7.com/egitim/haber/3683663-meb-duyurup-uyardi-ogretmen-adaylari-icin-kritik-esik-hangi-bransa-kac-kontenjan-var",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/egitim/haber/3684117-okullardaki-gruplasma-anasinifina-indi-uzmanlar-uyardi",
    "https://spor.haber7.com/super-lig/haber/3684105-corum-fk-amedspor-4-gol-1-kirmizi-kart-canli",
    "https://www.haber7.com/dunya/haber/3684118-somalide-askeri-helikopter-dustu-13-olu",
-   "https://www.haber7.com/guncel/haber/3684119-karamollaoglu-ve-ihsanoglu-ornekleri-imamoglu-cumhurbaskani-adayi-olabilecek-mi"
+   "https://www.haber7.com/guncel/haber/3684119-karamollaoglu-ve-ihsanoglu-ornekleri-imamoglu-cumhurbaskani-adayi-olabilecek-mi",
+   "https://www.haber7.com/guncel/haber/3684120-sosyal-medyada-paylastiklari-goruntuler-ele-verdi-2-surucuye-220-bin-lira-ceza"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2117,7 +2117,6 @@
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/devrim-muhafizlari-hurmuz-bogazinin-dogusunda-ham-petrol-transferi-yapan-petrol-tankerinde-patlama-1110827293.html",
    "https://anlatilaninotesi.com.tr/20261205/trump-dogruladi-abdye-ait-f-16-hurmuz-bogazinda-dustu-1110827438.html",
    "https://anlatilaninotesi.com.tr/20261205/istanbulda-kar-icin-saat-verildi-akom-uyardi-bazi-noktalarda-yogun-kar-yagisi-bekleniyor-1110827621.html",
    "https://anlatilaninotesi.com.tr/20261205/rus-ordusundan-gece-bombardimani-kiev-ve-cesitli-bolgelerde-askeri-sanayi-ve-ulasim-tesisleri-1110827905.html",
@@ -2616,7 +2615,8 @@
    "https://anlatilaninotesi.com.tr/20261211/mustafa-hos-bu-ulkenin-kurtarici-gazeteciye-degil-gercekten-gazeteciye-ihtiyaci-var-1110974483.html",
    "https://anlatilaninotesi.com.tr/20261211/mit-baskani-kalin-kurallarin-kurumlarin-ve-normlarin-asindigi-bir-evrendeyiz-1110974704.html",
    "https://anlatilaninotesi.com.tr/20261211/israilin-yeni-basbakani-eisenkot-orduyu-buyutme-sozu-verdi-netanyahu-ile-gorustu-1110974944.html",
-   "https://anlatilaninotesi.com.tr/20261211/putin-ile-trump-telefonda-gorustu-ateskes-ve-esir-takasi-gundemde-1110975185.html"
+   "https://anlatilaninotesi.com.tr/20261211/putin-ile-trump-telefonda-gorustu-ateskes-ve-esir-takasi-gundemde-1110975185.html",
+   "https://anlatilaninotesi.com.tr/20261211/abd-dogu-pasifikte-bir-tekneye-saldirdi-2-kisi-olduruldu-1110975794.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2709,9 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "dirk kuyt ilk maçında takımını çeyrek finale çıkardı",
-  "47 yıl sonra ilk kez tehlikede iranın en çok petrol sattığı ülkeler açıklandı",
-  "fenerbahçe laskı yenerse turu garantiler mi şampiyonlar liginde ilk 8 ve playoff hesabı",
   "galatasarayın divan kurulu toplantısında okan buruk eleştirisi",
   "evinin camına kar topu geldi camdan atladı ve çocukları darbetti gözaltına alınan kişi adli kontrolle serbest kaldı",
   "rizede cinayet şüphelisi aranıyor montu ve çantası bulundu",
@@ -4208,6 +4205,9 @@
   "diyarbakırda makas atan iki sürücünün ehliyetleri daimi olarak iptal edildi",
   "somalide askeri helikopter düştü 13 ölü",
   "karamollaoğlu ve ihsanoğlu örnekleri imamoğlu cumhurbaşkanı adayı olabilecek mi",
-  "donald trumptan netanyahuya artık zamanı gelmişti"
+  "donald trumptan netanyahuya artık zamanı gelmişti",
+  "sosyal medyada paylaştıkları görüntüler ele verdi 2 sürücüye 220 bin lira ceza",
+  "annesine yakalanınca cep telefonunu yuttu",
+  "abd doğu pasifikte bir tekneye saldırdı 2 kişi öldürüldü"
  ]
 }
