@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/alperi-onar-hedefledigimiz-iki-kupayi-kazanarak-basladik-h1589738",
-   "https://www.ensonhaber.com/lask-fenerbahce-macinin-ilk-11leri-h1589739",
    "https://www.ensonhaber.com/bartindaki-maden-kazasinda-4-sirket-yoneticisi-gozaltinda-h1589740",
    "https://www.ensonhaber.com/omer-onan-cumhurbaskanligi-kupasi-zaferini-degerlendirdi-h1589741",
    "https://www.ensonhaber.com/ahmet-caki-mutluyuz-onemli-bir-kupa-h1589742",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/dunya-liderlerinden-teknoloji-devlerine-6-ulkenin-sinir-sisteminde-guvenlik-acigi-h1590250",
    "https://www.ensonhaber.com/adanada-yilbasi-gulleri-icin-seralarda-sabaha-kadar-don-nobeti-h1590251",
    "https://www.ensonhaber.com/musta-pancar-ureticileri-kar-ve-dona-ragmen-hasat-mesaisini-surduruyor-h1590252",
-   "https://www.ensonhaber.com/firari-feto-suphelisi-cevheri-guvene-bilgi-aktaran-9-supheliye-islem-h1590253"
+   "https://www.ensonhaber.com/firari-feto-suphelisi-cevheri-guvene-bilgi-aktaran-9-supheliye-islem-h1590253",
+   "https://www.ensonhaber.com/ingiliz-basinindan-eisenkot-yorumu-kimse-baris-yanlisi-oldugu-yanilgisina-kapilmasin-h1590254",
+   "https://www.ensonhaber.com/ismail-ozdemirden-sokak-roportajlari-icin-basin-karti-sarti-onerisi-h1590255"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683556-son-dakika-bir-ilimizden-haber-geldi-yarin-okullar-tatil-edildi",
    "https://www.haber7.com/guncel/haber/3683557-son-dakika-karabukte-egitime-kar-engeli",
    "https://www.haber7.com/guncel/haber/3683558-bakan-gulerden-suudi-arabistan-savunma-bakani-ile-kritik-gorusme",
    "https://www.haber7.com/guncel/haber/3683559-150-koy-yolunda-ulasim-saglanamiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3683993-arnavutkoyde-trafik-kavgasi-pahaliya-patladi-3-magandaya-580-bin-tl-ceza",
    "https://www.haber7.com/dunya/haber/3683995-bir-ilk-hayatini-chatgpt-kurtardi",
    "https://www.haber7.com/guncel/haber/3683996-istanbulda-korkutan-yangin-cok-sayida-ekip-bolgede",
-   "https://www.haber7.com/guncel/haber/3683981-gonullere-dokunan-anlar-unutulmadi-cumhurbaskani-erdogandan-iki-cocuga-anlamli-hediye"
+   "https://www.haber7.com/guncel/haber/3683981-gonullere-dokunan-anlar-unutulmadi-cumhurbaskani-erdogandan-iki-cocuga-anlamli-hediye",
+   "https://spor.haber7.com/futbol/haber/3683997-uefa-kulupler-siralamasi-guncellendi-super-lig-devi-7-basamak-birden-yukseldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2111,7 +2111,6 @@
    "https://www.mynet.com/magazin/ece-uslu-imaj-tazeledi-son-hali-pek-begenilmedi-130100608791"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261204/istanbullular-dikkat-trafik-yogunlugu-yuzde-89a-ulasti-1110821506.html",
    "https://anlatilaninotesi.com.tr/20261204/japonyada-abd-askerlerine-gece-yasagi-60-bin-askeri-kapsayacak-1110821097.html",
    "https://anlatilaninotesi.com.tr/20261204/eyupsultandaki-baskan-vekilligi-secimi-durduruldu-1110821944.html",
    "https://anlatilaninotesi.com.tr/20261204/cumhurbaskani-erdogan-azerbaycan-cumhurbaskani-aliyevle-gorustu-1110822021.html",
@@ -2610,7 +2609,8 @@
    "https://anlatilaninotesi.com.tr/20261211/fidan-orta-dogudaki-savasin-kuresel-etkilerini-goruyoruz-1110964939.html",
    "https://anlatilaninotesi.com.tr/20261211/dunyanin-sevgisini-kazanan-yavru-maymun-punch-hayatini-kaybetti-1110965739.html",
    "https://anlatilaninotesi.com.tr/20261211/rusyanin-ozel-askeri-harekati-suruyor-haftalik-surecte-5-yerlesim-yeri-kontrol-altina-alindi-1110965871.html",
-   "https://anlatilaninotesi.com.tr/20261211/kievin-merkezinde-otomobil-infilak-etti-oluler-var-1110966331.html"
+   "https://anlatilaninotesi.com.tr/20261211/kievin-merkezinde-otomobil-infilak-etti-oluler-var-1110966331.html",
+   "https://anlatilaninotesi.com.tr/20261211/bakan-kacir-duyurdu-yerli-yapay-zeka-bilge-kullanima-sunuldu-1110966440.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2695,8 +2695,6 @@
   ]
  },
  "recent_titles": [
-  "egeliler istanbulda buluşuyor",
-  "ispartanın batık köyünde şaşırtan manzara sular köyü yeniden yuttu",
   "bekir bozdağ son yolculuğuna uğurlanıyor",
   "okan burukun oğlunun darbedildiği anlar ortaya çıktı",
   "google nano banana 3ü yayınladı görsel düzenleme dönemi başlıyor",
@@ -4194,6 +4192,8 @@
   "firari fetö şüphelisi cevheri güvene bilgi aktaran 9 şüpheliye işlem",
   "ingiliz basınından eisenkot yorumu kimse barış yanlısı olduğu yanılgısına kapılmasın",
   "kievin merkezinde otomobil infilak etti ölüler var",
-  "bakan kacır duyurdu yerli yapay zeka bilge kullanıma sunuldu"
+  "bakan kacır duyurdu yerli yapay zeka bilge kullanıma sunuldu",
+  "ismail özdemirden sokak röportajları için basın kartı şartı önerisi",
+  "beşiktaş ernest pokuyla yolları ayıracak"
  ]
 }
