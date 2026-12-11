@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3683665-okan-burukun-dususu-avrupada-gundem-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683669-avrupa-turkiyeyi-dislarsa-kendi-sonunu-hizlandirir-musiaddan-made-in-eu-yorumu",
    "https://www.haber7.com/dini-bilgiler/haber/3683495-uc-aylarin-kapisi-aralaniyor-recep-ayinda-yapilacak-ibadetler-ve-dualar",
    "https://www.haber7.com/dunya/haber/3683668-lefkosada-yeni-yasama-donemi-basliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684121-annesine-yakalaninca-cep-telefonunu-yuttu",
    "https://www.haber7.com/guncel/haber/3684122-cumhurbaskani-erdogandan-gorme-engelli-meryem-ve-elife-hediye",
    "https://www.haber7.com/guncel/haber/3684123-minik-misafirlerinden-erdogana-sivlilik-surprizi",
-   "https://spor.haber7.com/super-lig/haber/3684105-4-gol-1-kirmizi-kart-amedspor-corumda-farka-gitti"
+   "https://spor.haber7.com/super-lig/haber/3684105-4-gol-1-kirmizi-kart-amedspor-corumda-farka-gitti",
+   "https://www.haber7.com/guncel/haber/3684122-numan-kurtulmus-ahmet-sara-ile-gorustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2117,7 +2117,6 @@
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/istanbulda-kar-icin-saat-verildi-akom-uyardi-bazi-noktalarda-yogun-kar-yagisi-bekleniyor-1110827621.html",
    "https://anlatilaninotesi.com.tr/20261205/rus-ordusundan-gece-bombardimani-kiev-ve-cesitli-bolgelerde-askeri-sanayi-ve-ulasim-tesisleri-1110827905.html",
    "https://anlatilaninotesi.com.tr/20261205/akaryakitta-tabela-degisiyor-motorine-buyuk-indirim-geliyor-1110828037.html",
    "https://anlatilaninotesi.com.tr/20261205/5-aralik-dunya-kadin-haklari-gunu-ataturkun-onculugunde-sandiktan-meclise-1110828224.html",
@@ -2616,7 +2615,8 @@
    "https://anlatilaninotesi.com.tr/20261211/israilin-yeni-basbakani-eisenkot-orduyu-buyutme-sozu-verdi-netanyahu-ile-gorustu-1110974944.html",
    "https://anlatilaninotesi.com.tr/20261211/putin-ile-trump-telefonda-gorustu-ateskes-ve-esir-takasi-gundemde-1110975185.html",
    "https://anlatilaninotesi.com.tr/20261211/abd-dogu-pasifikte-bir-tekneye-saldirdi-2-kisi-olduruldu-1110975794.html",
-   "https://anlatilaninotesi.com.tr/20261211/medvedev-avrupa-ile-iliskilerin-yeniden-kurulmasi-icin-rusyanin-talapleri-yerine-getirilmeli-1110975946.html"
+   "https://anlatilaninotesi.com.tr/20261211/medvedev-avrupa-ile-iliskilerin-yeniden-kurulmasi-icin-rusyanin-talapleri-yerine-getirilmeli-1110975946.html",
+   "https://anlatilaninotesi.com.tr/20261211/witkoff-rusya-ve-ukrayna-arasindaki-anlasmalar-barisa-giden-yolda-onemli-bir-adim-1110976122.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2709,9 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "avukat hatice kocaefe cinayeti davasında sanık savunma yaptı adalet istiyorum",
-  "istanbulu terk edip köye yerleşmişti burak hakkı o teklife hayır diyemedi",
-  "82 yaşındaki kadını polisiz diye kandırdılar 3 kilo altınını aldılar",
   "başkan altay 240 bin öğrencimize şivlilik hediyelerini dağıttık",
   "kayseride traktör arkasında kar keyfi",
   "1 milyar euro deniyordu gsarayın borcu açıklandı 3 ayda 10 milyar artmış",
@@ -4208,6 +4205,9 @@
   "medvedev avrupa ile ilişkilerin yeniden kurulması için rusyanın talapleri yerine getirilmeli",
   "4 gol 1 kırmızı kart amedspor çorumda farka gitti",
   "nevşehirde başıboş sokak köpekleri 2 koyunu telef etti",
-  "amed sportif faaliyetler çorum fkyı 40 ile geçti"
+  "amed sportif faaliyetler çorum fkyı 40 ile geçti",
+  "numan kurtulmuş ahmet şara ile görüştü",
+  "fenerbahçenin eski hocası ismail kartaldan kandil gecesi camide görüntülendi",
+  "witkoff rusya ve ukrayna arasındaki anlaşmalar barışa giden yolda önemli bir adım"
  ]
 }
