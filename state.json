@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kemal-memisoglu-acikladi-turkiyede-ortalama-yasam-suresi-uzadi-h1589834",
-   "https://www.ensonhaber.com/abd-kongresi-trumpin-savas-bakanligi-isim-degisikligini-reddetti-h1589835",
-   "https://www.ensonhaber.com/corumda-otomobil-ile-hafif-ticari-arac-carpisti-66553-h1589836",
-   "https://www.ensonhaber.com/mevlut-imamoglu-hakkinda-gozalti-karari-verildi-h1589837",
    "https://www.ensonhaber.com/kanada-abdye-bagimliligi-azaltmak-icin-yeni-dis-politika-rotasini-belirledi-h1589838",
    "https://www.ensonhaber.com/epdkden-35-lisans-karari-17-lisans-sona-erdirildi-1i-iptal-edildi-h1589839",
    "https://www.ensonhaber.com/artvinde-tunel-girisinde-heyelan-h1589824",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/emmanuel-agbadoudan-sakatlik-sonrasi-mesaj-daha-guclu-donecegim-h1590324",
    "https://www.ensonhaber.com/suriyede-yeni-atama-mustafa-kemal-esved-bakanlik-gorevine-getirildi-h1590325",
    "https://www.ensonhaber.com/osmaniye-merkezli-silahli-suc-orgutu-operasyonu-57-tutuklama-h1590326",
-   "https://www.ensonhaber.com/aleksis-cipras-savunma-sanayisinde-tek-bir-vida-bile-takmadik-h1590327"
+   "https://www.ensonhaber.com/aleksis-cipras-savunma-sanayisinde-tek-bir-vida-bile-takmadik-h1590327",
+   "https://www.ensonhaber.com/cagri-filminin-50-yillik-mirasi-esenlerde-konusuldu-h1590328",
+   "https://www.ensonhaber.com/istanbul-sishanede-iett-otobusunde-yangin-motosiklet-surucusu-aracin-uzerine-cikip-mudahal-h1590329",
+   "https://www.ensonhaber.com/hyundai-nexo-dunya-rekoru-kirdi-tek-depo-hidrojenle-1468-kilometre-gitti-h1590330",
+   "https://www.ensonhaber.com/von-der-leyen-ab-komisyonu-baskanligi-icin-ucuncu-kez-aday-olmayacak-h1590331"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683615-imamoglunun-yeminli-fedaileri",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683614-benzin-fiyatlarina-zam-bekleniyor-sektor-kaynaklari-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683618-dogalgaz-faturasinda-5-bin-liranin-3-bin-450-lirasini-devlet-oduyor-iste-destek-orani",
    "https://www.haber7.com/guncel/haber/3683616-diyarbakirda-sazan-sarmali-operasyonu-arac-satisinda-25-milyarlik-oyun",
    "https://www.haber7.com/dunya/haber/3683619-israilde-ne-degisecek",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/siyaset/haber/3684076-yeni-partili-belediyede-odeme-krizi-parasini-alamayan-isciler-catiya-cikti",
    "https://www.haber7.com/kultur/haber/3684077-cagri-filminin-bilinmeyen-yonleri-yarim-asirlik-basyapitin-sirri-ne",
    "https://spor.haber7.com/dunya-ligleri/haber/3684078-arjantinde-dev-final-di-maria-ve-correa-sampiyonluk-icin-karsi-karsiya",
-   "https://www.haber7.com/siyaset/haber/3684079-uzman-isim-uyardi-sovyetler-birliginin-dustugu-hataya-biz-dusmeyelim"
+   "https://www.haber7.com/siyaset/haber/3684079-uzman-isim-uyardi-sovyetler-birliginin-dustugu-hataya-biz-dusmeyelim",
+   "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-bagli-yer-degistirme-basvurulari-21-aralikta-basliyor",
+   "https://spor.haber7.com/super-lig/haber/3684080-abenadan-besiktasa-bu-sahada-neler-yaptigimizi-gosterdik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2700,9 +2700,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul barajlarında son 10 yılın aralık ayı rekoru kırıldı",
-  "mesleki yeterlilik kurumundan 1100 kişilik uzman havuzu",
-  "samsunda 37 yaşındaki adam evinde ölü bulundu",
   "dursun özbekten diğer kulüplere sitem yanımızda olmalarını beklerdik",
   "narışkin abd ile istihbarat düzeyindeki temaslar sürüyor",
   "bekir bozdağa veda ankarada cenaze töreni düzenlendi dualarla uğurlandı",
@@ -4199,6 +4196,9 @@
   "aleksis çipras savunma sanayisinde tek bir vida bile takmadık",
   "çağrı filminin 50 yıllık mirası esenlerde konuşuldu",
   "istanbul şişhanede iett otobüsünde yangın motosiklet sürücüsü aracın üzerine çıkıp müdahale etti",
-  "hyundai nexo dünya rekoru kırdı tek depo hidrojenle 1468 kilometre gitti"
+  "hyundai nexo dünya rekoru kırdı tek depo hidrojenle 1468 kilometre gitti",
+  "abenadan beşiktaşa bu sahada neler yaptığımızı gösterdik",
+  "izmirde bal üreticilerini güçlendiren kış desteği",
+  "von der leyen ab komisyonu başkanlığı için üçüncü kez aday olmayacak"
  ]
 }
