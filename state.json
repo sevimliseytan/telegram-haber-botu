@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683677-bir-guzel-insan-hocalarin-hocasi-prof-dr-sabahattin-zaim",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683632-ab-dijital-euro-konusunda-anlasti-odemelerde-yeni-donem-basliyor",
    "https://www.haber7.com/guncel/haber/3683678-uc-aylarda-okunacak-dualar-iste-regaip-gecesi-cekilecek-zikirler",
    "https://spor.haber7.com/spor/haber/3683679-sampiyonlar-liginde-geceye-turk-asilli-hakem-damga-vurdu-dunya-gole-tepkisini-konusuyor",
    "https://www.haber7.com/guncel/haber/3683680-emine-erdogandan-dunya-insan-haklari-gunu-mesaji",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3684131-burak-yilmaz-4-0lik-yenilgi-sonrasi-konustu-sozumu-tutacagim",
    "https://spor.haber7.com/besiktas/haber/3684132-besiktastan-trossard-ve-ndidi-icin-sakatlik-aciklamasi",
    "https://www.haber7.com/dunya/haber/3684133-abdde-islami-merkeze-silahli-saldiri-cok-sayida-kisi-vuruldu",
-   "https://www.haber7.com/guncel/haber/3684094-imamoglu-insaata-sorusturma-mevlut-imamoglu-tutuklandi"
+   "https://www.haber7.com/guncel/haber/3684094-imamoglu-insaata-sorusturma-mevlut-imamoglu-tutuklandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684134-omer-bolat-israil-ile-ticaret-2024te-tamamen-durduruldu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3683474-aksaray-icra-dairesi-mudurlugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2117,7 +2117,6 @@
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/istanbulda-okullar-tatil-olacak-mi-vali-gulden-kar-yagisi-aciklamasi-1110829391.html",
    "https://anlatilaninotesi.com.tr/20261205/koc-firtinasi-kutup-girdabi-bomba-siklon-gokyuzunun-dilini-ne-kadar-biliyoruz-1110727288.html",
    "https://anlatilaninotesi.com.tr/20261205/icra-takibi-yoktu-11-kez-mesaj-geldi-yargitay-son-noktayi-koydu-1110829669.html",
    "https://anlatilaninotesi.com.tr/20261205/sofradaki-tehlikeye-dikkat-maydanoz-saniliyor-bakanlik-nasil-ayirt-edilecegini-acikladi-1110829883.html",
@@ -2616,7 +2615,8 @@
    "https://anlatilaninotesi.com.tr/20261211/kucukcekmecede-yaklasik-yarim-tonluk-uyusturucu-operasyonu-arabada-482-kilo-uyusturucu-ele-1110976416.html",
    "https://anlatilaninotesi.com.tr/20261211/avrupa-parlamentosu-milletvekillerinden-rusya-ile-diyalog-icin-calisma-grubu-onerisi-1110976747.html",
    "https://anlatilaninotesi.com.tr/20261211/imamoglu-insaata-sorusturma-mevlut-imamoglu-gozaltina-alindi-1110936037.html",
-   "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html"
+   "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html",
+   "https://anlatilaninotesi.com.tr/20261211/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-var-1110977219.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2709,8 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "abden türkiyeye dev finansman 666 milyon euroluk kaynak",
-  "gazzede çifte zorluk israil zulmü ve kış kabusu bir arada",
   "üç ayların müjdecisi regaib kandili kanal 7de karşılanıyor",
   "özgür özel dem parti imralı heyeti ile bir araya geldi",
   "işte 2026nın en çok aratılan yemek tarifi pişirmeye doyamadık",
@@ -4208,6 +4206,8 @@
   "imamoğlu inşaat soruşturması mevlüt imamoğlu tutuklandı",
   "sivas merkezli 11 ilde dolandırıcılık operasyonu 49 gözaltı",
   "aydında 218 kilo uyuşturucuyla yakalanan şüpheliler tutuklandı",
-  "zaharova rusyaya yönelik yeni yaptırım kararı ab ülkelerine zarar verir"
+  "zaharova rusyaya yönelik yeni yaptırım kararı ab ülkelerine zarar verir",
+  "aksaray icra dairesi müdürlüğü",
+  "abdde islam merkezine silahlı saldırı çok sayıda yaralı var"
  ]
 }
