@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/iran-duyurdu-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-h1590096",
-   "https://www.ensonhaber.com/trabzonsporda-muhammed-salah-onlemi-h1590097",
-   "https://www.ensonhaber.com/abd-baskani-trump-kurtlerden-memnun-degilim-h1590098",
    "https://www.ensonhaber.com/devlet-bahceliden-saglik-durumuyla-ilgili-aciklama-h1590099",
    "https://www.ensonhaber.com/alman-polisi-yanlis-yonlendirdi-besiktas-stada-25-dakika-gec-geldi-h1590100",
    "https://www.ensonhaber.com/euroleaguede-turk-derbisi-fenerbahce-anadolu-efesi-yendi-h1590101",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/mersinde-yasli-kadinin-oldugu-kaza-anlari-kamerada-h1590588",
    "https://www.ensonhaber.com/fenerbahce-cbk-mersini-yendi-97336-h1590589",
    "https://www.ensonhaber.com/bursada-piknik-tupu-patladi-3-evin-catisi-zarar-gordu-h1590590",
-   "https://www.ensonhaber.com/fenerbahce-sungurlu-belediyespora-sans-tanimadi-h1590591"
+   "https://www.ensonhaber.com/fenerbahce-sungurlu-belediyespora-sans-tanimadi-h1590591",
+   "https://www.ensonhaber.com/botastan-istanbul-genclikspora-20-sayilik-fark-h1590592",
+   "https://www.ensonhaber.com/eyupspor-galatasaray-macinin-ilk-11leri-43353-h1590593",
+   "https://www.ensonhaber.com/boluspor-icin-birlik-ve-beraberlik-cagrisi-h1590594"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683831-ankara-ve-eskisehirde-yarin-okullar-tatil-edildi",
    "https://spor.haber7.com/ikinci-lig/haber/3683845-ust-uste-3-sezon-lig-yukselmislerdi-1-lig-ekibinden-secim-karari",
    "https://www.haber7.com/guncel/haber/3683846-meteorolojiden-22-il-icin-sari-kodlu-uyari-cok-sayida-ilde-kar-alarmi",
    "https://www.haber7.com/guncel/haber/3683847-saglik-bakani-memisoglu-malta-cumhuriyet-gunu-resepsiyonuna-katildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684310-iyi-parti-milletvekili-lutfu-turkkanin-fabrikasi-muhurlendi",
    "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek",
    "https://www.haber7.com/3sayfa/haber/3684311-tekirdagda-uyusturucu-operasyonu-37-gozalti",
-   "https://www.haber7.com/kitap/haber/3684312-leventin-yazari-mustafa-orakci-tuncelide-ogrencilerle-bulustu"
+   "https://www.haber7.com/kitap/haber/3684312-leventin-yazari-mustafa-orakci-tuncelide-ogrencilerle-bulustu",
+   "https://www.haber7.com/medya/haber/3684313-doktor-feridun-kunaktan-sifa-tarifleri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2128,7 +2128,6 @@
    "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261206/fransadan-margarita-simonyan-ve-rtnin-telegram-kanallarina-erisim-engeli-1110842201.html",
    "https://anlatilaninotesi.com.tr/20261206/rusyada-60-buyuklugunde-deprem-1110842333.html",
    "https://anlatilaninotesi.com.tr/20261206/adanada-dogum-gunu-icin-havalanmisti-ucak-pervanesi-canindan-etti-1110842677.html",
    "https://anlatilaninotesi.com.tr/20261206/milli-yuzucu-emre-sakci-dunya-sampiyonu-oldu-turkiyeye-ilk-altin-madalya-geldi-1110843158.html",
@@ -2627,7 +2626,8 @@
    "https://anlatilaninotesi.com.tr/20261212/sosyal-medyadan-bekir-bozdagin-hatirasina-hakaret-ettigi-iddia-edilen-bir-kisi-tutuklandi-1110986872.html",
    "https://anlatilaninotesi.com.tr/20261212/yapay-zeka-simdi-de-koku-uretiyor-tarif-edilen-kokulari-olusturabilecek-1110987036.html",
    "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html",
-   "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html"
+   "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html",
+   "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2729,11 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "doğu perinçekten asgari ücret yorumu",
-  "abdde işsizlik yardımı sistemlerine siber saldırı",
-  "1300 yıllık batıktan bizans hazinesi çıktı 600 gram altın saydılar",
-  "francesco farioliden tarihi galibiyet",
-  "emre belözoğlundan trabzonspor maçında rotasyon olacak mı sorusuna flaş cevap",
   "muğlada camide tepki çeken olay kuranı kerim ateşe verildi",
   "elazığda 147 iqlu mustafa kendi alfabesiyle yazıp okuyor",
   "selin türkmenden dekolte açıklaması geld ben böyle bir şey demedim",
@@ -4228,6 +4223,11 @@
   "leventin yazarı mustafa orakçı tuncelide öğrencilerle buluştu",
   "fenerbahçe sungurlu belediyespora şans tanımadı",
   "botaştan istanbul gençlikspora 20 sayılık fark",
-  "eyüpspor  galatasaray maçının ilk 11leri"
+  "eyüpspor  galatasaray maçının ilk 11leri",
+  "doktor feridun kunaktan şifa tarifleri",
+  "boluspor için birlik ve beraberlik çağrısı",
+  "cumhurbaşkanı erdoğan beşiktaş başkanı serdal adalıyı kabul etti",
+  "eskişehir anadolu spor faaliyetleri kulübü başkanı taylan şahin vefat etti",
+  "dmitriyev stephen miller trumpın batı medeniyetini korumasına yardımcı oluyor"
  ]
 }
