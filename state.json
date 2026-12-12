@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/universitelerde-sozlu-sinavlara-donus-basladi-h1589991",
    "https://www.ensonhaber.com/muglada-kacak-kazi-operasyonunda-4-tutuklama-h1589992",
    "https://www.ensonhaber.com/19-yasindaki-sevgilisi-ugruna-4-cocugunu-birakmisti-duyduklari-karsisinda-cileden-cikti-h1589993",
    "https://www.ensonhaber.com/milli-dayanisma-komisyonu-toplandi-h1589994",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/muglada-ozel-bireyin-asker-olma-hayali-gercek-oldu-h1590482",
    "https://www.ensonhaber.com/dogalgaz-desteginde-yeni-donem-aylik-odeme-bin-140-liraya-yukseldi-h1590483",
    "https://www.ensonhaber.com/elazigda-ataturk-heykelinin-uzerindeki-kari-elleriyle-temizledi-h1590484",
-   "https://www.ensonhaber.com/alparslan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-h1590485"
+   "https://www.ensonhaber.com/alparslan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-h1590485",
+   "https://www.ensonhaber.com/2027ye-herkesten-once-girecekler-arada-11-saat-fark-var-h1590486"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683762-bakan-bayraktar-turkiyenin-kamu-eliyle-gerceklestirdigi-ilk-altin-uretimi-nijerde",
-   "https://www.haber7.com/guncel/haber/3683763-gozaltina-alinan-ibb-genel-sekreteri-volkan-demir-hakkinda-karar",
    "https://www.haber7.com/guncel/haber/3683765-14-yasindaki-cocugu-darbetmisti-reha-beyoglu-yeniden-gozaltina-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683764-sosyal-konutta-2027-takvimi-aciklandi-106-bin-konut-yukseliyor-bakan-kurum-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683766-merkez-bankasi-rezervleri-aciklandi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/yasam/haber/3684227-diyarbakirda-70-kez-kan-veren-doktorun-yeni-hedefi-100-kan-bagisi",
    "https://www.haber7.com/dunya/haber/3684228-erdogan-sama-gidecek-mi-kurtulmus-duyurdu-carpici-kayyum-aciklamasi-gerek-kalmayacak",
    "https://www.haber7.com/otomobil/haber/3684229-fuzeyle-yarisir-dunyanin-en-hizli-arabalari-aciklandi-iste-2026-listesi",
-   "https://www.haber7.com/guncel/haber/3684230-son-dakika-cumhurbaskani-erdogan-kritik-zirve-icin-abdye-gidiyor"
+   "https://www.haber7.com/guncel/haber/3684230-son-dakika-cumhurbaskani-erdogan-kritik-zirve-icin-abdye-gidiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684231-istanbul-ekonomi-zirvesinde-kuresel-isbirliginin-gelecegi-konusuldu",
+   "https://spor.haber7.com/galatasaray/haber/3684232-galatasarayda-leroy-sane-dibi-gordu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2722,8 +2722,6 @@
   ]
  },
  "recent_titles": [
-  "matteo guendouzi hayal kırıklığı yaşıyoruz",
-  "bursada tartıştığı eşini çocuğunun yanında bıçakla yaraladı",
   "sivasta silahlı kavgada 1 kişi yaralandı",
   "emre belözoğlu 10 puanla kesin tur atlarız",
   "trump fed abdnin ekonomisini öldürmek için mümkün olan her şeyi yapıyor",
@@ -4221,6 +4219,8 @@
   "son dakika cumhurbaşkanı erdoğan kritik zirve için abdye gidiyor",
   "istanbul ekonomi zirvesinde küresel işbirliğinin geleceği konuşuldu",
   "alparslan bayraktar gabardan ekonomiye 63 milyar dolarlık katkı sağlandı",
-  "istanbulda sağanak alarmı valilik kuvvetli geliyor diye uyardı"
+  "istanbulda sağanak alarmı valilik kuvvetli geliyor diye uyardı",
+  "galatasarayda leroy sane dibi gördü",
+  "2027ye herkesten önce girecekler arada 11 saat fark var"
  ]
 }
