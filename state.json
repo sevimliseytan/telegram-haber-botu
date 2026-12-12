@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683861-turkiyeden-israile-uyari-sartlara-tam-uyun",
    "https://www.haber7.com/guncel/haber/3683862-besiktastaki-teror-saldirisinda-sehit-olan-47-kisi-anildi",
    "https://www.haber7.com/dunya/haber/3683863-israilin-yeni-lideri-eisenkottan-son-dakika-iran-ve-gazze-duyurusu-resmen-ilan-etti",
    "https://spor.haber7.com/galatasaray/haber/3683864-tum-dunyanin-konustugu-pozisyon-sonrasi-okan-buruktan-ilk-sozler",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3684327-milletvekili-sena-nur-celik-kanat-turkiye-bolgesel-guvenligin-garantoru-konumunda",
    "https://www.haber7.com/dunya/haber/3684328-rum-lider-resmen-duyurdu-gkryden-turkiye-karari-turk-limanlarini-hedef-alan-alcak-iddia",
    "https://www.haber7.com/guncel/haber/3684329-turkiyenin-konustugu-cagla-tugaltay-cinayetinde-son-dakika-tutuklama-karari",
-   "https://www.haber7.com/dunya/haber/3684328-rumlardan-son-dakika-turkiye-karari-gkry-lideri-kktcye-iletti-alcak-iddia"
+   "https://www.haber7.com/dunya/haber/3684328-rumlardan-son-dakika-turkiye-karari-gkry-lideri-kktcye-iletti-alcak-iddia",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684330-bakanliktan-imar-affi-iddialarina-yalanlama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2128,7 +2128,6 @@
    "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261206/avustralyada-kopek-baligi-saldirisi-bir-sorfcu-hayatini-kaybetti-1110842812.html",
    "https://anlatilaninotesi.com.tr/20261206/uykusuzluga-karsi-yeni-kesif-20-dakikalik-egzersiz-hafizayi-koruyabilir-1110843281.html",
    "https://anlatilaninotesi.com.tr/20261206/riyadda-saldiri-el-faysaliye-kulesi-vuruldu-1110846703.html",
    "https://anlatilaninotesi.com.tr/20261206/gaziosmanpasada-kaldirim-coktu-eski-komurluk-ortaya-cikti-1110847089.html",
@@ -2627,7 +2626,8 @@
    "https://anlatilaninotesi.com.tr/20261212/ap-milletvekili-uhryk-von-der-leyen-ukrayna-ugruna-abnin-cikarlarina-ihanet-ediyor-1110989847.html",
    "https://anlatilaninotesi.com.tr/20261212/beyaz-saray-trump-g20-liderler-zirvesinde-cumhurbaskani-erdogan-ile-ikili-gorusme-yapacak-1110989962.html",
    "https://anlatilaninotesi.com.tr/20261212/yeni-zelandali-eski-bakan-robson-nato-feshedilmeli-ya-da-12-kurucu-uyesiyle-sinirlandirilmali-1110990126.html",
-   "https://anlatilaninotesi.com.tr/20261212/iran-abdye-ait-mq-9-tipi-iha-dusurdugunu-duyurdu-dusurulen-iha-sayisi-59a-yukseldi-1110990278.html"
+   "https://anlatilaninotesi.com.tr/20261212/iran-abdye-ait-mq-9-tipi-iha-dusurdugunu-duyurdu-dusurulen-iha-sayisi-59a-yukseldi-1110990278.html",
+   "https://anlatilaninotesi.com.tr/20261212/burnham-ingilterenin-rusyayla-savasa-hazirlanip-hazirlanmadigi-sorusuna-dogrudan-yanit-vermedi-1110990465.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2729,9 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "ukraynanın savaş sonrası savunma faturası 900 milyar dolara ulaşabilir",
-  "whatsapp sesli çıkartma özelliğini herkese açtı",
-  "dünya en sıcak kasım ayını yaşadı",
   "türkiyeden 4 kadın fizikçi dünyanın ilk 100 kadın bilim insanı arasında yer aldı",
   "real madridin 42lik arsenal zaferi sonrası arda gülere büyük övgü ne oyuncu ama",
   "ekvadorda çetenin işkence merkezinde 12 timsah bulundu cansız bedenleri yok etmek için",
@@ -4228,6 +4225,9 @@
   "yeni zelandalı eski bakan robson nato feshedilmeli ya da 12 kurucu üyesiyle sınırlandırılmalı",
   "körfez basket karşıyaka deplasmanında kazandı",
   "mehmet şimşek fon tasfiyelerinde 444 bin 955 kişiye 200 milyar lira ödendi",
-  "iran abdye ait mq9 tipi iha düşürdüğünü duyurdu düşürülen iha sayısı 59a yükseldi"
+  "iran abdye ait mq9 tipi iha düşürdüğünü duyurdu düşürülen iha sayısı 59a yükseldi",
+  "bakanlıktan imar affı iddialarına yalanlama",
+  "içişleri bakanı çiftçi belediyelerde yeni göreve iadeler olabilir",
+  "burnham ingilterenin rusyayla savaşa hazırlanıp hazırlanmadığı sorusuna doğrudan yanıt vermedi"
  ]
 }
