@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/genc-gazetecilerin-etik-sorgulamalari-uluslararasi-literature-girdi-h1590018",
-   "https://www.ensonhaber.com/12-saatlik-kar-alarmi-7-ilde-lapa-lapa-yagacak-h1590019",
    "https://www.ensonhaber.com/financial-times-cumhurbaskani-erdogan-devreye-girdi-abd-ve-israilin-iran-plani-coktu-h1590020",
    "https://www.ensonhaber.com/dunya-altin-konseyi-altin-2027de-yuzde-20-yukselebilir-h1590021",
    "https://www.ensonhaber.com/turkiye-nijerde-ilk-yurt-disi-altin-uretimine-basladi-h1590022",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/gaziantepte-cocuklarin-tehlikeli-kar-topu-oyunu-otobus-surucusunu-canindan-ediyordu-h1590509",
    "https://www.ensonhaber.com/haydarpasa-tren-garinda-test-surusu-gerceklestirildi-h1590510",
    "https://www.ensonhaber.com/diyarbakirda-6-yil-sonra-cozulen-cinayet-davasinda-19-sanik-hakim-karsisinda-h1590511",
-   "https://www.ensonhaber.com/konyada-babasina-masaj-yaptirdi-beyin-damari-yirtildi-h1590512"
+   "https://www.ensonhaber.com/konyada-babasina-masaj-yaptirdi-beyin-damari-yirtildi-h1590512",
+   "https://www.ensonhaber.com/her-gebeye-ebe-uygulamasiyla-65-bin-547-anne-adayina-ulasildi-h1590513",
+   "https://www.ensonhaber.com/trabzonsporda-muhammed-salah-icin-karar-gunu-h1590514"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kitap/haber/3683784-avrupadaki-irkci-saldirilar-ortaya-cikti-37-ulkede-632-vaka",
    "https://www.haber7.com/guncel/haber/3683785-mamak-belediyesinde-ikramiye-sovu-krize-donustu-maaslar-45-ay-gecikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683786-560-milyar-dolarlik-dev-pazara-kapi-aralandi-kanada-ile-stada-ilk-tur-tamam",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683787-eski-takimini-oven-noa-lang-napoliden-ayrilik-sinyali-verdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684252-koyde-korkutan-hareketlilik-6-ev-bosaltildi-cok-sayida-ekip-bolgede",
    "https://ekonomi.haber7.com/ekonomi/haber/3684253-12-ilac-ve-bir-test-geri-odeme-kapsamina-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684254-40-yillik-gida-sirketi-iflasin-esiginde-alacaklilara-onemli-cagri-yapildi",
-   "https://www.haber7.com/guncel/haber/3684255-bursada-ilginc-anlar-kamerada-sobaya-yanik-yag-doktu-arkasini-doner-donmez-patladi"
+   "https://www.haber7.com/guncel/haber/3684255-bursada-ilginc-anlar-kamerada-sobaya-yanik-yag-doktu-arkasini-doner-donmez-patladi",
+   "https://spor.haber7.com/basketbol/haber/3684256-2029-fiba-avrupa-basketbol-sampiyonasinin-mac-takvimi-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2724,10 +2724,6 @@
   ]
  },
  "recent_titles": [
-  "taşacak bu deniz 42 bölümde neler olacak işte yeni bölüm fragmanı ve kareleri",
-  "ayça ayşin turan siyahlar içinde tam not aldı gecenin en güzeli",
-  "susuz yazın baharı lizge cömert performansıyla gündemde izleyicilerden övgü dolu yorumlar geldi",
-  "göklerin rahmet ve mağfiret kapıları ardına kadar açıldı",
   "emeklilerin refahı için 3 kritik düzenleme",
   "türkiyenin köklü şeker şirketi abdye satıldı ülker ve cerestar ortaklığıyla kurulmuştu",
   "türkiyenin köklü şeker şirketi abdye satıldı",
@@ -4223,6 +4219,10 @@
   "diyarbakırda 6 yıl sonra çözülen cinayet davasında 19 sanık hakim karşısında",
   "istanbulda kamyon yayalara çarptı 1 kişi hayatını kaybetti yaralılar var",
   "konyada babasına masaj yaptırdı beyin damarı yırtıldı",
-  "her gebeye ebe uygulamasıyla 65 bin 547 anne adayına ulaşıldı"
+  "her gebeye ebe uygulamasıyla 65 bin 547 anne adayına ulaşıldı",
+  "2029 fiba avrupa basketbol şampiyonasının maç takvimi açıklandı",
+  "abdden kübaya teklif ya türkiyeye sürgün ya da savaş",
+  "trabzonsporda muhammed salah için karar günü",
+  "iletişim başkanı durandan abddeki cami saldırısına tepki"
  ]
 }
