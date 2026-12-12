@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ytb-37-ulkede-632-nefret-saldirisini-kayit-altina-aldi-h1589961",
-   "https://www.ensonhaber.com/samsun-sahilinde-rusca-yazili-dron-parcalari-bulundu-h1589962",
    "https://www.ensonhaber.com/guney-korenin-nufusunun-50-yilda-yaklasik-yuzde-29-azalmasi-bekleniyor-h1589963",
    "https://www.ensonhaber.com/universite-hastanelerine-afet-dayanikliligi-icin-6037-milyon-euro-finansman-h1589964",
    "https://www.ensonhaber.com/rivian-surucusuz-taksisini-tanitti-2028de-uberde-yolcu-tasiyacak-h1589965",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-h1590452",
    "https://www.ensonhaber.com/amasradaki-maden-faciasi-tutuklu-sayisi-5e-yukseldi-h1590453",
    "https://www.ensonhaber.com/yasa-disi-bahis-operasyonunda-4-hakem-ve-13-futbolcu-tutuklandi-h1590454",
-   "https://www.ensonhaber.com/yaban-hayvanlarinin-kentlere-inmesinin-nedeni-kolay-yiyecek-arayisi-h1590455"
+   "https://www.ensonhaber.com/yaban-hayvanlarinin-kentlere-inmesinin-nedeni-kolay-yiyecek-arayisi-h1590455",
+   "https://www.ensonhaber.com/ayagi-kesilme-riskiyle-karsi-karsiyaydi-mikrocerrahiyle-yeniden-yurudu-h1590456",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-yarin-abdye-gidiyor-gundemde-f-35-ve-caatsa-h1590457"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683741-antalyada-oto-galeriye-silahli-saldirinin-davasinda-5-tahliye",
    "https://www.haber7.com/yasam/haber/3683654-koyu-komple-maviye-boyadilar-nedenini-duyan-turistler-akin-ediyor",
    "https://www.haber7.com/teknoloji/haber/3683742-2026-yilinin-en-cok-nefret-edilen-ulkeleri-aciklandi-bosuna-ilk-sirada-degil",
    "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-meydan-okuyor-bagisikligi-kuvvetlendiriyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684198-israilden-kudus-ekmegine-engel",
    "https://www.haber7.com/seyahat/haber/3684200-muradiye-selalesinde-kis-masali-kar-ve-buzun-bulustugu-essiz-manzara",
    "https://ekonomi.haber7.com/ekonomi/haber/3684202-kasim-indirimlerinde-vatandasa-iade-tuzagi-tuketiciler-dikkat",
-   "https://www.haber7.com/guncel/haber/3684204-kar-yagisi-kurtlari-yerlesim-yerlerine-indirdi-5-sehirde-kurt-suruleri-kameralara-yansidi"
+   "https://www.haber7.com/guncel/haber/3684204-kar-yagisi-kurtlari-yerlesim-yerlerine-indirdi-5-sehirde-kurt-suruleri-kameralara-yansidi",
+   "https://www.haber7.com/teknoloji/haber/3684205-tolun-f-geriye-dondu-hedefi-tam-isabetle-vurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2721,10 +2721,6 @@
   ]
  },
  "recent_titles": [
-  "irandan ingilterenin casusluk suçlamasına tepki",
-  "flaş iddia okan buruk marios iliopoulostan özür diledi",
-  "usta bestekar erol sayan son yolculuğuna uğurlandı",
-  "birçok ilde okullarda kar tatili",
   "beşiktaşlı yıldıza burak yılmaz kancası çorum fkya istiyor",
   "arda turanın takımı shakhtar donetsk devler liginde kazandı",
   "eğitime kar engeli çok sayıda il ve ilçede okullar tatil",
@@ -4220,6 +4216,10 @@
   "rusya savunma bakanlığı ukraynanın enerji ve ulaşım altyapı tesisleri vuruldu",
   "kar yağışı kurtları yerleşim yerlerine indirdi 5 şehirde kurt sürüleri kameralara yansıdı",
   "yaban hayvanlarının kentlere inmesinin nedeni kolay yiyecek arayışı",
-  "ayağı kesilme riskiyle karşı karşıyaydı mikrocerrahiyle yeniden yürüdü"
+  "ayağı kesilme riskiyle karşı karşıyaydı mikrocerrahiyle yeniden yürüdü",
+  "tolun f geriye döndü hedefi tam isabetle vurdu",
+  "cumhurbaşkanı erdoğan yarın abdye gidiyor gündemde f35 ve caatsa var",
+  "fatih tekke içini döktü trabzonda sel olsa benden biliyorlar",
+  "kayseride kayalıklardan düşerek donma tehlikesi geçiren şahsı ekipler kurtardı"
  ]
 }
