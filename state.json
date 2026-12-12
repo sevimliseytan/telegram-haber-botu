@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/devlet-bahceliden-saglik-durumuyla-ilgili-aciklama-h1590099",
-   "https://www.ensonhaber.com/alman-polisi-yanlis-yonlendirdi-besiktas-stada-25-dakika-gec-geldi-h1590100",
-   "https://www.ensonhaber.com/euroleaguede-turk-derbisi-fenerbahce-anadolu-efesi-yendi-h1590101",
    "https://www.ensonhaber.com/mustafa-eskihellac-ilk-8-icin-avantajli-durumdayiz-h1590102",
    "https://www.ensonhaber.com/suc-orgutu-uyesi-sirbistandan-turkiyeye-iade-edildi-h1590103",
    "https://www.ensonhaber.com/samet-akaydin-trabzonspor-formasi-herkese-nasip-olmuyor-h1590104",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/fenerbahce-sungurlu-belediyespora-sans-tanimadi-h1590591",
    "https://www.ensonhaber.com/botastan-istanbul-genclikspora-20-sayilik-fark-h1590592",
    "https://www.ensonhaber.com/eyupspor-galatasaray-macinin-ilk-11leri-43353-h1590593",
-   "https://www.ensonhaber.com/boluspor-icin-birlik-ve-beraberlik-cagrisi-h1590594"
+   "https://www.ensonhaber.com/boluspor-icin-birlik-ve-beraberlik-cagrisi-h1590594",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-besiktas-baskani-serdal-adaliyi-kabul-etti-h1590595",
+   "https://www.ensonhaber.com/eskisehir-anadolu-spor-faaliyetleri-kulubu-baskani-taylan-sahin-vefat-etti-h1590596",
+   "https://www.ensonhaber.com/alp-aksoy-adanada-formula-tutkunlariyla-bulustu-h1590597"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3683845-ust-uste-3-sezon-lig-yukselmislerdi-1-lig-ekibinden-secim-karari",
    "https://www.haber7.com/guncel/haber/3683846-meteorolojiden-22-il-icin-sari-kodlu-uyari-cok-sayida-ilde-kar-alarmi",
    "https://www.haber7.com/guncel/haber/3683847-saglik-bakani-memisoglu-malta-cumhuriyet-gunu-resepsiyonuna-katildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683848-turkiye-ve-avrupadan-is-dunyasi-temsilcileri-10-istanbul-ekonomi-zirvesinde-bulustu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek",
    "https://www.haber7.com/3sayfa/haber/3684311-tekirdagda-uyusturucu-operasyonu-37-gozalti",
    "https://www.haber7.com/kitap/haber/3684312-leventin-yazari-mustafa-orakci-tuncelide-ogrencilerle-bulustu",
-   "https://www.haber7.com/medya/haber/3684313-doktor-feridun-kunaktan-sifa-tarifleri"
+   "https://www.haber7.com/medya/haber/3684313-doktor-feridun-kunaktan-sifa-tarifleri",
+   "https://www.haber7.com/guncel/haber/3684316-irak-konusuluyordu-ingilizler-duyurdu-turkiye-s-400ler-icin-o-ulkeyle-anlasti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2128,7 +2128,6 @@
    "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261206/rusyada-60-buyuklugunde-deprem-1110842333.html",
    "https://anlatilaninotesi.com.tr/20261206/adanada-dogum-gunu-icin-havalanmisti-ucak-pervanesi-canindan-etti-1110842677.html",
    "https://anlatilaninotesi.com.tr/20261206/milli-yuzucu-emre-sakci-dunya-sampiyonu-oldu-turkiyeye-ilk-altin-madalya-geldi-1110843158.html",
    "https://anlatilaninotesi.com.tr/20261206/euro-2028-kura-cekimi-turkiyenin-rakipleri-belli-oluyor-1110843478.html",
@@ -2627,7 +2626,8 @@
    "https://anlatilaninotesi.com.tr/20261212/yapay-zeka-simdi-de-koku-uretiyor-tarif-edilen-kokulari-olusturabilecek-1110987036.html",
    "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html",
    "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html",
-   "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html"
+   "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html",
+   "https://anlatilaninotesi.com.tr/20261212/3-bin-yillik-uyku-aliskanliklari-incelendi-kusursuz-uyuma-cabasi-uykusuzluga-neden-olabilir-1110987635.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2729,13 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "muğlada camide tepki çeken olay kuranı kerim ateşe verildi",
-  "elazığda 147 iqlu mustafa kendi alfabesiyle yazıp okuyor",
-  "selin türkmenden dekolte açıklaması geld ben böyle bir şey demedim",
-  "canan kaftancıoğlu hakkında 1 yıl 2 ay hapis cezası kararı",
-  "bakan gürlekten batıya ısmarlama rapor tepkisi",
-  "rahmet ve bereket kapılarını aralayan gece üç ayların müjdecisi regaip kandili",
-  "trafik cezasında delil şartı 10 bin liralık yaptırım kaldırıldı",
   "35 metrelik yapay zeka destekli insansı robot türk mühendislerin imzasını taşıyor",
   "ab kümes hayvanlarının kafeste yetiştirilmesini yasaklamaya hazırlanıyor",
   "oğlum bak git videosuyla tanınmıştı o gencin son hali ortaya çıktı",
@@ -4228,6 +4221,13 @@
   "boluspor için birlik ve beraberlik çağrısı",
   "cumhurbaşkanı erdoğan beşiktaş başkanı serdal adalıyı kabul etti",
   "eskişehir anadolu spor faaliyetleri kulübü başkanı taylan şahin vefat etti",
-  "dmitriyev stephen miller trumpın batı medeniyetini korumasına yardımcı oluyor"
+  "dmitriyev stephen miller trumpın batı medeniyetini korumasına yardımcı oluyor",
+  "irak konuşuluyordu ingilizler duyurdu türkiye s400ler için o ülkeyle anlaştı",
+  "gündüz gece tekirdağ şarköyden renkli görüntülerle kanal 7de",
+  "eyüpsporgalatasaray ilk 11ler belli oldu",
+  "alp aksoy adanada formula tutkunlarıyla buluştu",
+  "boluda pazarın en küçük tezgahtarı okul harçlığını alın teriyle kazanıyor",
+  "3 bin yıllık uyku alışkanlıkları incelendi kusursuz uyuma çabası uykusuzluğa neden olabilir",
+  "belçikada hükümet bütçe anlaşmazlığı nedeniyle düştü kral istifayı kabul etti"
  ]
 }
