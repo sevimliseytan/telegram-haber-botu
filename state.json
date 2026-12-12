@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683749-arda-turanin-yildizlari-shakhtara-100-milyon-euro-kazandirabilir",
    "https://spor.haber7.com/super-lig/haber/3683750-goztepe-iceride-ve-disarida-siyahla-beyaz-gibi",
    "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-tukettiginizde-faydalari-saymakla-bitmiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-faiz-kararini-acikladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684208-israil-saldirilarinda-yaralanan-filistinli-annenin-karnindaki-bebek-kurtarildi",
    "https://www.haber7.com/dunya/haber/3684211-petrol-kavgasi-ingiltere-ve-arjantin-birbirine-girdi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684212-fenerbahce-yollarini-ayirmisti-dirk-kuyt-ilk-macinda-tarihe-gecti",
-   "https://www.haber7.com/dunya/haber/3684213-brezilyada-kamyonun-kabini-dorsesinden-ayrilarak-one-devrildi"
+   "https://www.haber7.com/dunya/haber/3684213-brezilyada-kamyonun-kabini-dorsesinden-ayrilarak-one-devrildi",
+   "https://www.haber7.com/dunya/haber/3684214-ingiliz-mahkemesinden-fetocu-akin-ipeke-agir-darbe-turkiye-lehine-karar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2121,8 +2121,6 @@
    "https://www.mynet.com/magazin/dizisi-final-yapmadan-teklif-ustune-teklif-yagdi-eylul-lize-kandemir-kararini-verdi-130100608830"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/fransiz-siyasetci-melenchon--israilin-ulkedeki-yerel-secimlere-mudahalesine-karsi-hicbir-sey-1110835126.html",
-   "https://anlatilaninotesi.com.tr/20261205/elon-muskin-babasi-errol-musk-hastaneye-kaldirildi-ilk-aciklama-geldi-1110835275.html",
    "https://anlatilaninotesi.com.tr/20261205/arakci-abd-ile-diplomasi-ve-anlasma-yolu-hala-acik-1110835411.html",
    "https://anlatilaninotesi.com.tr/20261205/istanbul-valiligi-uyardi-yarindan-itibaren-soguk-hava-ve-kar-yagisi-etkili-olacak-1110835559.html",
    "https://anlatilaninotesi.com.tr/20261205/pakistanda-maden-sahasina-saldiri-8-kisi-oldu-rehineler-kurtarildi-1110836079.html",
@@ -2620,7 +2618,9 @@
    "https://anlatilaninotesi.com.tr/20261212/kubadan-abdye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-1110980647.html",
    "https://anlatilaninotesi.com.tr/20261212/bakanlik-duyurdu-dogal-gaz-tuketim-destegi-birim-tutarlari-yuzde-160-artirildi-1110980803.html",
    "https://anlatilaninotesi.com.tr/20261212/turkiyede-her-3-kisiden-2si-dinlenirken-bile-kendini-suclu-hissediyor-yarini-dusunurken-bugunu-1110942506.html",
-   "https://anlatilaninotesi.com.tr/20261212/abdnin-ortadoguda-uyguladigi-israil-lehine-askeri-ustunluk-politikasi-turkiyeyi-nasil-etkiliyor-1110966633.html"
+   "https://anlatilaninotesi.com.tr/20261212/abdnin-ortadoguda-uyguladigi-israil-lehine-askeri-ustunluk-politikasi-turkiyeyi-nasil-etkiliyor-1110966633.html",
+   "https://anlatilaninotesi.com.tr/20261212/dunyanin-en-yasli-insani-ethel-caterham-117-yasinda-hayatini-kaybetti-1110981309.html",
+   "https://anlatilaninotesi.com.tr/20261212/20-yildan-fazla-hapis-cezasi-olan-firari-estetik-yaptirirken-yakalandi-1110981488.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2721,9 +2721,6 @@
   ]
  },
  "recent_titles": [
-  "samsunda silahlı saldırı 1 yaralı",
-  "hakan demirden rytas vilnius maçı değerlendirmesi",
-  "siyaset kulisinde yeni iddia bir büyükşehir daha ak partiye katılacak",
   "elazığda psikolojim bozuldu diyen otobüs şoförü aracı bırakıp indi",
   "manisada darbedilen yaşlı adam can verdi",
   "söke 3 asliye hukuk mahkemesi hakimliği",
@@ -4220,6 +4217,9 @@
   "brezilyada kamyonun kabini dorsesinden ayrılarak öne devrildi",
   "giresunda vatandaşlar el birliğiyle yolu kapatan tırın dorsesini itti",
   "istanbulda araçta kanlı hesaplaşma 21 yaşındaki gencin yardım istediği anlar kamerada",
-  "abdnin ortadoğuda uyguladığı israil lehine askeri üstünlük politikası türkiyeyi nasıl etkiliyor"
+  "abdnin ortadoğuda uyguladığı israil lehine askeri üstünlük politikası türkiyeyi nasıl etkiliyor",
+  "ingiliz mahkemesinden fetöcü akın ipeke ağır darbe türkiye lehine karar",
+  "20 yıldan fazla hapis cezası olan firari estetik yaptırırken yakalandı",
+  "rusya dışişleri bakanlığından von der leyene sert tepki abyi sse dönüştürdü"
  ]
 }
