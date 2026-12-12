@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sebze-ve-meyve-ticaretinde-yeni-donem-hal-duzenlemesi-meclise-geliyor-h1589968",
-   "https://www.ensonhaber.com/nufusu-azalan-koyde-arsalari-277-liraya-sattilar-kapis-kapis-gitti-h1589969",
    "https://www.ensonhaber.com/singapurda-havalimanina-siber-saldiri-17-milyon-yolcunun-bilgileri-calindi-h1589970",
    "https://www.ensonhaber.com/boluda-buzlanma-nedeniyle-dusen-vatandas-basindan-yaralandi-h1589971",
    "https://www.ensonhaber.com/boluda-buz-tutan-yolda-dengesini-kaybedip-dusen-vatandas-hastanelik-oldu-h1589972",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kayseride-kayaliklardan-duserek-donma-tehlikesi-geciren-sahsi-ekipler-kurtardi-h1590459",
    "https://www.ensonhaber.com/sanliurfada-20-yil-hapisle-aranan-sahis-estetik-yaptirirken-yakalandi-h1590460",
    "https://www.ensonhaber.com/universiteyi-bitirip-koyune-dondu-dedesinin-incir-mirasini-markalastirdi-h1590461",
-   "https://www.ensonhaber.com/bilecikte-uyusturucu-operasyonu-46209-h1590462"
+   "https://www.ensonhaber.com/bilecikte-uyusturucu-operasyonu-46209-h1590462",
+   "https://www.ensonhaber.com/bursada-sobaya-dokulen-yag-patlamaya-neden-oldu-h1590463",
+   "https://www.ensonhaber.com/tolun-f-geriye-atista-turkiyede-bir-ilke-imza-atti-h1590464"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-meydan-okuyor-bagisikligi-kuvvetlendiriyor",
    "https://www.haber7.com/dunya/haber/3683743-putinden-hodri-meydan-oraya-silah-yigacagiz-atesle-oynamayin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683744-guneydogu-asyaya-turk-imzasi-roketsan-ile-viettel-group-guclerini-birlestirdi",
    "https://www.haber7.com/3sayfa/haber/3683745-yaya-gecidinde-feci-kaza-14-yasindaki-esatin-hayatini-kaybettigi-anlar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684204-kar-yagisi-kurtlari-yerlesim-yerlerine-indirdi-5-sehirde-kurt-suruleri-kameralara-yansidi",
    "https://www.haber7.com/teknoloji/haber/3684205-tolun-f-geriye-dondu-hedefi-tam-isabetle-vurdu",
    "https://www.haber7.com/guncel/haber/3684180-ayagi-kesilme-riskiyle-karsi-karsiyaydi-mikrocerrahiyle-yeniden-yurudu",
-   "https://www.haber7.com/teknoloji/haber/3684205-turkiyede-bir-ilk-f-16dan-atis-yapildi-geriye-dondu-hedefi-imha-etti"
+   "https://www.haber7.com/teknoloji/haber/3684205-turkiyede-bir-ilk-f-16dan-atis-yapildi-geriye-dondu-hedefi-imha-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684207-devlet-desteginde-yeni-tarife-belli-oldu-dogal-gaz-yardimi-artirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2121,7 +2121,6 @@
    "https://www.mynet.com/magazin/dizisi-final-yapmadan-teklif-ustune-teklif-yagdi-eylul-lize-kandemir-kararini-verdi-130100608830"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/suriye-cumhurbaskani-sara-bmde-golan-tepelerinin-suriye-topragi-olduguna-destek-veren-ulke-sayisi-1110834021.html",
    "https://anlatilaninotesi.com.tr/20261205/manchester-united-taraftarlari-kritik-mac-oncesi-takim-otobusunun-tesislerden-cikisini-engelledi-1110834413.html",
    "https://anlatilaninotesi.com.tr/20261205/rusya-savunma-bakanligi-ukraynanin-savunma-sanayisine-elektrik-saglayan-trafo-merkezleri-vuruldu-1110834725.html",
    "https://anlatilaninotesi.com.tr/20261205/fransiz-siyasetci-melenchon--israilin-ulkedeki-yerel-secimlere-mudahalesine-karsi-hicbir-sey-1110835126.html",
@@ -2620,7 +2619,8 @@
    "https://anlatilaninotesi.com.tr/20261212/sirbistanin-baskenti-belgradda-sanayi-bolgesinde-siddetli-patlama-1110980020.html",
    "https://anlatilaninotesi.com.tr/20261212/trump-ve-zelenskiy-arasinda-gergin-telefon-gorusmesi-1110980239.html",
    "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-ukraynanin-enerji-ve-ulasim-altyapi-tesisleri-vuruldu-1110980476.html",
-   "https://anlatilaninotesi.com.tr/20261212/kubadan-abdye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-1110980647.html"
+   "https://anlatilaninotesi.com.tr/20261212/kubadan-abdye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-1110980647.html",
+   "https://anlatilaninotesi.com.tr/20261212/bakanlik-duyurdu-dogal-gaz-tuketim-destegi-birim-tutarlari-yuzde-160-artirildi-1110980803.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2721,13 +2721,6 @@
   ]
  },
  "recent_titles": [
-  "bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
-  "fedin faiz kararı sonrası altında son durum",
-  "rubio bence bu rejim olmasaydı iran daha iyi durumda olurdu ancak bu bunun abdnin politikası olduğu anlamına gelmez",
-  "piyasalarda altın depremi sürpriz karar sonrası ibre tersine döndü",
-  "tofaş sahasında jl bourga mağlup oldu",
-  "adanada balıkçıların ağına erkek cesedi takıldı",
-  "trabzonspor rytas vilniusa kaybetti",
   "lask linz  fenerbahçe canli",
   "ankarada menfeze düşen otomobilin sürücüsü öldü",
   "spor toto jihostroj ceske budejoviceye mağlup oldu",
@@ -4220,6 +4213,13 @@
   "üniversiteyi bitirip köyüne döndü dedesinin incir mirasını markalaştırdı",
   "türkiyede bir ilk f16dan atış yapıldı geriye döndü hedefi imha etti",
   "bilecikte uyuşturucu operasyonu",
-  "bursada sobaya dökülen yağ patlamaya neden oldu"
+  "bursada sobaya dökülen yağ patlamaya neden oldu",
+  "devlet desteğinde yeni tarife belli oldu doğal gaz yardımı artırıldı",
+  "keşiş dağında bulut denizi mesaisi görenler hayran kalıyor",
+  "anthropicten uyarı yapay zeka insan kontrolünden çıkabilir",
+  "israil saldırılarında yaralanan filistinli annenin karnındaki bebek kurtarıldı",
+  "tolun f geriye atışta türkiyede bir ilke imza attı",
+  "fatih tekke trabzonspordan ayrılık nedenini ilk kez açıkladı",
+  "bakanlık duyurdu doğal gaz tüketim desteği birim tutarları yüzde 160 artırıldı"
  ]
 }
