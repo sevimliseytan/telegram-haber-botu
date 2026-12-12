@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/corumda-kardan-kapanan-44-koy-yolu-ulasima-acildi-h1590049",
-   "https://www.ensonhaber.com/kokina-cicegine-yazilacak-notlar-sevgiliye-arkadasa-ve-aileye-en-guzel-kokina-mesajlari-h1590050",
    "https://www.ensonhaber.com/okul-hastane-ve-kamu-kurumlarinda-sarj-istasyonu-kurulabilecek-h1590052",
    "https://www.ensonhaber.com/abd-askeri-morganin-namaz-kildigi-anlar-h1590051",
    "https://www.ensonhaber.com/aydinda-25-milyon-lira-dolandirilmaktan-polis-kurtardi-h1590053",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sinopta-vatandasin-fiskiyeli-kar-eritme-yontemi-sosyal-medyada-ilgi-gordu-h1590541",
    "https://www.ensonhaber.com/sivasta-iki-otomobilin-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1590542",
    "https://www.ensonhaber.com/kasimpasanin-3-puan-hasreti-erzurumda-bitti-h1590543",
-   "https://www.ensonhaber.com/kemal-kilicdaroglu-kurultayin-adini-vefa-kurultayi-koyacagiz-h1590544"
+   "https://www.ensonhaber.com/kemal-kilicdaroglu-kurultayin-adini-vefa-kurultayi-koyacagiz-h1590544",
+   "https://www.ensonhaber.com/istanbulda-yolun-karsisina-gecmeye-calisan-yayalara-kamyonet-carpti-3-kisi-can-verdi-h1590545",
+   "https://www.ensonhaber.com/tekirdagda-uyusturucu-operasyonu-37-gozalti-h1590546"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683811-halati-kopan-yuk-asansoru-35-metreden-zemine-cakildi-dukkan-sahibi-yaralandi",
    "https://spor.haber7.com/galatasaray/haber/3683810-galatasarayda-kap-bildirimi-geldi-yonetici-istifa-etti",
    "https://spor.haber7.com/spor/haber/3683813-besiktasta-vincenzo-italianonun-dogum-gunu-kutlandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683814-almanya-ekonomisinde-toparlanma-yavasliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3684275-dunyanin-takip-ettigi-prestijli-etkinlikte-israil-ile-is-yapan-dev-sirketi-ele-verdi",
    "https://www.haber7.com/guncel/haber/3684276-bakan-ciftci-makam-yukseldikce-tevazu-yetki-arttikca-mesuliyet-artar",
    "https://www.haber7.com/3sayfa/haber/3684277-sivasta-iki-otomobil-carpisti-1-olu-6-yarali",
-   "https://www.haber7.com/saglik/haber/3684278-dunya-genelinde-hizla-yayiliyor-covid-19un-yeni-varyanti-ne-kadar-tehlikeli"
+   "https://www.haber7.com/saglik/haber/3684278-dunya-genelinde-hizla-yayiliyor-covid-19un-yeni-varyanti-ne-kadar-tehlikeli",
+   "https://www.haber7.com/3sayfa/haber/3684279-kamyonun-lastigi-bomba-gibi-patladi-2-arac-zarar-gordu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,9 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "devletin kalbine sızmışlar erdoğanı araştırmışlar masaktaki fetö ağı ifşa oldu",
-  "whatsappa sevindiren özellik geliyor rahat bir nefes aldıracak",
-  "faiz kararı trumpı çıldırttı ilk açıklama geldi elinden geleni yapıyor",
   "elektrikli araç satışları yüzde 11 artışla 226 milyona ulaştı",
   "donald trumpa yönelik azil girişimi engellendi",
   "istanbulda yangın paniği camdan sigara içerek izledi",
@@ -4228,6 +4225,9 @@
   "settar tanrıöğen kafasındaki çukurun nedenini anlattı genzimden kan geldi",
   "dünya genelinde hızla yayılıyor covid19un yeni varyantı ne kadar tehlikeli",
   "kemal kılıçdaroğlu kurultayın adını vefa kurultayı koyacağız",
-  "istanbulda yolun karşısına geçmeye çalışan yayalara kamyonet çarptı 3 kişi can verdi"
+  "istanbulda yolun karşısına geçmeye çalışan yayalara kamyonet çarptı 3 kişi can verdi",
+  "kamyonun lastiği bomba gibi patladı 2 araç zarar gördü",
+  "tekirdağda uyuşturucu operasyonu 37 gözaltı",
+  "zorlu türk dünyasının bütünleşmesi küresel dengeleri değiştirecek"
  ]
 }
