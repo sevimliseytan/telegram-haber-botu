@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/chpli-huseyin-yildiz-tbmmde-kalp-krizi-gecirdi-h1590082",
-   "https://www.ensonhaber.com/anthony-taylordan-dusan-vlahovicin-golu-icin-degerlendirme-iptal-edilmeliydi-h1590083",
-   "https://www.ensonhaber.com/regaip-kandili-camilerde-dualarla-idrak-edildi-h1590084",
    "https://www.ensonhaber.com/rizede-firari-katil-zanlisi-yakalandi-h1590085",
    "https://www.ensonhaber.com/aekten-okan-buruk-ve-galatasaray-aciklamasi-h1590086",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-regaip-kandili-mesaji-76177-h1590087",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/istanbulda-istinat-duvari-alarmi-10-apartman-tahliye-edildi-h1590574",
    "https://www.ensonhaber.com/voyager-1-yaklasik-bir-aylik-sessizligin-ardindan-yeniden-veri-gondermeye-basladi-h1590575",
    "https://www.ensonhaber.com/besiktasta-gaziantep-fk-mesaisi-basladi-h1590576",
-   "https://www.ensonhaber.com/fenerbahce-bordo-bandirma-deplasmaninda-kazandi-h1590577"
+   "https://www.ensonhaber.com/fenerbahce-bordo-bandirma-deplasmaninda-kazandi-h1590577",
+   "https://www.ensonhaber.com/istanbul-arnavutkoyde-oyun-oynayan-cocuklar-yangin-cikardi-1-kisi-hastaneye-kaldirildi-h1590578",
+   "https://www.ensonhaber.com/kucukkoy-stadi-ve-genclik-merkezinin-temel-atma-toreni-gerceklesti-h1590579",
+   "https://www.ensonhaber.com/bursada-8-kisinin-yaralandigi-kaza-anlari-kamerada-h1590580"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683836-putinden-yeni-tehdit-karsilik-verecegiz-ustelik-bu-kuresel-olcekte-olacak",
    "https://www.haber7.com/guncel/haber/3683838-chpli-milletvekili-tbmmde-kalp-krizi-gecirdi-hastaneye-kaldirildi",
    "https://www.haber7.com/guncel/haber/3683837-iletisim-baskani-durandan-regaib-kandili-mesaji",
    "https://ekonomi.haber7.com/ekonomi/haber/3683839-eyyup-kadir-inan-izmir-is-dunyasi-temsilcilerini-ak-parti-genel-merkezinde-agirladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-salep-keyfi-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684303-kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi",
    "https://www.haber7.com/guncel/haber/3684304-baskan-ugur-ibrahim-altaydan-cinde-kuresel-cagri",
-   "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-eskafede-salep-sezonu-acildi"
+   "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-eskafede-salep-sezonu-acildi",
+   "https://spor.haber7.com/besiktas/haber/3684305-besiktasin-santrforu-super-lig-ekibiyle-anlasti-devre-arasinda-gidiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2128,7 +2128,6 @@
    "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261206/istanbulda-genelinde-kar-yagisi-basladi-iki-kritik-gune-dikkat-1110841959.html",
    "https://anlatilaninotesi.com.tr/20261206/fransadan-margarita-simonyan-ve-rtnin-telegram-kanallarina-erisim-engeli-1110842201.html",
    "https://anlatilaninotesi.com.tr/20261206/rusyada-60-buyuklugunde-deprem-1110842333.html",
    "https://anlatilaninotesi.com.tr/20261206/adanada-dogum-gunu-icin-havalanmisti-ucak-pervanesi-canindan-etti-1110842677.html",
@@ -2627,7 +2626,8 @@
    "https://anlatilaninotesi.com.tr/20261212/yapay-zekanin-cozemedigi-3-buyuk-matematik-problemi-birini-cozene-1-milyon-dolar-verilecek-1110986459.html",
    "https://anlatilaninotesi.com.tr/20261212/sosyal-medyadan-bekir-bozdagin-hatirasina-hakaret-ettigi-iddia-edilen-bir-kisi-tutuklandi-1110986872.html",
    "https://anlatilaninotesi.com.tr/20261212/yapay-zeka-simdi-de-koku-uretiyor-tarif-edilen-kokulari-olusturabilecek-1110987036.html",
-   "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html"
+   "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html",
+   "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2729,13 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğandan insan hakları günü mesajı",
-  "volkswagende kriz büyüyor 7 bin 500 kişi daha işten çıkarılacak fabrikalar riskte",
-  "türkiyenin gelir haritası istanbul zirvede doğu illeri geride",
-  "şırnakta 112 görevlisinin telefondaki yönlendirmesi 8 aylık bebeğin hayatını kurtardı",
-  "boluda traktörün arkasına bağladıkları lastiklerle gece boyu karın tadını çıkardılar",
-  "meteoroloji şehir şehir paylaşıp saat verdi 16 ilde sağanak 9 ilde kar yağışı var",
-  "chpde kurultay hazırlığı önceliğimiz kılıçdaroğlunun itibarını iade etmek",
   "abdde dehşete düşüren görüntüler polisin üzerine yanıcı madde dökerek ateşe verdi",
   "anderson talisca fenerbahçeyi pişman etmeye devam ediyor",
   "rıza çalımbay geri dönüyor yeni adresi yurt dışı olabilir",
@@ -4228,6 +4221,13 @@
   "abd başkan yardımcısı vanceten abd için devrim uyarısı bu sorunları çözmezsek devrim yaşanacak",
   "esenlerde soğuk havaya sıcak çözüm eskafede salep sezonu açıldı",
   "fenerbahçe bordo bandırma deplasmanında kazandı",
-  "küçükköy stadı ve gençlik merkezinin temel atma töreni gerçekleşti"
+  "küçükköy stadı ve gençlik merkezinin temel atma töreni gerçekleşti",
+  "beşiktaşın santrforu süper lig ekibiyle anlaştı devre arasında gidiyor",
+  "mardinde aynı tarla 5inci kez kundaklandı",
+  "silivride haber alınamayan kişi evde ölü bulundu",
+  "bursada 8 kişinin yaralandığı kaza anları kamerada",
+  "fatih karagümrük sivassporu iki golle geçti",
+  "ankara keçiörengücüne mardin 1969 spor karşısında tek gol yetti",
+  "bitliste çatıdan kopan tonlarca kar faciaya neden oluyordu"
  ]
 }
