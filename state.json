@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dunyanin-en-iyi-50-ogretmenlerinden-biri-ferda-ogretmen-ogrencilerinin-gururu-oldu-h1589950",
-   "https://www.ensonhaber.com/batmanda-minibuste-hirsizlik-yapan-supheli-tutuklandi-h1589951",
    "https://www.ensonhaber.com/balikesirde-esim-intihar-etti-dedi-gercek-baska-cikti-h1589952",
    "https://www.ensonhaber.com/turkiyede-2026nin-en-cok-indirilen-uygulamalari-belli-oldu-h1589953",
    "https://www.ensonhaber.com/turk-el-sanatlari-102-milyar-dolarlik-ihracat-geliri-sagladi-h1589954",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/ahmet-cakar-okan-buruk-bir-taklaci-guvercindir-h1590441",
    "https://www.ensonhaber.com/dunyanin-en-yasli-insani-ethel-caterham-117-yasinda-hayatini-kaybetti-h1590442",
    "https://www.ensonhaber.com/aksarayda-kocasinin-evini-atese-verdi-20-kisi-mahsur-kaldi-7-kisi-hastanede-h1590443",
-   "https://www.ensonhaber.com/ismail-kartal-kandil-gecesi-camide-goruntulendi-h1590444"
+   "https://www.ensonhaber.com/ismail-kartal-kandil-gecesi-camide-goruntulendi-h1590444",
+   "https://www.ensonhaber.com/polonya-alkol-reklamlarini-ve-gece-satisini-yasakliyor-h1590445",
+   "https://www.ensonhaber.com/ispartada-refuje-carpan-otomobil-ters-dondu-3-yarali-h1590446"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683728-11-gun-ceoluk-yapti-20-milyon-dolar-kazandi",
    "https://www.haber7.com/guncel/haber/3683729-sabiha-gokcen-havalimanindaki-ucak-kazasinda-pilotlara-istenen-ceza-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683730-sosyal-guvenlik-sisteminin-gelecegi-icin-bagimsiz-denetim-talebi",
    "https://www.haber7.com/guncel/haber/3683732-kucukcekmecede-yol-verme-kavgasinda-bicak-cekti-servisin-lastigini-boyle-kesti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684182-sgk-saglik-hizmetlerinde-kurallari-degistirdi-karar-resmi-gazetede",
    "https://www.haber7.com/dunya/haber/3684183-tayvanda-hemzemin-gecitte-tren-kazasi-1-olu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684182-tahlilden-ameliyata-klipsten-banda-sgk-saglik-hizmetlerinde-kurallari-degistirdi",
-   "https://spor.haber7.com/diger-branslar/haber/3684184-dunyanin-10-yildir-bekledigi-mac-oynandi-anthony-joshua-tyson-fruyyi-devirdi"
+   "https://spor.haber7.com/diger-branslar/haber/3684184-dunyanin-10-yildir-bekledigi-mac-oynandi-anthony-joshua-tyson-fruyyi-devirdi",
+   "https://www.haber7.com/guncel/haber/3684185-doha-dohuk-ve-tahran-forumlari-yeni-orta-dogu-mu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2720,9 +2720,6 @@
   ]
  },
  "recent_titles": [
-  "ziraat bankkart montpelliere set vermedi",
-  "rubiodan zelenskiyye abdyi eleştirmeme çağrısı",
-  "bakan gürlek açıkladı 26 yıl önce öldürülen çağla tuğaltay cinayetine ilişkin soruşturmada gözaltı sayısı 7ye yükseldi",
   "soğuk ve yağışlı havada depresyon riski artıyor işte yapılması gerekenler",
   "bakan akın gürlekten son dakika açıklaması 223 şüpheli hakkında tutuklama kararı",
   "lubos kozel trabzonsporun kalitesinin ve gücünün farkındayız",
@@ -4219,6 +4216,9 @@
   "aksarayda kocasının evini ateşe verdi 20 kişi mahsur kaldı 7 kişi hastanede",
   "ismail kartal kandil gecesi camide görüntülendi",
   "mazhar alansonun son hali gündem oldu yıllar acımamış",
-  "sırbistanın başkenti belgradda sanayi bölgesinde şiddetli patlama"
+  "sırbistanın başkenti belgradda sanayi bölgesinde şiddetli patlama",
+  "doha dohuk ve tahran forumları yeni orta doğu mu",
+  "kayalıklardan düşerek yaralandı soğukta ölümle burun buruna geldi",
+  "ispartada refüje çarpan otomobil ters döndü 3 yaralı"
  ]
 }
