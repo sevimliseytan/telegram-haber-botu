@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/avustralyada-sosyal-medya-yasaginda-birinci-yil-cocuklarin-yuzde-81i-kullaniyor-h1589926",
-   "https://www.ensonhaber.com/afrikada-sivillerin-temel-haklari-tehdit-altinda-h1589927",
    "https://www.ensonhaber.com/konya-cevre-yolunun-161-kilometrelik-kesimi-bugun-trafige-aciliyor-h1589928",
    "https://www.ensonhaber.com/batmanda-iki-kez-hirsizlik-yapan-supheli-ucuncuyu-yapamadan-yakayi-ele-verdi-h1589929",
    "https://www.ensonhaber.com/asal-arastirma-sordu-asgari-ucret-ne-kadar-olmali-34658-h1589930",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/trumptan-yapay-zekanin-siber-guvenlikte-kullanilmasina-yonelik-yeni-adim-h1590417",
    "https://www.ensonhaber.com/istanbulda-defin-oncesi-mezardan-kovalarca-su-cektiler-h1590418",
    "https://www.ensonhaber.com/burak-yilmaza-basin-toplantisinda-protesto-neye-ugradigini-sasirdi-h1590419",
-   "https://www.ensonhaber.com/borsa-ve-altin-geriledi-dolar-ibreyi-yukari-cevirdi-h1590420"
+   "https://www.ensonhaber.com/borsa-ve-altin-geriledi-dolar-ibreyi-yukari-cevirdi-h1590420",
+   "https://www.ensonhaber.com/abdde-siber-saldiri-alarmi-maryland-eyaletinde-acil-durum-ilan-edildi-h1590421",
+   "https://www.ensonhaber.com/ask-iddialari-vardi-hadiseden-dikkat-ceken-torreira-paylasimi-h1590422"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/saglik/haber/3683707-kis-aylarinda-eklem-agrilarini-soguga-baglayip-gecistirmeyin",
    "https://www.haber7.com/guncel/haber/3683703-son-dakika-msbden-s-400-uyarisi-f-35-f-16-ve-caatsa-yaptirimlarinda-son-durum-ne",
    "https://ekonomi.haber7.com/ekonomi/haber/3683708-altin-fiyatlarinda-ezber-bozan-tahmin-yil-sonu-ve-2027-hedefi-belli-oldu",
    "https://www.haber7.com/yasam/haber/3683709-dogaya-saldigi-bildircin-saniyeler-sonra-kediye-yem-oldu-o-anlar-kamerada",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684155-izngiliz-gazetesi-yazdi-baskan-erdogan-istedi-trump-vazgecti-mossadin-plani-bozuldu",
    "https://www.haber7.com/dunya/haber/3684155-ingiliz-gazetesi-yazdi-baskan-erdogan-istedi-trump-vazgecti-mossadin-plani-bozuldu",
    "https://www.haber7.com/medya/haber/3684156-tbmm-gundemine-tasindi-gazetecilere-yesil-pasaport-cagrisi",
-   "https://www.haber7.com/guncel/haber/3684157-uskudarda-kiz-ogrenci-yurdunda-yangin"
+   "https://www.haber7.com/guncel/haber/3684157-uskudarda-kiz-ogrenci-yurdunda-yangin",
+   "https://spor.haber7.com/super-lig/haber/3684166-lider-deplasmanda-sahaya-cikiyor-eyupspor-galatasaray-muhtemel-11ler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2717,14 +2717,6 @@
   ]
  },
  "recent_titles": [
-  "thomas reis adım adım ilerlemeyi tercih ediyorum",
-  "üç aylar başlıyor regaip kandili ne zaman",
-  "ernest muçiden avrupada final mesajı birbirimize inanıyoruz",
-  "iletişim bilimci fırat batının söylemleri yalancı çoban hikâyesine dönüştü",
-  "gta 6yı tüm ülkede yasakladılar cezası 20 bin dolar sebebi beğeni topladı",
-  "küveti su yerine petrolle dolduruyorlar 10 dakika durup duş alıyorlar",
-  "gta 6yı tüm ülkede yasakladılar cezası 20 bin dolar",
-  "cumhurbaşkanı erdoğandan iki önemli telefon görüşmesi",
   "zaharova abnin ukraynada cephe hattının donurulması önerileri kalıcı barış getirmez",
   "ticaret bakanlığı 11 ayda 440 binden fazla firma ve 516 milyon ürün denetledi",
   "abd kongresinde hükümetin kapanmasını önlemek için kısa vadeli bütçe tasarıları sunuldu",
@@ -4216,6 +4208,14 @@
   "istanbulda defin öncesi mezardan kovalarca su çektiler",
   "burak yılmaza basın toplantısında protesto neye uğradığını şaşırdı",
   "borsa ve altın geriledi dolar ibreyi yukarı çevirdi",
-  "abdde siber saldırı alarmı maryland eyaletinde acil durum ilan edildi"
+  "abdde siber saldırı alarmı maryland eyaletinde acil durum ilan edildi",
+  "lider deplasmanda sahaya çıkıyor eyüpsporgalatasaray muhtemel 11ler",
+  "sırbistanda büyük patlama başkent belgrad sarsıldı",
+  "irandan tasarruf hamlesi devlet kurumları tatil edildi",
+  "şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
+  "gram altın güne nasıl başladı yatırımcılar dikkat",
+  "aşk iddiaları vardı hadiseden dikkat çeken torreira paylaşımı",
+  "kübadan abdye rest egemenliğimizi ve ülkemizi teslim etmeyeceğiz",
+  "bayat ekmekleri çöpe attırmayacak pratik kahvaltılık tarif"
  ]
 }
