@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milli-dayanisma-komisyonu-toplandi-h1589994",
    "https://www.ensonhaber.com/openai-chatgptnin-elektrik-ve-su-tuketimini-acikladi-h1589995",
    "https://www.ensonhaber.com/guney-korede-sinavda-yapay-zekayla-kopya-cekene-10-yil-sinav-yasagi-h1589996",
    "https://www.ensonhaber.com/psikolog-tuna-tuner-cocugun-sana-saygi-duymuyorsa-aynaya-bak-h1589997",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/alparslan-bayraktar-gabardan-ekonomiye-63-milyar-dolarlik-katki-saglandi-h1590485",
    "https://www.ensonhaber.com/2027ye-herkesten-once-girecekler-arada-11-saat-fark-var-h1590486",
    "https://www.ensonhaber.com/manisada-caldiklari-aracin-yakiti-bitince-yolda-biraktilar-1-tutuklama-h1590487",
-   "https://www.ensonhaber.com/turkiye-abddeki-islam-merkezine-yonelik-saldiriyi-kinadi-h1590488"
+   "https://www.ensonhaber.com/turkiye-abddeki-islam-merkezine-yonelik-saldiriyi-kinadi-h1590488",
+   "https://www.ensonhaber.com/donald-trump-duyurdu-rusya-ile-ukrayna-gecici-ateskes-konusunda-anlasti-h1590489"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683766-merkez-bankasi-rezervleri-aciklandi",
-   "https://www.haber7.com/guncel/haber/3683767-iki-ili-birbirine-baglayan-kara-yolunda-heyelan-ulasim-durdu",
-   "https://www.haber7.com/guncel/haber/3683768-bakan-ciftci-acikladi-bu-yil-icerisinde-45-ulkeden-874-suclunun-iadesi-saglandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683769-sanayi-uretiminde-yukselis-suruyor-bakan-kacir-ekim-rakamlarini-duyurdu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683770-aston-villa-unai-emery-ile-uzatti",
    "https://www.haber7.com/guncel/haber/3683771-koordinasyon-kurulu-ucuncu-toplantisini-gerceklestirdi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684231-istanbul-ekonomi-zirvesinde-kuresel-isbirliginin-gelecegi-konusuldu",
    "https://spor.haber7.com/galatasaray/haber/3684232-galatasarayda-leroy-sane-dibi-gordu",
    "https://www.haber7.com/guncel/haber/3684233-kar-kalinligi-1-metreye-yaklasti-koyluler-seferber-oldular",
-   "https://www.haber7.com/guncel/haber/3684234-lokantada-korku-dolu-anlar-nefes-alamayan-cocuga-heimlich-manevrasi-kamerada"
+   "https://www.haber7.com/guncel/haber/3684234-lokantada-korku-dolu-anlar-nefes-alamayan-cocuga-heimlich-manevrasi-kamerada",
+   "https://www.haber7.com/seyahat/haber/3684235-hermesin-binlerce-yillik-liriyle-antik-cagin-ezgileri-klarosta-yeniden-yankilandi",
+   "https://www.haber7.com/yasam/haber/3684237-yesilay-ve-ulku-ocaklarindan-genclere-bagimlilik-egitimi",
+   "https://www.haber7.com/guncel/haber/3684236-manisada-kahreden-kaza-kendi-olumlerini-kaydettiler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2722,9 +2722,6 @@
   ]
  },
  "recent_titles": [
-  "emre belözoğlu sinirlendi bana öğretmeyin işimi",
-  "abdde hükümetin kapanmasını önlemeye yönelik ilk adım 19 marta kadar finansman sağlayan tasarı kabul edildi",
-  "abd başkanı trumptan fede faiz indirimi çağrısı",
   "guendouzi çok büyük bir hayal kırıklığı yaşıyoruz",
   "akdenizde 43 büyüklüğünde deprem",
   "ankarada kereste palet fabrikasında yangın",
@@ -4221,6 +4218,9 @@
   "yeşilay ve ülkü ocaklarından gençlere bağımlılık eğitimi",
   "manisada kahreden kaza kendi ölümlerini kaydettiler",
   "türkiye abddeki islam merkezine yönelik saldırıyı kınadı",
-  "elektrikli araç sahiplerini ilgilendiriyor kamu kurumları ve ortak alanlara şarj istasyonu geliyor"
+  "elektrikli araç sahiplerini ilgilendiriyor kamu kurumları ve ortak alanlara şarj istasyonu geliyor",
+  "donald trump duyurdu rusya ile ukrayna geçici ateşkes konusunda anlaştı",
+  "ömer çelikten abddeki cami saldırısına ve israilin suriyedeki askeri faaliyetlerine tepki",
+  "yerli yapay zeka bilge kullanıma açıldı isimleri aynı biri 799 tlye üyelik satıyor"
  ]
 }
