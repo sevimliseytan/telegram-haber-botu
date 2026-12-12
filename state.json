@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/galatasaray-eyupspor-maci-hazirliklarina-basladi-89988-h1590094",
-   "https://www.ensonhaber.com/bayer-leverkusen-besiktas-macinin-ilk-11leri-h1590095",
    "https://www.ensonhaber.com/iran-duyurdu-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-h1590096",
    "https://www.ensonhaber.com/trabzonsporda-muhammed-salah-onlemi-h1590097",
    "https://www.ensonhaber.com/abd-baskani-trump-kurtlerden-memnun-degilim-h1590098",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/turkiye-s-400-hava-savunma-sistemlerini-endonezyaya-satiyor-h1590586",
    "https://www.ensonhaber.com/gebze-belediyespor-altekma-karsisinda-zorlanmadi-h1590587",
    "https://www.ensonhaber.com/mersinde-yasli-kadinin-oldugu-kaza-anlari-kamerada-h1590588",
-   "https://www.ensonhaber.com/fenerbahce-cbk-mersini-yendi-97336-h1590589"
+   "https://www.ensonhaber.com/fenerbahce-cbk-mersini-yendi-97336-h1590589",
+   "https://www.ensonhaber.com/bursada-piknik-tupu-patladi-3-evin-catisi-zarar-gordu-h1590590",
+   "https://www.ensonhaber.com/fenerbahce-sungurlu-belediyespora-sans-tanimadi-h1590591"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683842-ingilterede-basbakan-ile-muhalefet-arasinda-bbc-restlesmesi",
-   "https://www.haber7.com/guncel/haber/3683843-bakan-memisoglu-saglikli-cocuk-saglikli-gelecek-etkinligine-katildi",
-   "https://spor.haber7.com/birinci-lig/haber/3683844-yarida-kalan-1-lig-maci-2-ay-sonra-devam-etti-2-0dan-donup-3-2-kazandilar",
    "https://www.haber7.com/guncel/haber/3683831-ankara-ve-eskisehirde-yarin-okullar-tatil-edildi",
    "https://spor.haber7.com/ikinci-lig/haber/3683845-ust-uste-3-sezon-lig-yukselmislerdi-1-lig-ekibinden-secim-karari",
    "https://www.haber7.com/guncel/haber/3683846-meteorolojiden-22-il-icin-sari-kodlu-uyari-cok-sayida-ilde-kar-alarmi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684307-silivride-haber-alinamayan-kisi-evde-olu-bulundu",
    "https://www.haber7.com/yasam/haber/3684308-deprem-bolgesindeki-genclere-umut-olan-kardesim-ol-projesi-sanliurfada-tanitildi",
    "https://www.haber7.com/dunya/haber/3684309-son-dakika-belcikada-hukumet-dustu-basbakanin-istifasi-kabul-edildi",
-   "https://www.haber7.com/guncel/haber/3684310-iyi-parti-milletvekili-lutfu-turkkanin-fabrikasi-muhurlendi"
+   "https://www.haber7.com/guncel/haber/3684310-iyi-parti-milletvekili-lutfu-turkkanin-fabrikasi-muhurlendi",
+   "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek",
+   "https://www.haber7.com/3sayfa/haber/3684311-tekirdagda-uyusturucu-operasyonu-37-gozalti",
+   "https://www.haber7.com/kitap/haber/3684312-leventin-yazari-mustafa-orakci-tuncelide-ogrencilerle-bulustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,10 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "reha beyoğlunun dövdüğü çocuk o anları anlattı pencereden atlayıp suratımı tekmeledi",
-  "koruma altındaki yaban keçilerini vurdular kaçak avcılara 25 milyon para cezası",
-  "türkiye ile nijer arasındaki stratejik işbirliği derinleşiyor",
-  "dünyanın en iyi 50 öğretmeni arasına giren ferda öğretmen öğrencilerinin gururu oldu",
   "doğu perinçekten asgari ücret yorumu",
   "abdde işsizlik yardımı sistemlerine siber saldırı",
   "1300 yıllık batıktan bizans hazinesi çıktı 600 gram altın saydılar",
@@ -4228,6 +4224,10 @@
   "iyi parti milletvekili lütfü türkkanın fabrikası mühürlendi",
   "istanbulun burnunun dibinde köye yerleşene 1 milyon lira verilecek",
   "fenerbahçe çbk mersini yendi",
-  "bursada piknik tüpü patladı 3 evin çatısı zarar gördü"
+  "bursada piknik tüpü patladı 3 evin çatısı zarar gördü",
+  "leventin yazarı mustafa orakçı tuncelide öğrencilerle buluştu",
+  "fenerbahçe sungurlu belediyespora şans tanımadı",
+  "botaştan istanbul gençlikspora 20 sayılık fark",
+  "eyüpspor  galatasaray maçının ilk 11leri"
  ]
 }
