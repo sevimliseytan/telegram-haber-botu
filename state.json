@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683853-icisleri-bakani-mustafa-ciftci-tbmmye-toggla-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683854-finans-devinden-2027-emtia-tahmini-altin-gumus-ve-petrol-ne-olacak",
    "https://www.haber7.com/guncel/haber/3683855-bakan-ciftciden-turkiye-azerbaycan-gurcistan-icisleri-bakanlari-toplantisi-paylasimi",
    "https://www.haber7.com/guncel/haber/3683856-cumhurbaskani-erdogandan-bozdag-ailesine-taziye-ziyareti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684319-istanbulda-bolgesel-guvenlik-zirvesi-erdogan-dolmabahcede-agirladi",
    "https://www.haber7.com/guncel/haber/3684320-dekan-penceden-5-endokrinoloji-gunlerinde-koruyucu-tip-mesaji",
    "https://spor.haber7.com/super-lig/haber/3684321-super-ligde-boyle-sans-gorulmedi-denecek-gol-yattigi-yerden-atti",
-   "https://spor.haber7.com/besiktas/haber/3684322-kartalin-bahti-kara-15-gunde-takimin-basina-gelmeyen-kalmadi"
+   "https://spor.haber7.com/besiktas/haber/3684322-kartalin-bahti-kara-15-gunde-takimin-basina-gelmeyen-kalmadi",
+   "https://www.haber7.com/dunya/haber/3684323-israilin-en-buyuk-tedarikcisiydi-tum-sehri-havaya-ucuran-patlama-olu-sayisi-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2128,8 +2128,6 @@
    "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261206/putin-hasimlarimiz-rusyayi-ezmeye-calisiyor-bu-asla-olmadi-ve-olmayacak-1110844166.html",
-   "https://anlatilaninotesi.com.tr/20261206/omer-baba-karakteriyle-hafizalara-kazinmisti-emin-olcay-kalp-krizi-gecirdi-1110844351.html",
    "https://anlatilaninotesi.com.tr/20261206/le-penden-avrupaya-rusya-ile-diyalog-cagrisi-masadan-kacmak-kitayi-etkisizlestiriyor-1110844515.html",
    "https://anlatilaninotesi.com.tr/20261206/yenilmezlik-sadece-beyaz-perdede-abdnin-250-yillik-geri-cekilme-tarihi-1110429446.html",
    "https://anlatilaninotesi.com.tr/20261206/25-yilda-tarihi-yukselis-turkiye-turizmde-dunya-devlerini-geride-birakti-1110844646.html",
@@ -2627,7 +2625,9 @@
    "https://anlatilaninotesi.com.tr/20261212/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-kral-istifayi-kabul-etti-1110988282.html",
    "https://anlatilaninotesi.com.tr/20261212/unlulere-yonelik-uyusturucu-sorusturmasinda-gozaltina-alinmisti-unlu-sunucu-murat-ceylanin-test-1110988614.html",
    "https://anlatilaninotesi.com.tr/20261212/ingilterede-zorunlu-askerlik-yeniden-gundemde-basbakan-burnham-ihtimali-dislamadi-1110988729.html",
-   "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-kievde-trafo-merkezi-vuruldu-1110989028.html"
+   "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-kievde-trafo-merkezi-vuruldu-1110989028.html",
+   "https://anlatilaninotesi.com.tr/20261212/gurcistanda-tasiyici-annelik-tamamen-yasaklandi-alti-yildan-sekiz-yila-kadar-hapis-cezasi-1110988874.html",
+   "https://anlatilaninotesi.com.tr/20261212/istanbulda-yagmur-nedeniyle-trafik-yogunlugu-yuzde-85e-dayandi-1110989143.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2729,7 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "kış aylarında eklem ağrılarını soğuğa bağlayıp geçiştirmeyin",
   "altın fiyatlarında ezber bozan tahmin yıl sonu ve 2027 hedefi belli oldu",
   "doğaya saldığı bıldırcın saniyeler sonra kediye yem oldu o anlar kamerada",
   "almanya ordusunda kapsamlı dönüşüm 150 yeni askeri birlik kurulacak",
@@ -4228,6 +4227,7 @@
   "kartalın bahtı kara 15 günde takımın başına gelmeyen kalmadı",
   "rusya savunma bakanlığı kievde trafo merkezi vuruldu",
   "gürcistanda taşıyıcı annelik tamamen yasaklandı altı yıldan sekiz yıla kadar hapis cezası öngörülüyor",
-  "istanbulda yağmur nedeniyle trafik yoğunluğu yüzde 85e dayandı"
+  "istanbulda yağmur nedeniyle trafik yoğunluğu yüzde 85e dayandı",
+  "israilin en büyük tedarikçisiydi tüm şehri havaya uçuran patlama ölü sayısı açıklandı"
  ]
 }
