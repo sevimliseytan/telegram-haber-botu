@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rizede-firari-katil-zanlisi-yakalandi-h1590085",
-   "https://www.ensonhaber.com/aekten-okan-buruk-ve-galatasaray-aciklamasi-h1590086",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-regaip-kandili-mesaji-76177-h1590087",
-   "https://www.ensonhaber.com/mardinde-bir-sahis-elleri-bagli-ve-tavana-asili-halde-olu-bulundu-h1590088",
    "https://www.ensonhaber.com/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-h1590089",
    "https://www.ensonhaber.com/tedavi-icin-katara-gitmisti-rafael-leao-gelismesi-h1590090",
    "https://www.ensonhaber.com/hgsde-yeni-donem-sms-bildirimi-ve-tek-ekrandan-odeme-h1590091",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/fenerbahce-bordo-bandirma-deplasmaninda-kazandi-h1590577",
    "https://www.ensonhaber.com/istanbul-arnavutkoyde-oyun-oynayan-cocuklar-yangin-cikardi-1-kisi-hastaneye-kaldirildi-h1590578",
    "https://www.ensonhaber.com/kucukkoy-stadi-ve-genclik-merkezinin-temel-atma-toreni-gerceklesti-h1590579",
-   "https://www.ensonhaber.com/bursada-8-kisinin-yaralandigi-kaza-anlari-kamerada-h1590580"
+   "https://www.ensonhaber.com/bursada-8-kisinin-yaralandigi-kaza-anlari-kamerada-h1590580",
+   "https://www.ensonhaber.com/fatih-karagumruk-sivassporu-iki-golle-gecti-h1590581",
+   "https://www.ensonhaber.com/ankara-keciorengucune-mardin-1969-spor-karsisinda-tek-gol-yetti-h1590582",
+   "https://www.ensonhaber.com/bitliste-catidan-kopan-tonlarca-kar-faciaya-neden-oluyordu-h1590583",
+   "https://www.ensonhaber.com/sinopta-heyelan-koyu-yutuyor-koy-konagi-toprak-altinda-kaldi-h1590584"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683838-chpli-milletvekili-tbmmde-kalp-krizi-gecirdi-hastaneye-kaldirildi",
-   "https://www.haber7.com/guncel/haber/3683837-iletisim-baskani-durandan-regaib-kandili-mesaji",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683839-eyyup-kadir-inan-izmir-is-dunyasi-temsilcilerini-ak-parti-genel-merkezinde-agirladi",
    "https://spor.haber7.com/super-lig/haber/3683840-anthony-taylor-tartismali-pozisyonu-yorumladi-iptal-edilmeliydi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683841-microsoftta-buyuk-isten-cikarma-binlerce-calisan-sirketten-ayrilabilir",
    "https://www.haber7.com/dunya/haber/3683842-ingilterede-basbakan-ile-muhalefet-arasinda-bbc-restlesmesi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684303-kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi",
    "https://www.haber7.com/guncel/haber/3684304-baskan-ugur-ibrahim-altaydan-cinde-kuresel-cagri",
    "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-eskafede-salep-sezonu-acildi",
-   "https://spor.haber7.com/besiktas/haber/3684305-besiktasin-santrforu-super-lig-ekibiyle-anlasti-devre-arasinda-gidiyor"
+   "https://spor.haber7.com/besiktas/haber/3684305-besiktasin-santrforu-super-lig-ekibiyle-anlasti-devre-arasinda-gidiyor",
+   "https://www.haber7.com/guncel/haber/3684306-mardinde-ayni-tarla-5inci-kez-kundaklandi",
+   "https://www.haber7.com/guncel/haber/3684307-silivride-haber-alinamayan-kisi-evde-olu-bulundu",
+   "https://www.haber7.com/yasam/haber/3684308-deprem-bolgesindeki-genclere-umut-olan-kardesim-ol-projesi-sanliurfada-tanitildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,13 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "abdde dehşete düşüren görüntüler polisin üzerine yanıcı madde dökerek ateşe verdi",
-  "anderson talisca fenerbahçeyi pişman etmeye devam ediyor",
-  "rıza çalımbay geri dönüyor yeni adresi yurt dışı olabilir",
-  "mustafa desticinin pervin buldana bakışları gündem oldu",
-  "benzine zam geliyor fiyatı 75 lirayı geçecek",
-  "türkiyede üretilen iki model euro ncap çarpışma testinde hyundai ioniq 3 ve dacia striker",
-  "üzücü haber 3 telefon için yolun sonu geldi bir dönem sona eriyor",
   "mehmet şimşekin ağabeyinin valilik ziyareti sosyal medyada paylaşıldı bakan kızdı",
   "dünya bankasından üniversite hastanelerine afet hazırlığı için 6037 milyon euro",
   "burhanettin duran açıkladı slopaganda içerikleri yüzde bin oranında arttı",
@@ -4228,6 +4221,13 @@
   "bursada 8 kişinin yaralandığı kaza anları kamerada",
   "fatih karagümrük sivassporu iki golle geçti",
   "ankara keçiörengücüne mardin 1969 spor karşısında tek gol yetti",
-  "bitliste çatıdan kopan tonlarca kar faciaya neden oluyordu"
+  "bitliste çatıdan kopan tonlarca kar faciaya neden oluyordu",
+  "deprem bölgesindeki gençlere umut olan kardeşim ol projesi şanlıurfada tanıtıldı",
+  "son dakika belçikada hükümet düştü başbakanın istifası kabul edildi",
+  "sinopta heyelan köyü yutuyor köy konağı toprak altında kaldı",
+  "nesibe aydın okulları beşiktaşı mağlup etti",
+  "türkiye s400 hava savunma sistemlerini endonezyaya satıyor",
+  "gebze belediyespor altekma karşısında zorlanmadı",
+  "mersinde yaşlı kadının öldüğü kaza anları kamerada"
  ]
 }
