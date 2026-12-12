@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aydinda-24-yillik-faili-mechulu-itiraf-mektubu-aydinlatti-maktulun-kiyafetleri-ve-suc-alet-h1590014",
-   "https://www.ensonhaber.com/belcikada-insan-haklari-konusunda-yasal-guvence-ile-uygulama-arasinda-ucurum-var-h1590015",
    "https://www.ensonhaber.com/cinde-tattilar-rizede-pisirdiler-pilava-bakin-ne-eklediler-h1590016",
    "https://www.ensonhaber.com/31-araliktan-once-harclara-basvuranlar-binlerce-lira-kar-edecek-h1590017",
    "https://www.ensonhaber.com/genc-gazetecilerin-etik-sorgulamalari-uluslararasi-literature-girdi-h1590018",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/medinedeki-tarihi-gars-kuyusu-umrecilerin-ziyaret-duraklari-arasinda-h1590505",
    "https://www.ensonhaber.com/adiyamanda-deprem-konutlarinda-yasayan-cocuklarin-kar-sevinci-h1590506",
    "https://www.ensonhaber.com/elazigda-3-gun-once-kaybolmustu-aramalar-baraj-golunde-yogunlasti-h1590507",
-   "https://www.ensonhaber.com/diyarbakirda-tarihi-mekanlar-kar-yagisiyla-beyaza-burundu-h1590508"
+   "https://www.ensonhaber.com/diyarbakirda-tarihi-mekanlar-kar-yagisiyla-beyaza-burundu-h1590508",
+   "https://www.ensonhaber.com/gaziantepte-cocuklarin-tehlikeli-kar-topu-oyunu-otobus-surucusunu-canindan-ediyordu-h1590509",
+   "https://www.ensonhaber.com/haydarpasa-tren-garinda-test-surusu-gerceklestirildi-h1590510"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2124,7 +2124,6 @@
    "https://www.mynet.com/magazin/gamze-ercel-ikinci-kez-anne-oldu-kizina-bakin-hangi-ismi-verdi-130100608842"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/bakan-gurlekten-rabia-naz-vatan-aciklamasi-aradan-gecen-yillar-maddi-gercegi-ortaya-cikarma-1110838311.html",
    "https://anlatilaninotesi.com.tr/20261205/afdli-milletvekili-rothfuss-ukraynadaki-catismayi-koruklemek-avrupa-ve-natonun-gelecegini-riske-1110838485.html",
    "https://anlatilaninotesi.com.tr/20261206/dmitriyev-bill-gates-kotu-diyerek-konustu-asilamayi-destekleme-altyapisini-uygunsuz-amaclarla-1110838620.html",
    "https://anlatilaninotesi.com.tr/20261206/istanbul-dahil-11-il-icin-sari-alarm-uc-tehlike-bir-arada-kar-kalinligi-20-santimetreyi-bulacak-1110839000.html",
@@ -2623,7 +2622,8 @@
    "https://anlatilaninotesi.com.tr/20261212/turkiye-abdde-camiye-duzenlenen-silahli-saldiriyi-kinadi-1110983498.html",
    "https://anlatilaninotesi.com.tr/20261212/rusyanin-g20-zirvesi-heyetine-disisleri-bakani-lavrov-baskanlik-edecek-1110983667.html",
    "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-son-24-saatte-1484-ukrayna-ihasi-dusuruldu-1110984048.html",
-   "https://anlatilaninotesi.com.tr/20261212/fatih-terimin-what-can-i-do-sometimes-sozunun-patentini-aldigi-ortaya-cikti-12-kez-basvurmus-1110984184.html"
+   "https://anlatilaninotesi.com.tr/20261212/fatih-terimin-what-can-i-do-sometimes-sozunun-patentini-aldigi-ortaya-cikti-12-kez-basvurmus-1110984184.html",
+   "https://anlatilaninotesi.com.tr/20261212/istanbulda-kamyon-yayalara-carpti-1-kisi-hayatini-kaybetti-yaralilar-var-1110984588.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2724,9 +2724,6 @@
   ]
  },
  "recent_titles": [
-  "kara kartal almanyada 3 puan peşinde bayer leverkusenbeşiktaş muhtemel 11ler",
-  "o sözler hızla yayılınca tepki yağdı selin türkmenden açıklama",
-  "zara sahnede tarzını değiştirdi beyaz elbisesi ve dansına yorum yağdı",
   "yeraltının ferhatı ekin mert daymaz diziden neden ayrıldı veda paylaşımı geldi",
   "ahu yağtu aşka geldi sevgilisine sürpriz doğum günü",
   "taşacak bu deniz 42 bölümde neler olacak işte yeni bölüm fragmanı ve kareleri",
@@ -4223,6 +4220,9 @@
   "elazığda 3 gün önce kaybolmuştu aramalar baraj gölünde yoğunlaştı",
   "gamze erçel ikinci kez anne oldu kızına bakın hangi ismi verdi",
   "diyarbakırda tarihi mekanlar kar yağışıyla beyaza büründü",
-  "gaziantepte çocukların tehlikeli kar topu oyunu otobüs sürücüsünü canından ediyordu"
+  "gaziantepte çocukların tehlikeli kar topu oyunu otobüs sürücüsünü canından ediyordu",
+  "haydarpaşa tren garında test sürüşü gerçekleştirildi",
+  "diyarbakırda 6 yıl sonra çözülen cinayet davasında 19 sanık hakim karşısında",
+  "istanbulda kamyon yayalara çarptı 1 kişi hayatını kaybetti yaralılar var"
  ]
 }
