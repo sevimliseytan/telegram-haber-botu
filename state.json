@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dunya-en-sicak-kasim-ayini-yasadi-h1589948",
-   "https://www.ensonhaber.com/ekvadorda-cetenin-iskence-merkezinde-12-timsah-bulundu-cansiz-bedenleri-yok-etmek-icin-h1589949",
    "https://www.ensonhaber.com/dunyanin-en-iyi-50-ogretmenlerinden-biri-ferda-ogretmen-ogrencilerinin-gururu-oldu-h1589950",
    "https://www.ensonhaber.com/batmanda-minibuste-hirsizlik-yapan-supheli-tutuklandi-h1589951",
    "https://www.ensonhaber.com/balikesirde-esim-intihar-etti-dedi-gercek-baska-cikti-h1589952",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/malatyada-cezaevinden-cikti-16-yasindaki-kiz-arkadasini-tufekle-vurdu-h1590439",
    "https://www.ensonhaber.com/brent-petrol-sert-dustu-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi-h1590440",
    "https://www.ensonhaber.com/ahmet-cakar-okan-buruk-bir-taklaci-guvercindir-h1590441",
-   "https://www.ensonhaber.com/dunyanin-en-yasli-insani-ethel-caterham-117-yasinda-hayatini-kaybetti-h1590442"
+   "https://www.ensonhaber.com/dunyanin-en-yasli-insani-ethel-caterham-117-yasinda-hayatini-kaybetti-h1590442",
+   "https://www.ensonhaber.com/aksarayda-kocasinin-evini-atese-verdi-20-kisi-mahsur-kaldi-7-kisi-hastanede-h1590443",
+   "https://www.ensonhaber.com/ismail-kartal-kandil-gecesi-camide-goruntulendi-h1590444"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2116,10 +2116,10 @@
    "https://www.mynet.com/magazin/marmara-universitesi-dolce-risonanza-barok-orkestrasi-viyana-da-iki-konserle-turkiye-yi-temsil-etti-130100608806",
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809",
    "https://www.mynet.com/magazin/ask-iddialari-alevlendi-hadise-ve-torreira-kafalari-karistirdi-130100608818",
-   "https://www.mynet.com/magazin/perihan-savas-apar-topar-hastaneye-kaldirildi-cok-salgin-var-130100608824"
+   "https://www.mynet.com/magazin/perihan-savas-apar-topar-hastaneye-kaldirildi-cok-salgin-var-130100608824",
+   "https://www.mynet.com/magazin/mazhar-alanson-un-son-hali-gundem-oldu-yillar-acimamis-130100608827"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/peskov-muzakere-formati-degistirilmeden-once-avrupanin-ukrayna-konusundaki-tutumuna-aciklik-1110831495.html",
    "https://anlatilaninotesi.com.tr/20261205/anthropic-yatirimcisindan-yapay-zeka-uyarisi-insanligin-yok-olusu-birkac-yil-icinde-mumkun-1110832977.html",
    "https://anlatilaninotesi.com.tr/20261205/lavrov-ukraynanin-nato-uyeligi-rusya-icin-kabul-edilemez-1110833503.html",
    "https://anlatilaninotesi.com.tr/20261205/putin-leningrad-buzkiraninin-denize-indirildigi-torene-katildi-1110833883.html",
@@ -2618,7 +2618,8 @@
    "https://anlatilaninotesi.com.tr/20261212/netanyahudan-yeniden-iktidara-gelme-iddiasi-eisenkotun-sakagina-dayanmis-19-silah--1110978099.html",
    "https://anlatilaninotesi.com.tr/20261212/abd-medyasi-venezuela-modeli-kubaya-uygulanacak-rubio-ve-trumpin-onayi-bekleniyor-1110978236.html",
    "https://anlatilaninotesi.com.tr/20261212/turkiye-genelinde-yagisli-hava-etkili-olacak-bazi-bolgelerde-kuvvetli-yagis-ve-firtina-bekleniyor-1110978577.html",
-   "https://anlatilaninotesi.com.tr/20261212/abdde-maryland-siber-saldirilar-nedeniyle-acil-durum-ilan-eden-ilk-eyalet-oldu-1110979137.html"
+   "https://anlatilaninotesi.com.tr/20261212/abdde-maryland-siber-saldirilar-nedeniyle-acil-durum-ilan-eden-ilk-eyalet-oldu-1110979137.html",
+   "https://anlatilaninotesi.com.tr/20261212/sirbistanin-baskenti-belgradda-sanayi-bolgesinde-siddetli-patlama-1110980020.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2719,9 +2720,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanlığı kupasında şampiyon fenerbahçe",
-  "belarus gençlik tiyatrosundan istanbul ve izmirde bir yeni yıl masalı",
-  "çağla tuğaltay cinayeti soruşturmasında 2 şüpheli daha gözaltına alındı",
   "ziraat bankkart montpelliere set vermedi",
   "rubiodan zelenskiyye abdyi eleştirmeme çağrısı",
   "bakan gürlek açıkladı 26 yıl önce öldürülen çağla tuğaltay cinayetine ilişkin soruşturmada gözaltı sayısı 7ye yükseldi",
@@ -4218,6 +4216,9 @@
   "ahmet çakar okan buruk bir taklacı güvercindir",
   "abdde maryland siber saldırılar nedeniyle acil durum ilan eden ilk eyalet oldu",
   "dünyanın en yaşlı insanı ethel caterham 117 yaşında hayatını kaybetti",
-  "aksarayda kocasının evini ateşe verdi 20 kişi mahsur kaldı 7 kişi hastanede"
+  "aksarayda kocasının evini ateşe verdi 20 kişi mahsur kaldı 7 kişi hastanede",
+  "ismail kartal kandil gecesi camide görüntülendi",
+  "mazhar alansonun son hali gündem oldu yıllar acımamış",
+  "sırbistanın başkenti belgradda sanayi bölgesinde şiddetli patlama"
  ]
 }
