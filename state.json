@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milli-tekvandocular-grand-slam-challenge-turnuvasinda-2-madalya-aldi-h1590069",
-   "https://www.ensonhaber.com/umraniyespor-erteleme-macinda-bolusporu-yendi-h1590070",
    "https://www.ensonhaber.com/edirnede-26-bin-884-litre-sahte-icki-ele-gecirildi-h1590071",
    "https://www.ensonhaber.com/resmen-aciklandi-galatasarayda-bir-istifa-daha-h1590072",
    "https://www.ensonhaber.com/ankarada-yarin-okullar-tatil-edildi-h1590073",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bursada-donen-ogrencileri-tasiyan-midibus-araclara-ve-dukkana-carpti-8-yarali-h1590561",
    "https://www.ensonhaber.com/yeniceri-borklerinden-olusan-koleksiyon-hisart-canli-tarih-muzesinde-tanitildi-h1590562",
    "https://www.ensonhaber.com/musta-iki-genc-otomobilin-arkasina-tutunarak-kayak-yapti-h1590563",
-   "https://www.ensonhaber.com/belcikada-butce-krizi-hukumeti-yeniden-istifanin-esigine-getirdi-h1590564"
+   "https://www.ensonhaber.com/belcikada-butce-krizi-hukumeti-yeniden-istifanin-esigine-getirdi-h1590564",
+   "https://www.ensonhaber.com/nba-kupasinda-sampiyon-spursu-yenen-celtics-oldu-h1590565",
+   "https://www.ensonhaber.com/muglada-aralik-ayinda-bahar-havasi-h1590566"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683818-trump-resmen-duyurdu-irak-s400lere-bakiyor-erdogan-miamide-olacak-ona-hayranim",
    "https://spor.haber7.com/besiktas/haber/3683827-italiano-dogum-gununde-oyuncularindan-istedi-en-onemli-hediye-bu",
    "https://spor.haber7.com/birinci-lig/haber/3683828-1-lig-ekibinde-surpriz-gelisme-genel-kurul-karari-alindi",
    "https://www.haber7.com/guncel/haber/3683829-canan-kaftanciogluna-1-yil-2-ay-hapis-cezasi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3684291-corum-fk-ve-corum-valiliginden-amed-macinda-kaldirilan-turk-bayragi-icin-aciklama",
    "https://www.haber7.com/guncel/haber/3684293-mit-baskani-ibrahim-kalin-uyardi-turkiye-icin-tercih-degil-artik-bir-zorunluluk",
    "https://www.haber7.com/guncel/haber/3684294-kamyonun-lastigi-bomba-gibi-patladi-2-arac-zarar-gordu",
-   "https://www.haber7.com/teknoloji/haber/3684295-evliliklerin-en-uzun-surdugu-ulkeler-belli-oldu-turkiyede-evlilikler-kac-yil-suruyor"
+   "https://www.haber7.com/teknoloji/haber/3684295-evliliklerin-en-uzun-surdugu-ulkeler-belli-oldu-turkiyede-evlilikler-kac-yil-suruyor",
+   "https://spor.haber7.com/basketbol/haber/3684296-fenerbahceden-bandirma-potasina-101-sayi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,11 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "kayseride doğanın ilginç sanatı tuzla palas gölündeki izler ağaçları andırdı",
-  "sözde magazin sayfası söylemediği sözleri paylaştı genç oyuncu linç edildi özür dilerken resmen dalga geçtiler",
-  "sanayi üretim endeksi ekimde yıllık yüzde 26 arttı aylık yüzde 05 azaldı",
-  "tuncelide koruma altındaki yaban keçisini avlayan kişiye ceza",
-  "google meete türkçe desteği geldi toplantı notlarını artık yapay zeka tutacak",
   "vance 2028 başkanlık seçimlerine adaylığı ciddi şekilde değerlendirecek",
   "duran yeni tehdidi duyurdu slopaganda milli güvenlik açısından ciddi risk",
   "gsaray ve fbahçe ilk 8 fırsatını kaçırdı şampiyonlar liginde güncel puan durumu",
@@ -4228,6 +4223,11 @@
   "sosyal medyadan bekir bozdağın hatırasına hakaret ettiği iddia edilen bir kişi tutuklandı",
   "evliliklerin en uzun sürdüğü ülkeler belli oldu türkiyede evlilikler kaç yıl sürüyor",
   "belçikada bütçe krizi hükümeti yeniden istifanın eşiğine getirdi",
-  "nba kupasında şampiyon spursü yenen celtics oldu"
+  "nba kupasında şampiyon spursü yenen celtics oldu",
+  "fenerbahçeden bandırma potasına 101 sayı",
+  "dendiastan türkiye itirafı nato bizi korumaz",
+  "muğlada aralık ayında bahar havası",
+  "cumhurbaşkanı erdoğan suudi arabistan veliaht prensi selman telefonda görüştü",
+  "euroleague ceosu bueno franchise sistemini kulüpler için büyük fırsat olarak görüyor"
  ]
 }
