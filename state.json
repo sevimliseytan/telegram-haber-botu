@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/muglada-camide-tepki-ceken-olay-kuran-i-kerim-atese-verildi-h1589918",
-   "https://www.ensonhaber.com/elazigda-147-iqlu-mustafa-kendi-alfabesiyle-yazip-okuyor-h1589919",
    "https://www.ensonhaber.com/selin-turkmenden-dekolte-aciklamasi-geld-ben-boyle-bir-sey-demedim-h1589920",
    "https://www.ensonhaber.com/canan-kaftancioglu-hakkinda-1-yil-2-ay-hapis-cezasi-karari-h1589921",
    "https://www.ensonhaber.com/35-metrelik-yapay-zeka-destekli-insansi-robot-turk-muhendislerin-imzasini-tasiyor-h1589922",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/gazzede-dondurucu-soguk-ve-yagmur-cadirlari-vurdu-h1590409",
    "https://www.ensonhaber.com/eyupspor-galatasaray-muhtemel-11ler-80735-h1590410",
    "https://www.ensonhaber.com/musta-camura-saplanan-cift-romorklu-traktor-4-saatte-kurtarildi-h1590411",
-   "https://www.ensonhaber.com/istanbulda-5-katli-binanin-en-ust-katinda-yangin-h1590412"
+   "https://www.ensonhaber.com/istanbulda-5-katli-binanin-en-ust-katinda-yangin-h1590412",
+   "https://www.ensonhaber.com/dunyanin-bekledigi-maci-anthony-joshua-kazandi-tyson-fury-etkisiz-kaldi-h1590413",
+   "https://www.ensonhaber.com/anthropicten-korkutan-uyari-yapay-zeka-kontrolden-cikabilir-h1590414"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683706-polis-jandarma-subay-ve-astsubay-alim-sartlari-degisti-resmi-gazetede-yayimlandi",
    "https://www.haber7.com/saglik/haber/3683707-kis-aylarinda-eklem-agrilarini-soguga-baglayip-gecistirmeyin",
    "https://www.haber7.com/guncel/haber/3683703-son-dakika-msbden-s-400-uyarisi-f-35-f-16-ve-caatsa-yaptirimlarinda-son-durum-ne",
    "https://ekonomi.haber7.com/ekonomi/haber/3683708-altin-fiyatlarinda-ezber-bozan-tahmin-yil-sonu-ve-2027-hedefi-belli-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684154-ortaligi-karistiran-askeri-mudahale-iddiasi-abdye-rest-ulkemizi-teslim-etmeyecegiz",
    "https://www.haber7.com/dunya/haber/3684155-izngiliz-gazetesi-yazdi-baskan-erdogan-istedi-trump-vazgecti-mossadin-plani-bozuldu",
    "https://www.haber7.com/dunya/haber/3684155-ingiliz-gazetesi-yazdi-baskan-erdogan-istedi-trump-vazgecti-mossadin-plani-bozuldu",
-   "https://www.haber7.com/medya/haber/3684156-tbmm-gundemine-tasindi-gazetecilere-yesil-pasaport-cagrisi"
+   "https://www.haber7.com/medya/haber/3684156-tbmm-gundemine-tasindi-gazetecilere-yesil-pasaport-cagrisi",
+   "https://www.haber7.com/guncel/haber/3684157-uskudarda-kiz-ogrenci-yurdunda-yangin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2717,10 +2717,6 @@
   ]
  },
  "recent_titles": [
-  "edirnede 12 kaçak göçmeni taşıyan araç 30 kilometrelik takip sonucu yakalandı",
-  "adana demirsporun altyapı tesisinde yangın çıktı",
-  "beşiktaş güneysusporu yendi",
-  "mekkede 40 yıl mahsur kalmıştı ali baybaşa anlamlı ziyaret",
   "milli tekvandoculardan çinde 3 madalya geldi",
   "türkiye kupası 5 eleme turu maç programı açıklandı",
   "yeni partili arslan anlattı elektrik ve doğal gazda vurgun nasıl yapılıyor",
@@ -4216,6 +4212,10 @@
   "izngiliz gazetesi yazdı başkan erdoğan istedi trump vazgeçti mossadın planı bozuldu",
   "tbmm gündemine taşındı gazetecilere yeşil pasaport çağrısı",
   "istanbulda 5 katlı binanın en üst katında yangın",
-  "yıllardır beklenen hesaplaşma anthony joshua kazandı tyson fury etkisiz kaldı"
+  "yıllardır beklenen hesaplaşma anthony joshua kazandı tyson fury etkisiz kaldı",
+  "üsküdarda kız öğrenci yurdunda yangın",
+  "anthropicten korkutan uyarı yapay zekâ kontrolden çıkabilir",
+  "antalyada bekir bozdağ hakkında hakaret içerikli paylaşım yapan emekli öğretmen tutuklandı",
+  "bingölde bagajda oturup kızakları çektiler tehlikeli kış eğlencesi kamerada"
  ]
 }
