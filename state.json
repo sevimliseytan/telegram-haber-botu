@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzurumda-jandarmadan-siki-kis-lastigi-denetimi-h1590003",
-   "https://www.ensonhaber.com/vladimir-putin-akkuyuda-cumhurbaskani-erdoganin-koydugu-hedeflere-ulasiliyor-h1590004",
-   "https://www.ensonhaber.com/afyonkarahisarda-anne-ve-3-cocugu-sobadan-sizan-gazdan-zehirlendi-h1590005",
    "https://www.ensonhaber.com/fenerbahcede-romelu-lukakuyla-yollar-ayrilabilir-h1590006",
    "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-yakalandi-h1590007",
    "https://www.ensonhaber.com/hakkari-soguktan-dondu-buz-sarkitlari-1-metreyi-gecti-h1590008",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/bitliste-kar-yagisi-yeniden-basladi-303-koy-yolu-ulasima-kapandi-h1590494",
    "https://www.ensonhaber.com/aydindaki-koy-turkiye-mozaigine-donustu-67-ilden-982-kisi-yasiyor-h1590495",
    "https://www.ensonhaber.com/manisada-tren-garinda-erkek-cesedi-bulundu-h1590496",
-   "https://www.ensonhaber.com/ankarada-soguktan-korunmak-isteyen-culluk-kusu-ekmek-firinina-sigindi-h1590497"
+   "https://www.ensonhaber.com/ankarada-soguktan-korunmak-isteyen-culluk-kusu-ekmek-firinina-sigindi-h1590497",
+   "https://www.ensonhaber.com/bursada-16-yasindaki-genc-evinin-onunde-olu-bulundu-h1590498",
+   "https://www.ensonhaber.com/beton-duvar-donemi-sona-erdi-yerine-gurultuyu-azaltan-agaclar-geliyor-h1590499",
+   "https://www.ensonhaber.com/12-ilac-ve-bir-test-sgknin-geri-odeme-listesine-alindi-h1590500"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-nukleer-santrali-aciklamasi",
    "https://www.haber7.com/guncel/haber/3683774-sabikali-bakimevinde-ikinci-supheli-olum-agabeyin-yataktan-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-ngs-aciklamasi-erdogan-belirli-gorevler-verdi-yerine-getiriliyor",
    "https://spor.haber7.com/birinci-lig/haber/3683780-trendyol-1-ligde-18-haftanin-programi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684245-yolun-karsisina-gecmeye-calisan-3-yayaya-kamyonet-carpti-1-olu-2-agir-yarali",
    "https://www.haber7.com/guncel/haber/3684246-54-koy-yolu-ulasima-kapandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684247-istanbulda-ulasim-agi-genisliyor-bakan-uraloglundan-onemli-aciklamalar",
-   "https://www.haber7.com/dunya/haber/3684248-abdde-sahte-pilot-kimligiyle-245-kez-ucretsiz-ucan-dolandiriciya-hapis-cezasi"
+   "https://www.haber7.com/dunya/haber/3684248-abdde-sahte-pilot-kimligiyle-245-kez-ucretsiz-ucan-dolandiriciya-hapis-cezasi",
+   "https://spor.haber7.com/super-lig/haber/3684249-super-ligde-gunun-ilk-maci-erzurumspor-fk-kasimpasa-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2723,8 +2723,6 @@
   ]
  },
  "recent_titles": [
-  "gss prim borçları silindi yeni düzenleme yürürlüğe girdi",
-  "japonyada yazılım krizi 110dan fazla uçuş iptal edildi",
   "real madrid zirvede şampiyonlar liginde 26 gollü gece",
   "ülkede sarsıcı gelişme cumhurbaşkanına ihalı suikast girişimi ölü ve yaralı var",
   "james webbden tarihi keşif güneş sistemi dışında üç uydu izi",
@@ -4222,6 +4220,8 @@
   "rusya savunma bakanlığı son 24 saatte 1484 ukrayna ihası düşürüldü",
   "ankarada soğuktan korunmak isteyen çulluk kuşu ekmek fırınına sığındı",
   "bursada 16 yaşındaki genç evinin önünde ölü bulundu",
-  "beton duvar dönemi sona erdi yerine gürültüyü azaltan ağaçlar geliyor"
+  "beton duvar dönemi sona erdi yerine gürültüyü azaltan ağaçlar geliyor",
+  "süper ligde günün ilk maçı erzurumspor fkkasımpaşa  canli",
+  "12 ilaç ve bir test sgknin geri ödeme listesine alındı"
  ]
 }
