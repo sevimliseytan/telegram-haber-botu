@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/besiktas-leverkusen-deplasmanindan-golsuz-ve-puansiz-dondu-h1590125",
    "https://www.ensonhaber.com/turkiyenin-savunma-sanayii-yunan-basininda-bu-alanda-geri-kaldik-h1590126",
    "https://www.ensonhaber.com/vincenzo-italiano-her-sey-kotu-gecti-h1590127",
    "https://www.ensonhaber.com/abdli-sarkici-don-mclean-81-yasinda-hayatini-kaybetti-h1590128",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/meteoroloji-30-il-icin-sari-kodlu-uyari-yayimladi-kar-saganak-ve-firtina-bekleniyor-h1590616",
    "https://www.ensonhaber.com/nenad-bjelica-3-puanla-ayrilmak-cok-degerliydi-h1590617",
    "https://www.ensonhaber.com/cagla-tugaltay-cinayeti-sorusturmasinda-2-supheli-tutuklandi-h1590618",
-   "https://www.ensonhaber.com/bartinda-dusuk-ayarli-altinlarla-kuyumculari-dolandiran-sebeke-cokertildi-h1590619"
+   "https://www.ensonhaber.com/bartinda-dusuk-ayarli-altinlarla-kuyumculari-dolandiran-sebeke-cokertildi-h1590619",
+   "https://www.ensonhaber.com/alanyaspordan-aciklama-yakaladigimiz-pozisyonlari-degerlendiremedik-h1590620"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683860-2026-nobel-odulleri-sahiplerine-verildi",
    "https://spor.haber7.com/trabzonspor/haber/3683852-trabzonspor-jablonec-canli",
    "https://www.haber7.com/guncel/haber/3683861-turkiyeden-israile-uyari-sartlara-tam-uyun",
    "https://www.haber7.com/guncel/haber/3683862-besiktastaki-teror-saldirisinda-sehit-olan-47-kisi-anildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684326-beyaz-saraydan-son-dakika-turkiye-duyurusu-resmen-tarih-verdiler",
    "https://spor.haber7.com/super-lig/haber/3684314-eyupspor-galatasaray-canli",
    "https://www.haber7.com/siyaset/haber/3684327-milletvekili-sena-nur-celik-kanat-turkiye-bolgesel-guvenligin-garantoru-konumunda",
-   "https://www.haber7.com/dunya/haber/3684328-rum-lider-resmen-duyurdu-gkryden-turkiye-karari-turk-limanlarini-hedef-alan-alcak-iddia"
+   "https://www.haber7.com/dunya/haber/3684328-rum-lider-resmen-duyurdu-gkryden-turkiye-karari-turk-limanlarini-hedef-alan-alcak-iddia",
+   "https://www.haber7.com/guncel/haber/3684329-turkiyenin-konustugu-cagla-tugaltay-cinayetinde-son-dakika-tutuklama-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,10 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "petrolün ekonomik üstünlüğünü yapay zeka aldı türkiye gelişmeleri takip etmeli",
-  "irandan abdnin askeri saldırı ihtimali sıfır değil açıklaması amerikan basınından yeni risk sızıntısı",
-  "dört gündür aralıksız kar yağıyor köy yolları ulaşıma kapandı",
-  "8 bardak çay içti felçten şüphelendi nedeni başka çıktı",
   "türkiyede her 10 kişiden 6sı futbol taraftarı",
   "oyuncu levent üzümcünün ev hapsi kaldırıldı",
   "eski abd istihbarat subayı scott ritter türkler israili 32 saniye içinde silip süpürür",
@@ -4228,6 +4224,10 @@
   "ap milletvekili uhryk von der leyen ukrayna uğruna abnin çıkarlarına ihanet ediyor",
   "çağla tuğaltay cinayeti soruşturmasında 2 şüpheli tutuklandı",
   "bartında düşük ayarlı altınlarla kuyumcuları dolandıran şebeke çökertildi",
-  "rum lider resmen duyurdu gkryden türkiye kararı türk limanlarını hedef alan alçak iddia"
+  "rum lider resmen duyurdu gkryden türkiye kararı türk limanlarını hedef alan alçak iddia",
+  "türkiyenin konuştuğu çağla tuğaltay cinayetinde son dakika tutuklama kararı",
+  "rumlardan son dakika türkiye kararı gkry lideri kktcye iletti alçak iddia",
+  "alanyaspordan açıklama yakaladığımız pozisyonları değerlendiremedik",
+  "spor toto alanya belediyesporu mağlup etti"
  ]
 }
