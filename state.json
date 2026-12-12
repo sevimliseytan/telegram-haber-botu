@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/konya-cevre-yolunun-161-kilometrelik-kesimi-bugun-trafige-aciliyor-h1589928",
-   "https://www.ensonhaber.com/batmanda-iki-kez-hirsizlik-yapan-supheli-ucuncuyu-yapamadan-yakayi-ele-verdi-h1589929",
-   "https://www.ensonhaber.com/asal-arastirma-sordu-asgari-ucret-ne-kadar-olmali-34658-h1589930",
    "https://www.ensonhaber.com/emine-erdogan-insanligin-ortak-sorumlulugu-haksizligi-durdurmak-h1589931",
    "https://www.ensonhaber.com/kirsehirde-koye-inen-kurtlar-kamerada-h1589932",
    "https://www.ensonhaber.com/almanya-ordusunda-kapsamli-donusum-150-yeni-askeri-birlik-kurulacak-h1589933",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/burak-yilmaza-basin-toplantisinda-protesto-neye-ugradigini-sasirdi-h1590419",
    "https://www.ensonhaber.com/borsa-ve-altin-geriledi-dolar-ibreyi-yukari-cevirdi-h1590420",
    "https://www.ensonhaber.com/abdde-siber-saldiri-alarmi-maryland-eyaletinde-acil-durum-ilan-edildi-h1590421",
-   "https://www.ensonhaber.com/ask-iddialari-vardi-hadiseden-dikkat-ceken-torreira-paylasimi-h1590422"
+   "https://www.ensonhaber.com/ask-iddialari-vardi-hadiseden-dikkat-ceken-torreira-paylasimi-h1590422",
+   "https://www.ensonhaber.com/kubadan-abdye-rest-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-h1590423",
+   "https://www.ensonhaber.com/bayat-ekmekleri-cope-attirmayacak-pratik-kahvaltilik-tarif-h1590424",
+   "https://www.ensonhaber.com/israil-saldirilarinda-gazzede-10-filistinli-hayatini-kaybetti-h1590425"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683703-son-dakika-msbden-s-400-uyarisi-f-35-f-16-ve-caatsa-yaptirimlarinda-son-durum-ne",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683708-altin-fiyatlarinda-ezber-bozan-tahmin-yil-sonu-ve-2027-hedefi-belli-oldu",
-   "https://www.haber7.com/yasam/haber/3683709-dogaya-saldigi-bildircin-saniyeler-sonra-kediye-yem-oldu-o-anlar-kamerada",
-   "https://www.haber7.com/guncel/haber/3683710-evinde-uyurken-olduruldu",
    "https://www.haber7.com/yasam/haber/3683712-17-yillik-unlu-platform-kapatiliyor-artik-veda-ediyor-iste-tarih",
    "https://ekonomi.haber7.com/ekonomi/haber/3683711-saglik-bakanligi-2027-butcesini-sundu-bekleyen-randevular-eridi-46-hastane-acilacak",
    "https://spor.haber7.com/super-lig/haber/3683713-fenerbahce-trabzonspor-macinin-hakemi-belli-oldu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3684155-ingiliz-gazetesi-yazdi-baskan-erdogan-istedi-trump-vazgecti-mossadin-plani-bozuldu",
    "https://www.haber7.com/medya/haber/3684156-tbmm-gundemine-tasindi-gazetecilere-yesil-pasaport-cagrisi",
    "https://www.haber7.com/guncel/haber/3684157-uskudarda-kiz-ogrenci-yurdunda-yangin",
-   "https://spor.haber7.com/super-lig/haber/3684166-lider-deplasmanda-sahaya-cikiyor-eyupspor-galatasaray-muhtemel-11ler"
+   "https://spor.haber7.com/super-lig/haber/3684166-lider-deplasmanda-sahaya-cikiyor-eyupspor-galatasaray-muhtemel-11ler",
+   "https://www.haber7.com/dunya/haber/3684165-sirbistanda-buyuk-patlama-baskent-belgrad-sarsildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684164-irandan-tasarruf-hamlesi-devlet-kurumlari-tatil-edildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684167-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684169-gram-altin-gune-nasil-basladi-yatirimcilar-dikkat"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2717,8 +2717,6 @@
   ]
  },
  "recent_titles": [
-  "zaharova abnin ukraynada cephe hattının donurulması önerileri kalıcı barış getirmez",
-  "ticaret bakanlığı 11 ayda 440 binden fazla firma ve 516 milyon ürün denetledi",
   "abd kongresinde hükümetin kapanmasını önlemek için kısa vadeli bütçe tasarıları sunuldu",
   "cumhurbaşkanı erdoğandan erol sayanın ailesine başsağlığı telefonu",
   "beşiktaş yıldız oyuncunun ameliyat olduğunu açıkladı",
@@ -4216,6 +4214,8 @@
   "gram altın güne nasıl başladı yatırımcılar dikkat",
   "aşk iddiaları vardı hadiseden dikkat çeken torreira paylaşımı",
   "kübadan abdye rest egemenliğimizi ve ülkemizi teslim etmeyeceğiz",
-  "bayat ekmekleri çöpe attırmayacak pratik kahvaltılık tarif"
+  "bayat ekmekleri çöpe attırmayacak pratik kahvaltılık tarif",
+  "israil saldırılarında gazzede 10 filistinli hayatını kaybetti",
+  "sarıyer belediye başkanı oktay aksunun ak partiye katılacağı iddiası"
  ]
 }
