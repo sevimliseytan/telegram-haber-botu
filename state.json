@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/samsun-valiliginden-karbonmonoksit-zehirlenmesi-uyarisi-h1590032",
    "https://www.ensonhaber.com/goztepede-janderson-gol-atmayi-unuttu-h1590033",
    "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-826ya-yukseldi-h1590034",
    "https://www.ensonhaber.com/corumda-is-makinesi-operatorunun-turk-bayragi-hassasiyeti-takdir-topladi-h1590035",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sirbistandaki-patlamanin-yarattigi-hasar-havadan-goruntulendi-h1590523",
    "https://www.ensonhaber.com/burhanettin-durandan-israilin-suriyedeki-askeri-faaliyetlerine-kinama-h1590524",
    "https://www.ensonhaber.com/edirnede-17-kacak-gocmen-yakalandi-76406-h1590525",
-   "https://www.ensonhaber.com/bursada-16-yasindaki-cocuk-evlerinin-onunde-olu-bulundu-h1590526"
+   "https://www.ensonhaber.com/bursada-16-yasindaki-cocuk-evlerinin-onunde-olu-bulundu-h1590526",
+   "https://www.ensonhaber.com/fenerbahceden-trabzonspora-kadikoyde-buyuk-ustunluk-h1590527"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683795-piyasanin-bekledigi-haber-geldi-abdnin-enflasyon-verileri-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683797-abnin-uzun-vadeli-butce-gorusmeleri-ocak-ayina-ertelendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683799-zincir-marketlere-meyve-sebze-kurali-ureticiden-al",
    "https://www.haber7.com/siyaset/haber/3683800-son-dakika-ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3684261-son-dakika-bahceliden-liderlik-tarifi-kendini-guncelle-diyerek-acikladi",
    "https://www.haber7.com/guncel/haber/3684263-kalp-krizi-direksiyon-basinda-geldi-kadina-carpti-cocuk-kil-payi-kurtuldu",
    "https://spor.haber7.com/galatasaray/haber/3684264-milyonlarca-galatasaray-taraftari-merak-ediyordu-iste-osimhenin-almanyaya-gitme-nedeni",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684247-haydarpasa-garinda-13-yillik-hasret-sona-erdi-ulasim-ve-kultur-bir-arada-olacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684247-haydarpasa-garinda-13-yillik-hasret-sona-erdi-ulasim-ve-kultur-bir-arada-olacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684265-bitcoinde-buyuk-tehlike-uzmanlar-kotu-senaryoyu-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2726,12 +2726,6 @@
   ]
  },
  "recent_titles": [
-  "gümrüklerde 2027 tarifesi belli oldu usulsüzlük cezası tutarı ve fazla çalışma ücretleri yeniden belirlendi",
-  "galatasaray uefaya başvuruyor",
-  "sednaya hapishanesindeki tahliye görüntülerinde gardiyanların kaçma iddiası gündem oldu",
-  "devletin zirvesini fişlemişler masaktaki fetö ağı ifşa oldu",
-  "yönetmelik değişti apartmanlarda elektrikli araçları prizden şarj etmek yasaklanıyor neler değişecek",
-  "31 aralıka kadar başvuranlar 22 bin 591 lira tasarruf edecek",
   "vergi cennetlerine ağır darbe bahamalar ve curaçaoya yüzde 30 kesinti geliyor",
   "netanyahuya darbe üstüne darbe bir tekme de meclisten geldi",
   "gümrükte yeni ücret tarifesi belli oldu 1 ocaktan itibaren geçerli olacak",
@@ -4225,6 +4219,12 @@
   "sırbistandaki patlamanın yarattığı hasar havadan görüntülendi",
   "haydarpaşa tren garı yeniden trenle buluştu ilk test sürüşü yapıldı",
   "burhanettin durandan israilin suriyedeki askeri faaliyetlerine kınama",
-  "dünya genelinde 635 milyon kişiyi etkiliyor kronik bel ağrısının 3 temel risk faktörü açıklandı"
+  "dünya genelinde 635 milyon kişiyi etkiliyor kronik bel ağrısının 3 temel risk faktörü açıklandı",
+  "bitcoinde büyük tehlike uzmanlar kötü senaryoyu açıkladı",
+  "tmo açıkladı depodaki 13 bin ton ürün kayıp",
+  "iletişim başkanı duran abdde camiye düzenlenen silahlı saldırıyı kınadı",
+  "fenerbahçeden trabzonspora kadıköyde büyük üstünlük",
+  "devlet bahçeli ezberleri bozmaktan çekinmeyin",
+  "iyi partili lütfü türkkanın dilovasındaki yağ fabrikası mühürlendi"
  ]
 }
