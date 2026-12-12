@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gecen-yil-insaatta-calisiyordu-bayern-munihi-yikan-oskar-kubiakin-hikayesi-h1590075",
-   "https://www.ensonhaber.com/mehmet-simsek-2027de-enflasyon-yuzde-20-23-seviyesine-dusecek-h1590076",
-   "https://www.ensonhaber.com/muglasporda-secimli-olaganustu-genel-kurul-karari-cikti-h1590077",
-   "https://www.ensonhaber.com/mardin-buyuksehir-belediye-baskani-ahmet-turk-devlet-bahceliye-tesekkur-etti-h1590078",
    "https://www.ensonhaber.com/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-yasamini-yitirdi-h1590079",
    "https://www.ensonhaber.com/trabzonspor-jablonec-macinin-ilk-11leri-h1590080",
    "https://www.ensonhaber.com/andy-burnham-manchester-city-ile-temaslarinda-dogru-hareket-ettigini-savundu-h1590081",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-selman-telefonda-gorustu-h1590567",
    "https://www.ensonhaber.com/euroleague-ceosu-bueno-franchise-sistemini-kulupler-icin-buyuk-firsat-olarak-goruyor-h1590568",
    "https://www.ensonhaber.com/ingiltere-basbakani-burnham-manchester-city-yonetimiyle-temaslarini-duyurdu-h1590569",
-   "https://www.ensonhaber.com/rizede-mandalina-senliginin-gozdesi-mandalinali-kurabiye-revani-cheesecake-ve-tiramisu-old-h1590570"
+   "https://www.ensonhaber.com/rizede-mandalina-senliginin-gozdesi-mandalinali-kurabiye-revani-cheesecake-ve-tiramisu-old-h1590570",
+   "https://www.ensonhaber.com/ozgur-ozelden-devlet-bahcelinin-dokunulmazlik-aciklamasina-yanit-isabetli-tespitine-katili-h1590571",
+   "https://www.ensonhaber.com/antalyada-hafta-sonu-gezisine-giden-cifti-aci-kaza-ayirdi-h1590572",
+   "https://www.ensonhaber.com/galatasaray-afyon-belediye-yuntasa-set-vermedi-h1590573",
+   "https://www.ensonhaber.com/istanbulda-istinat-duvari-alarmi-10-apartman-tahliye-edildi-h1590574"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683832-is-makinesi-operatorunun-turk-bayragi-hassasiyeti-takdir-topladi",
-   "https://spor.haber7.com/futbol/haber/3683834-2-ligde-14-macta-10-gol-atti-super-ligin-2-devi-istiyor",
-   "https://www.haber7.com/dunya/haber/3683833-trump-netanyahuyu-cok-cabuk-unuttu-eisenkot-harika-is-cikaracak",
    "https://www.haber7.com/guncel/haber/3683835-nevsehirde-egitim-ucagi-govdesi-uzerine-inis-yapti",
    "https://www.haber7.com/dunya/haber/3683836-putinden-yeni-tehdit-karsilik-verecegiz-ustelik-bu-kuresel-olcekte-olacak",
    "https://www.haber7.com/guncel/haber/3683838-chpli-milletvekili-tbmmde-kalp-krizi-gecirdi-hastaneye-kaldirildi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684298-arnavutkoyde-oyun-oynayan-cocuklar-yangin-cikardi-1-kisi-hastaneye-kaldirildi",
    "https://www.haber7.com/3sayfa/haber/3684300-6-aylik-evli-ciftin-gezisi-faciayla-bitti-mutluluklari-yarim-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684299-spot-piyasada-elektrik-fiyatlari",
-   "https://www.haber7.com/guncel/haber/3684301-son-dakika-baskan-erdogandan-muhammed-bin-selman-ile-kritik-gorusme"
+   "https://www.haber7.com/guncel/haber/3684301-son-dakika-baskan-erdogandan-muhammed-bin-selman-ile-kritik-gorusme",
+   "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-salep-keyfi-basladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684303-kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi",
+   "https://www.haber7.com/guncel/haber/3684304-baskan-ugur-ibrahim-altaydan-cinde-kuresel-cagri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2128,7 +2128,6 @@
    "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261206/bitcoinde-sert-dusus-kuantum-korkusu-piyasalari-sarsti-1110841325.html",
    "https://anlatilaninotesi.com.tr/20261206/istanbulda-genelinde-kar-yagisi-basladi-iki-kritik-gune-dikkat-1110841959.html",
    "https://anlatilaninotesi.com.tr/20261206/fransadan-margarita-simonyan-ve-rtnin-telegram-kanallarina-erisim-engeli-1110842201.html",
    "https://anlatilaninotesi.com.tr/20261206/rusyada-60-buyuklugunde-deprem-1110842333.html",
@@ -2627,7 +2626,8 @@
    "https://anlatilaninotesi.com.tr/20261212/bursa-ogrencileri-tasiyan-minibus-araclara-ve-duvara-carpti-cok-sayida-ogrenci-yarali-1110986090.html",
    "https://anlatilaninotesi.com.tr/20261212/yapay-zekanin-cozemedigi-3-buyuk-matematik-problemi-birini-cozene-1-milyon-dolar-verilecek-1110986459.html",
    "https://anlatilaninotesi.com.tr/20261212/sosyal-medyadan-bekir-bozdagin-hatirasina-hakaret-ettigi-iddia-edilen-bir-kisi-tutuklandi-1110986872.html",
-   "https://anlatilaninotesi.com.tr/20261212/yapay-zeka-simdi-de-koku-uretiyor-tarif-edilen-kokulari-olusturabilecek-1110987036.html"
+   "https://anlatilaninotesi.com.tr/20261212/yapay-zeka-simdi-de-koku-uretiyor-tarif-edilen-kokulari-olusturabilecek-1110987036.html",
+   "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2729,11 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğan g20 zirvesi için miamiye gidiyor",
-  "akom gün vererek uyardı metrekareye 35 kilogram yağmur bekleniyor",
-  "şampiyonlar liginde geceye türk asıllı hakem damga vurdu dünya gole tepkisini konuşuyor",
-  "emine erdoğandan dünya insan hakları günü mesajı",
-  "instagramdan ailelere şantaj uyarısı çocuğunuz riskli hesapla yazışırsa bildirim gelecek",
   "benzine zam bekleniyor gece yarısı pompaya yansıyacak",
   "mescidi aksaya hanuka baskını 440 israilli gaspçı polis korumalarıyla girdi",
   "dışa bağımlılığa neşter tam 781 stratejik ürün için dev yatırım çağrısı açıldı",
@@ -4228,6 +4223,11 @@
   "rizede mandalina şenliğinin gözdesi mandalinalı kurabiye revani cheesecake ve tiramisu oldu",
   "özgür özelden devlet bahçelinin dokunulmazlık açıklamasına yanıt isabetli tespitine katılıyorum",
   "antalyada hafta sonu gezisine giden çifti acı kaza ayırdı",
-  "galatasaray afyon belediye yüntaşa set vermedi"
+  "galatasaray afyon belediye yüntaşa set vermedi",
+  "başkan uğur ibrahim altaydan çinde küresel çağrı",
+  "istanbulda istinat duvarı alarmı 10 apartman tahliye edildi",
+  "voyager 1 yaklaşık bir aylık sessizliğin ardından yeniden veri göndermeye başladı",
+  "beşiktaşta gaziantep fk mesaisi başladı",
+  "abd başkan yardımcısı vanceten abd için devrim uyarısı bu sorunları çözmezsek devrim yaşanacak"
  ]
 }
