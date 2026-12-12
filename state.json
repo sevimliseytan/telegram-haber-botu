@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emre-belozoglundan-trabzonspor-macinda-rotasyon-olacak-mi-sorusuna-cevap-h1589976",
-   "https://www.ensonhaber.com/almanyada-silahli-saldiriya-ugrayan-milli-guresci-memleketi-aydinda-topraga-verildi-h1589977",
    "https://www.ensonhaber.com/israilde-ben-gvir-donemi-sona-erdi-h1589978",
    "https://www.ensonhaber.com/masterchef-tolganin-esiyle-pozlarina-bakin-bir-ask-hikayesi-h1589979",
    "https://www.ensonhaber.com/kurtulmustan-izleme-komisyonuna-katilmayan-partilere-cagri-bu-mesele-siyasi-polemik-konusu-h1589980",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/perihan-savas-hastanelik-oldu-cok-salgin-var-dikkat-edin-h1590467",
    "https://www.ensonhaber.com/giresunda-vatandaslar-el-birligiyle-yolu-kapatan-tirin-dorsesini-itti-h1590468",
    "https://www.ensonhaber.com/istanbulda-aracta-kanli-hesaplasma-21-yasindaki-gencin-yardim-istedigi-anlar-kamerada-h1590469",
-   "https://www.ensonhaber.com/istanbulda-sahte-polis-ve-savci-tuzagi-milyonluk-vurgunda-2-tutuklama-h1590470"
+   "https://www.ensonhaber.com/istanbulda-sahte-polis-ve-savci-tuzagi-milyonluk-vurgunda-2-tutuklama-h1590470",
+   "https://www.ensonhaber.com/istanbulda-husumetli-gruplar-arasindaki-silahli-yaralamaya-8-tutuklama-h1590471",
+   "https://www.ensonhaber.com/milyarder-vincent-bolloreye-tokat-atan-muhendisten-3-milyar-euroluk-suc-duyurusu-h1590472"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-tukettiginizde-faydalari-saymakla-bitmiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-faiz-kararini-acikladi",
    "https://www.haber7.com/guncel/haber/3683751-kultur-ve-sanatta-47-yillik-gelenek-2026-yili-ozel-odullerinin-sahipleri-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683636-merkez-bankasi-yilin-son-faiz-kararini-acikladi",
    "https://www.haber7.com/guncel/haber/3683752-bursada-trafikte-tehlikeli-mucadele-hem-otomobilini-kullandi-hem-eliyle-camini-sildi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3684212-fenerbahce-yollarini-ayirmisti-dirk-kuyt-ilk-macinda-tarihe-gecti",
    "https://www.haber7.com/dunya/haber/3684213-brezilyada-kamyonun-kabini-dorsesinden-ayrilarak-one-devrildi",
    "https://www.haber7.com/dunya/haber/3684214-ingiliz-mahkemesinden-fetocu-akin-ipeke-agir-darbe-turkiye-lehine-karar",
-   "https://www.haber7.com/dunya/haber/3684216-abdde-camiyi-korurken-sehit-olan-21-yasindaki-gencin-kimligi-belli-oldu"
+   "https://www.haber7.com/dunya/haber/3684216-abdde-camiyi-korurken-sehit-olan-21-yasindaki-gencin-kimligi-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3684215-firari-hukumlu-estetik-yaptirirken-yakalandi-bakan-ciftciden-dikkat-ceken-aciklama",
+   "https://www.haber7.com/siyaset/haber/3684217-son-dakika-disislerinden-israil-aciklamasi-yeni-hukumete"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2722,11 +2722,6 @@
   ]
  },
  "recent_titles": [
-  "urla icra dairesi müdürlüğü",
-  "diyarbakır icra dairesi müdürlüğü",
-  "ankara 24 asliye hukuk mahkemesi",
-  "küçükçekmece 4 sulh hukuk mahkemesi",
-  "elmalı sulh hukuk mahkemesi",
   "aydında 35 kaçak göçmen yakalandı 3 tutuklama",
   "içişleri bakanı mustafa çiftçi ülkesine dönen suriyeli sayısını açıkladı",
   "dodon ukrayna iha üretim tesislerini moldovaya taşımak istiyor",
@@ -4221,6 +4216,11 @@
   "istanbulda sahte polis ve savcı tuzağı milyonluk vurgunda 2 tutuklama",
   "istanbulda husumetli gruplar arasındaki silahlı yaralamaya 8 tutuklama",
   "kızılcık şerbeti 151 bölüm 1 fragman izle final fragmanı gibi",
-  "12 ilaç ve bir test geri ödeme kapsamına alındı aralarında 7 adet yenilikçi kanser ilacı da var"
+  "12 ilaç ve bir test geri ödeme kapsamına alındı aralarında 7 adet yenilikçi kanser ilacı da var",
+  "son dakika dışişlerinden israil açıklaması yeni hükümete",
+  "20 yıl cezası vardı jasat estetik yaptırırken enseledi",
+  "avrupada ödeme sistemlerinde kesintilere karşı tedbirler arttı",
+  "milyarder vincent bolloreye tokat atan mühendisten 3 milyar euroluk suç duyurusu",
+  "acun ilıcalı anderson taliscanın fenerbahçeden ayrılık sürecini anlattı"
  ]
 }
