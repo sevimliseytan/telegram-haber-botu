@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kktcdeki-feribot-faciasinda-karisan-cenazeler-yeniden-defnedildi-aile-ayni-aciyi-ikinci-ke-h1590028",
-   "https://www.ensonhaber.com/mardin-buyuksehir-belediye-baskani-ahmet-turk-gorevine-geri-dondu-h1590029",
    "https://www.ensonhaber.com/galatasaray-baris-alper-yilmaz-icin-uefaya-gidiyor-h1590030",
    "https://www.ensonhaber.com/balikesirde-otomobil-hareket-halinde-alev-aldi-h1590031",
    "https://www.ensonhaber.com/samsun-valiliginden-karbonmonoksit-zehirlenmesi-uyarisi-h1590032",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israilin-ateskese-ragmen-gazzeye-saldirilarinda-hamile-kadin-ve-esi-dahil-4-filistinli-hay-h1590519",
    "https://www.ensonhaber.com/sivasta-tir-soforu-aracinda-olu-halde-bulundu-h1590520",
    "https://www.ensonhaber.com/gaziantepte-basibos-sokak-kopegi-dehseti-kulubedeki-kedileri-parcaladilar-h1590521",
-   "https://www.ensonhaber.com/antalyada-25-metrelik-olum-ucurumu-otomobildeki-2-kisi-kurtarildi-h1590522"
+   "https://www.ensonhaber.com/antalyada-25-metrelik-olum-ucurumu-otomobildeki-2-kisi-kurtarildi-h1590522",
+   "https://www.ensonhaber.com/sirbistandaki-patlamanin-yarattigi-hasar-havadan-goruntulendi-h1590523",
+   "https://www.ensonhaber.com/burhanettin-durandan-israilin-suriyedeki-askeri-faaliyetlerine-kinama-h1590524"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/egitim/haber/3683793-kampuse-ulasim-zorlugu-universite-ogrencilerinin-akademik-basarisini-dusuruyor",
-   "https://www.haber7.com/guncel/haber/3683794-alanyada-bir-depodan-2-tondan-fazla-tarihi-gecmis-kofte-cikti",
-   "https://spor.haber7.com/fenerbahce/haber/3683796-fenerbahce-romelu-lukakunun-biletini-kesti-kendine-kulup-bul",
    "https://ekonomi.haber7.com/ekonomi/haber/3683795-piyasanin-bekledigi-haber-geldi-abdnin-enflasyon-verileri-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683797-abnin-uzun-vadeli-butce-gorusmeleri-ocak-ayina-ertelendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683799-zincir-marketlere-meyve-sebze-kurali-ureticiden-al",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/yasam/haber/3684237-ulku-ocakli-genclik-elcileri-bagimlilik-egitimlerine-katilan-90-universiteliye-belge",
    "https://www.haber7.com/siyaset/haber/3684261-son-dakika-bahceliden-onemli-aciklamalar",
    "https://www.haber7.com/3sayfa/haber/3684262-hakkaride-kayak-sezonu-halay-ve-horonlarla-acildi",
-   "https://www.haber7.com/siyaset/haber/3684261-son-dakika-bahceliden-liderlik-tarifi-kendini-guncelle-diyerek-acikladi"
+   "https://www.haber7.com/siyaset/haber/3684261-son-dakika-bahceliden-liderlik-tarifi-kendini-guncelle-diyerek-acikladi",
+   "https://www.haber7.com/guncel/haber/3684263-kalp-krizi-direksiyon-basinda-geldi-kadina-carpti-cocuk-kil-payi-kurtuldu",
+   "https://spor.haber7.com/galatasaray/haber/3684264-milyonlarca-galatasaray-taraftari-merak-ediyordu-iste-osimhenin-almanyaya-gitme-nedeni",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684247-haydarpasa-garinda-13-yillik-hasret-sona-erdi-ulasim-ve-kultur-bir-arada-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2726,7 +2726,6 @@
   ]
  },
  "recent_titles": [
-  "harç ve ücretlerde yeni dönem yıl bitmeden alan daha az ödeyecek",
   "putin canlı yayında halkın ve gazetecilerin sorularını yanıtlayacak",
   "gümrüklerde 2027 tarifesi belli oldu usulsüzlük cezası tutarı ve fazla çalışma ücretleri yeniden belirlendi",
   "galatasaray uefaya başvuruyor",
@@ -4225,6 +4224,7 @@
   "haydarpaşa garında 13 yıllık hasret sona erdi ulaşım ve kültür bir arada olacak",
   "antalyada 25 metrelik ölüm uçurumu otomobildeki 2 kişi kurtarıldı",
   "sırbistandaki patlamanın yarattığı hasar havadan görüntülendi",
-  "haydarpaşa tren garı yeniden trenle buluştu ilk test sürüşü yapıldı"
+  "haydarpaşa tren garı yeniden trenle buluştu ilk test sürüşü yapıldı",
+  "burhanettin durandan israilin suriyedeki askeri faaliyetlerine kınama"
  ]
 }
