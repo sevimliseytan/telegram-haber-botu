@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/beril-pozam-imaj-degisikligine-gitti-saclar-artik-kisacik-h1590152",
-   "https://www.ensonhaber.com/marsin-iklim-gecmisi-cozuldu-yasam-kosullari-defalarca-degisti-h1590153",
    "https://www.ensonhaber.com/deniz-yavuzyilmaz-yeni-partiden-istifa-etti-h1590154",
    "https://www.ensonhaber.com/rize-valisi-baydastan-arama-calismalari-sirasinda-yaralanan-polis-memuruna-ziyaret-h1590155",
    "https://www.ensonhaber.com/yazarlar/rojda-altintas/yoksullarin-ozel-hayati-yok-mu",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/okan-buruktan-super-kupa-formatina-elestiri-h1590645",
    "https://www.ensonhaber.com/aziz-yildirim-futbol-akademisi-teknik-sorumlulariyla-gorustu-h1590646",
    "https://www.ensonhaber.com/avrupada-olaylar-durmak-bilmiyor-adres-bu-kez-italyanin-baskenti-roma-h1590647",
-   "https://www.ensonhaber.com/balikesir-bandirmada-saganak-sonrasi-yollar-gole-dondu-h1590648"
+   "https://www.ensonhaber.com/balikesir-bandirmada-saganak-sonrasi-yollar-gole-dondu-h1590648",
+   "https://www.ensonhaber.com/mustafa-dalcidan-galatasaray-yorumu-bizim-icin-zor-bir-macti-h1590649",
+   "https://www.ensonhaber.com/hazine-ve-maliye-bakanligi-ile-disisleri-bakanliginin-2027-butceleri-kabul-edildi-h1590650"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3683870-bahceliden-son-dakika-aciklamasi-hakkindaki-iddialara-yanit-spekulasyonlara-inanmayin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683871-spkden-3-kisiye-gecici-islem-yasagi",
-   "https://www.haber7.com/dunya/haber/3683872-israilli-vekil-mecliste-cildirdi-umurumda-degil-sizin-hukumetiniz",
    "https://spor.haber7.com/besiktas/haber/3683873-alman-polisinden-skandal-besiktas-maci-gec-baslayacak",
    "https://www.haber7.com/guncel/haber/3683874-kirmizi-bultenle-aranan-ozdemir-davran-sirbistandan-turkiyeye-iade-edildi",
    "https://spor.haber7.com/trabzonspor/haber/3683852-firtina-avrupada-esti-trabzonspordan-2-gollu-zafer",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/teknoloji/haber/3684337-t3-fpv-dron-akademisi-staj-programi-icin-basvurular-basladi",
    "https://www.haber7.com/guncel/haber/3684339-bakan-memisoglu-7-yenilikci-kanser-ilaci-geri-odeme-kapsamina-alindi",
    "https://spor.haber7.com/galatasaray/haber/3684340-okan-buruktan-super-kupa-isyani-adil-degil-diyerek-formati-elestirdi",
-   "https://www.haber7.com/dunya/haber/3684341-naza-belgeseline-yogun-ilgi-5-gunde-63-milyon-izlenme"
+   "https://www.haber7.com/dunya/haber/3684341-naza-belgeseline-yogun-ilgi-5-gunde-63-milyon-izlenme",
+   "https://www.haber7.com/guncel/haber/3684343-evinden-cagirdiklari-genci-tabancayla-vurup-oldurduler",
+   "https://www.haber7.com/dunya/haber/3684342-berlinde-siddetli-patlama-benzeri-sesleri-duyuldu-binlerce-acil-durum-ihbari-yapildi",
+   "https://spor.haber7.com/galatasaray/haber/3684344-kendimi-sucluyorum-diyen-okan-buruktan-aek-itirafi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,8 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "güneydoğu asyaya türk imzası roketsan ile viettel group güçlerini birleştirdi",
-  "rivian sürücüsüz taksisini tanıttı 2028de uberde yolcu taşıyacak",
   "yaya geçidinde feci kaza 14 yaşındaki esatın hayatını kaybettiği anlar",
   "tbmmye gelen tek bir dilekçeyle milyonlara ulaştı",
   "murat gülibrahimoğlu hakkında kırmızı bülten talebi",
@@ -4228,6 +4226,8 @@
   "evinden çağırdıkları genci tabancayla vurup öldürdüler",
   "berlinde şiddetli patlama benzeri sesleri duyuldu binlerce acil durum ihbarı yapıldı",
   "balıkesir bandırmada sağanak sonrası yollar göle döndü",
-  "mustafa dalcıdan galatasaray yorumu bizim için zor bir maçtı"
+  "mustafa dalcıdan galatasaray yorumu bizim için zor bir maçtı",
+  "kendimi suçluyorum diyen okan buruktan aek itirafı",
+  "hazine ve maliye bakanlığı ile dışişleri bakanlığının 2027 bütçeleri kabul edildi"
  ]
 }
