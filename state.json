@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yazarlar/fatih-yildirim/asgari-ucret-icin-ne-teklif-ettiler",
-   "https://www.ensonhaber.com/eczacibasi-dunya-kulupler-sampiyonasinda-yari-finalde-h1590036",
-   "https://www.ensonhaber.com/secil-erzandan-anayasa-mahkemesine-basvuru-h1590037",
-   "https://www.ensonhaber.com/ankarada-plak-sirketi-sahibi-11inci-kattan-duserek-can-verdi-h1590038",
    "https://www.ensonhaber.com/hatayda-freni-bosalan-vidanjor-otomobile-carpti-2-olu-h1590039",
    "https://www.ensonhaber.com/bitliste-paletli-ambulans-takla-atti-5-saglik-personeli-yaralandi-h1590040",
    "https://www.ensonhaber.com/abdde-enflasyon-kasimda-yillik-yuzde-37-oldu-h1590041",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/fenerbahceden-trabzonspora-kadikoyde-buyuk-ustunluk-h1590527",
    "https://www.ensonhaber.com/devlet-bahceli-ezberleri-bozmaktan-cekinmeyin-h1590528",
    "https://www.ensonhaber.com/iyi-partili-lutfu-turkkanin-dilovasindaki-yag-fabrikasi-muhurlendi-h1590529",
-   "https://www.ensonhaber.com/manisada-kazada-olen-askerlik-arkadaslari-ayni-gun-topraga-verildi-h1590530"
+   "https://www.ensonhaber.com/manisada-kazada-olen-askerlik-arkadaslari-ayni-gun-topraga-verildi-h1590530",
+   "https://www.ensonhaber.com/mardinde-ayni-tarla-5inci-kez-kundaklandi-bag-evi-ve-tarim-ekipmanlari-yakildi-h1590531",
+   "https://www.ensonhaber.com/adiyamanda-kar-yagisini-firsat-bilen-suruculer-kavsakta-drift-atti-h1590532",
+   "https://www.ensonhaber.com/devlet-bahceliden-terorsuz-turkiye-cikisi-devlet-politikasi-demektir-h1590533",
+   "https://www.ensonhaber.com/40-gunluk-hasret-regaip-kandilinde-sona-erdi-alimin-imamina-kostugu-anlar-duygulandirdi-h1590534"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683801-kurtulmus-turkiye-somalinin-toprak-butunlugunu-desteklemeyi-surdurecek",
    "https://www.haber7.com/yasam/haber/3683654-koyu-komple-maviye-boyadilar-nedenini-duyanlar-akin-ediyor",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683787-napolide-noa-langdan-napoliden-ayrilik-sinyali",
    "https://www.haber7.com/egitim/haber/3683793-ogrenci-yurtlarinda-kampuse-yakinlik-ve-calisma-alanlari-onem-kazaniyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684265-bitcoinde-buyuk-tehlike-uzmanlar-kotu-senaryoyu-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684267-tmo-acikladi-depodaki-13-bin-ton-urun-kayip",
    "https://www.haber7.com/guncel/haber/3684266-iletisim-baskani-duran-abdde-camiye-duzenlenen-silahli-saldiriyi-kinadi",
-   "https://www.haber7.com/siyaset/haber/3684268-devlet-bahceliden-son-dakika-dokunulmazlik-mesaji"
+   "https://www.haber7.com/siyaset/haber/3684268-devlet-bahceliden-son-dakika-dokunulmazlik-mesaji",
+   "https://spor.haber7.com/trabzonspor/haber/3684270-trabzonspor-fenerbahce-maci-kamp-kadrosunu-acikladi-mohamed-salah-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2123,7 +2123,8 @@
    "https://www.mynet.com/magazin/turk-telekom-un-dijital-muzik-platformu-muud-da-2026-nin-en-cok-dinlenen-sarkilari-belli-oldu-130100608836",
    "https://www.mynet.com/magazin/gamze-ercel-ikinci-kez-anne-oldu-kizina-bakin-hangi-ismi-verdi-130100608842",
    "https://www.mynet.com/magazin/hande-subasi-sessiz-sedasiz-evlendi-gelinligi-tam-not-aldi-130100608845",
-   "https://www.mynet.com/magazin/selda-bagcan-ile-rahmi-koc-un-diyalogu-gundem-oldu-siz-varken-esamem-okunmaz-130100608848"
+   "https://www.mynet.com/magazin/selda-bagcan-ile-rahmi-koc-un-diyalogu-gundem-oldu-siz-varken-esamem-okunmaz-130100608848",
+   "https://www.mynet.com/magazin/18-ayda-tam-25-kilo-verdi-isin-karaca-zayiflama-sirrini-verdi-130100608851"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261206/istanbul-dahil-11-il-icin-sari-alarm-uc-tehlike-bir-arada-kar-kalinligi-20-santimetreyi-bulacak-1110839000.html",
@@ -2722,15 +2723,11 @@
    "https://www.turkiyehaberajansi.com/abd-kuantum-ve-yari-iletkenlere-kuresel-lisans-zorunlulugu-getirmeye-hazirlaniyor/132008/",
    "https://www.turkiyehaberajansi.com/trump-federal-kurumlarin-siber-guvenligi-icin-yapay-zeka-odakli-memorandumu-imzaladi/132007/",
    "https://www.turkiyehaberajansi.com/turkiye-den-somali-ye-taziye-mesaji/132013/",
-   "https://www.turkiyehaberajansi.com/eyupsultan-belediye-baskan-vekili-muhammet-cakir-gorevine-basladi/132014/"
+   "https://www.turkiyehaberajansi.com/eyupsultan-belediye-baskan-vekili-muhammet-cakir-gorevine-basladi/132014/",
+   "https://www.turkiyehaberajansi.com/edirne-emniyet-muduru-ayhan-dan-emekli-personellere-vefa/132015/"
   ]
  },
  "recent_titles": [
-  "abdde sahte pilot kimliğiyle 245 kez ücretsiz uçtu 6 ay hapis cezasına çarptırıldı",
-  "hatayda suç makinası motosiklet hırsızı önce kameralara sonra polise yakalandı",
-  "gümrükte usulsüzlük cezası ve fazla çalışma ücretleri arttı",
-  "bursada yanan otomobilin başında ellerini ısıttı görenleri şaşırttı",
-  "rizedeki cinayet zanlısının kaçış güzergahına ait yeni görüntüler bulundu",
   "arda güler ingilizleri kendine hayran bıraktı övgüler peş peşe geldi",
   "israilde netanyahuya şok derhal makam odasını boşaltması istendi",
   "istinaf hukuka uygun buldu atlas çağlayanın ailesi dosyayı yargıtaya taşıyacak",
@@ -4225,6 +4222,11 @@
   "manisada kazada ölen askerlik arkadaşları aynı gün toprağa verildi",
   "mardinde aynı tarla 5inci kez kundaklandı bağ evi ve tarım ekipmanları yakıldı",
   "adıyamanda kar yağışını fırsat bilen sürücüler kavşakta drift attı",
-  "devlet bahçeliden terörsüz türkiye çıkışı devlet politikası demektir"
+  "devlet bahçeliden terörsüz türkiye çıkışı devlet politikası demektir",
+  "trabzonspor fenerbahçe maçı kamp kadrosunu açıkladı mohamed salah kararı",
+  "türkiyenin 67 ili bu köyde buluştu her yöreden bir iz var",
+  "40 günlük hasret regaip kandilinde sona erdi alimin imamına koştuğu anlar duygulandırdı",
+  "18 ayda tam 25 kilo verdi işın karaca zayıflama sırrını verdi",
+  "edirne emniyet müdürü ayhandan emekli personellere vefa"
  ]
 }
