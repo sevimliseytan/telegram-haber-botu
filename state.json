@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/irandan-israile-ugrayan-gemilere-hurmuz-bogazi-yasagi-h1590144",
-   "https://www.ensonhaber.com/demet-ozdemir-davet-tarziyla-cok-begenildi-h1590145",
-   "https://www.ensonhaber.com/boluda-43-buyuklugunde-deprem-h1590146",
    "https://www.ensonhaber.com/yeni-donem-1-ocakta-basliyor-araclarda-plaka-standartlari-degisiyor-h1590147",
    "https://www.ensonhaber.com/kasko-ve-trafik-sigortasinda-yeni-donem-tazminat-tek-seferde-nakit-odenecek-h1590148",
    "https://www.ensonhaber.com/israil-basbakani-eisenkot-ve-abd-baskani-trump-telefonda-gorustu-h1590149",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/elazigda-minibusun-carptigi-kadin-yasamini-yitirdi-h1590637",
    "https://www.ensonhaber.com/igdir-fk-bodrum-fkyi-iki-golle-gecti-h1590638",
    "https://www.ensonhaber.com/paris-saint-germain-derbide-paris-fcyi-yikti-h1590639",
-   "https://www.ensonhaber.com/galatasaray-taraftari-okan-buruk-sen-bizim-gururumuzsun-h1590640"
+   "https://www.ensonhaber.com/galatasaray-taraftari-okan-buruk-sen-bizim-gururumuzsun-h1590640",
+   "https://www.ensonhaber.com/trump-zelenskyye-telefonda-sesini-yukseltti-iddiasi-h1590641",
+   "https://www.ensonhaber.com/rafael-leao-eyupspor-galatasaray-macini-tribunden-izledi-h1590642",
+   "https://www.ensonhaber.com/cristiano-ronaldo-1000-gol-hedefine-biraz-daha-yaklasti-h1590643"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683866-bakan-uraloglu-mujdeyi-verdi-otoyollarda-yeni-sisteme-geciliyor-aninda-sms-gonderilecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3683867-bakan-mehmet-simsek-tarih-verdi-elimizden-geleni-yaptik",
    "https://ekonomi.haber7.com/ekonomi/haber/3683867-bakan-mehmet-simsek-tarih-verdi-adimlar-atiyoruz",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683868-bayer-leverkusen-besiktas-ilk-11ler-belli-oldu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3684314-aslan-zorlanmadan-kazandi-deplasmanda-gol-yagdirdi",
    "https://www.haber7.com/dunya/haber/3684334-trump-ile-zelenskiyden-hararetli-gorusme-sesini-yukseltti-putine-git-dedi",
    "https://spor.haber7.com/galatasaray/haber/3684335-okan-buruk-tarihe-gecti-efsane-ismi-geride-birakti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684336-fiyati-2-liraya-kadar-dustu-elma-dalinda-kaldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684336-fiyati-2-liraya-kadar-dustu-elma-dalinda-kaldi",
+   "https://spor.haber7.com/besiktas/haber/3684317-hapoel-macinin-kahramani-olmustu-formasi-cumhurbaskani-erdogana-hediye-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,10 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "bakan bolat arap ülkeleriyle hizmetler ticaretinde de güçlü ekonomik ortaklığımız var",
-  "nevşehirde siber suç operasyonu 2 tutuklama",
-  "kıbrısta hastanelik olmuştu irem derici yaşadığı nöbetin perde arkasını anlattı",
-  "5 yıl önce kıyıya vuran 14 metrelik dev balinanın iskeleti bilim dünyasına kazandırıldı",
   "ytb 37 ülkede 632 nefret saldırısını kayıt altına aldı",
   "samsun sahilinde rusça yazılı dron parçaları bulundu",
   "5 yıl önce kıyıya vurmuştu dev balinanın iskeleti müzede yerini aldı",
@@ -4228,6 +4224,10 @@
   "fiyatı 2 liraya kadar düştü elma dalında kaldı",
   "galatasaray taraftarı okan buruk sen bizim gururumuzsun",
   "trump zelenskyye telefonda sesini yükseltti iddiası",
-  "rafael leao eyüpspor  galatasaray maçını tribünden izledi"
+  "rafael leao eyüpspor  galatasaray maçını tribünden izledi",
+  "hapoel maçının kahramanı olmuştu forması cumhurbaşkanı erdoğana hediye edildi",
+  "türk usulü diplomasi krizler karşısında diyalog ve müzakere",
+  "t3 fpv dron akademisi staj programı için başvurular başladı",
+  "cristiano ronaldo 1000 gol hedefine biraz daha yaklaştı"
  ]
 }
