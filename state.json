@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fatih-terime-3-kulupten-teklif-geldi-hepsini-reddetti-h1590011",
-   "https://www.ensonhaber.com/ankarada-kuvvetli-kar-yagisi-bekleniyor-h1590012",
-   "https://www.ensonhaber.com/mahalli-idare-sirketlerinin-veri-giris-sureleri-yeniden-duzenlendi-h1590013",
    "https://www.ensonhaber.com/aydinda-24-yillik-faili-mechulu-itiraf-mektubu-aydinlatti-maktulun-kiyafetleri-ve-suc-alet-h1590014",
    "https://www.ensonhaber.com/belcikada-insan-haklari-konusunda-yasal-guvence-ile-uygulama-arasinda-ucurum-var-h1590015",
    "https://www.ensonhaber.com/cinde-tattilar-rizede-pisirdiler-pilava-bakin-ne-eklediler-h1590016",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/gamze-ercel-ikinci-kez-anne-oldu-kizinin-ismini-de-acikladi-h1590502",
    "https://www.ensonhaber.com/turkiyeye-10-ayda-94-milyar-dolarlik-uluslararasi-yatirim-geldi-h1590503",
    "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eisenkot-da-once-aglama-duvarina-gitti-h1590504",
-   "https://www.ensonhaber.com/medinedeki-tarihi-gars-kuyusu-umrecilerin-ziyaret-duraklari-arasinda-h1590505"
+   "https://www.ensonhaber.com/medinedeki-tarihi-gars-kuyusu-umrecilerin-ziyaret-duraklari-arasinda-h1590505",
+   "https://www.ensonhaber.com/adiyamanda-deprem-konutlarinda-yasayan-cocuklarin-kar-sevinci-h1590506",
+   "https://www.ensonhaber.com/elazigda-3-gun-once-kaybolmustu-aramalar-baraj-golunde-yogunlasti-h1590507",
+   "https://www.ensonhaber.com/diyarbakirda-tarihi-mekanlar-kar-yagisiyla-beyaza-burundu-h1590508"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683782-erdogan-alevi-bektasi-kultur-ve-cemevi-baskanini-kabul-etti",
-   "https://www.haber7.com/teknoloji/haber/3683783-yunanistandan-itiraf-1974-ambargosu-ters-tepki-turkiye-kendi-savunma-ussunu-kurdu",
    "https://www.haber7.com/kitap/haber/3683784-avrupadaki-irkci-saldirilar-ortaya-cikti-37-ulkede-632-vaka",
    "https://www.haber7.com/guncel/haber/3683785-mamak-belediyesinde-ikramiye-sovu-krize-donustu-maaslar-45-ay-gecikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683786-560-milyar-dolarlik-dev-pazara-kapi-aralandi-kanada-ile-stada-ilk-tur-tamam",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3684250-fenerbahce-ile-trabzonspor-arasinda-140-randevu",
    "https://www.haber7.com/guncel/haber/3684251-otobuse-kartopu-sakasi-soforu-hastanelik-etti-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3684252-koyde-korkutan-hareketlilik-6-ev-bosaltildi-cok-sayida-ekip-bolgede",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684253-12-ilac-ve-bir-test-geri-odeme-kapsamina-alindi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684253-12-ilac-ve-bir-test-geri-odeme-kapsamina-alindi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684254-40-yillik-gida-sirketi-iflasin-esiginde-alacaklilara-onemli-cagri-yapildi",
+   "https://www.haber7.com/guncel/haber/3684255-bursada-ilginc-anlar-kamerada-sobaya-yanik-yag-doktu-arkasini-doner-donmez-patladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2724,8 +2724,6 @@
   ]
  },
  "recent_titles": [
-  "israilde ne değişecek",
-  "bitcoinin yükselişi kısa sürdü fed etkisini kaybetti",
   "kara kartal almanyada 3 puan peşinde bayer leverkusenbeşiktaş muhtemel 11ler",
   "o sözler hızla yayılınca tepki yağdı selin türkmenden açıklama",
   "zara sahnede tarzını değiştirdi beyaz elbisesi ve dansına yorum yağdı",
@@ -4223,6 +4221,8 @@
   "medinedeki tarihi gars kuyusu umrecilerin ziyaret durakları arasında",
   "adıyamanda deprem konutlarında yaşayan çocukların kar sevinci",
   "elazığda 3 gün önce kaybolmuştu aramalar baraj gölünde yoğunlaştı",
-  "gamze erçel ikinci kez anne oldu kızına bakın hangi ismi verdi"
+  "gamze erçel ikinci kez anne oldu kızına bakın hangi ismi verdi",
+  "diyarbakırda tarihi mekanlar kar yağışıyla beyaza büründü",
+  "gaziantepte çocukların tehlikeli kar topu oyunu otobüs sürücüsünü canından ediyordu"
  ]
 }
