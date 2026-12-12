@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-yakalandi-h1590007",
-   "https://www.ensonhaber.com/hakkari-soguktan-dondu-buz-sarkitlari-1-metreyi-gecti-h1590008",
    "https://www.ensonhaber.com/rekabet-kurulu-beyaz-esya-firmasina-sorusturma-acti-h1590009",
    "https://www.ensonhaber.com/diyarbakirda-yasak-ask-cinayetinde-karar-ese-beraat-onun-sevgilisine-muebbet-h1590010",
    "https://www.ensonhaber.com/fatih-terime-3-kulupten-teklif-geldi-hepsini-reddetti-h1590011",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bursada-16-yasindaki-genc-evinin-onunde-olu-bulundu-h1590498",
    "https://www.ensonhaber.com/beton-duvar-donemi-sona-erdi-yerine-gurultuyu-azaltan-agaclar-geliyor-h1590499",
    "https://www.ensonhaber.com/12-ilac-ve-bir-test-sgknin-geri-odeme-listesine-alindi-h1590500",
-   "https://www.ensonhaber.com/besiktasta-son-15-gunde-yasananlar-batumdan-almanyaya-uzanan-zorlu-surec-h1590501"
+   "https://www.ensonhaber.com/besiktasta-son-15-gunde-yasananlar-batumdan-almanyaya-uzanan-zorlu-surec-h1590501",
+   "https://www.ensonhaber.com/gamze-ercel-ikinci-kez-anne-oldu-kizinin-ismini-de-acikladi-h1590502",
+   "https://www.ensonhaber.com/turkiyeye-10-ayda-94-milyar-dolarlik-uluslararasi-yatirim-geldi-h1590503"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683778-putinden-akkuyu-ngs-aciklamasi-erdogan-belirli-gorevler-verdi-yerine-getiriliyor",
    "https://spor.haber7.com/birinci-lig/haber/3683780-trendyol-1-ligde-18-haftanin-programi",
    "https://www.haber7.com/dunya/haber/3683781-gazzede-insan-var-hakki-yok-bati-seyirci-kaldi-sesini-turkiye-yukseltti",
    "https://www.haber7.com/guncel/haber/3683782-erdogan-alevi-bektasi-kultur-ve-cemevi-baskanini-kabul-etti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684247-istanbulda-ulasim-agi-genisliyor-bakan-uraloglundan-onemli-aciklamalar",
    "https://www.haber7.com/dunya/haber/3684248-abdde-sahte-pilot-kimligiyle-245-kez-ucretsiz-ucan-dolandiriciya-hapis-cezasi",
    "https://spor.haber7.com/super-lig/haber/3684249-super-ligde-gunun-ilk-maci-erzurumspor-fk-kasimpasa-canli",
-   "https://spor.haber7.com/super-lig/haber/3684250-fenerbahce-ile-trabzonspor-arasinda-140-randevu"
+   "https://spor.haber7.com/super-lig/haber/3684250-fenerbahce-ile-trabzonspor-arasinda-140-randevu",
+   "https://www.haber7.com/guncel/haber/3684251-otobuse-kartopu-sakasi-soforu-hastanelik-etti-o-anlar-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2723,9 +2723,6 @@
   ]
  },
  "recent_titles": [
-  "trump yeni planı duyurdu halletmemiz gereken bir yer daha var",
-  "altın fiyatlarında sert hareketler gözler bugün açıklanacak veride",
-  "çıldır gölü dondu atlı kızaklar buza indi simge etkinlikte heyecan başladı",
   "sayıştaydan ibbnin reklam ihalelerine ilişkin kritik tespit 311 milyonluk fark",
   "gençlerin meslek seçimi neye göre şekillenmeli",
   "fırtına ilk 8 yolunda hata yapmak istemiyor trabzonsporjablonec muhtemel 11ler",
@@ -4222,6 +4219,9 @@
   "fenerbahçe ile trabzonspor arasında 140 randevu",
   "beşiktaşta son 15 günde yaşananlar batumdan almanyaya uzanan zorlu süreç",
   "gamze erçel ikinci kez anne oldu kızının ismini de açıkladı",
-  "fatih terimin what can i do sometimes sözünün patentini aldığı ortaya çıktı 12 kez başvurmuş"
+  "fatih terimin what can i do sometimes sözünün patentini aldığı ortaya çıktı 12 kez başvurmuş",
+  "otobüse kartopu şakası şoförü hastanelik etti o anlar kamerada",
+  "köyde korkutan hareketlilik 6 ev boşaltıldı çok sayıda ekip bölgede",
+  "türkiyeye 10 ayda 94 milyar dolarlık uluslararası yatırım geldi"
  ]
 }
