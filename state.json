@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/financial-times-cumhurbaskani-erdogan-devreye-girdi-abd-ve-israilin-iran-plani-coktu-h1590020",
-   "https://www.ensonhaber.com/dunya-altin-konseyi-altin-2027de-yuzde-20-yukselebilir-h1590021",
    "https://www.ensonhaber.com/turkiye-nijerde-ilk-yurt-disi-altin-uretimine-basladi-h1590022",
    "https://www.ensonhaber.com/tesisatcilar-ozelikle-soylemiyor-gidere-1-kasik-dokunce-cozuluyor-h1590023",
    "https://www.ensonhaber.com/porsche-14-binden-fazla-araci-geri-cagiriyor-iste-nedeni-h1590024",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/diyarbakirda-6-yil-sonra-cozulen-cinayet-davasinda-19-sanik-hakim-karsisinda-h1590511",
    "https://www.ensonhaber.com/konyada-babasina-masaj-yaptirdi-beyin-damari-yirtildi-h1590512",
    "https://www.ensonhaber.com/her-gebeye-ebe-uygulamasiyla-65-bin-547-anne-adayina-ulasildi-h1590513",
-   "https://www.ensonhaber.com/trabzonsporda-muhammed-salah-icin-karar-gunu-h1590514"
+   "https://www.ensonhaber.com/trabzonsporda-muhammed-salah-icin-karar-gunu-h1590514",
+   "https://www.ensonhaber.com/iletisim-baskani-durandan-abddeki-cami-saldirisina-tepki-h1590515",
+   "https://www.ensonhaber.com/bilecikte-direksiyonda-kalp-krizi-gecirip-otomobille-2-yayaya-carpan-surucu-kurtarilamadi-h1590516"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683785-mamak-belediyesinde-ikramiye-sovu-krize-donustu-maaslar-45-ay-gecikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683786-560-milyar-dolarlik-dev-pazara-kapi-aralandi-kanada-ile-stada-ilk-tur-tamam",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-eski-takimini-oven-noa-lang-napoliden-ayrilik-sinyali-verdi",
-   "https://www.haber7.com/kultur/haber/3683788-ruhi-sari-tiyatro-diger-butun-alanlardan-daha-durust",
    "https://www.haber7.com/egitim-ogretim/haber/3683789-osym-duyurdu-2027-kaymakamlik-on-basvuru-sonuclari-aciklandi-iste-nihai-basvuru-takvimi",
    "https://www.haber7.com/guncel/haber/3683790-hatayda-feci-kaza-2-kisi-hayatini-kaybetti",
    "https://www.haber7.com/kultur/haber/3683792-unesconun-sekizinci-buyuk-bulusmasinda-bakan-ersoydan-kritik-aciklamalar",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684253-12-ilac-ve-bir-test-geri-odeme-kapsamina-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684254-40-yillik-gida-sirketi-iflasin-esiginde-alacaklilara-onemli-cagri-yapildi",
    "https://www.haber7.com/guncel/haber/3684255-bursada-ilginc-anlar-kamerada-sobaya-yanik-yag-doktu-arkasini-doner-donmez-patladi",
-   "https://spor.haber7.com/basketbol/haber/3684256-2029-fiba-avrupa-basketbol-sampiyonasinin-mac-takvimi-aciklandi"
+   "https://spor.haber7.com/basketbol/haber/3684256-2029-fiba-avrupa-basketbol-sampiyonasinin-mac-takvimi-aciklandi",
+   "https://www.haber7.com/guncel/haber/3684257-bursada-16-yasindaki-cocuk-evinin-onunde-olu-bulundu",
+   "https://www.haber7.com/dunya/haber/3684258-abdden-kubaya-teklif-ya-turkiyeye-surgun-ya-savas",
+   "https://www.haber7.com/guncel/haber/3684259-bursada-yurek-yakan-olay-16-yasindaki-genc-evinin-onunde-olu-bulundu",
+   "https://www.haber7.com/siyaset/haber/3684260-ak-parti-kadin-kollarindan-kadin-girisimcilere-yeni-egitim-ve-saha-destegi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2121,7 +2121,8 @@
    "https://www.mynet.com/magazin/dizisi-final-yapmadan-teklif-ustune-teklif-yagdi-eylul-lize-kandemir-kararini-verdi-130100608830",
    "https://www.mynet.com/magazin/kizilcik-serbeti-151-bolum-1-fragman-izle-final-fragmani-gibi-130100608833",
    "https://www.mynet.com/magazin/turk-telekom-un-dijital-muzik-platformu-muud-da-2026-nin-en-cok-dinlenen-sarkilari-belli-oldu-130100608836",
-   "https://www.mynet.com/magazin/gamze-ercel-ikinci-kez-anne-oldu-kizina-bakin-hangi-ismi-verdi-130100608842"
+   "https://www.mynet.com/magazin/gamze-ercel-ikinci-kez-anne-oldu-kizina-bakin-hangi-ismi-verdi-130100608842",
+   "https://www.mynet.com/magazin/hande-subasi-sessiz-sedasiz-evlendi-gelinligi-tam-not-aldi-130100608845"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261205/afdli-milletvekili-rothfuss-ukraynadaki-catismayi-koruklemek-avrupa-ve-natonun-gelecegini-riske-1110838485.html",
@@ -2724,10 +2725,6 @@
   ]
  },
  "recent_titles": [
-  "emeklilerin refahı için 3 kritik düzenleme",
-  "türkiyenin köklü şeker şirketi abdye satıldı ülker ve cerestar ortaklığıyla kurulmuştu",
-  "türkiyenin köklü şeker şirketi abdye satıldı",
-  "sultangazide korkutan yangın",
   "ekrem imamoğlunun akrabasına gözaltı kararı",
   "yılın son faiz kararı bugün açıklanacak beklentiler ne yönde",
   "dolar ve euro kaç tl oldu işte güncel fiyatlar",
@@ -4223,6 +4220,10 @@
   "2029 fiba avrupa basketbol şampiyonasının maç takvimi açıklandı",
   "abdden kübaya teklif ya türkiyeye sürgün ya da savaş",
   "trabzonsporda muhammed salah için karar günü",
-  "iletişim başkanı durandan abddeki cami saldırısına tepki"
+  "iletişim başkanı durandan abddeki cami saldırısına tepki",
+  "ak parti kadın kollarından kadın girişimcilere yeni eğitim ve saha desteği",
+  "son dakika bahçeliden önemli açıklamalar",
+  "bilecikte direksiyonda kalp krizi geçirip otomobille 2 yayaya çarpan sürücü kurtarılamadı",
+  "hande subaşı sessiz sedasız evlendi gelinliği tam not aldı"
  ]
 }
