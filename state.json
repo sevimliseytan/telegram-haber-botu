@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fabinho-trabzonspor-formasiyla-basarilara-ulasacagimiza-inaniyorum-h1590116",
-   "https://www.ensonhaber.com/sarunas-jasikevicius-iyi-bir-mac-cikardigimizi-soyleyemem-h1590117",
-   "https://www.ensonhaber.com/sidny-lopes-cabral-her-hafta-gelisiyoruz-hedefimiz-ilk-8-h1590118",
    "https://www.ensonhaber.com/murat-kurum-yarisi-bizdende-hedefimiz-1-milyona-ulasmak-h1590119",
    "https://www.ensonhaber.com/erzurumda-kamyonetle-carpisan-otomobildeki-2-uzman-cavus-oldu-h1590120",
    "https://www.ensonhaber.com/vakifbank-sesi-volei-bauruyu-rahat-gecti-h1590121",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/cevre-ve-sehircilik-bakanligindan-imar-affi-iddialarina-yalanlama-h1590608",
    "https://www.ensonhaber.com/beyaz-saray-trump-ile-erdogan-pazartesi-gunu-gorusecek-h1590609",
    "https://www.ensonhaber.com/burhanettin-duran-turkiye-muzakereyi-onceleyen-bir-yaklasim-ortaya-koyuyor-h1590610",
-   "https://www.ensonhaber.com/samsunda-su-kanalinda-bir-kisinin-cansiz-bedeni-bulundu-h1590611"
+   "https://www.ensonhaber.com/samsunda-su-kanalinda-bir-kisinin-cansiz-bedeni-bulundu-h1590611",
+   "https://www.ensonhaber.com/gkry-tufan-erhurmanin-liman-onerisini-reddetti-iki-devletli-cozume-de-karsi-ciktilar-h1590612",
+   "https://www.ensonhaber.com/galatasaray-istanbul-buyuksehir-belediyespora-sans-tanimadi-h1590613",
+   "https://www.ensonhaber.com/yazarlar/fatih-yildirim/sporla-aramiz-nasil"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683857-tartistigi-agabeyinin-aracinin-camlarini-kirip-atese-verdi",
    "https://www.haber7.com/guncel/haber/3683858-turkiyenin-konustugu-cinayet-rizede-aranan-ali-apar-yakalandi",
    "https://www.haber7.com/kultur/haber/3683859-yurdun-dort-bir-yaninda-regaip-kandili-heyecani-camiler-doldu-eller-semaya-yukseldi",
    "https://www.haber7.com/dunya/haber/3683860-2026-nobel-odulleri-sahiplerine-verildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684323-israilin-en-buyuk-tedarikcisiydi-tum-sehri-havaya-ucuran-patlama-olu-sayisi-aciklandi",
    "https://www.haber7.com/guncel/haber/3684324-icisleri-bakan-yardimcisi-bulent-turandan-terorsuz-turkiye-aciklamasi",
    "https://spor.haber7.com/super-lig/haber/3684325-taraftarlar-tesisi-basti-super-lig-hocasini-istifaya-cagirdilar",
-   "https://www.haber7.com/dunya/haber/3684326-beyaz-saraydan-son-dakika-turkiye-duyurusu-resmen-tarih-verdiler"
+   "https://www.haber7.com/dunya/haber/3684326-beyaz-saraydan-son-dakika-turkiye-duyurusu-resmen-tarih-verdiler",
+   "https://spor.haber7.com/super-lig/haber/3684314-eyupspor-galatasaray-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,9 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "msbden s400 ve f35 açıklaması abd ile temaslar sürüyor",
-  "17 yıllık ünlü platform kapatılıyor artık veda ediyor işte tarih",
-  "real madrid arda gülerin yakın arkadaşını statta unuttu",
   "kadın ve genç istihdamına 2205 milyar liralık bütçe",
   "fahri trafik müfettişinin yazdığı 10 bin liralık ceza mahkeme kararıyla iptal edildi",
   "berlinden savaş hazırlığı mı alman ordusu teyakkuzda",
@@ -4228,6 +4225,9 @@
   "beyaz saraydan son dakika türkiye duyurusu resmen tarih verdiler",
   "samsunda su kanalında bir kişinin cansız bedeni bulundu",
   "gkry tufan erhürmanın liman önerisini reddetti iki devletli çözüme de karşı çıktılar",
-  "galatasaray istanbul büyükşehir belediyespora şans tanımadı"
+  "galatasaray istanbul büyükşehir belediyespora şans tanımadı",
+  "eyüpsporgalatasaray canli",
+  "sporla aramız nasıl",
+  "sultanbeyli belediyespor istanbul gençlike set vermedi"
  ]
 }
