@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/donald-trump-ben-turkiyenin-faniyim-h1590046",
    "https://www.ensonhaber.com/istanbulu-dinliyoruz-bulusmalarinda-dokuzuncu-durak-catalca-oldu-h1590047",
    "https://www.ensonhaber.com/elektrikli-mercedes-amg-c-53-tanitildi-iste-fiyati-ve-ozellikleri-h1590048",
    "https://www.ensonhaber.com/corumda-kardan-kapanan-44-koy-yolu-ulasima-acildi-h1590049",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/antalyada-15-yasindaki-kiz-cocugundan-2-gundur-haber-alinamiyor-h1590538",
    "https://www.ensonhaber.com/erzurumda-karda-kaybolan-82-yasindaki-vatandasi-polis-kurtardi-h1590539",
    "https://www.ensonhaber.com/istanbulda-bogazina-yemek-kacan-cocuga-lokanta-sahibinden-hayat-kurtaran-mudahale-h1590540",
-   "https://www.ensonhaber.com/sinopta-vatandasin-fiskiyeli-kar-eritme-yontemi-sosyal-medyada-ilgi-gordu-h1590541"
+   "https://www.ensonhaber.com/sinopta-vatandasin-fiskiyeli-kar-eritme-yontemi-sosyal-medyada-ilgi-gordu-h1590541",
+   "https://www.ensonhaber.com/sivasta-iki-otomobilin-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1590542"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3683783-yunanistandan-itiraf-1974-ambargosu-ters-tepti-turkiye-kendi-savunma-ussunu-kurdu",
-   "https://www.haber7.com/dunya/haber/3683809-israilde-yeni-kabine-belli-oldu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3683787-napolide-noa-langdan-ayrilik-sinyali",
    "https://ekonomi.haber7.com/ekonomi/haber/3683812-il-il-en-cok-kazandiran-meslekler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3683811-halati-kopan-yuk-asansoru-35-metreden-zemine-cakildi-dukkan-sahibi-yaralandi",
    "https://spor.haber7.com/galatasaray/haber/3683810-galatasarayda-kap-bildirimi-geldi-yonetici-istifa-etti",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/super-lig/haber/3684249-kasimpasa-erzurumda-3-puani-tek-golle-aldi",
    "https://www.haber7.com/guncel/haber/3684274-eksi-2-derecede-yurek-isitan-tablo-ayakkabilarini-disarida-birakan-adama-calisandan-jest",
    "https://www.haber7.com/guncel/haber/3684181-son-dakika-valilik-ve-bakanliktan-pes-pese-uyari-30-ilde-sari-alarm-verildi",
-   "https://www.haber7.com/guncel/haber/3684245-sultangazide-3-kisinin-hayatini-kaybettigi-feci-kaza-kamerada"
+   "https://www.haber7.com/guncel/haber/3684245-sultangazide-3-kisinin-hayatini-kaybettigi-feci-kaza-kamerada",
+   "https://www.haber7.com/teknoloji/haber/3684275-dunyanin-takip-ettigi-prestijli-etkinlikte-israil-ile-is-yapan-dev-sirketi-ele-verdi",
+   "https://www.haber7.com/guncel/haber/3684276-bakan-ciftci-makam-yukseldikce-tevazu-yetki-arttikca-mesuliyet-artar",
+   "https://www.haber7.com/3sayfa/haber/3684277-sivasta-iki-otomobil-carpisti-1-olu-6-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2124,7 +2124,8 @@
    "https://www.mynet.com/magazin/gamze-ercel-ikinci-kez-anne-oldu-kizina-bakin-hangi-ismi-verdi-130100608842",
    "https://www.mynet.com/magazin/hande-subasi-sessiz-sedasiz-evlendi-gelinligi-tam-not-aldi-130100608845",
    "https://www.mynet.com/magazin/selda-bagcan-ile-rahmi-koc-un-diyalogu-gundem-oldu-siz-varken-esamem-okunmaz-130100608848",
-   "https://www.mynet.com/magazin/18-ayda-tam-25-kilo-verdi-isin-karaca-zayiflama-sirrini-verdi-130100608851"
+   "https://www.mynet.com/magazin/18-ayda-tam-25-kilo-verdi-isin-karaca-zayiflama-sirrini-verdi-130100608851",
+   "https://www.mynet.com/magazin/settar-tanriogen-kafasindaki-cukurun-nedenini-anlatti-genzimden-kan-geldi-130100608854"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261206/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferlerini-vurdu-1110839523.html",
@@ -2728,10 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "eski nba yıldızından dikkat çeken itiraf bahisçiler için maç performansını değiştirdi",
-  "borsa güne düşüşle başladı",
-  "sanayi üretimi yıllık yüzde 26 arttı",
-  "abdli senatörlerden rubioya gazze çağrısı israile askeri yardım durdurulsun",
   "sahnede beyazlar içinde zara tarzıyla yine dikkat çekti",
   "avusturyada gündem fenerbahçe beraberlik zafer gibi kutladılar",
   "samsung galaxy s27 için sürpriz iddia 128 gb depolama geri mi dönüyor",
@@ -4227,6 +4224,10 @@
   "sinopta vatandaşın fıskiyeli kar eritme yöntemi sosyal medyada ilgi gördü",
   "sultangazide 3 kişinin hayatını kaybettiği feci kaza kamerada",
   "dünyanın takip ettiği prestijli etkinlikte israil ile iş yapan dev şirketi ele verdi",
-  "bakan çiftçi makam yükseldikçe tevazu yetki arttıkça mesuliyet artar"
+  "bakan çiftçi makam yükseldikçe tevazu yetki arttıkça mesuliyet artar",
+  "sivasta iki otomobil çarpıştı 1 ölü 6 yaralı",
+  "sivasta iki otomobilin çarpıştığı kazada bir kişi hayatını kaybetti",
+  "kasımpaşanın 3 puan hasreti erzurumda bitti",
+  "settar tanrıöğen kafasındaki çukurun nedenini anlattı genzimden kan geldi"
  ]
 }
