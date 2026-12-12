@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aydinda-25-milyon-lira-dolandirilmaktan-polis-kurtardi-h1590053",
-   "https://www.ensonhaber.com/iki-arabasi-da-bozuldu-careyi-cocuklarinin-odasinda-buldu-ranzadan-araba-yapti-h1590054",
    "https://www.ensonhaber.com/izmirdeki-olumcul-kumpir-davasinda-yeniden-bilirkisi-raporu-alinacak-h1590055",
    "https://www.ensonhaber.com/mersinde-12-yasindaki-eyup-can-gunerin-olumunde-karar-agirlastirilmis-muebbet-hapis-verild-h1590056",
    "https://www.ensonhaber.com/boludan-umre-icin-gittigi-kutsal-topraklarda-hayatini-kaybetti-h1590057",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-yolun-karsisina-gecmeye-calisan-yayalara-kamyonet-carpti-3-kisi-can-verdi-h1590545",
    "https://www.ensonhaber.com/tekirdagda-uyusturucu-operasyonu-37-gozalti-h1590546",
    "https://www.ensonhaber.com/zorlu-turk-dunyasinin-butunlesmesi-kuresel-dengeleri-degistirecek-h1590547",
-   "https://www.ensonhaber.com/istanbulda-harac-icin-oto-galeriyi-kursunlayip-donerciyi-kundaklamaya-calistilar-4-gozalti-h1590548"
+   "https://www.ensonhaber.com/istanbulda-harac-icin-oto-galeriyi-kursunlayip-donerciyi-kundaklamaya-calistilar-4-gozalti-h1590548",
+   "https://www.ensonhaber.com/mersinde-metruk-evden-alevler-yukseldi-h1590549",
+   "https://www.ensonhaber.com/afyonkarahisarda-yurekli-isitan-duyarli-davranis-h1590550"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/sampiyonlar-ligi/haber/3683817-ngolo-kante-sampiyonlar-liginde-forma-giyen-en-yasli-fenerbahceli-oldu",
-   "https://www.haber7.com/dunya/haber/3683818-trump-resmen-duyurdu-erdogan-miamide-olacak",
-   "https://www.haber7.com/guncel/haber/3683820-iblisin-oyunlari-iste-peygamberimizin-sorularina-seytanin-verdigi-cevaplar",
-   "https://www.haber7.com/guncel/haber/3683819-ankarada-kar-alarmi-agir-tonajli-araclarin-trafige-cikisi-yasaklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3683821-calisma-izni-olmadan-yabanci-calistirmanin-cezasi-102-bin-503-liraya-cikti",
    "https://www.haber7.com/guncel/haber/3683822-sobadan-sizan-gaz-bir-aileyi-zehirledi-12-yasindaki-cocuktan-aci-haber",
    "https://www.haber7.com/dunya/haber/3683823-abdde-hristodulidise-kotu-surpriz-new-yorkta-protesto-edildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3684282-esenlerde-kisin-vazgecilmezi-salep-oldu",
    "https://spor.haber7.com/super-lig/haber/3684281-super-ligde-gunun-2-karsilasmasi-alanyaspor-samsunspor-canli",
    "https://www.haber7.com/yasam/haber/3684283-42-milyon-nufuslu-sehir-batiyor-kurtulmasi-icin-etrafina-dev-duvar-oruluyor",
-   "https://spor.haber7.com/ikinci-lig/haber/3684284-2-ligde-tsubasa-golu-atildi-izleyenler-gozlerine-inanamadi"
+   "https://spor.haber7.com/ikinci-lig/haber/3684284-2-ligde-tsubasa-golu-atildi-izleyenler-gozlerine-inanamadi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684285-muudda-2026nin-en-cok-dinlenen-sarkilari-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3684286-hayaller-gorme-engellilerin-dokunuslarinda-sekillendi",
+   "https://www.haber7.com/guncel/haber/3684287-her-gebeye-ebe-uygulamasiyla-65-bin-547-anne-adayina-ulasildi",
+   "https://www.haber7.com/medya/haber/3684288-durmusun-rotasi-bu-hafta-birminghami-gosteriyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,8 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "film için maviye boyanan kasaba 15 yıldır eski haline dönmedi",
-  "abd dışişleri bakanı rubiodan vladimir zelenskye nankör",
   "oğlum bak git videosundaki çocuk yıllar sonra ortaya çıktı sosyal medya onu konuşuyor",
   "fed kararı sonrası büyük kayıp üç haftanın zirvesinden sert düştü",
   "umutun ölümüne neden olan bakım merkezinin sahibi özgür erol bu bir ticaret değil gönül hikayesi",
@@ -4228,6 +4226,8 @@
   "istanbulda haraç için oto galeriyi kurşunlayıp dönerciyi kundaklamaya çalıştılar 4 gözaltı",
   "mersinde metruk evden alevler yükseldi",
   "afyonkarahisarda yürekli ısıtan duyarlı davranış",
-  "yılın en yoğun meteor yağmuru hafta sonu zirve yapacak türkiyeden görülebilecek mi"
+  "yılın en yoğun meteor yağmuru hafta sonu zirve yapacak türkiyeden görülebilecek mi",
+  "durmuşun rotası bu hafta birminghamı gösteriyor",
+  "afyonkarahisarda müşteri ile istasyon çalışanının nezaketi kamerada"
  ]
 }
