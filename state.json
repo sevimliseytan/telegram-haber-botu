@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/universite-hastanelerine-afet-dayanikliligi-icin-6037-milyon-euro-finansman-h1589964",
-   "https://www.ensonhaber.com/rivian-surucusuz-taksisini-tanitti-2028de-uberde-yolcu-tasiyacak-h1589965",
-   "https://www.ensonhaber.com/dunyanin-en-uzun-adami-sultan-kose-44-yasina-girdi-h1589966",
-   "https://www.ensonhaber.com/son-dakika-tcmb-yilin-son-faiz-kararini-acikladi-faiz-yuzde-36da-sabit-kaldi-h1589967",
    "https://www.ensonhaber.com/sebze-ve-meyve-ticaretinde-yeni-donem-hal-duzenlemesi-meclise-geliyor-h1589968",
    "https://www.ensonhaber.com/nufusu-azalan-koyde-arsalari-277-liraya-sattilar-kapis-kapis-gitti-h1589969",
    "https://www.ensonhaber.com/singapurda-havalimanina-siber-saldiri-17-milyon-yolcunun-bilgileri-calindi-h1589970",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/yaban-hayvanlarinin-kentlere-inmesinin-nedeni-kolay-yiyecek-arayisi-h1590455",
    "https://www.ensonhaber.com/ayagi-kesilme-riskiyle-karsi-karsiyaydi-mikrocerrahiyle-yeniden-yurudu-h1590456",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-yarin-abdye-gidiyor-gundemde-f-35-ve-caatsa-h1590457",
-   "https://www.ensonhaber.com/fatih-tekke-icini-doktu-trabzonda-sel-olsa-benden-biliyorlar-h1590458"
+   "https://www.ensonhaber.com/fatih-tekke-icini-doktu-trabzonda-sel-olsa-benden-biliyorlar-h1590458",
+   "https://www.ensonhaber.com/kayseride-kayaliklardan-duserek-donma-tehlikesi-geciren-sahsi-ekipler-kurtardi-h1590459",
+   "https://www.ensonhaber.com/sanliurfada-20-yil-hapisle-aranan-sahis-estetik-yaptirirken-yakalandi-h1590460",
+   "https://www.ensonhaber.com/universiteyi-bitirip-koyune-dondu-dedesinin-incir-mirasini-markalastirdi-h1590461",
+   "https://www.ensonhaber.com/bilecikte-uyusturucu-operasyonu-46209-h1590462"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3683654-koyu-komple-maviye-boyadilar-nedenini-duyan-turistler-akin-ediyor",
-   "https://www.haber7.com/teknoloji/haber/3683742-2026-yilinin-en-cok-nefret-edilen-ulkeleri-aciklandi-bosuna-ilk-sirada-degil",
    "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kansere-meydan-okuyor-bagisikligi-kuvvetlendiriyor",
    "https://www.haber7.com/dunya/haber/3683743-putinden-hodri-meydan-oraya-silah-yigacagiz-atesle-oynamayin",
    "https://ekonomi.haber7.com/ekonomi/haber/3683744-guneydogu-asyaya-turk-imzasi-roketsan-ile-viettel-group-guclerini-birlestirdi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/seyahat/haber/3684200-muradiye-selalesinde-kis-masali-kar-ve-buzun-bulustugu-essiz-manzara",
    "https://ekonomi.haber7.com/ekonomi/haber/3684202-kasim-indirimlerinde-vatandasa-iade-tuzagi-tuketiciler-dikkat",
    "https://www.haber7.com/guncel/haber/3684204-kar-yagisi-kurtlari-yerlesim-yerlerine-indirdi-5-sehirde-kurt-suruleri-kameralara-yansidi",
-   "https://www.haber7.com/teknoloji/haber/3684205-tolun-f-geriye-dondu-hedefi-tam-isabetle-vurdu"
+   "https://www.haber7.com/teknoloji/haber/3684205-tolun-f-geriye-dondu-hedefi-tam-isabetle-vurdu",
+   "https://www.haber7.com/guncel/haber/3684180-ayagi-kesilme-riskiyle-karsi-karsiyaydi-mikrocerrahiyle-yeniden-yurudu",
+   "https://www.haber7.com/teknoloji/haber/3684205-turkiyede-bir-ilk-f-16dan-atis-yapildi-geriye-dondu-hedefi-imha-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2721,9 +2721,6 @@
   ]
  },
  "recent_titles": [
-  "arda turanın shakhtarı devler liginde farka koştu",
-  "zaharova ingiltere rusyayı stratejik yenilgiye uğratma hedefinden vazgeçmedi",
-  "bekir bozdağ paylaşımlarına soruşturma 69 hesaba erişim engeli",
   "bitcoin toparlanmasını sürdürerek 50 bin doların üzerine çıktı",
   "fedin faiz kararı sonrası altında son durum",
   "rubio bence bu rejim olmasaydı iran daha iyi durumda olurdu ancak bu bunun abdnin politikası olduğu anlamına gelmez",
@@ -4220,6 +4217,9 @@
   "kayseride kayalıklardan düşerek donma tehlikesi geçiren şahsı ekipler kurtardı",
   "fatih tekke içini döktü haksızlık yapıldı hala devam ediyorlar",
   "şanlıurfada 20 yıl hapisle aranan şahıs estetik yaptırırken yakalandı",
-  "üniversiteyi bitirip köyüne döndü dedesinin incir mirasını markalaştırdı"
+  "üniversiteyi bitirip köyüne döndü dedesinin incir mirasını markalaştırdı",
+  "türkiyede bir ilk f16dan atış yapıldı geriye döndü hedefi imha etti",
+  "bilecikte uyuşturucu operasyonu",
+  "bursada sobaya dökülen yağ patlamaya neden oldu"
  ]
 }
