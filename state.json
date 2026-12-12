@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3683688-anderson-talisca-fenerbahceyi-pisman-etmeye-devam-ediyor",
    "https://spor.haber7.com/futbol/haber/3683687-riza-calimbay-geri-donuyor-yeni-adresi-yurt-disi-olabilir",
    "https://www.haber7.com/yasam/haber/3683690-uzucu-haber-3-telefon-icin-yolun-sonu-geldi-bir-donem-sona-eriyor",
    "https://www.haber7.com/dunya/haber/3683651-tayvandan-cin-tehdidine-karsi-askeri-tatbikat",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684133-abdde-camiye-silahli-saldiri-cok-sayida-kisi-vuruldu",
    "https://www.haber7.com/dunya/haber/3684139-polonya-alkol-reklamlarini-ve-gece-satisini-yasakliyor",
    "https://www.haber7.com/dunya/haber/3684140-yunanistanda-yildirimhan-telasi-fuzelerin-menzili-korkuttu",
-   "https://spor.haber7.com/diger-branslar/haber/3684141-istanbul-2027-avrupa-oyunlari-basin-lansmani-gerceklestirildi"
+   "https://spor.haber7.com/diger-branslar/haber/3684141-istanbul-2027-avrupa-oyunlari-basin-lansmani-gerceklestirildi",
+   "https://www.haber7.com/dunya/haber/3684142-ordularina-asker-bulamiyorlar-sadece-1450-kisi-kabul-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2117,7 +2117,6 @@
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/sofradaki-tehlikeye-dikkat-maydanoz-saniliyor-bakanlik-nasil-ayirt-edilecegini-acikladi-1110829883.html",
    "https://anlatilaninotesi.com.tr/20261205/lavrov-doha-forumuna-katiliyor-1110830286.html",
    "https://anlatilaninotesi.com.tr/20261205/islak-mendil-artik-talep-uzerine-verilecek-tek-kullanimlik-plastiklerde-yeni-donem-1110830408.html",
    "https://anlatilaninotesi.com.tr/20261205/signalgate-skandaliyla-gundeme-gelmisti-trumpin-yeni-beyaz-saray-sozcusu-mike-waltz-kimdir--1110831094.html",
@@ -2616,7 +2615,8 @@
    "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html",
    "https://anlatilaninotesi.com.tr/20261211/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-var-1110977219.html",
    "https://anlatilaninotesi.com.tr/20261212/abdnin-nato-daimi-temsilcisi-whitaker-ukrayna-konusunda-onumuzdeki-aylarda-anlasma-saglanabilir-1110977376.html",
-   "https://anlatilaninotesi.com.tr/20261212/cevdet-yilmaz-turkuaz-kart-sahibi-sayisini-500e-cikarmayi-hedefliyoruz-1110977495.html"
+   "https://anlatilaninotesi.com.tr/20261212/cevdet-yilmaz-turkuaz-kart-sahibi-sayisini-500e-cikarmayi-hedefliyoruz-1110977495.html",
+   "https://anlatilaninotesi.com.tr/20261212/kaliforniyada-yapay-zeka-icin-yeni-guvenlik-adimi-kurumlara-hazirlik-talimati-1110977842.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2709,8 +2709,6 @@
   ]
  },
  "recent_titles": [
-  "tesla 2026 tatil güncellemesini yayınladı fsd v15 grok ve noel baba modu",
-  "bilal erdoğan bu topraklarda birliğimizi yeniden tahkim etmemiz gerekiyor",
   "edirnedeki cami yangınında kuranı kerim zarar görmedi",
   "lahanayı tek seferde yıkama yöntemi bütün yaprak araları temizleniyor",
   "iranda doğal gaz darboğazında kritik nokta gerçekleşirse abdnin planı boşa çıkacak",
@@ -4208,6 +4206,8 @@
   "yunanistanda yildirimhan telaşı füzelerin menzili korkuttu",
   "istanbul 2027 avrupa oyunları basın lansmanı gerçekleştirildi",
   "abd basınından küba iddiası trump 2027 öncesi askeri müdahaleye hazırlanıyor",
-  "eisenkot trump ile bir araya geleceklerini açıkladı"
+  "eisenkot trump ile bir araya geleceklerini açıkladı",
+  "ordularına asker bulamıyorlar sadece 1450 kişi kabul etti",
+  "kaliforniyada yapay zeka için yeni güvenlik adımı kurumlara hazırlık talimatı"
  ]
 }
