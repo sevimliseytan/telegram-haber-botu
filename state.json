@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulu-dinliyoruz-bulusmalarinda-dokuzuncu-durak-catalca-oldu-h1590047",
-   "https://www.ensonhaber.com/elektrikli-mercedes-amg-c-53-tanitildi-iste-fiyati-ve-ozellikleri-h1590048",
    "https://www.ensonhaber.com/corumda-kardan-kapanan-44-koy-yolu-ulasima-acildi-h1590049",
    "https://www.ensonhaber.com/kokina-cicegine-yazilacak-notlar-sevgiliye-arkadasa-ve-aileye-en-guzel-kokina-mesajlari-h1590050",
    "https://www.ensonhaber.com/okul-hastane-ve-kamu-kurumlarinda-sarj-istasyonu-kurulabilecek-h1590052",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/erzurumda-karda-kaybolan-82-yasindaki-vatandasi-polis-kurtardi-h1590539",
    "https://www.ensonhaber.com/istanbulda-bogazina-yemek-kacan-cocuga-lokanta-sahibinden-hayat-kurtaran-mudahale-h1590540",
    "https://www.ensonhaber.com/sinopta-vatandasin-fiskiyeli-kar-eritme-yontemi-sosyal-medyada-ilgi-gordu-h1590541",
-   "https://www.ensonhaber.com/sivasta-iki-otomobilin-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1590542"
+   "https://www.ensonhaber.com/sivasta-iki-otomobilin-carpistigi-kazada-bir-kisi-hayatini-kaybetti-h1590542",
+   "https://www.ensonhaber.com/kasimpasanin-3-puan-hasreti-erzurumda-bitti-h1590543",
+   "https://www.ensonhaber.com/kemal-kilicdaroglu-kurultayin-adini-vefa-kurultayi-koyacagiz-h1590544"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683812-il-il-en-cok-kazandiran-meslekler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3683811-halati-kopan-yuk-asansoru-35-metreden-zemine-cakildi-dukkan-sahibi-yaralandi",
    "https://spor.haber7.com/galatasaray/haber/3683810-galatasarayda-kap-bildirimi-geldi-yonetici-istifa-etti",
    "https://spor.haber7.com/spor/haber/3683813-besiktasta-vincenzo-italianonun-dogum-gunu-kutlandi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684245-sultangazide-3-kisinin-hayatini-kaybettigi-feci-kaza-kamerada",
    "https://www.haber7.com/teknoloji/haber/3684275-dunyanin-takip-ettigi-prestijli-etkinlikte-israil-ile-is-yapan-dev-sirketi-ele-verdi",
    "https://www.haber7.com/guncel/haber/3684276-bakan-ciftci-makam-yukseldikce-tevazu-yetki-arttikca-mesuliyet-artar",
-   "https://www.haber7.com/3sayfa/haber/3684277-sivasta-iki-otomobil-carpisti-1-olu-6-yarali"
+   "https://www.haber7.com/3sayfa/haber/3684277-sivasta-iki-otomobil-carpisti-1-olu-6-yarali",
+   "https://www.haber7.com/saglik/haber/3684278-dunya-genelinde-hizla-yayiliyor-covid-19un-yeni-varyanti-ne-kadar-tehlikeli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,9 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "sahnede beyazlar içinde zara tarzıyla yine dikkat çekti",
-  "avusturyada gündem fenerbahçe beraberlik zafer gibi kutladılar",
-  "samsung galaxy s27 için sürpriz iddia 128 gb depolama geri mi dönüyor",
   "devletin kalbine sızmışlar erdoğanı araştırmışlar masaktaki fetö ağı ifşa oldu",
   "whatsappa sevindiren özellik geliyor rahat bir nefes aldıracak",
   "faiz kararı trumpı çıldırttı ilk açıklama geldi elinden geleni yapıyor",
@@ -4228,6 +4225,9 @@
   "sivasta iki otomobil çarpıştı 1 ölü 6 yaralı",
   "sivasta iki otomobilin çarpıştığı kazada bir kişi hayatını kaybetti",
   "kasımpaşanın 3 puan hasreti erzurumda bitti",
-  "settar tanrıöğen kafasındaki çukurun nedenini anlattı genzimden kan geldi"
+  "settar tanrıöğen kafasındaki çukurun nedenini anlattı genzimden kan geldi",
+  "dünya genelinde hızla yayılıyor covid19un yeni varyantı ne kadar tehlikeli",
+  "kemal kılıçdaroğlu kurultayın adını vefa kurultayı koyacağız",
+  "istanbulda yolun karşısına geçmeye çalışan yayalara kamyonet çarptı 3 kişi can verdi"
  ]
 }
