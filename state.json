@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/singapurda-havalimanina-siber-saldiri-17-milyon-yolcunun-bilgileri-calindi-h1589970",
-   "https://www.ensonhaber.com/boluda-buzlanma-nedeniyle-dusen-vatandas-basindan-yaralandi-h1589971",
    "https://www.ensonhaber.com/boluda-buz-tutan-yolda-dengesini-kaybedip-dusen-vatandas-hastanelik-oldu-h1589972",
    "https://www.ensonhaber.com/kenan-yildiz-35-ay-sonra-antrenmana-cikti-h1589973",
    "https://www.ensonhaber.com/vanda-5-yasindaki-hamzanin-oldugu-kopek-saldirisinda-belediye-asli-kusurlu-bulundu-h1589974",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/universiteyi-bitirip-koyune-dondu-dedesinin-incir-mirasini-markalastirdi-h1590461",
    "https://www.ensonhaber.com/bilecikte-uyusturucu-operasyonu-46209-h1590462",
    "https://www.ensonhaber.com/bursada-sobaya-dokulen-yag-patlamaya-neden-oldu-h1590463",
-   "https://www.ensonhaber.com/tolun-f-geriye-atista-turkiyede-bir-ilke-imza-atti-h1590464"
+   "https://www.ensonhaber.com/tolun-f-geriye-atista-turkiyede-bir-ilke-imza-atti-h1590464",
+   "https://www.ensonhaber.com/fatih-tekke-trabzonspordan-ayrilik-nedenini-ilk-kez-acikladi-h1590465",
+   "https://www.ensonhaber.com/tuncelide-turuncu-kar-kaplanlari-zorlu-kis-sartlarinda-gorev-basinda-h1590466"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683743-putinden-hodri-meydan-oraya-silah-yigacagiz-atesle-oynamayin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683744-guneydogu-asyaya-turk-imzasi-roketsan-ile-viettel-group-guclerini-birlestirdi",
-   "https://www.haber7.com/3sayfa/haber/3683745-yaya-gecidinde-feci-kaza-14-yasindaki-esatin-hayatini-kaybettigi-anlar",
-   "https://www.haber7.com/siyaset/haber/3683746-tbmmye-gelen-tek-bir-dilekceyle-milyonlara-ulasti",
    "https://www.haber7.com/dunya/haber/3683747-dunyanin-en-iyi-100-bilim-insani-listesi-aciklandi-turkiyeden-goz-dolduran-basari",
    "https://www.haber7.com/dunya/haber/3683747-dunyanin-en-iyi-100-kadin-bilim-insani-aciklandi-turkiyeden-goz-dolduran-basari",
    "https://www.haber7.com/guncel/haber/3683748-tbmm-baskani-kurtulmustan-dunya-insan-haklari-gunu-mesaji",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/teknoloji/haber/3684205-tolun-f-geriye-dondu-hedefi-tam-isabetle-vurdu",
    "https://www.haber7.com/guncel/haber/3684180-ayagi-kesilme-riskiyle-karsi-karsiyaydi-mikrocerrahiyle-yeniden-yurudu",
    "https://www.haber7.com/teknoloji/haber/3684205-turkiyede-bir-ilk-f-16dan-atis-yapildi-geriye-dondu-hedefi-imha-etti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684207-devlet-desteginde-yeni-tarife-belli-oldu-dogal-gaz-yardimi-artirildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684207-devlet-desteginde-yeni-tarife-belli-oldu-dogal-gaz-yardimi-artirildi",
+   "https://www.haber7.com/guncel/haber/3684206-kesis-daginda-bulut-denizi-mesaisi-gorenler-hayran-kaliyor",
+   "https://www.haber7.com/guncel/haber/3684210-25-ilde-yasa-disi-bahis-operasyonu-4-hakem-ve-13-futbolcu-tutuklandi",
+   "https://www.haber7.com/teknoloji/haber/3684209-anthropicten-uyari-yapay-zeka-insan-kontrolunden-cikabilir",
+   "https://www.haber7.com/dunya/haber/3684208-israil-saldirilarinda-yaralanan-filistinli-annenin-karnindaki-bebek-kurtarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2121,7 +2121,6 @@
    "https://www.mynet.com/magazin/dizisi-final-yapmadan-teklif-ustune-teklif-yagdi-eylul-lize-kandemir-kararini-verdi-130100608830"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/manchester-united-taraftarlari-kritik-mac-oncesi-takim-otobusunun-tesislerden-cikisini-engelledi-1110834413.html",
    "https://anlatilaninotesi.com.tr/20261205/rusya-savunma-bakanligi-ukraynanin-savunma-sanayisine-elektrik-saglayan-trafo-merkezleri-vuruldu-1110834725.html",
    "https://anlatilaninotesi.com.tr/20261205/fransiz-siyasetci-melenchon--israilin-ulkedeki-yerel-secimlere-mudahalesine-karsi-hicbir-sey-1110835126.html",
    "https://anlatilaninotesi.com.tr/20261205/elon-muskin-babasi-errol-musk-hastaneye-kaldirildi-ilk-aciklama-geldi-1110835275.html",
@@ -2620,7 +2619,8 @@
    "https://anlatilaninotesi.com.tr/20261212/trump-ve-zelenskiy-arasinda-gergin-telefon-gorusmesi-1110980239.html",
    "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-ukraynanin-enerji-ve-ulasim-altyapi-tesisleri-vuruldu-1110980476.html",
    "https://anlatilaninotesi.com.tr/20261212/kubadan-abdye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-1110980647.html",
-   "https://anlatilaninotesi.com.tr/20261212/bakanlik-duyurdu-dogal-gaz-tuketim-destegi-birim-tutarlari-yuzde-160-artirildi-1110980803.html"
+   "https://anlatilaninotesi.com.tr/20261212/bakanlik-duyurdu-dogal-gaz-tuketim-destegi-birim-tutarlari-yuzde-160-artirildi-1110980803.html",
+   "https://anlatilaninotesi.com.tr/20261212/turkiyede-her-3-kisiden-2si-dinlenirken-bile-kendini-suclu-hissediyor-yarini-dusunurken-bugunu-1110942506.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2721,8 +2721,6 @@
   ]
  },
  "recent_titles": [
-  "lask linz  fenerbahçe canli",
-  "ankarada menfeze düşen otomobilin sürücüsü öldü",
   "spor toto jihostroj ceske budejoviceye mağlup oldu",
   "tofaş joseaya yenildi",
   "fransız cumhurbaşkanı adayı le pen ukraynanın abye katılmasına karşı",
@@ -4220,6 +4218,8 @@
   "israil saldırılarında yaralanan filistinli annenin karnındaki bebek kurtarıldı",
   "tolun f geriye atışta türkiyede bir ilke imza attı",
   "fatih tekke trabzonspordan ayrılık nedenini ilk kez açıkladı",
-  "bakanlık duyurdu doğal gaz tüketim desteği birim tutarları yüzde 160 artırıldı"
+  "bakanlık duyurdu doğal gaz tüketim desteği birim tutarları yüzde 160 artırıldı",
+  "tuncelide turuncu kar kaplanları zorlu kış şartlarında görev başında",
+  "türkiyede her 3 kişiden 2si dinlenirken bile kendini suçlu hissediyor yarını düşünürken bugünü kaçırıyor musunuz"
  ]
 }
