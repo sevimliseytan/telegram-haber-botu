@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/msb-s400lerle-ilgili-calismalar-suruyor-h1589935",
    "https://www.ensonhaber.com/istanbulda-trafikteki-tartismada-minibusun-lastigini-kesti-h1589936",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinin-hakemi-belli-oldu-h1589937",
    "https://www.ensonhaber.com/akin-gurlek-adalet-hizmetlerini-daha-erisilebilir-kilacagiz-h1589938",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/sariyer-belediye-baskani-oktay-aksunun-ak-partiye-katilacagi-iddiasi-h1590426",
    "https://www.ensonhaber.com/hatayda-balkondan-atlayarak-kacmaya-calisan-suc-makinesi-kamerada-h1590427",
    "https://www.ensonhaber.com/asgari-ucret-maratonunda-gozler-sali-gunune-cevrildi-h1590428",
-   "https://www.ensonhaber.com/erzincanda-yaylada-mahsur-kalan-1300-koyun-ve-3-coban-kurtarildi-h1590429"
+   "https://www.ensonhaber.com/erzincanda-yaylada-mahsur-kalan-1300-koyun-ve-3-coban-kurtarildi-h1590429",
+   "https://www.ensonhaber.com/eski-ese-3-milyon-dolarlik-villa-iddiasi-ozcan-denizden-aciklama-geldi-h1590430"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683711-saglik-bakanligi-2027-butcesini-sundu-bekleyen-randevular-eridi-46-hastane-acilacak",
-   "https://spor.haber7.com/super-lig/haber/3683713-fenerbahce-trabzonspor-macinin-hakemi-belli-oldu",
-   "https://spor.haber7.com/spor/haber/3683714-real-madrid-arda-gulerin-yakin-arkadasini-statta-unuttu",
    "https://ekonomi.haber7.com/ekonomi/haber/3683715-kadin-ve-genc-istihdamina-2205-milyar-liralik-butce",
    "https://www.haber7.com/dunya/haber/3683716-berlinden-savas-hazirligi-mi-alman-ordusu-teyakkuzda",
    "https://www.haber7.com/guncel/haber/3683717-son-dakika-ibb-sorusturmasinda-kirmizi-bulten-talebi-416-milyar-liralik-kripto-para",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684164-irandan-tasarruf-hamlesi-devlet-kurumlari-tatil-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684167-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme",
    "https://ekonomi.haber7.com/ekonomi/haber/3684169-gram-altin-gune-nasil-basladi-yatirimcilar-dikkat",
-   "https://spor.haber7.com/spor/haber/3684085-muhammed-salah-fenerbahce-macinda-oynayacak-mi-iste-son-durum"
+   "https://spor.haber7.com/spor/haber/3684085-muhammed-salah-fenerbahce-macinda-oynayacak-mi-iste-son-durum",
+   "https://www.haber7.com/seyahat/haber/3684173-bodrumda-pembe-solen-flamingolardan-kartpostallik-manzara",
+   "https://www.haber7.com/guncel/haber/3684172-ulema-guzel-insan-yetistirmezse-siyasetin-kiyameti-kopar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684174-faiz-yukunu-nasil-azaltacagiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2115,7 +2115,8 @@
    "https://www.mynet.com/magazin/survivor-berna-keklikler-fenomen-sevgilisinden-evlilik-teklifi-aldi-130100608803",
    "https://www.mynet.com/magazin/marmara-universitesi-dolce-risonanza-barok-orkestrasi-viyana-da-iki-konserle-turkiye-yi-temsil-etti-130100608806",
    "https://www.mynet.com/magazin/tv8-in-yeni-dizisi-antep-gelini-nin-okuma-provasi-gerceklesti-130100608809",
-   "https://www.mynet.com/magazin/ask-iddialari-alevlendi-hadise-ve-torreira-kafalari-karistirdi-130100608818"
+   "https://www.mynet.com/magazin/ask-iddialari-alevlendi-hadise-ve-torreira-kafalari-karistirdi-130100608818",
+   "https://www.mynet.com/magazin/perihan-savas-apar-topar-hastaneye-kaldirildi-cok-salgin-var-130100608824"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261205/rojin-kabais-dosyasinda-yeni-basvuru-feth-i-kabir-talep-edilecek-1110832759.html",
@@ -2718,9 +2719,6 @@
   ]
  },
  "recent_titles": [
-  "prenses diananın intikam elbisesi 58 milyon dolara satıldı",
-  "bakan göktaştan 81 ile yeni denetim talimatı",
-  "narışkin ab askeri ürünleri geliştirmeye yönelik finansmanı hızla arttırıyor",
   "omega3 araştırmasında yeni bulgu aynı dozda yüzde 25 daha fazla emilim",
   "fosil yakıt kaynaklı karbon salımında rekor 35 milyar tona ulaştı",
   "dsöden sıtma açıklaması vaka sayısı 287 milyona ulaştı",
@@ -4217,6 +4215,9 @@
   "türkiye genelinde yağışlı hava etkili olacak bazı bölgelerde kuvvetli yağış ve fırtına bekleniyor",
   "muhammed salah fenerbahçe maçında oynayacak mı işte son durum",
   "bodrumda pembe şölen flamingolardan kartpostallık manzara",
-  "ulema güzel insan yetiştirmezse siyasetin kıyameti kopar"
+  "ulema güzel insan yetiştirmezse siyasetin kıyameti kopar",
+  "faiz yükünü nasıl azaltacağız",
+  "eski eşe 3 milyon dolarlık villa iddiası özcan denizden açıklama geldi",
+  "perihan savaş apar topar hastaneye kaldırıldı çok salgın var"
  ]
 }
