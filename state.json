@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israilde-netanyahu-donemi-bitti-halk-kutlamak-icin-sokaklara-dokuldu-h1590157",
    "https://www.ensonhaber.com/ankarada-kar-yagisi-31751-h1590158",
    "https://www.ensonhaber.com/karabukte-tarihi-konagin-bahce-duvari-coktu-bitisikteki-evde-mahsur-kalanlari-itfaiye-kurt-h1590159",
    "https://www.ensonhaber.com/altin-piyasasinda-sert-geri-cekilme-gramda-6-bin-tl-esigi-test-ediliyor-h1590160",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ibrahim-kalinin-devrim-sonrasi-sam-ziyaretinden-yeni-fotograflar-paylasildi-h1590652",
    "https://www.ensonhaber.com/okan-buruktan-aek-maci-icin-aciklama-linc-kulturu-var-h1590653",
    "https://www.ensonhaber.com/mehmet-simsek-enflasyonu-dusurmek-icin-5-baslik-siraladi-2027-hedefi-yuzde-21-h1590654",
-   "https://www.ensonhaber.com/anadolu-efes-galatasaraya-sans-tanimadi-h1590655"
+   "https://www.ensonhaber.com/anadolu-efes-galatasaraya-sans-tanimadi-h1590655",
+   "https://www.ensonhaber.com/6-gollu-super-mac-manchester-city-ile-chelsea-yenisemedi-h1590656"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3683873-alman-polisinden-skandal-besiktas-maci-rotarli-basladi",
    "https://www.haber7.com/dunya/haber/3683877-komsudan-turkiyeye-surpriz-teklif-diyaloga-acigiz-dediler",
    "https://spor.haber7.com/uefa-avrupa-ligi/haber/3683868-bayer-leverkusen-besiktas-canli",
    "https://www.haber7.com/dunya/haber/3683878-israilde-netanyahu-donemi-bitti-gadi-eisenkot-basbakan-secildi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3684346-motosikletin-sampiyonlari-umraniyede-odullerini-aldi",
    "https://www.haber7.com/dunya/haber/3684347-almanyadan-kritik-israil-karari-iki-ulke-arasinda-en-buyuk-anlasma",
    "https://spor.haber7.com/super-lig/haber/3684348-mustafa-dalci-ilk-2-gol-direncimizi-dusurdu",
-   "https://spor.haber7.com/super-lig/haber/3684349-herkes-uc-puan-gozuyle-bakiyor-diyen-fatih-kulaksizdan-kume-dusme-itirafi"
+   "https://spor.haber7.com/super-lig/haber/3684349-herkes-uc-puan-gozuyle-bakiyor-diyen-fatih-kulaksizdan-kume-dusme-itirafi",
+   "https://spor.haber7.com/galatasaray/haber/3684350-osimhen-ile-konustum-diyen-unlu-yorumcu-transfer-iddialarina-son-noktayi-koydu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2729,9 +2729,6 @@
   ]
  },
  "recent_titles": [
-  "zihni güçlendiriyor düzenli tükettiğinizde faydaları saymakla bitmiyor",
-  "merkez bankası faiz kararını açıkladı",
-  "sebze ve meyve ticaretinde yeni dönem hal düzenlemesi meclise geliyor",
   "nüfusu azalan köyde arsaları 277 liraya sattılar kapış kapış gitti",
   "singapurda havalimanına siber saldırı 17 milyon yolcunun bilgileri çalındı",
   "sevdiğim sensin 28 bölüm 2 fragman izle senarist kendine gel artık",
@@ -4228,6 +4225,9 @@
   "almanyadan kritik israil kararı iki ülke arasında en büyük anlaşma",
   "mustafa dalcı ilk 2 gol direncimizi düşürdü",
   "anadolu efes galatasaraya şans tanımadı",
-  "herkes üç puan gözüyle bakıyor diyen fatih kulaksızdan küme düşme itirafı"
+  "herkes üç puan gözüyle bakıyor diyen fatih kulaksızdan küme düşme itirafı",
+  "osimhen ile konuştum diyen ünlü yorumcu transfer iddialarına son noktayı koydu",
+  "6 gollü süper maç manchester city ile chelsea yenişemedi",
+  "nilüfer belediyespor zerensporu mağlup etti"
  ]
 }
