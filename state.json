@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/openai-chatgptnin-elektrik-ve-su-tuketimini-acikladi-h1589995",
-   "https://www.ensonhaber.com/guney-korede-sinavda-yapay-zekayla-kopya-cekene-10-yil-sinav-yasagi-h1589996",
    "https://www.ensonhaber.com/psikolog-tuna-tuner-cocugun-sana-saygi-duymuyorsa-aynaya-bak-h1589997",
    "https://www.ensonhaber.com/pinar-altugdan-reklam-iliskisi-aciklamasi-20-yillik-evliyiz-h1589998",
    "https://www.ensonhaber.com/kurtlar-vadisi-hayranlarinin-bekledigi-fragman-geldi-iste-cerrahpasalilar-yayin-tarihi-h1589999",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/2027ye-herkesten-once-girecekler-arada-11-saat-fark-var-h1590486",
    "https://www.ensonhaber.com/manisada-caldiklari-aracin-yakiti-bitince-yolda-biraktilar-1-tutuklama-h1590487",
    "https://www.ensonhaber.com/turkiye-abddeki-islam-merkezine-yonelik-saldiriyi-kinadi-h1590488",
-   "https://www.ensonhaber.com/donald-trump-duyurdu-rusya-ile-ukrayna-gecici-ateskes-konusunda-anlasti-h1590489"
+   "https://www.ensonhaber.com/donald-trump-duyurdu-rusya-ile-ukrayna-gecici-ateskes-konusunda-anlasti-h1590489",
+   "https://www.ensonhaber.com/omer-celikten-abddeki-cami-saldirisina-kinama-mesaji-h1590490",
+   "https://www.ensonhaber.com/yerli-yapay-zeka-bilge-kullanima-acildi-isimleri-ayni-biri-799-tlye-uyelik-satiyor-h1590491"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3683769-sanayi-uretiminde-yukselis-suruyor-bakan-kacir-ekim-rakamlarini-duyurdu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3683770-aston-villa-unai-emery-ile-uzatti",
    "https://www.haber7.com/guncel/haber/3683771-koordinasyon-kurulu-ucuncu-toplantisini-gerceklestirdi",
    "https://spor.haber7.com/spor/haber/3683772-22-ay-once-insaatta-civi-cakiyordu-simdi-sampiyonlar-liginde-parliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684234-lokantada-korku-dolu-anlar-nefes-alamayan-cocuga-heimlich-manevrasi-kamerada",
    "https://www.haber7.com/seyahat/haber/3684235-hermesin-binlerce-yillik-liriyle-antik-cagin-ezgileri-klarosta-yeniden-yankilandi",
    "https://www.haber7.com/yasam/haber/3684237-yesilay-ve-ulku-ocaklarindan-genclere-bagimlilik-egitimi",
-   "https://www.haber7.com/guncel/haber/3684236-manisada-kahreden-kaza-kendi-olumlerini-kaydettiler"
+   "https://www.haber7.com/guncel/haber/3684236-manisada-kahreden-kaza-kendi-olumlerini-kaydettiler",
+   "https://spor.haber7.com/basketbol/haber/3684238-nba-kupasinda-sampiyon-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2122,7 +2122,6 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-151-bolum-1-fragman-izle-final-fragmani-gibi-130100608833"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261205/iran-hurmuz-bogazinin-dogusunda-5-petrol-tankerinde-patlama-meydana-geldi-1110837583.html",
    "https://anlatilaninotesi.com.tr/20261205/fico-ukraynadaki-savasin-surmesi-bircok-ab-ulkesinin-isine-geliyor-1110837722.html",
    "https://anlatilaninotesi.com.tr/20261205/abd-ordusu-nidal-hasani-kursuna-dizerek-idam-etti-abd-ordusunun-1961den-bu-yana-gerceklestirdigi-1110838014.html",
    "https://anlatilaninotesi.com.tr/20261205/bakan-tekinden-imamoglunun-diplomasina-iliskin-aciklama-30-yil-once-alinmis-ders-sayiliyorsa-bir-1110838152.html",
@@ -2621,7 +2620,8 @@
    "https://anlatilaninotesi.com.tr/20261212/yargitaydan-emsal-karar-tek-basina-tatile-giden-es-agir-kusurlu-bulundu-1110982811.html",
    "https://anlatilaninotesi.com.tr/20261212/istanbulda-saganak-alarmi-valilik-kuvvetli-geliyor-diye-uyardi-1110982955.html",
    "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-g20-liderler-zirvesi-icin-abdye-gidecek-3-oturumda-konusma-yapacak-1110983070.html",
-   "https://anlatilaninotesi.com.tr/20261212/elektrikli-arac-sahiplerini-ilgilendiriyor-kamu-kurumlari-ve-ortak-alanlara-sarj-istasyonu-geliyor-1110983223.html"
+   "https://anlatilaninotesi.com.tr/20261212/elektrikli-arac-sahiplerini-ilgilendiriyor-kamu-kurumlari-ve-ortak-alanlara-sarj-istasyonu-geliyor-1110983223.html",
+   "https://anlatilaninotesi.com.tr/20261212/turkiye-abdde-camiye-duzenlenen-silahli-saldiriyi-kinadi-1110983498.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2722,9 +2722,6 @@
   ]
  },
  "recent_titles": [
-  "guendouzi çok büyük bir hayal kırıklığı yaşıyoruz",
-  "akdenizde 43 büyüklüğünde deprem",
-  "ankarada kereste palet fabrikasında yangın",
   "ankarada palet imalathanesinde yangın",
   "dijital euro hesaplarında 3 bin euro bakiye sınırı",
   "nato ülkesinden rusya kararı sınırda yeni dönem başladı",
@@ -4221,6 +4218,9 @@
   "elektrikli araç sahiplerini ilgilendiriyor kamu kurumları ve ortak alanlara şarj istasyonu geliyor",
   "donald trump duyurdu rusya ile ukrayna geçici ateşkes konusunda anlaştı",
   "ömer çelikten abddeki cami saldırısına ve israilin suriyedeki askeri faaliyetlerine tepki",
-  "yerli yapay zeka bilge kullanıma açıldı isimleri aynı biri 799 tlye üyelik satıyor"
+  "yerli yapay zeka bilge kullanıma açıldı isimleri aynı biri 799 tlye üyelik satıyor",
+  "nba kupasında şampiyon belli oldu",
+  "balıklar için 3d yazıcıyla new yorku çizdi japon köyünü paludaryuma taşıdı",
+  "türkiye abdde camiye düzenlenen silahlı saldırıyı kınadı"
  ]
 }
