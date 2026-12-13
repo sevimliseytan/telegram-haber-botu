@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milli-tekvandocular-grand-slam-challenge-turnuvasini-5-madalyayla-tamamladi-h1590302",
-   "https://www.ensonhaber.com/fbi-abd-baskani-trumpa-fahri-ozel-ajan-unvani-verdi-h1590303",
    "https://www.ensonhaber.com/maserati-tridente-konsepti-tanitildi-marti-kanat-kapili-dort-kisilik-gt-h1590304",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-halic-kongre-merkezinde-kitap-tanitim-programina-katildi-h1590305",
    "https://www.ensonhaber.com/rekabet-kurulu-universal-sony-music-ve-warner-music-hakkinda-sorusturma-baslatti-h1590306",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bitliste-yogun-kar-ulasimi-aksatti-105-koy-yolu-kapali-h1590797",
    "https://www.ensonhaber.com/trumpin-yardimcisi-vance-kuresellesme-donemi-sona-erdi-h1590798",
    "https://www.ensonhaber.com/survivor-2027-kadrosunda-kimler-var-iste-dominike-gidecek-isimler-h1590799",
-   "https://www.ensonhaber.com/kocaelispordan-aciklama-finansal-sikinti-gecici-h1590800"
+   "https://www.ensonhaber.com/kocaelispordan-aciklama-finansal-sikinti-gecici-h1590800",
+   "https://www.ensonhaber.com/mhpli-feti-yildizdan-kayyum-aciklamasi-11-belediyeyi-siraladi-h1590801",
+   "https://www.ensonhaber.com/erzincanda-yaban-kecisi-katliami-10-kisiye-yaklasik-4-milyon-lira-ceza-h1590802"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683951-bm-turizm-tarafindan-tescillendi-dunyanin-en-guzel-koyu-turkiyede",
    "https://spor.haber7.com/besiktas/haber/3684008-italiano-leverkusen-maci-sonrasi-biletini-kesti-besiktas-sozlesmesini-feshedecek",
    "https://www.haber7.com/dunya/haber/3684009-nefes-borusu-tikanan-4-aylik-bebegi-polis-ekipleri-kurtardi",
    "https://spor.haber7.com/trabzonspor/haber/3684010-thomas-reis-trabzonsporda-tarih-yaziyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3684475-ozgur-celik-ak-partiye-gecisleri-ihanet-olarak-niteleyip-meclis-uyelerini-tehdit-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3684476-bakan-bayraktar-nijerde-ilk-altinimizi-dokerek-onemli-bir-basariya-imza-attik",
    "https://www.haber7.com/dunya/haber/3684477-vance-abd-yeni-doneme-girdi-geri-donmeyecegiz",
-   "https://www.haber7.com/dunya/haber/3684478-turkiye-ile-imtihan-israilin-yeni-basbakani-gadi-eisenkotun-ajandasina-ne-var"
+   "https://www.haber7.com/dunya/haber/3684478-turkiye-ile-imtihan-israilin-yeni-basbakani-gadi-eisenkotun-ajandasina-ne-var",
+   "https://www.haber7.com/guncel/haber/3684479-buyukcekmecede-tehlike-canlari-istinat-duvari-riskiyle-10-apartman-bosaltildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2742,8 +2742,6 @@
   ]
  },
  "recent_titles": [
-  "paul onuachu kaydettiği golün perde arkasını anlattı",
-  "alman polisinden skandal beşiktaş maçı rötarlı başladı",
   "komşudan türkiyeye sürpriz teklif diyaloğa açığız dediler",
   "wagner pinadan jablonec maçı yorumu iyi bir galibiyet",
   "macron ukraynaya hava savunma desteği için müttefikler pariste buluşacak",
@@ -4241,6 +4239,8 @@
   "vance abd yeni döneme girdi geri dönmeyeceğiz",
   "türkiye ile imtihan israilin yeni başbakanı gadi eisenkotun ajandasına ne var",
   "kocaelispordan açıklama finansal sıkıntı geçici",
-  "mhpli feti yıldızdan kayyum açıklaması 11 belediyeyi sıraladı"
+  "mhpli feti yıldızdan kayyum açıklaması 11 belediyeyi sıraladı",
+  "büyükçekmecede tehlike çanları istinat duvarı riskiyle 10 apartman boşaltıldı",
+  "erzincanda yaban keçisi katliamı 10 kişiye yaklaşık 4 milyon lira ceza"
  ]
 }
