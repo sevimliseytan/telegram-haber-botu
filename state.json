@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/fransada-hukumete-karsi-sunulan-gensoru-onergeleri-reddedildi-h1590342",
-   "https://www.ensonhaber.com/ciftcilere-922-milyon-liralik-destek-odemesi-yapildi-h1590343",
-   "https://www.ensonhaber.com/muglada-feto-suphelisi-tutuklandi-h1590344",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-somali-halk-meclisi-baskani-abdulkadir-muhammed-nuru-kabul-etti-h1590345",
    "https://www.ensonhaber.com/kirikkalenin-karakecili-belediye-baskani-huseyin-ozcelik-6-gun-sonra-tahliye-edildi-h1590346",
    "https://www.ensonhaber.com/hurmuz-bogazindaki-trafik-savas-oncesine-gore-yuzde-80-azaldi-h1590347",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/beykozda-toprak-kaymasi-5-kisi-tahliye-edildi-h1590837",
    "https://www.ensonhaber.com/eskisehirdeki-zincirleme-kazada-bir-kisi-hayatini-kaybetti-h1590838",
    "https://www.ensonhaber.com/surgundeki-katalan-lider-puigdemont-ulkesine-geri-dondu-h1590839",
-   "https://www.ensonhaber.com/istanbulda-yagislar-barajlara-yaradi-darlik-baraji-tamamen-doldu-h1590840"
+   "https://www.ensonhaber.com/istanbulda-yagislar-barajlara-yaradi-darlik-baraji-tamamen-doldu-h1590840",
+   "https://www.ensonhaber.com/hakkarigucu-unyesporu-yendi-h1590841",
+   "https://www.ensonhaber.com/vladimir-putin-avrupanin-olasi-saldirisini-puskurtmeye-haziriz-h1590842",
+   "https://www.ensonhaber.com/misirda-3-bin-500-yillik-firavun-donemi-mezari-bulundu-h1590843"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684048-tdvden-gazze-islam-universitesindeki-163-ogrenciye-260-bin-avro-egitim-destegi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684049-turkcelle-londradan-cifte-odul",
    "https://www.haber7.com/guncel/haber/3684050-konya-buyuksehir-31-ilcede-45-bin-ogrenciye-afet-farkindalik-egitimi-verecek",
    "https://www.haber7.com/dunya/haber/3684051-kurtulmus-emevi-camiinde-cuma-namazi-kildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684052-halalbooking-capital-millsten-2-milyon-dolarlik-ek-yatirim-aldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684508-fethiyede-saganak-gunluk-yasami-vurdu-gece-boyu-suren-yagis-yollarda-su-biriktirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684507-bakan-kacir-turkiye-uzay-ajansinin-8-yilinda-gelecek-donem-hedeflerini-paylasti",
    "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-canli",
-   "https://www.haber7.com/guncel/haber/3684510-kahve-kralicesi-hayatini-kaybetti"
+   "https://www.haber7.com/guncel/haber/3684510-kahve-kralicesi-hayatini-kaybetti",
+   "https://www.haber7.com/dunya/haber/3684511-israildeki-yeni-hukumetten-ispanya-karari-5-ulkeyle-anlasma-mesaji",
+   "https://www.haber7.com/3sayfa/haber/3684512-antalyada-yurek-yakan-veda-6-aylik-evli-19-yasindaki-hatice-kurt-topraga-verildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,10 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "arda gülerin madriddeki ultra lüks villası gündem oldu içinde yok yok",
-  "yeni parti genel başkan yardımcısı ve zonguldak milletvekili deniz yavuzyılmaz istifa etti",
-  "ifadeler ortaya çıktı ekrem imamoğlunun diploma skandalının ilk adımı",
-  "kuzey koreden sert çıkış abd ve güney kore nükleer güçlerimizin hedefidir",
   "fbia büyük siber saldırı 100 bin kişinin bilgileri çalındı",
   "beril pozam saçlarını kısacık kestirdi son hali tam not aldı",
   "hamastan israilin yeni hükümetine dikkat çeken mesaj işgalin niteliğini değiştirmez",
@@ -4245,6 +4241,10 @@
   "hakkarigücü ünyesporu yendi",
   "vladimir putin avrupanın olası saldırısını püskürtmeye hazırız",
   "turistik doğu ekspresinin 70 seferlik yeni dönem takvimi netleşti",
-  "aşık reyhani kimdir"
+  "aşık reyhani kimdir",
+  "antalyada yürek yakan veda 6 aylık evli 19 yaşındaki hatice kurt toprağa verildi",
+  "ab 2027de ekonomik sınamalarla karşı karşıya kalacak",
+  "mısırda 3 bin 500 yıllık firavun dönemi mezarı bulundu",
+  "bursada şelalede mahsur kalan 2 kişi yaralı olarak kurtarıldı"
  ]
 }
