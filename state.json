@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eisenkot-trump-ile-bir-araya-geleceklerini-acikladi-h1590392",
    "https://www.ensonhaber.com/hatayda-kursunlama-olayiyla-ilgili-7-kisi-tutuklandi-h1590393",
    "https://www.ensonhaber.com/izmirde-trafik-guvenligini-tehlikeye-dusuren-motosikletliye-ceza-kesildi-h1590394",
    "https://www.ensonhaber.com/malatyada-16-yasindaki-kiz-arkadasini-tufekle-vurdu-h1590395",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bursaspor-basketbol-esenler-eroksporu-yendi-h1590886",
    "https://www.ensonhaber.com/atletico-madride-valencia-celmesi-h1590887",
    "https://www.ensonhaber.com/umraniyespor-batman-petrolsporu-iki-golle-gecti-h1590888",
-   "https://www.ensonhaber.com/galatasaraydan-ogm-ormanspora-47-sayilik-fark-h1590889"
+   "https://www.ensonhaber.com/galatasaraydan-ogm-ormanspora-47-sayilik-fark-h1590889",
+   "https://www.ensonhaber.com/hatayda-evden-kacan-iki-genc-kiz-bursada-otobuste-bulundu-h1590890"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684090-netanyahu-gitti-eisenkot-geldi-israilde-neler-degisecek",
-   "https://www.haber7.com/dunya/haber/3684086-turkiyenin-altin-hamlesinin-ardindan-nijer-cumhurbaskanindan-turkiye-aciklamasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684091-yasak-kaldirildi-turk-tavugu-yolcu-milyonlarca-dolarlik-ihracat-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684091-kisitlama-kaldirildi-turk-tavugu-yolcu-milyonlarca-dolarlik-ihracat-bekleniyor",
    "https://spor.haber7.com/besiktas/haber/3684092-evinde-sakatlanan-emmanuel-agbadoudan-aciklama",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684541-14-yillik-sir-cozuldu-4-faili-mechul-cinayette-yeni-gelisme",
    "https://spor.haber7.com/besiktas/haber/3684542-transferde-buyuk-rekabet-arjantin-futbolunun-19luk-yildizina-super-lig-devi-de-talip",
    "https://www.haber7.com/dunya/haber/3684543-hurmuz-bogazinda-sicak-gelisme-2-petrol-tankerinde-patlama",
-   "https://www.haber7.com/guncel/haber/3684544-mit-baskani-kalin-herkesin-kendi-saatine-gore-hareket-ettigi-bir-dunyadayiz"
+   "https://www.haber7.com/guncel/haber/3684544-mit-baskani-kalin-herkesin-kendi-saatine-gore-hareket-ettigi-bir-dunyadayiz",
+   "https://www.haber7.com/guncel/haber/3684545-ak-partiden-iski-faturalarina-tepki-elektrik-ve-gazi-gecti",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3684547-juventusta-kenan-yildiz-gelismesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2142,7 +2142,6 @@
    "https://www.mynet.com/magazin/irem-derici-20-yillik-dostu-enis-arikan-i-neden-sildigini-acikladi-130100608911"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/bmden-37-milyar-dolarlik-yardim-cagrisi-234-milyon-insan-acil-destek-bekliyor-1110860431.html",
    "https://anlatilaninotesi.com.tr/20261207/bakan-simsekten-fon-aciklamasi-parasini-alamayan-46-bin-kisi-kaldi--1110861569.html",
    "https://anlatilaninotesi.com.tr/20261207/turkiyenin-unesco-dunya-mirasi-listesindeki-alan-sayisi-22ye-cikti-1110860629.html",
    "https://anlatilaninotesi.com.tr/20261207/zaharovadan-steinmeiere-tepki-almanyadaki-neonazizmden-bizzat-berlin-sorumlu-1110862419.html",
@@ -2641,7 +2640,8 @@
    "https://anlatilaninotesi.com.tr/20261213/orduda-yuksekten-dusen-kisiyi-tutmaya-calisan-muhtarin-ayagi-kirildi-1111004720.html",
    "https://anlatilaninotesi.com.tr/20261213/ozgur-ozelden-besim-dutlulu-aciklamasi-gorevine-devam-edecek-1111004836.html",
    "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-ukrayna-askeri-sanayi-isletmelerine-elektrik-saglayan-uc-trafo-merkezini-vurdu-1111005046.html",
-   "https://anlatilaninotesi.com.tr/20261213/bakan-gurlek-duyurdu-dort-ilde-5-ila-14-yillik-faili-mechul-4-cinayet-aydinlatildi-1111005164.html"
+   "https://anlatilaninotesi.com.tr/20261213/bakan-gurlek-duyurdu-dort-ilde-5-ila-14-yillik-faili-mechul-4-cinayet-aydinlatildi-1111005164.html",
+   "https://anlatilaninotesi.com.tr/20261213/kediler-ve-sahipleri-arasindaki-bag-incelendi-hormon-seviyelerinde-baglanti-bulundu-1111004356.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2747,8 +2747,6 @@
   ]
  },
  "recent_titles": [
-  "bütün rize bu katili arıyordu cinayet zanlısı ali aparı bakın ne ele vermiş",
-  "ekvadorda timsahlı işkence merkezi çetenin korkunç yöntemi ortaya çıktı",
   "napolyonun tarihi savaştaki kılıcı 32 milyon euroya satıldı",
   "aşk iddiaları vardı lucas torreira ile hadise yemekte buluştu",
   "almanyada yaşanan hezimet sonrası italiano taraftardan özür diledi",
@@ -4246,6 +4244,8 @@
   "ak partiden iski faturalarına tepki elektrik ve gazı geçti",
   "galatasaraydan ogm ormanspora 47 sayılık fark",
   "bakan gürlek duyurdu dört ilde 5 ila 14 yıllık faili meçhul 4 cinayet aydınlatıldı",
-  "kediler ve sahipleri arasındaki bağ incelendi hormon seviyelerinde bağlantı bulundu"
+  "kediler ve sahipleri arasındaki bağ incelendi hormon seviyelerinde bağlantı bulundu",
+  "juventusta kenan yıldız gelişmesi",
+  "hatayda evden kaçan iki genç kız bursada otobüste bulundu"
  ]
 }
