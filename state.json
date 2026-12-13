@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rizede-firari-cinayet-zanlisinin-yakalandigi-ani-komsular-anlatti-h1590227",
-   "https://www.ensonhaber.com/alperen-sengunden-clippers-karsisinda-triple-double-h1590228",
    "https://www.ensonhaber.com/rusyanin-ukraynadaki-hava-saldirilarinda-can-kaybi-6ya-yukseldi-h1590229",
    "https://www.ensonhaber.com/icini-gormedikleri-eve-servet-yatirdilar-kapiyi-acinca-karsilastiklari-manzara-sasirtti-h1590230",
    "https://www.ensonhaber.com/abd-gozunu-aya-dikti-300-milyar-dolarlik-maden-var-h1590231",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/galatasaraydan-osimhen-ve-vlahovic-aciklamasi-h1590722",
    "https://www.ensonhaber.com/malt-birasinda-asgari-maktu-vergi-yukseldi-h1590723",
    "https://www.ensonhaber.com/hatayda-aracini-simli-pembeyle-kaplatan-kadin-gorenlerin-ilgisini-cekiyor-h1590724",
-   "https://www.ensonhaber.com/donald-trump-acikladi-putin-g20-zirvesine-cevrim-ici-katilacak-h1590725"
+   "https://www.ensonhaber.com/donald-trump-acikladi-putin-g20-zirvesine-cevrim-ici-katilacak-h1590725",
+   "https://www.ensonhaber.com/diyarbakirda-alacak-verecek-husumetinde-akrabasini-silahla-yaraladi-h1590726",
+   "https://www.ensonhaber.com/erzurumda-jandarmadan-yarali-yaban-kecisine-sefkatli-eli-h1590727"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683936-kirmizi-bultenle-aranan-eski-rus-bakan-turkiyede-yakalandi",
    "https://www.haber7.com/guncel/haber/3683937-turkiye-nasil-global-bir-vizyon-ortaya-koyabilir",
    "https://spor.haber7.com/sampiyonlar-ligi/haber/3683938-avrupada-trabzonspor-tesellisi-ulke-puaninda-yunanistan-ile-makasi-actik",
    "https://www.haber7.com/guncel/haber/3683934-butun-rize-bu-katili-ariyordu-cinayet-zanlisi-ali-apari-bakin-ne-ele-vermis",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684410-edirne-ve-kirklarelinde-26-duzensiz-gocmen-yakalandi",
    "https://www.haber7.com/guncel/haber/3681608-her-sehrin-kahvalti-gelenegi-baska-iste-istah-acan-ilimiz",
    "https://www.haber7.com/dunya/haber/3684411-zambiyada-kolera-salgininda-can-kaybi-106ya-ulasti",
-   "https://www.haber7.com/dunya/haber/3684412-2-kisiyi-olduren-firari-kaplan-8-gun-sonra-yakalandi"
+   "https://www.haber7.com/dunya/haber/3684412-2-kisiyi-olduren-firari-kaplan-8-gun-sonra-yakalandi",
+   "https://www.haber7.com/dunya/haber/3684414-trump-putinin-kararini-duyurdu-g20-zirvesine-cevrim-ici-katilacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2736,10 +2736,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda freni boşalan vidanjör otomobile çarptı 2 ölü",
-  "israilde yeni kabine belli oldu",
-  "il il en çok kazandıran meslekler belli oldu",
-  "halatı kopan yük asansörü 35 metreden zemine çakıldı dükkan sahibi yaralandı",
   "galatasarayda kap bildirimi geldi yönetici istifa etti",
   "bitliste paletli ambulans takla attı 5 sağlık personeli yaralandı",
   "abdde enflasyon kasımda yıllık yüzde 37 oldu",
@@ -4235,6 +4231,10 @@
   "diyarbakırda alacak verecek husumetinde akrabasını silahla yaraladı",
   "2 kişiyi öldüren firari kaplan 8 gün sonra yakalandı",
   "donald trump açıkladı putin g20 zirvesine çevrim içi katılacak",
-  "sevdiğim sensinin diclesi helin kandemirden sevgilisi dorukhan toköz ile aşk pozları"
+  "sevdiğim sensinin diclesi helin kandemirden sevgilisi dorukhan toköz ile aşk pozları",
+  "trump putinin kararını duyurdu g20 zirvesine çevrim içi katılacak",
+  "salah kadroda olacak mı kadıköyde fenerbahçetrabzonspor maçı muhtemel 11ler",
+  "erzurumda jandarmadan yaralı yaban keçisine şefkatli eli",
+  "bursada kaçak tütün operasyonu 3 tutuklama"
  ]
 }
