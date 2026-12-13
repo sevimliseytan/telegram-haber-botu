@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683947-burhanettin-duran-yeni-bir-bolgesel-guvenlik-mimarisi-insa-etmeliyiz",
-   "https://www.haber7.com/guncel/haber/3683948-bakan-fidan-kuresel-mevcut-duzen-yetersiz-kalmakta",
    "https://www.haber7.com/guncel/haber/3683948-bakan-fidandan-yeni-donem-cagrisi-artik-direksiyonun-basina-gecmek-gerekiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3683950-odemeler-dengesi-verileri-aciklandi-cari-islemler-hesabi-fazla-verdi",
    "https://www.haber7.com/guncel/haber/3683951-eski-datca-dunyanin-en-iyi-turizm-koyleri-arasinda-65-ulke-arasindan-secildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684423-4-ilde-yogun-kar-325-yol-ulasima-kapandi",
    "https://www.haber7.com/yasam/haber/3681648-yemeyen-pisman-oluyor-beynin-gucunu-inanilmaz-artiriyor-ihmal-etmeyin",
    "https://ekonomi.haber7.com/ekonomi/haber/3684424-tokiden-3-ile-dev-konut-hamlesi-yarin-basvurular-aciliyor-taksit-10-bin-387-tl",
-   "https://spor.haber7.com/dunya-ligleri/haber/3684425-tarih-yazmasina-ramak-kaldi-ronaldonun-onunde-artik-sadece-11-gol-var"
+   "https://spor.haber7.com/dunya-ligleri/haber/3684425-tarih-yazmasina-ramak-kaldi-ronaldonun-onunde-artik-sadece-11-gol-var",
+   "https://www.haber7.com/yasam/haber/3678078-cigneyip-yutun-vucudu-zirh-gibi-koruyor-kucuk-ama-etkisi-cok-buyuk",
+   "https://www.haber7.com/guncel/haber/3684426-aile-ve-sosyal-hizmetler-bakanligina-7-bin-personel-atanacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2135,7 +2135,6 @@
    "https://www.mynet.com/magazin/kim-kardashian-cantasina-87-bin-dolar-odedi-icine-telefonu-bile-sigmadi-130100608893"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/iran-duyurdu-hurmuz-bogazinda-petrol-tankeri-mayina-carparak-patladi-1110853921.html",
    "https://anlatilaninotesi.com.tr/20261207/ukraynanin-savunma-teknolojileri-platformu-brave1-hacklendi-pentagonla-iliskiler-ortaya-cikarildi-1110854102.html",
    "https://anlatilaninotesi.com.tr/20261207/insan-haklari-savunucularindan-microsofta-suclama-israilin-filistinlileri-gozetlemesine-yardim-1110854274.html",
    "https://anlatilaninotesi.com.tr/20261207/rusya-ukraynada-savunma-sanayisi-tesisleri-ve-muhimmat-tasiyan-bir-gemi-vuruldu-1110854926.html",
@@ -2634,7 +2633,8 @@
    "https://anlatilaninotesi.com.tr/20261213/hindistanda-hayvanat-bahcesinden-kacan-kaplan-fillerin-de-katildigi-calismalarla-8-gun-sonra-canli-1110996098.html",
    "https://anlatilaninotesi.com.tr/20261213/kadikoyde-dev-randevu-fenerbahce-trabzonspor-muhtemel-11ler-1110996650.html",
    "https://anlatilaninotesi.com.tr/20261213/abdde-metroda-oldurulen-cinli-gocmen-jacky-liang-icin-binlerce-kisi-sokaga-cikti-cinayetin-mazereti-1110996726.html",
-   "https://anlatilaninotesi.com.tr/20261213/arac-kuyrugu-olustu-kirklarelinde-derekoy-sinir-kapisinda-trafik-yogunlugu-yasaniyor-1110997468.html"
+   "https://anlatilaninotesi.com.tr/20261213/arac-kuyrugu-olustu-kirklarelinde-derekoy-sinir-kapisinda-trafik-yogunlugu-yasaniyor-1110997468.html",
+   "https://anlatilaninotesi.com.tr/20261213/trump-acikladi-kremlin-dogruladi-putin-g20ye-video-konferans-yoluyla-katilacak-1110997772.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2737,8 +2737,6 @@
   ]
  },
  "recent_titles": [
-  "sobadan sızan gaz bir aileyi zehirledi 12 yaşındaki çocuktan acı haber",
-  "abdde hristodulidisa kötü sürpriz new yorkta protesto edildi",
   "kokina çiçeğine yazılacak notlar sevgiliye arkadaşa ve aileye en güzel kokina mesajları",
   "abd askeri morganın namaz kıldığı anlar",
   "okul hastane ve kamu kurumlarında şarj istasyonu kurulabilecek",
@@ -4236,6 +4234,8 @@
   "yemeyen pişman oluyor beynin gücünü inanılmaz artırıyor ihmal etmeyin",
   "tokiden 3 ile dev konut hamlesi yarın başvurular açılıyor taksit 10 bin 387 tl",
   "tarih yazmasına ramak kaldı ronaldonun önünde artık sadece 11 gol var",
-  "çiğneyip yutun vücudu zırh gibi koruyor küçük ama etkisi çok büyük"
+  "çiğneyip yutun vücudu zırh gibi koruyor küçük ama etkisi çok büyük",
+  "aile ve sosyal hizmetler bakanlığına 7 bin personel atanacak",
+  "trump açıkladı kremlin doğruladı putin g20ye video konferans yoluyla katılacak"
  ]
 }
