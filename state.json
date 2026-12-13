@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hatayda-fabrika-bahcesinde-yangin-cikti-h1590187",
    "https://www.ensonhaber.com/kirmizi-bultenle-aranan-ozdemir-davran-turkiyeye-getirildi-h1590188",
    "https://www.ensonhaber.com/the-game-awards-2026-gta-6-yilin-oyunu-secildi-h1590189",
    "https://www.ensonhaber.com/musta-mahsur-kalan-2-coban-ve-hayvanlari-kurtarildi-h1590190",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kubadan-abd-tehditlerine-karsi-net-mesaj-onceligimiz-savunma-h1590682",
    "https://www.ensonhaber.com/atinadan-ege-ve-iyonda-tehlikeli-adim-deniz-parklari-icin-adim-attilar-h1590683",
    "https://www.ensonhaber.com/istanbul-havalimaninda-dogum-yapti-h1590684",
-   "https://www.ensonhaber.com/rizede-kereste-fabrikasinda-patlama-1-olu-h1590685"
+   "https://www.ensonhaber.com/rizede-kereste-fabrikasinda-patlama-1-olu-h1590685",
+   "https://www.ensonhaber.com/turkiye-gunlerce-yakalanmalarini-takip-etti-uc-katilin-kacis-hikayesi-h1590686"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683904-boluda-korkutan-deprem",
    "https://www.haber7.com/dunya/haber/3683905-israil-basbakani-eisenkot-ve-abd-baskani-trumpla-gorustu",
    "https://www.haber7.com/guncel/haber/3683906-ankarada-yogun-kar-yagisi-kent-beyaza-burundu",
    "https://www.haber7.com/seyahat/haber/3683908-eksi-19-derecede-buz-uzerinde-atli-kizak-keyfi-cildir-golunde-sezon-hareketlendi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684374-israil-tarafindan-nikahindan-birkac-saat-sonra-sehit-edildi",
    "https://www.haber7.com/guncel/haber/3684375-bekir-bozdaga-sosyal-medyadan-hakaret-tutuklandi",
    "https://www.haber7.com/siyaset/haber/3684376-kilicdaroglundan-iddiali-aciklama-getirin-bana-hepsini-ikna-edeyim",
-   "https://www.haber7.com/siyaset/haber/3684376-kilicdaroglu-getirin-bana-hepsini-ikna-edeyim"
+   "https://www.haber7.com/siyaset/haber/3684376-kilicdaroglu-getirin-bana-hepsini-ikna-edeyim",
+   "https://www.haber7.com/guncel/haber/3684383-kuzen-imamoglundan-1-metrekareyle-rant-vurgunu-iddiasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2734,13 +2734,6 @@
   ]
  },
  "recent_titles": [
-  "dna testi gerçeği ortaya çıkardı cenazeler karışmış",
-  "putinden akkuyu açıklaması",
-  "afyonkarahisarda anne ve 3 çocuğu sobadan sızan gazdan zehirlendi",
-  "her gün tüketenlere acil uyarı mide kanseri riskini 2 katına çıkarıyor",
-  "fenerbahçeden trabzonspora karşı ağır üstünlük",
-  "putinden akkuyu nükleer santrali açıklaması",
-  "fenerbahçede romelu lukakuyla yollar ayrılabilir",
   "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş yakalandı",
   "hakkari soğuktan dondu buz sarkıtları 1 metreyi geçti",
   "rekabet kurulu beyaz eşya firmasına soruşturma açtı",
@@ -4233,6 +4226,13 @@
   "kılıçdaroğlundan iddialı açıklama getirin bana hepsini ikna edeyim",
   "kılıçdaroğlu getirin bana hepsini ikna edeyim",
   "megan fox ve michele morrone yeniden bir arada yeni kısa filmin fragmanı sosyal medyada gündem oldu",
-  "rizede kereste fabrikasında patlama 1 ölü"
+  "rizede kereste fabrikasında patlama 1 ölü",
+  "kuzen imamoğlundan 1 metrekareyle rant vurgunu iddiası",
+  "türkiye günlerce yakalanmalarını takip etti üç katilin kaçış hikayesi",
+  "milyonların hafize anası adile naşit",
+  "haber bültenlerinin yıldızları 90lı yıllarda ekranı değiştiren kadın spikerler",
+  "yapay zekada yerli malı rekabeti bilgenin rakipleri",
+  "sultan ii abdülhamid yüzlerce insanı tahliye ettirdi özgürlük hediyeleri",
+  "yapay zeka destekli siber saldırılar hızlandı abd kurumlarından acil savunma uyarısı"
  ]
 }
