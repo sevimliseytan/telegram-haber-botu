@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ap-milletvekili-hassan-gazze-paylasimi-nedeniyle-mahkumiyet-kararina-itiraz-etti-h1590278",
-   "https://www.ensonhaber.com/abdulkadir-uraloglu-turk-bogazlarindan-elde-edilen-gelir-259-milyon-dolar-oldu-h1590279",
    "https://www.ensonhaber.com/bursada-mobilya-imalathanesinde-patlama-1i-agir-2-yarali-h1590280",
    "https://www.ensonhaber.com/resmi-ilan-ucretlerine-yuzde-40in-uzerinde-zam-yapildi-h1590281",
    "https://www.ensonhaber.com/israilde-arap-milletvekilinden-ben-gvire-tepki-cik-disari-kopek-h1590282",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kapadokyada-7-yilda-1592-izinsiz-uygulama-kaldirildi-h1590773",
    "https://www.ensonhaber.com/helin-kandemirden-2026ya-veda-videosu-romantik-anlar-dikkat-cekti-h1590774",
    "https://www.ensonhaber.com/turkiyenin-ormanlari-artik-bir-tik-uzaginizda-h1590775",
-   "https://www.ensonhaber.com/istanbulda-is-kazasi-can-aldi-h1590776"
+   "https://www.ensonhaber.com/istanbulda-is-kazasi-can-aldi-h1590776",
+   "https://www.ensonhaber.com/sivassporun-galibiyet-ozlemi-9-maca-yukseldi-h1590777",
+   "https://www.ensonhaber.com/kastamonuda-otomobil-ile-tir-carpisti-2-yarali-h1590778"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683988-nefes-kesen-kurtarma-operasyonu-helikopter-alamadi-7-saatte-snowtrackla-ulasildi",
    "https://www.haber7.com/guncel/haber/3683989-rumeysadan-20-ay-sonra-kotu-haber-geldi",
    "https://www.haber7.com/dunya/haber/3683991-ermenistan-yeni-silahini-denedi-ateslendi",
    "https://www.haber7.com/guncel/haber/3683990-numan-kurtulmus-samdan-seslendi-bolme-planlarina-musaade-etmeyecegiz",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684460-bir-haftada-164-milyar-dolar-buhar-oldu-bitcoin-yatirimcisi-tarihinin-sokunu-yasiyor",
    "https://spor.haber7.com/fenerbahce/haber/3684461-son-dakika-fenerbahcede-iki-yildiz-trabzonspor-macinda-yok",
    "https://www.haber7.com/3sayfa/haber/3684462-esenyurtta-kabus-gibi-gece-sopalarla-saldiran-3-kisiye-carpip-6-araca-hasar-verdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684463-banka-ve-atmler-devre-disi-kalabilir-avrupadan-72-saatlik-acil-durum-cagrisi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684463-banka-ve-atmler-devre-disi-kalabilir-avrupadan-72-saatlik-acil-durum-cagrisi",
+   "https://www.haber7.com/dunya/haber/3684465-askerlerin-naasi-savastan-38-yil-sonra-teslim-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2137,7 +2137,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-feyyaz-i-ahmet-varli-trt-1-in-yeni-dizisiyle-donuyor-130100608899"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/sarigul-sorusturmasinda-yeni-gelisme-gozaltina-alinan-9-kisi-adliyeye-sevk-edildi-1110857117.html",
    "https://anlatilaninotesi.com.tr/20261207/ozel-gereksinimli-16-yasindaki-cocuk-bakimevinde-hayatini-kaybetti-7-personel-gozaltina-alindi-1110857361.html",
    "https://anlatilaninotesi.com.tr/20261207/imamogluna-ikinci-diploma-sorusturmasinda-3-kisi-ifadeye-cagrildi-1110857485.html",
    "https://anlatilaninotesi.com.tr/20261207/kvkk-kararini-acikladi-universiteleri-biyometrik-veri-kullanimi-icin-uyardi-1110857688.html",
@@ -2636,7 +2635,8 @@
    "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-jitomir-ve-cernigov-bolgelerinde-ukrayna-askeri-sanayi-isletmelerini-besleyen-trafo-1110998865.html",
    "https://anlatilaninotesi.com.tr/20261213/iran-devrim-muhafizlari-ordusu-hurmuz-bogazinda-3-petrol-tankerinde-patlama--1110999416.html",
    "https://anlatilaninotesi.com.tr/20261213/putin-rusya-avrupadan-gelebilecek-olasi-bir-saldiriyi-puskurtmeye-hazir-1110999803.html",
-   "https://anlatilaninotesi.com.tr/20261213/israilde-eisenkot-hukumetine-karsi-protestoda-arbede-netanyahudan-daha-yeni-basliyoruz-aciklamasi-1111001163.html"
+   "https://anlatilaninotesi.com.tr/20261213/israilde-eisenkot-hukumetine-karsi-protestoda-arbede-netanyahudan-daha-yeni-basliyoruz-aciklamasi-1111001163.html",
+   "https://anlatilaninotesi.com.tr/20261213/rusyanin-ozel-askeri-harekati-suruyor-son-bir-gunde-ukrayna-ordusu-1020-asker-kaybetti-1111001800.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2739,13 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda sahte dolar operasyonu basıma hazır halde 9 bin 700 adet ele geçirildi",
-  "yurdun dört bir yanında regaip kandili heyecanı camiler doldu eller semaya yükseldi",
-  "cumhurbaşkanı erdoğandan regaip kandili mesajı",
-  "japonya hokkaidoya hipersonik başlıklı füzeler konuşlandırdı",
-  "2026 nobel ödülleri sahiplerine verildi",
-  "trabzonspor  jablonec canli",
-  "türkiyeden israile uyarı şartlara tam uyun",
   "beşiktaştaki terör saldırısında şehit olan 47 kişi anıldı",
   "mardinde bir şahıs elleri bağlı ve tavana asılı halde ölü bulundu",
   "israilin yeni lideri eisenkottan son dakika iran ve gazze duyurusu resmen ilan etti",
@@ -4238,6 +4231,13 @@
   "banka ve atmler devre dışı kalabilir avrupadan 72 saatlik acil durum çağrısı",
   "türkiyenin ormanları artık bir tık uzağınızda",
   "istanbulda iş kazası can aldı",
-  "sivassporun galibiyet özlemi 9 maça yükseldi"
+  "sivassporun galibiyet özlemi 9 maça yükseldi",
+  "askerlerin naaşı savaştan 38 yıl sonra teslim edildi",
+  "trabzonda istinat duvarı çöktü 20 daire tahliye edildi o anlar kameraya yansıdı",
+  "herkesi ilgilendiriyor ücretsiz oldu para vermeden yararlanabileceksiniz",
+  "kastamonuda otomobil ile tır çarpıştı 2 yaralı",
+  "fivb kulüpler dünya şampiyonasında türk finali heyecanı yaşanacak",
+  "nbade miami heat sahasında art arda 10 galibiyetini aldı",
+  "rusyanın özel askeri harekatı sürüyor son bir günde ukrayna ordusu 1020 asker kaybetti"
  ]
 }
