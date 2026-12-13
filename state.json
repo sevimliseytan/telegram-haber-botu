@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milastaki-sulak-alan-gocmen-kuslari-agirliyor-h1590294",
-   "https://www.ensonhaber.com/kis-sartlarina-karsi-10-maddelik-tedbir-plani-devrede-h1590295",
    "https://www.ensonhaber.com/hollanda-rotterdam-limanindaki-yanginda-sabotaj-ihtimalini-arastiriyor-h1590296",
    "https://www.ensonhaber.com/makyajli-genesis-g90-gorucuye-cikti-on-izgara-tamamen-degisti-h1590297",
    "https://www.ensonhaber.com/netanyahu-iran-halkina-seslendi-endiselenmeyin-hicbir-yere-gitmiyorum-h1590298",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/afyonkarahisarda-ehliyetsiz-surucu-alkol-alip-kaza-yapinca-sinirden-kendini-yumrukladi-h1590789",
    "https://www.ensonhaber.com/irak-ile-iran-arasinda-asker-naasi-takasi-h1590790",
    "https://www.ensonhaber.com/ozgur-ozel-gulsah-durbayi-anma-toreninde-duygusal-anlar-yasadi-h1590791",
-   "https://www.ensonhaber.com/sirnakta-jandarmadan-siddetli-soguk-ve-karin-altinda-egitim-calismasi-h1590792"
+   "https://www.ensonhaber.com/sirnakta-jandarmadan-siddetli-soguk-ve-karin-altinda-egitim-calismasi-h1590792",
+   "https://www.ensonhaber.com/pirinc-tarlalarina-balik-saldilar-hem-temizlediler-hem-para-kazandilar-h1590793",
+   "https://www.ensonhaber.com/istanbuldaki-operasyonda-24-kilo-uyusturucu-ele-gecirildi-h1590794"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3683997-uefa-kulupler-siralamasi-guncellendi-super-lig-devi-7-basamak-birden-yukseldi",
-   "https://www.haber7.com/dunya/haber/3683998-ciprastan-turkiye-yakarisi-onlar-uretiyor-biz-satin-aliyoruz",
    "https://www.haber7.com/guncel/haber/3683999-feto-firarisi-cevheri-guvene-bilgi-sizdiranlara-operasyon-9-supheliye-islem",
    "https://spor.haber7.com/super-lig/haber/3684001-fenerbahce-trabzonspor-maclarinda-golleri-yabancilar-atiyor",
    "https://www.haber7.com/guncel/haber/3683999-feto-firarisi-cevheri-guvene-bilgi-akisi-iddiasi-9-supheliye-islem-yapildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684468-sosyal-medyadaki-zemzem-suyu-ucreti-iddialarina-thyden-yanit",
    "https://www.haber7.com/yasam/haber/3674289-cilginca-tuketilen-icecege-dikkat-bobregi-iflas-noktasina-getirebilir",
    "https://spor.haber7.com/dunya-ligleri/haber/3684469-arjantinde-nefes-kesen-final-sampiyonluk-penaltilarla-geldi",
-   "https://www.haber7.com/siyaset/haber/3684470-tbmmde-butce-maratonu-suruyor"
+   "https://www.haber7.com/siyaset/haber/3684470-tbmmde-butce-maratonu-suruyor",
+   "https://www.haber7.com/dunya/haber/3684471-devrim-muhafizlari-duyurdu-hurmuz-bogazinda-patlama",
+   "https://www.haber7.com/guncel/haber/3684472-zekeriyakoyde-zincir-marketin-deposunda-cikan-yangin-sonduruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2741,10 +2741,6 @@
   ]
  },
  "recent_titles": [
-  "bahçeliden son dakika açıklaması hakkındaki iddialara yanıt",
-  "bahçeliden son dakika açıklaması hakkındaki iddialara yanıt spekülasyonlara inanmayın",
-  "spkden 3 kişiye geçici işlem yasağı",
-  "israilli vekil mecliste çıldırdı umurumda değil sizin hükümetiniz",
   "devlet bahçeliden sağlık durumuyla ilgili açıklama",
   "alman polisinden skandal beşiktaş maçı geç başlayacak",
   "kırmızı bültenle aranan özdemir davran sırbistandan türkiyeye iade edildi",
@@ -4240,6 +4236,10 @@
   "devrim muhafızları duyurdu hürmüz boğazında patlama",
   "şırnakta jandarmadan şiddetli soğuk ve karın altında eğitim çalışması",
   "pirinç tarlalarına balık saldılar hem temizlediler hem para kazandılar",
-  "susuz yaz 3 bölüm fragmanı yayınlandı ince memed detayı gözden kaçmadı"
+  "susuz yaz 3 bölüm fragmanı yayınlandı ince memed detayı gözden kaçmadı",
+  "zekeriyaköyde zincir marketin deposunda çıkan yangın söndürüldü",
+  "fenerbahçe maçına saatler kala salahta son durum oynama ihtimali arttı",
+  "istanbuldaki operasyonda 24 kilo uyuşturucu ele geçirildi",
+  "amasyada park halindeki otomobilin camını kırdı"
  ]
 }
