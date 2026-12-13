@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-baraj-doluluk-oranlarinda-1-ayda-yuzde-9luk-yukselis-h1590357",
-   "https://www.ensonhaber.com/diyarbakirda-makas-atan-iki-surucunun-ehliyetleri-daimi-olarak-iptal-edildi-h1590358",
-   "https://www.ensonhaber.com/somalide-askeri-helikopter-dustu-13-olu-h1590359",
-   "https://www.ensonhaber.com/donald-trumptan-netanyahuya-artik-zamani-gelmisti-h1590360",
-   "https://www.ensonhaber.com/nevsehirde-basibos-sokak-kopekleri-2-koyunu-telef-etti-h1590361",
    "https://www.ensonhaber.com/amed-sportif-faaliyetler-corum-fkyi-4-0-ile-gecti-h1590362",
    "https://www.ensonhaber.com/tbmm-baskani-numan-kurtulmus-suriye-cumhurbaskani-ahmed-sara-ile-bir-araya-geldi-h1590363",
    "https://www.ensonhaber.com/ibrahim-kalin-filistinde-adil-baris-olmadan-orta-doguda-gercek-baris-mumkun-degil-h1590364",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/lpg-ithalati-ekimde-321-bin-tonu-asti-h1590851",
    "https://www.ensonhaber.com/jiletlerdeki-renkli-seridin-sirri-cozuldu-meger-hayat-kurtariyormus-h1590852",
    "https://www.ensonhaber.com/galatasarayin-besiktas-derbisinde-galibiyet-mutlulugu-h1590853",
-   "https://www.ensonhaber.com/abb-fomget-haymanasporu-yendi-h1590854"
+   "https://www.ensonhaber.com/abb-fomget-haymanasporu-yendi-h1590854",
+   "https://www.ensonhaber.com/artvinde-dev-kayalar-asagi-dustu-anne-ve-iki-cocugu-son-anda-kurtuldu-h1590855",
+   "https://www.ensonhaber.com/besiktas-trabzon-buyuksehir-belediyesporu-farkli-gecti-h1590856",
+   "https://www.ensonhaber.com/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-1-ocakta-h1590857",
+   "https://www.ensonhaber.com/lazio-derbide-romayi-yikti-h1590858",
+   "https://www.ensonhaber.com/sakaryada-sis-ile-kar-bulusunca-ortaya-guzel-manzaralar-cikti-h1590859"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkiye-kuresel-yetenek-yarisina-katildi-113-kisiye-teslim-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684062-icisleri-bakanligi-ile-spk-arasinda-finansal-okuryazarlik-protokolu-imzalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684064-gobbler-istif-makinelerinde-ithalata-bagimliligi-yerli-muhendislikle-azaltmayi-hedefliyor",
    "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-tayin-basvurulari-21-aralikta-basliyor",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3684519-trabzonspor-taraftarlari-15-yil-sonra-kadikoyde",
    "https://www.haber7.com/guncel/haber/3684520-uluslararasi-ogrencilerin-ikamet-izni-uzatma-islemleri-gocbilden-yapilabilecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3684521-turkiye-genelinde-yollar-acik-bakan-uraloglundan-kis-sartlarina-iliskin-aciklama",
-   "https://www.haber7.com/dunya/haber/3684522-kolombiyada-nehir-kiyisindaki-geminin-patlama-ani-kamerada"
+   "https://www.haber7.com/dunya/haber/3684522-kolombiyada-nehir-kiyisindaki-geminin-patlama-ani-kamerada",
+   "https://www.haber7.com/guncel/haber/3684523-kapikulede-175-kilo-uyusturucu-madde-ele-gecirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,7 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "tarihimiz çalındı peki hırsız kim",
   "bitliste stadyumdan bin kamyon dolusu kar çıkarıldı",
   "israilde netanyahu dönemi bitti halk kutlamak için sokaklara döküldü",
   "benzindeki artış tabelaya yansıdı son fiyatlar ne",
@@ -4245,6 +4244,7 @@
   "artvinde dev kayalar aşağı düştü anne ve iki çocuğu son anda kurtuldu",
   "beşiktaş trabzon büyükşehir belediyesporu farklı geçti",
   "motorlu bisikletlerde zorunlu trafik sigortası 1 ocakta",
-  "lazio derbide romayı yıktı"
+  "lazio derbide romayı yıktı",
+  "sakaryada sis ile kar buluşunca ortaya güzel manzaralar çıktı"
  ]
 }
