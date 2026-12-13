@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/emmanuel-agbadoudan-sakatlik-sonrasi-mesaj-daha-guclu-donecegim-h1590324",
-   "https://www.ensonhaber.com/suriyede-yeni-atama-mustafa-kemal-esved-bakanlik-gorevine-getirildi-h1590325",
-   "https://www.ensonhaber.com/osmaniye-merkezli-silahli-suc-orgutu-operasyonu-57-tutuklama-h1590326",
-   "https://www.ensonhaber.com/aleksis-cipras-savunma-sanayisinde-tek-bir-vida-bile-takmadik-h1590327",
    "https://www.ensonhaber.com/cagri-filminin-50-yillik-mirasi-esenlerde-konusuldu-h1590328",
    "https://www.ensonhaber.com/istanbul-sishanede-iett-otobusunde-yangin-motosiklet-surucusu-aracin-uzerine-cikip-mudahal-h1590329",
    "https://www.ensonhaber.com/hyundai-nexo-dunya-rekoru-kirdi-tek-depo-hidrojenle-1468-kilometre-gitti-h1590330",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/ekimde-dogalgaz-ithalati-geriledi-h1590819",
    "https://www.ensonhaber.com/fenerbahce-kuzeyboru-deplasmaninda-kazandi-h1590820",
    "https://www.ensonhaber.com/igdirda-bir-sahis-park-halindeki-aracta-olu-bulundu-h1590821",
-   "https://www.ensonhaber.com/zonguldakta-arac-refuje-cikti-1-yarali-h1590822"
+   "https://www.ensonhaber.com/zonguldakta-arac-refuje-cikti-1-yarali-h1590822",
+   "https://www.ensonhaber.com/kocaelispor-genclerbirligini-yendi-cagdas-atan-yenilgiyle-basladi-h1590823",
+   "https://www.ensonhaber.com/kayserispor-bandirmaspor-karsisinda-4-golle-guldu-h1590824",
+   "https://www.ensonhaber.com/edirnede-otomobil-bos-araziye-devrildi-belediye-personeli-oldu-2-yarali-h1590825",
+   "https://www.ensonhaber.com/istanbulspor-boluspor-deplasmaninda-galip-geldi-h1590826"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684027-ilk-satan-o-oldu-netanyahu-donemi-sona-erdi-trumptan-olay-ilk-yorum",
    "https://www.haber7.com/guncel/haber/3684030-boludaki-43luk-depremde-1999-detayi-usumezsoy-balyozla-vurulmus-gibi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684033-tpaonun-72nci-kurulus-yil-donumu-ankarada-kutlandi",
    "https://spor.haber7.com/fenerbahce/haber/3684034-fenerbahcede-trabzonspor-mesaisi-basladi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3684496-afrikada-oynanan-musabaka-sonrasinda-hakem-oyunculara-kalemle-saldirdi",
    "https://spor.haber7.com/besiktas/haber/3684497-suleyman-sebanin-mirasi-olumsuzlesti-rahmi-koca-buyuk-onur",
    "https://ekonomi.haber7.com/ekonomi/haber/3684498-thyden-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
-   "https://spor.haber7.com/super-lig/haber/3684466-kocaelispor-super-ligde-firtina-gibi-cagdas-atana-ilk-macinda-sok"
+   "https://spor.haber7.com/super-lig/haber/3684466-kocaelispor-super-ligde-firtina-gibi-cagdas-atana-ilk-macinda-sok",
+   "https://www.haber7.com/yasam/haber/3651867-kurali-bilmeyen-maasindan-oluyor-gozden-kacirmayin-3-ay-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2745,9 +2745,6 @@
   ]
  },
  "recent_titles": [
-  "abdli şarkıcı don mclean 81 yaşında hayatını kaybetti",
-  "carles martinez novellden beşiktaş yorumu bugün çok mutluyuz",
-  "aydında silahla vurulan adamın eşi ve komşusu tutuklandı",
   "bayer leverkusen beşiktaşa gönderme yaptı",
   "italianodan transfer açıklaması yüzde yüz alacağız",
   "istanbul başakşehirde sahte dolar operasyonu 1 gözaltı",
@@ -4244,6 +4241,9 @@
   "zonguldakta araç refüje çıktı 1 yaralı",
   "kocaelispor gençlerbirliğini yendi çağdaş atan yenilgiyle başladı",
   "kayserispor bandırmaspor karşısında 4 golle güldü",
-  "edirnede otomobil boş araziye devrildi belediye personeli öldü 2 yaralı"
+  "edirnede otomobil boş araziye devrildi belediye personeli öldü 2 yaralı",
+  "kuralı bilmeyen maaşından oluyor gözden kaçırmayın 3 ay uyarısı",
+  "istanbulspor boluspor deplasmanında galip geldi",
+  "balıkesirde yıkılan evde öldü"
  ]
 }
