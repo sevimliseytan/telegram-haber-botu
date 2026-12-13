@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/yatakta-donup-durmayin-bu-kadim-teknik-geceleri-degistiriyor-h1590314",
    "https://www.ensonhaber.com/sislide-rus-atasenin-carptigi-motosiklet-surucusu-oldu-h1590315",
    "https://www.ensonhaber.com/kievin-merkezinde-aracta-patlama-4-kisi-hayatini-kaybetti-h1590316",
    "https://www.ensonhaber.com/meb-duyurdu-ogretmenlerin-mazerete-bagli-tayin-basvurulari-21-aralikta-basliyor-h1590317",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/bursada-otomobil-bariyerlere-carpip-yan-yattii-h1590809",
    "https://www.ensonhaber.com/bursada-otomobil-bariyere-carparak-yan-yatti-h1590810",
    "https://www.ensonhaber.com/somef-sefin-gizli-tarlasi-bakin-ne-yetistiriyor-h1590811",
-   "https://www.ensonhaber.com/bingolde-kar-nedeniyle-kapanan-280-koy-yolundan-235i-ulasima-acildi-h1590812"
+   "https://www.ensonhaber.com/bingolde-kar-nedeniyle-kapanan-280-koy-yolundan-235i-ulasima-acildi-h1590812",
+   "https://www.ensonhaber.com/kadinlar-derbisinde-galatasaray-besiktasi-iki-golle-gecti-h1590813"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3683967-bakan-simsekten-cari-denge-mesaji-kalici-kazanimlar-saglaniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkuaz-kart-teslim-toreninde-bakanlardan-pes-pese-aciklamalar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684024-fitchten-turkiye-icin-3-yillik-tahmin",
    "https://www.haber7.com/guncel/haber/3684025-sariyerdeki-bir-sokakta-cokme-bolgeye-ekipler-sevk-edildi",
    "https://www.haber7.com/dunya/haber/3684027-netanyahu-donemi-sona-ermesine-trumptan-carpici-yorum-artik-zamani-gelmisti",
    "https://www.haber7.com/dunya/haber/3684027-netanyahu-doneminin-sona-ermesine-trumptan-carpici-yorum-artik-zamani-gelmisti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684488-antalya-konya-kara-yolunda-arac-gecislerine-kisitlama",
    "https://ekonomi.haber7.com/ekonomi/haber/3684489-telefonunu-satti-6-koyun-aldi-fabrika-isini-birakip-kendi-isinin-patronu-oldu",
    "https://spor.haber7.com/basketbol/haber/3684490-nbade-miami-heat-durdurulamiyor",
-   "https://www.haber7.com/guncel/haber/3684492-osmangazide-vuslatinin-753-yilinda-hz-mevlanayi-anma-programi"
+   "https://www.haber7.com/guncel/haber/3684492-osmangazide-vuslatinin-753-yilinda-hz-mevlanayi-anma-programi",
+   "https://spor.haber7.com/besiktas/haber/3684491-besiktasta-gaziantep-fk-maci-oncesi-vlahovic-ve-murillo-gelismesi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684493-palamut-sezonu-bitti-tezgahlar-cinekop-ve-istavritle-senlendi",
+   "https://www.haber7.com/dunya/haber/3684494-israil-ordusunu-sarsan-gelisme-suriyeyi-isgal-eden-askerler-gozaltina-alindi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2743,8 +2743,6 @@
   ]
  },
  "recent_titles": [
-  "murat kurum yarısı bizdende hedefimiz 1 milyona ulaşmak",
-  "erzurumda kamyonetle çarpışan otomobildeki 2 uzman çavuş öldü",
   "atama ve görevden alma kararları resmi gazetede",
   "bakan uraloğlundan hgs açıklaması hızlı ve pratik bir geçişi ilerleyen günlerde hayata geçiriyoruz",
   "cumhurbaşkanlığı koruma hizmetleri genel müdürlüğüne muhsin köse atandı",
@@ -4242,6 +4240,8 @@
   "palamut sezonu bitti tezgahlar çinekop ve istavritle şenlendi",
   "israil ordusunu sarsan gelişme suriyeyi işgal eden askerler gözaltına alındı",
   "bingölde kar nedeniyle kapanan 280 köy yolundan 235i ulaşıma açıldı",
-  "teklif yağıyordu helin elveren kar küresi filminde başrol olacak"
+  "teklif yağıyordu helin elveren kar küresi filminde başrol olacak",
+  "kadınlar derbisinde galatasaray beşiktaşı iki golle geçti",
+  "japon lastik devi bridgestone küçülmeye gidiyor işçiler çıkarılacak"
  ]
 }
