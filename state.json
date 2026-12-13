@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tbmm-baskani-numan-kurtulmus-suriye-cumhurbaskani-ahmed-sara-ile-bir-araya-geldi-h1590363",
-   "https://www.ensonhaber.com/ibrahim-kalin-filistinde-adil-baris-olmadan-orta-doguda-gercek-baris-mumkun-degil-h1590364",
    "https://www.ensonhaber.com/omer-bolat-israil-ile-ticaret-2024te-tamamen-durduruldu-h1590365",
    "https://www.ensonhaber.com/corumda-merdivenden-dusen-isci-agir-yaralandi-h1590366",
    "https://www.ensonhaber.com/rusya-ukraynada-belediye-otobusunu-vurdu-20-olu-h1590367",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/motorlu-bisikletlerde-zorunlu-trafik-sigortasi-1-ocakta-h1590857",
    "https://www.ensonhaber.com/lazio-derbide-romayi-yikti-h1590858",
    "https://www.ensonhaber.com/sakaryada-sis-ile-kar-bulusunca-ortaya-guzel-manzaralar-cikti-h1590859",
-   "https://www.ensonhaber.com/iyi-partili-selcuk-turkoglu-meclisteki-konusmasinin-ardindan-kalp-spazmi-gecirdi-h1590860"
+   "https://www.ensonhaber.com/iyi-partili-selcuk-turkoglu-meclisteki-konusmasinin-ardindan-kalp-spazmi-gecirdi-h1590860",
+   "https://www.ensonhaber.com/selcuk-inan-turkiye-kupasinda-amacimiz-kupayi-kazanmak-h1590861",
+   "https://www.ensonhaber.com/orduda-ayagi-kirilan-muhtar-konustu-h1590862"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684064-gobbler-istif-makinelerinde-ithalata-bagimliligi-yerli-muhendislikle-azaltmayi-hedefliyor",
    "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-tayin-basvurulari-21-aralikta-basliyor",
    "https://www.haber7.com/guncel/haber/3684067-cumhurbaskani-erdogan-icin-bestelenen-yeni-sarki-ilk-kez-dinleyiciyle-bulustu",
    "https://spor.haber7.com/fenerbahce/haber/3684068-fbahce-25-milyon-euroya-anlasmisti-transfer-son-3-gunde-yatmis-baskan-ilk-kez-acikladi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684521-turkiye-genelinde-yollar-acik-bakan-uraloglundan-kis-sartlarina-iliskin-aciklama",
    "https://www.haber7.com/dunya/haber/3684522-kolombiyada-nehir-kiyisindaki-geminin-patlama-ani-kamerada",
    "https://www.haber7.com/guncel/haber/3684523-kapikulede-175-kilo-uyusturucu-madde-ele-gecirildi",
-   "https://www.haber7.com/dunya/haber/3684524-endonezyada-askeri-helikopter-dustu-6-olu-1-yarali"
+   "https://www.haber7.com/dunya/haber/3684524-endonezyada-askeri-helikopter-dustu-6-olu-1-yarali",
+   "https://www.haber7.com/guncel/haber/3684525-erzincanda-yasak-avlanarak-3-yaban-kecisini-vuran-10-kisiye-rekor-ceza-verildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2142,7 +2142,6 @@
    "https://www.mynet.com/magazin/irem-derici-20-yillik-dostu-enis-arikan-i-neden-sildigini-acikladi-130100608911"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/trumpin-anit-kemeri-icin-tiktokun-odedigi-ceza-kullanilacak-1110859941.html",
    "https://anlatilaninotesi.com.tr/20261207/istanbulda-bir-ilcede-daha-okullar-tatil-edildi--1110860221.html",
    "https://anlatilaninotesi.com.tr/20261207/toki-883-arsayi-acik-artirmayla-satisa-cikaracak-tarih-ve-odeme-kosullari-belli-oldu-1110858972.html",
    "https://anlatilaninotesi.com.tr/20261207/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1135-asker-kaybetti-1110860730.html",
@@ -2641,7 +2640,8 @@
    "https://anlatilaninotesi.com.tr/20261213/arakci-abd-ve-israilin-basarisizligi-sorunlarin-askeri-cozumu-olmadigini-kanitladi-1111003185.html",
    "https://anlatilaninotesi.com.tr/20261213/turistik-dogu-ekspresinin-70-seferlik-yeni-donem-takvimi-netlesti-1111002923.html",
    "https://anlatilaninotesi.com.tr/20261213/fethiyede-saganak-80-su-baskini-ihbari-yapildi-mahsur-kalanlar-botlarla-kurtarildi-1111003916.html",
-   "https://anlatilaninotesi.com.tr/20261213/abdde-mahkemeden-trumpin-washingtondaki-golf-sahasi-projesine-engel-1111004120.html"
+   "https://anlatilaninotesi.com.tr/20261213/abdde-mahkemeden-trumpin-washingtondaki-golf-sahasi-projesine-engel-1111004120.html",
+   "https://anlatilaninotesi.com.tr/20261213/orduda-yuksekten-dusen-kisiyi-tutmaya-calisan-muhtarin-ayagi-kirildi-1111004720.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2746,9 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "bakan duyurdu avrupada bir ülkeyle daha kapıda vize geliyor",
-  "altın ve gümüş çakıldı yatırımcılar dikkat",
-  "ankarada kar yağışı",
   "karabükte tarihi konağın bahçe duvarı çöktü bitişikteki evde mahsur kalanları itfaiye kurtardı",
   "esra erolda gülşahı terk edip tiktokta yayına başladı enes şevket aslan ilk yayında 425 bin tl topladı",
   "altın piyasasında sert geri çekilme gramda 6 bin tl eşiği test ediliyor",
@@ -4245,6 +4242,9 @@
   "sakaryada sis ile kar buluşunca ortaya güzel manzaralar çıktı",
   "endonezyada askeri helikopter düştü 6 ölü 1 yaralı",
   "iyi partili selçuk türkoğlu meclisteki konuşmasının ardından kalp spazmı geçirdi",
-  "selçuk inan türkiye kupasında amacımız kupayı kazanmak"
+  "selçuk inan türkiye kupasında amacımız kupayı kazanmak",
+  "erzincanda yasak avlanarak 3 yaban keçisini vuran 10 kişiye rekor ceza verildi",
+  "orduda ayağı kırılan muhtar konuştu",
+  "orduda yüksekten düşen kişiyi tutmaya çalışan muhtarın ayağı kırıldı"
  ]
 }
