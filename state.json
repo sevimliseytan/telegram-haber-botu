@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/londra-kulesinde-bulunan-20den-fazla-iskelet-600-yillik-tarihin-sirlarini-aydinlatacak-h1590217",
-   "https://www.ensonhaber.com/interpol-tarafindan-kirmizi-bultenle-aranan-eski-rus-bakan-turkiyede-yakalandi-h1590218",
-   "https://www.ensonhaber.com/sayistaytan-ibbde-fazladan-maas-tespiti-fiilen-gorevi-yok-maasi-var-h1590219",
    "https://www.ensonhaber.com/abd-hava-kuvvetlerinin-yaziliminda-cin-kodlari-tespit-edildi-h1590220",
    "https://www.ensonhaber.com/burdurda-yikim-ani-sinemaya-dondu-h1590221",
    "https://www.ensonhaber.com/odul-toreninde-karsilastilar-selda-bagcan-ile-rahmi-kocun-sohbeti-gundem-oldu-h1590222",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hatayda-agacta-kalan-kedinin-imdadina-itfaiye-kostu-h1590712",
    "https://www.ensonhaber.com/tuncelide-kurtlar-suru-halinde-koye-indi-h1590714",
    "https://www.ensonhaber.com/kuresel-piyasalar-yilin-son-islem-haftasinda-altin-fiyatlarina-odaklanacak-h1590715",
-   "https://www.ensonhaber.com/1-ocaktan-itibaren-market-raflarinda-yeni-donem-basliyor-h1590716"
+   "https://www.ensonhaber.com/1-ocaktan-itibaren-market-raflarinda-yeni-donem-basliyor-h1590716",
+   "https://www.ensonhaber.com/sigara-fiyatlarina-bir-zam-daha-sigarayi-birakmak-icin-ne-yapmali-41791-h1590717",
+   "https://www.ensonhaber.com/ingiltere-premier-lig-karsilasmasinda-aziz-yildirim-istifa-pankarti-acildi-h1590718",
+   "https://www.ensonhaber.com/tuncelide-kurdun-tavsan-avi-kamerada-h1590713"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683923-yasa-disi-bahis-sorusturmasinda-18-gozalti-81-milyar-liralik-islem-hacmi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683925-manisada-15-tlye-alici-bulamiyor-korede-ise-1400-liraya-kapis-kapis-gidiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3683924-finans-devinde-veri-skandali-musteri-bilgileri-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3683926-son-dakika-81-milyar-tllik-operasyon-cok-sayida-gozalti-var",
    "https://www.haber7.com/guncel/haber/3683923-kripto-para-uzerinden-yasa-disi-bahis-agina-darbe-81-milyar-liralik-islem-hacmi",
    "https://www.haber7.com/3sayfa/haber/3683926-arnavutkoyde-2-hafriyat-kamyonu-carpisti-2-yarali",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684397-isvicreli-bilim-adamlari-marmara-icin-felaketi-yazdi-gerceklesmesi-olasi-3-senaryo",
    "https://ekonomi.haber7.com/ekonomi/haber/3684398-vergi-ve-harc-zamminda-eski-kural-rafa-kalkiyor-iste-2027nin-yeni-formulu",
    "https://www.haber7.com/dunya/haber/3684399-dunyanin-en-yasli-insani-ethel-caterham-hayatini-kaybetti",
-   "https://www.haber7.com/dunya/haber/3684400-1945in-magluplari-yeniden-silahlaniyor-abdnin-almanya-ve-japonya-plani"
+   "https://www.haber7.com/dunya/haber/3684400-1945in-magluplari-yeniden-silahlaniyor-abdnin-almanya-ve-japonya-plani",
+   "https://www.haber7.com/yasam/haber/3674623-surekli-bu-sekilde-icenlere-kotu-haber-kanser-riskini-3-kat-cogaltiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684401-ceyrek-10-bin-liranin-uzerinde-cumhuriyet-40-bini-asti-iste-pazar-tablosu",
+   "https://www.haber7.com/yasam/haber/3677236-tuketene-mujde-mikroplastikleri-silip-supuruyor-vucuttan-uzaklastiriyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2735,10 +2735,6 @@
   ]
  },
  "recent_titles": [
-  "abdde tüketici fiyatları kasımda geriledi enflasyon yüksek seyrini koruyor",
-  "son dakika ahmet türk ve sofya alağaş görevlerine iade edildi",
-  "kurtulmuş türkiye somalinin toprak bütünlüğünü desteklemeyi sürdürecek",
-  "galatasaray barış alper yılmaz için uefaya gidiyor",
   "balıkesirde otomobil hareket halinde alev aldı",
   "içişleri bakanlığı duyurdu ahmet türk ve sofya alağaş göreve iade edildi",
   "samsun valiliğinden karbonmonoksit zehirlenmesi uyarısı",
@@ -4234,6 +4230,10 @@
   "çeyrek 10 bin liranın üzerinde cumhuriyet 40 bini aştı işte pazar tablosu",
   "1 ocaktan itibaren market raflarında yeni dönem başlıyor",
   "sigara fiyatlarına bir zam daha sigarayı bırakmak için ne yapmalı",
-  "ingiltere premier lig karşılaşmasında aziz yıldırım istifa pankartı açıldı"
+  "ingiltere premier lig karşılaşmasında aziz yıldırım istifa pankartı açıldı",
+  "tüketene müjde mikroplastikleri silip süpürüyor vücuttan uzaklaştırıyor",
+  "istanbulda şaşkına çeviren görüntü at bir anda sol şeride geçti",
+  "memleket gibisi yok programı sinan yılmaz ile yeniden trabzonda",
+  "araç tuzlama yapan kamyona saplandı 1 ölü 3 yaralı"
  ]
 }
