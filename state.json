@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hyundai-nexo-dunya-rekoru-kirdi-tek-depo-hidrojenle-1468-kilometre-gitti-h1590330",
-   "https://www.ensonhaber.com/von-der-leyen-ab-komisyonu-baskanligi-icin-ucuncu-kez-aday-olmayacak-h1590331",
-   "https://www.ensonhaber.com/istanbulu-avrupa-oyunlari-heyecani-saracak-49-ulkeden-8-bin-sporcu-h1590332",
    "https://www.ensonhaber.com/mevlut-imamoglu-tutuklama-talebiyle-mahkemeye-sevk-edildi-h1590333",
    "https://www.ensonhaber.com/abde-made-in-europe-krizi-turkiye-icin-belirsizlik-suruyor-h1590334",
    "https://www.ensonhaber.com/masterchefte-konuk-juri-tartismasi-mehmet-sefi-cileden-cikaran-sozler-h1590335",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/edirnede-otomobil-bos-araziye-devrildi-belediye-personeli-oldu-2-yarali-h1590825",
    "https://www.ensonhaber.com/istanbulspor-boluspor-deplasmaninda-galip-geldi-h1590826",
    "https://www.ensonhaber.com/balikesirde-yikilan-evde-oldu-h1590827",
-   "https://www.ensonhaber.com/turk-telekom-trabzonspora-sans-tanimadi-h1590828"
+   "https://www.ensonhaber.com/turk-telekom-trabzonspora-sans-tanimadi-h1590828",
+   "https://www.ensonhaber.com/ozgur-ozelden-besim-dutlulu-aciklamasi-konustuk-meseleyi-hallettik-h1590829",
+   "https://www.ensonhaber.com/nafia-kus-aydin-cinde-altin-madalya-kazandi-h1590830",
+   "https://www.ensonhaber.com/tbmmde-milletvekili-danismanlarinin-maaslari-ortaya-cikti-h1590831"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684033-tpaonun-72nci-kurulus-yil-donumu-ankarada-kutlandi",
-   "https://spor.haber7.com/fenerbahce/haber/3684034-fenerbahcede-trabzonspor-mesaisi-basladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684037-nitelikli-yatirimin-ve-nitelikli-isgucunun-yeni-rotasi-turkiye",
    "https://www.haber7.com/otomobil/haber/3684036-toyotanin-tahtini-solladi-1468-kilometre-menzilli-araciyla-rekorlari-altust-etti",
    "https://www.haber7.com/guncel/haber/3684039-konya-buyuksehirin-irfada-duzenledigi-mevlanayi-anma-etkinlikleri-gonullere-dokunuyor",
    "https://www.haber7.com/guncel/haber/3684042-ruhi-sari-tiyatro-diger-butun-alanlardan-daha-durust",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684498-thyden-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
    "https://spor.haber7.com/super-lig/haber/3684466-kocaelispor-super-ligde-firtina-gibi-cagdas-atana-ilk-macinda-sok",
    "https://www.haber7.com/yasam/haber/3651867-kurali-bilmeyen-maasindan-oluyor-gozden-kacirmayin-3-ay-uyarisi",
-   "https://www.haber7.com/siyaset/haber/3684500-ozgur-ozelden-besim-dutlulu-aciklamasi-bu-konuyu-kapattik"
+   "https://www.haber7.com/siyaset/haber/3684500-ozgur-ozelden-besim-dutlulu-aciklamasi-bu-konuyu-kapattik",
+   "https://www.haber7.com/guncel/haber/3684499-fethiyede-kuvvetli-yagis-mahsur-kalanlar-ekiplerce-kurtarildi",
+   "https://www.haber7.com/yasam/haber/3665448-findiga-fark-atti-1-secildi-en-saglikli-kuruyemis-ters-koseye-yatirdi",
+   "https://www.haber7.com/seyahat/haber/3684501-umrecilerin-medinedeki-ugrak-noktasi-tarihi-gars-kuyusu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2745,10 +2745,6 @@
   ]
  },
  "recent_titles": [
-  "hürmüz boğazında mayına çarpan petrol tankeri alev aldı",
-  "ankarada bazı kamu çalışanlarına cuma günü idari izin",
-  "fransa cumhurbaşkanı macron yapay zeka 5 savaş çağını başlattı",
-  "novell sağlam bir maç çıkardık",
   "abdden beklenmedik iran kararı trumpı çıldırtacak gelişme",
   "mossad ve cianın sinsi iran planı ortaya çıktı erdoğandan kritik hamle",
   "muğlada eski kız arkadaşının babasını öldüren şüpheli kaçtı",
@@ -4244,6 +4240,10 @@
   "fındığa fark attı 1 seçildi en sağlıklı kuruyemiş ters köşeye yatırdı",
   "türk telekom trabzonspora şans tanımadı",
   "özgür özelden besim dutlulu açıklaması konuştuk meseleyi hallettik",
-  "nafia kuş aydın çinde altın madalya kazandı"
+  "nafia kuş aydın çinde altın madalya kazandı",
+  "umrecilerin medinedeki uğrak noktası tarihi gars kuyusu",
+  "istanbullular dikkat yarın 8 saat boyunca elektrikler kesilecek",
+  "tbmmde milletvekili danışmanlarının maaşları ortaya çıktı",
+  "fethiyede sağanak yağış hayatı felç etti onlarca yeri su bastı"
  ]
 }
