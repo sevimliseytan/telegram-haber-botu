@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/corumda-merdivenden-dusen-isci-agir-yaralandi-h1590366",
-   "https://www.ensonhaber.com/rusya-ukraynada-belediye-otobusunu-vurdu-20-olu-h1590367",
    "https://www.ensonhaber.com/artvinde-dere-yatagina-dusen-kamyonun-surucusu-oldu-h1590368",
    "https://www.ensonhaber.com/istanbulda-yolcu-dolmusuna-silahli-saldiri-h1590369",
    "https://www.ensonhaber.com/besiktas-deplasmanda-dubaiye-farkli-kaybetti-h1590370",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/iyi-partili-selcuk-turkoglu-meclisteki-konusmasinin-ardindan-kalp-spazmi-gecirdi-h1590860",
    "https://www.ensonhaber.com/selcuk-inan-turkiye-kupasinda-amacimiz-kupayi-kazanmak-h1590861",
    "https://www.ensonhaber.com/orduda-ayagi-kirilan-muhtar-konustu-h1590862",
-   "https://www.ensonhaber.com/antlalyada-dereye-dusen-2-kardesin-goruntuleri-ortaya-cikti-h1590863"
+   "https://www.ensonhaber.com/antlalyada-dereye-dusen-2-kardesin-goruntuleri-ortaya-cikti-h1590863",
+   "https://www.ensonhaber.com/yeni-israil-disisleri-bakani-lapid-filistinlilere-saldiran-herkes-teroristtir-h1590864",
+   "https://www.ensonhaber.com/eyyam-i-biyd-orucu-gunleri-2026-recep-ayi-13-14-ve-15-gunu-tarihleri-h1590865"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684067-cumhurbaskani-erdogan-icin-bestelenen-yeni-sarki-ilk-kez-dinleyiciyle-bulustu",
-   "https://spor.haber7.com/fenerbahce/haber/3684068-fbahce-25-milyon-euroya-anlasmisti-transfer-son-3-gunde-yatmis-baskan-ilk-kez-acikladi",
-   "https://spor.haber7.com/super-lig/haber/3684069-volkan-demirelden-besiktas-aciklamasi-ekstra-motivasyon",
-   "https://www.haber7.com/ekonomi/haber/3684070-siber-savasin-faturasi-5-milyon-dolara-dayandi-tum-kurumlara-kritik-cagri",
    "https://ekonomi.haber7.com/ekonomi/haber/3684071-vakifbanka-the-bankerdan-2-kez-turkiyede-yilin-bankasi-odulu",
    "https://www.haber7.com/dunya/haber/3684051-kurtulmus-emevi-camiinde-cuma-namazi-kilip-kuran-i-kerim-okudu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684072-basradan-avrupaya-yeni-hat-17-milyar-dolarlik-ticaret-koridoru",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3684523-kapikulede-175-kilo-uyusturucu-madde-ele-gecirildi",
    "https://www.haber7.com/dunya/haber/3684524-endonezyada-askeri-helikopter-dustu-6-olu-1-yarali",
    "https://www.haber7.com/guncel/haber/3684525-erzincanda-yasak-avlanarak-3-yaban-kecisini-vuran-10-kisiye-rekor-ceza-verildi",
-   "https://www.haber7.com/siyaset/haber/3684500-ozgur-ozelden-besim-dutlulu-aciklamasi-gorustum-deyip-kararini-duyurdu"
+   "https://www.haber7.com/siyaset/haber/3684500-ozgur-ozelden-besim-dutlulu-aciklamasi-gorustum-deyip-kararini-duyurdu",
+   "https://www.haber7.com/guncel/haber/3684526-iyi-parti-bursa-milletvekili-turkoglu-tbmmde-kalp-spazmi-gecirdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684527-bakanlik-mustaki-13-bin-100-tonluk-bugday-eksikligine-iliskin-aciklama-yapti",
+   "https://spor.haber7.com/trabzonspor/haber/3684473-fenerbahce-macina-saatler-kala-salahta-son-durum",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684528-gaziantepte-balik-tezgahlarinda-kis-bereketi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,8 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "akın gürlek paylaştı yasa dışı bahisin dijital dünyadaki yeni yüzlerine de geçit vermeyeceğiz",
-  "desteksiz atış oscarı özgür özelin hakkı",
   "asgari ücret tartışmasına farklı bakış işçilere değil bankalara bakalım",
   "dolar ve euroda son durum işte güncel fiyatlar",
   "akın gürlek paylaştı yasa dışı bahis operasyonunda 18 şüpheli gözaltında",
@@ -4245,6 +4243,8 @@
   "fenerbahçe maçına saatler kala salahta son durum",
   "antlalyada dereye düşen 2 kardeşin görüntüleri ortaya çıktı",
   "yeni israil dışişleri bakanı lapid filistinlilere saldıran herkes teröristtir",
-  "özgür özelden besim dutlulu açıklaması görevine devam edecek"
+  "özgür özelden besim dutlulu açıklaması görevine devam edecek",
+  "gaziantepte balık tezgahlarında kış bereketi",
+  "eyyamı biyd orucu günleri 2026 recep ayı 1314 ve 15 günü tarihleri"
  ]
 }
