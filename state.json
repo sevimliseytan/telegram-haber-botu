@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/recep-ivedik-8-veresiye-yayinlandi-ikinci-bolum-ne-zaman-cikacak-h1590272",
-   "https://www.ensonhaber.com/centcom-iranin-petrol-gelirlerindeki-kayip-35-milyar-dolari-asti-h1590273",
    "https://www.ensonhaber.com/kurtulmus-yeni-suriyenin-demokratik-ve-cogulcu-yapiyla-guclenmesini-istiyoruz-h1590274",
    "https://www.ensonhaber.com/abdden-kuba-liderlerine-turkiyeye-surgun-baskisi-ilham-kaynagi-turk-dizileri-cikti-h1590275",
    "https://www.ensonhaber.com/ismail-jakobs-bir-aile-kurup-cocugum-olsun-istiyorum-h1590276",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/uzmanlardan-suruculere-kis-lastigi-ve-yol-durumu-uyarisi-h1590767",
    "https://www.ensonhaber.com/kutahyada-kazada-agir-yaralanan-surucu-6-ay-sonra-hayatini-kaybetti-h1590768",
    "https://www.ensonhaber.com/yeni-partili-ozgur-celik-parti-degistiren-meclis-uyelerini-tehdit-etti-h1590769",
-   "https://www.ensonhaber.com/antalyada-yeni-evli-cifti-ayiran-kaza-19-yasindaki-genc-topraga-verildi-h1590770"
+   "https://www.ensonhaber.com/antalyada-yeni-evli-cifti-ayiran-kaza-19-yasindaki-genc-topraga-verildi-h1590770",
+   "https://www.ensonhaber.com/musta-tmonun-536-tir-dolusu-bugdayi-kayboldu-h1590771",
+   "https://www.ensonhaber.com/trabzonda-coken-istinat-duvari-panige-neden-oldu-h1590772"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683981-duygu-dolu-goruntuler-gundem-olmustu-cumhurbaskani-erdogandan-meryem-ve-elife-surpriz",
-   "https://www.haber7.com/teknoloji/haber/3683976-turkiyenin-yerli-yapay-zekasi-bilge-erisime-acildi-5-farkli-modelle-geldi",
-   "https://spor.haber7.com/super-lig/haber/3683982-galatasaray-uc-eksikle-eyupspor-macina-cikacak",
-   "https://www.haber7.com/dunya/haber/3683983-yunanistandan-guney-kibrisa-iha-savar-sevkiyati",
    "https://www.haber7.com/teknoloji/haber/3683984-turkceyi-iliklerine-kadar-anlayan-model-bilge-nedir-nasil-kullanilir",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3683985-cek-basini-trabzonsporun-galibiyetini-konusuyor-bir-ismi-on-plana-cikardilar",
    "https://www.haber7.com/guncel/haber/3683986-icisleri-bakani-mustafa-ciftci-gelecegimize-kasteden-kirli-elleri-kiracagiz-dedi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3684452-firat-nehrine-dustu-cansiz-bedeni-bulundu",
    "https://www.haber7.com/kultur/haber/3684453-bakan-ersoydan-isama-ovgu-ilim-mirasimiz-en-guclu-kaynagimiz",
    "https://spor.haber7.com/super-lig/haber/3684454-besiktasta-5-eksik-3-kart-alarmi-gaziantepte-zorlu-sinav",
-   "https://www.haber7.com/guncel/haber/3684455-kendisini-hoca-olarak-tanitan-supheli-tutuklandi"
+   "https://www.haber7.com/guncel/haber/3684455-kendisini-hoca-olarak-tanitan-supheli-tutuklandi",
+   "https://www.haber7.com/saglik/haber/3684456-turkiyede-bebek-olum-hizlarinda-2009dan-bu-yana-buyuk-gerileme",
+   "https://www.haber7.com/egitim/haber/3684458-bakan-tekinden-ramazan-genelgesi-cikisi-noel-olunca-iyi-ramazan-olunca-mi-kotu",
+   "https://www.haber7.com/dunya/haber/3684457-trumptan-sehit-david-alstona-ovgu-cok-iyi-is-cikardi-minnettariz",
+   "https://www.haber7.com/guncel/haber/3684459-edirnede-kontrolden-cikan-otomobil-tarlaya-devrildi-3-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2739,9 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "andy burnham manchester city ile temaslarında doğru hareket ettiğini savundu",
-  "bakan çiftçiden türkiyeazerbaycangürcistan içişleri bakanları toplantısı paylaşımı",
-  "chpli hüseyin yıldız tbmmde kalp krizi geçirdi",
   "anthony taylordan dusan vlahovicin golü için değerlendirme iptal edilmeliydi",
   "cumhurbaşkanı erdoğandan bozdağ ailesine taziye ziyareti",
   "tartıştığı ağabeyinin aracının camlarını kırıp ateşe verdi",
@@ -4238,6 +4235,9 @@
   "bakan tekinden ramazan genelgesi çıkışı noel olunca iyi ramazan olunca mı kötü",
   "trumptan şehit david alstona övgü çok iyi iş çıkardı minnettarız",
   "antalyada yeni evli çifti ayıran kaza 19 yaşındaki genç toprağa verildi",
-  "muşta tmonun 536 tır dolusu buğdayı kayboldu"
+  "muşta tmonun 536 tır dolusu buğdayı kayboldu",
+  "edirnede kontrolden çıkan otomobil tarlaya devrildi 3 yaralı",
+  "trabzonda çöken istinat duvarı paniğe neden oldu",
+  "kapadokyada 7 yılda 1592 izinsiz uygulama kaldırıldı"
  ]
 }
