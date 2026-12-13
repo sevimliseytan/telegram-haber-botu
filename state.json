@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/abdde-islami-merkeze-silahli-saldiri-cok-sayida-yarali-var-h1590372",
-   "https://www.ensonhaber.com/sivas-merkezli-11-ilde-dolandiricilik-operasyonu-49-gozalti-h1590373",
-   "https://www.ensonhaber.com/aydinda-218-kilo-uyusturucuyla-yakalanan-supheliler-tutuklandi-h1590374",
    "https://www.ensonhaber.com/mehmet-sevigenden-ozgur-ozel-cikisi-buna-devleti-mi-teslim-edecegim-h1590375",
    "https://www.ensonhaber.com/mehmet-nuri-ersoy-turizm-politikalarini-5-stratejik-eksende-yurutecegiz-h1590376",
    "https://www.ensonhaber.com/okullarda-guvenlik-onlemlerini-artirmaya-yonelik-cumhurbaskanligi-genelgesi-yayimlandi-h1590377",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/manifest-sahneye-eksik-cikti-zoktay-ozur-dilerim-diyerek-duyurdu-h1590866",
    "https://www.ensonhaber.com/adanada-yikilan-binalarin-seramiklerini-sokup-satiyor-h1590867",
    "https://www.ensonhaber.com/samsundaki-olumlu-motosiklet-kazasinda-arac-surucusu-tutuklandi-h1590868",
-   "https://www.ensonhaber.com/antalyada-babanin-kaybolan-cocuklari-icin-aci-nobeti-h1590869"
+   "https://www.ensonhaber.com/antalyada-babanin-kaybolan-cocuklari-icin-aci-nobeti-h1590869",
+   "https://www.ensonhaber.com/bursada-soluk-borusuna-anne-sutu-kacan-15-aylik-bebek-hayatini-kaybetti-h1590870",
+   "https://www.ensonhaber.com/cagdas-atan-antrenorun-pasaportu-olmaz-h1590871",
+   "https://www.ensonhaber.com/istanbulda-temizlik-yaparken-catidan-duserek-can-verdi-h1590872"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3684074-edirnede-34-kacak-gocmen-yakalandi",
    "https://spor.haber7.com/basketbol/haber/3684075-anadolu-efeste-buyuk-sok-yildiz-oyuncu-4-6-hafta-yok",
    "https://www.haber7.com/siyaset/haber/3684076-yeni-partili-belediyede-odeme-krizi-parasini-alamayan-isciler-catiya-cikti",
    "https://www.haber7.com/kultur/haber/3684077-cagri-filminin-bilinmeyen-yonleri-yarim-asirlik-basyapitin-sirri-ne",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-dorduncu-gol-geldi-canli",
    "https://www.haber7.com/guncel/haber/3684529-sakaryada-karla-kapli-yolda-heyelan-iki-mahallenin-ilce-merkeziyle-bagi-koptu",
    "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-5-gol-geldi-canli",
-   "https://www.haber7.com/guncel/haber/3684530-liseli-gencler-tiktoka-video-atmak-icin-camiye-saygisizlik-yapti"
+   "https://www.haber7.com/guncel/haber/3684530-liseli-gencler-tiktoka-video-atmak-icin-camiye-saygisizlik-yapti",
+   "https://www.haber7.com/3sayfa/haber/3684531-burdurda-mezarlikta-sok-olay-emekli-astsubay-basindan-vurulmus-halde-bulundu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,10 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "bartında maden ocağındaki parlamada hayatını kaybedenlerin sayısı 3e çıktı",
-  "yasa dışı bahis soruşturmasında 18 gözaltı 81 milyar liralık işlem hacmi",
-  "masterchef zeynepten şaşırtan itiraf akıl hastanesindeydim",
-  "manisada 15 tlye alıcı bulamıyor korede ise 1400 liraya kapış kapış gidiyor",
   "finans devinde veri skandalı müşteri bilgileri ele geçirildi",
   "rubio 2028 başkanlık yarışı için 2027de görevinden ayrılabilir",
   "beşiktaşın leverkusen mağlubiyeti alman basınının gündeminde",
@@ -4245,6 +4241,10 @@
   "samsundaki ölümlü motosiklet kazasında araç sürücüsü tutuklandı",
   "antalyada babanın kaybolan çocukları için acı nöbeti",
   "bursada soluk borusuna anne sütü kaçan 15 aylık bebek hayatını kaybetti",
-  "çağdaş atan antrenörün pasaportu olmaz"
+  "çağdaş atan antrenörün pasaportu olmaz",
+  "burdurda mezarlıkta şok olay emekli astsubay başından vurulmuş halde bulundu",
+  "muşta depoda 13 bin 65 ton buğday eksik çıktı yerine saman ve strafor iddiası",
+  "istanbulda temizlik yaparken çatıdan düşerek can verdi",
+  "halkbank gaziantep gençlikspora set vermedi"
  ]
 }
