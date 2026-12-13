@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/izmirde-trafik-guvenligini-tehlikeye-dusuren-motosikletliye-ceza-kesildi-h1590394",
    "https://www.ensonhaber.com/malatyada-16-yasindaki-kiz-arkadasini-tufekle-vurdu-h1590395",
    "https://www.ensonhaber.com/pentagon-ufolar-hakkinda-yeni-belgeler-yayimladi-h1590396",
    "https://www.ensonhaber.com/hatayda-otomobilde-cikan-yangin-buyumeden-sonduruldu-h1590397",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/umraniyespor-batman-petrolsporu-iki-golle-gecti-h1590888",
    "https://www.ensonhaber.com/galatasaraydan-ogm-ormanspora-47-sayilik-fark-h1590889",
    "https://www.ensonhaber.com/hatayda-evden-kacan-iki-genc-kiz-bursada-otobuste-bulundu-h1590890",
-   "https://www.ensonhaber.com/thomas-reisten-muhammed-salah-aciklamasi-h1590891"
+   "https://www.ensonhaber.com/thomas-reisten-muhammed-salah-aciklamasi-h1590891",
+   "https://www.ensonhaber.com/besiktas-kafilesi-gaziantepe-geldi-h1590892"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684094-mevlut-imamogluna-tutuklama-talebi",
-   "https://spor.haber7.com/birinci-lig/haber/3684095-1-lig-ekibi-kar-altinda-antrenman-yapti",
-   "https://spor.haber7.com/super-lig/haber/3684096-caykur-rizesporun-eski-baskani-hayatini-kaybetti",
-   "https://www.haber7.com/otomobil/haber/3684097-nissandan-14-milyar-dolarlik-hamle",
    "https://ekonomi.haber7.com/ekonomi/haber/3684098-borsa-gunu-dususle-tamamladi",
    "https://spor.haber7.com/galatasaray/haber/3684099-turk-futbolunun-efsanesi-net-bilgi-diyerek-osimhenin-transfer-olacagi-takimi-acikladi",
    "https://www.haber7.com/guncel/haber/3684100-cumhurbaskani-erdogan-somali-federal-parlamentosu-halk-meclisi-baskani-nuru-kabul-etti",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3684548-saganak-nedeniyle-ev-coktu-1-kisi-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3684549-tbmm-baskani-kurtulmus-kadim-dostlar-bulusmasi-programina-katildi",
    "https://www.haber7.com/guncel/haber/3684550-msbden-dogu-akdeniz-aciklamasi",
-   "https://www.haber7.com/dunya/haber/3684551-eisenkottan-yeni-atama-basbakanlik-askeri-sekreteri-degisti"
+   "https://www.haber7.com/dunya/haber/3684551-eisenkottan-yeni-atama-basbakanlik-askeri-sekreteri-degisti",
+   "https://www.haber7.com/guncel/haber/3684552-bariyerlere-carpan-otomobil-parcalandi-surucusu-hayatini-kaybetti",
+   "https://www.haber7.com/dunya/haber/3684553-italyadan-turkiyeye-surpriz-eurofighter-teklifi-micotakis-jet-hizinda-meloniye-kostu",
+   "https://www.haber7.com/guncel/haber/3684554-soluk-borusuna-anne-sutu-kacan-15-aylik-bebek-hayatini-kaybetti",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3684555-11-gol-inanilmaz-sonuc-3-0dan-donmek-yetmedi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2743,15 +2743,11 @@
    "https://www.turkiyehaberajansi.com/ozan-dokmecioglu-2027-de-kuzey-kibris-ta-yatirimlarimizi-artiracagiz/132016/",
    "https://www.turkiyehaberajansi.com/saz-ve-sozun-buyuk-ustasi-asik-yasar-reyhani-vefatinin-20-yilinda-istanbul-da-anildi/132017/",
    "https://www.turkiyehaberajansi.com/asik-reyhani-kimdir/132018/",
-   "https://www.turkiyehaberajansi.com/kendisini-polis-olarak-tanitip-dolandiricilik-yapan-sahis-tutuklandi/132019/"
+   "https://www.turkiyehaberajansi.com/kendisini-polis-olarak-tanitip-dolandiricilik-yapan-sahis-tutuklandi/132019/",
+   "https://www.turkiyehaberajansi.com/polis-neden-intihar-ediyor/132020/"
   ]
  },
  "recent_titles": [
-  "demet özdemir siyahlar içinde tam not aldı transparan seçimi çok beğenildi",
-  "yeni partide deprem deniz yavuzyılmaz istifa etti özgür özelle sert tartışma",
-  "brezilyada kaldırım çöktü 2 kişi çukura düştü",
-  "the game awards 2026 gta 6 yılın oyunu seçildi",
-  "abdde alev alan araçta patlama polis sürücüyü son anda kurtardı",
   "merkez bankası anketi açıklandı yıl sonu enflasyon beklentisi geriledi",
   "burhanettin durandan önemli açıklamalar",
   "muşta mahsur kalan 2 çoban ve hayvanları kurtarıldı",
@@ -4246,6 +4242,11 @@
   "msbden doğu akdeniz açıklaması",
   "eisenkottan yeni atama başbakanlık askeri sekreteri değişti",
   "bariyerlere çarpan otomobil parçalandı sürücüsü hayatını kaybetti",
-  "italyadan türkiyeye sürpriz eurofighter teklifi miçotakis jet hızında meloniye koştu"
+  "italyadan türkiyeye sürpriz eurofighter teklifi miçotakis jet hızında meloniye koştu",
+  "11 gol inanılmaz sonuç 30dan dönmek yetmedi",
+  "beşiktaş kafilesi gaziantepe geldi",
+  "sakaryada hediye paketi içinde uyuşturucu sevkiyatı 2 tutuklama",
+  "arsenal bournemouth karşısında hata yapmadı",
+  "polis neden intihar ediyor"
  ]
 }
