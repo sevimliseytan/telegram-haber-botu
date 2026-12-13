@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/golet-kenarinda-buldu-siradan-bir-kaya-sandi-100-milyon-yillik-sir-cikti-h1590258",
-   "https://www.ensonhaber.com/cumhurbaskani-erdogandan-gorme-engelli-meryem-ve-elife-anlamli-hediye-h1590259",
-   "https://www.ensonhaber.com/bursada-10-yillik-cinayet-firarisi-siginakta-yakalandi-h1590260",
-   "https://www.ensonhaber.com/ardahanda-soguklar-su-giderlerini-dondurdu-h1590261",
    "https://www.ensonhaber.com/bartinda-maden-ocagindaki-olayda-olu-sayisi-artti-h1590262",
    "https://www.ensonhaber.com/izmirde-kus-mezadi-adi-altinda-kumar-oynatilan-is-yerine-baskin-70-kisiye-800-bin-lira-cez-h1590263",
    "https://www.ensonhaber.com/ensonhaber-mobil-uygulamasi-guncellendi-iste-yeni-ozellikler-h1590264",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/yusuf-tekinden-okullardaki-ramazan-etkinliklerine-gelen-elestirilere-yanit-h1590753",
    "https://www.ensonhaber.com/samsunda-insaat-onundeki-alet-cantasi-calindi-h1590754",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinin-var-hakemi-belli-oldu-h1590755",
-   "https://www.ensonhaber.com/turkiyede-sulama-alanlari-genisledi-h1590756"
+   "https://www.ensonhaber.com/turkiyede-sulama-alanlari-genisledi-h1590756",
+   "https://www.ensonhaber.com/fabio-miretti-su-anda-besiktasa-odaklanmis-durumdayim-h1590757",
+   "https://www.ensonhaber.com/trabzonda-aracin-onunu-ayi-kesti-h1590758",
+   "https://www.ensonhaber.com/ardahanda-bozayi-ve-yavrulari-karli-arazide-kayaliklarin-altina-sigindi-h1590759",
+   "https://www.ensonhaber.com/konyada-trafik-kazasi-baba-hayatini-kaybetti-oglu-hastaneye-kaldirildi-h1590760"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683971-tbmm-baskani-numan-kurtulmus-suriyede",
-   "https://www.haber7.com/dunya/haber/3683973-unlu-isimlerin-pasaportlari-sizdirildi",
    "https://www.haber7.com/dunya/haber/3683972-iktidar-devrildi-meclis-karisti-arap-vekil-ben-gviri-salondan-kopek-diye-kovdu",
    "https://www.haber7.com/guncel/haber/3683974-kemoterapi-surecinde-her-takviye-masum-degil-uzman-isim-tek-tek-uyardi",
    "https://www.haber7.com/guncel/haber/3683975-sariyerde-sasirtan-goruntu-karaya-oturan-yuk-gemisinden-dokulenler-sahili-kapladi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684444-turkiyenin-petrol-ithalati-ekimde-yuzde-370-azaldi",
    "https://www.haber7.com/dunya/haber/3684445-eisenkotun-secilmesinin-ardindan-israillilerden-mescid-i-aksaya-ilk-baskin",
    "https://spor.haber7.com/spor/haber/3684446-besiktasin-kaptani-orkun-kokcunun-kardesiyle-benzerlikleri-gorenleri-sasirtti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684447-turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684447-turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti",
+   "https://spor.haber7.com/spor/haber/3684448-arjantinda-sampiyon-river-plate-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684449-cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2739,10 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "meteorolojiden 22 il için sarı kodlu uyarı çok sayıda ilde kar alarmı",
-  "sağlık bakanı memişoğlu malta cumhuriyet günü resepsiyonuna katıldı",
-  "andreas zagklis nba avrupa liginin 20272028 sezonunda başlayacağını yineledi",
-  "ankara valiliğinden açıklama okullar tatil edildi",
   "kredi ve kart borçlarında yeni yapılandırma kulisi 60 aya varan vade gündemde",
   "türkiye ve avrupadan iş dünyası temsilcileri 10 istanbul ekonomi zirvesinde buluştu",
   "uykusuzluğun gözden kaçan nedeni kusursuz uyuma çabası",
@@ -4238,6 +4234,10 @@
   "türkiyede sulama alanları genişledi",
   "fabio miretti şu anda beşiktaşa odaklanmış durumdayım",
   "trabzonda aracın önünü ayı kesti",
-  "ardahanda bozayı ve yavruları karlı arazide kayalıkların altına sığındı"
+  "ardahanda bozayı ve yavruları karlı arazide kayalıkların altına sığındı",
+  "çin altın alımında hız kesmiyor emtia piyasalarında dengeler değişti",
+  "konyada trafik kazası baba hayatını kaybetti oğlu hastaneye kaldırıldı",
+  "gaziantepte damada altın kına yüzüğü sürprizi",
+  "karsta yılbaşı hazırlıkları hız kazandı"
  ]
 }
