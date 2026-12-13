@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-halic-kongre-merkezinde-kitap-tanitim-programina-katildi-h1590305",
-   "https://www.ensonhaber.com/rekabet-kurulu-universal-sony-music-ve-warner-music-hakkinda-sorusturma-baslatti-h1590306",
    "https://www.ensonhaber.com/eski-hakem-arda-kardeslerin-yeni-meslegi-sasirtti-h1590307",
    "https://www.ensonhaber.com/palantir-ceosu-karp-ukrayna-ve-israile-destek-sagliyoruz-h1590308",
    "https://www.ensonhaber.com/gobeginizin-erimesini-zorlastiran-9-aliskanlik-cogu-kisi-farkinda-olmadan-yapiyor-h1590309",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kocaelispordan-aciklama-finansal-sikinti-gecici-h1590800",
    "https://www.ensonhaber.com/mhpli-feti-yildizdan-kayyum-aciklamasi-11-belediyeyi-siraladi-h1590801",
    "https://www.ensonhaber.com/erzincanda-yaban-kecisi-katliami-10-kisiye-yaklasik-4-milyon-lira-ceza-h1590802",
-   "https://www.ensonhaber.com/almanyaya-gitmisti-galatasarayda-victor-osimhen-gelismesi-h1590803"
+   "https://www.ensonhaber.com/almanyaya-gitmisti-galatasarayda-victor-osimhen-gelismesi-h1590803",
+   "https://www.ensonhaber.com/israil-ve-iranin-binlerce-yillik-mesih-ve-mehdi-beklentisini-anlatan-kitap-siyondan-kerbel-h1590804",
+   "https://www.ensonhaber.com/besiktasin-gaziantep-fk-maci-kadrosu-aciklandi-h1590805"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684014-tsknin-gucune-guc-katacak-elektrikli-zirhli-personel-tasiyicisi-envanterde",
    "https://www.haber7.com/guncel/haber/3684015-aslihan-sinem-cicek-davasinda-cezalar-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684016-cevdet-yilmazdan-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3684017-uc-aylar-ihsan-yolculugu-basin-aciklamasi-istanbulda-gerceklestirildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684480-turk-hava-kuvvetlerinden-romanya-hava-sahasinda-nato-gorevi",
    "https://www.haber7.com/guncel/haber/3684482-saglikcilar-yagmur-ve-kar-demeden-3-yildir-gazze-icin-yuruyor",
    "https://www.haber7.com/guncel/haber/3684483-mhpli-feti-yildizdan-kayyum-aciklamasi-11-belediyeyi-siraladi",
-   "https://www.haber7.com/3sayfa/haber/3684484-amasyada-pes-dedirten-olay-park-halindeki-aracin-camini-kesici-aletle-boyle-kirdi"
+   "https://www.haber7.com/3sayfa/haber/3684484-amasyada-pes-dedirten-olay-park-halindeki-aracin-camini-kesici-aletle-boyle-kirdi",
+   "https://www.haber7.com/guncel/haber/3684486-selimiye-yazma-eser-kutuphanesinden-onemli-sergi-450-yillik-30-yazma-eser"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2742,12 +2742,6 @@
   ]
  },
  "recent_titles": [
-  "israilde eisenkot hükümeti güvenoyu aldı",
-  "thomas reisten muhammed salah sözleri durumuna bakacağız",
-  "trabzonspor konferans liginde jabloneci 20 mağlup etti",
-  "israilin yeni başbakanı gadi eisenkot oldu",
-  "bir büyükşehir daha ak partiye geçiyor iddialarına özgür özelden yanıt görüşeceğiz",
-  "muşta geniş çaplı uyuşturucu operasyonu 49 adrese baskın yapıldı",
   "beşiktaşta milot rashica uefa listesine eklendi",
   "amasradaki maden ocağı soruşturmasında 4 tutuklama bir kişi daha gözaltında",
   "bm gazzede yağmurlar nedeniyle daha fazla insan ölmeye devam ediyor",
@@ -4241,6 +4235,12 @@
   "sağlıkçılar yağmur ve kar demeden 3 yıldır gazze için yürüyor",
   "amasyada pes dedirten olay park halindeki aracın camını kesici aletle böyle kırdı",
   "almanyaya gitmişti galatasarayda victor osimhen gelişmesi",
-  "israil ve iranın binlerce yıllık mesih ve mehdî beklentisini anlatan kitap siyondan kerbelâya"
+  "israil ve iranın binlerce yıllık mesih ve mehdî beklentisini anlatan kitap siyondan kerbelâya",
+  "selimiye yazma eser kütüphanesinden önemli sergi 450 yıllık 30 yazma eser",
+  "afyonkarahisarda ilginç kaza alkollü sürücü kendini yumruklayıp arkadaşını sürükledi",
+  "yaban keçisi katliamı 10 kişiye 4 milyon lira ceza",
+  "antalyakonya kara yolunda araç geçişlerine kısıtlama",
+  "beşiktaşın gaziantep fk maçı kadrosu açıklandı",
+  "eisenkottan 7 ekim adımı soruşturma komisyonu yarın kabinede onaylanacak"
  ]
 }
