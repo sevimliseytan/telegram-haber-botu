@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bartinda-maden-ocagindaki-olayda-olu-sayisi-artti-h1590262",
-   "https://www.ensonhaber.com/izmirde-kus-mezadi-adi-altinda-kumar-oynatilan-is-yerine-baskin-70-kisiye-800-bin-lira-cez-h1590263",
-   "https://www.ensonhaber.com/ensonhaber-mobil-uygulamasi-guncellendi-iste-yeni-ozellikler-h1590264",
    "https://www.ensonhaber.com/erzurumda-dagdan-kar-kutlesidustu-h1590265",
    "https://www.ensonhaber.com/turk-yapay-zekasi-bilge-kullanima-sunuldu-h1590266",
    "https://www.ensonhaber.com/nur-fettahoglundan-nebahat-cehre-itirafi-ilk-gordugumde-cok-sasirdim-h1590267",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/fabio-miretti-su-anda-besiktasa-odaklanmis-durumdayim-h1590757",
    "https://www.ensonhaber.com/trabzonda-aracin-onunu-ayi-kesti-h1590758",
    "https://www.ensonhaber.com/ardahanda-bozayi-ve-yavrulari-karli-arazide-kayaliklarin-altina-sigindi-h1590759",
-   "https://www.ensonhaber.com/konyada-trafik-kazasi-baba-hayatini-kaybetti-oglu-hastaneye-kaldirildi-h1590760"
+   "https://www.ensonhaber.com/konyada-trafik-kazasi-baba-hayatini-kaybetti-oglu-hastaneye-kaldirildi-h1590760",
+   "https://www.ensonhaber.com/gaziantepte-damada-altin-kina-yuzugu-surprizi-h1590761",
+   "https://www.ensonhaber.com/karsta-yilbasi-hazirliklari-hiz-kazandi-h1590762",
+   "https://www.ensonhaber.com/sanliurfada-268-duzensiz-gocmen-hakkinda-adli-islem-h1590763"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683972-iktidar-devrildi-meclis-karisti-arap-vekil-ben-gviri-salondan-kopek-diye-kovdu",
    "https://www.haber7.com/guncel/haber/3683974-kemoterapi-surecinde-her-takviye-masum-degil-uzman-isim-tek-tek-uyardi",
    "https://www.haber7.com/guncel/haber/3683975-sariyerde-sasirtan-goruntu-karaya-oturan-yuk-gemisinden-dokulenler-sahili-kapladi",
    "https://www.haber7.com/dunya/haber/3683972-koltugunu-kaybeden-ben-gvire-arap-vekil-kopek-diye-boyle-seslendi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3684446-besiktasin-kaptani-orkun-kokcunun-kardesiyle-benzerlikleri-gorenleri-sasirtti",
    "https://ekonomi.haber7.com/ekonomi/haber/3684447-turkiyenin-lpg-ithalati-ekimde-yillik-bazda-yuzde-2781-artti",
    "https://spor.haber7.com/spor/haber/3684448-arjantinda-sampiyon-river-plate-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684449-cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684449-cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti",
+   "https://www.haber7.com/dunya/haber/3684450-avrupadan-saldiri-hazirligi-iddiasi-sarmatla-gozdagi-haziriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2739,10 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "kredi ve kart borçlarında yeni yapılandırma kulisi 60 aya varan vade gündemde",
-  "türkiye ve avrupadan iş dünyası temsilcileri 10 istanbul ekonomi zirvesinde buluştu",
-  "uykusuzluğun gözden kaçan nedeni kusursuz uyuma çabası",
-  "uniceften 763 milyar dolarlık yardım çağrısı 203 milyon çocuk insani yardıma ihtiyaç duyacak",
   "22 ildeki vatandaşlara peş peşe uyarı uyarı çok sayıda ilde alarm verildi",
   "geçen yıl inşaatta çalışıyordu bayern münihi yıkan oskar kubiakın hikayesi",
   "mehmet şimşek 2027de enflasyon yüzde 2023 seviyesine düşecek",
@@ -4238,6 +4234,10 @@
   "çin altın alımında hız kesmiyor emtia piyasalarında dengeler değişti",
   "konyada trafik kazası baba hayatını kaybetti oğlu hastaneye kaldırıldı",
   "gaziantepte damada altın kına yüzüğü sürprizi",
-  "karsta yılbaşı hazırlıkları hız kazandı"
+  "karsta yılbaşı hazırlıkları hız kazandı",
+  "avrupadan saldırı hazırlığı iddiası sarmatla gözdağı hazırız",
+  "telefonunuzun düşmanı olabilir varsa kaldırıp atın bir an önce vazgeçin",
+  "şanlıurfada 268 düzensiz göçmen hakkında adli işlem",
+  "istanbulda beni tanıdın mı dedi silahla yaralayarak kaçtı"
  ]
 }
