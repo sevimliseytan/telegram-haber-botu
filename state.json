@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hurmuz-bogazindaki-trafik-savas-oncesine-gore-yuzde-80-azaldi-h1590347",
-   "https://www.ensonhaber.com/ankarada-yarin-miting-nedeniyle-bircok-yol-trafige-kapatilacak-h1590348",
    "https://www.ensonhaber.com/arjantinde-dev-buzdagi-ters-dondu-nadir-gorulen-anlari-turistler-kaydetti-h1590349",
    "https://www.ensonhaber.com/oecd-yapay-zeka-yaygin-kullaniliyor-ancak-is-amacli-kullanim-sinirli-h1590350",
    "https://www.ensonhaber.com/feto-firarisi-eski-danistay-genel-sekreteri-hasan-demir-antalyada-yakalandi-h1590351",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/vladimir-putin-avrupanin-olasi-saldirisini-puskurtmeye-haziriz-h1590842",
    "https://www.ensonhaber.com/misirda-3-bin-500-yillik-firavun-donemi-mezari-bulundu-h1590843",
    "https://www.ensonhaber.com/bursada-selalede-mahsur-kalan-2-kisi-yarali-olarak-kurtarildi-h1590844",
-   "https://www.ensonhaber.com/mecliste-secde-tartismasi-ozlem-zengin-dem-partili-vekile-sert-cikisti-h1590845"
+   "https://www.ensonhaber.com/mecliste-secde-tartismasi-ozlem-zengin-dem-partili-vekile-sert-cikisti-h1590845",
+   "https://www.ensonhaber.com/vanda-vatandaslar-buz-tutan-sulak-alanda-balik-tuttu-h1590846",
+   "https://www.ensonhaber.com/emekliye-nakit-yil-sonu-promosyonu-31-aralika-kadar-basvuruluyor-h1590847"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684052-halalbooking-capital-millsten-2-milyon-dolarlik-ek-yatirim-aldi",
-   "https://www.haber7.com/guncel/haber/3684053-pes-pese-uyarilarin-ardindan-10-maddelik-onlem-81-ile-gonderildi-tedbir-plani-devrede",
-   "https://www.haber7.com/guncel/haber/3684055-cennet-vatanimizin-essiz-manzarasi-buyuledi",
    "https://www.haber7.com/yerel-secim/haber/3684054-konya-seb-i-arusa-hazirlaniyor-sehir-isil-isil-oldu",
    "https://www.haber7.com/guncel/haber/3684057-catalca-egitim-kampusu-yukseliyor-bin-ogrenciye-egitim-867-ogrenciye-barinma-imkani",
    "https://spor.haber7.com/besiktas/haber/3684056-uefadan-turk-takimlarina-96-milyon-euroluk-servet-en-cok-hangi-kulupler-para-aldi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3684511-israildeki-yeni-hukumetten-ispanya-karari-5-ulkeyle-anlasma-mesaji",
    "https://www.haber7.com/3sayfa/haber/3684512-antalyada-yurek-yakan-veda-6-aylik-evli-19-yasindaki-hatice-kurt-topraga-verildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684498-ab-2027de-ekonomik-sinamalarla-karsi-karsiya-kalacak",
-   "https://www.haber7.com/guncel/haber/3684513-eskiden-ilceydiler-simdi-plaka-kodlari-var-iste-turkiyede-il-statusune-gecen-14-yer"
+   "https://www.haber7.com/guncel/haber/3684513-eskiden-ilceydiler-simdi-plaka-kodlari-var-iste-turkiyede-il-statusune-gecen-14-yer",
+   "https://www.haber7.com/guncel/haber/3684515-otomobil-bos-araziye-devrildi-belediye-personeli-oldu-2-yarali",
+   "https://www.haber7.com/guncel/haber/3684514-muglada-cayda-erkek-cesedi-bulundu",
+   "https://spor.haber7.com/galatasaray/haber/3684516-galatasaraydan-kritik-besiktas-zaferi-zirveye-yerlesti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2142,7 +2142,6 @@
    "https://www.mynet.com/magazin/irem-derici-20-yillik-dostu-enis-arikan-i-neden-sildigini-acikladi-130100608911"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/yargitay-karar-verdi-bekarlik-sultanliktir-paylasimi-yapan-erkegi-tam-kusurlu-buldu--1110859081.html",
    "https://anlatilaninotesi.com.tr/20261207/trumpin-anit-kemeri-icin-tiktokun-odedigi-ceza-kullanilacak-1110859941.html",
    "https://anlatilaninotesi.com.tr/20261207/istanbulda-bir-ilcede-daha-okullar-tatil-edildi--1110860221.html",
    "https://anlatilaninotesi.com.tr/20261207/toki-883-arsayi-acik-artirmayla-satisa-cikaracak-tarih-ve-odeme-kosullari-belli-oldu-1110858972.html",
@@ -2641,7 +2640,8 @@
    "https://anlatilaninotesi.com.tr/20261213/gazzede-israil-saldirisinda-hayatini-kaybeden-annenin-karnindaki-bebek-acil-ameliyatla-kurtarildi-1111002739.html",
    "https://anlatilaninotesi.com.tr/20261213/arakci-abd-ve-israilin-basarisizligi-sorunlarin-askeri-cozumu-olmadigini-kanitladi-1111003185.html",
    "https://anlatilaninotesi.com.tr/20261213/turistik-dogu-ekspresinin-70-seferlik-yeni-donem-takvimi-netlesti-1111002923.html",
-   "https://anlatilaninotesi.com.tr/20261213/fethiyede-saganak-80-su-baskini-ihbari-yapildi-mahsur-kalanlar-botlarla-kurtarildi-1111003916.html"
+   "https://anlatilaninotesi.com.tr/20261213/fethiyede-saganak-80-su-baskini-ihbari-yapildi-mahsur-kalanlar-botlarla-kurtarildi-1111003916.html",
+   "https://anlatilaninotesi.com.tr/20261213/abdde-mahkemeden-trumpin-washingtondaki-golf-sahasi-projesine-engel-1111004120.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2746,10 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "boluda 43 büyüklüğünde deprem",
-  "bakan kacır tesla örneği verip togg gerçeğini açıkladı byd idialarına cevap",
-  "yeni dönem 1 ocakta başlıyor araçlarda plaka standartları değişiyor",
-  "kasko ve trafik sigortasında yeni dönem tazminat tek seferde nakit ödenecek",
   "melania trump alyoşkideki insani yardım misyonu harika bir başarıydı",
   "boluda korkutan deprem",
   "israil başbakanı eisenkot ve abd başkanı trump telefonda görüştü",
@@ -4245,6 +4241,10 @@
   "mecliste secde tartışması özlem zengin dem partili vekile sert çıkıştı",
   "vanda vatandaşlar buz tutan sulak alanda balık tuttu",
   "fethiyede sağanak 80 su baskını ihbarı yapıldı mahsur kalanlar botlarla kurtarıldı",
-  "abdde mahkemeden trumpın washingtondaki golf sahası projesine engel"
+  "abdde mahkemeden trumpın washingtondaki golf sahası projesine engel",
+  "galatasaraydan kritik beşiktaş zaferi zirveye yerleşti",
+  "emekliye nakit yıl sonu promosyonu 31 aralıka kadar başvuruluyor",
+  "yurt genelinde soğuk ve yağışlı hava etkisini sürdürecek",
+  "vision board nasıl yapılır manifest tablosu hazırlama rehberi 2027"
  ]
 }
