@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nur-fettahoglundan-nebahat-cehre-itirafi-ilk-gordugumde-cok-sasirdim-h1590267",
    "https://www.ensonhaber.com/ev-hanimlari-careyi-buldu-eski-coraplarin-icinde-sakliyorlar-h1590268",
    "https://www.ensonhaber.com/takimlarimizin-avrupa-kupalarindan-elde-ettigi-gelirler-ortaya-cikti-h1590269",
    "https://www.ensonhaber.com/emre-dorman-anlatti-dedikodu-nedir-h1590270",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/karsta-yilbasi-hazirliklari-hiz-kazandi-h1590762",
    "https://www.ensonhaber.com/sanliurfada-268-duzensiz-gocmen-hakkinda-adli-islem-h1590763",
    "https://www.ensonhaber.com/istanbulda-beni-tanidin-mi-dedi-silahla-yaralayarak-kacti-h1590764",
-   "https://www.ensonhaber.com/adanada-camide-hirsizlik-girisimi-kamerada-h1590765"
+   "https://www.ensonhaber.com/adanada-camide-hirsizlik-girisimi-kamerada-h1590765",
+   "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-893e-yukseldi-h1590766"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3683972-koltugunu-kaybeden-ben-gvire-arap-vekil-kopek-diye-boyle-seslendi",
-   "https://spor.haber7.com/besiktas/haber/3683977-almanlar-besiktasin-4-0lik-maglubiyetini-mansetlere-tasidi",
-   "https://spor.haber7.com/galatasaray/haber/3683978-galatasarayda-osimhen-icin-geri-sayim-basladi-iste-donecegi-mac",
    "https://www.haber7.com/guncel/haber/3683979-kazada-yasamini-yitiren-2-uzman-cavusun-cenazesi-memleketlerine-ugurlandi",
    "https://www.haber7.com/3sayfa/haber/3683980-kirikkalede-2-firari-hukumlu-yakalandi",
    "https://www.haber7.com/guncel/haber/3683981-duygu-dolu-goruntuler-gundem-olmustu-cumhurbaskani-erdogandan-meryem-ve-elife-surpriz",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684449-cin-altin-aliminda-hiz-kesmiyor-emtia-piyasalarinda-dengeler-degisti",
    "https://www.haber7.com/dunya/haber/3684450-avrupadan-saldiri-hazirligi-iddiasi-sarmatla-gozdagi-haziriz",
    "https://www.haber7.com/yasam/haber/3681290-telefonunuzun-dusmani-olabilir-varsa-kaldirip-atin-bir-an-once-vazgecin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684451-elektrik-uretimi-ekimde-yuzde-47-artti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684451-elektrik-uretimi-ekimde-yuzde-47-artti",
+   "https://spor.haber7.com/fenerbahce/haber/3684440-fenerbahce-trabzonspor-macinin-var-hakemi-aciklandi",
+   "https://www.haber7.com/guncel/haber/3684452-firat-nehrine-dustu-cansiz-bedeni-bulundu",
+   "https://www.haber7.com/kultur/haber/3684453-bakan-ersoydan-isama-ovgu-ilim-mirasimiz-en-guclu-kaynagimiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2739,10 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "ingiltere tarihinde bir ilk bir ülkenin tüm vatandaşlarına vize engeli",
-  "vietnamlı uzman nato bir tehdit kaynağı",
-  "anthony taylor tartışmalı pozisyonları yorumladı",
-  "görevine iade edilen ahmet türkten son dakika bahçeli açıklaması",
   "muğlasporda seçimli olağanüstü genel kurul kararı çıktı",
   "mardin büyükşehir belediye başkanı ahmet türk devlet bahçeliye teşekkür etti",
   "aek başkanından galatasaray ve okan buruk için olay sözler",
@@ -4238,6 +4234,10 @@
   "istanbulda beni tanıdın mı dedi silahla yaralayarak kaçtı",
   "elektrik üretimi ekimde yüzde 47 arttı",
   "fırat nehrine düştü cansız bedeni bulundu",
-  "adanada camide hırsızlık girişimi kamerada"
+  "adanada camide hırsızlık girişimi kamerada",
+  "bakan ersoydan isama övgü ilim mirasımız en güçlü kaynağımız",
+  "gazzede can kaybı 74 bin 893e yükseldi",
+  "uzmanlardan sürücülere kış lastiği ve yol durumu uyarısı",
+  "kütahyada kazada ağır yaralanan sürücü 6 ay sonra hayatını kaybetti"
  ]
 }
