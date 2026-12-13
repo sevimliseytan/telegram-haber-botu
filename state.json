@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gobeginizin-erimesini-zorlastiran-9-aliskanlik-cogu-kisi-farkinda-olmadan-yapiyor-h1590309",
-   "https://www.ensonhaber.com/susurluk-ve-gonen-caylarini-kirleten-tesislere-105-milyon-lira-ceza-h1590310",
    "https://www.ensonhaber.com/izmirde-zehrayi-olduren-esinin-cezasi-bozulud-h1590311",
    "https://www.ensonhaber.com/elazigda-hayvanlarini-beslemeye-gitti-bir-daha-haber-alinamadi-yuzlerce-ekip-sahada-h1590312",
    "https://www.ensonhaber.com/ingilterede-tum-sokagi-satisa-cikardilar-yillik-12-milyon-lira-kira-getirisi-h1590313",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/israil-ve-iranin-binlerce-yillik-mesih-ve-mehdi-beklentisini-anlatan-kitap-siyondan-kerbel-h1590804",
    "https://www.ensonhaber.com/besiktasin-gaziantep-fk-maci-kadrosu-aciklandi-h1590805",
    "https://www.ensonhaber.com/eisenkottan-7-ekim-adimi-sorusturma-komisyonu-yarin-kabinede-onaylanacak-h1590806",
-   "https://www.ensonhaber.com/edirnede-dev-uyusturucu-operasyonu-piyasa-degeri-150-milyon-tl-h1590807"
+   "https://www.ensonhaber.com/edirnede-dev-uyusturucu-operasyonu-piyasa-degeri-150-milyon-tl-h1590807",
+   "https://www.ensonhaber.com/turkiyede-15-yildir-difteri-vakasi-bildirilmedi-h1590808",
+   "https://www.ensonhaber.com/bursada-otomobil-bariyerlere-carpip-yan-yattii-h1590809"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684019-sifir-aldigi-elektrikli-arac-kusurlu-cikti-mahkemeden-emsal-niteliginde-karar",
    "https://spor.haber7.com/fenerbahce/haber/3684020-fenerbahceye-2-mujde-transferler-bedavaya-bitecek-gibi",
    "https://www.haber7.com/teknoloji/haber/3683967-bakan-simsekten-cari-denge-mesaji-kalici-kazanimlar-saglaniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkuaz-kart-teslim-toreninde-bakanlardan-pes-pese-aciklamalar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684485-afyonkarahisarda-ilginc-kaza-alkollu-surucu-kendini-yumruklayip-arkadasini-surukledi",
    "https://www.haber7.com/guncel/haber/3684487-yaban-kecisi-katliami-10-kisiye-4-milyon-lira-ceza",
    "https://www.haber7.com/guncel/haber/3684488-antalya-konya-kara-yolunda-arac-gecislerine-kisitlama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684489-telefonunu-satti-6-koyun-aldi-fabrika-isini-birakip-kendi-isinin-patronu-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684489-telefonunu-satti-6-koyun-aldi-fabrika-isini-birakip-kendi-isinin-patronu-oldu",
+   "https://spor.haber7.com/basketbol/haber/3684490-nbade-miami-heat-durdurulamiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2742,9 +2742,6 @@
   ]
  },
  "recent_titles": [
-  "lubos kozel trabzonspor galibiyeti hak etti",
-  "kırmızı bültenle aranan organize suç örgütü üyesi özdemir davran sırbistanda tutuklandı türkiyeye iade edilecek",
-  "bartında madendeki göçükle ilgili 4 şüpheli tutuklandı",
   "ukraynalı gazetecilerden zelenskiyle kapalı toplantılara boykot çağrısı",
   "thomas reistan salah açıklaması yüksek risk içerdiği için",
   "ankarada süs havuzunda ceset bulundu",
@@ -4241,6 +4238,9 @@
   "edirnede dev uyuşturucu operasyonu piyasa değeri 150 milyon tl",
   "türkiyede 15 yıldır difteri vakası bildirilmedi",
   "bursada otomobil bariyerlere çarpıp yan yattıı",
-  "50 cc motosikletler için de zorunlu olacak 1 ocakta başlayacak"
+  "50 cc motosikletler için de zorunlu olacak 1 ocakta başlayacak",
+  "nbade miami heat durdurulamıyor",
+  "kapıkulede 175 kilo uyuşturucu madde ele geçirildi",
+  "somef şefin gizli tarlası bakın ne yetiştiriyor"
  ]
 }
