@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/muglada-248-milyon-liralik-telefon-dolandiriciligi-operasyonu-6-tutuklama-h1590378",
-   "https://www.ensonhaber.com/besiktastan-trossard-ve-ndidi-icin-sakatlik-aciklamasi-h1590379",
    "https://www.ensonhaber.com/igdirda-66-kacak-gocmen-yakalandi-h1590380",
    "https://www.ensonhaber.com/suudi-arabistanda-erken-uyari-sistemleri-devreye-girdi-h1590381",
    "https://www.ensonhaber.com/duzcede-gorus-mesafesi-20-metreye-dustu-h1590382",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istanbulda-temizlik-yaparken-catidan-duserek-can-verdi-h1590872",
    "https://www.ensonhaber.com/halkbank-gaziantep-genclikspora-set-vermedi-h1590873",
    "https://www.ensonhaber.com/iran-disisleri-bakani-abdnin-basarisizligi-sorunlarin-askeri-cozumu-olmadigini-kanitladi-h1590874",
-   "https://www.ensonhaber.com/karabukte-off-road-yapan-surucu-kar-kalinligi-boyuyla-olctu-h1590875"
+   "https://www.ensonhaber.com/karabukte-off-road-yapan-surucu-kar-kalinligi-boyuyla-olctu-h1590875",
+   "https://www.ensonhaber.com/muglada-cayda-erkek-cesedi-bulundu-h1590876",
+   "https://www.ensonhaber.com/tezgahlarda-palamut-yerini-istavrite-birakti-h1590877"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3684077-cagri-filminin-bilinmeyen-yonleri-yarim-asirlik-basyapitin-sirri-ne",
    "https://spor.haber7.com/dunya-ligleri/haber/3684078-arjantinde-dev-final-di-maria-ve-correa-sampiyonluk-icin-karsi-karsiya",
    "https://www.haber7.com/siyaset/haber/3684079-uzman-isim-uyardi-sovyetler-birliginin-dustugu-hataya-biz-dusmeyelim",
    "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-bagli-yer-degistirme-basvurulari-21-aralikta-basliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684530-liseli-gencler-tiktoka-video-atmak-icin-camiye-saygisizlik-yapti",
    "https://www.haber7.com/3sayfa/haber/3684531-burdurda-mezarlikta-sok-olay-emekli-astsubay-basindan-vurulmus-halde-bulundu",
    "https://www.haber7.com/guncel/haber/3684532-musta-depoda-13-bin-65-ton-bugday-eksik-cikti-yerine-saman-ve-strafor-iddiasi",
-   "https://www.haber7.com/guncel/haber/3684533-dereye-dusen-2-kardes-icin-arama-calismasi-baslatildi"
+   "https://www.haber7.com/guncel/haber/3684533-dereye-dusen-2-kardes-icin-arama-calismasi-baslatildi",
+   "https://www.haber7.com/guncel/haber/3684534-komandolar-zorlu-kis-sartlarina-daima-hazir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,10 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "hazine ve maliye bakanlığı 10 stajyer muhasebat kontrolörü alacak",
-  "bakan gürlek duyurdu 12 ilde yasa dışı bahis operasyonu düzenlendi 18 şüpheli gözaltında",
-  "son dakika 81 milyar tllik operasyon çok sayıda gözaltı var",
-  "8 saat pişiyor kış aylarında yoğun ilgi görüyor gaziantepte paça sezonu açıldı",
   "hindistanda virüs alarmı ölüm oranı yüzde 75",
   "son dakika 22 il için alarm verildi hem kar hem sağanak aynı anda geliyor",
   "mediamarkt türkiyede veri ihlali 86 bin kişinin bilgileri ele geçirildi",
@@ -4245,6 +4241,10 @@
   "halkbank gaziantep gençlikspora set vermedi",
   "iran dışişleri bakanı abdnin başarısızlığı sorunların askeri çözümü olmadığını kanıtladı",
   "dereye düşen 2 kardeş için arama çalışması başlatıldı",
-  "karabükte offroad yapan sürücü kar kalınlığı boyuyla ölçtü"
+  "karabükte offroad yapan sürücü kar kalınlığı boyuyla ölçtü",
+  "komandolar zorlu kış şartlarına daima hazır",
+  "belgraddaki patlama sonrası vatandaşlara acil uyarı mesajı",
+  "tezgahlarda palamut yerini istavrite bıraktı",
+  "ankarada ava çıktığı arkadaşını kazara vurdu"
  ]
 }
