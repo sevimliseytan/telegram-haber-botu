@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzincanda-sokaklarda-kurt-surusu-panigi-h1590432",
    "https://www.ensonhaber.com/sirnakta-40-metreyi-bulan-buz-sarkitlari-olustu-h1590433",
    "https://www.ensonhaber.com/ev-genclerinin-sanal-seciminde-sembol-isim-baris-rakibine-oy-verdi-h1590434",
    "https://www.ensonhaber.com/sirbistanda-savunma-sanayi-fabrikasinda-pes-pese-patlamalar-h1590435",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/stefan-savic-ve-andre-onanadan-hakem-tepkisi-h1590926",
    "https://www.ensonhaber.com/esh-spor-fenerbahcedeki-penalti-krizini-sordu-h1590927",
    "https://www.ensonhaber.com/sirbistandaki-patlamada-can-kaybi-artiyor-h1590928",
-   "https://www.ensonhaber.com/nathan-ake-ikinci-yarida-iyi-bir-cevap-verdik-h1590929"
+   "https://www.ensonhaber.com/nathan-ake-ikinci-yarida-iyi-bir-cevap-verdik-h1590929",
+   "https://www.ensonhaber.com/trabzonspordan-kadikoydeki-taraftarlarina-tesekkur-h1590930"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684133-abdde-islami-merkeze-silahli-saldiri-cok-sayida-kisi-vuruldu",
-   "https://www.haber7.com/guncel/haber/3684094-imamoglu-insaata-sorusturma-mevlut-imamoglu-tutuklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684134-omer-bolat-israil-ile-ticaret-2024te-tamamen-durduruldu",
    "https://www.haber7.com/resmi-ilanlar/haber/3683474-aksaray-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3684000-istanbul-gayrimenkul-satis-icra-dairesi-mudurlugu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3684584-avrupada-18-saldiriyi-ustlendi-hayi-orgutunde-iran-suphesi",
    "https://spor.haber7.com/trabzonspor/haber/3684586-mohamed-salah-edersona-11-golunu-atti",
    "https://www.haber7.com/dunya/haber/3684587-israilin-yeni-basbakani-gadi-eisenkottan-trump-hamlesi",
-   "https://www.haber7.com/guncel/haber/3684589-sattigi-otomobilin-parasini-istedi-kursunlarin-hedefi-oldu-dehset-anlari-kamerada"
+   "https://www.haber7.com/guncel/haber/3684589-sattigi-otomobilin-parasini-istedi-kursunlarin-hedefi-oldu-dehset-anlari-kamerada",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684588-suruculer-dikkat-arac-plakalarinda-yeni-donem-1-ocakta-basliyor",
+   "https://spor.haber7.com/spor/haber/3684590-formula-1-takiminda-calisanlar-ayaklandi-israil-baglantisi-sonrasi-fesih"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2748,10 +2748,6 @@
   ]
  },
  "recent_titles": [
-  "abdnin büyük ay hedefi 2050ye kadar 300 milyar dolar kazanabilir",
-  "samsunda yağışlar barajlara yaradı doluluk oranı ortalama yüzde 767 oldu",
-  "istanbul emniyetinden 636 kiloluk narkotik vurgunu bir gecede iki operasyon",
-  "ece uslu imaj tazeledi son hali pek beğenilmedi",
   "istanbul için yeniden yağışlı ve soğuk hava uyarısı kar yağacak mı",
   "galatasarayda osimhen için geri sayım başladı işte döneceği maç",
   "bursada 20 aydır yaşam mücadelesi veren genç kızdan acı haber",
@@ -4247,6 +4243,10 @@
   "sürücüler dikkat araç plakalarında yeni dönem 1 ocakta başlıyor",
   "nathan ake ikinci yarıda iyi bir cevap verdik",
   "istanbul valiliğinden sosyal medyada paylaşılan görüntülere ilişkin açıklama 5 lise öğrencisinden 4ü yakalandı",
-  "sattığı otomobilin parasını istedi kurşunların hedefi oldu dehşet anları kamerada"
+  "sattığı otomobilin parasını istedi kurşunların hedefi oldu dehşet anları kamerada",
+  "formula 1 takımında çalışanlar ayaklandı israil bağlantısı sonrası fesih",
+  "son dakika 2 ilde okullar bir gün tatil edildi",
+  "trabzonspordan kadıköydeki taraftarlarına teşekkür",
+  "istanbulda camide dans eden 5 öğrenciden 4ü yakalandı"
  ]
 }
