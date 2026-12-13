@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/maserati-tridente-konsepti-tanitildi-marti-kanat-kapili-dort-kisilik-gt-h1590304",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-halic-kongre-merkezinde-kitap-tanitim-programina-katildi-h1590305",
    "https://www.ensonhaber.com/rekabet-kurulu-universal-sony-music-ve-warner-music-hakkinda-sorusturma-baslatti-h1590306",
    "https://www.ensonhaber.com/eski-hakem-arda-kardeslerin-yeni-meslegi-sasirtti-h1590307",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/survivor-2027-kadrosunda-kimler-var-iste-dominike-gidecek-isimler-h1590799",
    "https://www.ensonhaber.com/kocaelispordan-aciklama-finansal-sikinti-gecici-h1590800",
    "https://www.ensonhaber.com/mhpli-feti-yildizdan-kayyum-aciklamasi-11-belediyeyi-siraladi-h1590801",
-   "https://www.ensonhaber.com/erzincanda-yaban-kecisi-katliami-10-kisiye-yaklasik-4-milyon-lira-ceza-h1590802"
+   "https://www.ensonhaber.com/erzincanda-yaban-kecisi-katliami-10-kisiye-yaklasik-4-milyon-lira-ceza-h1590802",
+   "https://www.ensonhaber.com/almanyaya-gitmisti-galatasarayda-victor-osimhen-gelismesi-h1590803"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684009-nefes-borusu-tikanan-4-aylik-bebegi-polis-ekipleri-kurtardi",
-   "https://spor.haber7.com/trabzonspor/haber/3684010-thomas-reis-trabzonsporda-tarih-yaziyor",
-   "https://www.haber7.com/3sayfa/haber/3684011-balikesirde-feci-kaza-22-yasindaki-ayca-hayatini-kaybetti-teyzesi-yaralandi",
-   "https://spor.haber7.com/trabzonspor/haber/3684013-fenerbahce-maci-oncesi-salahin-son-durumu-belli-oldu",
    "https://www.haber7.com/guncel/haber/3684014-tsknin-gucune-guc-katacak-elektrikli-zirhli-personel-tasiyicisi-envanterde",
    "https://www.haber7.com/guncel/haber/3684015-aslihan-sinem-cicek-davasinda-cezalar-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684016-cevdet-yilmazdan-onemli-aciklamalar",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3684477-vance-abd-yeni-doneme-girdi-geri-donmeyecegiz",
    "https://www.haber7.com/dunya/haber/3684478-turkiye-ile-imtihan-israilin-yeni-basbakani-gadi-eisenkotun-ajandasina-ne-var",
    "https://www.haber7.com/guncel/haber/3684479-buyukcekmecede-tehlike-canlari-istinat-duvari-riskiyle-10-apartman-bosaltildi",
-   "https://www.haber7.com/saglik/haber/3684481-sac-deriniz-aniden-degistiyse-dikkat-akademi-sac-terapi-kuruculari-anlatti"
+   "https://www.haber7.com/saglik/haber/3684481-sac-deriniz-aniden-degistiyse-dikkat-akademi-sac-terapi-kuruculari-anlatti",
+   "https://www.haber7.com/guncel/haber/3684480-turk-hava-kuvvetlerinden-romanya-hava-sahasinda-nato-gorevi",
+   "https://www.haber7.com/guncel/haber/3684482-saglikcilar-yagmur-ve-kar-demeden-3-yildir-gazze-icin-yuruyor",
+   "https://www.haber7.com/guncel/haber/3684483-mhpli-feti-yildizdan-kayyum-aciklamasi-11-belediyeyi-siraladi",
+   "https://www.haber7.com/3sayfa/haber/3684484-amasyada-pes-dedirten-olay-park-halindeki-aracin-camini-kesici-aletle-boyle-kirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2742,9 +2742,6 @@
   ]
  },
  "recent_titles": [
-  "bayer leverkusenbeşiktaş canli",
-  "israilde netanyahu dönemi bitti gadi eisenkot başbakan seçildi",
-  "erzurumda feci kaza 2 uzman çavuş hayatını kaybetti",
   "israilde eisenkot hükümeti güvenoyu aldı",
   "thomas reisten muhammed salah sözleri durumuna bakacağız",
   "trabzonspor konferans liginde jabloneci 20 mağlup etti",
@@ -4241,6 +4238,9 @@
   "erzincanda yaban keçisi katliamı 10 kişiye yaklaşık 4 milyon lira ceza",
   "saç deriniz aniden değiştiyse dikkat akademi saç terapi kurucuları anlattı",
   "türk hava kuvvetlerinden romanya hava sahasında nato görevi",
-  "sağlıkçılar yağmur ve kar demeden 3 yıldır gazze için yürüyor"
+  "sağlıkçılar yağmur ve kar demeden 3 yıldır gazze için yürüyor",
+  "amasyada pes dedirten olay park halindeki aracın camını kesici aletle böyle kırdı",
+  "almanyaya gitmişti galatasarayda victor osimhen gelişmesi",
+  "israil ve iranın binlerce yıllık mesih ve mehdî beklentisini anlatan kitap siyondan kerbelâya"
  ]
 }
