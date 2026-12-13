@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israilin-yeni-basbakani-gadi-eisenkot-ayzenkot-kimdir-h1590289",
-   "https://www.ensonhaber.com/fenerbahce-trabzonspor-maci-hazirliklarina-basladi-16002-h1590290",
    "https://www.ensonhaber.com/tufan-erhurman-rum-tarafina-oyun-degistirici-olarak-sundugu-oneriyi-acikladi-h1590291",
    "https://www.ensonhaber.com/kisin-kalorifer-peteklerinin-uzerine-ceviz-diziyorlar-sebebini-duyan-sasiriyor-h1590292",
    "https://www.ensonhaber.com/aydin-icin-kuvvetli-yagis-uyarisi-h1590293",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/merve-azakin-hedefi-olimpiyatlarda-altin-alan-ilk-turk-kadin-judocu-olmak-h1590784",
    "https://www.ensonhaber.com/elon-musk-t-harfli-ulkeyi-isaret-etti-turkiye-mi-tartismasi-basladi-h1590785",
    "https://www.ensonhaber.com/arjantinde-sampiyon-river-plate-oldu-h1590786",
-   "https://www.ensonhaber.com/romelu-lukaku-ve-mert-hakan-yandas-trabzonspor-macinda-yok-h1590787"
+   "https://www.ensonhaber.com/romelu-lukaku-ve-mert-hakan-yandas-trabzonspor-macinda-yok-h1590787",
+   "https://www.ensonhaber.com/bursada-vatandaslari-dolandiran-sahte-hoca-tutuklandi-h1590788",
+   "https://www.ensonhaber.com/afyonkarahisarda-ehliyetsiz-surucu-alkol-alip-kaza-yapinca-sinirden-kendini-yumrukladi-h1590789"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3683993-arnavutkoyde-trafik-kavgasi-pahaliya-patladi-3-magandaya-580-bin-tl-ceza",
    "https://www.haber7.com/dunya/haber/3683995-bir-ilk-hayatini-chatgpt-kurtardi",
    "https://www.haber7.com/guncel/haber/3683996-istanbulda-korkutan-yangin-cok-sayida-ekip-bolgede",
    "https://www.haber7.com/guncel/haber/3683981-gonullere-dokunan-anlar-unutulmadi-cumhurbaskani-erdogandan-iki-cocuga-anlamli-hediye",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3682144-herkesi-ilgilendiriyor-ucretsiz-oldu-para-vermeden-yararlanabileceksiniz",
    "https://spor.haber7.com/fenerbahce/haber/3684461-fenerbahcede-iki-yildiz-trabzonspor-macinda-yok",
    "https://spor.haber7.com/super-lig/haber/3684466-super-ligde-gunun-acilis-maci-kocaelispor-genclerbirligi-canli",
-   "https://www.haber7.com/guncel/haber/3684467-kastamonuda-otomobil-ile-tir-carpisti-2-yarali"
+   "https://www.haber7.com/guncel/haber/3684467-kastamonuda-otomobil-ile-tir-carpisti-2-yarali",
+   "https://www.haber7.com/guncel/haber/3684468-sosyal-medyadaki-zemzem-suyu-ucreti-iddialarina-thyden-yanit"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2740,10 +2740,6 @@
   ]
  },
  "recent_titles": [
-  "hazine ve maliye bakanı mehmet şimşek 2027de hedefe ulaşma ihtimalimiz oldukça yüksek",
-  "bakan uraloğlu müjdeyi verdi otoyollarda yeni sisteme geçiliyor anında sms gönderilecek",
-  "iran abdye ait üçüncü insansız denizaltı ele geçirildi",
-  "bakan mehmet şimşek tarih verdi elimizden geleni yaptık",
   "bayer leverkusenbeşiktaş ilk 11ler belli oldu",
   "galatasaray eyüpspor maçı hazırlıklarına başladı",
   "bakan mehmet şimşek tarih verdi adımlar atıyoruz",
@@ -4239,6 +4235,10 @@
   "elon musk t harfli ülkeyi işaret etti türkiye mi tartışması başladı",
   "sevdiğim sensin 20 bölüm fragmanı dicle daha fazla acı çekmesin",
   "romelu lukaku ve mert hakan yandaş trabzonspor maçında yok",
-  "bursada vatandaşları dolandıran sahte hoca tutuklandı"
+  "bursada vatandaşları dolandıran sahte hoca tutuklandı",
+  "sosyal medyadaki zemzem suyu ücreti iddialarına thyden yanıt",
+  "çılgınca tüketilen içeceğe dikkat böbreği iflas noktasına getirebilir",
+  "arjantinde nefes kesen final şampiyonluk penaltılarla geldi",
+  "afyonkarahisarda ehliyetsiz sürücü alkol alıp kaza yapınca sinirden kendini yumrukladı"
  ]
 }
