@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/izmirde-zehrayi-olduren-esinin-cezasi-bozulud-h1590311",
-   "https://www.ensonhaber.com/elazigda-hayvanlarini-beslemeye-gitti-bir-daha-haber-alinamadi-yuzlerce-ekip-sahada-h1590312",
-   "https://www.ensonhaber.com/ingilterede-tum-sokagi-satisa-cikardilar-yillik-12-milyon-lira-kira-getirisi-h1590313",
    "https://www.ensonhaber.com/yatakta-donup-durmayin-bu-kadim-teknik-geceleri-degistiriyor-h1590314",
    "https://www.ensonhaber.com/sislide-rus-atasenin-carptigi-motosiklet-surucusu-oldu-h1590315",
    "https://www.ensonhaber.com/kievin-merkezinde-aracta-patlama-4-kisi-hayatini-kaybetti-h1590316",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/eisenkottan-7-ekim-adimi-sorusturma-komisyonu-yarin-kabinede-onaylanacak-h1590806",
    "https://www.ensonhaber.com/edirnede-dev-uyusturucu-operasyonu-piyasa-degeri-150-milyon-tl-h1590807",
    "https://www.ensonhaber.com/turkiyede-15-yildir-difteri-vakasi-bildirilmedi-h1590808",
-   "https://www.ensonhaber.com/bursada-otomobil-bariyerlere-carpip-yan-yattii-h1590809"
+   "https://www.ensonhaber.com/bursada-otomobil-bariyerlere-carpip-yan-yattii-h1590809",
+   "https://www.ensonhaber.com/bursada-otomobil-bariyere-carparak-yan-yatti-h1590810",
+   "https://www.ensonhaber.com/somef-sefin-gizli-tarlasi-bakin-ne-yetistiriyor-h1590811",
+   "https://www.ensonhaber.com/bingolde-kar-nedeniyle-kapanan-280-koy-yolundan-235i-ulasima-acildi-h1590812"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3684020-fenerbahceye-2-mujde-transferler-bedavaya-bitecek-gibi",
    "https://www.haber7.com/teknoloji/haber/3683967-bakan-simsekten-cari-denge-mesaji-kalici-kazanimlar-saglaniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684016-turkuaz-kart-teslim-toreninde-bakanlardan-pes-pese-aciklamalar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684024-fitchten-turkiye-icin-3-yillik-tahmin",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684487-yaban-kecisi-katliami-10-kisiye-4-milyon-lira-ceza",
    "https://www.haber7.com/guncel/haber/3684488-antalya-konya-kara-yolunda-arac-gecislerine-kisitlama",
    "https://ekonomi.haber7.com/ekonomi/haber/3684489-telefonunu-satti-6-koyun-aldi-fabrika-isini-birakip-kendi-isinin-patronu-oldu",
-   "https://spor.haber7.com/basketbol/haber/3684490-nbade-miami-heat-durdurulamiyor"
+   "https://spor.haber7.com/basketbol/haber/3684490-nbade-miami-heat-durdurulamiyor",
+   "https://www.haber7.com/guncel/haber/3684492-osmangazide-vuslatinin-753-yilinda-hz-mevlanayi-anma-programi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2137,7 +2137,8 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-feyyaz-i-ahmet-varli-trt-1-in-yeni-dizisiyle-donuyor-130100608899",
    "https://www.mynet.com/magazin/sevdigim-sensin-20-bolum-fragmani-dicle-daha-fazla-aci-cekmesin-130100608902",
    "https://www.mynet.com/magazin/susuz-yaz-3-bolum-fragmani-yayinlandi-ince-memed-detayi-gozden-kacmadi-130100608905",
-   "https://www.mynet.com/magazin/sahne-kiyafeti-ve-dansi-elestirilmisti-sarkici-zara-dan-gelen-tepkilere-imali-yanit-130100608884"
+   "https://www.mynet.com/magazin/sahne-kiyafeti-ve-dansi-elestirilmisti-sarkici-zara-dan-gelen-tepkilere-imali-yanit-130100608884",
+   "https://www.mynet.com/magazin/teklif-yagiyordu-helin-elveren-kar-kuresi-filminde-basrol-olacak-130100608908"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261207/kvkk-kararini-acikladi-universiteleri-biyometrik-veri-kullanimi-icin-uyardi-1110857688.html",
@@ -2742,12 +2743,6 @@
   ]
  },
  "recent_titles": [
-  "ukraynalı gazetecilerden zelenskiyle kapalı toplantılara boykot çağrısı",
-  "thomas reistan salah açıklaması yüksek risk içerdiği için",
-  "ankarada süs havuzunda ceset bulundu",
-  "fabinho trabzonspor formasıyla başarılara ulaşacağımıza inanıyorum",
-  "sarunas jasikevicius iyi bir maç çıkardığımızı söyleyemem",
-  "sidny lopes cabral her hafta gelişiyoruz hedefimiz ilk 8",
   "murat kurum yarısı bizdende hedefimiz 1 milyona ulaşmak",
   "erzurumda kamyonetle çarpışan otomobildeki 2 uzman çavuş öldü",
   "atama ve görevden alma kararları resmi gazetede",
@@ -4241,6 +4236,12 @@
   "50 cc motosikletler için de zorunlu olacak 1 ocakta başlayacak",
   "nbade miami heat durdurulamıyor",
   "kapıkulede 175 kilo uyuşturucu madde ele geçirildi",
-  "somef şefin gizli tarlası bakın ne yetiştiriyor"
+  "somef şefin gizli tarlası bakın ne yetiştiriyor",
+  "osmangazide vuslatının 753 yılında hz mevlânâyı anma programı",
+  "beşiktaşta gaziantep fk maçı öncesi vlahovic ve murillo gelişmesi",
+  "palamut sezonu bitti tezgahlar çinekop ve istavritle şenlendi",
+  "israil ordusunu sarsan gelişme suriyeyi işgal eden askerler gözaltına alındı",
+  "bingölde kar nedeniyle kapanan 280 köy yolundan 235i ulaşıma açıldı",
+  "teklif yağıyordu helin elveren kar küresi filminde başrol olacak"
  ]
 }
