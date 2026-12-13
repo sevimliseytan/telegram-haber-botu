@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/dunya-liderlerinden-teknoloji-devlerine-6-ulkenin-sinir-sisteminde-guvenlik-acigi-h1590250",
-   "https://www.ensonhaber.com/adanada-yilbasi-gulleri-icin-seralarda-sabaha-kadar-don-nobeti-h1590251",
    "https://www.ensonhaber.com/musta-pancar-ureticileri-kar-ve-dona-ragmen-hasat-mesaisini-surduruyor-h1590252",
    "https://www.ensonhaber.com/firari-feto-suphelisi-cevheri-guvene-bilgi-aktaran-9-supheliye-islem-h1590253",
    "https://www.ensonhaber.com/ingiliz-basinindan-eisenkot-yorumu-kimse-baris-yanlisi-oldugu-yanilgisina-kapilmasin-h1590254",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/bursada-arap-turistler-kar-uzerinde-halay-cekip-costu-h1590745",
    "https://www.ensonhaber.com/okan-buruk-bir-galatasaray-efsanesinin-daha-onune-gecti-h1590746",
    "https://www.ensonhaber.com/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-hazirlaniyor-h1590747",
-   "https://www.ensonhaber.com/samsunda-kar-ve-buzla-kapli-golde-kano-yaptilar-h1590748"
+   "https://www.ensonhaber.com/samsunda-kar-ve-buzla-kapli-golde-kano-yaptilar-h1590748",
+   "https://www.ensonhaber.com/sanliurfada-telefonla-konusan-alkollu-sahis-firat-nehrine-dusurerek-boguldu-h1590749",
+   "https://www.ensonhaber.com/cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi-h1590750"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -2137,7 +2137,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-feyyaz-i-ahmet-varli-trt-1-in-yeni-dizisiyle-donuyor-130100608899"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/demokratik-saglik-sen-genel-baskani-togan-demircan-sistem-kaynakli-sorunlarin-faturasini-saglik-1110856307.html",
    "https://anlatilaninotesi.com.tr/20261207/abdulkadir-selvi-imamoglu-artik-diplomali-olarak-kuresel-guclerin-adamidir-1110856230.html",
    "https://anlatilaninotesi.com.tr/20261207/spkdan-kapsamli-duzenleme-sermaye-piyasasi-suclarinda-cezalar-agirlasacak-hangi-adimlar-atilacak-1110855966.html",
    "https://anlatilaninotesi.com.tr/20261207/sarigul-sorusturmasinda-yeni-gelisme-gozaltina-alinan-9-kisi-adliyeye-sevk-edildi-1110857117.html",
@@ -2636,7 +2635,8 @@
    "https://anlatilaninotesi.com.tr/20261213/aile-ve-sosyal-hizmetler-bakanligina-7-bin-personel-atanacak-1110997885.html",
    "https://anlatilaninotesi.com.tr/20261213/abdde-camiye-saldiri-sonrasi-musluman-toplum-liderlerinden-yetkililere-cagri-irkci-soylemlerinizi-1110998327.html",
    "https://anlatilaninotesi.com.tr/20261213/kereste-fabrikasindaki-patlama-1-isci-oldu-1110998069.html",
-   "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-jitomir-ve-cernigov-bolgelerinde-ukrayna-askeri-sanayi-isletmelerini-besleyen-trafo-1110998865.html"
+   "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-jitomir-ve-cernigov-bolgelerinde-ukrayna-askeri-sanayi-isletmelerini-besleyen-trafo-1110998865.html",
+   "https://anlatilaninotesi.com.tr/20261213/iran-devrim-muhafizlari-ordusu-hurmuz-bogazinda-3-petrol-tankerinde-patlama--1110999416.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2739,8 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "chpli milletvekili tbmmde kalp krizi geçirdi hastaneye kaldırıldı",
-  "iletişim başkanı durandan regaib kandili mesajı",
   "ankarada tartıştığı ağabeyinin aracını yaktı",
   "beşiktaş  bursaspor maçının ardından terör saldırısında şehit olanlar anıldı",
   "vietnamlı uzman rassvet projesi rusyanın teknolojik bağımsızlığını güçlendirebilir",
@@ -4238,6 +4236,8 @@
   "gsarayda osimhen kararı resmen duyuruldu dusan vlahovic iddialarına da cevap",
   "samsunda kar ve buzla kaplı gölde kano yaptılar",
   "şanlıurfada telefonla konuşan alkollü şahıs fırat nehrine düşürerek boğuldu",
-  "uzak şehirin feyyazı ahmet varlı trt 1in yeni dizisiyle dönüyor"
+  "uzak şehirin feyyazı ahmet varlı trt 1in yeni dizisiyle dönüyor",
+  "çin altın alımlarını 25inci aya taşırken brent petrol 85 doların altına indi",
+  "iran devrim muhafızları ordusu hürmüz boğazında 3 petrol tankerinde patlama"
  ]
 }
