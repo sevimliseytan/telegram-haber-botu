@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/israil-saldirilarinda-gazzede-10-filistinli-hayatini-kaybetti-h1590425",
-   "https://www.ensonhaber.com/sariyer-belediye-baskani-oktay-aksunun-ak-partiye-katilacagi-iddiasi-h1590426",
-   "https://www.ensonhaber.com/hatayda-balkondan-atlayarak-kacmaya-calisan-suc-makinesi-kamerada-h1590427",
    "https://www.ensonhaber.com/asgari-ucret-maratonunda-gozler-sali-gunune-cevrildi-h1590428",
    "https://www.ensonhaber.com/erzincanda-yaylada-mahsur-kalan-1300-koyun-ve-3-coban-kurtarildi-h1590429",
    "https://www.ensonhaber.com/eski-ese-3-milyon-dolarlik-villa-iddiasi-ozcan-denizden-aciklama-geldi-h1590430",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/trabzonspor-thomas-reis-yonetiminde-super-ligde-ilk-maglubiyetini-aldi-h1590919",
    "https://www.ensonhaber.com/bayern-munih-hoffenheima-boyun-egdi-h1590920",
    "https://www.ensonhaber.com/ngolo-kante-son-durumunu-acikladi-h1590921",
-   "https://www.ensonhaber.com/once-kilise-sonra-camii-istanbulda-1300-yillik-tarihi-olan-gizli-hazine-arap-camii-h1590922"
+   "https://www.ensonhaber.com/once-kilise-sonra-camii-istanbulda-1300-yillik-tarihi-olan-gizli-hazine-arap-camii-h1590922",
+   "https://www.ensonhaber.com/milan-skriniar-plana-sadik-kaldik-h1590923",
+   "https://www.ensonhaber.com/vedat-muriqi-mucadeleden-kacmam-fenerbahce-icin-h1590924",
+   "https://www.ensonhaber.com/thomas-reisten-fenerbahce-itirafi-5-dakikalik-surecte-mac-bitmisti-h1590925"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684120-sosyal-medyada-paylastiklari-goruntuler-ele-verdi-2-surucuye-220-bin-lira-ceza",
-   "https://www.haber7.com/dunya/haber/3684121-annesine-yakalaninca-cep-telefonunu-yuttu",
-   "https://www.haber7.com/guncel/haber/3684122-cumhurbaskani-erdogandan-gorme-engelli-meryem-ve-elife-hediye",
    "https://www.haber7.com/guncel/haber/3684123-minik-misafirlerinden-erdogana-sivlilik-surprizi",
    "https://spor.haber7.com/super-lig/haber/3684105-4-gol-1-kirmizi-kart-amedspor-corumda-farka-gitti",
    "https://www.haber7.com/guncel/haber/3684122-numan-kurtulmus-ahmet-sara-ile-gorustu",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/super-lig/haber/3684559-kadikoyde-tartismali-pozisyonlar-eski-hakemler-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684574-kis-gelince-musteriler-siraya-giriyor-1936dan-beri-ayni-dukkanda-uretiyorlar",
    "https://spor.haber7.com/besiktas/haber/3684575-vlahovicin-serbest-kalma-bedeli-ortaya-cikti",
-   "https://spor.haber7.com/trabzonspor/haber/3684576-thomas-reis-5-dakikada-mac-bitti"
+   "https://spor.haber7.com/trabzonspor/haber/3684576-thomas-reis-5-dakikada-mac-bitti",
+   "https://spor.haber7.com/super-lig/haber/3684570-fenerbahceden-mac-biter-bitmez-trabzonspora-gondermeler",
+   "https://www.haber7.com/dunya/haber/3684577-sehrin-gobeginde-facia-helikopter-yere-cakildi",
+   "https://spor.haber7.com/trabzonspor/haber/3684578-thomas-reis-kadikoyde-bir-ilki-yasadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2748,7 +2748,6 @@
   ]
  },
  "recent_titles": [
-  "8inci ezpt kara kuvvetlerine teslim edildi",
   "iett otobüsü ile minibüs çarpıştı 6 yaralı",
   "ödül töreninde karşılaştılar selda bağcan ile rahmi koçun sohbeti gündem oldu",
   "nijer cumhurbaşkanı tchiani türkiye ile ortak projelerimiz somut sonuçlar veriyor",
@@ -4247,6 +4246,7 @@
   "thomas reis kadıköyde bir ilki yaşadı",
   "önce kilise sonra camii istanbulda 1300 yıllık tarihi olan gizli hazine arap camii",
   "milan skriniar plana sadık kaldık",
-  "vedat muriqi mücadeleden kaçmam fenerbahçe için"
+  "vedat muriqi mücadeleden kaçmam fenerbahçe için",
+  "thomas reisten fenerbahçe itirafı 5 dakikalık süreçte maç bitmişti"
  ]
 }
