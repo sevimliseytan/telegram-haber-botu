@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/igdirda-66-kacak-gocmen-yakalandi-h1590380",
-   "https://www.ensonhaber.com/suudi-arabistanda-erken-uyari-sistemleri-devreye-girdi-h1590381",
    "https://www.ensonhaber.com/duzcede-gorus-mesafesi-20-metreye-dustu-h1590382",
    "https://www.ensonhaber.com/ermenistan-basbakani-pasinyan-referandum-icin-muhalefetle-uzlasmak-istiyor-h1590383",
    "https://www.ensonhaber.com/imamoglu-cikar-amacli-suc-orgutu-sorusturmasi-11-zanli-tutuklandi-h1590384",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/iran-disisleri-bakani-abdnin-basarisizligi-sorunlarin-askeri-cozumu-olmadigini-kanitladi-h1590874",
    "https://www.ensonhaber.com/karabukte-off-road-yapan-surucu-kar-kalinligi-boyuyla-olctu-h1590875",
    "https://www.ensonhaber.com/muglada-cayda-erkek-cesedi-bulundu-h1590876",
-   "https://www.ensonhaber.com/tezgahlarda-palamut-yerini-istavrite-birakti-h1590877"
+   "https://www.ensonhaber.com/tezgahlarda-palamut-yerini-istavrite-birakti-h1590877",
+   "https://www.ensonhaber.com/ankarada-ava-ciktigi-arkadasini-kazara-vurdu-h1590878",
+   "https://www.ensonhaber.com/bayburtlu-ciftciler-pancari-fabrikaya-ulastirmak-icin-kar-altinda-calisiyor-h1590879"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/dunya-ligleri/haber/3684078-arjantinde-dev-final-di-maria-ve-correa-sampiyonluk-icin-karsi-karsiya",
-   "https://www.haber7.com/siyaset/haber/3684079-uzman-isim-uyardi-sovyetler-birliginin-dustugu-hataya-biz-dusmeyelim",
    "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-bagli-yer-degistirme-basvurulari-21-aralikta-basliyor",
    "https://spor.haber7.com/super-lig/haber/3684080-abenadan-besiktasa-bu-sahada-neler-yaptigimizi-gosterdik",
    "https://www.haber7.com/guncel/haber/3684081-izmirde-bal-ureticilerini-guclendiren-kis-destegi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/3sayfa/haber/3684531-burdurda-mezarlikta-sok-olay-emekli-astsubay-basindan-vurulmus-halde-bulundu",
    "https://www.haber7.com/guncel/haber/3684532-musta-depoda-13-bin-65-ton-bugday-eksik-cikti-yerine-saman-ve-strafor-iddiasi",
    "https://www.haber7.com/guncel/haber/3684533-dereye-dusen-2-kardes-icin-arama-calismasi-baslatildi",
-   "https://www.haber7.com/guncel/haber/3684534-komandolar-zorlu-kis-sartlarina-daima-hazir"
+   "https://www.haber7.com/guncel/haber/3684534-komandolar-zorlu-kis-sartlarina-daima-hazir",
+   "https://www.haber7.com/dunya/haber/3684535-belgraddaki-patlama-sonrasi-vatandaslara-acil-uyari-mesaji",
+   "https://spor.haber7.com/super-lig/haber/3684536-rizespor-basaksehire-sans-tanimadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2742,14 +2742,11 @@
    "https://www.turkiyehaberajansi.com/edirne-emniyet-muduru-ayhan-dan-emekli-personellere-vefa/132015/",
    "https://www.turkiyehaberajansi.com/ozan-dokmecioglu-2027-de-kuzey-kibris-ta-yatirimlarimizi-artiracagiz/132016/",
    "https://www.turkiyehaberajansi.com/saz-ve-sozun-buyuk-ustasi-asik-yasar-reyhani-vefatinin-20-yilinda-istanbul-da-anildi/132017/",
-   "https://www.turkiyehaberajansi.com/asik-reyhani-kimdir/132018/"
+   "https://www.turkiyehaberajansi.com/asik-reyhani-kimdir/132018/",
+   "https://www.turkiyehaberajansi.com/kendisini-polis-olarak-tanitip-dolandiricilik-yapan-sahis-tutuklandi/132019/"
   ]
  },
  "recent_titles": [
-  "hindistanda virüs alarmı ölüm oranı yüzde 75",
-  "son dakika 22 il için alarm verildi hem kar hem sağanak aynı anda geliyor",
-  "mediamarkt türkiyede veri ihlali 86 bin kişinin bilgileri ele geçirildi",
-  "cumhurbaşkanı erdoğan ahmet türk ile telefonda görüştü",
   "erdal aynanın kaset iddiasına berfin öztürk kayıtsız kalmadı son kez anlatıyorum",
   "kripto para üzerinden yasa dışı bahis ağına darbe 81 milyar liralık işlem hacmi",
   "yunan adalarındaki kapıda vize ayrıcalığı bulgaristana da taşınabilir",
@@ -4245,6 +4242,10 @@
   "komandolar zorlu kış şartlarına daima hazır",
   "belgraddaki patlama sonrası vatandaşlara acil uyarı mesajı",
   "tezgahlarda palamut yerini istavrite bıraktı",
-  "ankarada ava çıktığı arkadaşını kazara vurdu"
+  "ankarada ava çıktığı arkadaşını kazara vurdu",
+  "rizespor başakşehire şans tanımadı",
+  "bayburtta kar altında şeker pancarı mesaisi",
+  "muşta iş makinesinin önüne geçtiler",
+  "kendisini polis olarak tanıtıp dolandırıcılık yapan şahıs tutuklandı"
  ]
 }
