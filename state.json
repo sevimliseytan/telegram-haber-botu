@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cagri-filminin-50-yillik-mirasi-esenlerde-konusuldu-h1590328",
-   "https://www.ensonhaber.com/istanbul-sishanede-iett-otobusunde-yangin-motosiklet-surucusu-aracin-uzerine-cikip-mudahal-h1590329",
    "https://www.ensonhaber.com/hyundai-nexo-dunya-rekoru-kirdi-tek-depo-hidrojenle-1468-kilometre-gitti-h1590330",
    "https://www.ensonhaber.com/von-der-leyen-ab-komisyonu-baskanligi-icin-ucuncu-kez-aday-olmayacak-h1590331",
    "https://www.ensonhaber.com/istanbulu-avrupa-oyunlari-heyecani-saracak-49-ulkeden-8-bin-sporcu-h1590332",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/kocaelispor-genclerbirligini-yendi-cagdas-atan-yenilgiyle-basladi-h1590823",
    "https://www.ensonhaber.com/kayserispor-bandirmaspor-karsisinda-4-golle-guldu-h1590824",
    "https://www.ensonhaber.com/edirnede-otomobil-bos-araziye-devrildi-belediye-personeli-oldu-2-yarali-h1590825",
-   "https://www.ensonhaber.com/istanbulspor-boluspor-deplasmaninda-galip-geldi-h1590826"
+   "https://www.ensonhaber.com/istanbulspor-boluspor-deplasmaninda-galip-geldi-h1590826",
+   "https://www.ensonhaber.com/balikesirde-yikilan-evde-oldu-h1590827",
+   "https://www.ensonhaber.com/turk-telekom-trabzonspora-sans-tanimadi-h1590828"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684030-boludaki-43luk-depremde-1999-detayi-usumezsoy-balyozla-vurulmus-gibi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684033-tpaonun-72nci-kurulus-yil-donumu-ankarada-kutlandi",
    "https://spor.haber7.com/fenerbahce/haber/3684034-fenerbahcede-trabzonspor-mesaisi-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684037-nitelikli-yatirimin-ve-nitelikli-isgucunun-yeni-rotasi-turkiye",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3684497-suleyman-sebanin-mirasi-olumsuzlesti-rahmi-koca-buyuk-onur",
    "https://ekonomi.haber7.com/ekonomi/haber/3684498-thyden-zemzem-suyu-tasima-hakkina-iliskin-aciklama",
    "https://spor.haber7.com/super-lig/haber/3684466-kocaelispor-super-ligde-firtina-gibi-cagdas-atana-ilk-macinda-sok",
-   "https://www.haber7.com/yasam/haber/3651867-kurali-bilmeyen-maasindan-oluyor-gozden-kacirmayin-3-ay-uyarisi"
+   "https://www.haber7.com/yasam/haber/3651867-kurali-bilmeyen-maasindan-oluyor-gozden-kacirmayin-3-ay-uyarisi",
+   "https://www.haber7.com/siyaset/haber/3684500-ozgur-ozelden-besim-dutlulu-aciklamasi-bu-konuyu-kapattik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2745,12 +2745,6 @@
   ]
  },
  "recent_titles": [
-  "bayer leverkusen beşiktaşa gönderme yaptı",
-  "italianodan transfer açıklaması yüzde yüz alacağız",
-  "istanbul başakşehirde sahte dolar operasyonu 1 gözaltı",
-  "iran ordusu hürmüz boğazının doğusunda petrol tankeri alev aldı",
-  "trumpın irana saldırılar düzenlemesini engellemeyi öngören tasarı onaylandı",
-  "bakan kacır bizim vizyonumuz çip üretmek birilerinin cips patlatmak",
   "hürmüz boğazında mayına çarpan petrol tankeri alev aldı",
   "ankarada bazı kamu çalışanlarına cuma günü idari izin",
   "fransa cumhurbaşkanı macron yapay zeka 5 savaş çağını başlattı",
@@ -4244,6 +4238,12 @@
   "edirnede otomobil boş araziye devrildi belediye personeli öldü 2 yaralı",
   "kuralı bilmeyen maaşından oluyor gözden kaçırmayın 3 ay uyarısı",
   "istanbulspor boluspor deplasmanında galip geldi",
-  "balıkesirde yıkılan evde öldü"
+  "balıkesirde yıkılan evde öldü",
+  "özgür özelden besim dutlulu açıklaması bu konuyu kapattık",
+  "fethiyede kuvvetli yağış mahsur kalanlar ekiplerce kurtarıldı",
+  "fındığa fark attı 1 seçildi en sağlıklı kuruyemiş ters köşeye yatırdı",
+  "türk telekom trabzonspora şans tanımadı",
+  "özgür özelden besim dutlulu açıklaması konuştuk meseleyi hallettik",
+  "nafia kuş aydın çinde altın madalya kazandı"
  ]
 }
