@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/musta-pancar-ureticileri-kar-ve-dona-ragmen-hasat-mesaisini-surduruyor-h1590252",
-   "https://www.ensonhaber.com/firari-feto-suphelisi-cevheri-guvene-bilgi-aktaran-9-supheliye-islem-h1590253",
    "https://www.ensonhaber.com/ingiliz-basinindan-eisenkot-yorumu-kimse-baris-yanlisi-oldugu-yanilgisina-kapilmasin-h1590254",
    "https://www.ensonhaber.com/ismail-ozdemirden-sokak-roportajlari-icin-basin-karti-sarti-onerisi-h1590255",
    "https://www.ensonhaber.com/besiktas-ernest-pokuyla-yollari-ayiracak-h1590256",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-hazirlaniyor-h1590747",
    "https://www.ensonhaber.com/samsunda-kar-ve-buzla-kapli-golde-kano-yaptilar-h1590748",
    "https://www.ensonhaber.com/sanliurfada-telefonla-konusan-alkollu-sahis-firat-nehrine-dusurerek-boguldu-h1590749",
-   "https://www.ensonhaber.com/cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi-h1590750"
+   "https://www.ensonhaber.com/cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi-h1590750",
+   "https://www.ensonhaber.com/aile-ve-sosyal-hizmetler-bakanligi-7-bin-personel-alimi-yapacak-h1590751",
+   "https://www.ensonhaber.com/balikesirde-yazliklar-su-altinda-kaldi-h1590752"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3683962-maltepede-kacak-sigara-imalathanesine-operasyon-3-gozalti",
    "https://ekonomi.haber7.com/ekonomi/haber/3683963-bakan-kacir-togg-bizim-goz-bebegimizdir",
    "https://www.haber7.com/siyaset/haber/3683965-catalcada-istanbulu-dinliyoruz-bulusmasi-gencler-artik-liyakat-ve-bilime-bakiyor",
    "https://spor.haber7.com/basketbol/haber/3683964-alperenden-nbade-triple-double-sov-rockets-seriye-bagladi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684435-gumuste-sert-cakilma-persembe-yuzde-8-eridi-ons-43-dolarin-altina-dustu",
    "https://www.haber7.com/guncel/haber/3684436-yesilay-bagimlilik-endustrisine-karsi-savunuculuk-agini-guclendiriyor",
    "https://www.haber7.com/dunya/haber/3684437-israilliler-alarmda-turkler-tek-kursun-atmadan-gazzeye-kadar-geldi",
-   "https://spor.haber7.com/galatasaray/haber/3684438-gsarayda-osimhen-karari-resmen-duyuruldu-dusan-vlahovic-iddialarina-da-cevap"
+   "https://spor.haber7.com/galatasaray/haber/3684438-gsarayda-osimhen-karari-resmen-duyuruldu-dusan-vlahovic-iddialarina-da-cevap",
+   "https://www.haber7.com/seyahat/haber/3684439-hatayda-yuzyillardir-sonmeyen-ates-yanan-taslar-ziyaretcilerden-ilgi-goruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2739,8 +2739,6 @@
   ]
  },
  "recent_titles": [
-  "ankarada tartıştığı ağabeyinin aracını yaktı",
-  "beşiktaş  bursaspor maçının ardından terör saldırısında şehit olanlar anıldı",
   "vietnamlı uzman rassvet projesi rusyanın teknolojik bağımsızlığını güçlendirebilir",
   "eyyüp kadir inan izmir iş dünyası temsilcilerini ak parti genel merkezinde ağırladı",
   "anthony taylor tartışmalı pozisyonu yorumladı iptal edilmeliydi",
@@ -4238,6 +4236,8 @@
   "şanlıurfada telefonla konuşan alkollü şahıs fırat nehrine düşürerek boğuldu",
   "uzak şehirin feyyazı ahmet varlı trt 1in yeni dizisiyle dönüyor",
   "çin altın alımlarını 25inci aya taşırken brent petrol 85 doların altına indi",
-  "iran devrim muhafızları ordusu hürmüz boğazında 3 petrol tankerinde patlama"
+  "iran devrim muhafızları ordusu hürmüz boğazında 3 petrol tankerinde patlama",
+  "hatayda yüzyıllardır sönmeyen ateş yanan taşlar ziyaretçilerden ilgi görüyor",
+  "balıkesirde yazlıklar su altında kaldı"
  ]
 }
