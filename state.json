@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kisin-kalorifer-peteklerinin-uzerine-ceviz-diziyorlar-sebebini-duyan-sasiriyor-h1590292",
-   "https://www.ensonhaber.com/aydin-icin-kuvvetli-yagis-uyarisi-h1590293",
    "https://www.ensonhaber.com/milastaki-sulak-alan-gocmen-kuslari-agirliyor-h1590294",
    "https://www.ensonhaber.com/kis-sartlarina-karsi-10-maddelik-tedbir-plani-devrede-h1590295",
    "https://www.ensonhaber.com/hollanda-rotterdam-limanindaki-yanginda-sabotaj-ihtimalini-arastiriyor-h1590296",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/romelu-lukaku-ve-mert-hakan-yandas-trabzonspor-macinda-yok-h1590787",
    "https://www.ensonhaber.com/bursada-vatandaslari-dolandiran-sahte-hoca-tutuklandi-h1590788",
    "https://www.ensonhaber.com/afyonkarahisarda-ehliyetsiz-surucu-alkol-alip-kaza-yapinca-sinirden-kendini-yumrukladi-h1590789",
-   "https://www.ensonhaber.com/irak-ile-iran-arasinda-asker-naasi-takasi-h1590790"
+   "https://www.ensonhaber.com/irak-ile-iran-arasinda-asker-naasi-takasi-h1590790",
+   "https://www.ensonhaber.com/ozgur-ozel-gulsah-durbayi-anma-toreninde-duygusal-anlar-yasadi-h1590791",
+   "https://www.ensonhaber.com/sirnakta-jandarmadan-siddetli-soguk-ve-karin-altinda-egitim-calismasi-h1590792"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3683981-gonullere-dokunan-anlar-unutulmadi-cumhurbaskani-erdogandan-iki-cocuga-anlamli-hediye",
    "https://spor.haber7.com/futbol/haber/3683997-uefa-kulupler-siralamasi-guncellendi-super-lig-devi-7-basamak-birden-yukseldi",
    "https://www.haber7.com/dunya/haber/3683998-ciprastan-turkiye-yakarisi-onlar-uretiyor-biz-satin-aliyoruz",
    "https://www.haber7.com/guncel/haber/3683999-feto-firarisi-cevheri-guvene-bilgi-sizdiranlara-operasyon-9-supheliye-islem",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684467-kastamonuda-otomobil-ile-tir-carpisti-2-yarali",
    "https://www.haber7.com/guncel/haber/3684468-sosyal-medyadaki-zemzem-suyu-ucreti-iddialarina-thyden-yanit",
    "https://www.haber7.com/yasam/haber/3674289-cilginca-tuketilen-icecege-dikkat-bobregi-iflas-noktasina-getirebilir",
-   "https://spor.haber7.com/dunya-ligleri/haber/3684469-arjantinde-nefes-kesen-final-sampiyonluk-penaltilarla-geldi"
+   "https://spor.haber7.com/dunya-ligleri/haber/3684469-arjantinde-nefes-kesen-final-sampiyonluk-penaltilarla-geldi",
+   "https://www.haber7.com/siyaset/haber/3684470-tbmmde-butce-maratonu-suruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2135,7 +2135,8 @@
    "https://www.mynet.com/magazin/kim-kardashian-cantasina-87-bin-dolar-odedi-icine-telefonu-bile-sigmadi-130100608893",
    "https://www.mynet.com/magazin/omur-usta-12-bolum-2-fragmani-izleyicilerden-tepkiler-ise-yaradi-yorumlari-geldi-130100608896",
    "https://www.mynet.com/magazin/uzak-sehir-in-feyyaz-i-ahmet-varli-trt-1-in-yeni-dizisiyle-donuyor-130100608899",
-   "https://www.mynet.com/magazin/sevdigim-sensin-20-bolum-fragmani-dicle-daha-fazla-aci-cekmesin-130100608902"
+   "https://www.mynet.com/magazin/sevdigim-sensin-20-bolum-fragmani-dicle-daha-fazla-aci-cekmesin-130100608902",
+   "https://www.mynet.com/magazin/susuz-yaz-3-bolum-fragmani-yayinlandi-ince-memed-detayi-gozden-kacmadi-130100608905"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261207/imamogluna-ikinci-diploma-sorusturmasinda-3-kisi-ifadeye-cagrildi-1110857485.html",
@@ -2740,11 +2741,6 @@
   ]
  },
  "recent_titles": [
-  "bakan mehmet şimşek tarih verdi adımlar atıyoruz",
-  "bayer leverkusen  beşiktaş maçının ilk 11leri",
-  "trabzonsporda muhammed salah önlemi",
-  "abd başkanı trump kürtlerden memnun değilim",
-  "mohamed salah derbi öncesi korkuttu ikinci yarıya çıkmadı",
   "bahçeliden son dakika açıklaması hakkındaki iddialara yanıt",
   "bahçeliden son dakika açıklaması hakkındaki iddialara yanıt spekülasyonlara inanmayın",
   "spkden 3 kişiye geçici işlem yasağı",
@@ -4239,6 +4235,11 @@
   "arjantinde nefes kesen final şampiyonluk penaltılarla geldi",
   "afyonkarahisarda ehliyetsiz sürücü alkol alıp kaza yapınca sinirden kendini yumrukladı",
   "irak ile iran arasında asker naaşı takası",
-  "özgür özel gülşah durbayı anma töreninde duygusal anlar yaşadı"
+  "özgür özel gülşah durbayı anma töreninde duygusal anlar yaşadı",
+  "tbmmde bütçe maratonu sürüyor",
+  "devrim muhafızları duyurdu hürmüz boğazında patlama",
+  "şırnakta jandarmadan şiddetli soğuk ve karın altında eğitim çalışması",
+  "pirinç tarlalarına balık saldılar hem temizlediler hem para kazandılar",
+  "susuz yaz 3 bölüm fragmanı yayınlandı ince memed detayı gözden kaçmadı"
  ]
 }
