@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/arjantinde-dev-buzdagi-ters-dondu-nadir-gorulen-anlari-turistler-kaydetti-h1590349",
-   "https://www.ensonhaber.com/oecd-yapay-zeka-yaygin-kullaniliyor-ancak-is-amacli-kullanim-sinirli-h1590350",
-   "https://www.ensonhaber.com/feto-firarisi-eski-danistay-genel-sekreteri-hasan-demir-antalyada-yakalandi-h1590351",
    "https://www.ensonhaber.com/altindan-bile-degerli-yerin-2-bin-metre-altindan-cikariliyor-otomotiv-sektorunde-kullanili-h1590352",
    "https://www.ensonhaber.com/boluda-kafesteki-papaganlarin-deprem-aninda-panige-kapildigi-anlar-kamerada-h1590353",
    "https://www.ensonhaber.com/donald-trump-duyurdu-rusya-ve-ukrayna-arasinda-yilbasi-ateskesi-uygulanacak-h1590354",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/bursada-selalede-mahsur-kalan-2-kisi-yarali-olarak-kurtarildi-h1590844",
    "https://www.ensonhaber.com/mecliste-secde-tartismasi-ozlem-zengin-dem-partili-vekile-sert-cikisti-h1590845",
    "https://www.ensonhaber.com/vanda-vatandaslar-buz-tutan-sulak-alanda-balik-tuttu-h1590846",
-   "https://www.ensonhaber.com/emekliye-nakit-yil-sonu-promosyonu-31-aralika-kadar-basvuruluyor-h1590847"
+   "https://www.ensonhaber.com/emekliye-nakit-yil-sonu-promosyonu-31-aralika-kadar-basvuruluyor-h1590847",
+   "https://www.ensonhaber.com/yurt-genelinde-soguk-ve-yagisli-hava-etkisini-surdurecek-h1590848",
+   "https://www.ensonhaber.com/2027-vision-board-rehberi-hayal-panosu-nasil-yapilir-h1589305",
+   "https://www.ensonhaber.com/trabzonspor-taraftari-15-yil-sonra-fenerbahce-maci-icin-kadikoyde-h1590849"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yerel-secim/haber/3684054-konya-seb-i-arusa-hazirlaniyor-sehir-isil-isil-oldu",
    "https://www.haber7.com/guncel/haber/3684057-catalca-egitim-kampusu-yukseliyor-bin-ogrenciye-egitim-867-ogrenciye-barinma-imkani",
    "https://spor.haber7.com/besiktas/haber/3684056-uefadan-turk-takimlarina-96-milyon-euroluk-servet-en-cok-hangi-kulupler-para-aldi",
    "https://www.haber7.com/guncel/haber/3684058-cumhurbaskani-erdogandan-son-dakika-aciklamalar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684513-eskiden-ilceydiler-simdi-plaka-kodlari-var-iste-turkiyede-il-statusune-gecen-14-yer",
    "https://www.haber7.com/guncel/haber/3684515-otomobil-bos-araziye-devrildi-belediye-personeli-oldu-2-yarali",
    "https://www.haber7.com/guncel/haber/3684514-muglada-cayda-erkek-cesedi-bulundu",
-   "https://spor.haber7.com/galatasaray/haber/3684516-galatasaraydan-kritik-besiktas-zaferi-zirveye-yerlesti"
+   "https://spor.haber7.com/galatasaray/haber/3684516-galatasaraydan-kritik-besiktas-zaferi-zirveye-yerlesti",
+   "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-iki-gol-geldi-canli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,10 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "melania trump alyoşkideki insani yardım misyonu harika bir başarıydı",
-  "boluda korkutan deprem",
-  "israil başbakanı eisenkot ve abd başkanı trump telefonda görüştü",
-  "istanbulda kaçak alkol imalathanesine operasyon",
   "ido tatlıses doğal gaz faturasını görünce isyan etti böyle ölmem füze atın",
   "rusyadan ukraynanın enerji ve savunma altyapısına gece saldırısı",
   "trabzonspor kazandı beşiktaş kaybetti uefa ülke puanı güncellendi",
@@ -4245,6 +4241,10 @@
   "galatasaraydan kritik beşiktaş zaferi zirveye yerleşti",
   "emekliye nakit yıl sonu promosyonu 31 aralıka kadar başvuruluyor",
   "yurt genelinde soğuk ve yağışlı hava etkisini sürdürecek",
-  "vision board nasıl yapılır manifest tablosu hazırlama rehberi 2027"
+  "vision board nasıl yapılır manifest tablosu hazırlama rehberi 2027",
+  "süper ligde iki maç birden iki gol geldi  canli",
+  "yunanistandan gkryde askeri hamle savaş uçakları değişti",
+  "milli gururumuz nafia kuş aydından çinde altın madalya",
+  "trabzonspor taraftarı 15 yıl sonra fenerbahçe maçı için kadıköyde"
  ]
 }
