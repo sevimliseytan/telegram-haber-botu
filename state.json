@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/brent-petrol-sert-dustu-varili-agustostan-bu-yana-en-dusuk-seviyesine-geriledi-h1590440",
    "https://www.ensonhaber.com/ahmet-cakar-okan-buruk-bir-taklaci-guvercindir-h1590441",
    "https://www.ensonhaber.com/dunyanin-en-yasli-insani-ethel-caterham-117-yasinda-hayatini-kaybetti-h1590442",
    "https://www.ensonhaber.com/aksarayda-kocasinin-evini-atese-verdi-20-kisi-mahsur-kaldi-7-kisi-hastanede-h1590443",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/tekirdagda-motosikletin-carptigi-yaya-ve-surucu-yaralandi-h1590934",
    "https://www.ensonhaber.com/erdoganin-trump-ile-gorusmesinin-saati-belli-oldu-h1590935",
    "https://www.ensonhaber.com/abdde-polis-70-yasindaki-kadina-biber-gazi-ve-sok-tabancasiyla-mudahale-etti-h1590936",
-   "https://www.ensonhaber.com/istanbul-sislide-su-borusu-patladi-tazyikli-su-metrelerce-yukseldi-h1590937"
+   "https://www.ensonhaber.com/istanbul-sislide-su-borusu-patladi-tazyikli-su-metrelerce-yukseldi-h1590937",
+   "https://www.ensonhaber.com/malatyada-bariyere-saplanan-otomobilin-surucusu-oldu-h1590938"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684137-suudi-arabistanin-baskenti-riyadda-erken-uyari-sistemi-devreye-alindi",
    "https://www.haber7.com/guncel/haber/3684138-muglada-rusvet-ve-resmi-belgede-sahtecilik-operasyonu-8-supheli-tutuklandi",
    "https://www.haber7.com/dunya/haber/3684133-abdde-camiye-silahli-saldiri-cok-sayida-kisi-vuruldu",
    "https://www.haber7.com/dunya/haber/3684139-polonya-alkol-reklamlarini-ve-gece-satisini-yasakliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684596-avrupadan-korfeze-kritik-hamle-masadaki-plan-ortaya-cikti",
    "https://www.haber7.com/dunya/haber/3684597-hindistanda-depo-yangininda-siddetli-patlama-1-olu-4-yarali",
    "https://www.haber7.com/guncel/haber/3684530-liseli-gencler-tiktoka-video-atmak-icin-camiye-saygisizlik-yapti-valilik-yakalandilar",
-   "https://www.haber7.com/guncel/haber/3684598-yikilan-binalarin-seramiklerini-sokup-satiyor"
+   "https://www.haber7.com/guncel/haber/3684598-yikilan-binalarin-seramiklerini-sokup-satiyor",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3684599-manchester-dibi-gordu-matetayi-durduramadilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2748,16 +2748,6 @@
   ]
  },
  "recent_titles": [
-  "imamoğlu inşaat soruşturması mevlüt imamoğlu adliyeye sevk edildi",
-  "boyun masajı yaptırmayı seviyorsanız dikkat babasının yaptığı boyun masajının ardından beyin damarında yırtılma oluştu",
-  "türkçeyi iliklerine kadar anlayan model bilge nedir nasıl kullanılır",
-  "rizede firari cinayet zanlısını ele veren o ev görüntülendi",
-  "bilecik merkezli yasa dışı bahis operasyonu 10 şüpheli tutuklandı",
-  "beykozda kaynakçılara göz açtırılmıyor",
-  "çek basını trabzonsporun galibiyetini konuşuyor bir ismi ön plana çıkardılar",
-  "içişleri bakanı mustafa çiftçi geleceğimize kasteden kirli elleri kıracağız dedi",
-  "time dergisi yılın kişisini seçti",
-  "nefes kesen kurtarma operasyonu helikopter alamadı 7 saatte snowtrackla ulaşıldı",
   "fenerbahçede ilk transfer hamlesi savunmaya",
   "türkiyenin su ürünleri ihracatı rekor tazeledi",
   "rümeysadan 20 ay sonra kötü haber geldi",
@@ -4247,6 +4237,16 @@
   "erdoğanın trump ile görüşmesinin saati belli oldu",
   "abdde polis 70 yaşındaki kadına biber gazı ve şok tabancasıyla müdahale etti",
   "istanbul şişlide su borusu patladı tazyikli su metrelerce yükseldi",
-  "sinopta ve samsunun ilçelerinde okullar tatil edildi"
+  "sinopta ve samsunun ilçelerinde okullar tatil edildi",
+  "manchester dibi gördü matetayı durduramadılar",
+  "gaziantep icra dairesi müdürlüğü",
+  "kastamonu 1 asliye hukuk mahkemesi",
+  "kayseri 16 asliye ceza mahkemesi hakimliği",
+  "samsun 2 sulh hukuk mahkemesi",
+  "beykoz aile mahkemesi",
+  "ankara 27 sulh hukuk mahkemesi",
+  "denizli 4 sulh hukuk mahkemesi satış memurluğu",
+  "devrek sulh hukuk mahkemesi",
+  "malatyada bariyere saplanan otomobilin sürücüsü öldü"
  ]
 }
