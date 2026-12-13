@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ekrem-imamoglunun-kuzeni-mevlut-imamoglu-tutuklandi-h1590371",
    "https://www.ensonhaber.com/abdde-islami-merkeze-silahli-saldiri-cok-sayida-yarali-var-h1590372",
    "https://www.ensonhaber.com/sivas-merkezli-11-ilde-dolandiricilik-operasyonu-49-gozalti-h1590373",
    "https://www.ensonhaber.com/aydinda-218-kilo-uyusturucuyla-yakalanan-supheliler-tutuklandi-h1590374",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/eyyam-i-biyd-orucu-gunleri-2026-recep-ayi-13-14-ve-15-gunu-tarihleri-h1590865",
    "https://www.ensonhaber.com/manifest-sahneye-eksik-cikti-zoktay-ozur-dilerim-diyerek-duyurdu-h1590866",
    "https://www.ensonhaber.com/adanada-yikilan-binalarin-seramiklerini-sokup-satiyor-h1590867",
-   "https://www.ensonhaber.com/samsundaki-olumlu-motosiklet-kazasinda-arac-surucusu-tutuklandi-h1590868"
+   "https://www.ensonhaber.com/samsundaki-olumlu-motosiklet-kazasinda-arac-surucusu-tutuklandi-h1590868",
+   "https://www.ensonhaber.com/antalyada-babanin-kaybolan-cocuklari-icin-aci-nobeti-h1590869"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684072-basradan-avrupaya-yeni-hat-17-milyar-dolarlik-ticaret-koridoru",
-   "https://www.haber7.com/guncel/haber/3684058-erdogandan-turk-dunyasi-icin-5-maddelik-yol-haritasi-bu-kardesligi-kimse-bozamayacak",
    "https://www.haber7.com/3sayfa/haber/3684074-edirnede-34-kacak-gocmen-yakalandi",
    "https://spor.haber7.com/basketbol/haber/3684075-anadolu-efeste-buyuk-sok-yildiz-oyuncu-4-6-hafta-yok",
    "https://www.haber7.com/siyaset/haber/3684076-yeni-partili-belediyede-odeme-krizi-parasini-alamayan-isciler-catiya-cikti",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/trabzonspor/haber/3684473-fenerbahce-macina-saatler-kala-salahta-son-durum",
    "https://ekonomi.haber7.com/ekonomi/haber/3684528-gaziantepte-balik-tezgahlarinda-kis-bereketi",
    "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-dorduncu-gol-geldi-canli",
-   "https://www.haber7.com/guncel/haber/3684529-sakaryada-karla-kapli-yolda-heyelan-iki-mahallenin-ilce-merkeziyle-bagi-koptu"
+   "https://www.haber7.com/guncel/haber/3684529-sakaryada-karla-kapli-yolda-heyelan-iki-mahallenin-ilce-merkeziyle-bagi-koptu",
+   "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-5-gol-geldi-canli",
+   "https://www.haber7.com/guncel/haber/3684530-liseli-gencler-tiktoka-video-atmak-icin-camiye-saygisizlik-yapti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2746,9 +2746,6 @@
   ]
  },
  "recent_titles": [
-  "erzurumda mide ve bağırsaklarından 7561 gram uyuşturucu çıktı",
-  "erzurum ve çevresinde aralıklı kar yağışı ile buzlanma bekleniyor",
-  "chp milletvekili mecliste kalp krizi geçirdi",
   "bartında maden ocağındaki parlamada hayatını kaybedenlerin sayısı 3e çıktı",
   "yasa dışı bahis soruşturmasında 18 gözaltı 81 milyar liralık işlem hacmi",
   "masterchef zeynepten şaşırtan itiraf akıl hastanesindeydim",
@@ -4245,6 +4242,9 @@
   "adanada yıkılan binaların seramiklerini söküp satıyor",
   "sakaryada karla kaplı yolda heyelan iki mahallenin ilçe merkeziyle bağı koptu",
   "liseli gençler tiktoka video atmak için camiye saygısızlık yaptı",
-  "samsundaki ölümlü motosiklet kazasında araç sürücüsü tutuklandı"
+  "samsundaki ölümlü motosiklet kazasında araç sürücüsü tutuklandı",
+  "antalyada babanın kaybolan çocukları için acı nöbeti",
+  "bursada soluk borusuna anne sütü kaçan 15 aylık bebek hayatını kaybetti",
+  "çağdaş atan antrenörün pasaportu olmaz"
  ]
 }
