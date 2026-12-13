@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/duzcede-gorus-mesafesi-20-metreye-dustu-h1590382",
-   "https://www.ensonhaber.com/ermenistan-basbakani-pasinyan-referandum-icin-muhalefetle-uzlasmak-istiyor-h1590383",
-   "https://www.ensonhaber.com/imamoglu-cikar-amacli-suc-orgutu-sorusturmasi-11-zanli-tutuklandi-h1590384",
    "https://www.ensonhaber.com/irandan-abdye-elektrik-kesintileri-uzerinden-tepki-h1590385",
    "https://www.ensonhaber.com/avrupa-birligi-ulkeleri-rusyaya-yonelik-yaptirim-paketinde-anlasti-h1590386",
    "https://www.ensonhaber.com/aksarayda-kahve-makinesinden-uyusturucu-cikti-3-tutuklama-h1590387",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/muglada-cayda-erkek-cesedi-bulundu-h1590876",
    "https://www.ensonhaber.com/tezgahlarda-palamut-yerini-istavrite-birakti-h1590877",
    "https://www.ensonhaber.com/ankarada-ava-ciktigi-arkadasini-kazara-vurdu-h1590878",
-   "https://www.ensonhaber.com/bayburtlu-ciftciler-pancari-fabrikaya-ulastirmak-icin-kar-altinda-calisiyor-h1590879"
+   "https://www.ensonhaber.com/bayburtlu-ciftciler-pancari-fabrikaya-ulastirmak-icin-kar-altinda-calisiyor-h1590879",
+   "https://www.ensonhaber.com/rizespor-basaksehire-sans-tanimadi-h1590880",
+   "https://www.ensonhaber.com/musta-is-makinesinin-onune-gectiler-h1590881",
+   "https://www.ensonhaber.com/fenerbahce-trabzonspor-macinin-ilk-11leri-87371-h1590882"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684063-ogretmenlerin-mazeret-bagli-yer-degistirme-basvurulari-21-aralikta-basliyor",
    "https://spor.haber7.com/super-lig/haber/3684080-abenadan-besiktasa-bu-sahada-neler-yaptigimizi-gosterdik",
    "https://www.haber7.com/guncel/haber/3684081-izmirde-bal-ureticilerini-guclendiren-kis-destegi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684082-anlasma-yakin-de-bruyne-surpriz-bir-imzaya-hazirlaniyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684533-dereye-dusen-2-kardes-icin-arama-calismasi-baslatildi",
    "https://www.haber7.com/guncel/haber/3684534-komandolar-zorlu-kis-sartlarina-daima-hazir",
    "https://www.haber7.com/dunya/haber/3684535-belgraddaki-patlama-sonrasi-vatandaslara-acil-uyari-mesaji",
-   "https://spor.haber7.com/super-lig/haber/3684536-rizespor-basaksehire-sans-tanimadi"
+   "https://spor.haber7.com/super-lig/haber/3684536-rizespor-basaksehire-sans-tanimadi",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3684537-tum-fransa-valerien-ismaeli-konusuyor-hasta-hayata-donduruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2747,12 +2747,6 @@
   ]
  },
  "recent_titles": [
-  "erdal aynanın kaset iddiasına berfin öztürk kayıtsız kalmadı son kez anlatıyorum",
-  "kripto para üzerinden yasa dışı bahis ağına darbe 81 milyar liralık işlem hacmi",
-  "yunan adalarındaki kapıda vize ayrıcalığı bulgaristana da taşınabilir",
-  "arnavutköyde 2 hafriyat kamyonu çarpıştı 2 yaralı",
-  "irandan ilk tepki gazze kasabı yenilgiye uğradı",
-  "yöke reform çağrısı akademinin sorunları sıralandı",
   "gazze barış kurulundan eisenkota tebrik netanyahuya teşekkür",
   "mustafa desticiden pervin buldana ya da ayrı yazılır",
   "türkiye otomatik vites seviyor pazar payı yüzde 98i aştı",
@@ -4246,6 +4240,12 @@
   "rizespor başakşehire şans tanımadı",
   "bayburtta kar altında şeker pancarı mesaisi",
   "muşta iş makinesinin önüne geçtiler",
-  "kendisini polis olarak tanıtıp dolandırıcılık yapan şahıs tutuklandı"
+  "kendisini polis olarak tanıtıp dolandırıcılık yapan şahıs tutuklandı",
+  "tüm fransa valerien ismaeli konuşuyor hasta hayata döndürüldü",
+  "göztepe evinde golcüleriyle güldü",
+  "fenerbahçe  trabzonspor ilk 11ler belli oldu",
+  "fenerbahçe  trabzonspor maçının ilk 11leri",
+  "göztepe konyaspora 3 attı",
+  "inşaata kepçeyi vurdu 6 bin 500 yıllık altın yuvası buldu"
  ]
 }
