@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cengiz-underin-yeni-isi-belli-oldu-h1590474",
    "https://www.ensonhaber.com/bekir-bozdagin-vefati-ve-yavuzyilmazin-istifa-karari-sonrasi-tbmmde-sandalye-dagilimi-degi-h1590475",
    "https://www.ensonhaber.com/erzincanda-yogun-sis-nedeniyle-20-arac-zincirleme-kazaya-karisti-h1590476",
    "https://www.ensonhaber.com/jandarmadan-telefon-dolandiricilarina-karsi-dikkat-ceken-kamu-spotu-h1590477",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/cinde-58-buyuklugunde-depremde-39-kisi-oldu-h1590968",
    "https://www.ensonhaber.com/kayseride-kuzeninin-otomobilini-calan-sahis-yakalandi-h1590969",
    "https://www.ensonhaber.com/meta-platformlarinda-kuresel-erisim-sorunu-h1590970",
-   "https://www.ensonhaber.com/bu-ramazan-oruc-29-gun-tutulacak-2027-yili-ramazan-ayi-baslangici-h1590971"
+   "https://www.ensonhaber.com/bu-ramazan-oruc-29-gun-tutulacak-2027-yili-ramazan-ayi-baslangici-h1590971",
+   "https://www.ensonhaber.com/gaziantep-fk-besiktas-muhtemel-11ler-h1590972"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/diger-branslar/haber/3684184-dunyanin-10-yildir-bekledigi-mac-oynandi-anthony-joshua-tyson-fruyyi-devirdi",
    "https://www.haber7.com/guncel/haber/3684185-doha-dohuk-ve-tahran-forumlari-yeni-orta-dogu-mu",
    "https://www.haber7.com/guncel/haber/3684186-kayaliklardan-duserek-yaralandi-sogukta-olumle-burun-buruna-geldi",
    "https://www.haber7.com/guncel/haber/3684187-kabenin-altin-kapisi-hadimul-haremeyn-serefi-ve-turk-milletinin-gurur-duyacagi-mirasi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684624-sosyal-medyada-kuresel-kesinti-whatsapp-instagram-ve-facebooka-erisilemiyor",
    "https://www.haber7.com/dunya/haber/3684625-israil-basini-eisenkot-gelecek-hafta-trump-ile-gorusecek",
    "https://www.haber7.com/guncel/haber/3684626-kucukcekmecede-10-katli-binada-yangin",
-   "https://www.haber7.com/guncel/haber/3684626-son-dakika-istanbulda-10-katli-binada-yangin-mahsur-kalanlar-var"
+   "https://www.haber7.com/guncel/haber/3684626-son-dakika-istanbulda-10-katli-binada-yangin-mahsur-kalanlar-var",
+   "https://www.haber7.com/teknoloji/haber/3684627-anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2752,9 +2752,6 @@
   ]
  },
  "recent_titles": [
-  "bursada mobilya imalathanesinde patlama 1i ağır 2 yaralı",
-  "resmi ilan ücretlerine yüzde 40ın üzerinde zam yapıldı",
-  "ebru şallının oğlu beren tan gündem oldu ablakardeş gibiler",
   "çekyadan çok güçlü siber saldırı açıklaması kimlik pasaport ehliyet işlemleri durdu",
   "fenerbahçe maçı öncesi salahın son durumu belli oldu",
   "tsknın gücüne güç katacak elektrikli zırhlı personel taşıyıcısı envanterde",
@@ -4251,6 +4248,9 @@
   "israil basını eisenkot gelecek hafta trump ile görüşecek",
   "küçükçekmecede 10 katlı binada yangın",
   "bu ramazan oruç 29 gün tutulacak 2027 yılı ramazan ayı başlangıcı",
-  "son dakika istanbulda 10 katlı binada yangın mahsur kalanlar var"
+  "son dakika istanbulda 10 katlı binada yangın mahsur kalanlar var",
+  "anthropic yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
+  "erciyeste hafta sonu yoğunluğu kayak tutkunları iç anadolunun zirvesine akın etti",
+  "gaziantep fk  beşiktaş muhtemel 11ler"
  ]
 }
