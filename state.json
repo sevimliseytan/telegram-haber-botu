@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/hakan-mericlilerin-feministler-ciddiye-almasin-sozlerine-senay-gurlerden-sert-tepki-h1590553",
-   "https://www.ensonhaber.com/istanbulda-saganak-yagis-etkili-oluyor-32842-h1590554",
-   "https://www.ensonhaber.com/istanbulda-56-milyon-liralik-hirsizligi-96-kamera-kaydi-cozdu-h1590555",
-   "https://www.ensonhaber.com/gaziantepli-kibris-gazisi-zihni-gundal-74-yasinda-hayatini-kaybetti-h1590556",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-suudi-arabistan-savunma-bakani-el-suudu-kabul-etti-h1590557",
    "https://www.ensonhaber.com/antalyada-siddetli-yagislarda-mahsur-kalan-araclar-kurtarildi-h1590558",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-istanbul-bolgesel-guvenlik-forumu-katilimcilarini-agirladi-h1590559",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/kizilari-suyu-gormeye-gittiler-pinar-altug-ve-yagmur-atacandan-londrada-h1591047",
    "https://www.ensonhaber.com/timur-cihantimurun-yurt-disina-kacirilmasina-iliskin-davada-ilk-durusma-bugun-h1591048",
    "https://www.ensonhaber.com/istanbulda-soguk-hava-arac-camlarini-buzla-kapladi-h1591049",
-   "https://www.ensonhaber.com/otomobil-satislarinda-yerli-payi-yuzde-35-h1591050"
+   "https://www.ensonhaber.com/otomobil-satislarinda-yerli-payi-yuzde-35-h1591050",
+   "https://www.ensonhaber.com/hurmuz-bogazinda-3-tanker-mayina-carpti-h1591051",
+   "https://www.ensonhaber.com/siber-suclarla-mucadele-operasyonlarinda-130-supheli-tutuklandi-h1591053",
+   "https://www.ensonhaber.com/adanada-elektrikli-bisiklet-hirsizindan-pes-dedirten-itiraf-gorunce-dayanamadim-h1591052",
+   "https://www.ensonhaber.com/konyada-kiyafetlere-emdirilerek-ulkeye-sokulan-uyusturucu-maddeler-yakalandi-h1591054"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684244-yilin-10-ayinda-turkiyeye-94-milyar-dolar-uluslararasi-dogrudan-yatirim-geldi",
-   "https://www.haber7.com/guncel/haber/3684245-yolun-karsisina-gecmeye-calisan-3-yayaya-kamyonet-carpti-1-olu-2-agir-yarali",
-   "https://www.haber7.com/guncel/haber/3684246-54-koy-yolu-ulasima-kapandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684247-istanbulda-ulasim-agi-genisliyor-bakan-uraloglundan-onemli-aciklamalar",
    "https://www.haber7.com/dunya/haber/3684248-abdde-sahte-pilot-kimligiyle-245-kez-ucretsiz-ucan-dolandiriciya-hapis-cezasi",
    "https://spor.haber7.com/super-lig/haber/3684249-super-ligde-gunun-ilk-maci-erzurumspor-fk-kasimpasa-canli",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684687-manavgatta-feci-kaza-arac-refuje-cikti",
    "https://www.haber7.com/guncel/haber/3684688-18-ilde-dev-siber-suc-operasyonu-son-5-gunde-294-supheli-yakalandi-130-tutuklama",
    "https://www.haber7.com/ulkede-bugun/haber/3684689-sivasta-ahiri-uretim-merkezine-cevirdi-eksi-20-derecede-istiridye-mantari-yetistiriyor",
-   "https://www.haber7.com/guncel/haber/3684690-2-kisinin-olumune-neden-olmustu-korkunc-kazada-soke-eden-detay"
+   "https://www.haber7.com/guncel/haber/3684690-2-kisinin-olumune-neden-olmustu-korkunc-kazada-soke-eden-detay",
+   "https://www.haber7.com/sivas/3684689-sivasta-ahiri-uretim-merkezine-cevirdi-eksi-20-derecede-istiridye-mantari-yetistiriyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684691-borsada-kritik-viraj-10-bin-600un-altinda-tehlike-uzerinde-yukselis-var",
+   "https://www.haber7.com/otomobil/haber/3684692-hyundai-bayonun-seri-uretimi-izmitte-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2755,9 +2755,6 @@
   ]
  },
  "recent_titles": [
-  "avustralyada siber saldırı dalgası sürüyor ünlü mağaza zincirinin müşteri verileri ele geçirildi",
-  "evinde sakatlanan emmanuel agbadoudan açıklama",
-  "singapur uçağı zorunlu olarak istanbul havalimanına iniş yaptı",
   "mevlüt imamoğluna tutuklama talebi",
   "singapur hava yolları uçağı kahve makinesinden çıkan duman nedeniyle istanbula acil iniş yaptı",
   "rus askeri analist kaliningradın savunması oreşnik ve iskenderm sistemleriyle güçlendirilebilir",
@@ -4254,6 +4251,9 @@
   "siber suçlarla mücadele operasyonlarında 130 şüpheli tutuklandı",
   "adanada elektrikli bisiklet hırsızından pes dedirten itiraf görünce dayanamadım",
   "konyada kıyafetlere emdirilerek ülkeye sokulan uyuşturucu maddeler yakalandı",
-  "öğrencilere ulaşım desteği artırıldı 2027de tek yön için 3 bin tl ödenecek"
+  "öğrencilere ulaşım desteği artırıldı 2027de tek yön için 3 bin tl ödenecek",
+  "hyundai bayonun seri üretimi izmitte başladı",
+  "özel okulda 1 milyar liralık senet skandalı velilerin hayatı kabusa döndü",
+  "trumptan g20 zirvesinde putin uyarısı"
  ]
 }
