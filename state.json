@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/okan-buruktan-aek-maci-icin-aciklama-linc-kulturu-var-h1590653",
    "https://www.ensonhaber.com/mehmet-simsek-enflasyonu-dusurmek-icin-5-baslik-siraladi-2027-hedefi-yuzde-21-h1590654",
    "https://www.ensonhaber.com/anadolu-efes-galatasaraya-sans-tanimadi-h1590655",
    "https://www.ensonhaber.com/6-gollu-super-mac-manchester-city-ile-chelsea-yenisemedi-h1590656",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/kelechi-iheanacho-leicester-citydeki-performansini-geride-birakti-h1591148",
    "https://www.ensonhaber.com/sahne-tarziyla-gundem-oluyor-sarkici-zaradan-transparan-tepkilerine-imali-yanit-h1591150",
    "https://www.ensonhaber.com/bulent-cihantimur-hayatini-kaybeden-acinin-ailesine-iki-ev-aldigini-soyledi-h1591149",
-   "https://www.ensonhaber.com/nasanin-roman-uzay-teleskobu-rekor-kirdi-gizli-dunyalar-ortaya-cikacak-h1591151"
+   "https://www.ensonhaber.com/nasanin-roman-uzay-teleskobu-rekor-kirdi-gizli-dunyalar-ortaya-cikacak-h1591151",
+   "https://www.ensonhaber.com/karadenizde-iha-saldirisina-ugrayan-gemi-rizede-karaya-oturdu-h1591152"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3684314-aslan-zorlanmadan-kazandi-deplasmanda-gol-yagdirdi",
-   "https://www.haber7.com/dunya/haber/3684334-trump-ile-zelenskiyden-hararetli-gorusme-sesini-yukseltti-putine-git-dedi",
-   "https://spor.haber7.com/galatasaray/haber/3684335-okan-buruk-tarihe-gecti-efsane-ismi-geride-birakti",
    "https://ekonomi.haber7.com/ekonomi/haber/3684336-fiyati-2-liraya-kadar-dustu-elma-dalinda-kaldi",
    "https://spor.haber7.com/besiktas/haber/3684317-hapoel-macinin-kahramani-olmustu-formasi-cumhurbaskani-erdogana-hediye-edildi",
    "https://www.haber7.com/guncel/haber/3684338-turk-usulu-diplomasi-krizler-karsisinda-diyalog-ve-muzakere",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/otomobil/haber/3684789-turkiyede-yilin-otomobili-yarisinda-yeni-donem-artik-tum-modeller-yarisacak",
    "https://www.haber7.com/yasam/haber/3668818-kolajen-deposu-viruslere-karsi-kalkan-oluyor-hastaliklari-yok-ediyor",
    "https://www.haber7.com/guncel/haber/3684791-kahreden-olum-balik-tutarken-hayatini-kaybetti",
-   "https://www.haber7.com/yasam/haber/3684788-milyonlarca-vatandasi-ilgilendiriyor-bakanlik-uyardi-tarihleri-kontrol-edin"
+   "https://www.haber7.com/yasam/haber/3684788-milyonlarca-vatandasi-ilgilendiriyor-bakanlik-uyardi-tarihleri-kontrol-edin",
+   "https://www.haber7.com/guncel/haber/3684793-izmirde-agil-alesgerin-imza-gunune-yogun-ilgi",
+   "https://www.haber7.com/3sayfa/haber/3684792-kapali-garajda-facia-anne-kapiyi-acinca-dehsete-dustu-2-genc-yogun-bakimda",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3684794-galatasarayin-rakibi-karisti-baslarinda-besiktasin-eski-hocasi-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2156,7 +2156,6 @@
    "https://www.mynet.com/magazin/rojda-demirer-memleketini-ve-asiretini-acikladi-benimle-gurur-duyuyorlar-130100608974"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/suudi-arabistan-husilerin-riyada-firlattigi-balistik-fuze-imha-edildi-1110875048.html",
    "https://anlatilaninotesi.com.tr/20261208/izmirin-dikili-ilcesi-aciklarinda-35-buyuklugunde-deprem-1110875156.html",
    "https://anlatilaninotesi.com.tr/20261208/meteorolojiden-kar-ve-firtina-alarmi-soguklar-sertlesiyor-sicakliklar-6-derece-daha-dusecek-1110875260.html",
    "https://anlatilaninotesi.com.tr/20261208/erzurumda-kar-engeli-iki-universitede-uzaktan-egitim-karari-alindi-1110876087.html",
@@ -2655,7 +2654,8 @@
    "https://anlatilaninotesi.com.tr/20261214/antalyadan-uzen-haber-geldi-dereye-dusen-iki-kardesten-birinin-cansiz-bedeni-bulundu-1111017828.html",
    "https://anlatilaninotesi.com.tr/20261214/milyonlarca-kisiyi-ilgilendiriyor-hemen-kimlik-kartlarinizi-kontrol-edin--1111018190.html",
    "https://anlatilaninotesi.com.tr/20261214/petrol-fiyatlarindaki-yukselis-faiz-artirimi-endiselerini-korukledi-altin-yuzde-1den-fazla-geriledi-1111018366.html",
-   "https://anlatilaninotesi.com.tr/20261214/2027-hazine-yardimlari-belli-oldu-hangi-parti-ne-kadar-para-alacak-1111017939.html"
+   "https://anlatilaninotesi.com.tr/20261214/2027-hazine-yardimlari-belli-oldu-hangi-parti-ne-kadar-para-alacak-1111017939.html",
+   "https://anlatilaninotesi.com.tr/20261214/bopun-kapsami-degisti-sirada-kafkasya-ve-hazar-var-1111018994.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2762,11 +2762,6 @@
   ]
  },
  "recent_titles": [
-  "kolombiyada polis merkezine bombalı saldırı",
-  "erzurumda narkotik operasyonu pantolon dikiş aralarından uyuşturucu çıktı",
-  "mandalinanın sulu mu kuru mu olduğu böyle anlaşılıyor alırken mutlaka kontrol edin",
-  "tayvanda hemzemin geçitte tren kazası 1 ölü",
-  "tahlilden ameliyata klipsten banda sgk sağlık hizmetlerinde kuralları değiştirdi",
   "dünyanın 10 yıldır beklediği maç oynandı anthony joshua tyson fruyyi devirdi",
   "brent petrol sert düştü varili ağustostan bu yana en düşük seviyesine geriledi",
   "ahmet çakar okan buruk bir taklacı güvercindir",
@@ -4261,6 +4256,11 @@
   "milyonlarca vatandaşı ilgilendiriyor bakanlık uyardı tarihleri kontrol edin",
   "izmirde agil alesgerin imza gününe yoğun ilgi",
   "kapalı garajda facia anne kapıyı açınca dehşete düştü 2 genç yoğun bakımda",
-  "2027 hazine yardımları belli oldu hangi parti ne kadar para alacak"
+  "2027 hazine yardımları belli oldu hangi parti ne kadar para alacak",
+  "galatasarayın rakibi karıştı başlarında beşiktaşın eski hocası var",
+  "küresel dinleme ağının perde arkası deşifre oldu bakın arkasından kim çıktı",
+  "karadenizde iha saldırısına uğrayan gemi rizede karaya oturdu",
+  "sinopta ev yangını",
+  "bopun kapsamı değişti sırada kafkasya ve hazar var"
  ]
 }
