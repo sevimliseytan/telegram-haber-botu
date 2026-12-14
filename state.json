@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/boluda-pazarin-en-kucuk-tezgahtari-okul-harcligini-alin-teriyle-kazaniyor-h1590598",
    "https://www.ensonhaber.com/samsunspor-alanyaspor-karsisinda-galip-geldi-h1590599",
    "https://www.ensonhaber.com/bahcesehir-koleji-tofasi-maglup-etti-15815-h1590600",
    "https://www.ensonhaber.com/pendikspor-muglaspor-karsisinda-iki-golle-guldu-h1590601",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/yilbasi-agaci-suslemek-caiz-mi-gunah-midir-dinimizde-cam-agaci-suslemek-h1591092",
    "https://www.ensonhaber.com/bursada-tiktok-fenomenine-300-kisi-dava-acti-h1591093",
    "https://www.ensonhaber.com/2027de-finans-sektorunden-10-beklenti-h1591094",
-   "https://www.ensonhaber.com/bursada-hareket-halindeki-otomobilin-camini-sildi-ceza-aldi-h1591095"
+   "https://www.ensonhaber.com/bursada-hareket-halindeki-otomobilin-camini-sildi-ceza-aldi-h1591095",
+   "https://www.ensonhaber.com/turkiye-kuresel-veri-trafiginin-yeni-stratejik-koprusu-olmaya-hazirlaniyor-h1591096"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684289-konyanin-essiz-guzellikleri-objektiflere-yansidi-kazananlar-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3684290-kazakistanin-35-yillik-basari-hikayesi-turkiye-ile-yeni-35-yillik-vizyonuna-hazirlaniyor",
-   "https://www.haber7.com/guncel/haber/3684292-imam-ile-ozel-gereksinimli-alimin-ic-isitan-goruntuleri-40-gunluk-ozlem-sona-erdi",
-   "https://spor.haber7.com/super-lig/haber/3684291-corum-fk-ve-corum-valiliginden-amed-macinda-kaldirilan-turk-bayragi-icin-aciklama",
-   "https://www.haber7.com/guncel/haber/3684293-mit-baskani-ibrahim-kalin-uyardi-turkiye-icin-tercih-degil-artik-bir-zorunluluk",
-   "https://www.haber7.com/guncel/haber/3684294-kamyonun-lastigi-bomba-gibi-patladi-2-arac-zarar-gordu",
    "https://www.haber7.com/teknoloji/haber/3684295-evliliklerin-en-uzun-surdugu-ulkeler-belli-oldu-turkiyede-evlilikler-kac-yil-suruyor",
    "https://spor.haber7.com/basketbol/haber/3684296-fenerbahceden-bandirma-potasina-101-sayi",
    "https://www.haber7.com/dunya/haber/3684297-dendiastan-turkiye-itirafi-nato-bizi-korumaz",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/yasam/haber/3684727-musta-karin-temizlenmesini-istemeyen-cocuklarin-talebi-yurekleri-isitti",
    "https://www.haber7.com/konya/3684730-konyada-kanli-kavga-2-kisi-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3684731-israil-kabinesi-7-ekim-saldirisiyla-ilgili-sorusturma-baslatmayi-kabul-etti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684732-muratbeye-uluslararasi-arenada-bir-odul-daha"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684732-muratbeye-uluslararasi-arenada-bir-odul-daha",
+   "https://www.haber7.com/dunya/haber/3684731-israilden-7-ekim-karari-yeni-kabine-kabul-etti-sorusturma-acilacak",
+   "https://www.haber7.com/egitim/haber/3684734-15-bin-ogretmen-adayi-icin-basvurular-sona-eriyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684733-findik-ihracati-11-ayda-25-milyar-dolari-asti",
+   "https://www.haber7.com/yasam/haber/3684735-her-gun-1-yudum-icin-omru-uzatiyor-tepeden-tirnaga-yeniliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684736-ogrencilere-ulasim-mujdesi-destek-tutari-artirildi-bakan-goktas-duyurdu",
+   "https://www.haber7.com/dunya/haber/3684737-italyan-basini-kirli-plani-ifsa-etti-dogu-akdenizde-mavi-vatana-karsi-dortlu-kumpas"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2757,9 +2757,6 @@
   ]
  },
  "recent_titles": [
-  "ünye belediye başkanlığı",
-  "mehmet sevigenden özgür özel çıkışı buna devleti mi teslim edeceğim",
-  "besnik hasiden oyuncusuna çok sinirlendim bir dahaki maç olmayacak",
   "mehmet nuri ersoy turizm politikalarını 5 stratejik eksende yürüteceğiz",
   "maç sonu flaş tepki burak yılmaz salona girdi gazeteciler dışarı çıktı",
   "okullarda güvenlik önlemlerini artırmaya yönelik cumhurbaşkanlığı genelgesi yayımlandı",
@@ -4256,6 +4253,9 @@
   "fındık ihracatı 11 ayda 25 milyar doları aştı",
   "her gün 1 yudum için ömrü uzatıyor tepeden tırnağa yeniliyor",
   "öğrencilere ulaşım müjdesi destek tutarı artırıldı bakan göktaş duyurdu",
-  "bursada hareket halindeki otomobilin camını sildi ceza aldı"
+  "bursada hareket halindeki otomobilin camını sildi ceza aldı",
+  "italyan basını kirli planı ifşa etti doğu akdenizde mavi vatana karşı dörtlü kumpas",
+  "antalyada kaybolan iki kardeşten acı haber 8 yaşındaki beratın cansız bedeni bulundu",
+  "türkiye küresel veri trafiğinin yeni stratejik köprüsü olmaya hazırlanıyor"
  ]
 }
