@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/2-ligde-zlatan-ibrahimovici-hatirlatan-rovesata-golu-h1590735",
    "https://www.ensonhaber.com/trabzonda-balik-tezgahlarinda-cesit-bollugu-98068-h1590736",
    "https://www.ensonhaber.com/eskisehirde-kar-manzarasina-cop-golgesi-h1590737",
    "https://www.ensonhaber.com/adiyamanda-down-sendromlu-nimetullahtan-duygulandiran-anlar-bayraklari-yerden-operek-topla-h1590738",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/g20-zirvesinde-dunya-liderlerini-donald-trumpin-altin-heykeli-karsiladi-h1591230",
    "https://www.ensonhaber.com/yerli-mali-haftasinda-kemal-kilicdarogluna-anamur-muzu-ikrami-h1591231",
    "https://www.ensonhaber.com/gazzede-siddetli-yagmurlar-binlerce-cadiri-suyun-altinda-birakabilir-h1591232",
-   "https://www.ensonhaber.com/rennesde-teknik-direktorluge-walid-regragui-getirildi-h1591233"
+   "https://www.ensonhaber.com/rennesde-teknik-direktorluge-walid-regragui-getirildi-h1591233",
+   "https://www.ensonhaber.com/cumhurbaskani-erdoganin-g20-zirvesindeki-rahatligi-dunya-gundeminde-h1591234"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684424-tokiden-3-ile-dev-konut-hamlesi-yarin-basvurular-aciliyor-taksit-10-bin-387-tl",
-   "https://spor.haber7.com/dunya-ligleri/haber/3684425-tarih-yazmasina-ramak-kaldi-ronaldonun-onunde-artik-sadece-11-gol-var",
    "https://www.haber7.com/yasam/haber/3678078-cigneyip-yutun-vucudu-zirh-gibi-koruyor-kucuk-ama-etkisi-cok-buyuk",
    "https://www.haber7.com/guncel/haber/3684426-aile-ve-sosyal-hizmetler-bakanligina-7-bin-personel-atanacak",
    "https://www.haber7.com/dunya/haber/3684428-rum-analistten-carpici-turkiye-cikisi-son-soz-ankaranin",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/besiktas/haber/3684874-gaziantepte-tartismali-pozisyon-besiktas-kirmizi-kart-bekledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684873-c-vitamini-deposu-tezgaha-cikti-kilosu-100-tl",
    "https://www.haber7.com/dunya/haber/3684875-hurmuz-bogazinda-petrol-tankeri-deniz-mayinina-carpti-yangin-cikti",
-   "https://www.haber7.com/dunya/haber/3684876-g20de-ilginc-anlar-abd-disisleri-bakani-rubio-salondan-hizla-ayrildi"
+   "https://www.haber7.com/dunya/haber/3684876-g20de-ilginc-anlar-abd-disisleri-bakani-rubio-salondan-hizla-ayrildi",
+   "https://www.haber7.com/dunya/haber/3684877-dunyanin-en-olumcul-iki-ulkesi-aciklandi",
+   "https://www.haber7.com/guncel/haber/3684878-bulent-cihantimurun-adli-kontrol-tedbiri-kaldirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/yargitaydan-calisanlari-ilgilendiren-karar-hafta-sonu-tatilleri-yillik-izinden-dusulecek-1110880727.html",
    "https://anlatilaninotesi.com.tr/20261208/ibbye-yeni-operasyon-suctan-elde-edilen-gelirin-kripto-para-ile-yurt-disina-aktarildigi-iddiasina-1110881284.html",
    "https://anlatilaninotesi.com.tr/20261208/abd-disisleri-bakanliginin-kuresel-odeme-sistemi-siber-saldiri-sonrasi-kapatildi-1110881486.html",
    "https://anlatilaninotesi.com.tr/20261208/turkiyenin-en-soguk-yeri-oldu-sicaklik-sifirin-altinda-191-derece-olculdu--1110881909.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261214/bakan-uraloglu-duyurdu-baliseyh-sulakyurt-yolu-acildi-1111025849.html",
    "https://anlatilaninotesi.com.tr/20261214/meteorolojiden-denizlerde-firtina-uyarisi-1111026446.html",
    "https://anlatilaninotesi.com.tr/20261214/tsof-genel-baskani-yiginer-app-olarak-tabir-edilen-plakalar-hicbir-sekilde-ucretsiz-degisime-tabi-1111026573.html",
-   "https://anlatilaninotesi.com.tr/20261214/bakan-kurum-duyurdu-deprem-bolgesinde-indirimli-odeme-suresi-uzatiliyor-1111026915.html"
+   "https://anlatilaninotesi.com.tr/20261214/bakan-kurum-duyurdu-deprem-bolgesinde-indirimli-odeme-suresi-uzatiliyor-1111026915.html",
+   "https://anlatilaninotesi.com.tr/20261214/rus-uzman-sarmat-gunumuzun-en-guclu-fuzesidir-1111027034.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "gaziantepte başıboş sokak köpeği dehşeti kulübedeki kedileri parçaladılar",
-  "hakkaride kayak sezonu halay ve horonlarla açıldı",
-  "kalp krizi direksiyon başında geldi kadına çarptı çocuk kıl payı kurtuldu",
   "selda bağcan ile rahmi koçun diyaloğu gündem oldu siz varken esamem okunmaz",
   "son dakika bahçeliden liderlik tarifi kendini güncelle diyerek açıkladı",
   "milyonlarca galatasaray taraftarı merak ediyordu işte osimhenin almanyaya gitme nedeni",
@@ -4262,6 +4259,9 @@
   "hürmüz boğazında petrol tankeri deniz mayınına çarptı yangın çıktı",
   "g20de ilginç anlar abd dışişleri bakanı rubio salondan hızla ayrıldı",
   "dünyanın en ölümcül iki ülkesi açıklandı",
-  "rennesde teknik direktörlüğe walid regragui getirildi"
+  "rennesde teknik direktörlüğe walid regragui getirildi",
+  "bülent cihantimurun adli kontrol tedbiri kaldırıldı",
+  "cumhurbaşkanı erdoğanın g20 zirvesindeki rahatlığı dünya gündeminde",
+  "rus uzman sarmat günümüzün en güçlü füzesidir"
  ]
 }
