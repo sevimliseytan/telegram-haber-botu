@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/borussia-dortmund-augsburg-karsisinda-hata-yapmadi-h1590622",
-   "https://www.ensonhaber.com/emlak-konut-turgutlu-belediyespora-fark-atti-h1590623",
-   "https://www.ensonhaber.com/liverpoola-leeds-united-celmesi-h1590624",
    "https://www.ensonhaber.com/kaya-baysal-dunya-dart-sampiyonasinda-yarisan-ilk-turk-sporcu-oldu-h1590625",
    "https://www.ensonhaber.com/korfez-basket-karsiyaka-deplasmaninda-kazandi-h1590626",
    "https://www.ensonhaber.com/mehmet-simsek-fon-tasfiyelerinde-444-bin-955-kisiye-200-milyar-lira-odendi-h1590627",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/hollandali-sumud-aktivistlerinden-israil-askerleri-hakkinda-suc-duyurusu-h1591117",
    "https://www.ensonhaber.com/endonezya-savunma-bakanligindan-s-400-aciklamasi-su-an-karar-ya-da-plan-yok-h1591118",
    "https://www.ensonhaber.com/kremlin-putin-bu-aksam-g20-zirvesine-hitap-edecek-h1591119",
-   "https://www.ensonhaber.com/yilbasi-oncesi-29-ilde-sahte-icki-operasyonu-h1591120"
+   "https://www.ensonhaber.com/yilbasi-oncesi-29-ilde-sahte-icki-operasyonu-h1591120",
+   "https://www.ensonhaber.com/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-h1591121",
+   "https://www.ensonhaber.com/formula-1de-ferrari-takim-patronu-frederic-vasseur-istifa-etti-h1591122",
+   "https://www.ensonhaber.com/rusya-eski-komur-ocaklarini-veri-merkezlerine-donusturecek-h1591123"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3684281-samsunspor-alanyada-nefes-aldi",
    "https://spor.haber7.com/besiktas/haber/3684317-cumhurbaskani-erdogan-besiktas-baskani-adaliyi-kabul-etti",
    "https://www.haber7.com/guncel/haber/3684318-istanbulda-trafik-durma-noktasina-yaklasti-yogunluk-yuzde-85",
    "https://www.haber7.com/dunya/haber/3684319-istanbulda-bolgesel-guvenlik-zirvesi-erdogan-dolmabahcede-agirladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684758-kallastan-tel-avive-yesil-isik-gelen-ilk-isaretler-olumlu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684759-yilin-son-temettulerinde-yatirimciya-47-milyar-tl",
    "https://www.haber7.com/guncel/haber/3684760-sahte-alkol-ureticilerine-buyuk-darbe-29-ilde-operasyon-76-kisiye-adli-islem",
-   "https://www.haber7.com/kultur/haber/3684765-bakan-ersoy-malatyaya-gidiyor-iki-buyuk-acilis"
+   "https://www.haber7.com/kultur/haber/3684765-bakan-ersoy-malatyaya-gidiyor-iki-buyuk-acilis",
+   "https://spor.haber7.com/galatasaray/haber/3684769-bizzat-fabrizio-romano-acikladi-victor-osimhen-ocak-ayinda-galatasaraydan-ayrilacak-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2760,8 +2760,6 @@
   ]
  },
  "recent_titles": [
-  "resmen duyuruldu türkiyenin elindeki s400e talibiz",
-  "abdde hükümetin kapanmasını önlemeye yönelik tasarı onaylandı",
   "şanlıurfada 20 aracın karıştığı zincirleme kaza 11 yaralı",
   "sakaryada alacak verecek meselesi kanlı bitti 1 ölü",
   "abdde siber alarm bir eyalette acil durum ilan edildi",
@@ -4259,6 +4257,8 @@
   "bakan ersoy malatyaya gidiyor iki büyük açılış",
   "yılbaşı öncesi 29 ilde sahte içki operasyonu",
   "manchester citynin kural ihlali davasında temyiz süreci başlıyor",
-  "formula 1de ferrari takım patronu frederic vasseur istifa etti"
+  "formula 1de ferrari takım patronu frederic vasseur istifa etti",
+  "bizzat fabrizio romano açıkladı victor osimhen ocak ayında galatasaraydan ayrılacak mı",
+  "rusya eski kömür ocaklarını veri merkezlerine dönüştürecek"
  ]
 }
