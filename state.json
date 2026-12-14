@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzincanda-kara-saplanan-araclari-vatandaslar-kurtarmak-icin-seferber-oldu-h1590696",
-   "https://www.ensonhaber.com/gazzedeki-sifa-hastanesinde-6-filistinlinin-naasina-ulasildi-h1590697",
    "https://www.ensonhaber.com/adiyamanda-otomobil-bariyerlere-carpti-5-yarali-h1590698",
    "https://www.ensonhaber.com/oguz-kaan-salici-chp-genel-baskanligina-aday-olacak-h1590699",
    "https://www.ensonhaber.com/ibrahim-tatlisesin-torun-mesaisi-ibo-dedeniz-kurban-olsun-size-h1590700",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/igdirdaki-fuhus-operasyonunda-18-zanli-gozaltina-alindi-h1591191",
    "https://www.ensonhaber.com/aksarayda-otomobilin-ters-dondugu-kaza-ani-guvenlik-kamerasinda-h1591192",
    "https://www.ensonhaber.com/denizlide-durdurulan-otomobilden-20-kilo-kokain-cikti-h1591193",
-   "https://www.ensonhaber.com/2021de-kurulan-cinli-zeekr-1-milyon-otomobil-teslimatini-asti-h1591194"
+   "https://www.ensonhaber.com/2021de-kurulan-cinli-zeekr-1-milyon-otomobil-teslimatini-asti-h1591194",
+   "https://www.ensonhaber.com/metadaki-erisim-sorununun-nedeni-aciklandi-siber-saldiri-degil-h1591195",
+   "https://www.ensonhaber.com/istanbulda-iki-yil-once-tartistigi-baba-ogulu-olduren-polis-adanada-yakalandi-h1591196"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684375-bekir-bozdaga-sosyal-medyadan-hakaret-tutuklandi",
-   "https://www.haber7.com/siyaset/haber/3684376-kilicdaroglundan-iddiali-aciklama-getirin-bana-hepsini-ikna-edeyim",
-   "https://www.haber7.com/siyaset/haber/3684376-kilicdaroglu-getirin-bana-hepsini-ikna-edeyim",
    "https://www.haber7.com/guncel/haber/3684383-kuzen-imamoglundan-1-metrekareyle-rant-vurgunu-iddiasi",
    "https://www.haber7.com/seyahat/haber/3684386-diyarbakirin-tarihi-miraslari-karla-kaplandi-guzellikleri-beyaz-ortuyle-taclandi",
    "https://www.haber7.com/guncel/haber/3684387-tel-avivde-tiyatro-gazzede-donan-vicdan",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/teknoloji/haber/3684831-metadan-yasanan-kesinti-sonrasi-ilk-aciklama",
    "https://www.haber7.com/guncel/haber/3684833-4-ilde-uyusturucu-operasyonu-30-sahis-tutuklandi",
    "https://www.haber7.com/3sayfa/haber/3684832-konyada-korkutan-kaza-sedyedeki-yasli-kadinin-sordugu-o-soru-dikkat-cekti",
-   "https://www.haber7.com/guncel/haber/3684836-vali-yardimcisi-tugce-orhandan-torpil-iddialarina-yanit"
+   "https://www.haber7.com/guncel/haber/3684836-vali-yardimcisi-tugce-orhandan-torpil-iddialarina-yanit",
+   "https://www.haber7.com/siyaset/haber/3684837-erdogan-trump-gorusmesi-oncesi-kritik-degerlendirme-surpriz-gelismeler-olabilir",
+   "https://www.haber7.com/dunya/haber/3684839-irak-kuveyt-hattinda-onemli-temas-zeydi-kuveyt-emiri-seyh-es-sabah-ile-gorustu",
+   "https://spor.haber7.com/ikinci-lig/haber/3684840-futbolcular-isyan-bayragini-cekti-kulube-ihtarname-gonderdiler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,7 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "yasa dışı bahis ve şike operasyonunda yeni gelişme 4 hakim ve 13 futbolcu tutuklandı",
   "görüş mesafesi 5 metreye düştü şehir gözden kayboldu",
   "muğlada özel bireyin asker olma hayali gerçek oldu",
   "gezici pdr ağı projesi köy okullarındaki öğrencilere yol gösteriyor",
@@ -4262,6 +4261,7 @@
   "irakkuveyt hattında önemli temas zeydi kuveyt emiri şeyh essabah ile görüştü",
   "2021de kurulan çinli zeekr 1 milyon otomobil teslimatını aştı",
   "metadaki erişim sorununun nedeni açıklandı siber saldırı değil",
-  "istanbulda iki yıl önce tartıştığı babaoğulu öldüren polis adanada yakalandı"
+  "istanbulda iki yıl önce tartıştığı babaoğulu öldüren polis adanada yakalandı",
+  "futbolcular isyan bayrağını çekti kulübe ihtarname gönderdiler"
  ]
 }
