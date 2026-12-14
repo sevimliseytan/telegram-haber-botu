@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eren-elmali-bu-sezonki-ilk-gol-sevincini-yasadi-h1590634",
-   "https://www.ensonhaber.com/gabriel-sara-ligdeki-3-golunu-kaydetti-h1590635",
    "https://www.ensonhaber.com/renato-nhaga-ilk-golunu-atti-h1590636",
    "https://www.ensonhaber.com/elazigda-minibusun-carptigi-kadin-yasamini-yitirdi-h1590637",
    "https://www.ensonhaber.com/igdir-fk-bodrum-fkyi-iki-golle-gecti-h1590638",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/sevilmeyince-kusen-koyun-ziplaya-ziplaya-gitti-h1591129",
    "https://www.ensonhaber.com/eskisehirde-kazada-hayatini-kaybeden-genc-babanin-cenazesinde-yurekler-burkuldu-h1591130",
    "https://www.ensonhaber.com/antalyada-kuyumcuyu-benzin-dokerek-soymaya-calisti-h1591131",
-   "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-hayatini-kaybeden-genc-topraga-verildi-h1591132"
+   "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-hayatini-kaybeden-genc-topraga-verildi-h1591132",
+   "https://www.ensonhaber.com/muglada-saganak-alarmi-72-kisi-ve-10-evcil-hayvan-kurtarildi-h1591133",
+   "https://www.ensonhaber.com/abdliler-saldiriya-ugrayan-caminin-etrafinda-toplandi-h1591134"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3684325-taraftarlar-tesisi-basti-super-lig-hocasini-istifaya-cagirdilar",
    "https://www.haber7.com/dunya/haber/3684326-beyaz-saraydan-son-dakika-turkiye-duyurusu-resmen-tarih-verdiler",
    "https://spor.haber7.com/super-lig/haber/3684314-eyupspor-galatasaray-canli",
    "https://www.haber7.com/siyaset/haber/3684327-milletvekili-sena-nur-celik-kanat-turkiye-bolgesel-guvenligin-garantoru-konumunda",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684776-almanya-ekonomisinde-buyume-alarmi-ifo-2026-2027-ve-2028-tahminlerini-dusurdu",
    "https://www.haber7.com/dunya/haber/3684775-turkiyenin-satacagi-iddia-edilmisti-endonezyadan-son-dakika-s-400-aciklamasi",
    "https://www.haber7.com/antalya/3684777-serikte-dereye-dusen-2-kardesten-beratin-cansiz-bedeni-bulundu",
-   "https://www.haber7.com/dunya/haber/3684778-brezilyada-yol-cokmesi-sonrasi-iki-kisi-cukura-dustu"
+   "https://www.haber7.com/dunya/haber/3684778-brezilyada-yol-cokmesi-sonrasi-iki-kisi-cukura-dustu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684780-kurumsal-hediyelerde-calisanlarin-ihtiyaclari-one-cikiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2155,7 +2155,6 @@
    "https://www.mynet.com/magazin/59-yasindaki-nicole-kidman-kasli-kollariyla-gundem-oldu-formunun-sirri-meger-80-20-kurali-ymis-130100608977"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/kameraya-yardim-isareti-yapan-cocugun-bulunmasi-icin-sorusturma-baslatilmisti-kucuk-kizin-ifadesi-1110873078.html",
    "https://anlatilaninotesi.com.tr/20261207/fransiz-analist-burnham-macron-gorusmesine-ait-sizdirilan-dokum-avrupali-dortlu-cetenin-niyetini-1110873630.html",
    "https://anlatilaninotesi.com.tr/20261207/karakecili-belediye-baskani-ozcelik-icisleri-bakanliginca-gorevden-uzaklastirildi-1110874110.html",
    "https://anlatilaninotesi.com.tr/20261208/netanyahudan-koalisyonu-bozma-cagrisi-eisenkot-yahudi-devletinin-harabeleri-uzerinde-filistin-1110874255.html",
@@ -2654,7 +2653,8 @@
    "https://anlatilaninotesi.com.tr/20261214/irandan-sahel-ulkelerine-ziyaret-ilk-dortlu-toplanti-nijerde-yapilacak-1111015195.html",
    "https://anlatilaninotesi.com.tr/20261214/yazar-ziya-sakir-yilmaz-gecmisin-mirasini-tasimak-zorunda-degilsiniz-1111016735.html",
    "https://anlatilaninotesi.com.tr/20261214/rus-askeri-uzman-matviycuk-sarmat-fuzeleri-nato-fuze-savunma-sistemleri-icin-neredeyse-ulasilamaz-1111016938.html",
-   "https://anlatilaninotesi.com.tr/20261214/yazar-seyfettin-arac-edebiyatin-zenginligi-her-okuyucunun-ayni-hikyeyi-farkli-yorumlamasinda-1111017318.html"
+   "https://anlatilaninotesi.com.tr/20261214/yazar-seyfettin-arac-edebiyatin-zenginligi-her-okuyucunun-ayni-hikyeyi-farkli-yorumlamasinda-1111017318.html",
+   "https://anlatilaninotesi.com.tr/20261214/iatadan-uyari-spacexin-uydu-firlatmalari-havalimanlarinda-kaosa-yol-acabilir-1111017529.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2761,10 +2761,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda defin öncesi mezardan kovalarca su çektiler",
-  "burak yılmaza basın toplantısında protesto neye uğradığını şaşırdı",
-  "borsa ve altın geriledi dolar ibreyi yukarı çevirdi",
-  "abdde siber saldırı alarmı maryland eyaletinde acil durum ilan edildi",
   "lider deplasmanda sahaya çıkıyor eyüpsporgalatasaray muhtemel 11ler",
   "sırbistanda büyük patlama başkent belgrad sarsıldı",
   "irandan tasarruf hamlesi devlet kurumları tatil edildi",
@@ -4260,6 +4256,10 @@
   "serikte dereye düşen 2 kardeşten beratın cansız bedeni bulundu",
   "brezilyada yol çökmesi sonrası iki kişi çukura düştü",
   "samsunda motosiklet kazasında hayatını kaybeden genç toprağa verildi",
-  "muğlada sağanak alarmı 72 kişi ve 10 evcil hayvan kurtarıldı"
+  "muğlada sağanak alarmı 72 kişi ve 10 evcil hayvan kurtarıldı",
+  "kurumsal hediyelerde çalışanların ihtiyaçları öne çıkıyor",
+  "abdliler saldırıya uğrayan caminin etrafında toplandı",
+  "mardinde kira tartışmasında öldürülen kardeş için ağabeye 20 yeğenlere 15er yıl hapis",
+  "iatadan uyarı spacexin uydu fırlatmaları havalimanlarında kaosa yol açabilir"
  ]
 }
