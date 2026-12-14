@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/milyonlarin-hafize-anasi-adile-nasit-h1590687",
-   "https://www.ensonhaber.com/haber-bultenlerinin-yildizlari-90li-yillarda-ekrani-degistiren-kadin-spikerler-h1590688",
-   "https://www.ensonhaber.com/yapay-zekada-yerli-mali-rekabeti-bilgenin-rakipleri-h1590689",
-   "https://www.ensonhaber.com/sultan-ii-abdulhamid-yuzlerce-insani-tahliye-ettirdi-ozgurluk-hediyeleri-h1590691",
    "https://www.ensonhaber.com/yapay-zeka-destekli-siber-saldirilar-hizlandi-abd-kurumlarindan-acil-savunma-uyarisi-h1590690",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-muhtemel-11ler-13333-h1590692",
    "https://www.ensonhaber.com/borsa-istanbulda-t1-takas-sureci-ab-ile-es-zamanli-baslayacak-h1590693",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/denizlide-arka-koltuga-gizlenmis-20-kilo-uyusturucu-ele-gecirildi-h1591181",
    "https://www.ensonhaber.com/mersinde-isletmede-cikan-yangin-buyumeden-sonduruldu-h1591183",
    "https://www.ensonhaber.com/izmirde-103-bin-423-sentetik-hap-ele-gecirildi-h1591184",
-   "https://www.ensonhaber.com/sinopta-heyelan-nedeniyle-tahliye-edilen-yapi-sayisi-9-oldu-h1591185"
+   "https://www.ensonhaber.com/sinopta-heyelan-nedeniyle-tahliye-edilen-yapi-sayisi-9-oldu-h1591185",
+   "https://www.ensonhaber.com/karabukte-2-bin-900-adet-doldurulmus-makaron-yakalandi-h1591186",
+   "https://www.ensonhaber.com/izmirde-is-adamina-ozel-goruntulerle-santaj-iddiasi-3-tutuklama-h1591187",
+   "https://www.ensonhaber.com/sehrin-altina-30-kilometrelik-yol-actilar-200-bin-kisi-kullaniyor-h1591188",
+   "https://www.ensonhaber.com/milli-su-alti-araci-stm-neta-300-kas-aciklarinda-batik-ucagi-goruntuledi-h1591189"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684374-nikahindan-birkac-saat-sonra-sehit-ettiler",
    "https://www.haber7.com/dunya/haber/3684374-israil-tarafindan-nikahindan-birkac-saat-sonra-sehit-edildi",
    "https://www.haber7.com/guncel/haber/3684375-bekir-bozdaga-sosyal-medyadan-hakaret-tutuklandi",
    "https://www.haber7.com/siyaset/haber/3684376-kilicdaroglundan-iddiali-aciklama-getirin-bana-hepsini-ikna-edeyim",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684829-irandan-hurmuz-aciklamasi-deniz-mayinina-carpti",
    "https://www.haber7.com/siyaset/haber/3684828-yeni-parti-mykda-ekrem-imamoglu-tartismasi-diploma-istifa-ve-manisa-gerilimi",
    "https://www.haber7.com/teknoloji/haber/3684831-metadan-yasanan-kesinti-sonrasi-ilk-aciklama",
-   "https://www.haber7.com/guncel/haber/3684833-4-ilde-uyusturucu-operasyonu-30-sahis-tutuklandi"
+   "https://www.haber7.com/guncel/haber/3684833-4-ilde-uyusturucu-operasyonu-30-sahis-tutuklandi",
+   "https://www.haber7.com/3sayfa/haber/3684832-konyada-korkutan-kaza-sedyedeki-yasli-kadinin-sordugu-o-soru-dikkat-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,11 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "gabardan yükselen ateş türkiyeyi aydınlatan meşaleye dönüştü",
-  "acun ilıcalıdan aziz yıldırım ve yönetimi için yıllar sonra büyük ses getirecek iddia",
-  "brezilyada belediye başkan yardımcısına kanlı pusu ters tepti",
-  "cengiz ünderin yeni işi belli oldu",
-  "hermesin 2 bin 500 yıllık liri klarosta yeniden ses verdi",
   "bekir bozdağın vefatı ve yavuzyılmazın istifa kararı sonrası tbmmde sandalye dağılımı değişti",
   "erzincanda yoğun sis nedeniyle 20 araç zincirleme kazaya karıştı",
   "jandarmadan telefon dolandırıcılarına karşı dikkat çeken kamu spotu",
@@ -4262,6 +4257,11 @@
   "karabükte 2 bin 900 adet doldurulmuş makaron yakalandı",
   "izmirde iş adamına özel görüntülerle şantaj iddiası 3 tutuklama",
   "şehrin altına 30 kilometrelik yol açtılar 200 bin kişi kullanıyor",
-  "torpil iddiaları gündem olmuştu burdur vali yardımcısı orhandan sınav belgeli paylaşım"
+  "torpil iddiaları gündem olmuştu burdur vali yardımcısı orhandan sınav belgeli paylaşım",
+  "milli su altı aracı stm neta 300 kaş açıklarında batık uçağı görüntüledi",
+  "orduda 27 kez girdiği ehliyet sınavını geçemeyen kadın 28inci denemede başarılı oldu",
+  "iğdırdaki fuhuş operasyonunda 18 zanlı gözaltına alındı",
+  "aksarayda otomobilin ters döndüğü kaza anı güvenlik kamerasında",
+  "denizlide durdurulan otomobilden 20 kilo kokain çıktı"
  ]
 }
