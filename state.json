@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/euroleague-ceosu-bueno-franchise-sistemini-kulupler-icin-buyuk-firsat-olarak-goruyor-h1590568",
-   "https://www.ensonhaber.com/ingiltere-basbakani-burnham-manchester-city-yonetimiyle-temaslarini-duyurdu-h1590569",
    "https://www.ensonhaber.com/rizede-mandalina-senliginin-gozdesi-mandalinali-kurabiye-revani-cheesecake-ve-tiramisu-old-h1590570",
    "https://www.ensonhaber.com/ozgur-ozelden-devlet-bahcelinin-dokunulmazlik-aciklamasina-yanit-isabetli-tespitine-katili-h1590571",
    "https://www.ensonhaber.com/antalyada-hafta-sonu-gezisine-giden-cifti-aci-kaza-ayirdi-h1590572",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/milan-skriniar-avrupanin-en-golcu-stoperleri-arasinda-zirvede-h1591062",
    "https://www.ensonhaber.com/esnaf-yilbasi-alisverisi-hareketliligi-yasiyor-h1591063",
    "https://www.ensonhaber.com/oguz-kaan-salici-chpde-yapilacak-kurultayda-aday-oldugunu-acikladi-h1591064",
-   "https://www.ensonhaber.com/huseyin-yayman-cumhurbaskanimizin-ilk-firsatta-sama-gitmesi-soz-konusu-h1591065"
+   "https://www.ensonhaber.com/huseyin-yayman-cumhurbaskanimizin-ilk-firsatta-sama-gitmesi-soz-konusu-h1591065",
+   "https://www.ensonhaber.com/samsungdan-yeni-batarya-teknolojisi-telefonlarin-kapasitesi-artacak-h1591066",
+   "https://www.ensonhaber.com/avcilarda-metruk-binada-yangin-alevlerin-arasinda-kalan-kisi-son-anda-kurtarildi-h1591067"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684265-bitcoinde-buyuk-tehlike-uzmanlar-kotu-senaryoyu-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684267-tmo-acikladi-depodaki-13-bin-ton-urun-kayip",
    "https://www.haber7.com/guncel/haber/3684266-iletisim-baskani-duran-abdde-camiye-duzenlenen-silahli-saldiriyi-kinadi",
    "https://www.haber7.com/siyaset/haber/3684268-devlet-bahceliden-son-dakika-dokunulmazlik-mesaji",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684710-toplanan-inek-sutu-miktari-ekimde-959-bin-603-ton-oldu",
    "https://www.haber7.com/guncel/haber/3684709-kayseride-hava-kuvvetlerinden-afad-personeline-egitim",
    "https://www.haber7.com/guncel/haber/3684711-eyupsultanda-sepetli-vinc-devrildi-yaralilar-var",
-   "https://www.haber7.com/3sayfa/haber/3684712-silivride-4-aylik-bebegi-balkondan-dusup-oldu-tutuklanan-annenin-ifadesi-ortaya-cikti"
+   "https://www.haber7.com/3sayfa/haber/3684712-silivride-4-aylik-bebegi-balkondan-dusup-oldu-tutuklanan-annenin-ifadesi-ortaya-cikti",
+   "https://www.haber7.com/dunya/haber/3684707-trumptan-suudi-arabistana-umarim-anlasmayi-yaparlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2757,16 +2757,6 @@
   ]
  },
  "recent_titles": [
-  "marmara üniversitesi dolce risonanza barok orkestrası viyanada iki konserle türkiyeyi temsil etti",
-  "tv8in yeni dizisi antep gelininin okuma provası gerçekleşti",
-  "abden rusyaya 36 ay daha yaptırım",
-  "trumptan ateşkes açıklaması",
-  "altından bile değerli yerin 2 bin metre altından çıkarılıyor otomotiv sektöründe kullanılıyor",
-  "trumptan ateşkes açıklaması putin kabul etti",
-  "emre belözoğlu derbinin 11ini belirledi",
-  "türkiye ile azerbaycan arasında meme kanserinin erken teşhisinde yapay zeka iş birliği",
-  "çorum fk  amedspor maçta 2 gol var canli",
-  "putin ile trump telefonda görüştü ateşkes ve esir takası gündemde",
   "çorum fk  amedspor 2 gol 1 kırmızı kart canli",
   "fetö üyeliğinden hükümlü eski danıştay genel sekreteri hasan demir yakalandı",
   "boluda kafesteki papağanların deprem anında paniğe kapıldığı anlar kamerada",
@@ -4256,6 +4246,16 @@
   "eyüpsultanda sepetli vinç devrildi yaralılar var",
   "yenidoğan çetesi soruşturmasıyla gündem olmuştu özel reyap istanbul hastanesi satılıyor istenen rakam belli oldu",
   "hüseyin yayman cumhurbaşkanımızın ilk fırsatta şama gitmesi söz konusu",
-  "samsungdan yeni batarya teknolojisi telefonların kapasitesi artacak"
+  "samsungdan yeni batarya teknolojisi telefonların kapasitesi artacak",
+  "trumptan suudi arabistana umarım anlaşmayı yaparlar",
+  "italyanlar teyit edildi diyerek gece yarısı romelu lukaku gelişmesini duyurdular",
+  "bakan ersoy gastronomi dünyasıyla akmde buluştu",
+  "ivanka trump babasının teklifini reddetti bm büyükelçiliği teklifine ret yanıtı geldi",
+  "bülent cihantimur hakim karşısında kaçış davasında 5 sanık için 10 yıl hapis talebi",
+  "avcılarda metruk binada yangın alevlerin arasında kalan kişi son anda kurtarıldı",
+  "türkiyenin 11 aylık fındık ihracatı 25 milyar doları aştı",
+  "antalyada dereye düşen kardeşler aranıyor",
+  "hindistanda 14 milyar dolar vergi kaçırmakla suçlanan volkswagene mahkemeden ret",
+  "güvercinler birden zombi gibi davranmaya başladı nedeni bilinmiyor"
  ]
 }
