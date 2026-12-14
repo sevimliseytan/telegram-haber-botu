@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/6-gollu-super-mac-manchester-city-ile-chelsea-yenisemedi-h1590656",
    "https://www.ensonhaber.com/nilufer-belediyespor-zerensporu-maglup-etti-h1590657",
    "https://www.ensonhaber.com/barcelonadan-malagaya-yarim-duzine-gol-h1590658",
    "https://www.ensonhaber.com/donald-trumptan-milwaukeedeki-cami-saldirisina-iliskin-aciklama-h1590659",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/nasanin-roman-uzay-teleskobu-rekor-kirdi-gizli-dunyalar-ortaya-cikacak-h1591151",
    "https://www.ensonhaber.com/karadenizde-iha-saldirisina-ugrayan-gemi-rizede-karaya-oturdu-h1591152",
    "https://www.ensonhaber.com/sinopta-ev-yangini-h1591153",
-   "https://www.ensonhaber.com/omer-gedik-kedileri-icin-film-ariyor-h1591154"
+   "https://www.ensonhaber.com/omer-gedik-kedileri-icin-film-ariyor-h1591154",
+   "https://www.ensonhaber.com/buyukcekmece-belediye-baskani-hasan-akgunun-tutukluluk-haline-devam-karari-h1591155"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684343-evinden-cagirdiklari-genci-tabancayla-vurup-oldurduler",
-   "https://www.haber7.com/dunya/haber/3684342-berlinde-siddetli-patlama-benzeri-sesleri-duyuldu-binlerce-acil-durum-ihbari-yapildi",
-   "https://spor.haber7.com/galatasaray/haber/3684344-kendimi-sucluyorum-diyen-okan-buruktan-aek-itirafi",
    "https://www.haber7.com/guncel/haber/3684345-bagcilarda-5-katli-binada-cokme-2-aracta-hasar-olustu-bina-tahliye-edildi",
    "https://spor.haber7.com/spor/haber/3684346-motosikletin-sampiyonlari-umraniyede-odullerini-aldi",
    "https://www.haber7.com/dunya/haber/3684347-almanyadan-kritik-israil-karari-iki-ulke-arasinda-en-buyuk-anlasma",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684796-naim-suleymanoglunu-turkiyeye-getiren-rasim-arda-olu-bulundu",
    "https://www.haber7.com/dunya/haber/3684799-annesinin-yanindan-cocugunu-kacirma-tesebbusu-kamerada",
    "https://www.haber7.com/ulkede-bugun/haber/3684798-vali-canalp-makam-aracini-engelli-ve-yasli-vatandaslara-tahsis-etti",
-   "https://www.haber7.com/guncel/haber/3684800-hasan-akgunun-tutukluluk-hali-icin-devam-karari"
+   "https://www.haber7.com/guncel/haber/3684800-hasan-akgunun-tutukluluk-hali-icin-devam-karari",
+   "https://www.haber7.com/guncel/haber/3684800-son-dakika-hasan-akgunun-tutukluluk-hali-icin-devam-karari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684801-uluslararasi-ticarette-kadin-gucuyle-kalkinma-projesinin-son-duragi-mersin-oldu",
+   "https://www.haber7.com/otomobil/haber/3684802-indirimler-500-bin-lirayi-asti-sifir-otomobilde-yil-sonu-firsati"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,11 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "sırbistanın başkenti belgradda sanayi bölgesinde şiddetli patlama",
-  "doha dohuk ve tahran forumları yeni orta doğu mu",
-  "kayalıklardan düşerek yaralandı soğukta ölümle burun buruna geldi",
-  "ispartada refüje çarpan otomobil ters döndü 3 yaralı",
-  "kâbenin altın kapısı hâdimülharemeyn şerefi ve türk milletinin gurur duyacağı mirası",
   "vakfıkebirtonya kara yolunda heyelan",
   "emevi camiinde cuma namazı",
   "bingölde kış manzaraları gençler kayak takımlarıyla sokaklara çıktı",
@@ -4262,6 +4257,11 @@
   "murat ceylanın yerine survivor sunuculuğu için eski isim konuşuluyor",
   "ömer gedik kedileri için film arıyor",
   "hasan akgünün tutukluluk hali için devam kararı",
-  "uluslararası ticarette kadın gücüyle kalkınma projesinin son durağı mersin oldu"
+  "uluslararası ticarette kadın gücüyle kalkınma projesinin son durağı mersin oldu",
+  "indirimler 500 bin lirayı aştı sıfır otomobilde yıl sonu fırsatı",
+  "büyükçekmece belediye başkanı hasan akgünün tutukluluk haline devam kararı",
+  "volkswagen çinlilerle rekabet edebilmek için kendi çipini üretecek",
+  "beşiktaşta antony için ilk temas kuruldu",
+  "israil hapishanesinde uyuz hastalığına yakalanan ve tıbbi ihmale maruz kalan filistinli esir yaşamını yitirdi"
  ]
 }
