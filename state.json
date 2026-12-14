@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/ankarada-soguktan-korunmak-isteyen-culluk-kusu-ekmek-firinina-sigindi-h1590497",
-   "https://www.ensonhaber.com/bursada-16-yasindaki-genc-evinin-onunde-olu-bulundu-h1590498",
    "https://www.ensonhaber.com/beton-duvar-donemi-sona-erdi-yerine-gurultuyu-azaltan-agaclar-geliyor-h1590499",
    "https://www.ensonhaber.com/12-ilac-ve-bir-test-sgknin-geri-odeme-listesine-alindi-h1590500",
    "https://www.ensonhaber.com/besiktasta-son-15-gunde-yasananlar-batumdan-almanyaya-uzanan-zorlu-surec-h1590501",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinde-takdir-toplayan-goruntuler-h1590991",
    "https://www.ensonhaber.com/gumushanede-ayinin-agaca-surtunerek-sirtini-kasidigi-anlar-goruntulendi-h1590992",
    "https://www.ensonhaber.com/ingiliz-sas-askerlerine-afgan-sivilleri-infaz-sorusturmasi-fotograflar-15-yil-sonra-incele-h1590993",
-   "https://www.ensonhaber.com/asgari-ucreti-belirlemede-ikinci-toplanti-yarin-h1590994"
+   "https://www.ensonhaber.com/asgari-ucreti-belirlemede-ikinci-toplanti-yarin-h1590994",
+   "https://www.ensonhaber.com/evsiz-kaldi-pes-etmedi-cam-siselerden-3-katli-ev-insa-etti-h1590995",
+   "https://www.ensonhaber.com/fenerbahce-icin-dikkat-ceken-tahmin-ridvan-dilmen-bir-tik-daha-ileri-gidiyorum-diyerek-aci-h1590996"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3684188-vakfikebir-tonya-kara-yolunda-heyelan",
    "https://www.haber7.com/dunya/haber/3684191-abdde-dikkat-ceken-petrol-hareketliligi",
    "https://www.haber7.com/guncel/haber/3684190-emevi-camiinde-cuma-namazi",
    "https://www.haber7.com/guncel/haber/3684189-bingolde-kis-manzaralari-gencler-kayak-takimlariyla-sokaklara-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3684627-anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz",
    "https://www.haber7.com/seyahat/haber/3684628-erciyeste-hafta-sonu-yogunlugu-kayak-tutkunlari-ic-anadolunun-zirvesine-akin-etti",
    "https://www.haber7.com/dunya/haber/3684621-israilden-yeni-skandal-kudusteki-tarihi-musluman-mezarliginda-kazi",
-   "https://www.haber7.com/guncel/haber/3684635-yapay-zekada-kontrol-zamani-teknoloji-mi-insan-haklari-mi"
+   "https://www.haber7.com/guncel/haber/3684635-yapay-zekada-kontrol-zamani-teknoloji-mi-insan-haklari-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684638-tmsfden-satis-ilani"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2143,10 +2143,10 @@
    "https://www.mynet.com/magazin/masterchef-turkiye-de-kim-elendi-13-aralik-pazar-aksami-yarismaya-veda-eden-isim-belli-oldu-130100608917",
    "https://www.mynet.com/magazin/mabel-matiz-enis-arikan-a-yanit-verdi-gq-turkiye-kulisinde-yasananlari-tek-tek-anlatti-130100608929",
    "https://www.mynet.com/magazin/soray-uzun-dan-yurek-burkan-serhat-kilic-itirafi-130100608938",
-   "https://www.mynet.com/magazin/daha-17-30-bolum-fragmani-yayinlandi-izleyicilerden-reyting-dusecek-tepkisi-130100608941"
+   "https://www.mynet.com/magazin/daha-17-30-bolum-fragmani-yayinlandi-izleyicilerden-reyting-dusecek-tepkisi-130100608941",
+   "https://www.mynet.com/magazin/biran-damla-yilmaz-dan-halef-itirafi-ve-torpil-iddialarina-yanit-130100608947"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/turk-sanat-muziginin-aci-kaybi-unutulmaz-bestelere-imza-atan-erol-sayan-hayatini-kaybetti-1110866721.html",
    "https://anlatilaninotesi.com.tr/20261207/tanker-saldirilari-arz-endiselerini-artirdi-petrol-fiyatlari-yukseldi-1110866843.html",
    "https://anlatilaninotesi.com.tr/20261207/rusyadan-kievin-ilerleme-iddialarina-goruntulu-yalanlama-sanal-zaferler-1110867040.html",
    "https://anlatilaninotesi.com.tr/20261207/meb-karar-verdi-istanbulda-ingiliz-okulunun-ortaokul-kismi-kapatildi--1110867203.html",
@@ -2645,7 +2645,8 @@
    "https://anlatilaninotesi.com.tr/20261214/iran-kuveytteki-abd-ussune-saldiri-duzenledigini-duyurdu-1111009328.html",
    "https://anlatilaninotesi.com.tr/20261214/erdoganin-miamide-ilk-gorusmesi-gozler-trumpa-cevrildi-1111009459.html",
    "https://anlatilaninotesi.com.tr/20261214/belcikada-sira-disi-yilbasi-onlemi-genclere-ev-hapsi-verildi-1111009666.html",
-   "https://anlatilaninotesi.com.tr/20261214/lavrov-g20-zirvesi-icin-miamide-1111009882.html"
+   "https://anlatilaninotesi.com.tr/20261214/lavrov-g20-zirvesi-icin-miamide-1111009882.html",
+   "https://anlatilaninotesi.com.tr/20261214/rostec-genel-muduru-cemezov-su-57e-savas-ucaklarinin-yurt-disina-teslimatina-baslandi-1111010271.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2752,15 +2753,6 @@
   ]
  },
  "recent_titles": [
-  "milastaki sulak alan göçmen kuşları ağırlıyor",
-  "kış şartlarına karşı 10 maddelik tedbir planı devrede",
-  "daha 17 29 bölüm 2 fragman izle buna yüreğimiz dayanmaz",
-  "netanyahu dönemi sona ermesine trumptan çarpıcı yorum artık zamanı gelmişti",
-  "hollanda rotterdam limanındaki yangında sabotaj ihtimalini araştırıyor",
-  "makyajlı genesis g90 görücüye çıktı ön ızgara tamamen değişti",
-  "hurda otomobiline 4 hgs cezası geldi neye uğradığını şaşırdı",
-  "netanyahu iran halkına seslendi endişelenmeyin hiçbir yere gitmiyorum",
-  "boludaki 43lük depremde 1999 düzce detayı üşümezsoy balyozla vurulmuş gibi",
   "elazığda kar nedeniyle 19 köy yolu ulaşıma kapandı",
   "ilk satan o oldu netanyahu dönemi sona erdi trumptan olay ilk yorum",
   "tpaonun 72nci kuruluş yıl dönümü ankarada kutlandı",
@@ -4251,6 +4243,15 @@
   "yapay zekâda kontrol zamanı teknoloji mi insan hakları mı",
   "ticaret bakanlığı kasımda 604 firmaya dahilde işleme izin belgesi verdi",
   "asgari ücreti belirlemede ikinci toplantı yarın",
-  "evsiz kaldı pes etmedi cam şişelerden 3 katlı ev inşa etti"
+  "evsiz kaldı pes etmedi cam şişelerden 3 katlı ev inşa etti",
+  "tmsfden satış ilanı",
+  "bursada 2 işçi servisi kaza yaptı yaralılar var",
+  "yeni partide kaos istifalar kesilmiyor 30 vekilden özgür özel ve imamoğluna büyük şok",
+  "fenerbahçe için dikkat çeken tahmin rıdvan dilmen bir tık daha ileri gidiyorum diyerek açıkladı",
+  "cumhurbaşkanı erdoğan abdde görüşmelere başladı",
+  "brent petrol fiyatları yeni haftaya yükselerek başladı",
+  "biran damla yılmazdan halef itirafı ve torpil iddialarına yanıt",
+  "rostec genel müdürü çemezov su57e savaş uçaklarının yurt dışına teslimatına başlandı",
+  "vakıfbank dünya kulüpler şampiyonasında 5 kez şampiyon oldu"
  ]
 }
