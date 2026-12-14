@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gaziantepte-basibos-sokak-kopegi-dehseti-kulubedeki-kedileri-parcaladilar-h1590521",
-   "https://www.ensonhaber.com/antalyada-25-metrelik-olum-ucurumu-otomobildeki-2-kisi-kurtarildi-h1590522",
    "https://www.ensonhaber.com/sirbistandaki-patlamanin-yarattigi-hasar-havadan-goruntulendi-h1590523",
    "https://www.ensonhaber.com/burhanettin-durandan-israilin-suriyedeki-askeri-faaliyetlerine-kinama-h1590524",
    "https://www.ensonhaber.com/edirnede-17-kacak-gocmen-yakalandi-76406-h1590525",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/mecliste-butce-maratonunda-son-haftaya-girildi-h1591015",
    "https://www.ensonhaber.com/asenadan-esi-kani-kudulu-paylasim-kocam-da-kocam-h1591016",
    "https://www.ensonhaber.com/ineklerin-neden-ust-disleri-yok-iste-yaniti-h1591017",
-   "https://www.ensonhaber.com/abdullah-kigili-hayatini-kaybetti-h1591018"
+   "https://www.ensonhaber.com/abdullah-kigili-hayatini-kaybetti-h1591018",
+   "https://www.ensonhaber.com/azerbaycan-ile-ozbekistan-arasinda-zengezur-koridoruna-iliskin-mutabakat-zapti-imzalandi-h1591019",
+   "https://www.ensonhaber.com/tmsf-reyap-istanbul-hastanesini-700-milyon-liraya-satisa-cikardi-h1591020"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684212-fenerbahce-yollarini-ayirmisti-dirk-kuyt-ilk-macinda-tarihe-gecti",
    "https://www.haber7.com/dunya/haber/3684213-brezilyada-kamyonun-kabini-dorsesinden-ayrilarak-one-devrildi",
    "https://www.haber7.com/dunya/haber/3684214-ingiliz-mahkemesinden-fetocu-akin-ipeke-agir-darbe-turkiye-lehine-karar",
    "https://www.haber7.com/dunya/haber/3684216-abdde-camiyi-korurken-sehit-olan-21-yasindaki-gencin-kimligi-belli-oldu",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684654-dolar-ve-euro-haftaya-nasil-basladi-iste-guncel-fiyatlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684655-asgari-ucret-zammi-oncesi-kritik-surec-tum-turkiyede-ekipler-sahaya-indi",
    "https://www.haber7.com/guncel/haber/3684656-kar-ve-tipi-nedeniyle-42-yerlesim-yeri-ulasima-kapandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684657-dunya-372-trilyon-dolar-borclu-simdi-kim-dusunsun"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684657-dunya-372-trilyon-dolar-borclu-simdi-kim-dusunsun",
+   "https://www.haber7.com/guncel/haber/3684626-son-dakika-kucukcekmecede-12-katli-binada-yangin-mahsur-kalan-30-kisi-kurtarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2753,13 +2753,6 @@
   ]
  },
  "recent_titles": [
-  "susurluk ve gönen çaylarını kirleten tesislere 105 milyon lira ceza",
-  "izmirde zehrayı öldüren eşinin cezası bozuldu",
-  "cumhurbaşkanı erdoğan türk dünyasıyla ilişkilerimizde yeni sayfalar açtık",
-  "içişleri bakanlığı ile spk arasında finansal okuryazarlık protokolü imzalandı",
-  "göbbler istif makinelerinde ithalata bağımlılığı yerli mühendislikle azaltmayı hedefliyor",
-  "öğretmenlerin mazeret tayin başvuruları 21 aralıkta başlıyor",
-  "elazığda hayvanlarını beslemeye gitti bir daha haber alınamadı yüzlerce ekip sahada",
   "ingilterede tüm sokağı satışa çıkardılar yıllık 12 milyon lira kira getirisi",
   "hgs geçiş ihlallerinde sms dönemi yeni ödeme sistemi geliyor",
   "fransız uzman pele kiev müzakereleri üç nedenle reddetti avrupa ekonomik olarak tükendi",
@@ -4252,6 +4245,13 @@
   "asenadan eşi kani kudulu paylaşım kocam da kocam",
   "ineklerin neden üst dişleri yok işte yanıtı",
   "abdullah kiğılı hayatını kaybetti",
-  "azerbaycan ile özbekistan arasında zengezur koridoruna ilişkin mutabakat zaptı imzalandı"
+  "azerbaycan ile özbekistan arasında zengezur koridoruna ilişkin mutabakat zaptı imzalandı",
+  "son dakika küçükçekmecede 12 katlı binada yangın mahsur kalan 30 kişi kurtarıldı",
+  "erdoğanın yakın korumasıydı muhsin kösenin yeni görevi sonrası ilk dikkat çeken kare",
+  "borsa güne yükselişle başladı",
+  "ingiliz ordusuna afganistan soruşturması 10 bin fotoğraf ilk kez incelenecek",
+  "abdullah kiğılı kimdir neden vefat etti kaç yaşındaydı",
+  "türkiyenin en soğuk yerleri belli oldu listenin başındaki kent eksi 205 derece",
+  "tmsf reyap istanbul hastanesini 700 milyon liraya satışa çıkardı"
  ]
 }
