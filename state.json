@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bitliste-kar-yagisi-yeniden-basladi-303-koy-yolu-ulasima-kapandi-h1590494",
-   "https://www.ensonhaber.com/aydindaki-koy-turkiye-mozaigine-donustu-67-ilden-982-kisi-yasiyor-h1590495",
-   "https://www.ensonhaber.com/manisada-tren-garinda-erkek-cesedi-bulundu-h1590496",
    "https://www.ensonhaber.com/ankarada-soguktan-korunmak-isteyen-culluk-kusu-ekmek-firinina-sigindi-h1590497",
    "https://www.ensonhaber.com/bursada-16-yasindaki-genc-evinin-onunde-olu-bulundu-h1590498",
    "https://www.ensonhaber.com/beton-duvar-donemi-sona-erdi-yerine-gurultuyu-azaltan-agaclar-geliyor-h1590499",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/gazzede-dondurucu-yagmur-altinda-titreyen-kucuk-kiz-oyuncagini-hic-birakmadi-h1590988",
    "https://www.ensonhaber.com/bursada-servis-araci-sarampole-yuvarlandi-h1590989",
    "https://www.ensonhaber.com/diyarbakirda-yogun-sis-nedeniyle-gorus-mesafesi-azaldi-h1590990",
-   "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinde-takdir-toplayan-goruntuler-h1590991"
+   "https://www.ensonhaber.com/fenerbahce-trabzonspor-derbisinde-takdir-toplayan-goruntuler-h1590991",
+   "https://www.ensonhaber.com/gumushanede-ayinin-agaca-surtunerek-sirtini-kasidigi-anlar-goruntulendi-h1590992",
+   "https://www.ensonhaber.com/ingiliz-sas-askerlerine-afgan-sivilleri-infaz-sorusturmasi-fotograflar-15-yil-sonra-incele-h1590993",
+   "https://www.ensonhaber.com/asgari-ucreti-belirlemede-ikinci-toplanti-yarin-h1590994"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684187-kabenin-altin-kapisi-hadimul-haremeyn-serefi-ve-turk-milletinin-gurur-duyacagi-mirasi",
    "https://www.haber7.com/3sayfa/haber/3684188-vakfikebir-tonya-kara-yolunda-heyelan",
    "https://www.haber7.com/dunya/haber/3684191-abdde-dikkat-ceken-petrol-hareketliligi",
    "https://www.haber7.com/guncel/haber/3684190-emevi-camiinde-cuma-namazi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684626-son-dakika-istanbulda-10-katli-binada-yangin-mahsur-kalanlar-var",
    "https://www.haber7.com/teknoloji/haber/3684627-anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz",
    "https://www.haber7.com/seyahat/haber/3684628-erciyeste-hafta-sonu-yogunlugu-kayak-tutkunlari-ic-anadolunun-zirvesine-akin-etti",
-   "https://www.haber7.com/dunya/haber/3684621-israilden-yeni-skandal-kudusteki-tarihi-musluman-mezarliginda-kazi"
+   "https://www.haber7.com/dunya/haber/3684621-israilden-yeni-skandal-kudusteki-tarihi-musluman-mezarliginda-kazi",
+   "https://www.haber7.com/guncel/haber/3684635-yapay-zekada-kontrol-zamani-teknoloji-mi-insan-haklari-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2752,10 +2752,6 @@
   ]
  },
  "recent_titles": [
-  "aydın için kuvvetli yağış uyarısı",
-  "turkuaz kart teslim töreninde bakanlardan peş peşe açıklamalar",
-  "fitchten türkiye için 3 yıllık tahmin",
-  "sarıyerdeki bir sokakta çökme bölgeye ekipler sevk edildi",
   "milastaki sulak alan göçmen kuşları ağırlıyor",
   "kış şartlarına karşı 10 maddelik tedbir planı devrede",
   "daha 17 29 bölüm 2 fragman izle buna yüreğimiz dayanmaz",
@@ -4251,6 +4247,10 @@
   "lavrov g20 zirvesi için miamide",
   "fenerbahçetrabzonspor derbisinde takdir toplayan görüntüler",
   "gümüşhanede ayının ağaca sürtünerek sırtını kaşıdığı anlar görüntülendi",
-  "ingiliz sas askerlerine afgan sivilleri infaz soruşturması fotoğraflar 15 yıl sonra incelenecek"
+  "ingiliz sas askerlerine afgan sivilleri infaz soruşturması fotoğraflar 15 yıl sonra incelenecek",
+  "yapay zekâda kontrol zamanı teknoloji mi insan hakları mı",
+  "ticaret bakanlığı kasımda 604 firmaya dahilde işleme izin belgesi verdi",
+  "asgari ücreti belirlemede ikinci toplantı yarın",
+  "evsiz kaldı pes etmedi cam şişelerden 3 katlı ev inşa etti"
  ]
 }
