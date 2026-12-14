@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-beni-tanidin-mi-dedi-silahla-yaralayarak-kacti-h1590764",
-   "https://www.ensonhaber.com/adanada-camide-hirsizlik-girisimi-kamerada-h1590765",
    "https://www.ensonhaber.com/gazzede-can-kaybi-74-bin-893e-yukseldi-h1590766",
    "https://www.ensonhaber.com/uzmanlardan-suruculere-kis-lastigi-ve-yol-durumu-uyarisi-h1590767",
    "https://www.ensonhaber.com/kutahyada-kazada-agir-yaralanan-surucu-6-ay-sonra-hayatini-kaybetti-h1590768",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/boeing-washington-eyaletinde-835-kisiyi-isten-cikaracak-h1591259",
    "https://www.ensonhaber.com/kastamonuda-heyelan-yolun-yarisi-denize-kaydi-h1591260",
    "https://www.ensonhaber.com/tiago-djalodan-gaziantep-fk-maci-aciklamasi-h1591261",
-   "https://www.ensonhaber.com/konyada-bicakli-kavgada-2-kisi-oldu-3-tutuklama-h1591262"
+   "https://www.ensonhaber.com/konyada-bicakli-kavgada-2-kisi-oldu-3-tutuklama-h1591262",
+   "https://www.ensonhaber.com/merzden-rusyaya-ukraynadaki-savasi-sona-erdirme-cagrisi-h1591263",
+   "https://www.ensonhaber.com/aydinda-otomobilde-150-kilo-uyusturucu-bulundu-h1591264"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684441-nigdede-bir-apartmanin-istinat-duvari-coktu",
    "https://www.haber7.com/dunya/haber/3684443-pentagon-9-ufo-belgelerini-yayinladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684444-turkiyenin-petrol-ithalati-ekimde-yuzde-370-azaldi",
    "https://www.haber7.com/dunya/haber/3684445-eisenkotun-secilmesinin-ardindan-israillilerden-mescid-i-aksaya-ilk-baskin",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3684889-kimse-karamsarliga-dusmesin-diyen-volkan-demirelden-transfer-aciklamasi",
    "https://www.haber7.com/guncel/haber/3684890-yanan-elektrik-kablosunun-dumanindan-zehirlenerek-oldu",
    "https://www.haber7.com/guncel/haber/3684848-son-dakika-cumhurbaskani-erdogan-ile-trump-gorustu",
-   "https://www.haber7.com/guncel/haber/3684848-son-dakika-erdogan-ile-trump-gorustu-canli-yayinda-f-35-anlasmasini-duyurdu"
+   "https://www.haber7.com/guncel/haber/3684848-son-dakika-erdogan-ile-trump-gorustu-canli-yayinda-f-35-anlasmasini-duyurdu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3684761-akcaabat-4-asliye-hukuk-mahkemesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/kuba-hava-sahasini-ihlal-eden-kanadali-pilot-abdde-kayip-diaz-canel-acik-bir-karsi-devrimci-1110884295.html",
    "https://anlatilaninotesi.com.tr/20261208/rusyadan-nato-genel-sekreteri-rutteye-sert-yanit-kuyruklu-yalan-soyluyor-1110884502.html",
    "https://anlatilaninotesi.com.tr/20261208/rusya-savunma-bakanligi-ukrayna-ordusu-son-bir-gunde-1085-asker-ve-6-zirhli-arac-kaybetti-1110885080.html",
    "https://anlatilaninotesi.com.tr/20261208/belcikada-sira-disi-firar-kizinin-kiyafetlerini-giyerek-cezaevinden-kacti-1110884817.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261214/bati-serianin-kuzeyinde-insanlik-drami-binlerce-filistinli-uc-yildir-yasam-mucadelesi-veriyor-1111028873.html",
    "https://anlatilaninotesi.com.tr/20261214/eisenkot-trumpla-gorusmeye-gitmeden-ilk-guvenlik-kabinesini-toplayacak-1111030615.html",
    "https://anlatilaninotesi.com.tr/20261214/musta-lisansli-depoda-13-bin-ton-urun-eksik-cikmisti-2-kisi-daha-tutuklandi-1111030839.html",
-   "https://anlatilaninotesi.com.tr/20261214/oguz-murat-aci-davasinda-ara-karar-bulent-cihantimur-ve-2-sanigin-adli-kontrolu-kaldirildi-1111030951.html"
+   "https://anlatilaninotesi.com.tr/20261214/oguz-murat-aci-davasinda-ara-karar-bulent-cihantimur-ve-2-sanigin-adli-kontrolu-kaldirildi-1111030951.html",
+   "https://anlatilaninotesi.com.tr/20261215/trump-f-35ler-konusunda-anlastik-diyebiliriz-1111031391.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,11 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "muudda 2026nın en çok dinlenen şarkıları belli oldu",
-  "2 ligde tsubasa golü atıldı izleyenler gözlerine inanamadı",
-  "hayaller görme engellilerin dokunuşlarında şekillendi",
-  "istanbulda haraç için oto galeriyi kurşunlayıp dönerciyi kundaklamaya çalıştılar 4 gözaltı",
-  "mersinde metruk evden alevler yükseldi",
   "afyonkarahisarda yürekli ısıtan duyarlı davranış",
   "yılın en yoğun meteor yağmuru hafta sonu zirve yapacak türkiyeden görülebilecek mi",
   "durmuşun rotası bu hafta birminghamı gösteriyor",
@@ -4262,6 +4257,11 @@
   "kastamonuda heyelan yolun yarısı denize kaydı",
   "tiago djalodan gaziantep fk maçı açıklaması",
   "konyada bıçaklı kavgada 2 kişi öldü 3 tutuklama",
-  "merzden rusyaya ukraynadaki savaşı sona erdirme çağrısı"
+  "merzden rusyaya ukraynadaki savaşı sona erdirme çağrısı",
+  "akçaabat 4 asliye hukuk mahkemesi",
+  "çumra 1 asliye hukuk mahkemesi hakimliği",
+  "besni tapu müdürlüğü",
+  "aydında otomobilde 150 kilogram uyuşturucu bulundu",
+  "trump f35ler konusunda anlaştık diyebiliriz"
  ]
 }
