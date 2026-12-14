@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/cumhurbaskani-erdogan-suudi-arabistan-savunma-bakani-el-suudu-kabul-etti-h1590557",
    "https://www.ensonhaber.com/antalyada-siddetli-yagislarda-mahsur-kalan-araclar-kurtarildi-h1590558",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-istanbul-bolgesel-guvenlik-forumu-katilimcilarini-agirladi-h1590559",
    "https://www.ensonhaber.com/disisleri-bakanligi-israilin-gazze-seridine-saldirilarini-kiniyoruz-h1590560",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/hurmuz-bogazinda-3-tanker-mayina-carpti-h1591051",
    "https://www.ensonhaber.com/siber-suclarla-mucadele-operasyonlarinda-130-supheli-tutuklandi-h1591053",
    "https://www.ensonhaber.com/adanada-elektrikli-bisiklet-hirsizindan-pes-dedirten-itiraf-gorunce-dayanamadim-h1591052",
-   "https://www.ensonhaber.com/konyada-kiyafetlere-emdirilerek-ulkeye-sokulan-uyusturucu-maddeler-yakalandi-h1591054"
+   "https://www.ensonhaber.com/konyada-kiyafetlere-emdirilerek-ulkeye-sokulan-uyusturucu-maddeler-yakalandi-h1591054",
+   "https://www.ensonhaber.com/yesil-sahalarda-bunu-da-gorduk-hakem-futbolcuya-kalemle-saldirdi-h1591055"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684247-istanbulda-ulasim-agi-genisliyor-bakan-uraloglundan-onemli-aciklamalar",
-   "https://www.haber7.com/dunya/haber/3684248-abdde-sahte-pilot-kimligiyle-245-kez-ucretsiz-ucan-dolandiriciya-hapis-cezasi",
-   "https://spor.haber7.com/super-lig/haber/3684249-super-ligde-gunun-ilk-maci-erzurumspor-fk-kasimpasa-canli",
    "https://spor.haber7.com/super-lig/haber/3684250-fenerbahce-ile-trabzonspor-arasinda-140-randevu",
    "https://www.haber7.com/guncel/haber/3684251-otobuse-kartopu-sakasi-soforu-hastanelik-etti-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3684252-koyde-korkutan-hareketlilik-6-ev-bosaltildi-cok-sayida-ekip-bolgede",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684690-2-kisinin-olumune-neden-olmustu-korkunc-kazada-soke-eden-detay",
    "https://www.haber7.com/sivas/3684689-sivasta-ahiri-uretim-merkezine-cevirdi-eksi-20-derecede-istiridye-mantari-yetistiriyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684691-borsada-kritik-viraj-10-bin-600un-altinda-tehlike-uzerinde-yukselis-var",
-   "https://www.haber7.com/otomobil/haber/3684692-hyundai-bayonun-seri-uretimi-izmitte-basladi"
+   "https://www.haber7.com/otomobil/haber/3684692-hyundai-bayonun-seri-uretimi-izmitte-basladi",
+   "https://www.haber7.com/guncel/haber/3684693-ozel-okulda-1-milyar-liralik-senet-skandali-velilerin-hayati-kabusa-dondu",
+   "https://www.haber7.com/dunya/haber/3684694-trumptan-g20-zirvesinde-putin-uyarisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684695-serbest-bolgelerden-11-ayda-ihracat-rekoru"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2146,10 +2146,10 @@
    "https://www.mynet.com/magazin/daha-17-30-bolum-fragmani-yayinlandi-izleyicilerden-reyting-dusecek-tepkisi-130100608941",
    "https://www.mynet.com/magazin/biran-damla-yilmaz-dan-halef-itirafi-ve-torpil-iddialarina-yanit-130100608947",
    "https://www.mynet.com/magazin/susuz-yaz-3-bolum-fragmani-x-twitter-engeline-takildi-seyirciden-tepki-yagdi-130100608950",
-   "https://www.mynet.com/magazin/uzak-sehir-77-bolum-3-tanitimi-yayinlandi-seyirciden-sadakat-tepkisi-130100608953"
+   "https://www.mynet.com/magazin/uzak-sehir-77-bolum-3-tanitimi-yayinlandi-seyirciden-sadakat-tepkisi-130100608953",
+   "https://www.mynet.com/magazin/13-aralik-reyting-sonuclari-omur-usta-daha-17-ve-teskilat-yarisinda-kazanan-belli-oldu-130100608956"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/teknoloji-devleri-neden-acil-sifreleme-cagrisi-yapti-1110868513.html",
    "https://anlatilaninotesi.com.tr/20261207/yok-duyurdu-ogrenci-affinda-yeni-duzenleme-1110869302.html",
    "https://anlatilaninotesi.com.tr/20261207/cumhurbaskani-erdogan-surecin-ilerletilmesine-buyuk-onem-veriyoruz-1110869819.html",
    "https://anlatilaninotesi.com.tr/20261207/yunanistan-ve-bahreyn-duyurdu-20den-ulkenin-katilimiyla-deniz-guvenligi-icin-yeni-olusum-1110869119.html",
@@ -2648,7 +2648,8 @@
    "https://anlatilaninotesi.com.tr/20261214/dmitriyevden-abdye-yatirim-ve-normallesme-mesaji-1111012119.html",
    "https://anlatilaninotesi.com.tr/20261214/sosyal-medyada-makyaj-videolari-paylasan-kadin-tazminatindan-oldu-1111012385.html",
    "https://anlatilaninotesi.com.tr/20261214/ticaret-bakanligindan-asgari-ucret-uyarisi-fiyat-artislarina-dikkat-1111012235.html",
-   "https://anlatilaninotesi.com.tr/20261214/ogrencilere-ulasim-destegi-artirildi-2027de-tek-yon-icin-3-bin-tl-odenecek-1111012823.html"
+   "https://anlatilaninotesi.com.tr/20261214/ogrencilere-ulasim-destegi-artirildi-2027de-tek-yon-icin-3-bin-tl-odenecek-1111012823.html",
+   "https://anlatilaninotesi.com.tr/20261214/chpli-omer-fethi-gurer-lisansli-depoculuk-tmo-uzerinden-para-kazandiran-bir-sisteme-donusmus-1111013228.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2755,13 +2756,6 @@
   ]
  },
  "recent_titles": [
-  "mevlüt imamoğluna tutuklama talebi",
-  "singapur hava yolları uçağı kahve makinesinden çıkan duman nedeniyle istanbula acil iniş yaptı",
-  "rus askeri analist kaliningradın savunması oreşnik ve iskenderm sistemleriyle güçlendirilebilir",
-  "tuzu eritip elektrik ürettiler faturalara yansıyacak",
-  "gazzede kış fırtınaları çadırları su bastı 11 günlük bebek soğuktan hayatını kaybetti",
-  "1 lig ekibi kar altında antrenman yaptı",
-  "fransada hükümete karşı sunulan gensoru önergeleri reddedildi",
   "çaykur rizesporun eski başkanı hayatını kaybetti",
   "beyşehir gölünde buz kırıldı suya düşen kadın hayatını kaybetti",
   "nissandan 14 milyar dolarlık hamle",
@@ -4254,6 +4248,13 @@
   "öğrencilere ulaşım desteği artırıldı 2027de tek yön için 3 bin tl ödenecek",
   "hyundai bayonun seri üretimi izmitte başladı",
   "özel okulda 1 milyar liralık senet skandalı velilerin hayatı kabusa döndü",
-  "trumptan g20 zirvesinde putin uyarısı"
+  "trumptan g20 zirvesinde putin uyarısı",
+  "serbest bölgelerden 11 ayda ihracat rekoru",
+  "istanbuldaki hastane 700 milyon tlye satılıyor ihale takvimi belli oldu",
+  "yeşil sahalarda bunu da gördük hakem futbolcuya kalemle saldırdı",
+  "merriamwebster sözlüğü 2026 yılının kelimesini agency olarak belirledi",
+  "kocaelide doğan leylek atlas 10 bin 133 kilometre katetti",
+  "13 aralık reyting sonuçları ömür usta daha 17 ve teşkilat yarışında kazanan belli oldu",
+  "chpli ömer fethi gürer lisanslı depoculuk tmo üzerinden para kazandıran bir sisteme dönüşmüş"
  ]
 }
