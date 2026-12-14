@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eskisehir-anadolu-spor-faaliyetleri-kulubu-baskani-taylan-sahin-vefat-etti-h1590596",
-   "https://www.ensonhaber.com/alp-aksoy-adanada-formula-tutkunlariyla-bulustu-h1590597",
    "https://www.ensonhaber.com/boluda-pazarin-en-kucuk-tezgahtari-okul-harcligini-alin-teriyle-kazaniyor-h1590598",
    "https://www.ensonhaber.com/samsunspor-alanyaspor-karsisinda-galip-geldi-h1590599",
    "https://www.ensonhaber.com/bahcesehir-koleji-tofasi-maglup-etti-15815-h1590600",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/osmaniyede-kaza-yapan-kadin-polislere-hakaret-etti-h1591090",
    "https://www.ensonhaber.com/galatasaray-victor-osimhen-icin-kararini-verdi-kapilar-kapandi-risk-alinmayacak-h1591091",
    "https://www.ensonhaber.com/yilbasi-agaci-suslemek-caiz-mi-gunah-midir-dinimizde-cam-agaci-suslemek-h1591092",
-   "https://www.ensonhaber.com/bursada-tiktok-fenomenine-300-kisi-dava-acti-h1591093"
+   "https://www.ensonhaber.com/bursada-tiktok-fenomenine-300-kisi-dava-acti-h1591093",
+   "https://www.ensonhaber.com/2027de-finans-sektorunden-10-beklenti-h1591094",
+   "https://www.ensonhaber.com/bursada-hareket-halindeki-otomobilin-camini-sildi-ceza-aldi-h1591095"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3684288-durmusun-rotasi-bu-hafta-birminghami-gosteriyor",
    "https://www.haber7.com/guncel/haber/3684289-konyanin-essiz-guzellikleri-objektiflere-yansidi-kazananlar-belli-oldu",
    "https://www.haber7.com/guncel/haber/3684290-kazakistanin-35-yillik-basari-hikayesi-turkiye-ile-yeni-35-yillik-vizyonuna-hazirlaniyor",
    "https://www.haber7.com/guncel/haber/3684292-imam-ile-ozel-gereksinimli-alimin-ic-isitan-goruntuleri-40-gunluk-ozlem-sona-erdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yerel-yonetimler/haber/3684728-esenlerde-dev-semaver-kuruldu-dunya-cay-gunune-yogun-ilgi",
    "https://www.haber7.com/yasam/haber/3684727-musta-karin-temizlenmesini-istemeyen-cocuklarin-talebi-yurekleri-isitti",
    "https://www.haber7.com/konya/3684730-konyada-kanli-kavga-2-kisi-hayatini-kaybetti",
-   "https://www.haber7.com/dunya/haber/3684731-israil-kabinesi-7-ekim-saldirisiyla-ilgili-sorusturma-baslatmayi-kabul-etti"
+   "https://www.haber7.com/dunya/haber/3684731-israil-kabinesi-7-ekim-saldirisiyla-ilgili-sorusturma-baslatmayi-kabul-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684732-muratbeye-uluslararasi-arenada-bir-odul-daha"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2757,13 +2757,6 @@
   ]
  },
  "recent_titles": [
-  "sivas merkezli 11 ilde dolandırıcılık operasyonu 49 gözaltı",
-  "aydında 218 kilo uyuşturucuyla yakalanan şüpheliler tutuklandı",
-  "zaharova rusyaya yönelik yeni yaptırım kararı ab ülkelerine zarar verir",
-  "aksaray icra dairesi müdürlüğü",
-  "abdde islam merkezine silahlı saldırı çok sayıda yaralı var",
-  "elazığ sulh hukuk mahkemeleri satış memurluğu",
-  "nurdağı 2 asliye hukuk mahkemesi hakimliği",
   "ünye belediye başkanlığı",
   "mehmet sevigenden özgür özel çıkışı buna devleti mi teslim edeceğim",
   "besnik hasiden oyuncusuna çok sinirlendim bir dahaki maç olmayacak",
@@ -4256,6 +4249,13 @@
   "israil kabinesi 7 ekim saldırısıyla ilgili soruşturma başlatmayı kabul etti",
   "bursada tiktok fenomenine 300 kişi dava açtı",
   "2027de finans sektöründen 10 beklenti",
-  "eisenkotun seçim vaadiydi 7 ekim için devlet soruşturma komisyonu kuruldu"
+  "eisenkotun seçim vaadiydi 7 ekim için devlet soruşturma komisyonu kuruldu",
+  "muratbeye uluslararası arenada bir ödül daha",
+  "israilden 7 ekim kararı yeni kabine kabul etti soruşturma açılacak",
+  "15 bin öğretmen adayı için başvurular sona eriyor",
+  "fındık ihracatı 11 ayda 25 milyar doları aştı",
+  "her gün 1 yudum için ömrü uzatıyor tepeden tırnağa yeniliyor",
+  "öğrencilere ulaşım müjdesi destek tutarı artırıldı bakan göktaş duyurdu",
+  "bursada hareket halindeki otomobilin camını sildi ceza aldı"
  ]
 }
