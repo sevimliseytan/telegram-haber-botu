@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/erzurumda-70-yasindaki-adam-ormanlik-alanda-olu-bulundu-h1590671",
-   "https://www.ensonhaber.com/karabukte-trafik-ve-asayis-denetimi-280-bin-liralik-ceza-h1590672",
-   "https://www.ensonhaber.com/tel-avivde-karsit-gosteriler-eisenkot-ve-netanyahu-yanlilari-meydanlarda-h1590673",
    "https://www.ensonhaber.com/bakan-fidan-dis-politikamiz-ulkemizin-etkisini-ve-agirligini-artirdi-h1590674",
    "https://www.ensonhaber.com/bursada-5-katli-apartmanin-3uncu-kati-alevlere-teslim-oldu-h1590675",
    "https://www.ensonhaber.com/eskisehirde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakima-alindi-h1590676",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/nigdede-2-ciragini-dovmekle-suclanan-berber-2-ay-sonra-tahliye-oldu-h1591166",
    "https://www.ensonhaber.com/nigdede-ciraklarini-doven-sahis-tahliye-edildi-h1591167",
    "https://www.ensonhaber.com/bursadaki-capraz-cayinda-kadin-cesedi-bulundu-h1591168",
-   "https://www.ensonhaber.com/zonguldakta-balik-tutarken-oldu-h1591169"
+   "https://www.ensonhaber.com/zonguldakta-balik-tutarken-oldu-h1591169",
+   "https://www.ensonhaber.com/danimarka-abye-rusya-vatandaslarina-turist-vizesi-verilmemesi-cagrisi-yapti-h1591170",
+   "https://www.ensonhaber.com/ekimde-tavuk-eti-azaldi-yumurta-uretimi-artti-h1591171",
+   "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-oldu-h1591172"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684355-imam-hatip-okullari-icin-100-kisi-10-masada-100-proje-fikri-gelistirdi",
    "https://spor.haber7.com/basketbol/haber/3684356-pota-derbisinde-kazanan-anadolu-efes-21-sayi-fark-atti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684357-zirve-yarisinda-bir-darbe-daha-6-gollu-dev-macta-kazanan-yok",
    "https://www.haber7.com/guncel/haber/3684358-mekke-ittifakindan-libya-ve-gazzeye-turkiyenin-kuresel-etki-alani-genisliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/mersin/3684808-mersinde-kaybolan-14-yasindaki-emineden-2-gundur-haber-yok",
    "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
    "https://www.haber7.com/teknoloji/haber/3684810-2027de-en-cok-resmi-izin-kullanacak-ulkeler-aciklandi-turkiyenin-kac-gunu-var",
-   "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada"
+   "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
+   "https://www.haber7.com/guncel/haber/3684796-cep-herkulunu-turkiyeye-kaciran-isimdi-40-yil-sonra-ayni-gun-kahreden-tesaduf"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,13 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "tolun f geriye döndü hedefi tam isabetle vurdu",
-  "cumhurbaşkanı erdoğan yarın abdye gidiyor gündemde f35 ve caatsa var",
-  "fatih tekke içini döktü trabzonda sel olsa benden biliyorlar",
-  "kayseride kayalıklardan düşerek donma tehlikesi geçiren şahsı ekipler kurtardı",
-  "fatih tekke içini döktü haksızlık yapıldı hala devam ediyorlar",
-  "şanlıurfada 20 yıl hapisle aranan şahıs estetik yaptırırken yakalandı",
-  "üniversiteyi bitirip köyüne döndü dedesinin incir mirasını markalaştırdı",
   "türkiyede bir ilk f16dan atış yapıldı geriye döndü hedefi imha etti",
   "bilecikte uyuşturucu operasyonu",
   "bursada sobaya dökülen yağ patlamaya neden oldu",
@@ -4262,6 +4255,13 @@
   "rusyadan ateşkes açıklaması",
   "zonguldakta balık tutarken öldü",
   "danimarka abye rusya vatandaşlarına turist vizesi verilmemesi çağrısı yaptı",
-  "ekimde tavuk eti azaldı yumurta üretimi arttı"
+  "ekimde tavuk eti azaldı yumurta üretimi arttı",
+  "cep herkülünü türkiyeye kaçıran isimdi 40 yıl sonra aynı gün kahreden tesadüf",
+  "kelechi iheanacho 1 ligde güle oynaya gol atıyor",
+  "dünyaya ihraç ediliyordu bir zamanların gözde mesleği yok olma tehlikesinde",
+  "kırıkkalede yeni yol hizmete açıldı yıllık 118 milyon liralık tasarruf sağlayacak",
+  "doğalgaz kesintisi karsı etkiledi valilikten beklenen açıklama geldi",
+  "çapraz çayında kadın cesedi bulundu detaylar kahretti",
+  "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş öldü"
  ]
 }
