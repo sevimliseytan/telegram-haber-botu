@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbulda-5-katli-binanin-balkonu-coktu-bina-tahliye-edildi-h1590662",
    "https://www.ensonhaber.com/orduda-bir-vatandas-dusen-kisiyi-kurtarmak-isterken-ayagini-kirdi-h1590663",
    "https://www.ensonhaber.com/ingiliz-basini-trump-zelenskyden-moskovaya-gitmesini-istedi-h1590664",
    "https://www.ensonhaber.com/hatayda-balik-tutmak-icin-evden-cikti-3-gun-sonra-yarali-halde-bulundu-h1590665",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/besiktasta-antony-icin-ilk-temas-kuruldu-h1591157",
    "https://www.ensonhaber.com/israil-hapishanesinde-uyuz-hastaligina-yakalanan-ve-tibbi-ihmale-maruz-kalan-filistinli-es-h1591158",
    "https://www.ensonhaber.com/rusya-savunma-bakanligi-ukrayna-ile-ateskes-ilan-edildi-h1591159",
-   "https://www.ensonhaber.com/milli-istihbarat-akademisinden-kuantum-tehdidine-karsi-uc-asamali-gecis-onerisi-h1591160"
+   "https://www.ensonhaber.com/milli-istihbarat-akademisinden-kuantum-tehdidine-karsi-uc-asamali-gecis-onerisi-h1591160",
+   "https://www.ensonhaber.com/ingilterede-sirketler-siber-saldirilarin-hedefinde-h1591162"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684351-bakan-ciftciden-vefa-ziyareti-sehit-ailesine-duygulandiran-mesaj",
-   "https://www.haber7.com/guncel/haber/3684352-hulusi-akar-ankara-kitap-fuarinda-kitapseverlerle-bulustu",
-   "https://www.haber7.com/guncel/haber/3684353-afyonkarahisarli-stklardan-tarihi-birliktelik-afyonkarahisar-konfederasyonu-kuruldu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684354-6-eksikli-barcelona-deplasmanda-gol-yagdirdi",
    "https://www.haber7.com/guncel/haber/3684355-imam-hatip-okullari-icin-100-kisi-10-masada-100-proje-fikri-gelistirdi",
    "https://spor.haber7.com/basketbol/haber/3684356-pota-derbisinde-kazanan-anadolu-efes-21-sayi-fark-atti",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684805-icra-ihalesinde-akilalmaz-teklif-12-milyonluk-fiat-dobloya-tam-63-milyon-lira-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684658-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
    "https://www.haber7.com/dunya/haber/3684806-son-dakika-moskova-duyurdu-ukrayna-ile-ateskes-ilan-edildi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684807-juventusta-kenan-yildiz-aylar-sonra-kadroda"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3684807-juventusta-kenan-yildiz-aylar-sonra-kadroda",
+   "https://www.haber7.com/mersin/3684808-mersinde-kaybolan-14-yasindaki-emineden-2-gundur-haber-yok",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
+   "https://www.haber7.com/teknoloji/haber/3684810-2027de-en-cok-resmi-izin-kullanacak-ulkeler-aciklandi-turkiyenin-kac-gunu-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "izmirde evde 103 bin 423 sentetik hap ele geçirildi",
-  "sarıyerde seyir halindeki araçta kanlı hesaplaşma 1 ölü",
-  "yargıtaydan emsal karar tek başına tatile gitmek boşanma sebebi mi",
   "israilden kudüs ekmeğine engel",
   "muradiye şelalesinde kış masalı kar ve buzun buluştuğu eşsiz manzara",
   "muşta tehlikeli kayak otomobilin arkasına halatla tutunup kaydılar",
@@ -4262,6 +4259,9 @@
   "mersinde kaybolan 14 yaşındaki emineden 2 gündür haber yok",
   "juventusta kenan yıldız aylar sonra kadroda",
   "opecin günlük ham petrol üretimi kasımda 447 bin varil arttı",
-  "millî istihbarat akademisinden kuantum tehdidine karşı üç aşamalı geçiş önerisi"
+  "millî istihbarat akademisinden kuantum tehdidine karşı üç aşamalı geçiş önerisi",
+  "2027de en çok resmi izin kullanacak ülkeler açıklandı türkiyenin kaç günü var",
+  "ingilterede şirketler siber saldırıların hedefinde",
+  "naim süleymanoğlunun türkiyeye gelişini organize eden rasim arda evinde ölü bulundu"
  ]
 }
