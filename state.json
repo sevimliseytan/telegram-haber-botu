@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/muglada-aralik-ayinda-bahar-havasi-h1590566",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-selman-telefonda-gorustu-h1590567",
    "https://www.ensonhaber.com/euroleague-ceosu-bueno-franchise-sistemini-kulupler-icin-buyuk-firsat-olarak-goruyor-h1590568",
    "https://www.ensonhaber.com/ingiltere-basbakani-burnham-manchester-city-yonetimiyle-temaslarini-duyurdu-h1590569",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/belcikada-hukumet-krizi-erken-secimden-yeni-koalisyona-4-senaryo-masada-h1591060",
    "https://www.ensonhaber.com/oytun-erbas-grip-asisinin-koruyuculugu-cok-dusuk-h1591061",
    "https://www.ensonhaber.com/milan-skriniar-avrupanin-en-golcu-stoperleri-arasinda-zirvede-h1591062",
-   "https://www.ensonhaber.com/esnaf-yilbasi-alisverisi-hareketliligi-yasiyor-h1591063"
+   "https://www.ensonhaber.com/esnaf-yilbasi-alisverisi-hareketliligi-yasiyor-h1591063",
+   "https://www.ensonhaber.com/oguz-kaan-salici-chpde-yapilacak-kurultayda-aday-oldugunu-acikladi-h1591064"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3684262-hakkaride-kayak-sezonu-halay-ve-horonlarla-acildi",
-   "https://www.haber7.com/siyaset/haber/3684261-son-dakika-bahceliden-liderlik-tarifi-kendini-guncelle-diyerek-acikladi",
-   "https://www.haber7.com/guncel/haber/3684263-kalp-krizi-direksiyon-basinda-geldi-kadina-carpti-cocuk-kil-payi-kurtuldu",
-   "https://spor.haber7.com/galatasaray/haber/3684264-milyonlarca-galatasaray-taraftari-merak-ediyordu-iste-osimhenin-almanyaya-gitme-nedeni",
    "https://ekonomi.haber7.com/ekonomi/haber/3684247-haydarpasa-garinda-13-yillik-hasret-sona-erdi-ulasim-ve-kultur-bir-arada-olacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3684265-bitcoinde-buyuk-tehlike-uzmanlar-kotu-senaryoyu-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684267-tmo-acikladi-depodaki-13-bin-ton-urun-kayip",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3684705-epstein-dosyasinda-27-bin-belgelik-yeni-skandal-istismar-agi-desifre-oldu",
    "https://spor.haber7.com/basketbol/haber/3684706-euroleaguede-cift-mac-haftasi-iste-program",
    "https://www.haber7.com/dunya/haber/3684707-trumptan-suudi-arabistana-tehdit-etmek-istemem-ama-umarim-anlasmayi-yaparlar",
-   "https://spor.haber7.com/fenerbahce/haber/3684708-trabzonspor-galibiyeti-sonrasi-ridvan-dilmenden-olay-fenerbahce-iddiasi-gundem-oldu"
+   "https://spor.haber7.com/fenerbahce/haber/3684708-trabzonspor-galibiyeti-sonrasi-ridvan-dilmenden-olay-fenerbahce-iddiasi-gundem-oldu",
+   "https://www.haber7.com/dunya/haber/3684616-israilin-ateskese-ragmen-gazzeye-duzenledigi-saldirilarda-1i-cocuk-8-filistinli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684710-toplanan-inek-sutu-miktari-ekimde-959-bin-603-ton-oldu",
+   "https://www.haber7.com/guncel/haber/3684709-kayseride-hava-kuvvetlerinden-afad-personeline-egitim",
+   "https://www.haber7.com/guncel/haber/3684711-eyupsultanda-sepetli-vinc-devrildi-yaralilar-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2151,7 +2151,6 @@
    "https://www.mynet.com/magazin/onur-buyuktopcu-yemekteyiz-i-neden-biraktigini-acikladi-kurgu-itirafi-130100608959"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/ingiltere-hurmuz-bogazinda-tanker-vuruldu-iran-mayina-carpan-tanker-alev-aldi-1110870343.html",
    "https://anlatilaninotesi.com.tr/20261207/cumhurbaskani-erdogan-bazi-vekilleri-gece-yarisi-saraya-davet-ediyor-o-gorusme-rozetten-bir-onceki-1110870465.html",
    "https://anlatilaninotesi.com.tr/20261207/rus-gucleri-harkovda-ukrayna-ordusuna-haberlesme-hizmetleri-saglayan-bir-veri-merkezini-vurdu-1110870685.html",
    "https://anlatilaninotesi.com.tr/20261207/alman-otomotiv-sektorunde-karamsarlik-derinlesiyor-siparisler-yuzde-8e-yakin-dustu-1110870916.html",
@@ -2650,7 +2649,8 @@
    "https://anlatilaninotesi.com.tr/20261214/oguz-kaan-salici-chp-genel-baskanligina-adayligini-acikladi-1111013127.html",
    "https://anlatilaninotesi.com.tr/20261214/abd-basini-epstein-cezaevinden-ciktiktan-sonra-istismar-agini-yeniden-kurdu-1111013996.html",
    "https://anlatilaninotesi.com.tr/20261214/bakimevinde-kotu-muamele-ve-ihmal-iddialari-samsun-valiliginden-mufettis-duyurusu-1111013863.html",
-   "https://anlatilaninotesi.com.tr/20261214/ingilterede-parlamento-raporu-ulke-1000-gun-sonra-bile-tam-olcekli-bir-savasa-hazir-olmayacak-1111014214.html"
+   "https://anlatilaninotesi.com.tr/20261214/ingilterede-parlamento-raporu-ulke-1000-gun-sonra-bile-tam-olcekli-bir-savasa-hazir-olmayacak-1111014214.html",
+   "https://anlatilaninotesi.com.tr/20261214/yenidogan-cetesi-sorusturmasiyla-gundem-olmustu-ozel-reyap-istanbul-hastanesi-satiliyor-istenen-1111014566.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2757,8 +2757,6 @@
   ]
  },
  "recent_titles": [
-  "israilin yeni başbakanı eisenkot orduyu büyütme sözü verdi netanyahu ile görüştü",
-  "çorum fk  amedspor canli",
   "fetö firarisi antalyada yakalandı",
   "fetö firarisi eski danıştay genel sekreteri hasan demir antalyada yakalandı",
   "marmara üniversitesi dolce risonanza barok orkestrası viyanada iki konserle türkiyeyi temsil etti",
@@ -4256,6 +4254,8 @@
   "esnaf yılbaşı alışverişi hareketliliği yaşıyor",
   "oğuz kaan salıcı chpde yapılacak kurultayda aday olduğunu açıkladı",
   "onur büyüktopçu yemekteyizi neden bıraktığını açıkladı kurgu itirafı",
-  "ingilterede parlamento raporu ülke 1000 gün sonra bile tam ölçekli bir savaşa hazır olmayacak"
+  "ingilterede parlamento raporu ülke 1000 gün sonra bile tam ölçekli bir savaşa hazır olmayacak",
+  "eyüpsultanda sepetli vinç devrildi yaralılar var",
+  "yenidoğan çetesi soruşturmasıyla gündem olmuştu özel reyap istanbul hastanesi satılıyor istenen rakam belli oldu"
  ]
 }
