@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/adiyamanda-kar-yagisini-firsat-bilen-suruculer-kavsakta-drift-atti-h1590532",
-   "https://www.ensonhaber.com/devlet-bahceliden-terorsuz-turkiye-cikisi-devlet-politikasi-demektir-h1590533",
    "https://www.ensonhaber.com/40-gunluk-hasret-regaip-kandilinde-sona-erdi-alimin-imamina-kostugu-anlar-duygulandirdi-h1590534",
    "https://www.ensonhaber.com/fenerbahcede-trabzonspor-macinda-tek-hedef-galibiyet-h1590535",
    "https://www.ensonhaber.com/japonyada-yaslilar-robot-arkadaslara-yoneliyor-sevgi-ve-teselli-icin-cocuk-edindiler-h1590536",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/abdullah-kigili-kimdir-nereli-abdullah-kigili-cocuklari-ve-serveti-2026-h1591026",
    "https://www.ensonhaber.com/microsoft-kesintisi-hindistanda-hava-ulasimini-felc-etti-h1591027",
    "https://www.ensonhaber.com/hakan-cakir-cinayeti-davasinda-yargitay-bassavciligindan-cezalarin-onanmasi-talebi-h1591028",
-   "https://www.ensonhaber.com/sanliurfada-tas-sopa-ve-kureklerin-kullanildigi-kavga-kameraya-yansidi-h1591029"
+   "https://www.ensonhaber.com/sanliurfada-tas-sopa-ve-kureklerin-kullanildigi-kavga-kameraya-yansidi-h1591029",
+   "https://www.ensonhaber.com/istanbulda-veliler-adina-sahte-senet-iddiasi-onlarca-veli-milyonlarca-lira-borclu-h1591030",
+   "https://www.ensonhaber.com/borsa-haftanin-ilk-is-gunune-yukselisle-basladi-h1591031"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684230-son-dakika-cumhurbaskani-erdogan-kritik-zirve-icin-abdye-gidiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684231-istanbul-ekonomi-zirvesinde-kuresel-isbirliginin-gelecegi-konusuldu",
    "https://spor.haber7.com/galatasaray/haber/3684232-galatasarayda-leroy-sane-dibi-gordu",
    "https://www.haber7.com/guncel/haber/3684233-kar-kalinligi-1-metreye-yaklasti-koyluler-seferber-oldular",
    "https://www.haber7.com/guncel/haber/3684234-lokantada-korku-dolu-anlar-nefes-alamayan-cocuga-heimlich-manevrasi-kamerada",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/teknoloji/haber/3684671-xiaominin-cift-ekranli-telefonlari-turkiyede-20-bin-tl-fiyat-farkiyla-neler-degisiyor",
    "https://www.haber7.com/dunya/haber/3684670-fuzeler-acil-dogum-binasini-hedef-aldi-husiler-duyurdu-cok-sayida-olu-ve-yarali-var",
    "https://www.haber7.com/guncel/haber/3684672-tuncelide-belgeselleri-aratmayan-yaban-hayati-goruntuleri",
-   "https://www.haber7.com/guncel/haber/3684674-bayrampasada-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-kamerada"
+   "https://www.haber7.com/guncel/haber/3684674-bayrampasada-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-kamerada",
+   "https://www.haber7.com/dunya/haber/3684673-azerbaycan-ve-ozbekistan-zengezur-koridoru-icin-imza-atti",
+   "https://www.haber7.com/dunya/haber/3684676-g20nin-babasi-eski-kanada-basbakani-paul-martin-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2754,9 +2754,6 @@
   ]
  },
  "recent_titles": [
-  "erdoğandan türk dünyası için 5 maddelik yol haritası bu kardeşliği kimse bozamayacak",
-  "edirnede 34 kaçak göçmen yakalandı",
-  "emmanuel agbadoudan sakatlık sonrası mesaj daha güçlü döneceğim",
   "anadolu efeste büyük şok yıldız oyuncu 46 hafta yok",
   "yeni partili belediyede ödeme krizi parasını alamayan işçiler çatıya çıktı",
   "suriyede yeni atama mustafa kemal esved bakanlık görevine getirildi",
@@ -4253,6 +4250,9 @@
   "azerbaycan ve özbekistan zengezur koridoru için imza attı",
   "şanlıurfada taş sopa ve küreklerin kullanıldığı kavga kameraya yansıdı",
   "istanbulda veliler adına sahte senet iddiası onlarca veli milyonlarca lira borçlu",
-  "metanın ardından microsoftta da küresel kesinti 250den fazla uçuş iptal edildi"
+  "metanın ardından microsoftta da küresel kesinti 250den fazla uçuş iptal edildi",
+  "g20nin babası eski kanada başbakanı paul martin hayatını kaybetti",
+  "asgari ücret zammını bahane edenlere müsamaha yok 81 ilde sıkı denetim",
+  "borsa haftanın ilk iş gününe yükselişle başladı"
  ]
 }
