@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kaya-baysal-dunya-dart-sampiyonasinda-yarisan-ilk-turk-sporcu-oldu-h1590625",
    "https://www.ensonhaber.com/korfez-basket-karsiyaka-deplasmaninda-kazandi-h1590626",
    "https://www.ensonhaber.com/mehmet-simsek-fon-tasfiyelerinde-444-bin-955-kisiye-200-milyar-lira-odendi-h1590627",
    "https://www.ensonhaber.com/tahkim-kurulundan-galatasaraya-ret-geldi-h1590628",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/yilbasi-oncesi-29-ilde-sahte-icki-operasyonu-h1591120",
    "https://www.ensonhaber.com/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-h1591121",
    "https://www.ensonhaber.com/formula-1de-ferrari-takim-patronu-frederic-vasseur-istifa-etti-h1591122",
-   "https://www.ensonhaber.com/rusya-eski-komur-ocaklarini-veri-merkezlerine-donusturecek-h1591123"
+   "https://www.ensonhaber.com/rusya-eski-komur-ocaklarini-veri-merkezlerine-donusturecek-h1591123",
+   "https://www.ensonhaber.com/tufan-erhurman-adim-adim-ilerliyoruz-h1591124"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684318-istanbulda-trafik-durma-noktasina-yaklasti-yogunluk-yuzde-85",
-   "https://www.haber7.com/dunya/haber/3684319-istanbulda-bolgesel-guvenlik-zirvesi-erdogan-dolmabahcede-agirladi",
    "https://www.haber7.com/guncel/haber/3684320-dekan-penceden-5-endokrinoloji-gunlerinde-koruyucu-tip-mesaji",
    "https://spor.haber7.com/super-lig/haber/3684321-super-ligde-boyle-sans-gorulmedi-denecek-gol-yattigi-yerden-atti",
    "https://spor.haber7.com/besiktas/haber/3684322-kartalin-bahti-kara-15-gunde-takimin-basina-gelmeyen-kalmadi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684760-sahte-alkol-ureticilerine-buyuk-darbe-29-ilde-operasyon-76-kisiye-adli-islem",
    "https://www.haber7.com/kultur/haber/3684765-bakan-ersoy-malatyaya-gidiyor-iki-buyuk-acilis",
    "https://spor.haber7.com/galatasaray/haber/3684769-bizzat-fabrizio-romano-acikladi-victor-osimhen-ocak-ayinda-galatasaraydan-ayrilacak-mi",
-   "https://www.haber7.com/dunya/haber/3684772-bosna-savasi-31-yil-once-bugun-dayton-anlasmasiyla-sona-erdi"
+   "https://www.haber7.com/dunya/haber/3684772-bosna-savasi-31-yil-once-bugun-dayton-anlasmasiyla-sona-erdi",
+   "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-yediginizde-faydalari-saymakla-bitmiyor",
+   "https://spor.haber7.com/fenerbahce/haber/3684774-emre-belozoglundan-trabzonspor-galibiyeti-sonrasi-ilk-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2760,10 +2760,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda 5 katlı binada yangın müdahale sürüyor",
-  "yeni partide her gün bir kaos özgür özelin hakaretleri istifa getirdi",
-  "kırklarelide 5 gündür haber alınamayan adam ölü bulundu",
-  "ortalığı karıştıran askeri müdahale iddiası abdye rest ülkemizi teslim etmeyeceğiz",
   "istanbulda kız öğrenci yurdunda yangın çıktı",
   "gazzede dondurucu soğuk ve yağmur çadırları vurdu",
   "eyüpspor  galatasaray muhtemel 11ler",
@@ -4259,6 +4255,10 @@
   "rusya eski kömür ocaklarını veri merkezlerine dönüştürecek",
   "bosna savaşı 31 yıl önce bugün dayton anlaşmasıyla sona erdi",
   "zihni güçlendiriyor düzenli yediğinizde faydaları saymakla bitmiyor",
-  "rus askeri uzman matviyçuk sarmat füzeleri nato füze savunma sistemleri için neredeyse ulaşılamaz"
+  "rus askeri uzman matviyçuk sarmat füzeleri nato füze savunma sistemleri için neredeyse ulaşılamaz",
+  "emre belözoğlundan trabzonspor galibiyeti sonrası ilk açıklama",
+  "tufan erhürman adım adım ilerliyoruz",
+  "apple watch 2027de baştan tasarlanıyor işte beklenen özellikler",
+  "ceren morayın en büyük korkusu yalnız kalmak istemem"
  ]
 }
