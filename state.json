@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/korfez-basket-karsiyaka-deplasmaninda-kazandi-h1590626",
-   "https://www.ensonhaber.com/mehmet-simsek-fon-tasfiyelerinde-444-bin-955-kisiye-200-milyar-lira-odendi-h1590627",
-   "https://www.ensonhaber.com/tahkim-kurulundan-galatasaraya-ret-geldi-h1590628",
    "https://www.ensonhaber.com/kocaelide-motosikletli-2-supheli-20-yasindaki-gence-kursun-yagdirdi-h1590629",
    "https://www.ensonhaber.com/adalet-bakanligi-harita-bilgi-bankasini-adli-birimlerin-hizmetine-sundu-h1590630",
    "https://www.ensonhaber.com/icisleri-bakani-duyurdu-kayyum-atanan-belediyelerde-yeni-iadeler-olabilir-h1590631",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/manchester-citynin-kural-ihlali-davasinda-temyiz-sureci-basliyor-h1591121",
    "https://www.ensonhaber.com/formula-1de-ferrari-takim-patronu-frederic-vasseur-istifa-etti-h1591122",
    "https://www.ensonhaber.com/rusya-eski-komur-ocaklarini-veri-merkezlerine-donusturecek-h1591123",
-   "https://www.ensonhaber.com/tufan-erhurman-adim-adim-ilerliyoruz-h1591124"
+   "https://www.ensonhaber.com/tufan-erhurman-adim-adim-ilerliyoruz-h1591124",
+   "https://www.ensonhaber.com/apple-watch-2027de-bastan-tasarlaniyor-iste-beklenen-ozellikler-h1591125",
+   "https://www.ensonhaber.com/ceren-morayin-en-buyuk-korkusu-yalniz-kalmak-istemem-h1591126",
+   "https://www.ensonhaber.com/toplanan-inek-sutu-miktari-ekimde-959-bin-603-ton-oldu-h1591127"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684320-dekan-penceden-5-endokrinoloji-gunlerinde-koruyucu-tip-mesaji",
    "https://spor.haber7.com/super-lig/haber/3684321-super-ligde-boyle-sans-gorulmedi-denecek-gol-yattigi-yerden-atti",
    "https://spor.haber7.com/besiktas/haber/3684322-kartalin-bahti-kara-15-gunde-takimin-basina-gelmeyen-kalmadi",
    "https://www.haber7.com/dunya/haber/3684323-israilin-en-buyuk-tedarikcisiydi-tum-sehri-havaya-ucuran-patlama-olu-sayisi-aciklandi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3684769-bizzat-fabrizio-romano-acikladi-victor-osimhen-ocak-ayinda-galatasaraydan-ayrilacak-mi",
    "https://www.haber7.com/dunya/haber/3684772-bosna-savasi-31-yil-once-bugun-dayton-anlasmasiyla-sona-erdi",
    "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-yediginizde-faydalari-saymakla-bitmiyor",
-   "https://spor.haber7.com/fenerbahce/haber/3684774-emre-belozoglundan-trabzonspor-galibiyeti-sonrasi-ilk-aciklama"
+   "https://spor.haber7.com/fenerbahce/haber/3684774-emre-belozoglundan-trabzonspor-galibiyeti-sonrasi-ilk-aciklama",
+   "https://www.haber7.com/dunya/haber/3684775-turkiyenin-satacagi-iddia-edilmisti-endonezyadan-s-400-aciklamasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2151,10 +2151,10 @@
    "https://www.mynet.com/magazin/onur-buyuktopcu-yemekteyiz-i-neden-biraktigini-acikladi-kurgu-itirafi-130100608959",
    "https://www.mynet.com/magazin/yayin-tarihi-krizi-ayrilik-getirdi-adana-ayazi-dizisi-atv-ye-transfer-oldu-130100608965",
    "https://www.mynet.com/magazin/avengers-doomsday-turkiye-de-vizyona-girmeden-rekor-kirdi-318-bin-bilet-satildi-130100608971",
-   "https://www.mynet.com/magazin/masterchef-yarismacisi-gamze-tosun-partisini-acikladi-130100608944"
+   "https://www.mynet.com/magazin/masterchef-yarismacisi-gamze-tosun-partisini-acikladi-130100608944",
+   "https://www.mynet.com/magazin/59-yasindaki-nicole-kidman-kasli-kollariyla-gundem-oldu-formunun-sirri-meger-80-20-kurali-ymis-130100608977"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/trump-hukumet-kapanirsa-dunyanin-diger-bolgelerindeki-birliklerimizi-geri-cekmek-zorunda-kalacagiz-1110873281.html",
    "https://anlatilaninotesi.com.tr/20261207/kameraya-yardim-isareti-yapan-cocugun-bulunmasi-icin-sorusturma-baslatilmisti-kucuk-kizin-ifadesi-1110873078.html",
    "https://anlatilaninotesi.com.tr/20261207/fransiz-analist-burnham-macron-gorusmesine-ait-sizdirilan-dokum-avrupali-dortlu-cetenin-niyetini-1110873630.html",
    "https://anlatilaninotesi.com.tr/20261207/karakecili-belediye-baskani-ozcelik-icisleri-bakanliginca-gorevden-uzaklastirildi-1110874110.html",
@@ -2653,7 +2653,8 @@
    "https://anlatilaninotesi.com.tr/20261214/kalp-yetmezligi-tedavisinde-yeni-kesif-nar-tuketimiyle-olusan-molekul-umut-veriyor-1111016343.html",
    "https://anlatilaninotesi.com.tr/20261214/irandan-sahel-ulkelerine-ziyaret-ilk-dortlu-toplanti-nijerde-yapilacak-1111015195.html",
    "https://anlatilaninotesi.com.tr/20261214/yazar-ziya-sakir-yilmaz-gecmisin-mirasini-tasimak-zorunda-degilsiniz-1111016735.html",
-   "https://anlatilaninotesi.com.tr/20261214/rus-askeri-uzman-matviycuk-sarmat-fuzeleri-nato-fuze-savunma-sistemleri-icin-neredeyse-ulasilamaz-1111016938.html"
+   "https://anlatilaninotesi.com.tr/20261214/rus-askeri-uzman-matviycuk-sarmat-fuzeleri-nato-fuze-savunma-sistemleri-icin-neredeyse-ulasilamaz-1111016938.html",
+   "https://anlatilaninotesi.com.tr/20261214/yazar-seyfettin-arac-edebiyatin-zenginligi-her-okuyucunun-ayni-hikyeyi-farkli-yorumlamasinda-1111017318.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2760,12 +2761,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda kız öğrenci yurdunda yangın çıktı",
-  "gazzede dondurucu soğuk ve yağmur çadırları vurdu",
-  "eyüpspor  galatasaray muhtemel 11ler",
-  "muşta çamura saplanan çift römorklu traktör 4 saatte kurtarıldı",
-  "izngiliz gazetesi yazdı başkan erdoğan istedi trump vazgeçti mossadın planı bozuldu",
-  "tbmm gündemine taşındı gazetecilere yeşil pasaport çağrısı",
   "istanbulda 5 katlı binanın en üst katında yangın",
   "yıllardır beklenen hesaplaşma anthony joshua kazandı tyson fury etkisiz kaldı",
   "üsküdarda kız öğrenci yurdunda yangın",
@@ -4259,6 +4254,12 @@
   "emre belözoğlundan trabzonspor galibiyeti sonrası ilk açıklama",
   "tufan erhürman adım adım ilerliyoruz",
   "apple watch 2027de baştan tasarlanıyor işte beklenen özellikler",
-  "ceren morayın en büyük korkusu yalnız kalmak istemem"
+  "ceren morayın en büyük korkusu yalnız kalmak istemem",
+  "türkiyenin satacağı iddia edilmişti endonezyadan s400 açıklaması",
+  "ekimde toplanan inek sütü yüzde 71 arttı",
+  "çipli kimlik kartlarında 10 yıllık geçerlilik süresi doluyor vatandaşlara uyarı yapıldı",
+  "sevilmeyince küsen koyun zıplaya zıplaya gitti",
+  "59 yaşındaki nicole kidman kaslı kollarıyla gündem oldu formunun sırrı meğer 8020 kuralıymış",
+  "yazar seyfettin araç edebiyatın zenginliği her okuyucunun aynı hikâyeyi farklı yorumlamasında"
  ]
 }
