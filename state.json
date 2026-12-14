@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/turkiyeye-10-ayda-94-milyar-dolarlik-uluslararasi-yatirim-geldi-h1590503",
-   "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eisenkot-da-once-aglama-duvarina-gitti-h1590504",
-   "https://www.ensonhaber.com/medinedeki-tarihi-gars-kuyusu-umrecilerin-ziyaret-duraklari-arasinda-h1590505",
-   "https://www.ensonhaber.com/adiyamanda-deprem-konutlarinda-yasayan-cocuklarin-kar-sevinci-h1590506",
    "https://www.ensonhaber.com/elazigda-3-gun-once-kaybolmustu-aramalar-baraj-golunde-yogunlasti-h1590507",
    "https://www.ensonhaber.com/diyarbakirda-tarihi-mekanlar-kar-yagisiyla-beyaza-burundu-h1590508",
    "https://www.ensonhaber.com/gaziantepte-cocuklarin-tehlikeli-kar-topu-oyunu-otobus-surucusunu-canindan-ediyordu-h1590509",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-abdde-gorusmelere-basladi-h1590997",
    "https://www.ensonhaber.com/brent-petrol-fiyatlari-yeni-haftaya-yukselerek-basladi-h1590998",
    "https://www.ensonhaber.com/erzurumda-tarim-ve-sanayi-daraldi-ticaret-buyudu-h1590999",
-   "https://www.ensonhaber.com/abden-cine-ekonomik-iliskilerde-denge-ve-esit-rekabet-cagrisi-h1591000"
+   "https://www.ensonhaber.com/abden-cine-ekonomik-iliskilerde-denge-ve-esit-rekabet-cagrisi-h1591000",
+   "https://www.ensonhaber.com/meta-coktu-paylasimi-gundem-oldu-42-saat-sonra-internet-kapanacak-h1591001",
+   "https://www.ensonhaber.com/muhsin-kose-abd-ziyaretinde-cumhurbaskani-erdogana-eslik-etti-h1591002",
+   "https://www.ensonhaber.com/otomobil-pazarinda-2027-uyarisi-satislar-900-bine-kadar-gerileyebilir-h1591003",
+   "https://www.ensonhaber.com/denizlide-kulup-baskanina-saldiri-eski-baskan-tutuklandi-h1591004"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684198-israilden-kudus-ekmegine-engel",
-   "https://www.haber7.com/seyahat/haber/3684200-muradiye-selalesinde-kis-masali-kar-ve-buzun-bulustugu-essiz-manzara",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684202-kasim-indirimlerinde-vatandasa-iade-tuzagi-tuketiciler-dikkat",
    "https://www.haber7.com/guncel/haber/3684204-kar-yagisi-kurtlari-yerlesim-yerlerine-indirdi-5-sehirde-kurt-suruleri-kameralara-yansidi",
    "https://www.haber7.com/teknoloji/haber/3684205-tolun-f-geriye-dondu-hedefi-tam-isabetle-vurdu",
    "https://www.haber7.com/guncel/haber/3684180-ayagi-kesilme-riskiyle-karsi-karsiyaydi-mikrocerrahiyle-yeniden-yurudu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684637-bursada-isci-servisleri-kaza-yapti-yaralilar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3684641-altin-fiyatlari-ne-kadar-oldu-iste-guncel-rakamlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684643-aralikta-mi-ocakta-mi-emekli-olmak-avantajli",
-   "https://www.haber7.com/dunya/haber/3684645-lavrovun-kiyafet-tercihi-tum-dikkatleri-uzerine-cekti"
+   "https://www.haber7.com/dunya/haber/3684645-lavrovun-kiyafet-tercihi-tum-dikkatleri-uzerine-cekti",
+   "https://www.haber7.com/yasam/haber/3684647-ne-tarihi-eser-ne-define-topragin-altindan-tam-80-kiloluk-ekmek-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684646-brent-petrolde-4-ayin-en-dusuk-seviyesi-goruldu-piyasalari-hareketlendiren-gelisme",
+   "https://www.haber7.com/guncel/haber/3684649-maziden-atiye-gecmisin-izinde-gelecege-yurumek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2753,12 +2753,6 @@
   ]
  },
  "recent_titles": [
-  "ito başkanı avdagiçten şirketlerin üretimden kopmaması için tedbir çağrısı",
-  "gaziantep büyükşehir kar yağışına tam donanımlı hazır",
-  "konyada mevlânânın hayat yolculuğunu anlatan özel sergi başkan altaydan davet",
-  "resmi ilan fiyat tarifesi güncellendi ücretler ne kadar oldu",
-  "zülfikar doğana 50 sedat simavi ödüllerinde radyo ödülü",
-  "tdvden gazze islam üniversitesindeki 163 öğrenciye 260 bin avro eğitim desteği",
   "turkcelle londradan çifte ödül",
   "konya büyükşehir 31 ilçede 45 bin öğrenciye afet farkındalık eğitimi verecek",
   "kurtulmuş emevi camiinde cuma namazı kıldı",
@@ -4252,6 +4246,12 @@
   "meta çöktü paylaşımı gündem oldu 42 saat sonra internet kapanacak",
   "muhsin köse abd ziyaretinde cumhurbaşkanı erdoğana eşlik etti",
   "otomobil pazarında 2027 uyarısı satışlar 900 bine kadar gerileyebilir",
-  "istanbulda 12 katlı binada yangın çıktı itfaiye üst katlarda mahsur kalan 30 kişiyi kurtardı"
+  "istanbulda 12 katlı binada yangın çıktı itfaiye üst katlarda mahsur kalan 30 kişiyi kurtardı",
+  "maziden âtiye geçmişin izinde geleceğe yürümek",
+  "diyarbakırda bazı uçak seferleri iptal edildi",
+  "savaşlar ve istihbarat üzerine",
+  "yitik ilim hazinemizin büyük kâşifi prof dr fuat sezgin",
+  "eskişehirde 21 yaşındaki hastada kanlı dışkılama şikâyeti kanser çıktı",
+  "denizlide kulüp başkanına saldırı eski başkan tutuklandı"
  ]
 }
