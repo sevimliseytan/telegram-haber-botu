@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kubadan-abd-tehditlerine-karsi-net-mesaj-onceligimiz-savunma-h1590682",
-   "https://www.ensonhaber.com/atinadan-ege-ve-iyonda-tehlikeli-adim-deniz-parklari-icin-adim-attilar-h1590683",
-   "https://www.ensonhaber.com/istanbul-havalimaninda-dogum-yapti-h1590684",
    "https://www.ensonhaber.com/rizede-kereste-fabrikasinda-patlama-1-olu-h1590685",
    "https://www.ensonhaber.com/turkiye-gunlerce-yakalanmalarini-takip-etti-uc-katilin-kacis-hikayesi-h1590686",
    "https://www.ensonhaber.com/milyonlarin-hafize-anasi-adile-nasit-h1590687",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/abdullah-kigili-son-yolculuguna-ugurlandi-h1591177",
    "https://www.ensonhaber.com/konyada-arac-devrildi-yasli-kadin-israrla-kazanin-nerede-oldugunu-sordu-h1591178",
    "https://www.ensonhaber.com/adanada-mustakil-evde-yangin-h1591179",
-   "https://www.ensonhaber.com/milli-su-alti-araci-stm-neta-akdenizde-batik-ucagi-goruntuledi-h1591180"
+   "https://www.ensonhaber.com/milli-su-alti-araci-stm-neta-akdenizde-batik-ucagi-goruntuledi-h1591180",
+   "https://www.ensonhaber.com/asgari-ucret-emekli-ve-memur-maaslarina-iliskin-2027-beklentileri-h1591182",
+   "https://www.ensonhaber.com/denizlide-arka-koltuga-gizlenmis-20-kilo-uyusturucu-ele-gecirildi-h1591181",
+   "https://www.ensonhaber.com/mersinde-isletmede-cikan-yangin-buyumeden-sonduruldu-h1591183"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684369-sivasta-deprem",
    "https://www.haber7.com/dunya/haber/3684370-tahrandan-abdnin-iddialarina-sert-yanit-utanc-verici-bir-yalan",
    "https://www.haber7.com/dunya/haber/3684371-yunanistandan-egede-tehlikeli-hamle-dugmeye-bastilar",
    "https://www.haber7.com/guncel/haber/3684372-ak-parti-harekete-gecti-ahlak-duzenlemesi-geliyor-lgbtye-nester-vuruluyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/seyahat/haber/3684826-dogunun-denizi-beyaza-burundu-elazigin-hazar-golu-her-mevsim-mest-ediyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684825-10-yilda-tam-1-milyon-arac-uretilecek-tofas-ve-stellantisten-dev-imza-geldi",
    "https://www.haber7.com/bursa/3684824-tiktok-fenomenine-300-aile-dava-acti",
-   "https://spor.haber7.com/fenerbahce/haber/3684827-fenerbahceden-trabzonspora-karsi-tarihi-galibiyet"
+   "https://spor.haber7.com/fenerbahce/haber/3684827-fenerbahceden-trabzonspora-karsi-tarihi-galibiyet",
+   "https://www.haber7.com/guncel/haber/3684830-nurdagina-hijyenik-kesimhane-yatirimi-imzalar-atildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,12 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "abdde camiyi korurken şehit olan 21 yaşındaki gencin kimliği belli oldu",
-  "firari hükümlü estetik yaptırırken yakalandı bakan çiftçiden dikkat çeken açıklama",
-  "son dakika dışişlerinden israile açıklaması derhal sonlandırın",
-  "istanbulda sahte polis ve savcı tuzağı milyonluk vurgunda 2 tutuklama",
-  "istanbulda husumetli gruplar arasındaki silahlı yaralamaya 8 tutuklama",
-  "kızılcık şerbeti 151 bölüm 1 fragman izle final fragmanı gibi",
   "12 ilaç ve bir test geri ödeme kapsamına alındı aralarında 7 adet yenilikçi kanser ilacı da var",
   "son dakika dışişlerinden israil açıklaması yeni hükümete",
   "20 yıl cezası vardı jasat estetik yaptırırken enseledi",
@@ -4262,6 +4256,12 @@
   "milli su altı aracı stm neta akdenizde batık uçağı görüntüledi",
   "asgari ücret emekli ve memur maaşlarına ilişkin 2027 beklentileri",
   "denizlide arka koltuğa gizlenmiş 20 kilo uyuşturucu ele geçirildi",
-  "aynı cinsiyetten kişilerin nişan ve evlilik törenlerine 4 yıla kadar hapis cezası gündemde"
+  "aynı cinsiyetten kişilerin nişan ve evlilik törenlerine 4 yıla kadar hapis cezası gündemde",
+  "nurdağına hijyenik kesimhane yatırımı imzalar atıldı",
+  "irandan hürmüz açıklaması deniz mayınına çarptı",
+  "yeni parti mykda ekrem imamoğlu tartışması diploma istifa ve manisa gerilimi",
+  "metadan yaşanan kesinti sonrası ilk açıklama",
+  "mersinde işletmede çıkan yangın büyümeden söndürüldü",
+  "izmirde 103 bin 423 sentetik hap ele geçirildi"
  ]
 }
