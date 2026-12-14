@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/nesibe-aydin-okullari-besiktasi-maglup-etti-h1590585",
-   "https://www.ensonhaber.com/turkiye-s-400-hava-savunma-sistemlerini-endonezyaya-satiyor-h1590586",
-   "https://www.ensonhaber.com/gebze-belediyespor-altekma-karsisinda-zorlanmadi-h1590587",
    "https://www.ensonhaber.com/mersinde-yasli-kadinin-oldugu-kaza-anlari-kamerada-h1590588",
    "https://www.ensonhaber.com/fenerbahce-cbk-mersini-yendi-97336-h1590589",
    "https://www.ensonhaber.com/bursada-piknik-tupu-patladi-3-evin-catisi-zarar-gordu-h1590590",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/abnin-dis-politika-sefi-kallas-yeni-israil-hukumetinden-gelen-ilk-isaretler-olumlu-h1591079",
    "https://www.ensonhaber.com/istanbul-havalimaninin-gorunmeyen-kahramanlari-olasi-ucak-kazalarina-karsi-724-hazir-h1591080",
    "https://www.ensonhaber.com/artvinde-trt-yayini-sirasinda-kaza-genc-kiz-yaralandi-muhabir-yardima-kostu-h1591081",
-   "https://www.ensonhaber.com/android-autonun-yeni-tasarimi-herkese-acildi-acik-tema-ve-youtube-geliyor-h1591082"
+   "https://www.ensonhaber.com/android-autonun-yeni-tasarimi-herkese-acildi-acik-tema-ve-youtube-geliyor-h1591082",
+   "https://www.ensonhaber.com/yerli-drone-kalkaninda-testlerin-son-asamasina-gelindi-h1591083",
+   "https://www.ensonhaber.com/isbasi-egitiminden-67-bin-kisi-yararlandi-h1591084",
+   "https://www.ensonhaber.com/sanliurfada-yenidogan-bebegi-terk-ettiler-h1591085"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3684275-dunyanin-takip-ettigi-prestijli-etkinlikte-israil-ile-is-yapan-dev-sirketi-ele-verdi",
    "https://www.haber7.com/guncel/haber/3684276-bakan-ciftci-makam-yukseldikce-tevazu-yetki-arttikca-mesuliyet-artar",
    "https://www.haber7.com/3sayfa/haber/3684277-sivasta-iki-otomobil-carpisti-1-olu-6-yarali",
    "https://www.haber7.com/saglik/haber/3684278-dunya-genelinde-hizla-yayiliyor-covid-19un-yeni-varyanti-ne-kadar-tehlikeli",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3684719-kuddusi-demir-uyardi-sozlu-kulturu-aktaran-son-nesil-olabiliriz",
    "https://www.haber7.com/guncel/haber/3684720-dev-buz-sarkitlari-korku-saciyor-her-an-dusebilir",
    "https://www.haber7.com/istanbul/3684712-silivride-4-aylik-bebek-balkondan-dusup-oldu-tutuklanan-annenin-ifadesi-ortaya-cikti",
-   "https://www.haber7.com/guncel/haber/3684721-vicdanlari-sizlatan-olay-yeni-dogan-bebegi-agacin-altina-biraktilar"
+   "https://www.haber7.com/guncel/haber/3684721-vicdanlari-sizlatan-olay-yeni-dogan-bebegi-agacin-altina-biraktilar",
+   "https://www.haber7.com/igdir/3684722-igdirda-supheli-olay-4uncu-kattan-dusen-suzan-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2757,12 +2757,6 @@
   ]
  },
  "recent_titles": [
-  "nevşehirde başıboş sokak köpekleri 2 koyunu telef etti",
-  "amed sportif faaliyetler çorum fkyı 40 ile geçti",
-  "numan kurtulmuş ahmet şara ile görüştü",
-  "fenerbahçenin eski hocası ismail kartaldan kandil gecesi camide görüntülendi",
-  "witkoff rusya ve ukrayna arasındaki anlaşmalar barışa giden yolda önemli bir adım",
-  "ingiltereden eurofighterlara yatırım hamlesi",
   "fbi direktörü patelden gizli moskova ziyareti",
   "tbmm başkanı numan kurtulmuş suriye cumhurbaşkanı ahmed şara ile bir araya geldi",
   "küçükçekmecede yaklaşık yarım tonluk uyuşturucu operasyonu arabada 482 kilo uyuşturucu ele geçirildi",
@@ -4256,6 +4250,12 @@
   "android autonun yeni tasarımı herkese açıldı açık tema ve youtube geliyor",
   "yerli drone kalkanında testlerin son aşamasına gelindi",
   "işbaşı eğitiminden 67 bin kişi yararlandı",
-  "istanbula yalancı bahar geliyor sıcaklıklar artacak"
+  "istanbula yalancı bahar geliyor sıcaklıklar artacak",
+  "iğdırda şüpheli olay 4üncü kattan düşen suzan öldü",
+  "bu mikroba dikkat kalıcı görme kaybı yapıyor iltihaba yol açıyor",
+  "şanlıurfada yenidoğan bebeği terk ettiler",
+  "siyasi partilerin 2027 yılında alacağı hazine yardım tutarı belli oldu",
+  "iğdırda pencereden düşen suzandan acı haber",
+  "akaryakıta çifte indirim motorin 3 benzin 2 tl gerileyecek"
  ]
 }
