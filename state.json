@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/burhanettin-durandan-israilin-suriyedeki-askeri-faaliyetlerine-kinama-h1590524",
    "https://www.ensonhaber.com/edirnede-17-kacak-gocmen-yakalandi-76406-h1590525",
    "https://www.ensonhaber.com/bursada-16-yasindaki-cocuk-evlerinin-onunde-olu-bulundu-h1590526",
    "https://www.ensonhaber.com/fenerbahceden-trabzonspora-kadikoyde-buyuk-ustunluk-h1590527",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/abdullah-kigili-hayatini-kaybetti-h1591018",
    "https://www.ensonhaber.com/azerbaycan-ile-ozbekistan-arasinda-zengezur-koridoruna-iliskin-mutabakat-zapti-imzalandi-h1591019",
    "https://www.ensonhaber.com/tmsf-reyap-istanbul-hastanesini-700-milyon-liraya-satisa-cikardi-h1591020",
-   "https://www.ensonhaber.com/kayak-merkezlerinde-kar-kalinligi-artti-palandoken-zirvede-h1591021"
+   "https://www.ensonhaber.com/kayak-merkezlerinde-kar-kalinligi-artti-palandoken-zirvede-h1591021",
+   "https://www.ensonhaber.com/adanada-hamamlarin-sicak-suyu-icin-ates-basinda-calisiyor-h1591022"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3684223-acun-ilicalidan-aziz-yildirim-ve-yonetimi-icin-yillar-sonra-buyuk-ses-getirecek-iddia",
-   "https://www.haber7.com/dunya/haber/3684224-brezilyada-belediye-baskan-yardimcisina-kanli-pusu-ters-tepti",
-   "https://www.haber7.com/guncel/haber/3684225-gorus-mesafesi-5-metreye-dustu-sehir-gozden-kayboldu",
    "https://www.haber7.com/egitim/haber/3684226-gezici-pdr-agi-projesi-koy-okullarindaki-ogrencilere-yol-gosteriyor",
    "https://www.haber7.com/biyografi/haber/3285276-haydar-aliyev-kimdir-haydar-aliyev-neden-oldu-biyografisi",
    "https://www.haber7.com/yasam/haber/3684227-diyarbakirda-70-kez-kan-veren-doktorun-yeni-hedefi-100-kan-bagisi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3684660-is-insani-abdullah-kigili-hayatini-kaybetti",
    "https://www.haber7.com/ulkede-bugun/haber/3684663-turkiyenin-en-soguk-yerleri-belli-oldu-listenin-basindaki-kent-eksi-205-derece",
    "https://www.haber7.com/seyahat/haber/3684664-bitliste-essiz-deneyim-dondurucu-sogugun-ortasinda-dogal-kaplica-keyfi",
-   "https://www.haber7.com/dunya/haber/3684665-irandan-kuveytteki-abd-ussune-hava-saldirisi"
+   "https://www.haber7.com/dunya/haber/3684665-irandan-kuveytteki-abd-ussune-hava-saldirisi",
+   "https://www.haber7.com/yasam/haber/3684667-sutu-bile-gecti-2-kat-daha-kalsiyumlu-kaslari-civi-gibi-yapiyor",
+   "https://www.haber7.com/dunya/haber/3684666-miamide-g20-mesaisi-baskan-erdogana-coskulu-karsilama",
+   "https://www.haber7.com/guncel/haber/3684669-marmara-denizinin-rengi-buyuledi-kanocularin-keyifli-anlari-havadan-goruntulendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2754,15 +2754,6 @@
   ]
  },
  "recent_titles": [
-  "fbahçe 25 milyon euroya anlaşmıştı transfer son 3 günde yatmış başkan ilk kez açıkladı",
-  "kievin merkezinde araçta patlama 4 kişi hayatını kaybetti",
-  "yapay zeka üretimi eserler neden daha az beğeniliyor",
-  "epsteinin defterindeki ismin türkiyedeki ortağı",
-  "volkan demirelden beşiktaş açıklaması ekstra motivasyon",
-  "siber savaşın faturası 5 milyon dolara dayandı tüm kurumlara kritik çağrı",
-  "piyasalarda yapay zeka kaygısı dolar yılbaşından bu yana yüzde 7 değer kazandı",
-  "vakıfbanka the bankerdan 2 kez türkiyede yılın bankası ödülü",
-  "mhknin aralık ayı hakem semineri tamamlandı",
   "tbmm heyetinden şama ziyaret yeni parti yer almadı",
   "kurtulmuş emevi camiinde cuma namazı kılıp kuranı kerim okudu",
   "basradan avrupaya yeni hat 17 milyar dolarlık ticaret koridoru",
@@ -4253,6 +4244,15 @@
   "irandan kuveytteki abd üssüne hava saldırısı",
   "sütü bile geçti 2 kat daha kalsiyumlu kasları çivi gibi yapıyor",
   "miamide g20 mesaisi başkan erdoğana coşkulu karşılama",
-  "susuz yaz 3 bölüm fragmanı x twitter engeline takıldı seyirciden tepki yağdı"
+  "susuz yaz 3 bölüm fragmanı x twitter engeline takıldı seyirciden tepki yağdı",
+  "marmara denizinin rengi büyüledi kanocuların keyifli anları havadan görüntülendi",
+  "cumhurbaşkanı erdoğana abdde vatandaşlar sevgi gösterisinde bulundu",
+  "füzeler acil doğum binasını hedef aldı husiler duyurdu çok sayıda ölü ve yaralı var",
+  "xiaominin çift ekranlı telefonları türkiyede 20 bin tl fiyat farkıyla neler değişiyor",
+  "adanada hamamların sıcak suyu için ateş başında çalışıyor",
+  "manisa atatürk kent parkında sonbahar renkleri",
+  "istiklal caddesinde iki grup arasında gece kavgası kadınlar ayırmaya çalıştı",
+  "trabzonsporun kadıköy kabusu sürüyor",
+  "abdullah kiğılı kimdir nereli abdullah kiğılı çocukları ve serveti 2026"
  ]
 }
