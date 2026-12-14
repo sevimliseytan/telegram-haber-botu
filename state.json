@@ -253,9 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bartinda-dusuk-ayarli-altinlarla-kuyumculari-dolandiran-sebeke-cokertildi-h1590619",
-   "https://www.ensonhaber.com/alanyaspordan-aciklama-yakaladigimiz-pozisyonlari-degerlendiremedik-h1590620",
-   "https://www.ensonhaber.com/spor-toto-alanya-belediyesporu-maglup-etti-h1590621",
    "https://www.ensonhaber.com/borussia-dortmund-augsburg-karsisinda-hata-yapmadi-h1590622",
    "https://www.ensonhaber.com/emlak-konut-turgutlu-belediyespora-fark-atti-h1590623",
    "https://www.ensonhaber.com/liverpoola-leeds-united-celmesi-h1590624",
@@ -752,7 +749,10 @@
    "https://www.ensonhaber.com/aydinda-uyusturucu-operasyonuna-1-tutuklama-h1591114",
    "https://www.ensonhaber.com/antalyada-dereye-dusen-kardeslerden-birinin-cansiz-bedenine-ulasildi-h1591115",
    "https://www.ensonhaber.com/kazakistan-nasanin-artemis-anlasmalarina-katildi-h1591116",
-   "https://www.ensonhaber.com/hollandali-sumud-aktivistlerinden-israil-askerleri-hakkinda-suc-duyurusu-h1591117"
+   "https://www.ensonhaber.com/hollandali-sumud-aktivistlerinden-israil-askerleri-hakkinda-suc-duyurusu-h1591117",
+   "https://www.ensonhaber.com/endonezya-savunma-bakanligindan-s-400-aciklamasi-su-an-karar-ya-da-plan-yok-h1591118",
+   "https://www.ensonhaber.com/kremlin-putin-bu-aksam-g20-zirvesine-hitap-edecek-h1591119",
+   "https://www.ensonhaber.com/yilbasi-oncesi-29-ilde-sahte-icki-operasyonu-h1591120"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3684314-eyupspor-galatasaray-ilk-11ler-belli-oldu",
    "https://spor.haber7.com/super-lig/haber/3684281-samsunspor-alanyada-nefes-aldi",
    "https://spor.haber7.com/besiktas/haber/3684317-cumhurbaskani-erdogan-besiktas-baskani-adaliyi-kabul-etti",
    "https://www.haber7.com/guncel/haber/3684318-istanbulda-trafik-durma-noktasina-yaklasti-yogunluk-yuzde-85",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/diger-branslar/haber/3684757-red-bullun-yeni-sporcusu-ucurtma-sorfcusu-yucel-paralik-oldu",
    "https://www.haber7.com/dunya/haber/3684758-kallastan-tel-avive-yesil-isik-gelen-ilk-isaretler-olumlu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684759-yilin-son-temettulerinde-yatirimciya-47-milyar-tl",
-   "https://www.haber7.com/guncel/haber/3684760-sahte-alkol-ureticilerine-buyuk-darbe-29-ilde-operasyon-76-kisiye-adli-islem"
+   "https://www.haber7.com/guncel/haber/3684760-sahte-alkol-ureticilerine-buyuk-darbe-29-ilde-operasyon-76-kisiye-adli-islem",
+   "https://www.haber7.com/kultur/haber/3684765-bakan-ersoy-malatyaya-gidiyor-iki-buyuk-acilis"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2760,10 +2760,6 @@
   ]
  },
  "recent_titles": [
-  "öfkeli kadın tartıştığı eşinin evini ateşe verdi 20 kişi mahsur kaldı",
-  "cezaevinden çıktı 16 yaşındaki kız arkadaşını vurdu",
-  "bu türden ilk saldırı ülkeyi sarsan bombalı suikast ulusal kahraman öldürüldü",
-  "atinada yildirimhan paniği türkiyenin kıtalararası füzesi gündem oldu",
   "resmen duyuruldu türkiyenin elindeki s400e talibiz",
   "abdde hükümetin kapanmasını önlemeye yönelik tasarı onaylandı",
   "şanlıurfada 20 aracın karıştığı zincirleme kaza 11 yaralı",
@@ -4259,6 +4255,10 @@
   "sahte alkol üreticilerine büyük darbe 29 ilde operasyon 76 kişiye adli işlem",
   "hollandalı sumud aktivistlerinden israil askerleri hakkında suç duyurusu",
   "endonezya savunma bakanlığından s400 açıklaması şu an karar ya da plan yok",
-  "yazar ziya şakir yılmaz geçmişin mirasını taşımak zorunda değilsiniz"
+  "yazar ziya şakir yılmaz geçmişin mirasını taşımak zorunda değilsiniz",
+  "bakan ersoy malatyaya gidiyor iki büyük açılış",
+  "yılbaşı öncesi 29 ilde sahte içki operasyonu",
+  "manchester citynin kural ihlali davasında temyiz süreci başlıyor",
+  "formula 1de ferrari takım patronu frederic vasseur istifa etti"
  ]
 }
