@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/serkan-ozbalta-maci-kazanip-ust-siralara-cikmak-istiyorduk-h1590605",
    "https://www.ensonhaber.com/israilin-soykirimini-anlatan-naza-belgeseli-youtubeda-62-milyon-izlenmeyi-asti-h1590606",
    "https://www.ensonhaber.com/kemal-kilicdaroglu-chpye-oy-vermeyen-20-kisiyi-bana-getirin-ikna-ederim-h1590607",
    "https://www.ensonhaber.com/cevre-ve-sehircilik-bakanligindan-imar-affi-iddialarina-yalanlama-h1590608",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ali-agaoglu-6-kez-baba-oldu-bebege-verilen-isim-ortaya-cikti-h1591099",
    "https://www.ensonhaber.com/afyonkarahisarda-aranan-sahis-balkondan-kacmaya-calisirken-yakalandi-h1591100",
    "https://www.ensonhaber.com/dunyanin-en-iyi-50-ogretmeni-arasina-girdi-ferda-ogretmene-coskulu-karsilama-h1591101",
-   "https://www.ensonhaber.com/milli-savunma-bakanligi-120-pilot-subay-alinacagini-duyurdu-h1591102"
+   "https://www.ensonhaber.com/milli-savunma-bakanligi-120-pilot-subay-alinacagini-duyurdu-h1591102",
+   "https://www.ensonhaber.com/yonetmen-faysal-soysalin-gazze-mesaji-hindistandaki-odul-toreninde-sansur-tartismasina-yol-h1591103"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684301-son-dakika-baskan-erdogandan-muhammed-bin-selman-ile-kritik-gorusme",
-   "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-salep-keyfi-basladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684303-kuresel-piyasalarda-gozler-merkez-bankalarinin-faiz-kararlarina-cevrildi",
    "https://www.haber7.com/guncel/haber/3684304-baskan-ugur-ibrahim-altaydan-cinde-kuresel-cagri",
    "https://www.haber7.com/guncel/haber/3684302-esenlerde-soguk-havaya-sicak-cozum-eskafede-salep-sezonu-acildi",
    "https://spor.haber7.com/besiktas/haber/3684305-besiktasin-santrforu-super-lig-ekibiyle-anlasti-devre-arasinda-gidiyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3684739-savas-kapiya-dayandi-genis-capli-bir-catismaya-donusebilir",
    "https://www.haber7.com/siyaset/haber/3684741-siyasi-partilerin-2027de-alacagi-hazine-yardimi-belli-oldu-iste-parti-parti-rakamlar",
    "https://spor.haber7.com/galatasaray/haber/3684742-galatasarayda-binlerce-taraftarin-karsiladigi-yildizin-bileti-kesildi-gitmek-istemiyor",
-   "https://www.haber7.com/medya/haber/3684743-kalbim-sana-emanette-irfanin-vasiyeti-ayse-ogrendiginde-ne-yapacak"
+   "https://www.haber7.com/medya/haber/3684743-kalbim-sana-emanette-irfanin-vasiyeti-ayse-ogrendiginde-ne-yapacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684744-piyasalar-icin-kritik-hafta-9-merkez-bankasi-faiz-kararini-aciklayacak",
+   "https://www.haber7.com/guncel/haber/3684746-istanbulda-gencler-zulme-karsi-tek-ses-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684745-savas-borc-petrol-soku-trilyonlarca-dolar-kayip-kapida-2027de-bu-8-risk-patlayabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2757,13 +2757,6 @@
   ]
  },
  "recent_titles": [
-  "irandan abdye elektrik kesintileri üzerinden tepki",
-  "cevdet yılmaz turkuaz kart sahibi sayısını 500e çıkarmayı hedefliyoruz",
-  "avrupa birliği ülkeleri rusyaya yönelik yaptırım paketinde anlaştı",
-  "aksarayda kahve makinesinden uyuşturucu çıktı 3 tutuklama",
-  "hafta sonu yurdun batısında yağmur doğusunda kar etkili olacak",
-  "ukrayna devlet başkanı zelensky trumpı davet ettim",
-  "yunanistanda dinleme skandalı başbakan miçotakis istifaya çağrıldı",
   "yunanistanda yildirimhan telaşı füzelerin menzili korkuttu",
   "istanbul 2027 avrupa oyunları basın lansmanı gerçekleştirildi",
   "abd basınından küba iddiası trump 2027 öncesi askeri müdahaleye hazırlanıyor",
@@ -4256,6 +4249,13 @@
   "kalbim sana emanette irfanın vasiyeti ayşe öğrendiğinde ne yapacak",
   "piyasalar için kritik hafta 9 merkez bankası faiz kararını açıklayacak",
   "istanbulda gençler zulme karşı tek ses oldu",
-  "milli savunma bakanlığı 120 pilot subay alınacağını duyurdu"
+  "milli savunma bakanlığı 120 pilot subay alınacağını duyurdu",
+  "savaş borç petrol şoku trilyonlarca dolar kayıp kapıda 2027de bu 8 risk patlayabilir",
+  "ata sporu beyaz karlar üzerine taşındı karsta ciritçiler hünerlerini sergiledi",
+  "fenerbahçenin eski antrenöründen hamsili trabzonspor galibiyeti kutlaması",
+  "otomotiv sanayisi ilk 11 ayda ihracat liderliğini korudu iç pazar daraldı",
+  "yönetmen faysal soysalın gazze mesajı hindistandaki ödül töreninde sansür tartışmasına yol açtı",
+  "istanbulda sepetli vinç devrildi",
+  "atalarımız da böyle saklardı 10 kilo yoğurttan sadece 1 kilo çıkıyor"
  ]
 }
