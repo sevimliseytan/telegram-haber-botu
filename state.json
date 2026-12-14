@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme-h1590452",
    "https://www.ensonhaber.com/amasradaki-maden-faciasi-tutuklu-sayisi-5e-yukseldi-h1590453",
    "https://www.ensonhaber.com/yasa-disi-bahis-operasyonunda-4-hakem-ve-13-futbolcu-tutuklandi-h1590454",
    "https://www.ensonhaber.com/yaban-hayvanlarinin-kentlere-inmesinin-nedeni-kolay-yiyecek-arayisi-h1590455",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/real-madrid-real-sociedadi-farkli-gecti-arda-guler-sov-yapti-h1590946",
    "https://www.ensonhaber.com/tbmmde-butce-maratonu-kesintisiz-suruyor-h1590947",
    "https://www.ensonhaber.com/oguz-kaan-salici-chp-genel-baskanligina-adayligini-ilan-etti-h1590948",
-   "https://www.ensonhaber.com/istanbul-bayrampasada-kadinin-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-h1590949"
+   "https://www.ensonhaber.com/istanbul-bayrampasada-kadinin-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-h1590949",
+   "https://www.ensonhaber.com/cumhurbaskani-erdogan-miamide-coskuyla-karsilandi-h1590950"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684165-sirbistanda-buyuk-patlama-baskent-belgrad-sarsildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684164-irandan-tasarruf-hamlesi-devlet-kurumlari-tatil-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684167-sehit-yakinlari-ve-gazilerin-elektrik-tarifesine-iliskin-yeni-duzenleme",
    "https://ekonomi.haber7.com/ekonomi/haber/3684169-gram-altin-gune-nasil-basladi-yatirimcilar-dikkat",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684605-cumhurbaskani-recep-tayyip-erdogan-g20-zirvesi-icin-abdye-geldi",
    "https://www.haber7.com/dunya/haber/3684606-turkiye-baska-ulkeye-ucak-hibe-etti-iddiasi-aciklama-geldi",
    "https://www.haber7.com/dunya/haber/3684607-vatikanda-dikkat-ceken-karar-papa-ilk-kez-yapti",
-   "https://www.haber7.com/dunya/haber/3684608-guvenligimiz-icin-bir-tehdit-dediler-turkiye-arka-bahcemizde-ilerliyor"
+   "https://www.haber7.com/dunya/haber/3684608-guvenligimiz-icin-bir-tehdit-dediler-turkiye-arka-bahcemizde-ilerliyor",
+   "https://www.haber7.com/guncel/haber/3684609-aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-butceleri-kabul-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2748,8 +2748,6 @@
   ]
  },
  "recent_titles": [
-  "rusyanın özel askeri harekatı sürüyor haftalık süreçte 5 yerleşim yeri kontrol altına alındı",
-  "istanbulda korkutan yangın çok sayıda ekip bölgede",
   "muşta pancar üreticileri kar ve dona rağmen hasat mesaisini sürdürüyor",
   "gönüllere dokunan anlar unutulmadı cumhurbaşkanı erdoğandan iki çocuğa anlamlı hediye",
   "uefa kulüpler sıralaması güncellendi süper lig devi 7 basamak birden yükseldi",
@@ -4247,6 +4245,8 @@
   "oğuz kaan salıcı chp genel başkanlığına adaylığını ilan etti",
   "vatikanda dikkat çeken karar papa ilk kez yaptı",
   "istanbul bayrampaşada kadının devrilen direğin altında kalmaktan kurtulduğu anlar",
-  "güvenliğimiz için bir tehdit dediler türkiye arka bahçemizde ilerliyor"
+  "güvenliğimiz için bir tehdit dediler türkiye arka bahçemizde ilerliyor",
+  "aile ve sosyal hizmetler ile milli eğitim bakanlıklarının 2027 yılı bütçeleri kabul edildi",
+  "cumhurbaşkanı erdoğan miamide coşkuyla karşılandı"
  ]
 }
