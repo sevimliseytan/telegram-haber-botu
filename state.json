@@ -253,11 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bilecikte-direksiyonda-kalp-krizi-gecirip-otomobille-2-yayaya-carpan-surucu-kurtarilamadi-h1590516",
-   "https://www.ensonhaber.com/cagla-tugaltay-cinayetinde-7-supheli-adliyeye-sevk-edildi-h1590517",
-   "https://www.ensonhaber.com/abdde-camilere-ve-muslumanlara-yonelik-saldirilar-yeniden-gundemde-h1590518",
-   "https://www.ensonhaber.com/israilin-ateskese-ragmen-gazzeye-saldirilarinda-hamile-kadin-ve-esi-dahil-4-filistinli-hay-h1590519",
-   "https://www.ensonhaber.com/sivasta-tir-soforu-aracinda-olu-halde-bulundu-h1590520",
    "https://www.ensonhaber.com/gaziantepte-basibos-sokak-kopegi-dehseti-kulubedeki-kedileri-parcaladilar-h1590521",
    "https://www.ensonhaber.com/antalyada-25-metrelik-olum-ucurumu-otomobildeki-2-kisi-kurtarildi-h1590522",
    "https://www.ensonhaber.com/sirbistandaki-patlamanin-yarattigi-hasar-havadan-goruntulendi-h1590523",
@@ -752,7 +747,12 @@
    "https://www.ensonhaber.com/turkiye-haftalik-calisma-suresinde-avrupanin-zirvesinde-h1591010",
    "https://www.ensonhaber.com/arda-guler-osasuna-karsisinda-resital-sundu-ispanyada-mansetleri-susledi-h1591011",
    "https://www.ensonhaber.com/volvo-ceosundan-calisanlara-alarm-mesaji-durum-kritik-h1591012",
-   "https://www.ensonhaber.com/hamastan-lapide-tepki-aciklamalar-israili-gazzedeki-suclardan-kurtarmaz-h1591013"
+   "https://www.ensonhaber.com/hamastan-lapide-tepki-aciklamalar-israili-gazzedeki-suclardan-kurtarmaz-h1591013",
+   "https://www.ensonhaber.com/tekirdagda-10-aracin-karistigi-zincirleme-kazada-3-kisi-yaralandi-h1591014",
+   "https://www.ensonhaber.com/mecliste-butce-maratonunda-son-haftaya-girildi-h1591015",
+   "https://www.ensonhaber.com/asenadan-esi-kani-kudulu-paylasim-kocam-da-kocam-h1591016",
+   "https://www.ensonhaber.com/ineklerin-neden-ust-disleri-yok-iste-yaniti-h1591017",
+   "https://www.ensonhaber.com/abdullah-kigili-hayatini-kaybetti-h1591018"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684208-israil-saldirilarinda-yaralanan-filistinli-annenin-karnindaki-bebek-kurtarildi",
-   "https://www.haber7.com/dunya/haber/3684211-petrol-kavgasi-ingiltere-ve-arjantin-birbirine-girdi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684212-fenerbahce-yollarini-ayirmisti-dirk-kuyt-ilk-macinda-tarihe-gecti",
    "https://www.haber7.com/dunya/haber/3684213-brezilyada-kamyonun-kabini-dorsesinden-ayrilarak-one-devrildi",
    "https://www.haber7.com/dunya/haber/3684214-ingiliz-mahkemesinden-fetocu-akin-ipeke-agir-darbe-turkiye-lehine-karar",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684605-cumhurbaskani-recep-tayyip-erdogan-g20-zirvesi-icin-abdde",
    "https://ekonomi.haber7.com/ekonomi/haber/3684653-depolari-doldurmak-icin-sali-gecesini-bekleyin-motorine-35-tlyi-asan-indirim-geliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684654-dolar-ve-euro-haftaya-nasil-basladi-iste-guncel-fiyatlar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684655-asgari-ucret-zammi-oncesi-kritik-surec-tum-turkiyede-ekipler-sahaya-indi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684655-asgari-ucret-zammi-oncesi-kritik-surec-tum-turkiyede-ekipler-sahaya-indi",
+   "https://www.haber7.com/guncel/haber/3684656-kar-ve-tipi-nedeniyle-42-yerlesim-yeri-ulasima-kapandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684657-dunya-372-trilyon-dolar-borclu-simdi-kim-dusunsun"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2753,8 +2753,6 @@
   ]
  },
  "recent_titles": [
-  "fırat üniversitesinde yeni nesil gazetecilik ve olası sorunlar konferansı düzenlendi",
-  "türkiye küresel yetenek yarışına katıldı 113 kişiye teslim edildi",
   "susurluk ve gönen çaylarını kirleten tesislere 105 milyon lira ceza",
   "izmirde zehrayı öldüren eşinin cezası bozuldu",
   "cumhurbaşkanı erdoğan türk dünyasıyla ilişkilerimizde yeni sayfalar açtık",
@@ -4252,6 +4250,8 @@
   "hamastan lapide tepki açıklamalar israili gazzedeki suçlardan kurtarmaz",
   "tekirdağda 10 aracın karıştığı zincirleme kazada 3 kişi yaralandı",
   "asenadan eşi kani kudulu paylaşım kocam da kocam",
-  "ineklerin neden üst dişleri yok işte yanıtı"
+  "ineklerin neden üst dişleri yok işte yanıtı",
+  "abdullah kiğılı hayatını kaybetti",
+  "azerbaycan ile özbekistan arasında zengezur koridoruna ilişkin mutabakat zaptı imzalandı"
  ]
 }
