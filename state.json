@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/diyarbakirda-tarihi-mekanlar-kar-yagisiyla-beyaza-burundu-h1590508",
-   "https://www.ensonhaber.com/gaziantepte-cocuklarin-tehlikeli-kar-topu-oyunu-otobus-surucusunu-canindan-ediyordu-h1590509",
    "https://www.ensonhaber.com/haydarpasa-tren-garinda-test-surusu-gerceklestirildi-h1590510",
    "https://www.ensonhaber.com/diyarbakirda-6-yil-sonra-cozulen-cinayet-davasinda-19-sanik-hakim-karsisinda-h1590511",
    "https://www.ensonhaber.com/konyada-babasina-masaj-yaptirdi-beyin-damari-yirtildi-h1590512",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/muhsin-kose-abd-ziyaretinde-cumhurbaskani-erdogana-eslik-etti-h1591002",
    "https://www.ensonhaber.com/otomobil-pazarinda-2027-uyarisi-satislar-900-bine-kadar-gerileyebilir-h1591003",
    "https://www.ensonhaber.com/denizlide-kulup-baskanina-saldiri-eski-baskan-tutuklandi-h1591004",
-   "https://www.ensonhaber.com/g20nin-kurucusu-paul-martin-hayatini-kaybetti-h1591005"
+   "https://www.ensonhaber.com/g20nin-kurucusu-paul-martin-hayatini-kaybetti-h1591005",
+   "https://www.ensonhaber.com/istanbulda-maldivleri-andiran-manzarada-kano-keyfi-h1591006",
+   "https://www.ensonhaber.com/hatayda-is-yerinden-200-bin-tllik-vurgun-yaptilar-h1591007"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684207-devlet-desteginde-yeni-tarife-belli-oldu-dogal-gaz-yardimi-artirildi",
-   "https://www.haber7.com/guncel/haber/3684206-kesis-daginda-bulut-denizi-mesaisi-gorenler-hayran-kaliyor",
    "https://www.haber7.com/guncel/haber/3684210-25-ilde-yasa-disi-bahis-operasyonu-4-hakem-ve-13-futbolcu-tutuklandi",
    "https://www.haber7.com/teknoloji/haber/3684209-anthropicten-uyari-yapay-zeka-insan-kontrolunden-cikabilir",
    "https://www.haber7.com/dunya/haber/3684208-israil-saldirilarinda-yaralanan-filistinli-annenin-karnindaki-bebek-kurtarildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684648-diyarbakirda-bazi-ucak-seferleri-iptal-edildi",
    "https://www.haber7.com/dunya/haber/3684651-savaslar-ve-istihbarat-uzerine",
    "https://www.haber7.com/guncel/haber/3684650-yitik-ilim-hazinemizin-buyuk-kasifi-prof-dr-fuat-sezgin",
-   "https://www.haber7.com/eskisehir/3684652-eskisehirde-21-yasindaki-hastada-kanli-diskilama-sikayeti-kanser-cikti"
+   "https://www.haber7.com/eskisehir/3684652-eskisehirde-21-yasindaki-hastada-kanli-diskilama-sikayeti-kanser-cikti",
+   "https://www.haber7.com/guncel/haber/3684605-cumhurbaskani-recep-tayyip-erdogan-g20-zirvesi-icin-abdde",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684653-depolari-doldurmak-icin-sali-gecesini-bekleyin-motorine-35-tlyi-asan-indirim-geliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2753,14 +2753,6 @@
   ]
  },
  "recent_titles": [
-  "halalbooking capital millsten 2 milyon dolarlık ek yatırım aldı",
-  "peş peşe uyarıların ardından 10 maddelik önlem 81 ile gönderildi tedbir planı devrede",
-  "fbi abd başkanı trumpa fahri özel ajan ünvanı verdi",
-  "suudi arabistan veliaht prensi muhammed bin selman g20 ziyaretini iptal etti",
-  "cennet vatanımızın eşsiz manzarası büyüledi",
-  "konya şebi arûsa hazırlanıyor şehir ışıl ışıl oldu",
-  "maserati tridente konsepti tanıtıldı martı kanat kapılı dört kişilik gt",
-  "cumhurbaşkanı erdoğan haliç kongre merkezinde kitap tanıtım programına katıldı",
   "survivor berna keklikler fenomen sevgilisinden evlilik teklifi aldı",
   "uefadan türk takımlarına 96 milyon euroluk servet en çok hangi kulüpler para aldı",
   "cumhurbaşkanı erdoğandan son dakika açıklamalar",
@@ -4252,6 +4244,14 @@
   "denizlide kulüp başkanına saldırı eski başkan tutuklandı",
   "g20nin kurucusu paul martin hayatını kaybetti",
   "istanbulda maldivleri andıran manzarada kano keyfi",
-  "gram altında yön aşağı döndü fed dalgası devam ediyor"
+  "gram altında yön aşağı döndü fed dalgası devam ediyor",
+  "depoları doldurmak için salı gecesini bekleyin motorine 35 tlyi aşan indirim geliyor",
+  "dolar ve euro haftaya nasıl başladı işte güncel fiyatlar",
+  "hatayda iş yerinden 200 bin tllik vurgun yaptılar",
+  "erzurumda buz tutan şadırvana rağmen abdest alıyorlar",
+  "anthropic ceosu amodei yapay zeka modellerinin nasıl çalıştığını tam olarak bilmiyoruz",
+  "türkiye haftalık çalışma süresinde avrupanın zirvesinde",
+  "arda güler osasuna karşısında resital sundu ispanyada manşetleri süsledi",
+  "volvo ceosundan çalışanlara alarm mesajı durum kritik"
  ]
 }
