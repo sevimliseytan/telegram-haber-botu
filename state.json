@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/gamze-ercel-ikinci-kez-anne-oldu-kizinin-ismini-de-acikladi-h1590502",
    "https://www.ensonhaber.com/turkiyeye-10-ayda-94-milyar-dolarlik-uluslararasi-yatirim-geldi-h1590503",
    "https://www.ensonhaber.com/umit-yenisehirli-yazdi-eisenkot-da-once-aglama-duvarina-gitti-h1590504",
    "https://www.ensonhaber.com/medinedeki-tarihi-gars-kuyusu-umrecilerin-ziyaret-duraklari-arasinda-h1590505",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/fenerbahce-icin-dikkat-ceken-tahmin-ridvan-dilmen-bir-tik-daha-ileri-gidiyorum-diyerek-aci-h1590996",
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-abdde-gorusmelere-basladi-h1590997",
    "https://www.ensonhaber.com/brent-petrol-fiyatlari-yeni-haftaya-yukselerek-basladi-h1590998",
-   "https://www.ensonhaber.com/erzurumda-tarim-ve-sanayi-daraldi-ticaret-buyudu-h1590999"
+   "https://www.ensonhaber.com/erzurumda-tarim-ve-sanayi-daraldi-ticaret-buyudu-h1590999",
+   "https://www.ensonhaber.com/abden-cine-ekonomik-iliskilerde-denge-ve-esit-rekabet-cagrisi-h1591000"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684195-dunyanin-en-yasli-insani-hayatini-kaybetti",
-   "https://spor.haber7.com/futbol/haber/3684194-fatih-terimden-flas-hamle-o-sozlerin-patentini-aldi-artik-izinsiz-kullanilamayacak",
-   "https://www.haber7.com/3sayfa/haber/3684193-izmirde-evde-103-bin-423-sentetik-hap-ele-gecirildi",
-   "https://www.haber7.com/guncel/haber/3684196-sariyerde-seyir-halindeki-aracta-kanli-hesaplasma-1-olu",
    "https://www.haber7.com/dunya/haber/3684198-israilden-kudus-ekmegine-engel",
    "https://www.haber7.com/seyahat/haber/3684200-muradiye-selalesinde-kis-masali-kar-ve-buzun-bulustugu-essiz-manzara",
    "https://ekonomi.haber7.com/ekonomi/haber/3684202-kasim-indirimlerinde-vatandasa-iade-tuzagi-tuketiciler-dikkat",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684636-ticaret-bakanligi-kasimda-604-firmaya-dahilde-isleme-izin-belgesi-verdi",
    "https://www.haber7.com/guncel/haber/3684637-bursada-2-isci-servisi-kaza-yapti-yaralilar-var",
    "https://www.haber7.com/siyaset/haber/3684639-yeni-partide-kaos-istifalar-kesilmiyor-30-vekilden-ozgur-ozel-ve-imamogluna-buyuk-sok",
-   "https://www.haber7.com/guncel/haber/3684642-camide-dans-eden-5-ogrenci-icin-dikkat-ceken-yorum-cocuklar-yakinda-ibadeti-de-ogrenir"
+   "https://www.haber7.com/guncel/haber/3684642-camide-dans-eden-5-ogrenci-icin-dikkat-ceken-yorum-cocuklar-yakinda-ibadeti-de-ogrenir",
+   "https://www.haber7.com/guncel/haber/3684637-bursada-isci-servisleri-kaza-yapti-yaralilar-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684641-altin-fiyatlari-ne-kadar-oldu-iste-guncel-rakamlar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684643-aralikta-mi-ocakta-mi-emekli-olmak-avantajli",
+   "https://www.haber7.com/dunya/haber/3684645-lavrovun-kiyafet-tercihi-tum-dikkatleri-uzerine-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2147,7 +2147,6 @@
    "https://www.mynet.com/magazin/biran-damla-yilmaz-dan-halef-itirafi-ve-torpil-iddialarina-yanit-130100608947"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/rusyadan-kievin-ilerleme-iddialarina-goruntulu-yalanlama-sanal-zaferler-1110867040.html",
    "https://anlatilaninotesi.com.tr/20261207/meb-karar-verdi-istanbulda-ingiliz-okulunun-ortaokul-kismi-kapatildi--1110867203.html",
    "https://anlatilaninotesi.com.tr/20261207/istanbulda-polisi-darp-etmisti-supheli-gozaltina-alindi-1110867411.html",
    "https://anlatilaninotesi.com.tr/20261207/1110867563.html",
@@ -2646,7 +2645,8 @@
    "https://anlatilaninotesi.com.tr/20261214/belcikada-sira-disi-yilbasi-onlemi-genclere-ev-hapsi-verildi-1111009666.html",
    "https://anlatilaninotesi.com.tr/20261214/lavrov-g20-zirvesi-icin-miamide-1111009882.html",
    "https://anlatilaninotesi.com.tr/20261214/rostec-genel-muduru-cemezov-su-57e-savas-ucaklarinin-yurt-disina-teslimatina-baslandi-1111010271.html",
-   "https://anlatilaninotesi.com.tr/20261214/vakifbank-dunya-kulupler-sampiyonasinda-5-kez-sampiyon-oldu-1111010028.html"
+   "https://anlatilaninotesi.com.tr/20261214/vakifbank-dunya-kulupler-sampiyonasinda-5-kez-sampiyon-oldu-1111010028.html",
+   "https://anlatilaninotesi.com.tr/20261214/istanbulda-12-katli-binada-yangin-cikti-itfaiye-ust-katlarda-mahsur-kalan-30-kisiyi-kurtardi-1111011025.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2753,14 +2753,6 @@
   ]
  },
  "recent_titles": [
-  "ab ülkeleri sigaradan alınan asgari verginin iki katından fazla artırılmasında anlaştı",
-  "nitelikli yatırımın ve nitelikli işgücünün yeni rotası türkiye",
-  "toyotanın tahtını solladı 1468 kilometre menzilli aracıyla rekorları altüst etti",
-  "konya büyükşehirin irfada düzenlediği mevlanayı anma etkinlikleri gönüllere dokunuyor",
-  "uzmanlardan brüksele made in europe çağrısı olan avrupanın güvenlik mimarisine olur",
-  "sivilce gibi görülen şişlikler kalıcı doku kaybına neden olabiliyor",
-  "cumhurbaşkanı koruma müdürü muhsin köse şimdi genel müdür oldu",
-  "türkiye yüzyılında imam hatipler için 100 proje hamlesi",
   "ito başkanı avdagiçten şirketlerin üretimden kopmaması için tedbir çağrısı",
   "gaziantep büyükşehir kar yağışına tam donanımlı hazır",
   "konyada mevlânânın hayat yolculuğunu anlatan özel sergi başkan altaydan davet",
@@ -4252,6 +4244,14 @@
   "camide dans eden 5 öğrenci için dikkat çeken yorum çocuklar yakında ibadeti de öğrenir",
   "altın fiyatları ne kadar oldu işte güncel rakamlar",
   "aralıkta mı ocakta mı emekli olmak avantajlı",
-  "erzurumda tarım ve sanayi daraldı ticaret büyüdü"
+  "erzurumda tarım ve sanayi daraldı ticaret büyüdü",
+  "lavrovun kıyafet tercihi tüm dikkatleri üzerine çekti",
+  "ne tarihi eser ne define toprağın altından tam 80 kiloluk ekmek çıktı",
+  "brent petrolde 4 ayın en düşük seviyesi görüldü piyasaları hareketlendiren gelişme",
+  "abden çine ekonomik ilişkilerde denge ve eşit rekabet çağrısı",
+  "meta çöktü paylaşımı gündem oldu 42 saat sonra internet kapanacak",
+  "muhsin köse abd ziyaretinde cumhurbaşkanı erdoğana eşlik etti",
+  "otomobil pazarında 2027 uyarısı satışlar 900 bine kadar gerileyebilir",
+  "istanbulda 12 katlı binada yangın çıktı itfaiye üst katlarda mahsur kalan 30 kişiyi kurtardı"
  ]
 }
