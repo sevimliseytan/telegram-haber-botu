@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/istanbul-bogazinda-goruntulendi-yunuslar-gorsel-solen-sundu-h1590731",
-   "https://www.ensonhaber.com/rizede-kereste-fabrikasindaki-patlama-ani-guvenlik-kamerasinda-h1590732",
    "https://www.ensonhaber.com/hindistanda-2-kisiyi-olduren-firari-kaplan-8-gun-sonra-yakalandi-h1590733",
    "https://www.ensonhaber.com/sirnakta-koy-yollarini-acmak-icin-calismalar-gece-gec-saatlere-kadar-suruyor-h1590734",
    "https://www.ensonhaber.com/2-ligde-zlatan-ibrahimovici-hatirlatan-rovesata-golu-h1590735",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/g-20-zirvesinde-erdogan-aliyev-ve-pasinyanin-samimi-diyalogu-h1591226",
    "https://www.ensonhaber.com/chpli-oguz-kaan-salicinin-vahdettinin-mezarinda-fotografi-ortaya-cikti-h1591227",
    "https://www.ensonhaber.com/murat-kurumdan-nerede-bu-toki-konutlari-diyen-milletvekiline-sert-cevap-h1591228",
-   "https://www.ensonhaber.com/g20-zirvesine-damga-vuran-goruntu-erdogan-trump-ve-si-yan-yana-h1591229"
+   "https://www.ensonhaber.com/g20-zirvesine-damga-vuran-goruntu-erdogan-trump-ve-si-yan-yana-h1591229",
+   "https://www.ensonhaber.com/g20-zirvesinde-dunya-liderlerini-donald-trumpin-altin-heykeli-karsiladi-h1591230",
+   "https://www.ensonhaber.com/yerli-mali-haftasinda-kemal-kilicdarogluna-anamur-muzu-ikrami-h1591231"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ekonomi/haber/3684420-insansi-robot-uretiminde-togg-modeli-gundemde-dev-holdingler-harekete-gecti",
    "https://ekonomi.haber7.com/ekonomi/haber/3684421-marketlerdeki-paketli-gidalarda-yeni-donem-1-ocakta-basliyor",
    "https://www.haber7.com/guncel/haber/3684422-rizede-kereste-fabrikasinda-korkutan-patlama-o-anlar-kamerada",
    "https://www.haber7.com/guncel/haber/3684423-4-ilde-yogun-kar-325-yol-ulasima-kapandi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684867-bakan-kurum-duyurdu-sure-uzatiliyor-kanun-maddesi-mecliste",
    "https://ekonomi.haber7.com/ekonomi/haber/3684869-bakan-kurumdan-selcuk-ozdagin-toki-sozlerine-sert-cevap-burada-ahkam-kesiyorsun",
    "https://ekonomi.haber7.com/ekonomi/haber/3684870-avrupa-borsalari-karisik-seyirle-kapandi",
-   "https://spor.haber7.com/trabzonspor/haber/3684871-trabzonsporu-sarsan-haber-sakatlanan-salah-ingiltereye-gidiyor"
+   "https://spor.haber7.com/trabzonspor/haber/3684871-trabzonsporu-sarsan-haber-sakatlanan-salah-ingiltereye-gidiyor",
+   "https://www.haber7.com/egitim/haber/3684872-acik-liseye-gecis-1-yilda-20-bin-artti-ancak-sonuclar-cok-riskli"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,8 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "ak parti kadın kollarından kadın girişimcilere yeni eğitim ve saha desteği",
-  "son dakika bahçeliden önemli açıklamalar",
   "bilecikte direksiyonda kalp krizi geçirip otomobille 2 yayaya çarpan sürücü kurtarılamadı",
   "hande subaşı sessiz sedasız evlendi gelinliği tam not aldı",
   "ülkü ocaklı gençlik elçileri bağımlılık eğitimlerine katılan 90 üniversiteliye belge",
@@ -4262,6 +4260,8 @@
   "avrupa borsaları karışık seyirle kapandı",
   "trabzonsporu sarsan haber sakatlanan salah ingiltereye gidiyor",
   "g20 zirvesine damga vuran görüntü erdoğan trump ve şi yan yana",
-  "g20 zirvesinde dünya liderlerini donald trumpın altın heykeli karşıladı"
+  "g20 zirvesinde dünya liderlerini donald trumpın altın heykeli karşıladı",
+  "açık liseye geçiş 1 yılda 20 bin arttı ancak sonuçlar çok riskli",
+  "yerli malı haftasında kemal kılıçdaroğluna anamur muzu ikramı"
  ]
 }
