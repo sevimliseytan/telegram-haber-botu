@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/eskisehirde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakima-alindi-h1590676",
    "https://www.ensonhaber.com/turkiye-irak-enerji-hattinda-kritik-adim-600-megavatlik-akis-basladi-h1590677",
    "https://www.ensonhaber.com/bursada-saganak-hayati-olumsuz-etkiledi-57074-h1590678",
    "https://www.ensonhaber.com/istanbulda-luks-otomobil-onundeki-araca-carpti-7-yarali-h1590679",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/ekimde-tavuk-eti-azaldi-yumurta-uretimi-artti-h1591171",
    "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-oldu-h1591172",
    "https://www.ensonhaber.com/burdur-vali-yardimcisi-tugce-orhandan-torpil-iddialarini-sinav-sonuclu-yanit-h1591173",
-   "https://www.ensonhaber.com/kocaelide-cokme-meydana-gelen-sokak-trafige-kapatildi-h1591174"
+   "https://www.ensonhaber.com/kocaelide-cokme-meydana-gelen-sokak-trafige-kapatildi-h1591174",
+   "https://www.ensonhaber.com/gecmeyen-oksuruge-siyah-turp-bal-tedavisi-12-saatte-bitiriyor-h1591175"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3683802-istanbul-anadolu-2-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/dunya/haber/3684359-gazzede-sporun-kalbine-kursun-eski-filistinli-basketbolcu-defnedildi",
    "https://spor.haber7.com/voleybol/haber/3684360-eczacibasi-kulupler-dunya-sampiyonasinda-finalde",
    "https://www.haber7.com/teknoloji/haber/3684362-bilgenin-daha-buyuk-modeli-icin-gelistirici-agi-genisletilecek",
    "https://www.haber7.com/guncel/haber/3684361-zincirleme-kazada-araclar-hurdaya-dondu-7-yarali",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684815-dogalgaz-kesintisi-karsi-etkiledi-valilikten-beklenen-aciklama-geldi",
    "https://www.haber7.com/3sayfa/haber/3684816-capraz-cayinda-kadin-cesedi-bulundu-detaylar-kahretti",
    "https://www.haber7.com/bursa/3684816-capraz-cayinda-kadin-cesedi-bulundu-detaylar-kahretti",
-   "https://www.haber7.com/kultur/haber/3684817-malatyada-festival-heyecani-ikinci-bulusmanin-tarihi-belli-oldu"
+   "https://www.haber7.com/kultur/haber/3684817-malatyada-festival-heyecani-ikinci-bulusmanin-tarihi-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3684797-abdullah-kigiliya-veda-edildi-cenaze-toreninde-dikkat-ceken-detay",
+   "https://www.haber7.com/guncel/haber/3684818-tarihci-anapali-kurtulmusun-samdaki-sultan-vahdettinin-kabri-mesajini-degerlendirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,11 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "devlet desteğinde yeni tarife belli oldu doğal gaz yardımı artırıldı",
-  "keşiş dağında bulut denizi mesaisi görenler hayran kalıyor",
-  "anthropicten uyarı yapay zeka insan kontrolünden çıkabilir",
-  "israil saldırılarında yaralanan filistinli annenin karnındaki bebek kurtarıldı",
-  "tolun f geriye atışta türkiyede bir ilke imza attı",
   "fatih tekke trabzonspordan ayrılık nedenini ilk kez açıkladı",
   "bakanlık duyurdu doğal gaz tüketim desteği birim tutarları yüzde 160 artırıldı",
   "tuncelide turuncu kar kaplanları zorlu kış şartlarında görev başında",
@@ -4262,6 +4257,11 @@
   "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş öldü",
   "burdur vali yardımcısı tuğçe orhandan torpil iddialarını sınav sonuçlu yanıt",
   "kocaelide çökme meydana gelen sokak trafiğe kapatıldı",
-  "malatyada festival heyecanı ikinci buluşmanın tarihi belli oldu"
+  "malatyada festival heyecanı ikinci buluşmanın tarihi belli oldu",
+  "tarihçi anapalı kurtulmuşun şamdaki sultan vahdettinin kabri mesajını değerlendirdi",
+  "gaziantep büyküşehirden çiftçilere yüzde 50 hibeli fidan desteği",
+  "psgnin fifa kıtalararası kupa finalindeki rakibi belli oldu",
+  "geçmeyen öksürüğe siyah turpbal tedavisi 12 saatte bitiriyor",
+  "celta vigo kalecisi ionut raduya soygun şoku ellerini bağlayıp odaya kilitlediler"
  ]
 }
