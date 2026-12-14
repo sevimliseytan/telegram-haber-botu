@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/okan-buruk-bir-galatasaray-efsanesinin-daha-onune-gecti-h1590746",
-   "https://www.ensonhaber.com/yapay-zeka-sirketleri-2027de-rekor-borclanmaya-hazirlaniyor-h1590747",
-   "https://www.ensonhaber.com/samsunda-kar-ve-buzla-kapli-golde-kano-yaptilar-h1590748",
-   "https://www.ensonhaber.com/sanliurfada-telefonla-konusan-alkollu-sahis-firat-nehrine-dusurerek-boguldu-h1590749",
    "https://www.ensonhaber.com/cin-altin-alimlarini-25inci-aya-tasirken-brent-petrol-85-dolarin-altina-indi-h1590750",
    "https://www.ensonhaber.com/aile-ve-sosyal-hizmetler-bakanligi-7-bin-personel-alimi-yapacak-h1590751",
    "https://www.ensonhaber.com/balikesirde-yazliklar-su-altinda-kaldi-h1590752",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/cumhurbaskani-erdogan-g20-liderler-zirvesinde-konusuyor-h1591241",
    "https://www.ensonhaber.com/besiktastan-ayriliyor-mu-dusan-vlahovicten-transfer-iddialarina-yanit-h1591242",
    "https://www.ensonhaber.com/yasin-ozcan-eksiklerim-var-h1591243",
-   "https://www.ensonhaber.com/euroleaguede-takim-sayisi-yeni-sezonda-24e-cikacak-h1591244"
+   "https://www.ensonhaber.com/euroleaguede-takim-sayisi-yeni-sezonda-24e-cikacak-h1591244",
+   "https://www.ensonhaber.com/g20de-si-cinpingin-icecegine-cinli-gorevliler-mudahale-etti-kendi-termosundan-icti-h1591245",
+   "https://www.ensonhaber.com/vincenzo-italiano-rakibi-asmak-kolay-olmadi-h1591246",
+   "https://www.ensonhaber.com/volkan-demirel-ilk-golde-faul-var-h1591247",
+   "https://www.ensonhaber.com/sanliurfada-ruhsatsiz-sac-ekimi-yapan-isletmeye-451-bin-lira-ceza-kesildi-h1591248"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684421-asgari-ucret-maratonunda-gozler-sali-gunune-cevrildi",
    "https://www.haber7.com/guncel/haber/3684434-trabzonda-gunduz-vakti-ayi-surprizi-aracin-onunden-ormana-boyle-daldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684435-gumuste-sert-cakilma-persembe-yuzde-8-eridi-ons-43-dolarin-altina-dustu",
    "https://www.haber7.com/guncel/haber/3684436-yesilay-bagimlilik-endustrisine-karsi-savunuculuk-agini-guclendiriyor",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3684882-buna-bir-nokta-koyalim-diyen-vlahovicten-transfer-iddialarina-cevap",
    "https://www.haber7.com/siyaset/haber/3684883-bakan-goktas-yalana-iftiraya-ve-manipulasyona-gecit-vermem",
    "https://spor.haber7.com/besiktas/haber/3684882-net-olarak-soyluyorum-diyen-vlahovicten-transfer-iddialarina-cevap",
-   "https://spor.haber7.com/besiktas/haber/3684884-besiktasin-yildizindan-turkce-itirafi-her-gun-calisiyorum"
+   "https://spor.haber7.com/besiktas/haber/3684884-besiktasin-yildizindan-turkce-itirafi-her-gun-calisiyorum",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684869-bakan-kurumdan-selcuk-ozdag-ve-gokhan-gunaydina-sert-yanit"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "japonyada yaşlılar robot arkadaşlara yöneliyor sevgi ve teselli için çocuk edindiler",
-  "türkiye için yeni ihracat kapısı sentetik jet yakıtı",
-  "aile eğitim bülteni aralık sayısı yayımlandı",
   "trabzonsporun fenerbahçe maçı kadrosu belli oldu",
   "antalyada 15 yaşındaki kız çocuğundan 2 gündür haber alınamıyor",
   "erzurumda karda kaybolan 82 yaşındaki vatandaşı polis kurtardı",
@@ -4262,6 +4259,9 @@
   "g20de şi cinpingin içeceğine çinli görevliler müdahale etti kendi termosundan içti",
   "vincenzo italiano rakibi aşmak kolay olmadı",
   "volkan demirel ilk golde faul var",
-  "iranlı uzman insan hakları tüm insanları koruma yükümlülüğüdür"
+  "iranlı uzman insan hakları tüm insanları koruma yükümlülüğüdür",
+  "bakan kurumdan selçuk özdağ ve gökhan günaydına sert yanıt",
+  "g20 zirvesinde gazetecilere 3 dolarlık trump suyu satılıyor",
+  "şanlıurfada ruhsatsız saç ekimi yapan işletmeye 451 bin lira ceza kesildi"
  ]
 }
