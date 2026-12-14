@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/donald-trumptan-milwaukeedeki-cami-saldirisina-iliskin-aciklama-h1590659",
-   "https://www.ensonhaber.com/erzurumspor-fk-taraftarlari-tesislere-gitti-serkan-ozbaltaya-tepki-h1590660",
    "https://www.ensonhaber.com/ugurcan-cakir-mac-biter-bitmez-soyunma-odasina-kostu-h1590661",
    "https://www.ensonhaber.com/istanbulda-5-katli-binanin-balkonu-coktu-bina-tahliye-edildi-h1590662",
    "https://www.ensonhaber.com/orduda-bir-vatandas-dusen-kisiyi-kurtarmak-isterken-ayagini-kirdi-h1590663",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/omer-gedik-kedileri-icin-film-ariyor-h1591154",
    "https://www.ensonhaber.com/buyukcekmece-belediye-baskani-hasan-akgunun-tutukluluk-haline-devam-karari-h1591155",
    "https://www.ensonhaber.com/volkswagen-cinlilerle-rekabet-edebilmek-icin-kendi-cipini-uretecek-h1591156",
-   "https://www.ensonhaber.com/besiktasta-antony-icin-ilk-temas-kuruldu-h1591157"
+   "https://www.ensonhaber.com/besiktasta-antony-icin-ilk-temas-kuruldu-h1591157",
+   "https://www.ensonhaber.com/israil-hapishanesinde-uyuz-hastaligina-yakalanan-ve-tibbi-ihmale-maruz-kalan-filistinli-es-h1591158",
+   "https://www.ensonhaber.com/rusya-savunma-bakanligi-ukrayna-ile-ateskes-ilan-edildi-h1591159"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3684346-motosikletin-sampiyonlari-umraniyede-odullerini-aldi",
    "https://www.haber7.com/dunya/haber/3684347-almanyadan-kritik-israil-karari-iki-ulke-arasinda-en-buyuk-anlasma",
    "https://spor.haber7.com/super-lig/haber/3684348-mustafa-dalci-ilk-2-gol-direncimizi-dusurdu",
    "https://spor.haber7.com/super-lig/haber/3684349-herkes-uc-puan-gozuyle-bakiyor-diyen-fatih-kulaksizdan-kume-dusme-itirafi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684800-son-dakika-hasan-akgunun-tutukluluk-hali-icin-devam-karari",
    "https://ekonomi.haber7.com/ekonomi/haber/3684801-uluslararasi-ticarette-kadin-gucuyle-kalkinma-projesinin-son-duragi-mersin-oldu",
    "https://www.haber7.com/otomobil/haber/3684802-indirimler-500-bin-lirayi-asti-sifir-otomobilde-yil-sonu-firsati",
-   "https://www.haber7.com/seyahat/haber/3684803-erzincanda-kayak-tutkunlarini-sasirtan-surpriz-ardicli-golu-tamamen-dondu"
+   "https://www.haber7.com/seyahat/haber/3684803-erzincanda-kayak-tutkunlarini-sasirtan-surpriz-ardicli-golu-tamamen-dondu",
+   "https://www.haber7.com/guncel/haber/3684804-gelibolu-tarihi-alan-baskanliginda-ihale-usulsuzlugu-iddiasi-mufettisler-devrede"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "trump ve zelenskiy arasında gergin telefon görüşmesi",
-  "abdde dikkat çeken petrol hareketliliği",
-  "abdde camiye silahlı saldırı görüntüler ortaya çıktı",
   "deniz yavuzyılmaz ile özgür özelin tartışmasının detayları ortaya çıktı",
   "fatih terim fenomen sözünü tescil ettirdi",
   "celal adandan gergerlioğluna bakanın sözünü kesme otur yerine",
@@ -4262,6 +4259,9 @@
   "israil hapishanesinde uyuz hastalığına yakalanan ve tıbbi ihmale maruz kalan filistinli esir yaşamını yitirdi",
   "erzincanda kayak tutkunlarını şaşırtan sürpriz ardıçlı gölü tamamen dondu",
   "beşiktaşta antony için ilk görüşmeyi yaptı",
-  "rusya savunma bakanlığı ukrayna ile ateşkes ilan edildi"
+  "rusya savunma bakanlığı ukrayna ile ateşkes ilan edildi",
+  "gelibolu tarihi alan başkanlığında ihale usulsüzlüğü iddiası müfettişler devrede",
+  "icra ihalesinde akılalmaz teklif 12 milyonluk fiat dobloya tam 63 milyon lira verdi",
+  "son dakika moskova duyurdu ukrayna ile ateşkes ilan edildi"
  ]
 }
