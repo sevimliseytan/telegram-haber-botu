@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/oguz-kaan-salici-chp-genel-baskanligina-aday-olacak-h1590699",
-   "https://www.ensonhaber.com/ibrahim-tatlisesin-torun-mesaisi-ibo-dedeniz-kurban-olsun-size-h1590700",
-   "https://www.ensonhaber.com/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-h1590701",
-   "https://www.ensonhaber.com/mehmet-simsek-program-doneminde-brut-rezervlerimiz-418-milyar-dolar-artti-h1590702",
    "https://www.ensonhaber.com/fenerbahce-trabzonspor-rekabetinde-140-randevu-h1590703",
    "https://www.ensonhaber.com/istanbulda-basibos-at-tehlikesi-h1590704",
    "https://www.ensonhaber.com/kayseride-dur-ihtarina-uymayan-surucuye-222-bin-tl-ceza-h1590705",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/2021de-kurulan-cinli-zeekr-1-milyon-otomobil-teslimatini-asti-h1591194",
    "https://www.ensonhaber.com/metadaki-erisim-sorununun-nedeni-aciklandi-siber-saldiri-degil-h1591195",
    "https://www.ensonhaber.com/istanbulda-iki-yil-once-tartistigi-baba-ogulu-olduren-polis-adanada-yakalandi-h1591196",
-   "https://www.ensonhaber.com/kirklarelide-kontrolden-cikan-otomobil-ters-dondu-1-yarali-h1591197"
+   "https://www.ensonhaber.com/kirklarelide-kontrolden-cikan-otomobil-ters-dondu-1-yarali-h1591197",
+   "https://www.ensonhaber.com/istanbulda-metruk-binada-yangin-cikti-h1591198",
+   "https://www.ensonhaber.com/fenerbahcede-kasimpasa-maci-hazirliklari-basladi-29744-h1591199",
+   "https://www.ensonhaber.com/onursal-danistay-baskani-ender-cetinkaya-vefat-etti-h1591200",
+   "https://www.ensonhaber.com/bitlis-merkezli-uyusturucu-operasyonu-30-tutuklama-h1591201"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684387-tel-avivde-tiyatro-gazzede-donan-vicdan",
    "https://www.haber7.com/guncel/haber/3684388-ustadin-yadigari-emine-annemiz-dua-bekliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684389-adaletin-terazisi-baski-kaldirmaz-sigorta-hakemlerine-yasal-guvence-cagrisi",
    "https://www.haber7.com/dunya/haber/3684391-trump-mi-erdogani-ikna-etti-erdogan-mi-trumpi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684839-irak-kuveyt-hattinda-onemli-temas-zeydi-kuveyt-emiri-seyh-es-sabah-ile-gorustu",
    "https://spor.haber7.com/ikinci-lig/haber/3684840-futbolcular-isyan-bayragini-cekti-kulube-ihtarname-gonderdiler",
    "https://www.haber7.com/siyaset/haber/3684828-yeni-parti-mykda-ekrem-imamoglu-kavgasi-diploma-istifa-ve-manisa-gerilimi",
-   "https://www.haber7.com/guncel/haber/3684841-icisleri-bakanligi-sindirgi-belediyesine-sorusturma-izni-verdi"
+   "https://www.haber7.com/guncel/haber/3684841-icisleri-bakanligi-sindirgi-belediyesine-sorusturma-izni-verdi",
+   "https://www.haber7.com/guncel/haber/3684842-milli-insansiz-savas-ucagi-kizilelma-gokyuzunde-sinirlari-zorluyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "haydar aliyev kimdir haydar aliyev neden öldü biyografisi",
-  "diyarbakırda 70 kez kan veren doktorun yeni hedefi 100 kan bağışı",
-  "erdoğan şama gidecek mi kurtulmuş duyurdu çarpıcı kayyum açıklaması gerek kalmayacak",
   "füzeyle yarışır dünyanın en hızlı arabaları açıklandı işte 2026 listesi",
   "yargıtaydan emsal karar tek başına tatile giden eş ağır kusurlu bulundu",
   "son dakika cumhurbaşkanı erdoğan kritik zirve için abdye gidiyor",
@@ -4262,6 +4259,9 @@
   "kırklarelide kontrolden çıkan otomobil ters döndü 1 yaralı",
   "istanbulda metruk binada yangın çıktı",
   "fenerbahçede kasımpaşa maçı hazırlıkları başladı",
-  "onursal danıştay başkanı ender çetinkaya vefat etti"
+  "onursal danıştay başkanı ender çetinkaya vefat etti",
+  "milli insansız savaş uçağı kizilelma gökyüzünde sınırları zorluyor",
+  "israilli bir adam atinada 38 bin euroya aldığı evin yaşlı kiracısını kapı önüne koydu",
+  "bitlis merkezli uyuşturucu operasyonu 30 tutuklama"
  ]
 }
