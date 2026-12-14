@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/manisada-kazada-olen-askerlik-arkadaslari-ayni-gun-topraga-verildi-h1590530",
-   "https://www.ensonhaber.com/mardinde-ayni-tarla-5inci-kez-kundaklandi-bag-evi-ve-tarim-ekipmanlari-yakildi-h1590531",
    "https://www.ensonhaber.com/adiyamanda-kar-yagisini-firsat-bilen-suruculer-kavsakta-drift-atti-h1590532",
    "https://www.ensonhaber.com/devlet-bahceliden-terorsuz-turkiye-cikisi-devlet-politikasi-demektir-h1590533",
    "https://www.ensonhaber.com/40-gunluk-hasret-regaip-kandilinde-sona-erdi-alimin-imamina-kostugu-anlar-duygulandirdi-h1590534",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/istiklal-caddesinde-iki-grup-arasinda-gece-kavgasi-kadinlar-ayirmaya-calisti-h1591023",
    "https://www.ensonhaber.com/trabzonsporun-kadikoy-kabusu-suruyor-h1591025",
    "https://www.ensonhaber.com/abdullah-kigili-kimdir-nereli-abdullah-kigili-cocuklari-ve-serveti-2026-h1591026",
-   "https://www.ensonhaber.com/microsoft-kesintisi-hindistanda-hava-ulasimini-felc-etti-h1591027"
+   "https://www.ensonhaber.com/microsoft-kesintisi-hindistanda-hava-ulasimini-felc-etti-h1591027",
+   "https://www.ensonhaber.com/hakan-cakir-cinayeti-davasinda-yargitay-bassavciligindan-cezalarin-onanmasi-talebi-h1591028",
+   "https://www.ensonhaber.com/sanliurfada-tas-sopa-ve-kureklerin-kullanildigi-kavga-kameraya-yansidi-h1591029"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3684229-fuzeyle-yarisir-dunyanin-en-hizli-arabalari-aciklandi-iste-2026-listesi",
    "https://www.haber7.com/guncel/haber/3684230-son-dakika-cumhurbaskani-erdogan-kritik-zirve-icin-abdye-gidiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684231-istanbul-ekonomi-zirvesinde-kuresel-isbirliginin-gelecegi-konusuldu",
    "https://spor.haber7.com/galatasaray/haber/3684232-galatasarayda-leroy-sane-dibi-gordu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684668-cumhurbaskani-erdogana-abdde-vatandaslar-sevgi-gosterisinde-bulundu",
    "https://www.haber7.com/teknoloji/haber/3684671-xiaominin-cift-ekranli-telefonlari-turkiyede-20-bin-tl-fiyat-farkiyla-neler-degisiyor",
    "https://www.haber7.com/dunya/haber/3684670-fuzeler-acil-dogum-binasini-hedef-aldi-husiler-duyurdu-cok-sayida-olu-ve-yarali-var",
-   "https://www.haber7.com/guncel/haber/3684672-tuncelide-belgeselleri-aratmayan-yaban-hayati-goruntuleri"
+   "https://www.haber7.com/guncel/haber/3684672-tuncelide-belgeselleri-aratmayan-yaban-hayati-goruntuleri",
+   "https://www.haber7.com/guncel/haber/3684674-bayrampasada-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2148,7 +2148,6 @@
    "https://www.mynet.com/magazin/susuz-yaz-3-bolum-fragmani-x-twitter-engeline-takildi-seyirciden-tepki-yagdi-130100608950"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/1110867563.html",
    "https://anlatilaninotesi.com.tr/20261207/cinde-uluslararasi-havacilik-fuari-50den-fazla-ulke-katildi-1110863138.html",
    "https://anlatilaninotesi.com.tr/20261207/abdde-demokratlar-savasin-fonlarini-kesme-sozu-verdi-pentagonun-iranda-zamani-daraliyor-1110867732.html",
    "https://anlatilaninotesi.com.tr/20261207/urdunlu-analist-rusya-topraklarinin-onemli-bir-kismini-koparma-plani-kuresel-savas-riski-tasiyor-1110867903.html",
@@ -2647,7 +2646,8 @@
    "https://anlatilaninotesi.com.tr/20261214/vakifbank-dunya-kulupler-sampiyonasinda-5-kez-sampiyon-oldu-1111010028.html",
    "https://anlatilaninotesi.com.tr/20261214/istanbulda-12-katli-binada-yangin-cikti-itfaiye-ust-katlarda-mahsur-kalan-30-kisiyi-kurtardi-1111011025.html",
    "https://anlatilaninotesi.com.tr/20261214/gram-altinda-yon-asagi-dondu-fed-dalgasi-devam-ediyor-1111010146.html",
-   "https://anlatilaninotesi.com.tr/20261214/is-insani-abdullah-kigili-hayatini-kaybetti-1111011715.html"
+   "https://anlatilaninotesi.com.tr/20261214/is-insani-abdullah-kigili-hayatini-kaybetti-1111011715.html",
+   "https://anlatilaninotesi.com.tr/20261214/metanin-ardindan-microsoftta-da-kuresel-kesinti-250den-fazla-ucus-iptal-edildi-1111011936.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2754,11 +2754,6 @@
   ]
  },
  "recent_titles": [
-  "gol atarken dişini kırdı takımın maskotu sahada diş aradı",
-  "6 ülkenin göç sistemleri hacklendi harry meghan sam altman ve dünya liderlerinin pasaport bilgileri internete sızdı",
-  "ingiltere eritre vatandaşlarının ülkeye girişini yasakladı",
-  "cumhurbaşkanı erdoğana özel işlemeli gümüş kamçı takdim edildi",
-  "israilin gazzedeki katliamını anlatan naza belgeseli milyonlarca izlenmeye ulaştı",
   "erdoğandan türk dünyası için 5 maddelik yol haritası bu kardeşliği kimse bozamayacak",
   "edirnede 34 kaçak göçmen yakalandı",
   "emmanuel agbadoudan sakatlık sonrası mesaj daha güçlü döneceğim",
@@ -4253,6 +4248,11 @@
   "abdullah kiğılı kimdir nereli abdullah kiğılı çocukları ve serveti 2026",
   "tuncelide belgeselleri aratmayan yaban hayatı görüntüleri",
   "microsoft kesintisi hindistanda hava ulaşımını felç etti",
-  "hakan çakır cinayeti davasında yargıtay başsavcılığından cezaların onanması talebi"
+  "hakan çakır cinayeti davasında yargıtay başsavcılığından cezaların onanması talebi",
+  "bayrampaşada devrilen direğin altında kalmaktan kurtulduğu anlar kamerada",
+  "azerbaycan ve özbekistan zengezur koridoru için imza attı",
+  "şanlıurfada taş sopa ve küreklerin kullanıldığı kavga kameraya yansıdı",
+  "istanbulda veliler adına sahte senet iddiası onlarca veli milyonlarca lira borçlu",
+  "metanın ardından microsoftta da küresel kesinti 250den fazla uçuş iptal edildi"
  ]
 }
