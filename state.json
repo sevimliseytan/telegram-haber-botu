@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/tuncelide-kurdun-tavsan-avi-kamerada-h1590713",
-   "https://www.ensonhaber.com/bingolde-kar-yagisinin-ardindan-beyaz-ortu-h1590719",
    "https://www.ensonhaber.com/istanbulda-minibus-hirsizligi-kamerada-h1590720",
    "https://www.ensonhaber.com/eskisehirde-alkollu-kiz-ogrenci-saglik-ekiplerine-i-am-sorry-dedi-polis-aracinda-sizdi-h1590721",
    "https://www.ensonhaber.com/galatasaraydan-osimhen-ve-vlahovic-aciklamasi-h1590722",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/euroleaguede-cift-mac-haftasi-yarin-baslayacak-h1591213",
    "https://www.ensonhaber.com/italyada-derbiyi-kazanan-lider-lazio-yoluna-namaglup-devam-ediyor-h1591214",
    "https://www.ensonhaber.com/turkiye-tenis-ligi-finalleri-tacspor-kulubu-tesislerinde-basladi-h1591215",
-   "https://www.ensonhaber.com/italya-futbol-federasyonu-baskanligina-adriano-galliani-secildi-h1591216"
+   "https://www.ensonhaber.com/italya-futbol-federasyonu-baskanligina-adriano-galliani-secildi-h1591216",
+   "https://www.ensonhaber.com/trabzonspor-kizilyildiz-maci-hazirliklarina-basladi-h1591217",
+   "https://www.ensonhaber.com/aksarayda-kuyumcudan-12-altin-yuzuk-calan-4-supheli-tutuklandi-h1591218"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3674623-surekli-bu-sekilde-icenlere-kotu-haber-kanser-riskini-3-kat-cogaltiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684401-ceyrek-10-bin-liranin-uzerinde-cumhuriyet-40-bini-asti-iste-pazar-tablosu",
    "https://www.haber7.com/yasam/haber/3677236-tuketene-mujde-mikroplastikleri-silip-supuruyor-vucuttan-uzaklastiriyor",
    "https://www.haber7.com/guncel/haber/3684402-istanbulda-saskina-ceviren-goruntu-at-bir-anda-sol-seride-gecti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3684848-son-dakika-dunyanin-gozu-bu-gorusmede-abdde-kritik-erdogan-trump-zirvesi",
    "https://spor.haber7.com/spor/haber/3684850-siyaset-is-dunyasi-ve-spor-camiasi-kigilinin-cenazesinde-bir-araya-geldi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684849-italyada-federasyon-baskani-bir-yilda-3-kez-degisti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684851-emekliye-ilave-zam-geliyor-mu-iste-emekli-maasi-icin-zam-formulleri"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684851-emekliye-ilave-zam-geliyor-mu-iste-emekli-maasi-icin-zam-formulleri",
+   "https://www.haber7.com/guncel/haber/3684853-aydinda-bicakli-kavga-1-kisi-oldu-1-kisi-tutuklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/akaryakit-fiyatlarinda-buyuk-indirim-motorin-sert-dustu-1110877455.html",
    "https://anlatilaninotesi.com.tr/20261208/samsunda-kar-engeli-motosikletlerin-trafige-cikisi-kisitlandi-1110877806.html",
    "https://anlatilaninotesi.com.tr/20261208/nasa-yayimladi-roman-uzay-teleskobundan-ilk-goruntuler-geldi-1110878122.html",
    "https://anlatilaninotesi.com.tr/20261208/eski-adalet-bakani-bekir-bozdag-hayatini-kaybetti-1110878391.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261214/rus-gucleri-ukrayna-askeri-sanayi-isletmelerine-elektrik-saglayan-iki-trafo-merkezini-vurdu-1111021374.html",
    "https://anlatilaninotesi.com.tr/20261214/sakarya-valisi-canalp-makam-aracini-vakfa-tahsis-etti-1111021886.html",
    "https://anlatilaninotesi.com.tr/20261214/g20-liderler-zirvesi-basliyor-liderler-tek-tek-alana-geliyor-1111021115.html",
-   "https://anlatilaninotesi.com.tr/20261214/-kontrolu-sizde-olmayan-hicbir-unsur-guvenlik-saglayamaz-1111022866.html"
+   "https://anlatilaninotesi.com.tr/20261214/-kontrolu-sizde-olmayan-hicbir-unsur-guvenlik-saglayamaz-1111022866.html",
+   "https://anlatilaninotesi.com.tr/20261214/gaziantep-fk---besiktas-macinin-ilk-11leri-belli-oldu-1111023581.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,10 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "rusyanın g20 zirvesi heyetine dışişleri bakanı lavrov başkanlık edecek",
-  "bitliste kar yağışı yeniden başladı 303 köy yolu ulaşıma kapandı",
-  "elektrikli araç sahipleri dikkat bakan kurum müjdeyi duyurdu kapsam genişletildi",
-  "aydındaki köy türkiye mozaiğine dönüştü 67 ilden 982 kişi yaşıyor",
   "son dakika valilik ve bakanlıktan peş peşe uyarı 23 ilde sarı alarm verildi",
   "şara mustafa kemal esvedi bakan olarak atadı",
   "yılın 10 ayında türkiyeye 94 milyar dolar uluslararası doğrudan yatırım geldi",
@@ -4262,6 +4258,10 @@
   "italyada derbiyi kazanan lider lazio yoluna namağlup devam ediyor",
   "türkiye tenis ligi finalleri taçspor kulübü tesislerinde başladı",
   "italya futbol federasyonu başkanlığına adriano galliani seçildi",
-  "trabzonspor kızılyıldız maçı hazırlıklarına başladı"
+  "trabzonspor kızılyıldız maçı hazırlıklarına başladı",
+  "aydında bıçaklı kavga 1 kişi öldü 1 kişi tutuklandı",
+  "gaziantep fkbeşiktaş ilk 11ler belli oldu",
+  "aksarayda kuyumcudan 12 altın yüzük çalan 4 şüpheli tutuklandı",
+  "gaziantep fk  beşiktaş maçının ilk 11leri"
  ]
 }
