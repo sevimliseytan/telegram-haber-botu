@@ -253,8 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/renato-nhaga-ilk-golunu-atti-h1590636",
-   "https://www.ensonhaber.com/elazigda-minibusun-carptigi-kadin-yasamini-yitirdi-h1590637",
    "https://www.ensonhaber.com/igdir-fk-bodrum-fkyi-iki-golle-gecti-h1590638",
    "https://www.ensonhaber.com/paris-saint-germain-derbide-paris-fcyi-yikti-h1590639",
    "https://www.ensonhaber.com/galatasaray-taraftari-okan-buruk-sen-bizim-gururumuzsun-h1590640",
@@ -752,7 +750,9 @@
    "https://www.ensonhaber.com/antalyada-kuyumcuyu-benzin-dokerek-soymaya-calisti-h1591131",
    "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-hayatini-kaybeden-genc-topraga-verildi-h1591132",
    "https://www.ensonhaber.com/muglada-saganak-alarmi-72-kisi-ve-10-evcil-hayvan-kurtarildi-h1591133",
-   "https://www.ensonhaber.com/abdliler-saldiriya-ugrayan-caminin-etrafinda-toplandi-h1591134"
+   "https://www.ensonhaber.com/abdliler-saldiriya-ugrayan-caminin-etrafinda-toplandi-h1591134",
+   "https://www.ensonhaber.com/mardinde-kira-tartismasinda-oldurulen-kardes-icin-agabeye-20-yegenlere-15er-yil-hapis-h1591135",
+   "https://www.ensonhaber.com/rusyadan-telegram-ve-youtube-reklamlarina-ceza-karari-h1591136"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684326-beyaz-saraydan-son-dakika-turkiye-duyurusu-resmen-tarih-verdiler",
    "https://spor.haber7.com/super-lig/haber/3684314-eyupspor-galatasaray-canli",
    "https://www.haber7.com/siyaset/haber/3684327-milletvekili-sena-nur-celik-kanat-turkiye-bolgesel-guvenligin-garantoru-konumunda",
    "https://www.haber7.com/dunya/haber/3684328-rum-lider-resmen-duyurdu-gkryden-turkiye-karari-turk-limanlarini-hedef-alan-alcak-iddia",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684775-turkiyenin-satacagi-iddia-edilmisti-endonezyadan-son-dakika-s-400-aciklamasi",
    "https://www.haber7.com/antalya/3684777-serikte-dereye-dusen-2-kardesten-beratin-cansiz-bedeni-bulundu",
    "https://www.haber7.com/dunya/haber/3684778-brezilyada-yol-cokmesi-sonrasi-iki-kisi-cukura-dustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684780-kurumsal-hediyelerde-calisanlarin-ihtiyaclari-one-cikiyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684780-kurumsal-hediyelerde-calisanlarin-ihtiyaclari-one-cikiyor",
+   "https://www.haber7.com/saglik/haber/3684781-2009da-yan-dal-karari-donum-noktasi-oldu-bebek-olumleri-yuzde-446-geriledi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2761,10 +2761,6 @@
   ]
  },
  "recent_titles": [
-  "lider deplasmanda sahaya çıkıyor eyüpsporgalatasaray muhtemel 11ler",
-  "sırbistanda büyük patlama başkent belgrad sarsıldı",
-  "irandan tasarruf hamlesi devlet kurumları tatil edildi",
-  "şehit yakınları ve gazilerin elektrik tarifesine ilişkin yeni düzenleme",
   "gram altın güne nasıl başladı yatırımcılar dikkat",
   "aşk iddiaları vardı hadiseden dikkat çeken torreira paylaşımı",
   "kübadan abdye rest egemenliğimizi ve ülkemizi teslim etmeyeceğiz",
@@ -4260,6 +4256,10 @@
   "kurumsal hediyelerde çalışanların ihtiyaçları öne çıkıyor",
   "abdliler saldırıya uğrayan caminin etrafında toplandı",
   "mardinde kira tartışmasında öldürülen kardeş için ağabeye 20 yeğenlere 15er yıl hapis",
-  "iatadan uyarı spacexin uydu fırlatmaları havalimanlarında kaosa yol açabilir"
+  "iatadan uyarı spacexin uydu fırlatmaları havalimanlarında kaosa yol açabilir",
+  "2009da yan dal kararı dönüm noktası oldu bebek ölümleri yüzde 446 geriledi",
+  "kazdağlarında bulutlar dağları sardı ortaya kartpostallık manzara çıktı",
+  "rusyadan telegram ve youtube reklamlarına ceza kararı",
+  "istanbul arnavutköyde cadde adeta buz pistine döndü 10 araç kazaya karıştı"
  ]
 }
