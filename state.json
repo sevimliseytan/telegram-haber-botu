@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/bakan-fidan-dis-politikamiz-ulkemizin-etkisini-ve-agirligini-artirdi-h1590674",
    "https://www.ensonhaber.com/bursada-5-katli-apartmanin-3uncu-kati-alevlere-teslim-oldu-h1590675",
    "https://www.ensonhaber.com/eskisehirde-egzoz-gazindan-zehirlenen-2-genc-yogun-bakima-alindi-h1590676",
    "https://www.ensonhaber.com/turkiye-irak-enerji-hattinda-kritik-adim-600-megavatlik-akis-basladi-h1590677",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/zonguldakta-balik-tutarken-oldu-h1591169",
    "https://www.ensonhaber.com/danimarka-abye-rusya-vatandaslarina-turist-vizesi-verilmemesi-cagrisi-yapti-h1591170",
    "https://www.ensonhaber.com/ekimde-tavuk-eti-azaldi-yumurta-uretimi-artti-h1591171",
-   "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-oldu-h1591172"
+   "https://www.ensonhaber.com/abdde-30dan-fazla-kisiye-saldirdigi-one-surulen-baykus-oldu-h1591172",
+   "https://www.ensonhaber.com/burdur-vali-yardimcisi-tugce-orhandan-torpil-iddialarini-sinav-sonuclu-yanit-h1591173"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3684356-pota-derbisinde-kazanan-anadolu-efes-21-sayi-fark-atti",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684357-zirve-yarisinda-bir-darbe-daha-6-gollu-dev-macta-kazanan-yok",
-   "https://www.haber7.com/guncel/haber/3684358-mekke-ittifakindan-libya-ve-gazzeye-turkiyenin-kuresel-etki-alani-genisliyor",
-   "https://www.haber7.com/resmi-ilanlar/haber/3684218-izmir-17-sulh-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3684084-istanbul-1-cocuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3684002-milas-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3683803-pasinler-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3683802-istanbul-anadolu-2-sulh-hukuk-mahkemesi",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
    "https://www.haber7.com/teknoloji/haber/3684810-2027de-en-cok-resmi-izin-kullanacak-ulkeler-aciklandi-turkiyenin-kac-gunu-var",
    "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
-   "https://www.haber7.com/guncel/haber/3684796-cep-herkulunu-turkiyeye-kaciran-isimdi-40-yil-sonra-ayni-gun-kahreden-tesaduf"
+   "https://www.haber7.com/guncel/haber/3684796-cep-herkulunu-turkiyeye-kaciran-isimdi-40-yil-sonra-ayni-gun-kahreden-tesaduf",
+   "https://spor.haber7.com/ikinci-lig/haber/3684812-kelechi-iheanacho-1-ligde-gule-oynaya-gol-atiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684813-dunyaya-ihrac-ediliyordu-bir-zamanlarin-gozde-meslegi-yok-olma-tehlikesinde",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684814-kirikkalede-yeni-yol-hizmete-acildi-yillik-118-milyon-liralik-tasarruf-saglayacak",
+   "https://www.haber7.com/guncel/haber/3684815-dogalgaz-kesintisi-karsi-etkiledi-valilikten-beklenen-aciklama-geldi",
+   "https://www.haber7.com/3sayfa/haber/3684816-capraz-cayinda-kadin-cesedi-bulundu-detaylar-kahretti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,8 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyede bir ilk f16dan atış yapıldı geriye döndü hedefi imha etti",
-  "bilecikte uyuşturucu operasyonu",
   "bursada sobaya dökülen yağ patlamaya neden oldu",
   "devlet desteğinde yeni tarife belli oldu doğal gaz yardımı artırıldı",
   "keşiş dağında bulut denizi mesaisi görenler hayran kalıyor",
@@ -4262,6 +4260,8 @@
   "kırıkkalede yeni yol hizmete açıldı yıllık 118 milyon liralık tasarruf sağlayacak",
   "doğalgaz kesintisi karsı etkiledi valilikten beklenen açıklama geldi",
   "çapraz çayında kadın cesedi bulundu detaylar kahretti",
-  "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş öldü"
+  "abdde 30dan fazla kişiye saldırdığı öne sürülen baykuş öldü",
+  "burdur vali yardımcısı tuğçe orhandan torpil iddialarını sınav sonuçlu yanıt",
+  "kocaelide çökme meydana gelen sokak trafiğe kapatıldı"
  ]
 }
