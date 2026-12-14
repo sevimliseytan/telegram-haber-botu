@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/40-gunluk-hasret-regaip-kandilinde-sona-erdi-alimin-imamina-kostugu-anlar-duygulandirdi-h1590534",
    "https://www.ensonhaber.com/fenerbahcede-trabzonspor-macinda-tek-hedef-galibiyet-h1590535",
    "https://www.ensonhaber.com/japonyada-yaslilar-robot-arkadaslara-yoneliyor-sevgi-ve-teselli-icin-cocuk-edindiler-h1590536",
    "https://www.ensonhaber.com/trabzonsporun-fenerbahce-maci-kadrosu-belli-oldu-h1590537",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/hakan-cakir-cinayeti-davasinda-yargitay-bassavciligindan-cezalarin-onanmasi-talebi-h1591028",
    "https://www.ensonhaber.com/sanliurfada-tas-sopa-ve-kureklerin-kullanildigi-kavga-kameraya-yansidi-h1591029",
    "https://www.ensonhaber.com/istanbulda-veliler-adina-sahte-senet-iddiasi-onlarca-veli-milyonlarca-lira-borclu-h1591030",
-   "https://www.ensonhaber.com/borsa-haftanin-ilk-is-gunune-yukselisle-basladi-h1591031"
+   "https://www.ensonhaber.com/borsa-haftanin-ilk-is-gunune-yukselisle-basladi-h1591031",
+   "https://www.ensonhaber.com/fenerbahce-ve-tffden-abdullah-kigili-icin-bassagligi-mesaji-h1591032"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3684232-galatasarayda-leroy-sane-dibi-gordu",
-   "https://www.haber7.com/guncel/haber/3684233-kar-kalinligi-1-metreye-yaklasti-koyluler-seferber-oldular",
    "https://www.haber7.com/guncel/haber/3684234-lokantada-korku-dolu-anlar-nefes-alamayan-cocuga-heimlich-manevrasi-kamerada",
    "https://www.haber7.com/seyahat/haber/3684235-hermesin-binlerce-yillik-liriyle-antik-cagin-ezgileri-klarosta-yeniden-yankilandi",
    "https://www.haber7.com/yasam/haber/3684237-yesilay-ve-ulku-ocaklarindan-genclere-bagimlilik-egitimi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3684672-tuncelide-belgeselleri-aratmayan-yaban-hayati-goruntuleri",
    "https://www.haber7.com/guncel/haber/3684674-bayrampasada-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-kamerada",
    "https://www.haber7.com/dunya/haber/3684673-azerbaycan-ve-ozbekistan-zengezur-koridoru-icin-imza-atti",
-   "https://www.haber7.com/dunya/haber/3684676-g20nin-babasi-eski-kanada-basbakani-paul-martin-hayatini-kaybetti"
+   "https://www.haber7.com/dunya/haber/3684676-g20nin-babasi-eski-kanada-basbakani-paul-martin-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684675-asgari-ucret-zammini-bahane-edenlere-musamaha-yok-81-ilde-siki-denetim",
+   "https://www.haber7.com/dunya/haber/3684677-isim-degisti-plan-degismedi-trumptan-eisenkot-ve-iran-itirafi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2754,13 +2754,6 @@
   ]
  },
  "recent_titles": [
-  "anadolu efeste büyük şok yıldız oyuncu 46 hafta yok",
-  "yeni partili belediyede ödeme krizi parasını alamayan işçiler çatıya çıktı",
-  "suriyede yeni atama mustafa kemal esved bakanlık görevine getirildi",
-  "ukrayna basını kievdeki patlamada ukraynalı tuğgeneral hayatını kaybetti",
-  "çağrı filminin bilinmeyen yönleri yarım asırlık başyapıtın sırrı ne",
-  "arjantinde dev final di maria ve correa şampiyonluk için karşı karşıya",
-  "osmaniye merkezli silahlı suç örgütü operasyonu 57 tutuklama",
   "uzman isim uyardı sovyetler birliğinin düştüğü hataya biz düşmeyelim",
   "aleksis çipras savunma sanayisinde tek bir vida bile takmadık",
   "çağrı filminin 50 yıllık mirası esenlerde konuşuldu",
@@ -4253,6 +4246,13 @@
   "metanın ardından microsoftta da küresel kesinti 250den fazla uçuş iptal edildi",
   "g20nin babası eski kanada başbakanı paul martin hayatını kaybetti",
   "asgari ücret zammını bahane edenlere müsamaha yok 81 ilde sıkı denetim",
-  "borsa haftanın ilk iş gününe yükselişle başladı"
+  "borsa haftanın ilk iş gününe yükselişle başladı",
+  "isim değişti plan değişmedi trumptan eisenkot ve iran itirafı",
+  "orduda şoke eden av 1 ton ağırlığında yaban domuzu avlandı",
+  "sabiha gökçende şaşırtan anlar kabin memuru yanlışlıkla acil tahliye kaydırağını açtı",
+  "çayın yerine için c vitamini bombası bağışıklığınızı uçuruyor",
+  "fenerbahçe ve tffden abdullah kiğılı için başsağlığı mesajı",
+  "uzmanından sahte içki uyarısı erken müdahale kalıcı hasarı önleyebilir",
+  "ankarada uyuşturucu operasyonlarında 38 tutuklama"
  ]
 }
