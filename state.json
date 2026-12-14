@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3684317-cumhurbaskani-erdogan-besiktas-baskani-adaliyi-kabul-etti",
    "https://www.haber7.com/guncel/haber/3684318-istanbulda-trafik-durma-noktasina-yaklasti-yogunluk-yuzde-85",
    "https://www.haber7.com/dunya/haber/3684319-istanbulda-bolgesel-guvenlik-zirvesi-erdogan-dolmabahcede-agirladi",
    "https://www.haber7.com/guncel/haber/3684320-dekan-penceden-5-endokrinoloji-gunlerinde-koruyucu-tip-mesaji",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684759-yilin-son-temettulerinde-yatirimciya-47-milyar-tl",
    "https://www.haber7.com/guncel/haber/3684760-sahte-alkol-ureticilerine-buyuk-darbe-29-ilde-operasyon-76-kisiye-adli-islem",
    "https://www.haber7.com/kultur/haber/3684765-bakan-ersoy-malatyaya-gidiyor-iki-buyuk-acilis",
-   "https://spor.haber7.com/galatasaray/haber/3684769-bizzat-fabrizio-romano-acikladi-victor-osimhen-ocak-ayinda-galatasaraydan-ayrilacak-mi"
+   "https://spor.haber7.com/galatasaray/haber/3684769-bizzat-fabrizio-romano-acikladi-victor-osimhen-ocak-ayinda-galatasaraydan-ayrilacak-mi",
+   "https://www.haber7.com/dunya/haber/3684772-bosna-savasi-31-yil-once-bugun-dayton-anlasmasiyla-sona-erdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2154,7 +2154,6 @@
    "https://www.mynet.com/magazin/masterchef-yarismacisi-gamze-tosun-partisini-acikladi-130100608944"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/kadikoy-sahilinde-kadin-cesedi-bulundu-polis-sorusturma-baslatti-1110872936.html",
    "https://anlatilaninotesi.com.tr/20261207/trump-hukumet-kapanirsa-dunyanin-diger-bolgelerindeki-birliklerimizi-geri-cekmek-zorunda-kalacagiz-1110873281.html",
    "https://anlatilaninotesi.com.tr/20261207/kameraya-yardim-isareti-yapan-cocugun-bulunmasi-icin-sorusturma-baslatilmisti-kucuk-kizin-ifadesi-1110873078.html",
    "https://anlatilaninotesi.com.tr/20261207/fransiz-analist-burnham-macron-gorusmesine-ait-sizdirilan-dokum-avrupali-dortlu-cetenin-niyetini-1110873630.html",
@@ -2653,7 +2652,8 @@
    "https://anlatilaninotesi.com.tr/20261214/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-583-iha-dusuruldudusurdugu--1111016176.html",
    "https://anlatilaninotesi.com.tr/20261214/kalp-yetmezligi-tedavisinde-yeni-kesif-nar-tuketimiyle-olusan-molekul-umut-veriyor-1111016343.html",
    "https://anlatilaninotesi.com.tr/20261214/irandan-sahel-ulkelerine-ziyaret-ilk-dortlu-toplanti-nijerde-yapilacak-1111015195.html",
-   "https://anlatilaninotesi.com.tr/20261214/yazar-ziya-sakir-yilmaz-gecmisin-mirasini-tasimak-zorunda-degilsiniz-1111016735.html"
+   "https://anlatilaninotesi.com.tr/20261214/yazar-ziya-sakir-yilmaz-gecmisin-mirasini-tasimak-zorunda-degilsiniz-1111016735.html",
+   "https://anlatilaninotesi.com.tr/20261214/rus-askeri-uzman-matviycuk-sarmat-fuzeleri-nato-fuze-savunma-sistemleri-icin-neredeyse-ulasilamaz-1111016938.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2760,9 +2760,6 @@
   ]
  },
  "recent_titles": [
-  "şanlıurfada 20 aracın karıştığı zincirleme kaza 11 yaralı",
-  "sakaryada alacak verecek meselesi kanlı bitti 1 ölü",
-  "abdde siber alarm bir eyalette acil durum ilan edildi",
   "istanbulda 5 katlı binada yangın müdahale sürüyor",
   "yeni partide her gün bir kaos özgür özelin hakaretleri istifa getirdi",
   "kırklarelide 5 gündür haber alınamayan adam ölü bulundu",
@@ -4259,6 +4256,9 @@
   "manchester citynin kural ihlali davasında temyiz süreci başlıyor",
   "formula 1de ferrari takım patronu frederic vasseur istifa etti",
   "bizzat fabrizio romano açıkladı victor osimhen ocak ayında galatasaraydan ayrılacak mı",
-  "rusya eski kömür ocaklarını veri merkezlerine dönüştürecek"
+  "rusya eski kömür ocaklarını veri merkezlerine dönüştürecek",
+  "bosna savaşı 31 yıl önce bugün dayton anlaşmasıyla sona erdi",
+  "zihni güçlendiriyor düzenli yediğinizde faydaları saymakla bitmiyor",
+  "rus askeri uzman matviyçuk sarmat füzeleri nato füze savunma sistemleri için neredeyse ulaşılamaz"
  ]
 }
