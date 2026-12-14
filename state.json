@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/balikesirde-623-kok-kenevir-ele-gecirildi-h1590681",
    "https://www.ensonhaber.com/kubadan-abd-tehditlerine-karsi-net-mesaj-onceligimiz-savunma-h1590682",
    "https://www.ensonhaber.com/atinadan-ege-ve-iyonda-tehlikeli-adim-deniz-parklari-icin-adim-attilar-h1590683",
    "https://www.ensonhaber.com/istanbul-havalimaninda-dogum-yapti-h1590684",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/celta-vigo-kalecisi-ionut-raduya-soygun-soku-ellerini-baglayip-odaya-kilitlediler-h1591176",
    "https://www.ensonhaber.com/abdullah-kigili-son-yolculuguna-ugurlandi-h1591177",
    "https://www.ensonhaber.com/konyada-arac-devrildi-yasli-kadin-israrla-kazanin-nerede-oldugunu-sordu-h1591178",
-   "https://www.ensonhaber.com/adanada-mustakil-evde-yangin-h1591179"
+   "https://www.ensonhaber.com/adanada-mustakil-evde-yangin-h1591179",
+   "https://www.ensonhaber.com/milli-su-alti-araci-stm-neta-akdenizde-batik-ucagi-goruntuledi-h1591180"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684367-fas-krali-6-muhammed-eisenkotu-tebrik-etti",
-   "https://www.haber7.com/guncel/haber/3684368-sunucu-murat-ceylanin-uyusturucu-test-sonucu-belli-oldu",
    "https://www.haber7.com/guncel/haber/3684369-sivasta-deprem",
    "https://www.haber7.com/dunya/haber/3684370-tahrandan-abdnin-iddialarina-sert-yanit-utanc-verici-bir-yalan",
    "https://www.haber7.com/dunya/haber/3684371-yunanistandan-egede-tehlikeli-hamle-dugmeye-bastilar",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3684823-avrupaya-200-milyon-euroluk-fabrika-cikarmasi-ispanyada-dev-tesis-kuruluyor",
    "https://www.haber7.com/ulkede-bugun/haber/3684824-tiktok-fenomenine-300-aile-dava-acti",
    "https://www.haber7.com/seyahat/haber/3684826-dogunun-denizi-beyaza-burundu-elazigin-hazar-golu-her-mevsim-mest-ediyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684825-10-yilda-tam-1-milyon-arac-uretilecek-tofas-ve-stellantisten-dev-imza-geldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684825-10-yilda-tam-1-milyon-arac-uretilecek-tofas-ve-stellantisten-dev-imza-geldi",
+   "https://www.haber7.com/bursa/3684824-tiktok-fenomenine-300-aile-dava-acti",
+   "https://spor.haber7.com/fenerbahce/haber/3684827-fenerbahceden-trabzonspora-karsi-tarihi-galibiyet"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/meteorolojiden-kar-ve-firtina-alarmi-soguklar-sertlesiyor-sicakliklar-6-derece-daha-dusecek-1110875260.html",
    "https://anlatilaninotesi.com.tr/20261208/erzurumda-kar-engeli-iki-universitede-uzaktan-egitim-karari-alindi-1110876087.html",
    "https://anlatilaninotesi.com.tr/20261208/cevdet-yilmazdan-fon-sorusturmasinda-ikinci-liste-mesaji-isimler-ne-zaman-aciklanacak-1110876252.html",
    "https://anlatilaninotesi.com.tr/20261208/petrol-fiyatlarinda-dengeler-degisiyor-brent-90-dolarin-altinda-1110876547.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261214/petrol-fiyatlarindaki-yukselis-faiz-artirimi-endiselerini-korukledi-altin-yuzde-1den-fazla-geriledi-1111018366.html",
    "https://anlatilaninotesi.com.tr/20261214/2027-hazine-yardimlari-belli-oldu-hangi-parti-ne-kadar-para-alacak-1111017939.html",
    "https://anlatilaninotesi.com.tr/20261214/bopun-kapsami-degisti-sirada-kafkasya-ve-hazar-var-1111018994.html",
-   "https://anlatilaninotesi.com.tr/20261214/rusyadan-ateskes-aciklamasi-1111019720.html"
+   "https://anlatilaninotesi.com.tr/20261214/rusyadan-ateskes-aciklamasi-1111019720.html",
+   "https://anlatilaninotesi.com.tr/20261214/ayni-cinsiyetten-kisilerin-nisan-ve-evlilik-torenlerine-4-yila-kadar-hapis-cezasi-gundemde-1111019990.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,11 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda araçta kanlı hesaplaşma 21 yaşındaki gencin yardım istediği anlar kamerada",
-  "abdnin ortadoğuda uyguladığı israil lehine askeri üstünlük politikası türkiyeyi nasıl etkiliyor",
-  "ingiliz mahkemesinden fetöcü akın ipeke ağır darbe türkiye lehine karar",
-  "20 yıldan fazla hapis cezası olan firari estetik yaptırırken yakalandı",
-  "rusya dışişleri bakanlığından von der leyene sert tepki abyi sse dönüştürdü",
   "abdde camiyi korurken şehit olan 21 yaşındaki gencin kimliği belli oldu",
   "firari hükümlü estetik yaptırırken yakalandı bakan çiftçiden dikkat çeken açıklama",
   "son dakika dışişlerinden israile açıklaması derhal sonlandırın",
@@ -4262,6 +4257,11 @@
   "tiktok fenomenine 300 aile dava açtı",
   "doğunun denizi beyaza büründü elazığın hazar gölü her mevsim mest ediyor",
   "10 yılda tam 1 milyon araç üretilecek tofaş ve stellantisten dev imza geldi",
-  "adanada müstakil evde yangın"
+  "adanada müstakil evde yangın",
+  "fenerbahçeden trabzonspora karşı tarihi galibiyet",
+  "milli su altı aracı stm neta akdenizde batık uçağı görüntüledi",
+  "asgari ücret emekli ve memur maaşlarına ilişkin 2027 beklentileri",
+  "denizlide arka koltuğa gizlenmiş 20 kilo uyuşturucu ele geçirildi",
+  "aynı cinsiyetten kişilerin nişan ve evlilik törenlerine 4 yıla kadar hapis cezası gündemde"
  ]
 }
