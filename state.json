@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684414-trump-putinin-kararini-duyurdu-g20-zirvesine-cevrim-ici-katilacak",
    "https://spor.haber7.com/fenerbahce/haber/3684413-salah-kadroda-olacak-mi-kadikoyde-fenerbahce-trabzonspor-maci-muhtemel-11ler",
    "https://www.haber7.com/yasam/haber/3684415-orduda-ornek-davranis-pahaliya-patladi-dusen-vatandasi-kurtarmak-isterken-ayagini-kirdi",
    "https://www.haber7.com/dunya/haber/3684416-elon-musktan-t-harfli-ulke-cikisi-o-ulkeyle-gerilim-yasayacagiz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684862-abden-siber-saldirilar-nedeniyle-iranli-3-kisi-ve-bir-kurulusa-yaptirim",
    "https://ekonomi.haber7.com/ekonomi/haber/3684863-deikin-yeni-yil-hedefi-kuresel-deger-zincirlerindeki-turk-sirketlerin-sayisi-artirilacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3684864-deniz-alti-kablolarinda-turkiyenin-stratejik-onemi-artiyor",
-   "https://spor.haber7.com/super-lig/haber/3684852-gaziantep-fk-besiktas-canli"
+   "https://spor.haber7.com/super-lig/haber/3684852-gaziantep-fk-besiktas-canli",
+   "https://spor.haber7.com/besiktas/haber/3684866-italiano-bir-eskigi-daha-acikladi-hasta-oldugu-icin-yok"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/terkos-golunde-tekne-alabora-oldu-balik-tutmaya-giden-3-kisiden-birinin-cansiz-bedeni-bulundu-1110879259.html",
    "https://anlatilaninotesi.com.tr/20261208/bkmnin-kurucu-ortagi-necati-akpinar-hayatini-kaybetti-1110879567.html",
    "https://anlatilaninotesi.com.tr/20261208/vanceten-hurmuz-mesaji-genis-capli-operasyon-gundemde-degil-ama-gerekli-gorurse-trump-askeri-1110880834.html",
    "https://anlatilaninotesi.com.tr/20261208/seker-pinar-ozcan-gida-takviyesi-duzenlemesinde-saglik-meslek-orgutleri-yok-1110881016.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261214/yilbasi-oncesi-29-ilde-sahte-icki-operasyonu-46-bin-681-litreye-el-konuldu-1111024820.html",
    "https://anlatilaninotesi.com.tr/20261214/kaliteli-uykunun-sirri-arastirildi-gun-isigi-derin-uykuyu-destekleyebilir-1111022188.html",
    "https://anlatilaninotesi.com.tr/20261214/abdlilerin-2027den-beklentisi-halk-fiyatlarin-dusmesini-ve-savasin-bitmesini-istiyor-1111021487.html",
-   "https://anlatilaninotesi.com.tr/20261214/putin-g20-zirvesindeki-konusmasina-basladi-1111025596.html"
+   "https://anlatilaninotesi.com.tr/20261214/putin-g20-zirvesindeki-konusmasina-basladi-1111025596.html",
+   "https://anlatilaninotesi.com.tr/20261214/bakan-uraloglu-duyurdu-baliseyh-sulakyurt-yolu-acildi-1111025849.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,10 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "bursada ilginç anlar kamerada sobaya yanık yağ döktü arkasını döner dönmez patladı",
-  "medinedeki tarihi gars kuyusu umrecilerin ziyaret durakları arasında",
-  "adıyamanda deprem konutlarında yaşayan çocukların kar sevinci",
-  "elazığda 3 gün önce kaybolmuştu aramalar baraj gölünde yoğunlaştı",
   "gamze erçel ikinci kez anne oldu kızına bakın hangi ismi verdi",
   "diyarbakırda tarihi mekanlar kar yağışıyla beyaza büründü",
   "gaziantepte çocukların tehlikeli kar topu oyunu otobüs sürücüsünü canından ediyordu",
@@ -4262,6 +4258,10 @@
   "donald trump g20 liderler zirvesi açılış konuşmasını yaptı",
   "deniz altı kablolarında türkiyenin stratejik önemi artıyor",
   "gaziantep fkbeşiktaş canli",
-  "putin g20 zirvesindeki konuşmasına başladı"
+  "putin g20 zirvesindeki konuşmasına başladı",
+  "italiano bir eskiği daha açıkladı hasta olduğu için yok",
+  "putinden dünyaya mesaj nükleer savaşta kazanan olmaz",
+  "bakan kurum deprem bölgesinde indirimli ödeme için süre uzatılıyor",
+  "bakan uraloğlu duyurdu balışeyhsulakyurt yolu açıldı"
  ]
 }
