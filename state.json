@@ -253,7 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/aleksey-batrakov-gol-sayisini-7ye-cikardi-h1590633",
    "https://www.ensonhaber.com/eren-elmali-bu-sezonki-ilk-gol-sevincini-yasadi-h1590634",
    "https://www.ensonhaber.com/gabriel-sara-ligdeki-3-golunu-kaydetti-h1590635",
    "https://www.ensonhaber.com/renato-nhaga-ilk-golunu-atti-h1590636",
@@ -752,7 +751,8 @@
    "https://www.ensonhaber.com/cipli-kimlik-kartlarinda-10-yillik-gecerlilik-suresi-doluyor-vatandaslara-uyari-yapildi-h1591128",
    "https://www.ensonhaber.com/sevilmeyince-kusen-koyun-ziplaya-ziplaya-gitti-h1591129",
    "https://www.ensonhaber.com/eskisehirde-kazada-hayatini-kaybeden-genc-babanin-cenazesinde-yurekler-burkuldu-h1591130",
-   "https://www.ensonhaber.com/antalyada-kuyumcuyu-benzin-dokerek-soymaya-calisti-h1591131"
+   "https://www.ensonhaber.com/antalyada-kuyumcuyu-benzin-dokerek-soymaya-calisti-h1591131",
+   "https://www.ensonhaber.com/samsunda-motosiklet-kazasinda-hayatini-kaybeden-genc-topraga-verildi-h1591132"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3684322-kartalin-bahti-kara-15-gunde-takimin-basina-gelmeyen-kalmadi",
-   "https://www.haber7.com/dunya/haber/3684323-israilin-en-buyuk-tedarikcisiydi-tum-sehri-havaya-ucuran-patlama-olu-sayisi-aciklandi",
-   "https://www.haber7.com/guncel/haber/3684324-icisleri-bakan-yardimcisi-bulent-turandan-terorsuz-turkiye-aciklamasi",
    "https://spor.haber7.com/super-lig/haber/3684325-taraftarlar-tesisi-basti-super-lig-hocasini-istifaya-cagirdilar",
    "https://www.haber7.com/dunya/haber/3684326-beyaz-saraydan-son-dakika-turkiye-duyurusu-resmen-tarih-verdiler",
    "https://spor.haber7.com/super-lig/haber/3684314-eyupspor-galatasaray-canli",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/yasam/haber/3661614-zihni-guclendiriyor-duzenli-yediginizde-faydalari-saymakla-bitmiyor",
    "https://spor.haber7.com/fenerbahce/haber/3684774-emre-belozoglundan-trabzonspor-galibiyeti-sonrasi-ilk-aciklama",
    "https://www.haber7.com/dunya/haber/3684775-turkiyenin-satacagi-iddia-edilmisti-endonezyadan-s-400-aciklamasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684776-almanya-ekonomisinde-buyume-alarmi-ifo-2026-2027-ve-2028-tahminlerini-dusurdu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684776-almanya-ekonomisinde-buyume-alarmi-ifo-2026-2027-ve-2028-tahminlerini-dusurdu",
+   "https://www.haber7.com/dunya/haber/3684775-turkiyenin-satacagi-iddia-edilmisti-endonezyadan-son-dakika-s-400-aciklamasi",
+   "https://www.haber7.com/antalya/3684777-serikte-dereye-dusen-2-kardesten-beratin-cansiz-bedeni-bulundu",
+   "https://www.haber7.com/dunya/haber/3684778-brezilyada-yol-cokmesi-sonrasi-iki-kisi-cukura-dustu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2761,8 +2761,6 @@
   ]
  },
  "recent_titles": [
-  "bingölde bagajda oturup kızakları çektiler tehlikeli kış eğlencesi kamerada",
-  "trumptan yapay zekanın siber güvenlikte kullanılmasına yönelik yeni adım",
   "istanbulda defin öncesi mezardan kovalarca su çektiler",
   "burak yılmaza basın toplantısında protesto neye uğradığını şaşırdı",
   "borsa ve altın geriledi dolar ibreyi yukarı çevirdi",
@@ -4260,6 +4258,8 @@
   "antalyada kuyumcuyu benzin dökerek soymaya çalıştı",
   "almanya ekonomisinde büyüme alarmı ifo 2026 2027 ve 2028 tahminlerini düşürdü",
   "serikte dereye düşen 2 kardeşten beratın cansız bedeni bulundu",
-  "brezilyada yol çökmesi sonrası iki kişi çukura düştü"
+  "brezilyada yol çökmesi sonrası iki kişi çukura düştü",
+  "samsunda motosiklet kazasında hayatını kaybeden genç toprağa verildi",
+  "muğlada sağanak alarmı 72 kişi ve 10 evcil hayvan kurtarıldı"
  ]
 }
