@@ -253,12 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/kemal-kilicdaroglu-kurultayin-adini-vefa-kurultayi-koyacagiz-h1590544",
-   "https://www.ensonhaber.com/istanbulda-yolun-karsisina-gecmeye-calisan-yayalara-kamyonet-carpti-3-kisi-can-verdi-h1590545",
-   "https://www.ensonhaber.com/tekirdagda-uyusturucu-operasyonu-37-gozalti-h1590546",
-   "https://www.ensonhaber.com/zorlu-turk-dunyasinin-butunlesmesi-kuresel-dengeleri-degistirecek-h1590547",
-   "https://www.ensonhaber.com/istanbulda-harac-icin-oto-galeriyi-kursunlayip-donerciyi-kundaklamaya-calistilar-4-gozalti-h1590548",
-   "https://www.ensonhaber.com/mersinde-metruk-evden-alevler-yukseldi-h1590549",
    "https://www.ensonhaber.com/afyonkarahisarda-yurekli-isitan-duyarli-davranis-h1590550",
    "https://www.ensonhaber.com/ertugrul-dogandan-fenerbahce-maci-oncesi-aciklama-geldi-h1590551",
    "https://www.ensonhaber.com/besiktasa-vlahovic-ve-murillo-mujdesi-h1590552",
@@ -752,7 +746,13 @@
    "https://www.ensonhaber.com/2027de-basliyor-5-yilda-bir-evinize-denetime-gelecekler-h1591038",
    "https://www.ensonhaber.com/istanbul-sabiha-gokcen-havalimaninda-kabin-memuru-yanlislikla-acil-tahliye-sistemini-acti-h1591039",
    "https://www.ensonhaber.com/okul-siginagindan-dunya-ucunculugune-uzanan-basari-hedefi-los-angelesta-madalya-h1591040",
-   "https://www.ensonhaber.com/asgari-ucret-zammi-oncesi-fiyat-denetimi-h1591041"
+   "https://www.ensonhaber.com/asgari-ucret-zammi-oncesi-fiyat-denetimi-h1591041",
+   "https://www.ensonhaber.com/antalyada-olusan-hortum-itfaiye-istasyonunda-hasara-sebep-oldu-h1591042",
+   "https://www.ensonhaber.com/adanada-robotik-cerrahiyle-yillardir-yasadigi-idrar-kacirma-sorunundan-kurtuldu-h1591043",
+   "https://www.ensonhaber.com/israilde-7-ekim-saldirilari-icin-bagimsiz-komisyon-kuruluyor-h1591044",
+   "https://www.ensonhaber.com/uzaylilar-bizimle-nasil-iletisim-kurabilir-bilim-insanlarinin-yeni-bir-fikri-var-h1591045",
+   "https://www.ensonhaber.com/antalyada-plakasinin-rakamini-bantla-degistirdi-140-bin-lira-para-cezasi-yedi-h1591046",
+   "https://www.ensonhaber.com/kizilari-suyu-gormeye-gittiler-pinar-altug-ve-yagmur-atacandan-londrada-h1591047"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684241-diyarbakirda-binlerce-sigircik-gokyuzunu-adeta-dans-pistine-cevirdi",
    "https://www.haber7.com/otomobil/haber/3684242-elektrikli-arac-sahipleri-dikkat-bakan-kurum-mujdeyi-duyurdu-kapsam-genisletildi",
    "https://www.haber7.com/guncel/haber/3684181-son-dakika-valilik-ve-bakanliktan-pes-pese-uyari-23-ilde-sari-alarm-verildi",
    "https://www.haber7.com/dunya/haber/3684243-sara-mustafa-kemal-esvedi-bakan-olarak-atadi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/teknoloji/haber/3684682-siber-guvenlikte-gizli-tehlike-tek-tik-buyuk-risk-dogurur",
    "https://www.haber7.com/teknoloji/haber/3684684-turkiye-ile-masada-sona-gelindi-sinirlari-tb3-ile-koruyacaklar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684685-altin-dolar-petrol-2027de-yatirimciyi-neler-bekliyor",
-   "https://www.haber7.com/dunya/haber/3684686-masada-3-buyuk-beklenti-var-miamide-neler-konusulacak"
+   "https://www.haber7.com/dunya/haber/3684686-masada-3-buyuk-beklenti-var-miamide-neler-konusulacak",
+   "https://www.haber7.com/guncel/haber/3684687-manavgatta-feci-kaza-arac-refuje-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2149,7 +2149,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-77-bolum-3-tanitimi-yayinlandi-seyirciden-sadakat-tepkisi-130100608953"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261207/urdunlu-analist-rusya-topraklarinin-onemli-bir-kismini-koparma-plani-kuresel-savas-riski-tasiyor-1110867903.html",
    "https://anlatilaninotesi.com.tr/20261207/palandoken-ekonomi-zirvesinde-kurallari-degisen-kuresel-ekonominin-alternatifleri-ele-alindi-1110867008.html",
    "https://anlatilaninotesi.com.tr/20261207/teknoloji-devleri-neden-acil-sifreleme-cagrisi-yapti-1110868513.html",
    "https://anlatilaninotesi.com.tr/20261207/yok-duyurdu-ogrenci-affinda-yeni-duzenleme-1110869302.html",
@@ -2648,7 +2647,8 @@
    "https://anlatilaninotesi.com.tr/20261214/is-insani-abdullah-kigili-hayatini-kaybetti-1111011715.html",
    "https://anlatilaninotesi.com.tr/20261214/metanin-ardindan-microsoftta-da-kuresel-kesinti-250den-fazla-ucus-iptal-edildi-1111011936.html",
    "https://anlatilaninotesi.com.tr/20261214/dmitriyevden-abdye-yatirim-ve-normallesme-mesaji-1111012119.html",
-   "https://anlatilaninotesi.com.tr/20261214/sosyal-medyada-makyaj-videolari-paylasan-kadin-tazminatindan-oldu-1111012385.html"
+   "https://anlatilaninotesi.com.tr/20261214/sosyal-medyada-makyaj-videolari-paylasan-kadin-tazminatindan-oldu-1111012385.html",
+   "https://anlatilaninotesi.com.tr/20261214/ticaret-bakanligindan-asgari-ucret-uyarisi-fiyat-artislarina-dikkat-1111012235.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2755,12 +2755,6 @@
   ]
  },
  "recent_titles": [
-  "hatayda kazada ölen çifte veda",
-  "netanyahu gitti eisenkot geldi israilde neler değişecek",
-  "bitliste 518 yerleşim yerinin yolu ulaşıma açıldı",
-  "izmirden temiz enerjiyle doğaya ve bütçeye katkı",
-  "btso 22 meslek komitesi inşaat sektörünün sorunlarını masaya yatırdı",
-  "busiaddan abye çağrı made in europe made with europe ruhuyla tanımlanmalı",
   "iflytek orta doğudaki uzun vadeli ortaklıklar için üç öncelik belirledi",
   "rekabet ihlallerinde 2027 tarifesi belli oldu ceza alt sınırı 386 bin tlyi aştı",
   "araç sigortalarında hasar ve tazminat işlemlerine asgari kurallar",
@@ -4254,6 +4248,12 @@
   "antalyada plakasının rakamını bantla değiştirdi 140 bin lira para cezası yedi",
   "uzak şehir 77 bölüm 3 tanıtımı yayınlandı seyirciden sadakat tepkisi",
   "sosyal medyada makyaj videoları paylaşan kadın tazminatından oldu",
-  "ticaret bakanlığından asgari ücret uyarısı fiyat artışlarına dikkat"
+  "ticaret bakanlığından asgari ücret uyarısı fiyat artışlarına dikkat",
+  "manavgatta feci kaza araç refüje çıktı",
+  "18 ilde dev siber suç operasyonu son 5 günde 294 şüpheli yakalandı 130 tutuklama",
+  "sivasta ahırı üretim merkezine çevirdi eksi 20 derecede istiridye mantarı yetiştiriyor",
+  "kızıları suyu görmeye gittiler pınar altuğ ve yağmur atacandan londrada",
+  "timur cihantimurun yurt dışına kaçırılmasına ilişkin davada ilk duruşma bugün",
+  "istanbulda soğuk hava araç camlarını buzla kapladı"
  ]
 }
