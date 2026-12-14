@@ -253,10 +253,6 @@
    "https://www.haberturk.com/spor/unai-emery-den-hakem-tepkisi-3929889"
   ],
   "https://www.ensonhaber.com/rss/ensonhaber.xml": [
-   "https://www.ensonhaber.com/rafael-leao-eyupspor-galatasaray-macini-tribunden-izledi-h1590642",
-   "https://www.ensonhaber.com/cristiano-ronaldo-1000-gol-hedefine-biraz-daha-yaklasti-h1590643",
-   "https://www.ensonhaber.com/ilkay-gundogan-herkesin-hocayi-zorlamasi-gerekiyor-h1590644",
-   "https://www.ensonhaber.com/okan-buruktan-super-kupa-formatina-elestiri-h1590645",
    "https://www.ensonhaber.com/aziz-yildirim-futbol-akademisi-teknik-sorumlulariyla-gorustu-h1590646",
    "https://www.ensonhaber.com/avrupada-olaylar-durmak-bilmiyor-adres-bu-kez-italyanin-baskenti-roma-h1590647",
    "https://www.ensonhaber.com/balikesir-bandirmada-saganak-sonrasi-yollar-gole-dondu-h1590648",
@@ -752,7 +748,11 @@
    "https://www.ensonhaber.com/istanbul-arnavutkoyde-cadde-adeta-buz-pistine-dondu-10-arac-kazaya-karisti-h1591137",
    "https://www.ensonhaber.com/son-17-gun-basvurmayanlar-4108-tl-fazla-odeyecek-h1591138",
    "https://www.ensonhaber.com/trabzonda-istinat-duvari-coken-apartmanin-son-hali-goruntulendi-h1591139",
-   "https://www.ensonhaber.com/rusyada-canli-yayinda-alkol-icen-adam-siseyi-kizin-yuzune-firlatti-o-anlar-kamerada-h1591140"
+   "https://www.ensonhaber.com/rusyada-canli-yayinda-alkol-icen-adam-siseyi-kizin-yuzune-firlatti-o-anlar-kamerada-h1591140",
+   "https://www.ensonhaber.com/trabzonspor-tum-kayiplarini-deplasmanda-yasadi-h1591141",
+   "https://www.ensonhaber.com/burdurda-universite-merdivenlerini-otomobiliyle-inmeye-kalkti-yari-yolda-kaldi-h1591142",
+   "https://www.ensonhaber.com/erzurumda-istinat-duvari-coktu-h1591143",
+   "https://www.ensonhaber.com/bursada-traktor-minibus-ve-hafif-ticari-arac-carpisti-1-olu-18-yarali-h1591144"
   ],
   "https://www.sozcu.com.tr/feeds-son-dakika": [
    "384133",
@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684329-turkiyenin-konustugu-cagla-tugaltay-cinayetinde-son-dakika-tutuklama-karari",
-   "https://www.haber7.com/dunya/haber/3684328-rumlardan-son-dakika-turkiye-karari-gkry-lideri-kktcye-iletti-alcak-iddia",
    "https://ekonomi.haber7.com/ekonomi/haber/3684330-bakanliktan-imar-affi-iddialarina-yalanlama",
    "https://www.haber7.com/siyaset/haber/3684331-icisleri-bakani-ciftci-belediyelerde-yeni-goreve-iadeler-olabilir",
    "https://www.haber7.com/guncel/haber/3684332-kilicdaroglundan-oy-cikisi-ikna-ederim",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/saglik/haber/3684781-2009da-yan-dal-karari-donum-noktasi-oldu-bebek-olumleri-yuzde-446-geriledi",
    "https://www.haber7.com/guncel/haber/3684782-kazdaglarinda-bulutlar-daglari-sardi-ortaya-kartpostallik-manzara-cikti",
    "https://www.haber7.com/guncel/haber/3684785-konyada-seb-i-arus-coskusu-suruyor-sema-programlarina-yogun-ilgi",
-   "https://spor.haber7.com/trabzonspor/haber/3684786-trabzonsporun-tum-kayiplari-dis-sahada"
+   "https://spor.haber7.com/trabzonspor/haber/3684786-trabzonsporun-tum-kayiplari-dis-sahada",
+   "https://www.haber7.com/guncel/haber/3684787-bursada-zincirleme-trafik-kazasi-olu-ve-yaralilar-var",
+   "https://www.haber7.com/yasam/haber/3684788-bakanliktan-kimligi-olan-herkese-onemli-cagri-tarihlerini-kontrol-edin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2761,9 +2761,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye genelinde yağışlı hava etkili olacak bazı bölgelerde kuvvetli yağış ve fırtına bekleniyor",
-  "muhammed salah fenerbahçe maçında oynayacak mı işte son durum",
-  "bodrumda pembe şölen flamingolardan kartpostallık manzara",
   "ulema güzel insan yetiştirmezse siyasetin kıyameti kopar",
   "faiz yükünü nasıl azaltacağız",
   "eski eşe 3 milyon dolarlık villa iddiası özcan denizden açıklama geldi",
@@ -4260,6 +4257,9 @@
   "trabzonspor tüm kayıplarını deplasmanda yaşadı",
   "burdurda üniversite merdivenlerini otomobiliyle inmeye kalktı yarı yolda kaldı",
   "erzurumda istinat duvarı çöktü",
-  "antalyadan üzen haber geldi dereye düşen iki kardeşten birinin cansız bedeni bulundu"
+  "antalyadan üzen haber geldi dereye düşen iki kardeşten birinin cansız bedeni bulundu",
+  "bakanlıktan kimliği olan herkese önemli çağrı tarihlerini kontrol edin",
+  "türkiyede yılın otomobili yarışında yeni dönem artık tüm modeller yarışacak",
+  "bursada traktör minibüs ve hafif ticari araç çarpıştı 1 ölü 18 yaralı"
  ]
 }
