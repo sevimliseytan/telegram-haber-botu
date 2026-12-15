@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684605-cumhurbaskani-recep-tayyip-erdogan-g20-zirvesi-icin-abdde",
    "https://ekonomi.haber7.com/ekonomi/haber/3684653-depolari-doldurmak-icin-sali-gecesini-bekleyin-motorine-35-tlyi-asan-indirim-geliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684654-dolar-ve-euro-haftaya-nasil-basladi-iste-guncel-fiyatlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684655-asgari-ucret-zammi-oncesi-kritik-surec-tum-turkiyede-ekipler-sahaya-indi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685114-g20-zirvesini-uzman-isim-haber7ye-degerlendirdi-turkiye-abdnin-gozunde-vazgecilmez",
    "https://www.haber7.com/dunya/haber/3685118-atinada-israil-baglantili-telekulak-depremi-hukumete-derin-devlet-elestirisi",
    "https://www.haber7.com/guncel/haber/3685116-ateskese-ragmen-lubnana-saldiri-duzenledi-israilin-asil-amaci-ne",
-   "https://www.haber7.com/3sayfa/haber/3685121-batmanda-takla-atan-otomobilin-surucusu-oldu"
+   "https://www.haber7.com/3sayfa/haber/3685121-batmanda-takla-atan-otomobilin-surucusu-oldu",
+   "https://www.haber7.com/dunya/haber/3685122-gannusi-hakkinda-karar-tunus-mahkemesi-onayladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2172,7 +2172,6 @@
    "https://www.mynet.com/magazin/afra-saracoglu-basrolde-pera-gor-beni-dizisi-ne-zaman-hangi-platformda-yayinlanacak-130100609043"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/son-dakika-haberleri-abdde-yapay-zeka-krizi-nsa-sirketlerle-isbirligini-acikladi-nvidia-ile-ilgili-3-kisiye-suclama-1110896568.html",
    "https://anlatilaninotesi.com.tr/20261208/abdnin-ulusal-borcu-onumuzdeki-ocak-sonu-itibariyla-yasal-tavanina-ulasabilir-1110896713.html",
    "https://anlatilaninotesi.com.tr/20261208/kar-yagisi-etkisini-artirdi-valiliklerden-pes-pese-kar-tatili-kararlari-1110896846.html",
    "https://anlatilaninotesi.com.tr/20261208/polyanskiy-ukraynadaki-catisma-avrupa-atlantik-guvenlik-modelini-vurdu-1110897017.html",
@@ -2671,7 +2670,8 @@
    "https://anlatilaninotesi.com.tr/20261215/chp-kaynaklari-kemal-kilicdaroglu-yapilacak-kurultayda-aday-olacak-1111044034.html",
    "https://anlatilaninotesi.com.tr/20261215/hint-akademisyenden-soygunun-stratejik-rezerv-onerisine-destek-batinin-kosullu-yardimlarina-karsi-1111044577.html",
    "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html",
-   "https://anlatilaninotesi.com.tr/20261215/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111044906.html"
+   "https://anlatilaninotesi.com.tr/20261215/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111044906.html",
+   "https://anlatilaninotesi.com.tr/20261215/yapay-zekanin-babasi-hintondan-uyari-bankacilik-sisteminin-guvenli-oldugunu-dusunmuyorum-1111045061.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2780,11 +2780,6 @@
   ]
  },
  "recent_titles": [
-  "bir telefonu katlamak bu kadar zor mu samsung teknolojinin perde arkasını anlattı",
-  "ateş istidası",
-  "brent petrol ağustos ayından bu yana en düşük seviyeyi gördü",
-  "istanbulda boşanma aşamasındaki eşinin ailesi tarafından saldırıya uğradı",
-  "meteoroloji duyurdu 29 ilde alarm kar sağanak fırtına",
   "20 milyon çocuğa hisse bağışlayacak toplam değer 23 milyar dolar",
   "isviçreli bilim adamları marmara için felaketi yazdı gerçekleşmesi olası 3 senaryo",
   "hatayda evde saklı binlerce hap bulundu",
@@ -4279,6 +4274,11 @@
   "g20 zirvesini uzman isim haber7ye değerlendirdi türkiye abdnin gözünde vazgeçilmez",
   "atinada israil bağlantılı telekulak depremi hükümete derin devlet eleştirisi",
   "ateşkese rağmen lübnana saldırı düzenledi israilin asıl amacı ne",
-  "batmanda takla atan otomobilin sürücüsü öldü"
+  "batmanda takla atan otomobilin sürücüsü öldü",
+  "gannuşi hakkında karar tunus mahkemesi onayladı",
+  "ailesi hareketsiz halde buldu antalyada 38 yaşındaki kadının şüpheli ölümü",
+  "tsk 120 pilot alacak başvuru şartları belli oldu",
+  "izmirde yılbaşı öncesi kaçak içki operasyonu 2 gözaltı",
+  "yapay zekanın babası hintondan uyarı bankacılık sisteminin güvenli olduğunu düşünmüyorum"
  ]
 }
