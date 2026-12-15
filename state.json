@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684731-israilden-7-ekim-karari-yeni-kabine-kabul-etti-sorusturma-acilacak",
    "https://www.haber7.com/egitim/haber/3684734-15-bin-ogretmen-adayi-icin-basvurular-sona-eriyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684733-findik-ihracati-11-ayda-25-milyar-dolari-asti",
    "https://www.haber7.com/yasam/haber/3684735-her-gun-1-yudum-icin-omru-uzatiyor-tepeden-tirnaga-yeniliyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685198-siper-urun-2den-tarihi-basari-havada-rota-degistirip-ikinci-hedefi-vurdu",
    "https://www.haber7.com/guncel/haber/3685197-sivasta-alarm-veren-goruntu-binlerce-ton-urun-tehlikede-30-aralika-kadar-sure-verildi",
    "https://www.haber7.com/tarih-ve-fikir/haber/3685199-cumhuriyetin-boyle-bir-yalana-ihtiyaci-vardi-sultan-evini-yakar-ulkesine-ihanet-etmezdi",
-   "https://spor.haber7.com/super-lig/haber/3685200-kocaelispordan-mali-yukumluluklere-iliskin-aciklama"
+   "https://spor.haber7.com/super-lig/haber/3685200-kocaelispordan-mali-yukumluluklere-iliskin-aciklama",
+   "https://www.haber7.com/dunya/haber/3685201-komsu-ulkeden-irana-buyuk-sok-basbakandan-orduya-talimat-72-saat-sure-verildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/ulusal-istihbarat-direktoru-acil-dedi-abdnin-izinsiz-dinleme-yapabilmesini-saglayan-yasanin-yetkisi-1110902478.html",
    "https://anlatilaninotesi.com.tr/20261209/trumptan-fede-cagri-bu-rakamlar-abd-icin-surdurulebilir-degil-1110902656.html",
    "https://anlatilaninotesi.com.tr/20261209/turkiyede-dondurucu-soguklar-kar-yagisi-nerelerde-etkili-olacak-1110902763.html",
    "https://anlatilaninotesi.com.tr/20261209/merkez-bankasi-yilin-son-faiz-kararini-yarin-aciklayacak-1110903257.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/erdogan-tum-ulkeleri-bolgede-barisin-tesisine-yonelik-katki-sunacak-calismalara-destek-saglamaya-1111050877.html",
    "https://anlatilaninotesi.com.tr/20261215/ticaret-bakanligindan-lisanli-depo-aciklamasi-tmo-dahil-herhangi-bir-mudinin-zarari-olmamistir--1111051037.html",
    "https://anlatilaninotesi.com.tr/20261215/lavrov-g20nin-gorevi-enerji-bollugunun-onunu-acmak-1111051191.html",
-   "https://anlatilaninotesi.com.tr/20261215/deniz-baykaldan-kemal-kilicdarogluna-26-milyar-tl-hediye-1111051346.html"
+   "https://anlatilaninotesi.com.tr/20261215/deniz-baykaldan-kemal-kilicdarogluna-26-milyar-tl-hediye-1111051346.html",
+   "https://anlatilaninotesi.com.tr/20261215/stadyumda-buyu-bulundugu-iddia-edilmisti-fenerbahceden-ilk-aciklama-1111051650.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,9 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika fenerbahçetrabzonspor maçının var hakemi açıklandı",
-  "bulgaristan türkleri için bursada yeni dayanışma adımı",
-  "niğdede bir apartmanın istinat duvarı çöktü",
   "yusuf tekinden okullardaki ramazan etkinliklerine gelen eleştirilere yanıt",
   "pentagon 9 ufo belgelerini yayınladı",
   "türkiyenin petrol ithalatı ekimde yüzde 370 azaldı",
@@ -4282,6 +4279,9 @@
   "siper ürün2den tarihi başarı havada rota değiştirip ikinci hedefi vurdu",
   "sivasta alarm veren görüntü binlerce ton ürün tehlikede 30 aralıka kadar süre verildi",
   "cumhuriyetin böyle bir yalana ihtiyacı vardı sultan evini yakar ülkesine ihanet etmezdi",
-  "kocaelispordan mali yükümlülüklere ilişkin açıklama"
+  "kocaelispordan mali yükümlülüklere ilişkin açıklama",
+  "komşu ülkeden irana büyük şok başbakandan orduya talimat 72 saat süre verildi",
+  "galatasaray şampiyonlar liginde set vermedi",
+  "stadyumda büyü bulunduğu iddia edilmişti fenerbahçeden ilk açıklama"
  ]
 }
