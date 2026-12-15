@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684744-piyasalar-icin-kritik-hafta-9-merkez-bankasi-faiz-kararini-aciklayacak",
    "https://www.haber7.com/guncel/haber/3684746-istanbulda-gencler-zulme-karsi-tek-ses-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3684745-savas-borc-petrol-soku-trilyonlarca-dolar-kayip-kapida-2027de-bu-8-risk-patlayabilir",
    "https://www.haber7.com/seyahat/haber/3684749-ata-sporu-beyaz-karlar-uzerine-tasindi-karsta-ciritciler-hunerlerini-sergiledi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3685209-sahaya-atlayan-taraftara-vlahovicten-buyuk-jest",
    "https://www.haber7.com/dunya/haber/3685210-trump-ile-bakan-bayraktardan-zirveye-damga-vuran-sohbet-ne-konustuklari-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3685211-gazzeli-emel-bebek-tedavi-icin-turkiyeye-getirildi",
-   "https://spor.haber7.com/basketbol/haber/3685212-anadolu-efes-evinde-rahat-kazandi"
+   "https://spor.haber7.com/basketbol/haber/3685212-anadolu-efes-evinde-rahat-kazandi",
+   "https://www.haber7.com/dunya/haber/3685213-turkiyeden-son-dakika-aciklamasi-bahceli-abye-resti-cekti-turk-askerine"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/asgari-ucrette-kritik-surec-basladi-ilk-toplanti-bugun-1110903412.html",
    "https://anlatilaninotesi.com.tr/20261209/cagla-tugaltay-cinayetinde-26-yil-sonra-kritik-gelisme-5-kisi-gozaltina-alindi-1110903669.html",
    "https://anlatilaninotesi.com.tr/20261209/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferleri-iptal-1110903927.html",
    "https://anlatilaninotesi.com.tr/20261209/yolcu-ucaklari-kuslar-gibi-ucacak-havacilikta-yeni-donem-1110904216.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/stadyumda-buyu-bulundugu-iddia-edilmisti-fenerbahceden-ilk-aciklama-1111051650.html",
    "https://anlatilaninotesi.com.tr/20261215/dunya-espor-sampiyonasi-basladi-95-ulke-katiliyor-turkiye-ilk-galibiyetini-aldi-1111051795.html",
    "https://anlatilaninotesi.com.tr/20261215/nba-all-star-oylamasi-basladi-alperen-sengun-yeniden-all-star-olmak-istiyor-1111052197.html",
-   "https://anlatilaninotesi.com.tr/20261215/kushner-ve-witkoff-esir-takasini-gozlemlemek-uzere-belarusa-gidecek-1111052334.html"
+   "https://anlatilaninotesi.com.tr/20261215/kushner-ve-witkoff-esir-takasini-gozlemlemek-uzere-belarusa-gidecek-1111052334.html",
+   "https://anlatilaninotesi.com.tr/20261215/celik-kubbe-icin-yeni-adim-siper-urun-2-ilk-dikey-atisinda-hedefi-imha-etti-1111052727.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,8 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "ardahanda bozayı ve yavruları karlı arazide kayalıkların altına sığındı",
-  "çin altın alımında hız kesmiyor emtia piyasalarında dengeler değişti",
   "konyada trafik kazası baba hayatını kaybetti oğlu hastaneye kaldırıldı",
   "gaziantepte damada altın kına yüzüğü sürprizi",
   "karsta yılbaşı hazırlıkları hız kazandı",
@@ -4282,6 +4280,8 @@
   "sahaya atlayan taraftara vlahovicten büyük jest",
   "trump ile bakan bayraktardan zirveye damga vuran sohbet ne konuştukları ortaya çıktı",
   "gazzeli emel bebek tedavi için türkiyeye getirildi",
-  "anadolu efes evinde rahat kazandı"
+  "anadolu efes evinde rahat kazandı",
+  "türkiyeden son dakika açıklaması bahçeli abye resti çekti türk askerine",
+  "çelik kubbe için yeni adım siper ürün2 ilk dikey atışında hedefi imha etti"
  ]
 }
