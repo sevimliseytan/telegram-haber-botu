@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3684748-fenerbahcenin-eski-antrenorunden-hamsili-trabzonspor-galibiyeti-kutlamasi",
    "https://www.haber7.com/otomobil/haber/3684747-otomotiv-sanayisi-ilk-11-ayda-ihracat-liderligini-korudu-ic-pazar-daraldi",
    "https://www.haber7.com/dunya/haber/3684750-erhurmanin-turkiye-teklifi-tepki-cekti-rumlarin-insafina-birakilamaz",
    "https://ekonomi.haber7.com/ekonomi/haber/3684751-60-yillik-donem-sona-erdi-bp-kuzey-denizinden-36-milyar-dolara-cekiliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685213-turkiyeden-son-dakika-aciklamasi-bahceli-abye-resti-cekti-turk-askerine",
    "https://www.haber7.com/guncel/haber/3685214-rojin-kabais-sorusturmasinda-9-supheliye-hapis-cezasi-talebi",
    "https://www.haber7.com/guncel/haber/3685215-konyanin-4-ilcesinde-okullar-tatil-edildi",
-   "https://www.haber7.com/dunya/haber/3685216-cumhurbaskani-erdogan-macronla-gorustu"
+   "https://www.haber7.com/dunya/haber/3685216-cumhurbaskani-erdogan-macronla-gorustu",
+   "https://spor.haber7.com/basketbol/haber/3685217-nbade-oylama-basladi-alperen-sengun-adaylar-arasinda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/istanbulda-olumsuz-hava-kosullari-bazi-vapur-seferleri-iptal-1110903927.html",
    "https://anlatilaninotesi.com.tr/20261209/yolcu-ucaklari-kuslar-gibi-ucacak-havacilikta-yeni-donem-1110904216.html",
    "https://anlatilaninotesi.com.tr/20261209/kremlin-abdli-gazeteciler-putinin-basin-toplantisina-katilmaktan-vazgecti-1110904494.html",
    "https://anlatilaninotesi.com.tr/20261209/fsb-ukraynanin-rusyadan-mi-8-askeri-helikopteri-kacirma-operasyonunu-engelledi-1110904639.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/nba-all-star-oylamasi-basladi-alperen-sengun-yeniden-all-star-olmak-istiyor-1111052197.html",
    "https://anlatilaninotesi.com.tr/20261215/kushner-ve-witkoff-esir-takasini-gozlemlemek-uzere-belarusa-gidecek-1111052334.html",
    "https://anlatilaninotesi.com.tr/20261215/celik-kubbe-icin-yeni-adim-siper-urun-2-ilk-dikey-atisinda-hedefi-imha-etti-1111052727.html",
-   "https://anlatilaninotesi.com.tr/20261215/cumhurbaskani-erdogan-miamide-macron-ile-bir-araya-geldi-1111052839.html"
+   "https://anlatilaninotesi.com.tr/20261215/cumhurbaskani-erdogan-miamide-macron-ile-bir-araya-geldi-1111052839.html",
+   "https://anlatilaninotesi.com.tr/20261215/trump-g20-zirvesinde-doral-bildirisi-uzerinde-uzlasildi-1111052995.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,8 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "telefonunuzun düşmanı olabilir varsa kaldırıp atın bir an önce vazgeçin",
-  "şanlıurfada 268 düzensiz göçmen hakkında adli işlem",
   "istanbulda beni tanıdın mı dedi silahla yaralayarak kaçtı",
   "elektrik üretimi ekimde yüzde 47 arttı",
   "fırat nehrine düştü cansız bedeni bulundu",
@@ -4282,6 +4280,8 @@
   "rojin kabaiş soruşturmasında 9 şüpheliye hapis cezası talebi",
   "konyanın 4 ilçesinde okullar tatil edildi",
   "cumhurbaşkanı erdoğan macronla görüştü",
-  "cumhurbaşkanı erdoğan miamide macron ile bir araya geldi"
+  "cumhurbaşkanı erdoğan miamide macron ile bir araya geldi",
+  "nbade oylama başladı alperen şengün adaylar arasında",
+  "trump g20 zirvesinde doral bildirisi üzerinde uzlaşıldı"
  ]
 }
