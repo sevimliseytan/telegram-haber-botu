@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3665448-findiga-fark-atti-1-secildi-en-saglikli-kuruyemis-ters-koseye-yatirdi",
-   "https://www.haber7.com/seyahat/haber/3684501-umrecilerin-medinedeki-ugrak-noktasi-tarihi-gars-kuyusu",
-   "https://www.haber7.com/guncel/haber/3684502-istanbullular-dikkat-yarin-8-saat-boyunca-elektrikler-kesilecek",
-   "https://www.haber7.com/guncel/haber/3684503-eskisehirde-zincirleme-kaza-1-olu-4-yarali",
    "https://www.haber7.com/dunya/haber/3684504-saldiridan-sadece-2-gun-sonra-abdde-4-kisi-milwaukeedeki-camiye-gelip-musluman-oldu",
    "https://www.haber7.com/dunya/haber/3684505-sii-alim-seyh-subhi-tufeyli-suriyeye-samimiyetle-destek-veren-neredeyse-tek-ulke-turkiye",
    "https://www.haber7.com/dunya/haber/3684506-putin-resmen-duyurdu-rusya-sarmati-konuslandirdi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3684949-160-milyar-dolara-sahip-buffettin-vasiyeti-ortaya-cikti-sadece-yuzde-1i-ailesine",
    "https://www.haber7.com/dunya/haber/3684948-deasin-ele-baslarindan-suleyman-akkal-rakkada-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684950-borsa-gune-dususle-basladi",
-   "https://www.haber7.com/siyaset/haber/3684952-ucumdan-erdoganin-adayligina-iliskin-net-mesaj-secim-icin-tarih-verdi"
+   "https://www.haber7.com/siyaset/haber/3684952-ucumdan-erdoganin-adayligina-iliskin-net-mesaj-secim-icin-tarih-verdi",
+   "https://www.haber7.com/otomobil/haber/3684951-tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil",
+   "https://www.haber7.com/guncel/haber/3684953-ana-yolda-esek-yarisi-surucunun-anlatimi-guldurdu",
+   "https://www.haber7.com/guncel/haber/3684954-9-ilde-vatandaslik-dolandiriciligi-operasyonu-31-gozalti",
+   "https://www.haber7.com/guncel/haber/3684955-adanada-dehset-alkol-almasina-izin-vermeyen-esini-ve-kendini-vurdu-1-olu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/putin-rusyanin-gsyihsi-ucuncu-ceyrekte-yuzde-1-oraninda-buyudu-1110891366.html",
    "https://anlatilaninotesi.com.tr/20261208/istanbul-havalimanini-karistirdi-taksi-ucretini-odemedi-polise-saldirdi-1110891841.html",
    "https://anlatilaninotesi.com.tr/20261208/rtuk-duyurdu-susuz-yaz-dizisi-hakkinda-inceleme-karari-1110891970.html",
    "https://anlatilaninotesi.com.tr/20261208/arastirma-yapay-zeka-calisanlari-neden-yoruyor-1110892098.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261215/trafik-sigortasinda-indirim-firsati-surucu-takip-sistemi-varsa-yuzde-20-indirim-yapilacak-1111037950.html",
    "https://anlatilaninotesi.com.tr/20261215/bakan-gurlek-duyurdu-13-ilde-yasa-disi-cerrahi-mudahale-operasyonu-39-gozalti-1111038183.html",
    "https://anlatilaninotesi.com.tr/20261215/usulsuz-islemler-sonucunda-bin-268-yabanci-uyruklunun-turk-vatandasligi-kazandigi-ortaya-cikti-1111038418.html",
-   "https://anlatilaninotesi.com.tr/20261215/diyarbakirda-yogun-sis-gorus-mesafesi-10-metreye-dustu-ucuslar-iptal-edildi-1111038618.html"
+   "https://anlatilaninotesi.com.tr/20261215/diyarbakirda-yogun-sis-gorus-mesafesi-10-metreye-dustu-ucuslar-iptal-edildi-1111038618.html",
+   "https://anlatilaninotesi.com.tr/20261215/istanbulda-ozel-okulda-sahte-senet-iddiasi-175-veli-adina-1-milyar-lirayi-asan-borc-1111038757.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "kemal kılıçdaroğlu chpye oy vermeyen 20 kişiyi bana getirin ikna ederim",
-  "kartalın bahtı kara 15 günde takımın başına gelmeyen kalmadı",
-  "rusya savunma bakanlığı kievde trafo merkezi vuruldu",
   "gürcistanda taşıyıcı annelik tamamen yasaklandı altı yıldan sekiz yıla kadar hapis cezası öngörülüyor",
   "istanbulda yağmur nedeniyle trafik yoğunluğu yüzde 85e dayandı",
   "israilin en büyük tedarikçisiydi tüm şehri havaya uçuran patlama ölü sayısı açıklandı",
@@ -4262,6 +4259,9 @@
   "adanada aile katliamı önce eşini sonra kendini vurdu",
   "otobandaki düğün konvoyu sürücülere pahalıya patladı",
   "ceyhan belediye başkanı kadir aydar istifa etti",
-  "diyarbakırda yoğun sis görüş mesafesi 10 metreye düştü uçuşlar iptal edildi"
+  "diyarbakırda yoğun sis görüş mesafesi 10 metreye düştü uçuşlar iptal edildi",
+  "fenerbahçede yıldız ismin bileti kesildi trabzonspor maçında yaşananlar bardağı taşırdı",
+  "eskişehir osbde korkunç ölüm açık unutulan damper beton bloğu kabinin üstüne düşürdü",
+  "istanbulda özel okulda sahte senet iddiası 175 veli adına 1 milyar lirayı aşan borç"
  ]
 }
