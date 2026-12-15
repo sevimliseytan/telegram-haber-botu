@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684504-saldiridan-sadece-2-gun-sonra-abdde-4-kisi-milwaukeedeki-camiye-gelip-musluman-oldu",
-   "https://www.haber7.com/dunya/haber/3684505-sii-alim-seyh-subhi-tufeyli-suriyeye-samimiyetle-destek-veren-neredeyse-tek-ulke-turkiye",
-   "https://www.haber7.com/dunya/haber/3684506-putin-resmen-duyurdu-rusya-sarmati-konuslandirdi",
    "https://www.haber7.com/guncel/haber/3684508-fethiyede-saganak-gunluk-yasami-vurdu-gece-boyu-suren-yagis-yollarda-su-biriktirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684507-bakan-kacir-turkiye-uzay-ajansinin-8-yilinda-gelecek-donem-hedeflerini-paylasti",
    "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-canli",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/otomobil/haber/3684951-tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil",
    "https://www.haber7.com/guncel/haber/3684953-ana-yolda-esek-yarisi-surucunun-anlatimi-guldurdu",
    "https://www.haber7.com/guncel/haber/3684954-9-ilde-vatandaslik-dolandiriciligi-operasyonu-31-gozalti",
-   "https://www.haber7.com/guncel/haber/3684955-adanada-dehset-alkol-almasina-izin-vermeyen-esini-ve-kendini-vurdu-1-olu"
+   "https://www.haber7.com/guncel/haber/3684955-adanada-dehset-alkol-almasina-izin-vermeyen-esini-ve-kendini-vurdu-1-olu",
+   "https://www.haber7.com/guncel/haber/3684957-otobandaki-dugun-konvoyu-suruculere-pahaliya-patladi",
+   "https://www.haber7.com/siyaset/haber/3684956-ceyhan-belediye-baskani-kadir-aydar-istifa-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684958-ucretli-calisan-sayisi-ekimde-yillik-yuzde-12-artti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/istanbul-havalimanini-karistirdi-taksi-ucretini-odemedi-polise-saldirdi-1110891841.html",
    "https://anlatilaninotesi.com.tr/20261208/rtuk-duyurdu-susuz-yaz-dizisi-hakkinda-inceleme-karari-1110891970.html",
    "https://anlatilaninotesi.com.tr/20261208/arastirma-yapay-zeka-calisanlari-neden-yoruyor-1110892098.html",
    "https://anlatilaninotesi.com.tr/20261208/rostec-baskani-cemezov-yabanci-ortaklar-rusyanin-ozel-askeri-harekatta-kullandigi-silahlara-ilgi-1110891088.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261215/bakan-gurlek-duyurdu-13-ilde-yasa-disi-cerrahi-mudahale-operasyonu-39-gozalti-1111038183.html",
    "https://anlatilaninotesi.com.tr/20261215/usulsuz-islemler-sonucunda-bin-268-yabanci-uyruklunun-turk-vatandasligi-kazandigi-ortaya-cikti-1111038418.html",
    "https://anlatilaninotesi.com.tr/20261215/diyarbakirda-yogun-sis-gorus-mesafesi-10-metreye-dustu-ucuslar-iptal-edildi-1111038618.html",
-   "https://anlatilaninotesi.com.tr/20261215/istanbulda-ozel-okulda-sahte-senet-iddiasi-175-veli-adina-1-milyar-lirayi-asan-borc-1111038757.html"
+   "https://anlatilaninotesi.com.tr/20261215/istanbulda-ozel-okulda-sahte-senet-iddiasi-175-veli-adina-1-milyar-lirayi-asan-borc-1111038757.html",
+   "https://anlatilaninotesi.com.tr/20261215/arama-yonetmeliginde-degisiklik-yapildi-bilgisayar-aramalarinda-yeni-duzenleme-1111038935.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,10 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "gürcistanda taşıyıcı annelik tamamen yasaklandı altı yıldan sekiz yıla kadar hapis cezası öngörülüyor",
-  "istanbulda yağmur nedeniyle trafik yoğunluğu yüzde 85e dayandı",
-  "israilin en büyük tedarikçisiydi tüm şehri havaya uçuran patlama ölü sayısı açıklandı",
-  "içişleri bakan yardımcısı bülent turandan terörsüz türkiye açıklaması",
   "çevre şehircilik ve iklim değişikliği bakanlığı imar affı iddialarını yalanladı gerçeği yansıtmamaktadır",
   "çevre ve şehircilik bakanlığından imar affı iddialarına yalanlama",
   "beyaz saray trump ile erdoğan pazartesi günü görüşecek",
@@ -4262,6 +4258,10 @@
   "diyarbakırda yoğun sis görüş mesafesi 10 metreye düştü uçuşlar iptal edildi",
   "fenerbahçede yıldız ismin bileti kesildi trabzonspor maçında yaşananlar bardağı taşırdı",
   "eskişehir osbde korkunç ölüm açık unutulan damper beton bloğu kabinin üstüne düşürdü",
-  "istanbulda özel okulda sahte senet iddiası 175 veli adına 1 milyar lirayı aşan borç"
+  "istanbulda özel okulda sahte senet iddiası 175 veli adına 1 milyar lirayı aşan borç",
+  "ücretli çalışan sayısı ekimde yıllık yüzde 12 arttı",
+  "eskişehir osbde korkunç ölüm kopan beton bloğun altında kalan sürücü can verdi",
+  "doğal gaz faturasını katlayan hata evinde koltuğu böyle duran daha fazla ödüyor",
+  "arama yönetmeliğinde değişiklik yapıldı bilgisayar aramalarında yeni düzenleme"
  ]
 }
