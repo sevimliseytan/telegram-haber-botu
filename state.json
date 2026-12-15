@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684637-bursada-isci-servisleri-kaza-yapti-yaralilar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3684641-altin-fiyatlari-ne-kadar-oldu-iste-guncel-rakamlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684643-aralikta-mi-ocakta-mi-emekli-olmak-avantajli",
    "https://www.haber7.com/dunya/haber/3684645-lavrovun-kiyafet-tercihi-tum-dikkatleri-uzerine-cekti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685103-rusyadan-482-milyar-dolarlik-itiraf-petrol-anlasmasi-ulkeye-servet-kazandirdi",
    "https://www.haber7.com/siyaset/haber/3685105-chpde-salicinin-ardindan-kilicdarogluna-bir-rakip-daha-muharrem-ince-de-geliyor",
    "https://www.haber7.com/ekonomi/haber/3685106-fransada-metaya-275-milyon-avroluk-para-cezasi",
-   "https://www.haber7.com/mersin/3685108-mersinde-3-bin-600-meyve-fidaninda-hastalik-tespit-edildi"
+   "https://www.haber7.com/mersin/3685108-mersinde-3-bin-600-meyve-fidaninda-hastalik-tespit-edildi",
+   "https://www.haber7.com/guncel/haber/3685063-sarkici-ilyas-yalcintas-hakkinda-karar-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2172,7 +2172,6 @@
    "https://www.mynet.com/magazin/afra-saracoglu-basrolde-pera-gor-beni-dizisi-ne-zaman-hangi-platformda-yayinlanacak-130100609043"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/tarim-yazari-ali-ekber-yildirim-gida-fiyatlarini-maliyetler-degil-marketler-belirliyor-1110896139.html",
    "https://anlatilaninotesi.com.tr/20261208/son-dakika-haberleri-abdde-yapay-zeka-krizi-nsa-sirketlerle-isbirligini-acikladi-nvidia-ile-ilgili-3-kisiye-suclama-1110896568.html",
    "https://anlatilaninotesi.com.tr/20261208/abdnin-ulusal-borcu-onumuzdeki-ocak-sonu-itibariyla-yasal-tavanina-ulasabilir-1110896713.html",
    "https://anlatilaninotesi.com.tr/20261208/kar-yagisi-etkisini-artirdi-valiliklerden-pes-pese-kar-tatili-kararlari-1110896846.html",
@@ -2671,7 +2670,8 @@
    "https://anlatilaninotesi.com.tr/20261215/peskov-putinin-g20-liderler-zirvesinde-yaptigi-kapsayici-konusmasi-dunya-genelinde-analiz-ediliyor-1111043420.html",
    "https://anlatilaninotesi.com.tr/20261215/chp-kaynaklari-kemal-kilicdaroglu-yapilacak-kurultayda-aday-olacak-1111044034.html",
    "https://anlatilaninotesi.com.tr/20261215/hint-akademisyenden-soygunun-stratejik-rezerv-onerisine-destek-batinin-kosullu-yardimlarina-karsi-1111044577.html",
-   "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html"
+   "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html",
+   "https://anlatilaninotesi.com.tr/20261215/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111044906.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2780,9 +2780,6 @@
   ]
  },
  "recent_titles": [
-  "üstadın yadigârı emine annemiz dua bekliyor",
-  "kayseride dur ihtarına uymayan sürücüye 222 bin tl ceza",
-  "trabzonspor thomas reis ile 88 günde üçüncü büyük galibiyetini arıyor",
   "yeni soğuk hava dalgası geliyor 29 il için sarı alarm verildi",
   "belçika başbakanı de wever istifa etti barut yüklü bir gemide kibritlere değil dümene uzanmalıyız",
   "adaletin terazisi baskı kaldırmaz sigorta hakemlerine yasal güvence çağrısı",
@@ -4279,6 +4276,9 @@
   "chpde salıcının ardından kılıçdaroğluna bir rakip daha muharrem ince de geliyor",
   "fransada metaya 275 milyon avroluk para cezası",
   "mersinde 3 bin 600 meyve fidanında hastalık tespit edildi",
-  "doğal gazda kademeli tarifeye dikkat faturanız yüzde 54 artabilir"
+  "doğal gazda kademeli tarifeye dikkat faturanız yüzde 54 artabilir",
+  "şarkıcı ilyas yalçıntaş hakkında karar açıklandı",
+  "yapay zekâ destekli teftiş mevzuat asistanı tanıtım programı gerçekleştirildi",
+  "türkiyeden dünyaya açılan sağlık ürünleri neden çıkmıyor"
  ]
 }
