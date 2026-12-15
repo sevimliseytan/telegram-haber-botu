@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684780-kurumsal-hediyelerde-calisanlarin-ihtiyaclari-one-cikiyor",
    "https://www.haber7.com/saglik/haber/3684781-2009da-yan-dal-karari-donum-noktasi-oldu-bebek-olumleri-yuzde-446-geriledi",
    "https://www.haber7.com/guncel/haber/3684782-kazdaglarinda-bulutlar-daglari-sardi-ortaya-kartpostallik-manzara-cikti",
    "https://www.haber7.com/guncel/haber/3684785-konyada-seb-i-arus-coskusu-suruyor-sema-programlarina-yogun-ilgi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3685221-fenerbahce-israil-ekibini-dagitti-tribunlerden-filistine-tam-destek",
    "https://spor.haber7.com/galatasaray/haber/3685222-osimhen-yeniden-ameliyat-mi-olacak-uzman-isim-acikladi",
    "https://www.haber7.com/dunya/haber/3685216-erdogandan-abye-made-in-eu-tepkisi-abdde-pes-pese-kabuller-macron-merz-burnham",
-   "https://www.haber7.com/guncel/haber/3685223-istanbulda-pes-dedirten-goruntu-luks-araciyla-gelip-dilenmeye-gitti"
+   "https://www.haber7.com/guncel/haber/3685223-istanbulda-pes-dedirten-goruntu-luks-araciyla-gelip-dilenmeye-gitti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685224-arac-sahipleri-dikkat-akaryakitta-otv-tutarlari-belirlendi-resmi-gazetede-yayimlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/ergun-atalay-acikladi-turk-is-asgari-ucret-toplantisina-katilacak-mi-1110904986.html",
    "https://anlatilaninotesi.com.tr/20261209/uzayin-derinliklerinde-yeni-kesif-gunes-sisteminin-sinirinda-gizemli-yapi-tespit-edildi-1110905147.html",
    "https://anlatilaninotesi.com.tr/20261209/zaharova-gorusme-dokumunun-sizmasindan-macronun-kendisi-sorumlu-1110905427.html",
    "https://anlatilaninotesi.com.tr/20261209/rus-ordusu-ukraynaya-ait-ihalar-lazer-sistemleriyle-dusuruyor-1110905771.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/bahceli-avrupa-birligi-simdi-de-turk-sanayisinin-onune-yeni-engeller-cikarmanin-arayisindadir-1111053457.html",
    "https://anlatilaninotesi.com.tr/20261216/g20-zirvesi-sona-erdi-zirvenin-sonuc-bildirgesi-cikti-1111053815.html",
    "https://anlatilaninotesi.com.tr/20261216/bazi-akaryakit-urunlerinin-otv-tutari-yeniden-belirlendi-pompa-fiyatinda-artis-olmayacak-1111053917.html",
-   "https://anlatilaninotesi.com.tr/20261216/kar-ve-buzlanma-egitimi-durdurdu-6-ilcede-okullar-tatil-1111054016.html"
+   "https://anlatilaninotesi.com.tr/20261216/kar-ve-buzlanma-egitimi-durdurdu-6-ilcede-okullar-tatil-1111054016.html",
+   "https://anlatilaninotesi.com.tr/20261216/fenerbahce-tarfin-hapoel-tel-avivi-75-65-maglup-etti-1111054525.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,9 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyenin ormanları artık bir tık uzağınızda",
-  "istanbulda iş kazası can aldı",
-  "sivassporun galibiyet özlemi 9 maça yükseldi",
   "askerlerin naaşı savaştan 38 yıl sonra teslim edildi",
   "trabzonda istinat duvarı çöktü 20 daire tahliye edildi o anlar kameraya yansıdı",
   "herkesi ilgilendiriyor ücretsiz oldu para vermeden yararlanabileceksiniz",
@@ -4282,6 +4279,9 @@
   "kar ve buzlanma eğitimi durdurdu 6 ilçede okullar tatil",
   "osimhen yeniden ameliyat mı olacak uzman isim açıkladı",
   "erdoğandan abye made in eu tepkisi abdde peş peşe kabuller macron merz burnham",
-  "istanbulda pes dedirten görüntü lüks aracıyla gelip dilenmeye gitti"
+  "istanbulda pes dedirten görüntü lüks aracıyla gelip dilenmeye gitti",
+  "araç sahipleri dikkat akaryakıtta ötv tutarları belirlendi resmi gazetede yayımlandı",
+  "fenerbahçe tarfin hapoel tel avivi 7565 mağlup etti",
+  "peskov esir askerlerin akıbeti takas sürecindeki herkes için mutlak öncelik"
  ]
 }
