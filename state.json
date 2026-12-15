@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684623-cinin-gansu-eyaletindeki-58-buyuklugunde-depremde-39-kisi-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3684624-sosyal-medyada-kuresel-kesinti-whatsapp-instagram-ve-facebooka-erisilemiyor",
-   "https://www.haber7.com/dunya/haber/3684625-israil-basini-eisenkot-gelecek-hafta-trump-ile-gorusecek",
-   "https://www.haber7.com/guncel/haber/3684626-kucukcekmecede-10-katli-binada-yangin",
    "https://www.haber7.com/guncel/haber/3684626-son-dakika-istanbulda-10-katli-binada-yangin-mahsur-kalanlar-var",
    "https://www.haber7.com/teknoloji/haber/3684627-anthropic-yapay-zeka-modellerinin-nasil-calistigini-bilmiyoruz",
    "https://www.haber7.com/seyahat/haber/3684628-erciyeste-hafta-sonu-yogunlugu-kayak-tutkunlari-ic-anadolunun-zirvesine-akin-etti",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685086-istanbulda-en-pahali-mezar-yerinin-670-bin-liraya-yukseltilmesi-istendi",
    "https://www.haber7.com/guncel/haber/3685085-15-temmuzda-hain-talimati-veren-generalden-akilalmaz-piskinlik-zaman-asimi-yok-mu",
    "https://spor.haber7.com/milli-takim/haber/3685087-sergen-yalcin-a-milli-takimdaki-tek-sorunu-acikladi",
-   "https://www.haber7.com/dunya/haber/3685088-isgalin-yeni-komutani-18-ay-verdi-eisenkottan-hamas-mesaji"
+   "https://www.haber7.com/dunya/haber/3685088-isgalin-yeni-komutani-18-ay-verdi-eisenkottan-hamas-mesaji",
+   "https://www.haber7.com/dunya/haber/3685090-rusyadan-turkiye-ile-ilgili-yeni-s-400-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3685091-iletisim-baskani-durandan-turk-dili-vurgusu-ortak-sorumluluk",
+   "https://www.haber7.com/guncel/haber/3685093-erzurumda-gocmen-kacakciligi-operasyonu-14-tutuklama",
+   "https://www.haber7.com/guncel/haber/3685096-tuzlada-feci-kaza-surucu-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2168,7 +2168,8 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-sadakat-i-gonca-cilasun-un-annelik-aciklamasi-gundemde-tepkiler-sonrasi-paylasti-130100609031",
    "https://www.mynet.com/magazin/east-of-eden-in-yildizi-florence-pugh-itiraf-etti-o-durumlarda-asla-rahat-degilim-130100609034",
    "https://www.mynet.com/magazin/zeynep-bastik-yasadigi-hastaligini-acikladi-otel-odalarindaki-o-sarti-ise-sasirtti-130100609037",
-   "https://www.mynet.com/magazin/yeralti-27-bolum-fragmani-ve-ozeti-ceylan-dan-bozo-ya-rest-130100609040"
+   "https://www.mynet.com/magazin/yeralti-27-bolum-fragmani-ve-ozeti-ceylan-dan-bozo-ya-rest-130100609040",
+   "https://www.mynet.com/magazin/afra-saracoglu-basrolde-pera-gor-beni-dizisi-ne-zaman-hangi-platformda-yayinlanacak-130100609043"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261208/eski-masak-baskan-yardimcisi-ramazan-basak-fatih-terim-ve-arda-turan-neden-yargilanmadi-1110895671.html",
@@ -2779,9 +2780,6 @@
   ]
  },
  "recent_titles": [
-  "bolu dağında kar yağışı etkili oluyor",
-  "tigemden 1120 tonluk buğday satışı",
-  "erzincanda kara saplanan araçları vatandaşlar kurtarmak için seferber oldu",
   "gazzedeki şifa hastanesinde 6 filistinlinin naaşına ulaşıldı",
   "adıyamanda otomobil bariyerlere çarptı 5 yaralı",
   "oğuz kaan salıcı chp genel başkanlığına aday olacak",
@@ -4278,6 +4276,9 @@
   "işgalin yeni komutanı 18 ay verdi eisenkottan hamas mesajı",
   "rusyadan türkiye ile ilgili yeni s400 açıklaması",
   "iletişim başkanı durandan türk dili vurgusu ortak sorumluluk",
-  "erzurumda göçmen kaçakçılığı operasyonu 14 tutuklama"
+  "erzurumda göçmen kaçakçılığı operasyonu 14 tutuklama",
+  "tuzlada feci kaza sürücü hayatını kaybetti",
+  "tuzlada devrilen tırın sürücüsünden acı haber",
+  "afra saraçoğlu başrolde  pera gör beni dizisi ne zaman hangi platformda yayınlanacak"
  ]
 }
