@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684738-antalyada-kaybolan-iki-kardesten-aci-haber-8-yasindaki-beratin-cansiz-bedeni-bulundu",
    "https://www.haber7.com/siyaset/haber/3684740-yeni-partinin-yedegi-belli-oldu-partinin-adi-ve-logosu-degistirildi",
    "https://www.haber7.com/dunya/haber/3684739-savas-kapiya-dayandi-genis-capli-bir-catismaya-donusebilir",
    "https://www.haber7.com/siyaset/haber/3684741-siyasi-partilerin-2027de-alacagi-hazine-yardimi-belli-oldu-iste-parti-parti-rakamlar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kitap/haber/3685203-kibris-kitabi-ankarada-tanitildi-hukuk-ve-siyaset-tartismalari",
    "https://www.haber7.com/guncel/haber/3685204-katarin-ankara-buyukelciligince-milli-gun-resepsiyonu-duzenlendi",
    "https://www.haber7.com/tunceli/3685205-tuncelide-kadinlari-hedef-alan-iftira-listesi-sorusturmasinda-4-gozalti",
-   "https://spor.haber7.com/spor/haber/3685206-israilde-ortalik-karisti-futbol-sahasi-savas-alanina-dondu-13-gozalti"
+   "https://spor.haber7.com/spor/haber/3685206-israilde-ortalik-karisti-futbol-sahasi-savas-alanina-dondu-13-gozalti",
+   "https://www.haber7.com/guncel/haber/3685207-bakan-gurlekten-fon-sorusturmasi-mesaji-kimseyi-ayirt-etmeden-sorumlulari-cikariyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/turkiyede-dondurucu-soguklar-kar-yagisi-nerelerde-etkili-olacak-1110902763.html",
    "https://anlatilaninotesi.com.tr/20261209/merkez-bankasi-yilin-son-faiz-kararini-yarin-aciklayacak-1110903257.html",
    "https://anlatilaninotesi.com.tr/20261209/asgari-ucrette-kritik-surec-basladi-ilk-toplanti-bugun-1110903412.html",
    "https://anlatilaninotesi.com.tr/20261209/cagla-tugaltay-cinayetinde-26-yil-sonra-kritik-gelisme-5-kisi-gozaltina-alindi-1110903669.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/lavrov-g20nin-gorevi-enerji-bollugunun-onunu-acmak-1111051191.html",
    "https://anlatilaninotesi.com.tr/20261215/deniz-baykaldan-kemal-kilicdarogluna-26-milyar-tl-hediye-1111051346.html",
    "https://anlatilaninotesi.com.tr/20261215/stadyumda-buyu-bulundugu-iddia-edilmisti-fenerbahceden-ilk-aciklama-1111051650.html",
-   "https://anlatilaninotesi.com.tr/20261215/dunya-espor-sampiyonasi-basladi-95-ulke-katiliyor-turkiye-ilk-galibiyetini-aldi-1111051795.html"
+   "https://anlatilaninotesi.com.tr/20261215/dunya-espor-sampiyonasi-basladi-95-ulke-katiliyor-turkiye-ilk-galibiyetini-aldi-1111051795.html",
+   "https://anlatilaninotesi.com.tr/20261215/nba-all-star-oylamasi-basladi-alperen-sengun-yeniden-all-star-olmak-istiyor-1111052197.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,9 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "putin rusya avrupadan gelebilecek olası bir saldırıyı püskürtmeye hazır",
-  "beşiktaşın kaptanı orkun kökçünün kardeşiyle benzerlikleri görenleri şaşırttı",
-  "fenerbahçetrabzonspor derbisinin var hakemi belli oldu",
   "türkiyenin lpg ithalatı ekimde yıllık bazda yüzde 2781 arttı",
   "arjantinda şampiyon river plate oldu",
   "türkiyede sulama alanları genişledi",
@@ -4282,6 +4279,9 @@
   "kıbrıs kitabı ankarada tanıtıldı hukuk ve siyaset tartışmaları",
   "katarın ankara büyükelçiliğince milli gün resepsiyonu düzenlendi",
   "tuncelide kadınları hedef alan iftira listesi soruşturmasında 4 gözaltı",
-  "israilde ortalık karıştı futbol sahası savaş alanına döndü 13 gözaltı"
+  "israilde ortalık karıştı futbol sahası savaş alanına döndü 13 gözaltı",
+  "bakan gürlekten fon soruşturması mesajı kimseyi ayırt etmeden sorumluları çıkarıyoruz",
+  "milli sporculardan hırvatistanda 3 madalya",
+  "nba allstar oylaması başladı alperen şengün yeniden allstar olmak istiyor"
  ]
 }
