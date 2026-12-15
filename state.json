@@ -892,17 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3684484-amasyada-pes-dedirten-olay-park-halindeki-aracin-camini-kesici-aletle-boyle-kirdi",
-   "https://www.haber7.com/guncel/haber/3684486-selimiye-yazma-eser-kutuphanesinden-onemli-sergi-450-yillik-30-yazma-eser",
-   "https://www.haber7.com/guncel/haber/3684485-afyonkarahisarda-ilginc-kaza-alkollu-surucu-kendini-yumruklayip-arkadasini-surukledi",
-   "https://www.haber7.com/guncel/haber/3684487-yaban-kecisi-katliami-10-kisiye-4-milyon-lira-ceza",
-   "https://www.haber7.com/guncel/haber/3684488-antalya-konya-kara-yolunda-arac-gecislerine-kisitlama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684489-telefonunu-satti-6-koyun-aldi-fabrika-isini-birakip-kendi-isinin-patronu-oldu",
-   "https://spor.haber7.com/basketbol/haber/3684490-nbade-miami-heat-durdurulamiyor",
-   "https://www.haber7.com/guncel/haber/3684492-osmangazide-vuslatinin-753-yilinda-hz-mevlanayi-anma-programi",
-   "https://spor.haber7.com/besiktas/haber/3684491-besiktasta-gaziantep-fk-maci-oncesi-vlahovic-ve-murillo-gelismesi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684493-palamut-sezonu-bitti-tezgahlar-cinekop-ve-istavritle-senlendi",
-   "https://www.haber7.com/dunya/haber/3684494-israil-ordusunu-sarsan-gelisme-suriyeyi-isgal-eden-askerler-gozaltina-alindi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684495-yat-turizminin-kapasitesi-4-yeni-marinayla-artacak",
    "https://spor.haber7.com/spor/haber/3684496-afrikada-oynanan-musabaka-sonrasinda-hakem-oyunculara-kalemle-saldirdi",
    "https://spor.haber7.com/besiktas/haber/3684497-suleyman-sebanin-mirasi-olumsuzlesti-rahmi-koca-buyuk-onur",
@@ -1391,7 +1380,18 @@
    "https://www.haber7.com/guncel/haber/3684932-ev-hanimlarina-emeklilik-hakki-sart",
    "https://www.haber7.com/otomobil/haber/3684931-elektrikli-arac-sahiplerinin-istedigi-oldu-apartmanlara-sarj-istasyonu-kurulabilecek",
    "https://www.haber7.com/dunya/haber/3684935-trumpin-sozleri-sonrasi-abd-basini-ulkeyi-duyurdu-dikkat-ceken-detay",
-   "https://www.haber7.com/otomobil/haber/3684931-elektrikli-arac-sahiplerine-yeni-duzenleme-apartman-ve-sitelere-sarj-istasyonu-kurulumu-kolaylasti"
+   "https://www.haber7.com/otomobil/haber/3684931-elektrikli-arac-sahiplerine-yeni-duzenleme-apartman-ve-sitelere-sarj-istasyonu-kurulumu-kolaylasti",
+   "https://spor.haber7.com/fenerbahce/haber/3684934-emre-belozoglu-puan-farkinin-kapanacagina-inaniyor",
+   "https://www.haber7.com/guncel/haber/3684937-cemil-tugaydan-izmir-mesaji-istemezuk-diyerek-gelisemiyoruz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684936-brent-petrolun-varili-8505-dolardan-islem-goruyor",
+   "https://www.haber7.com/guncel/haber/3684938-adanada-3-tirda-6-ton-760-kilogram-kacak-tutun-ele-gecirildi",
+   "https://www.haber7.com/mus/3684939-musta-lisansli-depoda-13-bin-tonluk-bugday-vurgunu-2-tutuklu",
+   "https://www.haber7.com/guncel/haber/3684940-istihbarat-gucleri-harekete-gecti-turkiye-uzerindeki-kirli-oyunlar",
+   "https://www.haber7.com/seyahat/haber/3684941-yer-diyarbakir-yazin-cocuklarin-yuzdugu-yerde-iri-baliklar-ortaya-cikti",
+   "https://spor.haber7.com/fenerbahce/haber/3684943-ilker-yagcioglu-buyuk-olay-olur-diyerek-fenerbahce-icin-bombayi-patlatti",
+   "https://www.haber7.com/guncel/haber/3684942-meteorolojiden-pes-pese-uyarilar-firtina-kar-ve-saganak-kapida",
+   "https://www.haber7.com/dunya/haber/3684944-venezueladan-siyasi-af-karari-ulke-tarihinin-en-buyugu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684945-bursada-fiyati-yukselen-kestane-cevizi-geride-birakti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,7 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "belçikada hükümet bütçe anlaşmazlığı nedeniyle düştü kral istifayı kabul etti",
   "samsunspor alanyada nefes aldı",
   "samsunspor alanyaspor karşısında galip geldi",
   "bahçeşehir koleji tofaşı mağlup etti",
@@ -4262,6 +4261,7 @@
   "yer diyarbakır yazın çocukların yüzdüğü yerde iri balıklar ortaya çıktı",
   "ilker yağcıoğlu büyük olay olur diyerek fenerbahçe için bombayı patlattı",
   "meteorolojiden peş peşe uyarılar fırtına kar ve sağanak kapıda",
-  "venezueladan siyasi af kararı ülke tarihinin en büyüğü"
+  "venezueladan siyasi af kararı ülke tarihinin en büyüğü",
+  "bursada fiyatı yükselen kestane cevizi geride bıraktı"
  ]
 }
