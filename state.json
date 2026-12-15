@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684669-marmara-denizinin-rengi-buyuledi-kanocularin-keyifli-anlari-havadan-goruntulendi",
-   "https://www.haber7.com/guncel/haber/3684668-cumhurbaskani-erdogana-abdde-vatandaslar-sevgi-gosterisinde-bulundu",
-   "https://www.haber7.com/teknoloji/haber/3684671-xiaominin-cift-ekranli-telefonlari-turkiyede-20-bin-tl-fiyat-farkiyla-neler-degisiyor",
-   "https://www.haber7.com/dunya/haber/3684670-fuzeler-acil-dogum-binasini-hedef-aldi-husiler-duyurdu-cok-sayida-olu-ve-yarali-var",
-   "https://www.haber7.com/guncel/haber/3684672-tuncelide-belgeselleri-aratmayan-yaban-hayati-goruntuleri",
-   "https://www.haber7.com/guncel/haber/3684674-bayrampasada-devrilen-diregin-altinda-kalmaktan-kurtuldugu-anlar-kamerada",
    "https://www.haber7.com/dunya/haber/3684673-azerbaycan-ve-ozbekistan-zengezur-koridoru-icin-imza-atti",
    "https://www.haber7.com/dunya/haber/3684676-g20nin-babasi-eski-kanada-basbakani-paul-martin-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3684675-asgari-ucret-zammini-bahane-edenlere-musamaha-yok-81-ilde-siki-denetim",
@@ -1391,7 +1385,13 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685136-softcrafter-35-milyon-dolarlik-yatirimla-turkiye-pazarindaki-yerini-guclendiriyor",
    "https://www.haber7.com/guncel/haber/3685138-cide-bartin-sahil-yolunda-heyelan-yolun-yarisi-denize-kaydi",
    "https://www.haber7.com/guncel/haber/3685137-boluda-mest-eden-goruntuler-gol-buz-tuttu",
-   "https://www.haber7.com/guncel/haber/3685076-avukat-su-erdemden-ahmet-sika-yanit-soguk-cuzdani-ispatlarsan-hibe-etmeye-haziriz"
+   "https://www.haber7.com/guncel/haber/3685076-avukat-su-erdemden-ahmet-sika-yanit-soguk-cuzdani-ispatlarsan-hibe-etmeye-haziriz",
+   "https://www.haber7.com/guncel/haber/3685076-avukat-su-erdemden-ahmet-sika-cevap-soguk-cuzdani-ispatlarsan-hibe-etmeye-haziriz",
+   "https://www.haber7.com/guncel/haber/3685140-metrobus-duraklariyla-ilgili-iettden-aciklama-birlesecek-mi-kapanacak-mi",
+   "https://www.haber7.com/dunya/haber/3685139-ukraynada-insani-yardim-aracina-fpv-dron-saldirisi",
+   "https://www.haber7.com/sinop/3685142-sinopta-sevindiren-av-levrek-14-bin-liraya-alici-buldu",
+   "https://www.haber7.com/guncel/haber/3685141-gazeteci-cuneyt-ozdemir-cumhurbaskani-erdoganin-vucut-dilini-yorumladi",
+   "https://www.haber7.com/dunya/haber/3685143-rusyadan-ukrayna-aciklamasi-altyapi-tesisleri-hedef-alindi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/kar-yagisi-etkisini-artirdi-valiliklerden-pes-pese-kar-tatili-kararlari-1110896846.html",
    "https://anlatilaninotesi.com.tr/20261208/polyanskiy-ukraynadaki-catisma-avrupa-atlantik-guvenlik-modelini-vurdu-1110897017.html",
    "https://anlatilaninotesi.com.tr/20261208/milli-savunma-bakani-guler-abd-savunma-bakani-ile-yaptigimiz-gorusmede-f-35-konusunda-olumlu-cevap-1110897125.html",
    "https://anlatilaninotesi.com.tr/20261208/adanada-oyun-oynamak-icin-cikan-3-cocuk-kayboldu-arama-calismasi-baslatildi-1110897566.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html",
    "https://anlatilaninotesi.com.tr/20261215/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111044906.html",
    "https://anlatilaninotesi.com.tr/20261215/yapay-zekanin-babasi-hintondan-uyari-bankacilik-sisteminin-guvenli-oldugunu-dusunmuyorum-1111045061.html",
-   "https://anlatilaninotesi.com.tr/20261215/abdde-uretici-fiyatlari-kasimda-geriledi-hizmet-maliyetleri-artti-1111045263.html"
+   "https://anlatilaninotesi.com.tr/20261215/abdde-uretici-fiyatlari-kasimda-geriledi-hizmet-maliyetleri-artti-1111045263.html",
+   "https://anlatilaninotesi.com.tr/20261215/asgari-ucrette-ucuncu-toplanti-yeni-rakam-ne-olacak-1111045480.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2782,10 +2782,6 @@
   ]
  },
  "recent_titles": [
-  "araç tuzlama yapan kamyona saplandı 1 ölü 3 yaralı",
-  "istanbul havalimanında sürpriz doğum kız bebeğini boarding masasında dünyaya getirdi",
-  "bingölde kar yağışının ardından beyaz örtü",
-  "cumhurbaşkanı erdoğan abdye gidiyor işte trump ile konuşacağı kritik konular",
   "istanbulda minibüs hırsızlığı kamerada",
   "manisayı sarsan iddialar 10 değil 67 olduğu ortaya çıktı",
   "eyüpspor maçında tavrı bardağı taşırdı galatasarayda üç isimle yollar ayrılmalı",
@@ -4281,6 +4277,10 @@
   "şeyma subaşından cumhurbaşkanı erdoğan için çok konuşulacak yorum inanılmaz reis",
   "avukat su erdemden ahmet şıka yanıt soğuk cüzdanı ispatlarsan hibe etmeye hazırız",
   "sinopta sevindiren av levrek 14 bin liraya alıcı buldu",
-  "gazeteci cüneyt özdemir cumhurbaşkanı erdoğanın vücut dilini yorumladı"
+  "gazeteci cüneyt özdemir cumhurbaşkanı erdoğanın vücut dilini yorumladı",
+  "rusyadan ukrayna açıklaması altyapı tesisleri hedef alındı",
+  "mersinde işçinin eriyen hakkını ak partili turan meclis gündemine taşıdı",
+  "asgari ücrette üçüncü toplantı yeni rakam ne olacak",
+  "istanbulda mezar yerlerine zam geliyor en pahalı mezarlık 670 bin liraya yükselebilir"
  ]
 }
