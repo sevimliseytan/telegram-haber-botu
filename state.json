@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684537-tum-fransa-valerien-ismaeli-konusuyor-hasta-hayata-donduruldu",
-   "https://spor.haber7.com/super-lig/haber/3684509-goztepe-evinde-golculeriyle-guldu",
-   "https://spor.haber7.com/fenerbahce/haber/3684538-fenerbahce-trabzonspor-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3684539-istanbulun-gobeginde-su-baskini-patlayan-boru-caddeyi-gole-cevirdi",
    "https://www.haber7.com/dunya/haber/3684540-trumpin-sozleri-ulkeyi-alarma-gecirdi-bir-seyler-yasanmasi-muhtemel",
    "https://www.haber7.com/guncel/haber/3684541-14-yillik-sir-cozuldu-4-faili-mechul-cinayette-yeni-gelisme",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3684987-g20de-gulduren-aksaklik-aracinin-kapisi-acilmayan-meloni-mahsur-kaldi",
    "https://www.haber7.com/dunya/haber/3684988-emine-erdogan-melania-trumpin-ev-sahipliginde-duzenlenen-yemege-katildi",
    "https://www.haber7.com/dunya/haber/3684989-akrobasi-ucagi-yere-cakildi-pilottan-kazayla-ilgili-itiraf",
-   "https://spor.haber7.com/fenerbahce/haber/3684990-bir-ulke-fenerbahcenin-kaptanini-konusuyor"
+   "https://spor.haber7.com/fenerbahce/haber/3684990-bir-ulke-fenerbahcenin-kaptanini-konusuyor",
+   "https://www.haber7.com/guncel/haber/3684992-mhpli-cetinkayanin-oglu-trafik-kazasinda-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684991-dev-bankanin-stratejisti-tarih-verdi-altinda-4500-dolar-rallisi-basliyor",
+   "https://www.haber7.com/hakkari/3684993-trajik-olay-yeni-dogan-bebegini-gormek-icin-yola-cikan-adam-donarak-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/rostec-baskani-cemezov-yabanci-ortaklar-rusyanin-ozel-askeri-harekatta-kullandigi-silahlara-ilgi-1110891088.html",
    "https://anlatilaninotesi.com.tr/20261208/avustralyanin-sosyal-medya-yasaginda-birinci-yil-arastirmaya-gore-gencler-hala-platformlarda-1110892259.html",
    "https://anlatilaninotesi.com.tr/20261208/karli-ve-buzlu-havada-dusmemenin-sirri-penguen-yuruyusunde-sakli--1110886805.html",
    "https://anlatilaninotesi.com.tr/20261208/cumhurbaskani-erdogan-suriye-cumhurbaskani-sara-ile-gorustu-1110892901.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261215/istanbulda-ozel-okulda-sahte-senet-iddiasi-175-veli-adina-1-milyar-lirayi-asan-borc-1111038757.html",
    "https://anlatilaninotesi.com.tr/20261215/arama-yonetmeliginde-degisiklik-yapildi-bilgisayar-aramalarinda-yeni-duzenleme-1111038935.html",
    "https://anlatilaninotesi.com.tr/20261215/avrupada-muhimmat-yetersizligi-nedeniyle-askeri-tatbikatlar-iptal-edildi-1111039105.html",
-   "https://anlatilaninotesi.com.tr/20261215/malezyali-uzmandan-batinin-kuresel-tedarik-zinciri-kontrolune-tepki-brics-ve-kuresel-guney-bu-1111039236.html"
+   "https://anlatilaninotesi.com.tr/20261215/malezyali-uzmandan-batinin-kuresel-tedarik-zinciri-kontrolune-tepki-brics-ve-kuresel-guney-bu-1111039236.html",
+   "https://anlatilaninotesi.com.tr/20261215/motorlu-bisiklet-ve-elektrikli-bisiklet-trafik-sigortasi-primleri-belli-oldu-1111039393.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,7 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "burnham ingilterenin rusyayla savaşa hazırlanıp hazırlanmadığı sorusuna doğrudan yanıt vermedi",
   "tahkim kurulundan galatasaraya ret geldi",
   "kocaelide motosikletli 2 şüpheli 20 yaşındaki gence kurşun yağdırdı",
   "adalet bakanlığı harita bilgi bankasını adli birimlerin hizmetine sundu",
@@ -4262,6 +4261,7 @@
   "bir ülke fenerbahçenin kaptanını konuşuyor",
   "mhpli çetinkayanın oğlu trafik kazasında hayatını kaybetti",
   "dev bankanın stratejisti tarih verdi altında 4500 dolar rallisi başlıyor",
-  "trajik olay yeni doğan bebeğini görmek için yola çıkan adam donarak öldü"
+  "trajik olay yeni doğan bebeğini görmek için yola çıkan adam donarak öldü",
+  "motorlu bisiklet ve elektrikli bisiklet trafik sigortası primleri belli oldu"
  ]
 }
