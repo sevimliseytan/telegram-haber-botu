@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/egitim/haber/3684458-bakan-tekinden-ramazan-genelgesi-cikisi-noel-olunca-iyi-ramazan-olunca-mi-kotu",
    "https://www.haber7.com/dunya/haber/3684457-trumptan-sehit-david-alstona-ovgu-cok-iyi-is-cikardi-minnettariz",
    "https://www.haber7.com/guncel/haber/3684459-edirnede-kontrolden-cikan-otomobil-tarlaya-devrildi-3-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3684460-bir-haftada-164-milyar-dolar-buhar-oldu-bitcoin-yatirimcisi-tarihinin-sokunu-yasiyor",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3684899-unlu-kaleciye-hirsizlik-soku-ellerini-baglayip-odaya-kilitlediler",
    "https://www.haber7.com/dunya/haber/3684900-fastan-tepki-ceken-israil-karari-ilk-kez-buyukelci-atadilar",
    "https://www.haber7.com/dunya/haber/3684901-riyadda-erken-uyari-sistemi-devreye-girdi",
-   "https://www.haber7.com/dunya/haber/3684902-aliyevden-kritik-ermenistan-aciklamasi-trumpin-sayesinde-diyerek-duyurdu"
+   "https://www.haber7.com/dunya/haber/3684902-aliyevden-kritik-ermenistan-aciklamasi-trumpin-sayesinde-diyerek-duyurdu",
+   "https://www.haber7.com/guncel/haber/3684903-duzcede-52-bin-500-metrelik-hat-dosendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/ioc-baskani-coventry-musabakalari-boykot-etme-uygulamasini-elestirdi-1110885949.html",
    "https://anlatilaninotesi.com.tr/20261208/israil-basini-trump-netanyahunun-telefonuna-cikmadi-beyaz-saray-iddiayi-yalanladi-1110884636.html",
    "https://anlatilaninotesi.com.tr/20261208/kremlinden-almanyaya-sert-tepki-ukraynaya-istihbarat-saglama-plani-dusmanca-bir-adim-1110886425.html",
    "https://anlatilaninotesi.com.tr/20261208/afd-ilk-kez-bir-alman-eyaletinin-basina-gecti-saksonya-anhaltta-ulrich-siegmund-eyalet-basbakani-1110887427.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261215/rus-uzman-hicbir-ulke-hedeflerine-hipersonik-hizda-ucabilen-savas-basliklari-olan-stratejik-1111031484.html",
    "https://anlatilaninotesi.com.tr/20261215/trabzonsporda-salah-gelismesi-yildiz-isim-ingiltere-yolcusu-1111031813.html",
    "https://anlatilaninotesi.com.tr/20261215/premier-ligde-manchester-city-depremi-207-puan-silinebilir-1111032274.html",
-   "https://anlatilaninotesi.com.tr/20261215/tom-barrack-sam-komsulariyla-baris-istedigini-israil-de-sinirinda-guvenlik-ve-sukunet-istedigini-1111032565.html"
+   "https://anlatilaninotesi.com.tr/20261215/tom-barrack-sam-komsulariyla-baris-istedigini-israil-de-sinirinda-guvenlik-ve-sukunet-istedigini-1111032565.html",
+   "https://anlatilaninotesi.com.tr/20261215/mansur-abbas-acikladi-eisenkot-hukumetine-katilmak-istiyoruz-1111034251.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,8 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "euroleague ceosu bueno franchise sistemini kulüpler için büyük fırsat olarak görüyor",
-  "arnavutköyde oyun oynayan çocuklar yangın çıkardı 1 kişi hastaneye kaldırıldı",
   "6 aylık evli çiftin gezisi faciayla bitti mutlulukları yarım kaldı",
   "spot piyasada elektrik fiyatları",
   "başkan erdoğan muhammed bin selman ile telefonda görüştü",
@@ -4262,6 +4260,8 @@
   "israil genelkurmay başkanı ordu siyasi oyunun tarafı değil",
   "suudi arabistanda erken uyarı sistemi devreye girdi",
   "riyadda erken uyarı sistemi devreye girdi",
-  "aliyevden kritik ermenistan açıklaması trumpın sayesinde diyerek duyurdu"
+  "aliyevden kritik ermenistan açıklaması trumpın sayesinde diyerek duyurdu",
+  "düzcede 52 bin 500 metrelik hat döşendi",
+  "mansur abbas açıkladı eisenkot hükümetine katılmak istiyoruz"
  ]
 }
