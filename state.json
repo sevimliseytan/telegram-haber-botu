@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3684576-thomas-reis-5-dakikada-mac-bitti",
-   "https://spor.haber7.com/super-lig/haber/3684570-fenerbahceden-mac-biter-bitmez-trabzonspora-gondermeler",
-   "https://www.haber7.com/dunya/haber/3684577-sehrin-gobeginde-facia-helikopter-yere-cakildi",
-   "https://spor.haber7.com/trabzonspor/haber/3684578-thomas-reis-kadikoyde-bir-ilki-yasadi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684566-kiracilar-dikkat-ev-sahiplerinin-yeni-tahliye-yontemi-ortaya-cikti-tazminat-detayi",
    "https://spor.haber7.com/fenerbahce/haber/3684580-taraftarlar-isliklamisti-vedat-muriqiden-mac-sonu-yanit-geldi",
    "https://www.haber7.com/guncel/haber/3684579-tuzlada-edep-sabah-namazi-bulusmasi-gerceklestirildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3685029-atinada-panik-zirvede-sadece-f-35-degil-thaad-ve-kaan-motoru-da-acilir",
    "https://www.haber7.com/medya/haber/3685031-kalbim-sana-emanette-ikbal-annesini-ikna-edemiyor-irfan-kurtulabilecek-mi",
    "https://www.haber7.com/guncel/haber/3685032-kalp-krizini-fark-edemediler-kalici-hasar-olustu-yargitay-hastaneyi-suclu-buldu",
-   "https://www.haber7.com/guncel/haber/3685030-kanal-7-medya-grubundan-suriyeye-anlamli-ziyaret-ecdadin-izinde-tarihe-yolculuk"
+   "https://www.haber7.com/guncel/haber/3685030-kanal-7-medya-grubundan-suriyeye-anlamli-ziyaret-ecdadin-izinde-tarihe-yolculuk",
+   "https://www.haber7.com/guncel/haber/3685033-akbasoglundan-muhalefete-konut-tepkisi-7-yilda-7-bin-konut-bile-yapmadiniz",
+   "https://www.haber7.com/medya/haber/3685035-bilmezler-ki-kalbimdesinde-imlie-gelini-ikna-ediyor-olay-nelere-sebep-olacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685034-turkiye-savunmada-yuzde-80i-yakaladi-kizilelma-millete-1-kurus-yuk-olmadi",
+   "https://www.haber7.com/guncel/haber/3685036-bu-nasil-paket-servis-kuryenin-tatliyi-bilerek-dagittigi-goruntuler-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2155,7 +2155,9 @@
    "https://www.mynet.com/magazin/59-yasindaki-nicole-kidman-kasli-kollariyla-gundem-oldu-formunun-sirri-meger-80-20-kurali-ymis-130100608977",
    "https://www.mynet.com/magazin/rojda-demirer-memleketini-ve-asiretini-acikladi-benimle-gurur-duyuyorlar-130100608974",
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980",
-   "https://www.mynet.com/magazin/helin-elveren-odul-gecesini-terk-etmek-zorunda-kaldi-elbise-itirafi-da-geldi-130100608992"
+   "https://www.mynet.com/magazin/helin-elveren-odul-gecesini-terk-etmek-zorunda-kaldi-elbise-itirafi-da-geldi-130100608992",
+   "https://www.mynet.com/magazin/seda-sayan-sosyal-medyadaki-o-tartismaya-katildi-kadinlara-temizlik-ve-bakim-tavsiyesi-130100609007",
+   "https://www.mynet.com/magazin/megan-fox-tan-michele-morrone-ve-ozel-hayat-itirafi-130100609013"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261208/rassvet-yorungede-rusya-genis-bant-internet-uydu-takimyildizini-genisletiyor-1110893483.html",
@@ -2765,14 +2767,6 @@
   ]
  },
  "recent_titles": [
-  "barcelonadan malagaya yarım düzine gol",
-  "donald trumptan milwaukeedeki cami saldırısına ilişkin açıklama",
-  "bakan çiftçiden vefa ziyareti şehit ailesine duygulandıran mesaj",
-  "hulusi akar ankara kitap fuarında kitapseverlerle buluştu",
-  "galatasaray teknik direktörü buruk aek maçında yaptıklarım hataydı",
-  "afyonkarahisarlı stklardan tarihi birliktelik afyonkarahisar konfederasyonu kuruldu",
-  "erzurumspor fk taraftarları tesislere gitti serkan özbaltaya tepki",
-  "uğurcan çakır maç biter bitmez soyunma odasına koştu",
   "istanbulda 5 katlı binanın balkonu çöktü bina tahliye edildi",
   "6 eksikli barcelona deplasmanda gol yağdırdı",
   "imam hatip okulları için 100 kişi 10 masada 100 proje fikri geliştirdi",
@@ -4264,6 +4258,14 @@
   "helin elveren ödül gecesini terk etmek zorunda kaldı elbise itirafı da geldi",
   "seda sayan sosyal medyadaki o tartışmaya katıldı kadınlara temizlik ve bakım tavsiyesi",
   "eşref tek 1 bölüm yayınlandı aybüke pusata yorumlar gecikmedi",
-  "uzak şehir 78 bölüm fragmanı izle çok çok güzel"
+  "uzak şehir 78 bölüm fragmanı izle çok çok güzel",
+  "bu nasıl paket servis kuryenin tatlıyı bilerek dağıttığı görüntüler kamerada",
+  "hüseyin yaymandan dijital telif vurgusu milli güvenlik sorunu haline geldi",
+  "antalyada beyin ölümü gerçekleşen gencin organları 3 kişiye umut oldu",
+  "megan foxtan michele morrone ve özel hayat itirafı",
+  "uzak şehirin 77 bölümüne ateş ve nare sahneleri izleyiciler paylaşmaya doyamadı",
+  "kurtlar vadisinin nevzatı tiktoka girdi necati şaşmaz yorumu",
+  "14 aralık reyting sonuçları uzak şehir mi altı üstü istanbul mu",
+  "melis sezenden yalnızlık yanıtı allaha bıraktım her şeyimi"
  ]
 }
