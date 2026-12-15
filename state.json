@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684623-cinin-gansu-eyaletindeki-58-buyuklugunde-depremde-61-kisi-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3684659-erdoganin-yakin-korumasiydi-muhsin-kosenin-yeni-gorevi-sonrasi-ilk-dikkat-ceken-kare",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684658-borsa-gune-yukselisle-basladi",
-   "https://www.haber7.com/dunya/haber/3684662-ingiliz-ordusuna-afganistan-sorusturmasi-10-bin-fotograf-ilk-kez-incelenecek",
    "https://www.haber7.com/biyografi/haber/3684661-abdullah-kigili-kimdir-neden-vefat-etti-kac-yasindaydi",
    "https://www.haber7.com/guncel/haber/3684660-is-insani-abdullah-kigili-hayatini-kaybetti",
    "https://www.haber7.com/ulkede-bugun/haber/3684663-turkiyenin-en-soguk-yerleri-belli-oldu-listenin-basindaki-kent-eksi-205-derece",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3685123-tsk-120-pilot-alacak-basvuru-sartlari-belli-oldu",
    "https://www.haber7.com/3sayfa/haber/3685125-izmirde-yilbasi-oncesi-kacak-icki-operasyonu-2-gozalti",
    "https://spor.haber7.com/besiktas/haber/3685126-serdal-adalidan-dusan-vlahovic-icin-taraftarlarin-yuregine-su-serpen-aciklama",
-   "https://www.haber7.com/guncel/haber/3685128-istanbul-merkezli-12-ilde-yasa-disi-bahis-operasyonu-9-tutuklama"
+   "https://www.haber7.com/guncel/haber/3685128-istanbul-merkezli-12-ilde-yasa-disi-bahis-operasyonu-9-tutuklama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685127-rus-is-dunyasi-abd-yaptirimlarinin-kaldirilmasinda-ilerleme-gormuyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685129-abdde-ufe-4-ayin-ardindan-geriledi",
+   "https://www.haber7.com/kultur/haber/3685130-bakan-ersoy-ali-kapisi-kultur-ve-cemevi-acilisini-gerceklestirdi",
+   "https://www.haber7.com/medya/haber/3685133-aile-ve-evlilikte-mutlu-birlikteligin-5-buyuk-sirri-ulkede-hayatta"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2173,7 +2173,6 @@
    "https://www.mynet.com/magazin/10-yil-hapsi-isteniyordu-ilyas-yalcintas-in-yargilandigi-uyusturucu-davasinda-sonuc-belli-oldu-130100609046"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/abdnin-ulusal-borcu-onumuzdeki-ocak-sonu-itibariyla-yasal-tavanina-ulasabilir-1110896713.html",
    "https://anlatilaninotesi.com.tr/20261208/kar-yagisi-etkisini-artirdi-valiliklerden-pes-pese-kar-tatili-kararlari-1110896846.html",
    "https://anlatilaninotesi.com.tr/20261208/polyanskiy-ukraynadaki-catisma-avrupa-atlantik-guvenlik-modelini-vurdu-1110897017.html",
    "https://anlatilaninotesi.com.tr/20261208/milli-savunma-bakani-guler-abd-savunma-bakani-ile-yaptigimiz-gorusmede-f-35-konusunda-olumlu-cevap-1110897125.html",
@@ -2672,7 +2671,8 @@
    "https://anlatilaninotesi.com.tr/20261215/hint-akademisyenden-soygunun-stratejik-rezerv-onerisine-destek-batinin-kosullu-yardimlarina-karsi-1111044577.html",
    "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html",
    "https://anlatilaninotesi.com.tr/20261215/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111044906.html",
-   "https://anlatilaninotesi.com.tr/20261215/yapay-zekanin-babasi-hintondan-uyari-bankacilik-sisteminin-guvenli-oldugunu-dusunmuyorum-1111045061.html"
+   "https://anlatilaninotesi.com.tr/20261215/yapay-zekanin-babasi-hintondan-uyari-bankacilik-sisteminin-guvenli-oldugunu-dusunmuyorum-1111045061.html",
+   "https://anlatilaninotesi.com.tr/20261215/abdde-uretici-fiyatlari-kasimda-geriledi-hizmet-maliyetleri-artti-1111045263.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2781,12 +2781,6 @@
   ]
  },
  "recent_titles": [
-  "tuncelide kurtlar sürü halinde köye indi",
-  "küresel piyasalar yılın son işlem haftasında altın fiyatlarına odaklanacak",
-  "tuncelide kurdun tavşan avı kamerada",
-  "sırbistanda 3 günlük yas başladı 11 kişinin öldüğü patlamanın ardından hastaneler savaş cerrahisi durumunda",
-  "1945in mağlupları yeniden silahlanıyor abdnin almanya ve japonya planı",
-  "sürekli bu şekilde içenlere kötü haber kanser riskini 3 kat çoğaltıyor",
   "çeyrek 10 bin liranın üzerinde cumhuriyet 40 bini aştı işte pazar tablosu",
   "1 ocaktan itibaren market raflarında yeni dönem başlıyor",
   "sigara fiyatlarına bir zam daha sigarayı bırakmak için ne yapmalı",
@@ -4280,6 +4274,12 @@
   "rus iş dünyası abd yaptırımlarının kaldırılmasında ilerleme görmüyor",
   "abdde üfe 4 ayın ardından geriledi",
   "bakan ersoy ali kapısı kültür ve cemevi açılışını gerçekleştirdi",
-  "10 yıl hapsi isteniyordu ilyas yalçıntaşın yargılandığı uyuşturucu davasında sonuç belli oldu"
+  "10 yıl hapsi isteniyordu ilyas yalçıntaşın yargılandığı uyuşturucu davasında sonuç belli oldu",
+  "aile ve evlilikte mutlu birlikteliğin 5 büyük sırrı ülkede hayatta",
+  "türkiye ve mısır arasında kritik adım imzalar kahirede atıldı",
+  "73 ve 69 yaşında okul sıralarındalar samsunda iki kadın azimleriyle örnek oldu",
+  "yetev ile özbekistan arasında eğitim iş birliği taşkentte okul gündemde",
+  "softcrafter 35 milyon dolarlık yatırımla türkiye pazarındaki yerini güçlendiriyor",
+  "abdde üretici fiyatları kasımda geriledi hizmet maliyetleri arttı"
  ]
 }
