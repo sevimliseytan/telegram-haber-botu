@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684584-avrupada-18-saldiriyi-ustlendi-hayi-orgutunde-iran-suphesi",
    "https://spor.haber7.com/trabzonspor/haber/3684586-mohamed-salah-edersona-11-golunu-atti",
    "https://www.haber7.com/dunya/haber/3684587-israilin-yeni-basbakani-gadi-eisenkottan-trump-hamlesi",
    "https://www.haber7.com/guncel/haber/3684589-sattigi-otomobilin-parasini-istedi-kursunlarin-hedefi-oldu-dehset-anlari-kamerada",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/antalya/3685038-antalyada-beyin-olumu-gerceklesen-gencin-organlari-3-kisiye-umut-oldu",
    "https://www.haber7.com/medya/haber/3685040-gelinde-gecmisten-gelen-fotograf-aralarindaki-buzlari-eritebilecek-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685041-bakan-bayraktardan-gabar-petrolu-aciklamasi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3685042-rafa-silva-benfica-taraftarlarini-cildirtti"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3685042-rafa-silva-benfica-taraftarlarini-cildirtti",
+   "https://www.haber7.com/guncel/haber/3685043-turkiye-ve-7-ulkeden-ortak-aciklama-sinir-boyunca-askeri-yiginak-yapilmisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2164,10 +2164,10 @@
    "https://www.mynet.com/magazin/14-aralik-reyting-sonuclari-uzak-sehir-mi-alti-ustu-istanbul-mu-130100609022",
    "https://www.mynet.com/magazin/melis-sezen-den-yalnizlik-yaniti-allah-a-biraktim-her-seyimi-130100609025",
    "https://www.mynet.com/magazin/uzak-sehir-78-bolum-fragmani-yayinlanir-yayinlanmaz-gundem-oldu-cok-cok-guzel-130100608998",
-   "https://www.mynet.com/magazin/84-yasindaki-lale-belkis-i-goren-sunucu-dayanamadi-cillop-gibisiniz-130100609016"
+   "https://www.mynet.com/magazin/84-yasindaki-lale-belkis-i-goren-sunucu-dayanamadi-cillop-gibisiniz-130100609016",
+   "https://www.mynet.com/magazin/uzak-sehir-in-sadakat-i-gonca-cilasun-un-annelik-aciklamasi-gundemde-tepkiler-sonrasi-paylasti-130100609031"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/pkk-yoneticilerinden-terorsuz-turkiye-sarti-1110894093.html",
    "https://anlatilaninotesi.com.tr/20261208/beynin-hafiza-filtresi-kesfedildi-hangi-anilari-saklayacagimizi-nasil-belirliyor-1110893672.html",
    "https://anlatilaninotesi.com.tr/20261208/pakistandan-afganistana-hava-saldirisi-36dan-fazla-militanin-olduruldugu-aciklandi-1110893850.html",
    "https://anlatilaninotesi.com.tr/20261208/bmden-yapay-zeka-uyarisi-su-kaynaklari-uzerindeki-baski-artiyor-1110889903.html",
@@ -2666,7 +2666,8 @@
    "https://anlatilaninotesi.com.tr/20261215/bengisu-avci-iisa-dunya-kupasi-serisinden-madalyalarla-dondu-1111040654.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbul-valiliginden-firtina-uyarisi-ruzgarin-hizi-75-kilometreye-ulasacak-1111040983.html",
    "https://anlatilaninotesi.com.tr/20261215/ingiltere-ve-hindistan-arasinda-viski-krizi-modi-ve-burnham-masaya-yatirdi-1111041110.html",
-   "https://anlatilaninotesi.com.tr/20261215/istanbulda-bir-ilcede-8-saat-su-kesintisi-yapilacak-1111041498.html"
+   "https://anlatilaninotesi.com.tr/20261215/istanbulda-bir-ilcede-8-saat-su-kesintisi-yapilacak-1111041498.html",
+   "https://anlatilaninotesi.com.tr/20261215/dev-yasa-disi-bahis-operasyonu-77-milyar-liralik-islem-hacmi-ortaya-cikti-bin-12-supheli-yakalandi-1111041613.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2774,10 +2775,6 @@
   ]
  },
  "recent_titles": [
-  "zirve yarışında bir darbe daha 6 gollü dev maçta kazanan yok",
-  "mekke ittifakından libya ve gazzeye türkiyenin küresel etki alanı genişliyor",
-  "hatayda balık tutmak için evden çıktı 3 gün sonra yaralı halde bulundu",
-  "dışişleri bakanı fidan ege ve doğu akdenizde türkiyenin hak ve menfaatlerini korumak konusunda da o kadar kararlıyız",
   "almanya israilden 7 milyar euroluk roketatar mühimmatı alacak",
   "iki ülke tarihinin en büyüğü almanyadan israile 7 milyar euroluk silah siparişi",
   "izmir 17 sulh hukuk mahkemesi hakimliği",
@@ -4273,6 +4270,10 @@
   "bakan bayraktardan gabar petrolü açıklaması",
   "rafa silva benfica taraftarlarını çıldırttı",
   "84 yaşındaki lale belkısı gören sunucu dayanamadı cillop gibisiniz",
-  "istanbulda bir ilçede 8 saat su kesintisi yapılacak"
+  "istanbulda bir ilçede 8 saat su kesintisi yapılacak",
+  "türkiye ve 7 ülkeden ortak açıklama sınır boyunca askeri yığınak yapılmıştı",
+  "rakamlar açıklandı yüzde 355 iş gücüne katılım 13 milyon kadına finans eğitimi",
+  "uzak şehirin sadakatı gonca cilasunun annelik açıklaması gündemde tepkiler sonrası paylaştı",
+  "dev yasa dışı bahis operasyonu 77 milyar liralık işlem hacmi ortaya çıktı bin 12 şüpheli yakalandı"
  ]
 }
