@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3684580-taraftarlar-isliklamisti-vedat-muriqiden-mac-sonu-yanit-geldi",
-   "https://www.haber7.com/guncel/haber/3684579-tuzlada-edep-sabah-namazi-bulusmasi-gerceklestirildi",
-   "https://spor.haber7.com/futbol/haber/3684582-17-yas-alti-dunya-kupasinda-sampiyon-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3684581-izmirde-yunan-teknesi-karaya-oturdu-icinden-cikanlar-soke-etti",
-   "https://spor.haber7.com/fenerbahce/haber/3684583-ilker-puren-yukselen-form-grafigimizi-sahaya-yansittik",
-   "https://www.haber7.com/guncel/haber/3684585-bakanliktan-13-bin-ton-bugday-calindi-iddialarina-yanit-depolar-tmoya-ait-degil",
    "https://www.haber7.com/dunya/haber/3684584-avrupada-18-saldiriyi-ustlendi-hayi-orgutunde-iran-suphesi",
    "https://spor.haber7.com/trabzonspor/haber/3684586-mohamed-salah-edersona-11-golunu-atti",
    "https://www.haber7.com/dunya/haber/3684587-israilin-yeni-basbakani-gadi-eisenkottan-trump-hamlesi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/medya/haber/3685035-bilmezler-ki-kalbimdesinde-imlie-gelini-ikna-ediyor-olay-nelere-sebep-olacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685034-turkiye-savunmada-yuzde-80i-yakaladi-kizilelma-millete-1-kurus-yuk-olmadi",
    "https://www.haber7.com/guncel/haber/3685036-bu-nasil-paket-servis-kuryenin-tatliyi-bilerek-dagittigi-goruntuler-kamerada",
-   "https://www.haber7.com/dunya/haber/3685029-yunan-gazeteciden-itiraf-is-f-35le-bitmez-arkasi-da-gelir"
+   "https://www.haber7.com/dunya/haber/3685029-yunan-gazeteciden-itiraf-is-f-35le-bitmez-arkasi-da-gelir",
+   "https://www.haber7.com/guncel/haber/3685037-huseyin-yaymandan-dijital-telif-vurgusu-milli-guvenlik-sorunu-haline-geldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685039-3-ulkeye-komsu-kentte-buyuk-firsat-yatirimlar-akin-edecek",
+   "https://www.haber7.com/antalya/3685038-antalyada-beyin-olumu-gerceklesen-gencin-organlari-3-kisiye-umut-oldu",
+   "https://www.haber7.com/medya/haber/3685040-gelinde-gecmisten-gelen-fotograf-aralarindaki-buzlari-eritebilecek-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685041-bakan-bayraktardan-gabar-petrolu-aciklamasi",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3685042-rafa-silva-benfica-taraftarlarini-cildirtti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2167,7 +2167,6 @@
    "https://www.mynet.com/magazin/84-yasindaki-lale-belkis-i-goren-sunucu-dayanamadi-cillop-gibisiniz-130100609016"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/rassvet-yorungede-rusya-genis-bant-internet-uydu-takimyildizini-genisletiyor-1110893483.html",
    "https://anlatilaninotesi.com.tr/20261208/pkk-yoneticilerinden-terorsuz-turkiye-sarti-1110894093.html",
    "https://anlatilaninotesi.com.tr/20261208/beynin-hafiza-filtresi-kesfedildi-hangi-anilari-saklayacagimizi-nasil-belirliyor-1110893672.html",
    "https://anlatilaninotesi.com.tr/20261208/pakistandan-afganistana-hava-saldirisi-36dan-fazla-militanin-olduruldugu-aciklandi-1110893850.html",
@@ -2666,7 +2665,8 @@
    "https://anlatilaninotesi.com.tr/20261215/svr-munih-guvenlik-konferansi-yonetimi-rusyayi-cevreleme-konsepti-uzerinde-calisiyor-1111040088.html",
    "https://anlatilaninotesi.com.tr/20261215/bengisu-avci-iisa-dunya-kupasi-serisinden-madalyalarla-dondu-1111040654.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbul-valiliginden-firtina-uyarisi-ruzgarin-hizi-75-kilometreye-ulasacak-1111040983.html",
-   "https://anlatilaninotesi.com.tr/20261215/ingiltere-ve-hindistan-arasinda-viski-krizi-modi-ve-burnham-masaya-yatirdi-1111041110.html"
+   "https://anlatilaninotesi.com.tr/20261215/ingiltere-ve-hindistan-arasinda-viski-krizi-modi-ve-burnham-masaya-yatirdi-1111041110.html",
+   "https://anlatilaninotesi.com.tr/20261215/istanbulda-bir-ilcede-8-saat-su-kesintisi-yapilacak-1111041498.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2774,7 +2774,6 @@
   ]
  },
  "recent_titles": [
-  "ingiliz basını trump zelenskyden moskovaya gitmesini istedi",
   "zirve yarışında bir darbe daha 6 gollü dev maçta kazanan yok",
   "mekke ittifakından libya ve gazzeye türkiyenin küresel etki alanı genişliyor",
   "hatayda balık tutmak için evden çıktı 3 gün sonra yaralı halde bulundu",
@@ -4273,6 +4272,7 @@
   "gelinde geçmişten gelen fotoğraf aralarındaki buzları eritebilecek mi",
   "bakan bayraktardan gabar petrolü açıklaması",
   "rafa silva benfica taraftarlarını çıldırttı",
-  "84 yaşındaki lale belkısı gören sunucu dayanamadı cillop gibisiniz"
+  "84 yaşındaki lale belkısı gören sunucu dayanamadı cillop gibisiniz",
+  "istanbulda bir ilçede 8 saat su kesintisi yapılacak"
  ]
 }
