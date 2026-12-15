@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684618-altin-icin-2027-tahmini-state-streetten-uc-senaryolu-analiz",
-   "https://www.haber7.com/guncel/haber/3684619-duzcede-toprak-kaymasi-10-katli-bina-bosaltildi",
-   "https://www.haber7.com/guncel/haber/3684620-mecliste-butce-maratonunda-son-hafta",
-   "https://www.haber7.com/guncel/haber/3684621-israilden-yeni-skandal-kudusteki-tarihi-musluman-mezarliginda-kazi",
    "https://www.haber7.com/dunya/haber/3684622-belcikada-yilbasi-onlemi-onlarca-genc-ev-hapsine-alinacak",
    "https://www.haber7.com/dunya/haber/3684623-cinin-gansu-eyaletindeki-58-buyuklugunde-depremde-39-kisi-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3684624-sosyal-medyada-kuresel-kesinti-whatsapp-instagram-ve-facebooka-erisilemiyor",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3685079-fatihte-ehliyetsiz-surucu-kaza-yapti-2-araca-carpip-is-yerine-girdi",
    "https://www.haber7.com/guncel/haber/3685081-kamyonun-carptigi-ortaokul-ogrencisi-ahsen-zehra-hayatini-kaybetti",
    "https://www.haber7.com/yasam/haber/3685082-iskiden-su-kesintisi-uyarisi-8-saat-verilmeyecek",
-   "https://spor.haber7.com/spor/haber/3685084-serik-stadinda-futbol-degil-su-savasi-15-haftada-kazanan-cikmadi"
+   "https://spor.haber7.com/spor/haber/3685084-serik-stadinda-futbol-degil-su-savasi-15-haftada-kazanan-cikmadi",
+   "https://www.haber7.com/3sayfa/haber/3685083-19-yasindaki-surucu-kazada-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685086-istanbulda-en-pahali-mezar-yerinin-670-bin-liraya-yukseltilmesi-istendi",
+   "https://www.haber7.com/guncel/haber/3685085-15-temmuzda-hain-talimati-veren-generalden-akilalmaz-piskinlik-zaman-asimi-yok-mu",
+   "https://spor.haber7.com/milli-takim/haber/3685087-sergen-yalcin-a-milli-takimdaki-tek-sorunu-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2774,12 +2774,11 @@
    "https://www.turkiyehaberajansi.com/asik-reyhani-kimdir/132018/",
    "https://www.turkiyehaberajansi.com/kendisini-polis-olarak-tanitip-dolandiricilik-yapan-sahis-tutuklandi/132019/",
    "https://www.turkiyehaberajansi.com/polis-neden-intihar-ediyor/132020/",
-   "https://www.turkiyehaberajansi.com/akilli-telefonlar-turkiye-nin-alisveris-aliskanliklarini-nasil-degistirdi/132021/"
+   "https://www.turkiyehaberajansi.com/akilli-telefonlar-turkiye-nin-alisveris-aliskanliklarini-nasil-degistirdi/132021/",
+   "https://www.turkiyehaberajansi.com/park-halindeki-tira-carpan-otomobilde-4-kisi-yasamini-yitirdi/132022/"
   ]
  },
  "recent_titles": [
-  "haber bültenlerinin yıldızları 90lı yıllarda ekranı değiştiren kadın spikerler",
-  "yapay zekada yerli malı rekabeti bilgenin rakipleri",
   "sultan ii abdülhamid yüzlerce insanı tahliye ettirdi özgürlük hediyeleri",
   "yapay zeka destekli siber saldırılar hızlandı abd kurumlarından acil savunma uyarısı",
   "fenerbahçe  trabzonspor muhtemel 11ler",
@@ -4277,6 +4276,8 @@
   "serik stadında futbol değil su savaşı 15 haftada kazanan çıkmadı",
   "19 yaşındaki sürücü kazada hayatını kaybetti",
   "istanbulda en pahalı mezar yerinin 670 bin liraya yükseltilmesi istendi",
-  "15 temmuzda hain talimatı veren generalden akılalmaz pişkinlik zaman aşımı yok mu"
+  "15 temmuzda hain talimatı veren generalden akılalmaz pişkinlik zaman aşımı yok mu",
+  "sergen yalçın a milli takımdaki tek sorunu açıkladı",
+  "park halindeki tıra çarpan otomobilde 4 kişi yaşamını yitirdi"
  ]
 }
