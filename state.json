@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684707-trumptan-suudi-arabistana-umarim-anlasmayi-yaparlar",
    "https://www.haber7.com/istanbul/3684712-silivride-4-aylik-bebegi-balkondan-dusup-oldu-tutuklanan-annenin-ifadesi-ortaya-cikti",
    "https://spor.haber7.com/fenerbahce/haber/3684713-italyanlar-teyit-edildi-diyerek-gece-yarisi-romelu-lukaku-gelismesini-duyurdular",
    "https://www.haber7.com/guncel/haber/3684714-bakan-ersoy-gastronomi-dunyasiyla-akmde-bulustu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685173-istanbulda-trafik-yogunlugu-yuzde-89a-ulasti",
    "https://www.haber7.com/guncel/haber/3685174-antalyadan-yurek-yakan-haber-2-cocuk-hayatini-kaybetti",
    "https://spor.haber7.com/besiktas/haber/3685175-orkun-kokcuden-sergen-yalcin-sozleri-basaracagimiza-eminim",
-   "https://www.haber7.com/dunya/haber/3685169-erdogan-konustu-trump-mukabele-etti-s400-sorunu-cozuldu-f-35ler-hazir"
+   "https://www.haber7.com/dunya/haber/3685169-erdogan-konustu-trump-mukabele-etti-s400-sorunu-cozuldu-f-35ler-hazir",
+   "https://www.haber7.com/dunya/haber/3685176-eisenkot-netanyahu-doneminin-ozel-kalem-mudurunu-gorevden-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/budo-seferlerine-hava-engeli-8-sefer-yapilamayacak-1110900294.html",
    "https://anlatilaninotesi.com.tr/20261209/letonya-rusya-sinirindaki-kontrolleri-sikilastiriyor-1110900494.html",
    "https://anlatilaninotesi.com.tr/20261209/disisleri-bakanligi-katara-ait-sivilastirilmis-dogalgaz-tankerine-saldiriyi-kinadi-1110900618.html",
    "https://anlatilaninotesi.com.tr/20261209/konyadaki-bir-bakimevinde-hayatini-kaybeden-cocugun-olumune-iliskin--yayin-yasagi-getirildi-1110900732.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/son-dakika-haberleri-trumptan-erdogana-f-35leriniz-hazir-f-16lariniz-da-hazir-1111048535.html",
    "https://anlatilaninotesi.com.tr/20261215/turk-futbolunda-yeni-rekor-arda-gulerin-piyasa-degeri-yukseldi-1111048720.html",
    "https://anlatilaninotesi.com.tr/20261215/buyukelci-versinin-istanbuldaki-worldfood-fuarinda-rusya-standini-acti-1111049143.html",
-   "https://anlatilaninotesi.com.tr/20261215/peskov-ukrayna-tahilinin-belarus-uzerinden-tasinmasi-gundemde-degil-1111049320.html"
+   "https://anlatilaninotesi.com.tr/20261215/peskov-ukrayna-tahilinin-belarus-uzerinden-tasinmasi-gundemde-degil-1111049320.html",
+   "https://anlatilaninotesi.com.tr/20261215/mustafa-hos-kasim-ayinda-yasamini-yitiren-175-iscinin-isimlerini-dakikalarca-tek-tek-saydi-1111049634.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,8 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "kilometrelerce ip gibi uzadı bitlisteki güzeldere menderesleri karlar altında mest etti",
-  "şırnakta köy yollarını açmak için çalışmalar gece geç saatlere kadar sürüyor",
   "2 ligde zlatan ibrahimovici hatırlatan röveşata golü",
   "trabzonda balık tezgahlarında çeşit bolluğu",
   "motorlu bisikletlerde zorunlu trafik sigortası uygulaması 1 ocakta başlıyor",
@@ -4282,6 +4280,8 @@
   "antalyadan yürek yakan haber 2 çocuk hayatını kaybetti",
   "peskov ukrayna tahılının belarus üzerinden taşınması gündemde değil",
   "orkun kökçüden sergen yalçın sözleri başaracağımıza eminim",
-  "erdoğan konuştu trump mukabele etti s400 sorunu çözüldü f35ler hazır"
+  "erdoğan konuştu trump mukabele etti s400 sorunu çözüldü f35ler hazır",
+  "eisenkot netanyahu döneminin özel kalem müdürünü görevden aldı",
+  "mustafa hoş kasım ayında yaşamını yitiren 175 işçinin isimlerini dakikalarca tek tek saydı"
  ]
 }
