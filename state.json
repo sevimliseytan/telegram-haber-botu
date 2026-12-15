@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3682144-herkesi-ilgilendiriyor-ucretsiz-oldu-para-vermeden-yararlanabileceksiniz",
    "https://spor.haber7.com/fenerbahce/haber/3684461-fenerbahcede-iki-yildiz-trabzonspor-macinda-yok",
    "https://spor.haber7.com/super-lig/haber/3684466-super-ligde-gunun-acilis-maci-kocaelispor-genclerbirligi-canli",
    "https://www.haber7.com/guncel/haber/3684467-kastamonuda-otomobil-ile-tir-carpisti-2-yarali",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3684908-kolombiya-2-ulkeyle-iliskilerini-resmen-kesti",
    "https://www.haber7.com/dunya/haber/3684909-trumptan-g20nin-kurucu-ulkesine-veto-zirveye-davet-etmedi",
    "https://www.haber7.com/guncel/haber/3684910-eyupsultanda-otoparkta-patlama-araclar-hasar-gordu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684912-asgari-ucret-zamminda-kritik-viraj-ak-parti-kulislerinde-konusulan-rakam-ortaya-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,6 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/pandemide-ortaya-cikti-dunyaya-yayildi-sessiz-yardim-isareti-1110888882.html",
    "https://anlatilaninotesi.com.tr/20261208/olen-kisilerden-asciya-milyonluk-makbuzlar-tarladan-markete-dosyasinda-carpici-ayrintilar-1110888851.html",
    "https://anlatilaninotesi.com.tr/20261208/sener-usumezsoydan-dikkat-ceken-aciklama-deprem-olabilir-diyerek-o-bolgeyi-isaret-etti-1110889724.html",
    "https://anlatilaninotesi.com.tr/20261208/meteorolojiden-yarin-sabah-icin-uyari-kar-firtinayla-birlikte-gelecek-1110890121.html",
@@ -2656,7 +2655,8 @@
    "https://anlatilaninotesi.com.tr/20261215/kocaelide-7-yasindaki-cocugu-istismar-ettigi-iddia-edilen-sahis-cilveliydi-araniyordu-dedi-serbest-1111036339.html",
    "https://anlatilaninotesi.com.tr/20261215/yurt-disinda-2026-yilinda-8-karyakin-satranc-kulubu-acildi-1111036630.html",
    "https://anlatilaninotesi.com.tr/20261215/bloombergden-s-400-iddiasi-turkiye-transferi-baslatti-1111036774.html",
-   "https://anlatilaninotesi.com.tr/20261215/soygu-sputnik-icin-yazdi-sio-ve-brics-ulkeleri-adil-bir-uluslararasi-stratejik-rezervler-sistemi-1111019884.html"
+   "https://anlatilaninotesi.com.tr/20261215/soygu-sputnik-icin-yazdi-sio-ve-brics-ulkeleri-adil-bir-uluslararasi-stratejik-rezervler-sistemi-1111019884.html",
+   "https://anlatilaninotesi.com.tr/20261215/trumpin-g20-liderlerine-verecegi-sira-disi-hediye-ortaya-cikti-1111037318.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2763,8 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "esenlerde soğuk havaya sıcak çözüm eskafede salep sezonu açıldı",
-  "fenerbahçe bordo bandırma deplasmanında kazandı",
   "küçükköy stadı ve gençlik merkezinin temel atma töreni gerçekleşti",
   "beşiktaşın santrforu süper lig ekibiyle anlaştı devre arasında gidiyor",
   "mardinde aynı tarla 5inci kez kundaklandı",
@@ -4262,6 +4260,8 @@
   "yurt dışında 2026 yılında 8 karyakin satranç kulübü açıldı",
   "altın güne hareketli başladı fiyatlar bir anda değişti",
   "bloombergden s400 iddiası türkiye transferi başlattı",
-  "şoygu sputnik için yazdı şiö ve brics ülkeleri adil bir uluslararası stratejik rezervler sistemi oluşturabilir"
+  "şoygu sputnik için yazdı şiö ve brics ülkeleri adil bir uluslararası stratejik rezervler sistemi oluşturabilir",
+  "asgari ücret zammında kritik viraj ak parti kulislerinde konuşulan rakam ortaya çıktı",
+  "trumpın g20 liderlerine vereceği sıra dışı hediye ortaya çıktı"
  ]
 }
