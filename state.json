@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/biyografi/haber/3684661-abdullah-kigili-kimdir-neden-vefat-etti-kac-yasindaydi",
-   "https://www.haber7.com/guncel/haber/3684660-is-insani-abdullah-kigili-hayatini-kaybetti",
-   "https://www.haber7.com/ulkede-bugun/haber/3684663-turkiyenin-en-soguk-yerleri-belli-oldu-listenin-basindaki-kent-eksi-205-derece",
-   "https://www.haber7.com/seyahat/haber/3684664-bitliste-essiz-deneyim-dondurucu-sogugun-ortasinda-dogal-kaplica-keyfi",
-   "https://www.haber7.com/dunya/haber/3684665-irandan-kuveytteki-abd-ussune-hava-saldirisi",
    "https://www.haber7.com/yasam/haber/3684667-sutu-bile-gecti-2-kat-daha-kalsiyumlu-kaslari-civi-gibi-yapiyor",
    "https://www.haber7.com/dunya/haber/3684666-miamide-g20-mesaisi-baskan-erdogana-coskulu-karsilama",
    "https://www.haber7.com/guncel/haber/3684669-marmara-denizinin-rengi-buyuledi-kanocularin-keyifli-anlari-havadan-goruntulendi",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685127-rus-is-dunyasi-abd-yaptirimlarinin-kaldirilmasinda-ilerleme-gormuyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685129-abdde-ufe-4-ayin-ardindan-geriledi",
    "https://www.haber7.com/kultur/haber/3685130-bakan-ersoy-ali-kapisi-kultur-ve-cemevi-acilisini-gerceklestirdi",
-   "https://www.haber7.com/medya/haber/3685133-aile-ve-evlilikte-mutlu-birlikteligin-5-buyuk-sirri-ulkede-hayatta"
+   "https://www.haber7.com/medya/haber/3685133-aile-ve-evlilikte-mutlu-birlikteligin-5-buyuk-sirri-ulkede-hayatta",
+   "https://www.haber7.com/guncel/haber/3685131-turkiye-ve-misir-arasinda-kritik-adim-imzalar-kahirede-atildi",
+   "https://www.haber7.com/guncel/haber/3685134-73-ve-69-yasinda-okul-siralarindalar-samsunda-iki-kadin-azimleriyle-ornek-oldu",
+   "https://www.haber7.com/egitim/haber/3685135-yetev-ile-ozbekistan-arasinda-egitim-is-birligi-taskentte-okul-gundemde",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685136-softcrafter-35-milyon-dolarlik-yatirimla-turkiye-pazarindaki-yerini-guclendiriyor",
+   "https://www.haber7.com/guncel/haber/3685138-cide-bartin-sahil-yolunda-heyelan-yolun-yarisi-denize-kaydi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2170,7 +2170,8 @@
    "https://www.mynet.com/magazin/zeynep-bastik-yasadigi-hastaligini-acikladi-otel-odalarindaki-o-sarti-ise-sasirtti-130100609037",
    "https://www.mynet.com/magazin/yeralti-27-bolum-fragmani-ve-ozeti-ceylan-dan-bozo-ya-rest-130100609040",
    "https://www.mynet.com/magazin/afra-saracoglu-basrolde-pera-gor-beni-dizisi-ne-zaman-hangi-platformda-yayinlanacak-130100609043",
-   "https://www.mynet.com/magazin/10-yil-hapsi-isteniyordu-ilyas-yalcintas-in-yargilandigi-uyusturucu-davasinda-sonuc-belli-oldu-130100609046"
+   "https://www.mynet.com/magazin/10-yil-hapsi-isteniyordu-ilyas-yalcintas-in-yargilandigi-uyusturucu-davasinda-sonuc-belli-oldu-130100609046",
+   "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261208/kar-yagisi-etkisini-artirdi-valiliklerden-pes-pese-kar-tatili-kararlari-1110896846.html",
@@ -2781,10 +2782,6 @@
   ]
  },
  "recent_titles": [
-  "çeyrek 10 bin liranın üzerinde cumhuriyet 40 bini aştı işte pazar tablosu",
-  "1 ocaktan itibaren market raflarında yeni dönem başlıyor",
-  "sigara fiyatlarına bir zam daha sigarayı bırakmak için ne yapmalı",
-  "ingiltere premier lig karşılaşmasında aziz yıldırım istifa pankartı açıldı",
   "tüketene müjde mikroplastikleri silip süpürüyor vücuttan uzaklaştırıyor",
   "istanbulda şaşkına çeviren görüntü at bir anda sol şeride geçti",
   "memleket gibisi yok programı sinan yılmaz ile yeniden trabzonda",
@@ -4280,6 +4277,10 @@
   "73 ve 69 yaşında okul sıralarındalar samsunda iki kadın azimleriyle örnek oldu",
   "yetev ile özbekistan arasında eğitim iş birliği taşkentte okul gündemde",
   "softcrafter 35 milyon dolarlık yatırımla türkiye pazarındaki yerini güçlendiriyor",
-  "abdde üretici fiyatları kasımda geriledi hizmet maliyetleri arttı"
+  "abdde üretici fiyatları kasımda geriledi hizmet maliyetleri arttı",
+  "boluda mest eden görüntüler göl buz tuttu",
+  "metrobüs duraklarıyla ilgili iettden açıklama birleşecek mi kapanacak mı",
+  "ukraynada insani yardım aracına fpv dron saldırısı",
+  "şeyma subaşından cumhurbaşkanı erdoğan için çok konuşulacak yorum inanılmaz reis"
  ]
 }
