@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3684569-golcu-yine-sahnede-bursaspor-deplasmanda-kazandi",
-   "https://spor.haber7.com/super-lig/haber/3684570-fenerbahceden-mac-biter-bitmez-trabzonspora-gonderme",
-   "https://spor.haber7.com/trabzonspor/haber/3684571-trabzonun-yildizlari-hakemden-sikayetci-ilginc-kararlar-vardi",
-   "https://www.haber7.com/dunya/haber/3684572-endonezyada-ordu-helikopteri-dustu-6-asker-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3684573-corum-samsun-kara-yolunda-kar-yagisi-basladi-suruculere-kritik-uyari",
-   "https://www.haber7.com/dunya/haber/3684572-ulkeyi-sarsan-olay-askeri-tatbikatta-korkunc-kaza-6-asker-oldu",
-   "https://spor.haber7.com/super-lig/haber/3684559-kadikoyde-tartismali-pozisyonlar-eski-hakemler-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684574-kis-gelince-musteriler-siraya-giriyor-1936dan-beri-ayni-dukkanda-uretiyorlar",
    "https://spor.haber7.com/besiktas/haber/3684575-vlahovicin-serbest-kalma-bedeli-ortaya-cikti",
    "https://spor.haber7.com/trabzonspor/haber/3684576-thomas-reis-5-dakikada-mac-bitti",
@@ -1391,7 +1384,14 @@
    "https://www.haber7.com/dunya/haber/3685023-500-milyar-dolarlik-anlasma-yaptigi-lidere-sok-cikis-trump-halinin-derdine-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685022-seddk-sigortacilik-sektorunde-yeni-duzenlemer-yapti",
    "https://www.haber7.com/guncel/haber/3685025-sivasta-yerlesim-yerlerine-kadar-indiler-vatandaslar-diken-ustunde",
-   "https://www.haber7.com/guncel/haber/3685030-kanal-7-medya-grubundan-suriyeye-anlamli-ziyaret"
+   "https://www.haber7.com/guncel/haber/3685030-kanal-7-medya-grubundan-suriyeye-anlamli-ziyaret",
+   "https://www.haber7.com/guncel/haber/3685025-sivasta-yerlesim-yerlerine-kadar-indiler-cocuklarimiz-korkudan-disariya-cikamiyorlar",
+   "https://www.haber7.com/dunya/haber/3685024-israil-meclisinde-namaz-atismasi-kapi-araligindan-alinan-kayit-tartisma-baslatti",
+   "https://www.haber7.com/teknoloji/haber/3685027-tvtan-dikkat-cekici-ai-produksiyonlu-reklam-filmi",
+   "https://spor.haber7.com/trabzonspor/haber/3685026-trabzonspora-kizilyildiz-karsisinda-portekizli-hakem",
+   "https://www.haber7.com/teknoloji/haber/3685028-bilgisayarlari-degistirecek-teknoloji-dunya-skydivein-ozelliklerini-konusuyor",
+   "https://www.haber7.com/dunya/haber/3685029-atinada-panik-zirvede-sadece-f-35-degil-thaad-ve-kaan-motoru-da-acilir",
+   "https://www.haber7.com/medya/haber/3685031-kalbim-sana-emanette-ikbal-annesini-ikna-edemiyor-irfan-kurtulabilecek-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2764,7 +2764,6 @@
   ]
  },
  "recent_titles": [
-  "ibrahim kalının devrim sonrası şam ziyaretinden yeni fotoğraflar paylaşıldı",
   "okan buruktan aek maçı için açıklama linç kültürü var",
   "mehmet şimşek enflasyonu düşürmek için 5 başlık sıraladı 2027 hedefi yüzde 21",
   "almanyadan kritik israil kararı iki ülke arasında en büyük anlaşma",
@@ -4263,6 +4262,7 @@
   "kanal 7 medya grubundan suriyeye anlamlı ziyaret",
   "sivasta yerleşim yerlerine kadar indiler çocuklarımız korkudan dışarıya çıkamıyorlar",
   "atinada panik zirvede sadece f35 değil thaad ve kaan motoru da açılır",
-  "ingiltere ve hindistan arasında viski krizi modi ve burnham masaya yatırdı"
+  "ingiltere ve hindistan arasında viski krizi modi ve burnham masaya yatırdı",
+  "kalbim sana emanette ikbal annesini ikna edemiyor irfan kurtulabilecek mi"
  ]
 }
