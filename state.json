@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684566-kiracilar-dikkat-ev-sahiplerinin-yeni-tahliye-yontemi-ortaya-cikti-tazminat-detayi",
    "https://spor.haber7.com/fenerbahce/haber/3684580-taraftarlar-isliklamisti-vedat-muriqiden-mac-sonu-yanit-geldi",
    "https://www.haber7.com/guncel/haber/3684579-tuzlada-edep-sabah-namazi-bulusmasi-gerceklestirildi",
    "https://spor.haber7.com/futbol/haber/3684582-17-yas-alti-dunya-kupasinda-sampiyon-belli-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685033-akbasoglundan-muhalefete-konut-tepkisi-7-yilda-7-bin-konut-bile-yapmadiniz",
    "https://www.haber7.com/medya/haber/3685035-bilmezler-ki-kalbimdesinde-imlie-gelini-ikna-ediyor-olay-nelere-sebep-olacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685034-turkiye-savunmada-yuzde-80i-yakaladi-kizilelma-millete-1-kurus-yuk-olmadi",
-   "https://www.haber7.com/guncel/haber/3685036-bu-nasil-paket-servis-kuryenin-tatliyi-bilerek-dagittigi-goruntuler-kamerada"
+   "https://www.haber7.com/guncel/haber/3685036-bu-nasil-paket-servis-kuryenin-tatliyi-bilerek-dagittigi-goruntuler-kamerada",
+   "https://www.haber7.com/dunya/haber/3685029-yunan-gazeteciden-itiraf-is-f-35le-bitmez-arkasi-da-gelir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2157,7 +2157,14 @@
    "https://www.mynet.com/magazin/murat-ceylan-in-yerine-survivor-sunuculugu-icin-eski-isim-konusuluyor-130100608980",
    "https://www.mynet.com/magazin/helin-elveren-odul-gecesini-terk-etmek-zorunda-kaldi-elbise-itirafi-da-geldi-130100608992",
    "https://www.mynet.com/magazin/seda-sayan-sosyal-medyadaki-o-tartismaya-katildi-kadinlara-temizlik-ve-bakim-tavsiyesi-130100609007",
-   "https://www.mynet.com/magazin/megan-fox-tan-michele-morrone-ve-ozel-hayat-itirafi-130100609013"
+   "https://www.mynet.com/magazin/megan-fox-tan-michele-morrone-ve-ozel-hayat-itirafi-130100609013",
+   "https://www.mynet.com/magazin/uzak-sehir-in-77-bolumune-ates-ve-nare-sahneleri-izleyiciler-paylasmaya-doyamadi-130100609010",
+   "https://www.mynet.com/magazin/esref-tek-dizisi-bugun-basliyor-netflix-te-mi-prime-video-da-mi-yayinlanacak-130100609001",
+   "https://www.mynet.com/magazin/kurtlar-vadisi-nin-nevzat-i-tiktok-a-girdi-necati-sasmaz-yorumu-130100609019",
+   "https://www.mynet.com/magazin/14-aralik-reyting-sonuclari-uzak-sehir-mi-alti-ustu-istanbul-mu-130100609022",
+   "https://www.mynet.com/magazin/melis-sezen-den-yalnizlik-yaniti-allah-a-biraktim-her-seyimi-130100609025",
+   "https://www.mynet.com/magazin/uzak-sehir-78-bolum-fragmani-yayinlanir-yayinlanmaz-gundem-oldu-cok-cok-guzel-130100608998",
+   "https://www.mynet.com/magazin/84-yasindaki-lale-belkis-i-goren-sunucu-dayanamadi-cillop-gibisiniz-130100609016"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261208/rassvet-yorungede-rusya-genis-bant-internet-uydu-takimyildizini-genisletiyor-1110893483.html",
@@ -2767,12 +2774,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda 5 katlı binanın balkonu çöktü bina tahliye edildi",
-  "6 eksikli barcelona deplasmanda gol yağdırdı",
-  "imam hatip okulları için 100 kişi 10 masada 100 proje fikri geliştirdi",
-  "pota derbisinde kazanan anadolu efes 21 sayı fark attı",
-  "orduda bir vatandaş düşen kişiyi kurtarmak isterken ayağını kırdı",
-  "rusya dışişleri abnin arktik stratejisi rusyaya karşı çatışmacı nitelikte",
   "ingiliz basını trump zelenskyden moskovaya gitmesini istedi",
   "zirve yarışında bir darbe daha 6 gollü dev maçta kazanan yok",
   "mekke ittifakından libya ve gazzeye türkiyenin küresel etki alanı genişliyor",
@@ -4266,6 +4267,12 @@
   "uzak şehirin 77 bölümüne ateş ve nare sahneleri izleyiciler paylaşmaya doyamadı",
   "kurtlar vadisinin nevzatı tiktoka girdi necati şaşmaz yorumu",
   "14 aralık reyting sonuçları uzak şehir mi altı üstü istanbul mu",
-  "melis sezenden yalnızlık yanıtı allaha bıraktım her şeyimi"
+  "melis sezenden yalnızlık yanıtı allaha bıraktım her şeyimi",
+  "yunan gazeteciden itiraf iş f35le bitmez arkası da gelir",
+  "3 ülkeye komşu kentte büyük fırsat yatırımlar akın edecek",
+  "gelinde geçmişten gelen fotoğraf aralarındaki buzları eritebilecek mi",
+  "bakan bayraktardan gabar petrolü açıklaması",
+  "rafa silva benfica taraftarlarını çıldırttı",
+  "84 yaşındaki lale belkısı gören sunucu dayanamadı cillop gibisiniz"
  ]
 }
