@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3684684-turkiye-ile-masada-sona-gelindi-sinirlari-tb3-ile-koruyacaklar",
    "https://ekonomi.haber7.com/ekonomi/haber/3684685-altin-dolar-petrol-2027de-yatirimciyi-neler-bekliyor",
    "https://www.haber7.com/dunya/haber/3684686-masada-3-buyuk-beklenti-var-miamide-neler-konusulacak",
    "https://www.haber7.com/guncel/haber/3684687-manavgatta-feci-kaza-arac-refuje-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685149-98-yasindaki-ingiliz-sinav-cekme-rekoru-kirdi",
    "https://www.haber7.com/guncel/haber/3685148-cumhurbaskani-erdogandan-dunya-turk-dili-ailesi-gunu-mesaji",
    "https://ekonomi.haber7.com/ekonomi/haber/3685129-abdde-uretici-fiyatlari-kasimda-yillik-bazda-beklentilerin-altinda-artti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685150-altinin-kilogram-fiyati-6-milyon-140-bin-lirada-sabit-kaldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685150-altinin-kilogram-fiyati-6-milyon-140-bin-lirada-sabit-kaldi",
+   "https://www.haber7.com/yasam/haber/3685151-antalyada-faciayi-cigliklar-onledi-tirin-altinda-kalan-adam-son-anda-kurtarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/kushner-ve-witkoff-usakovla-rusya-ukrayna-esir-takasini-gorustu-1110897703.html",
    "https://anlatilaninotesi.com.tr/20261208/25-ilde-yasa-disi-bahis-ve-sike-operasyonu-futbolcu-ve-hakemler-gozaltinda-1110898129.html",
    "https://anlatilaninotesi.com.tr/20261208/disisleri-bakani-fidan-bizim-temel-mesajimiz-gerek-bagdata-gerek-erbile-konunun-muzakere-yoluyla-1110897833.html",
    "https://anlatilaninotesi.com.tr/20261208/netanyahudan-proteso-cagrisi-hukumet-kurulursa-siyasi-hayatima-muhalefet-lideri-olarak-devam-1110898541.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/asgari-ucrette-ucuncu-toplanti-yeni-rakam-ne-olacak-1111045480.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbulda-mezar-yerlerine-zam-geliyor-en-pahali-mezarlik-670-bin-liraya-yukselebilir-1111045598.html",
    "https://anlatilaninotesi.com.tr/20261215/sudanli-uzman-soygunun-girisimi-uluslararasi-yardim-sisteminde-dengeyi-yeniden-saglayabilir-1111046293.html",
-   "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-arasinda-en-kapsamli-esir-takasi-lantratova-ukraynali-mevkidasi-lubinets-ile-bir-1111046597.html"
+   "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-arasinda-en-kapsamli-esir-takasi-lantratova-ukraynali-mevkidasi-lubinets-ile-bir-1111046597.html",
+   "https://anlatilaninotesi.com.tr/20261215/ingiltere-basbakanindan-yapay-zeka-uyarisi-tehlikeli-bir-olaya-belki-de-haftalar-kaldi-1111046726.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2782,9 +2782,6 @@
   ]
  },
  "recent_titles": [
-  "her şehrin kahvaltı geleneği başka işte iştah açan ilimiz",
-  "hindistanda hayvanat bahçesinden kaçan kaplan fillerin de katıldığı çalışmalarla 8 gün sonra canlı yakalandı",
-  "zambiyada kolera salgınında can kaybı 106ya ulaştı",
   "hatayda aracını simli pembeyle kaplatan kadın görenlerin ilgisini çekiyor",
   "diyarbakırda alacak verecek husumetinde akrabasını silahla yaraladı",
   "2 kişiyi öldüren firari kaplan 8 gün sonra yakalandı",
@@ -4281,6 +4278,9 @@
   "cumhurbaşkanı erdoğandan dünya türk dili ailesi günü mesajı",
   "abdde üretici fiyatları kasımda yıllık bazda beklentilerin altında arttı",
   "sudanlı uzman şoygunun girişimi uluslararası yardım sisteminde dengeyi yeniden sağlayabilir",
-  "rusya ve ukrayna arasında en kapsamlı esir takası lantratova ukraynalı mevkidaşı lubinets ile bir araya geldi"
+  "rusya ve ukrayna arasında en kapsamlı esir takası lantratova ukraynalı mevkidaşı lubinets ile bir araya geldi",
+  "antalyada faciayı çığlıklar önledi tırın altında kalan adam son anda kurtarıldı",
+  "ingiltere başbakanından yapay zeka uyarısı tehlikeli bir olaya belki de haftalar kaldı",
+  "uefa duyurdu futbolda yeni kural başlıyor"
  ]
 }
