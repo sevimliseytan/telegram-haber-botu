@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684525-erzincanda-yasak-avlanarak-3-yaban-kecisini-vuran-10-kisiye-rekor-ceza-verildi",
-   "https://www.haber7.com/siyaset/haber/3684500-ozgur-ozelden-besim-dutlulu-aciklamasi-gorustum-deyip-kararini-duyurdu",
-   "https://www.haber7.com/guncel/haber/3684526-iyi-parti-bursa-milletvekili-turkoglu-tbmmde-kalp-spazmi-gecirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684527-bakanlik-mustaki-13-bin-100-tonluk-bugday-eksikligine-iliskin-aciklama-yapti",
-   "https://spor.haber7.com/trabzonspor/haber/3684473-fenerbahce-macina-saatler-kala-salahta-son-durum",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684528-gaziantepte-balik-tezgahlarinda-kis-bereketi",
-   "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-dorduncu-gol-geldi-canli",
-   "https://www.haber7.com/guncel/haber/3684529-sakaryada-karla-kapli-yolda-heyelan-iki-mahallenin-ilce-merkeziyle-bagi-koptu",
    "https://spor.haber7.com/super-lig/haber/3684509-super-ligde-iki-mac-birden-5-gol-geldi-canli",
    "https://www.haber7.com/guncel/haber/3684530-liseli-gencler-tiktoka-video-atmak-icin-camiye-saygisizlik-yapti",
    "https://www.haber7.com/3sayfa/haber/3684531-burdurda-mezarlikta-sok-olay-emekli-astsubay-basindan-vurulmus-halde-bulundu",
@@ -1391,7 +1383,15 @@
    "https://www.haber7.com/guncel/haber/3684973-rusya-ukrayna-ve-israil-den-lejyoner-sebekesi-hedefte-turk-vatandaslari-var",
    "https://www.haber7.com/dunya/haber/3684974-cin-lideri-xi-jinpingin-termosu-gundem-oldu-g20de-dikkat-ceken-goruntu",
    "https://www.haber7.com/dunya/haber/3684976-g20-menusunde-neler-vardi-dunya-liderlerinin-ozel-ziyafeti-dikkat-cekti",
-   "https://www.haber7.com/guncel/haber/3684973-rusya-ukrayna-ve-israilin-kirli-turk-savasci-oyunu-desifre-oldu"
+   "https://www.haber7.com/guncel/haber/3684973-rusya-ukrayna-ve-israilin-kirli-turk-savasci-oyunu-desifre-oldu",
+   "https://www.haber7.com/kultur/haber/3684975-turk-tarih-kurumunun-bilimsel-yayinlari-cemevlerine-ulastirilacak",
+   "https://www.haber7.com/guncel/haber/3684977-daltonlar-operasyonu-59-gozalti",
+   "https://www.haber7.com/dunya/haber/3684978-netanyahu-hapse-mi-giriyor-soykirim-suclarinin-onune-gecen-yolsuzluk-sarmali",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684980-insaat-uretim-endeksi-ekimde-yillik-bazda-yuzde-94-azaldi",
+   "https://www.haber7.com/kayseri/3684979-kayseri-buyuksehir-uc-odul-birden-aldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684982-hizmet-uretim-endeksi-yillik-yuzde-11-artti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3684981-trafige-kasimda-128-bin-723-tasitin-kaydi-yapildi",
+   "https://www.haber7.com/guncel/haber/3684983-413-internet-sitesine-erisim-engelleni-getirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2763,9 +2763,6 @@
   ]
  },
  "recent_titles": [
-  "spor toto alanya belediyesporu mağlup etti",
-  "borussia dortmund augsburg karşısında hata yapmadı",
-  "beyaz saray trump g20 liderler zirvesinde cumhurbaşkanı erdoğan ile ikili görüşme yapacak",
   "emlak konut turgutlu belediyespora fark attı",
   "liverpoola leeds united çelmesi",
   "kaya baysal dünya dart şampiyonasında yarışan ilk türk sporcu oldu",
@@ -4262,6 +4259,9 @@
   "inşaat üretim endeksi ekimde yıllık bazda yüzde 94 azaldı",
   "kayseri büyükşehir üç ödül birden aldı",
   "hizmet üretim endeksi yıllık yüzde 11 arttı",
-  "trafiğe kasımda 128 bin 723 taşıtın kaydı yapıldı"
+  "trafiğe kasımda 128 bin 723 taşıtın kaydı yapıldı",
+  "413 internet sitesine erişim engelleni getirildi",
+  "g20 liderlerini ağırladığı yemekte trumptan olay sözler bazılarına en ufak saygım yok",
+  "aydında esrarengiz olay uzman çavuş evinde ölü bulundu"
  ]
 }
