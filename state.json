@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684591-son-dakika-3-ilde-okullar-bir-gun-tatil-edildi",
-   "https://www.haber7.com/guncel/haber/3684602-aydinda-bicakli-kavga-1-olu-1i-polis-2-yarali",
-   "https://www.haber7.com/guncel/haber/3684602-aydinda-husumetli-iki-grup-arasinda-cikan-kavgada-1-olu-1i-polis-2-yarali",
-   "https://www.haber7.com/guncel/haber/3684603-cumhurbaskanligi-bunyesine-255-yeni-personel-iste-basvuru-sartlari",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684604-once-asist-sonra-gol-real-madrid-farka-gitti-arda-guler-zaferin-mimari-oldu",
-   "https://www.haber7.com/guncel/haber/3684605-cumhurbaskani-recep-tayyip-erdogan-g20-zirvesi-icin-abdye-geldi",
-   "https://www.haber7.com/dunya/haber/3684606-turkiye-baska-ulkeye-ucak-hibe-etti-iddiasi-aciklama-geldi",
    "https://www.haber7.com/dunya/haber/3684607-vatikanda-dikkat-ceken-karar-papa-ilk-kez-yapti",
    "https://www.haber7.com/dunya/haber/3684608-guvenligimiz-icin-bir-tehdit-dediler-turkiye-arka-bahcemizde-ilerliyor",
    "https://www.haber7.com/guncel/haber/3684609-aile-ve-sosyal-hizmetler-ile-milli-egitim-bakanliklarinin-2027-yili-butceleri-kabul-edildi",
@@ -1391,7 +1384,14 @@
    "https://www.haber7.com/dunya/haber/3685065-israil-disisleri-bakani-lapid-gazzede-insani-trajedi-yasandigini-itiraf-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685064-balikcilarin-yuzu-guldu-denizden-bin-kasa-balikla-donduler",
    "https://ekonomi.haber7.com/ekonomi/haber/3685066-turk-vatandaslarina-schengen-vizesinde-yeni-donem-kimler-5-yillik-vize-alabilir",
-   "https://www.haber7.com/guncel/haber/3685067-istanbulda-baraj-kapaklari-acildi-tahliyeler-yapildi-pes-pese-tedbirler"
+   "https://www.haber7.com/guncel/haber/3685067-istanbulda-baraj-kapaklari-acildi-tahliyeler-yapildi-pes-pese-tedbirler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3676193-temassiz-kart-kullanicilarina-uyari-hemen-aktif-edin-yapan-kurtuluyor",
+   "https://www.haber7.com/3sayfa/haber/3685068-songul-ergun-cinayetinde-kan-donduran-detay-30-metre-suruklemis",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685070-aralik-ayi-sed-odemeleri-hesaplara-yatirildi-2-milyar-318-milyon-liralik-destek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685069-turkiye-ekonomisi-icin-2027-tahmini-ihracatta-414-milyar-dolarlik-hedef",
+   "https://www.haber7.com/guncel/haber/3685071-13-yasindaki-egeden-gururlandiran-basari-matematikte-dunya-birincisi-oldu",
+   "https://www.haber7.com/eskisehir/3685072-eskisehirde-uvey-babasini-olduren-saniga-15-yil-hapis-cezasi-verildi",
+   "https://www.haber7.com/3sayfa/haber/3685073-otomobilin-miknatis-mekanizmali-gizli-bolmesinden-27-kilogram-kokain-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2776,7 +2776,6 @@
   ]
  },
  "recent_titles": [
-  "ak parti harekete geçti ahlak düzenlemesi geliyor lgbtye neşter vuruluyor",
   "kübadan abd tehditlerine karşı net mesaj önceliğimiz savunma",
   "israilde hareketli gece netanyahu devrildi ortalık karıştı",
   "atinadan ege ve iyonda tehlikeli adım deniz parkları için adım attılar",
@@ -4275,6 +4274,7 @@
   "aralık ayı sed ödemeleri hesaplara yatırıldı 2 milyar 318 milyon liralık destek",
   "türkiye ekonomisi için 2027 tahmini ihracatta 414 milyar dolarlık hedef",
   "13 yaşındaki egeden gururlandıran başarı matematikte dünya birincisi oldu",
-  "eskişehirde üvey babasını öldüren sanığa 15 yıl hapis cezası verildi"
+  "eskişehirde üvey babasını öldüren sanığa 15 yıl hapis cezası verildi",
+  "otomobilin mıknatıs mekanizmalı gizli bölmesinden 27 kilogram kokain çıktı"
  ]
 }
