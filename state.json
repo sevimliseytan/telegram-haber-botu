@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684696-istanbuldaki-hastane-700-milyon-tlye-satiliyor-ihale-takvimi-belli-oldu",
    "https://www.haber7.com/guncel/haber/3684697-oguz-kaan-salici-chp-genel-baskanligi-icin-adayligini-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684698-eft-ve-fast-islemlerinde-kritik-uyari-bu-kelimeler-banka-hesabinizi-riske-atabilir",
    "https://www.haber7.com/guncel/haber/3684703-istanbulda-ege-bulusmasi-egeliler-dayanisma-gecesinde-bir-araya-geldi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3685159-ringde-yedigi-yumruk-sonrasinda-perugu-havaya-ucan-sporcu-hakemi-kahkahaya-bogdu",
    "https://www.haber7.com/yerel-secim/haber/3685158-konyada-18-altin-dokunuslar-festivali-sanat-atolye-ve-anlamli-kermes-bir-arada",
    "https://www.haber7.com/dunya/haber/3685161-kdcde-ebola-krizi-suruyor-vakalar-13-bini-asti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685162-turk-dunyasini-birbirine-baglayacak-hat-baskan-erdogan-trump-ve-4-lider-imzayi-atiyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685162-turk-dunyasini-birbirine-baglayacak-hat-baskan-erdogan-trump-ve-4-lider-imzayi-atiyor",
+   "https://www.haber7.com/siyaset/haber/3685163-ahmet-turkten-ziyarete-gelen-yeni-parti-lideri-ozgur-ozel-tepki"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/netanyahudan-proteso-cagrisi-hukumet-kurulursa-siyasi-hayatima-muhalefet-lideri-olarak-devam-1110898541.html",
    "https://anlatilaninotesi.com.tr/20261208/suriyede-iki-yilin-bilancosu-ekonomik-sikintilar-ve-yeniden-imar-sorunu-1110898706.html",
    "https://anlatilaninotesi.com.tr/20261208/rtib-moskovada-turk-ogrencileri-is-dunyasiyla-bulusturdu-1110899245.html",
    "https://anlatilaninotesi.com.tr/20261208/kayseride-zirve-tirmanisinda-mahsur-kalan-dagci-olu-bulundu-1110899694.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-arasinda-en-kapsamli-esir-takasi-lantratova-ukraynali-mevkidasi-lubinets-ile-bir-1111046597.html",
    "https://anlatilaninotesi.com.tr/20261215/ingiltere-basbakanindan-yapay-zeka-uyarisi-tehlikeli-bir-olaya-belki-de-haftalar-kaldi-1111046726.html",
    "https://anlatilaninotesi.com.tr/20261215/uefa-duyurdu-futbolda-yeni-kural-basliyor-1111046901.html",
-   "https://anlatilaninotesi.com.tr/20261215/turkiye-ve-misir-arasinda-savunma-is-birligi-adimi-1111047198.html"
+   "https://anlatilaninotesi.com.tr/20261215/turkiye-ve-misir-arasinda-savunma-is-birligi-adimi-1111047198.html",
+   "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-kapsamli-esir-takasinin-ilk-asamasini-gerceklestirdi-1111047483.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2782,8 +2782,6 @@
   ]
  },
  "recent_titles": [
-  "elon musktan t harfli ülke çıkışı o ülkeyle gerilim yaşayacağız",
-  "erzurumda helikopterin alamadığı hastaya snowtrack ambulansla ulaşıldı",
   "paketlerdeki büyük aldatmaca bitiyor 1 ocak 2027de raflar baştan aşağı temizlenecek",
   "istanbul boğazında görüntülenen yunuslar görsel şölen sundu",
   "kadıköyde dev randevu fenerbahçetrabzonspor muhtemel 11ler",
@@ -4281,6 +4279,8 @@
   "konyada 18 altın dokunuşlar festivali sanat atölye ve anlamlı kermes bir arada",
   "kdcde ebola krizi sürüyor vakalar 13 bini aştı",
   "türkiye ve mısır arasında savunma iş birliği adımı",
-  "türk dünyasını birbirine bağlayacak hat başkan erdoğan trump ve 4 lider imzayı atıyor"
+  "türk dünyasını birbirine bağlayacak hat başkan erdoğan trump ve 4 lider imzayı atıyor",
+  "ahmet türkten ziyarete gelen yeni parti lideri özgür özel tepki",
+  "rusya ve ukrayna kapsamlı esir takasının ilk aşamasını gerçekleştirdi"
  ]
 }
