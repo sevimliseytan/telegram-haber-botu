@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yerel-yonetimler/haber/3684728-esenlerde-dev-semaver-kuruldu-dunya-cay-gunune-yogun-ilgi",
    "https://www.haber7.com/yasam/haber/3684727-musta-karin-temizlenmesini-istemeyen-cocuklarin-talebi-yurekleri-isitti",
    "https://www.haber7.com/konya/3684730-konyada-kanli-kavga-2-kisi-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3684731-israil-kabinesi-7-ekim-saldirisiyla-ilgili-sorusturma-baslatmayi-kabul-etti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/fenerbahce/haber/3685191-fenerbahceden-unlu-yorumcunun-buyu-iddiasina-yalanlama",
    "https://www.haber7.com/otomobil/haber/3685193-yeni-nesil-araclarda-gizli-masraf-tehlikesi-bir-parcanin-degisimi-160-bin-tlyi-buluyor",
    "https://spor.haber7.com/fenerbahce/haber/3685194-fenerbahce-trabzonspor-macindaki-penaltida-ne-konusuldu-var-kayitlari-aciklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685195-haksiaddan-pakistan-baskonsolosluguna-ziyaret"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685195-haksiaddan-pakistan-baskonsolosluguna-ziyaret",
+   "https://www.haber7.com/dunya/haber/3685196-istanbulda-sicak-saatler-tahran-seferli-ucakta-7-saatlik-gecikme-kontuarlarda-yogunluk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2174,7 +2174,6 @@
    "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/suudi-arabistanda-saldiri-alarmi-riyad-ve-dogu-bolgelerinde-erken-uyari-sistemi-devreye-girdi-1110902310.html",
    "https://anlatilaninotesi.com.tr/20261209/ulusal-istihbarat-direktoru-acil-dedi-abdnin-izinsiz-dinleme-yapabilmesini-saglayan-yasanin-yetkisi-1110902478.html",
    "https://anlatilaninotesi.com.tr/20261209/trumptan-fede-cagri-bu-rakamlar-abd-icin-surdurulebilir-degil-1110902656.html",
    "https://anlatilaninotesi.com.tr/20261209/turkiyede-dondurucu-soguklar-kar-yagisi-nerelerde-etkili-olacak-1110902763.html",
@@ -2673,7 +2672,8 @@
    "https://anlatilaninotesi.com.tr/20261215/fissiz-urun-iadesi-bicakli-kavgaya-donustu-kasiyer-hastaneye-kaldirildi-1111050758.html",
    "https://anlatilaninotesi.com.tr/20261215/erdogan-tum-ulkeleri-bolgede-barisin-tesisine-yonelik-katki-sunacak-calismalara-destek-saglamaya-1111050877.html",
    "https://anlatilaninotesi.com.tr/20261215/ticaret-bakanligindan-lisanli-depo-aciklamasi-tmo-dahil-herhangi-bir-mudinin-zarari-olmamistir--1111051037.html",
-   "https://anlatilaninotesi.com.tr/20261215/lavrov-g20nin-gorevi-enerji-bollugunun-onunu-acmak-1111051191.html"
+   "https://anlatilaninotesi.com.tr/20261215/lavrov-g20nin-gorevi-enerji-bollugunun-onunu-acmak-1111051191.html",
+   "https://anlatilaninotesi.com.tr/20261215/deniz-baykaldan-kemal-kilicdarogluna-26-milyar-tl-hediye-1111051346.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,8 +2783,6 @@
   ]
  },
  "recent_titles": [
-  "şanlıurfada telefonla konuşan alkollü şahıs fırat nehrine düşürerek boğuldu",
-  "uzak şehirin feyyazı ahmet varlı trt 1in yeni dizisiyle dönüyor",
   "çin altın alımlarını 25inci aya taşırken brent petrol 85 doların altına indi",
   "iran devrim muhafızları ordusu hürmüz boğazında 3 petrol tankerinde patlama",
   "hatayda yüzyıllardır sönmeyen ateş yanan taşlar ziyaretçilerden ilgi görüyor",
@@ -4282,6 +4280,8 @@
   "yeni nesil araçlarda gizli masraf tehlikesi bir parçanın değişimi 160 bin tlyi buluyor",
   "fenerbahçe  trabzonspor maçındaki penaltıda ne konuşuldu var kayıtları açıklandı",
   "haksiaddan pakistan başkonsolosluğuna ziyaret",
-  "lavrov g20nin görevi enerji bolluğunun önünü açmak"
+  "lavrov g20nin görevi enerji bolluğunun önünü açmak",
+  "istanbulda sıcak saatler tahran seferli uçakta 7 saatlik gecikme kontuarlarda yoğunluk",
+  "deniz baykaldan kemal kılıçdaroğluna 26 milyar tl hediye"
  ]
 }
