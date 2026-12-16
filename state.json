@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3684882-net-olarak-soyluyorum-diyen-vlahovicten-transfer-iddialarina-cevap",
-   "https://spor.haber7.com/besiktas/haber/3684884-besiktasin-yildizindan-turkce-itirafi-her-gun-calisiyorum",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684869-bakan-kurumdan-selcuk-ozdag-ve-gokhan-gunaydina-sert-yanit",
-   "https://www.haber7.com/dunya/haber/3684885-g20-zirvesinde-gazetecilere-3-dolarlik-trump-suyu-satiliyor",
-   "https://www.haber7.com/dunya/haber/3684886-merzden-lavrovu-terleten-soru-daha-kac-rus-askeri-feda-edeceksiniz",
    "https://www.haber7.com/guncel/haber/3684887-ak-partili-celebi-turkiye-bugun-dunyanin-arabulucusudur",
    "https://spor.haber7.com/besiktas/haber/3684888-italiano-kotu-haberi-duyurdu-iki-macta-aramizda-olmayacak",
    "https://spor.haber7.com/super-lig/haber/3684889-kimse-karamsarliga-dusmesin-diyen-volkan-demirelden-transfer-aciklamasi",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/dunya/haber/3685327-brezilyada-kontrolunu-kaybeden-motosikletli-kopruden-suya-dustu",
    "https://www.haber7.com/dunya/haber/3685329-pakistanda-otoyolda-silahli-saldiri-11-olu",
    "https://www.haber7.com/guncel/haber/3685330-54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685331-igiad-2027-yili-insani-gecim-ucretini-acikladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685331-igiad-2027-yili-insani-gecim-ucretini-acikladi",
+   "https://www.haber7.com/yasam/haber/3685332-goren-donup-bir-daha-bakiyor-euronun-tursusunu-kurdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685333-catismalar-petrol-devlerine-yaradi-karlari-yuzde-54-artti",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3685334-ukraynada-arda-turan-icin-buyuk-iddia",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685335-dogal-gaz-faturasinda-yeni-hesap-donemi-22-milyon-aboneyi-ilgilendiren-tum-detaylar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685336-altinda-bekleyis-sona-mi-eriyor-mart-ayi-sinyali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2178,10 +2178,10 @@
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-deli-hikmet-i-ve-husnu-su-gozaltina-alindi-130100609070",
    "https://www.mynet.com/magazin/estetikleriyle-gundemdeydi-ebru-gundes-ev-haliyle-begeni-topladi-130100609073",
    "https://www.mynet.com/magazin/vasiyetini-hazirladi-lale-belkis-miras-yuzunden-yegenlerini-sildi-130100609076",
-   "https://www.mynet.com/magazin/18-yildir-mucadele-ediyor-tuba-unsal-hastaligini-acikladi-130100609079"
+   "https://www.mynet.com/magazin/18-yildir-mucadele-ediyor-tuba-unsal-hastaligini-acikladi-130100609079",
+   "https://www.mynet.com/magazin/gamze-ozcelik-hastanelik-oldu-yeniden-korona-testi-verdi-130100609085"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/15-bin-ogretmen-adayi-icin-basvurular-basladi-sartlar-neler-1110909445.html",
    "https://anlatilaninotesi.com.tr/20261209/turkiye-firincilar-federasyonu-baskani-acikladi-ekmek-fiyatlarina-zam-gelecek-mi--1110912331.html",
    "https://anlatilaninotesi.com.tr/20261209/putin-rusya-genelkurmay-baskani-gerasimovla-gorustu-harekat-bolgesindeki-durum-ele-alindi-1110912494.html",
    "https://anlatilaninotesi.com.tr/20261209/istanbul-canakkale-arasi-2-saate-dusecek-bakan-uraloglu-yeni-otoyolun-detaylarini-acikladi-1110912931.html",
@@ -2680,7 +2680,8 @@
    "https://anlatilaninotesi.com.tr/20261216/trump-venezuelanin-petrol-rezervlerini-abdnin-saydi-1111061251.html",
    "https://anlatilaninotesi.com.tr/20261216/toki-65-ilde-883-arsayi-satisa-cikariyor-yuzde-25-pesinat-48-ay-vade-imkani-1111061773.html",
    "https://anlatilaninotesi.com.tr/20261216/emekli-olmak-isteyenler-dikkat-bir-gun-yuzunden-80-bin-lira-daha-fazla-odemek-zorunda-1111061964.html",
-   "https://anlatilaninotesi.com.tr/20261216/istanbulda-hava-kirliligi-artti-en-kirli-ve-en-temiz-havanin-oldugu-bolgeler-belli-oldu-1111062334.html"
+   "https://anlatilaninotesi.com.tr/20261216/istanbulda-hava-kirliligi-artti-en-kirli-ve-en-temiz-havanin-oldugu-bolgeler-belli-oldu-1111062334.html",
+   "https://anlatilaninotesi.com.tr/20261216/restoranda-39-kisi-dogal-gazdan-hastanelik-oldu-2-kisinin-durumu-agir-1111062605.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2790,10 +2791,6 @@
   ]
  },
  "recent_titles": [
-  "vision board nasıl yapılır manifest tablosu hazırlama rehberi 2027",
-  "süper ligde iki maç birden iki gol geldi  canli",
-  "yunanistandan gkryde askeri hamle savaş uçakları değişti",
-  "milli gururumuz nafia kuş aydından çinde altın madalya",
   "trabzonspor taraftarı 15 yıl sonra fenerbahçe maçı için kadıköyde",
   "trabzonspor taraftarları 15 yıl sonra kadıköyde",
   "izmirde 13 yaşındaki ege dünya matematik birincisi oldu",
@@ -4289,6 +4286,10 @@
   "ukraynada arda turan için büyük iddia",
   "doğal gaz faturasında yeni hesap dönemi 22 milyon aboneyi ilgilendiren tüm detaylar",
   "istanbulda hava kirliliği arttı en kirli ve en temiz havanın olduğu bölgeler belli oldu",
-  "restoranda 39 kişi doğal gazdan hastanelik oldu 2 kişinin durumu ağır"
+  "restoranda 39 kişi doğal gazdan hastanelik oldu 2 kişinin durumu ağır",
+  "altında bekleyiş sona mı eriyor mart ayı sinyali",
+  "netanyahu ve ailesini ölüme terk edecekler evi ve korumaları elinden alınacak",
+  "msb 149 işçi alımı kura çekimi sonuçları liste ne zaman yayınlanacak",
+  "gamze özçelik hastanelik oldu yeniden korona testi verdi"
  ]
 }
