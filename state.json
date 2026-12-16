@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684929-evde-bakim-yardimi-odemeleri-hesaplara-yatirilmaya-baslandi",
-   "https://www.haber7.com/yasam/haber/3684928-hgs-ihlali-yapan-suruculer-dikkat-yeni-sistem-geliyor-yakinda-basliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684930-asgari-ucrette-ikinci-toplanti-basladi-milyonlarin-gozu-komisyonda",
    "https://www.haber7.com/dunya/haber/3684933-trumptan-erdogan-itirafi-natodakilerin-hepsi-ondan-korkuyor",
    "https://www.haber7.com/guncel/haber/3684932-ev-hanimlarina-emeklilik-hakki-sart",
    "https://www.haber7.com/otomobil/haber/3684931-elektrikli-arac-sahiplerinin-istedigi-oldu-apartmanlara-sarj-istasyonu-kurulabilecek",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3685370-modern-cagin-gorunmeyen-salgini-seulden-yalnizliga-dev-butce",
    "https://ekonomi.haber7.com/ekonomi/haber/3685372-kongodan-45-sirkete-ihracat-freni-son-bir-yilin-dibini-goren-bakir-bir-anda-firladi",
    "https://www.haber7.com/guncel/haber/3685371-ankarada-kamyonun-carptigi-ahsen-zehranin-son-goruntuleri-ortaya-cikti",
-   "https://www.haber7.com/medya/haber/3685373-halil-akbunar-ameliyat-oldu-bursaspor-kulubunden-aciklama"
+   "https://www.haber7.com/medya/haber/3685373-halil-akbunar-ameliyat-oldu-bursaspor-kulubunden-aciklama",
+   "https://www.haber7.com/spor/haber/3685373-halil-akbunar-ameliyat-oldu-bursaspor-kulubunden-aciklama",
+   "https://www.haber7.com/guncel/haber/3685374-saglik-bakanligi-38-bin-personel-alacak",
+   "https://www.haber7.com/guncel/haber/3685375-son-dakika-malatyada-48-buyuklugunde-deprem"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2184,7 +2184,6 @@
    "https://www.mynet.com/magazin/mesam-40-inci-kurulus-yil-donumunu-ankara-da-kutladi-130100609094"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/rus-helikopterini-kacirma-plani-akamete-ugratildi-kiev-agir-bir-fiyasko-yasadi-1110916421.html",
    "https://anlatilaninotesi.com.tr/20261209/japonyada-havalimanlarinda-sistem-arizasi-ucuslar-iptal-edildi-binlerce-yolcu-etkilendi-1110917399.html",
    "https://anlatilaninotesi.com.tr/20261209/son-dakika-haberleri-eisenkot-ultra-ortodoks-parti-ile-koalisyon-anlasmasi-imzaladi-netanyahunun-koltugu-1110917559.html",
    "https://anlatilaninotesi.com.tr/20261209/app-plaka-duzenlemesinde-yeni-donem-140-bin-lira-ceza-geliyor--1110917683.html",
@@ -2683,7 +2682,8 @@
    "https://anlatilaninotesi.com.tr/20261216/kremlin-kushner-ve-witkoffun-moskovaya-gelmesini-simdilik-beklemiyoruz-1111065775.html",
    "https://anlatilaninotesi.com.tr/20261216/palandokende-kar-kalinligi-157-santimetreye-ulasti-1111064461.html",
    "https://anlatilaninotesi.com.tr/20261216/gelir-idaresi-baskanligi-vergi-borclularini-acikladi-2-trilyon-275-milyar-lirayi-buldu--1111065974.html",
-   "https://anlatilaninotesi.com.tr/20261216/saglik-bakanligi-38-bin-personel-alimi-yapacak-1111066299.html"
+   "https://anlatilaninotesi.com.tr/20261216/saglik-bakanligi-38-bin-personel-alimi-yapacak-1111066299.html",
+   "https://anlatilaninotesi.com.tr/20261216/malatyada-47-buyuklugunde-deprem-1111067445.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2794,10 +2794,6 @@
   ]
  },
  "recent_titles": [
-  "göztepe konyaspora 3 attı",
-  "inşaata kepçeyi vurdu 6 bin 500 yıllık altın yuvası buldu",
-  "istanbulun göbeğinde su baskını patlayan boru caddeyi göle çevirdi",
-  "trumpın sözleri ülkeyi alarma geçirdi bir şeyler yaşanması muhtemel",
   "akın gürlek 4 faili meçhul cinayet daha yeniden açılan soruşturmalarla aydınlatıldı",
   "bursaspor basketbol esenler eroksporu yendi",
   "atletico madride valencia çelmesi",
@@ -4293,6 +4289,10 @@
   "ankarada kamyonun çarptığı ahsen zehranın son görüntüleri ortaya çıktı",
   "mesam 40ıncı kuruluş yıl dönümünü ankarada kutladı",
   "sağlık bakanlığı 38 bin personel alımı yapacak",
-  "halil akbunar ameliyat oldu bursaspor kulübünden açıklama"
+  "halil akbunar ameliyat oldu bursaspor kulübünden açıklama",
+  "son dakika malatyada 48 büyüklüğünde deprem",
+  "hindistanda acı bilanço kömür madeni faciasında 18 ölü",
+  "turkcell 5g lansmanına 2026 avrupa mükemmellik ödülü",
+  "malatyada 47 büyüklüğünde deprem"
  ]
 }
