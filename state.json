@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3684920-ibana-para-gonderirken-bunlari-yazan-yandi-faturasi-pahaliya-patliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684921-rixostan-kizildenizde-govde-gosterisi-hedef-20-otel-15-bin-oda",
-   "https://www.haber7.com/guncel/haber/3684922-6-operasyonda-1-ton-915-kilogram-uyusturucu-ele-gecirildi",
-   "https://www.haber7.com/ulkede-bugun/haber/3684925-yer-rize-babasi-7-yildir-kayip-akibetini-ogrenmek-istiyor",
    "https://www.haber7.com/guncel/haber/3684926-bakan-gurlek-operasyonu-duyurdu-4u-doktor-44-supheli-hakkinda-gozalti-karari",
    "https://www.haber7.com/rize/3684925-yer-rize-babasi-7-yildir-kayip-akibetini-ogrenmek-istiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684927-akaryakita-cifte-indirim-geliyor-motorin-ve-benzinde-tabela-degisecek",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685282-borsa-gunun-ilk-yarisinda-negatif-seyretti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685365-gelir-idaresi-baskanligi-vergi-borclularini-acikladi",
    "https://spor.haber7.com/fenerbahce/haber/3685366-fenerbahceden-120-yilina-ozel-forma-arma-detayi-ve-fiyati-dikkat-cekti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685365-vergi-borclulari-aciklandi-ilk-siradaki-sirketin-borcu-214-milyar-lira"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685365-vergi-borclulari-aciklandi-ilk-siradaki-sirketin-borcu-214-milyar-lira",
+   "https://www.haber7.com/dunya/haber/3685367-arkeolojiye-turk-damgasi-turkiyeden-iki-yilda-dort-kesif",
+   "https://www.haber7.com/teknoloji/haber/3685368-trumpin-son-sozleri-gundeme-getirdi-iste-dunyanin-en-guclu-ordulari-turkiye-kacinci",
+   "https://www.haber7.com/seyahat/haber/3685369-kapadokyanin-yer-alti-sehirlerinin-gizemi-suruyor-insanlarin-hikayeleri-ortaya-cikacak",
+   "https://www.haber7.com/dunya/haber/3685370-modern-cagin-gorunmeyen-salgini-seulden-yalnizliga-dev-butce"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2180,7 +2180,8 @@
    "https://www.mynet.com/magazin/vasiyetini-hazirladi-lale-belkis-miras-yuzunden-yegenlerini-sildi-130100609076",
    "https://www.mynet.com/magazin/18-yildir-mucadele-ediyor-tuba-unsal-hastaligini-acikladi-130100609079",
    "https://www.mynet.com/magazin/gamze-ozcelik-hastanelik-oldu-yeniden-korona-testi-verdi-130100609085",
-   "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088"
+   "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088",
+   "https://www.mynet.com/magazin/mesam-40-inci-kurulus-yil-donumunu-ankara-da-kutladi-130100609094"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261209/dursun-ozbekten-aek-galatasaray-macindaki-hakem-kararlarina-ve-olaylara-tepki-icinden-cikilmaz-bir-1110916156.html",
@@ -2793,10 +2794,6 @@
   ]
  },
  "recent_titles": [
-  "muşta iş makinesinin önüne geçtiler",
-  "kendisini polis olarak tanıtıp dolandırıcılık yapan şahıs tutuklandı",
-  "tüm fransa valerien ismaeli konuşuyor hasta hayata döndürüldü",
-  "göztepe evinde golcüleriyle güldü",
   "fenerbahçe  trabzonspor ilk 11ler belli oldu",
   "fenerbahçe  trabzonspor maçının ilk 11leri",
   "göztepe konyaspora 3 attı",
@@ -4292,6 +4289,10 @@
   "arkeolojiye türk damgası türkiyeden iki yılda dört keşif",
   "trumpın son sözleri gündeme getirdi işte dünyanın en güçlü orduları türkiye kaçıncı",
   "kapadokyanın yer altı şehirlerinin gizemi sürüyor insanların hikayeleri ortaya çıkacak",
-  "gelir idaresi başkanlığı vergi borçlularını açıkladı 2 trilyon 275 milyar lirayı buldu"
+  "gelir idaresi başkanlığı vergi borçlularını açıkladı 2 trilyon 275 milyar lirayı buldu",
+  "modern çağın görünmeyen salgını seulden yalnızlığa dev bütçe",
+  "kongodan 45 şirkete ihracat freni son bir yılın dibini gören bakır bir anda fırladı",
+  "ankarada kamyonun çarptığı ahsen zehranın son görüntüleri ortaya çıktı",
+  "mesam 40ıncı kuruluş yıl dönümünü ankarada kutladı"
  ]
 }
