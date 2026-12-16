@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684791-kahreden-olum-balik-tutarken-hayatini-kaybetti",
    "https://www.haber7.com/yasam/haber/3684788-milyonlarca-vatandasi-ilgilendiriyor-bakanlik-uyardi-tarihleri-kontrol-edin",
    "https://www.haber7.com/guncel/haber/3684793-izmirde-agil-alesgerin-imza-gunune-yogun-ilgi",
    "https://www.haber7.com/3sayfa/haber/3684792-kapali-garajda-facia-anne-kapiyi-acinca-dehsete-dustu-2-genc-yogun-bakimda",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685228-denize-dusen-yilana-sarildi-avrupa-ulkesinden-israil-karari-milyarlarca-euroluk-anlasma",
    "https://www.haber7.com/dunya/haber/3685229-yemende-taiz-kusatmasi-icin-alimiden-abdye-destek-cagrisi",
    "https://www.haber7.com/dunya/haber/3685230-cin-lideri-siden-teknoloji-uyarisi-insan-odakli-ve-kontrol-edilebilir-olmali",
-   "https://www.haber7.com/dunya/haber/3685226-trumptan-zengezur-koridoru-aciklamasi-cok-onemli-bir-ticaret-rotasi"
+   "https://www.haber7.com/dunya/haber/3685226-trumptan-zengezur-koridoru-aciklamasi-cok-onemli-bir-ticaret-rotasi",
+   "https://www.haber7.com/dunya/haber/3685231-trumptan-ezber-bozan-kirim-cikisi-ukraynanin-kalbi-dedi-zelenskiyi-topa-tuttu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2171,10 +2171,10 @@
    "https://www.mynet.com/magazin/yeralti-27-bolum-fragmani-ve-ozeti-ceylan-dan-bozo-ya-rest-130100609040",
    "https://www.mynet.com/magazin/afra-saracoglu-basrolde-pera-gor-beni-dizisi-ne-zaman-hangi-platformda-yayinlanacak-130100609043",
    "https://www.mynet.com/magazin/10-yil-hapsi-isteniyordu-ilyas-yalcintas-in-yargilandigi-uyusturucu-davasinda-sonuc-belli-oldu-130100609046",
-   "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049"
+   "https://www.mynet.com/magazin/seyma-subasi-ndan-cumhurbaskani-erdogan-icin-cok-konusulacak-yorum-inanilmaz-reis-130100609049",
+   "https://www.mynet.com/magazin/tuzlu-kahve-de-beklenmedik-ayrilik-veda-sahnesi-bile-yazilmadi-130100609058"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/turk-kahve-zincirinin-yuzde-70i-bae-merkezli-grubun-oldu-1026-milyon-dolarlik-satis--1110907395.html",
    "https://anlatilaninotesi.com.tr/20261209/israilde-eisenkot-hukumeti-yarin-guvenoyu-isteyecek-1110907558.html",
    "https://anlatilaninotesi.com.tr/20261209/zaharova-zelenskiyin-batili-liderleri-hava-savunma-sistemi-gibi-kullanmasini-angry-birds-oyununa-1110907749.html",
    "https://anlatilaninotesi.com.tr/20261209/brukselden-kieve-sert-uyari-reformlar-yavaslarsa-ab-uyeligi-tehlikeye-girecek-1110907898.html",
@@ -2673,7 +2673,8 @@
    "https://anlatilaninotesi.com.tr/20261216/eisenkot-il-guvenlik-kabinesini-topladi-2-saat-brifing-verildi-1111055959.html",
    "https://anlatilaninotesi.com.tr/20261216/kanada-ve-brezilya-arasinda-ticaret-anlasmasi-muzakereleri-basladi-1111056998.html",
    "https://anlatilaninotesi.com.tr/20261216/turkiyede-kis-etkisini-artiriyor-meteorolojiden-uc-kritik-uyari-sicakliklar-5-derece-dusecek-1111057318.html",
-   "https://anlatilaninotesi.com.tr/20261216/yeni-zelandadan-siber-saldiri-uyarisi-uc-gunluk-stok-yapin-1111057948.html"
+   "https://anlatilaninotesi.com.tr/20261216/yeni-zelandadan-siber-saldiri-uyarisi-uc-gunluk-stok-yapin-1111057948.html",
+   "https://anlatilaninotesi.com.tr/20261216/polisler-ne-oldugunu-anlayinca-acil-durum-ilan-edildi-kiralik-kamyonette-15-ceset-28-kisiye-ait-1111058364.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2783,9 +2784,6 @@
   ]
  },
  "recent_titles": [
-  "elon musk t harfli ülkeyi işaret etti türkiye mi tartışması başladı",
-  "sevdiğim sensin 20 bölüm fragmanı dicle daha fazla acı çekmesin",
-  "romelu lukaku ve mert hakan yandaş trabzonspor maçında yok",
   "bursada vatandaşları dolandıran sahte hoca tutuklandı",
   "sosyal medyadaki zemzem suyu ücreti iddialarına thyden yanıt",
   "çılgınca tüketilen içeceğe dikkat böbreği iflas noktasına getirebilir",
@@ -4282,6 +4280,9 @@
   "çin lideri şiden teknoloji uyarısı insan odaklı ve kontrol edilebilir olmalı",
   "trumptan zengezur koridoru açıklaması çok önemli bir ticaret rotası",
   "türkiyede kış etkisini artırıyor meteorolojiden üç kritik uyarı sıcaklıklar 5 derece düşecek",
-  "yeni zelandadan siber saldırı uyarısı üç günlük stok yapın"
+  "yeni zelandadan siber saldırı uyarısı üç günlük stok yapın",
+  "trumptan ezber bozan kırım çıkışı ukraynanın kalbi dedi zelenskiyi topa tuttu",
+  "tuzlu kahvede beklenmedik ayrılık veda sahnesi bile yazılmadı",
+  "polisler ne olduğunu anlayınca acil durum ilan edildi kiralık kamyonette 15 ceset 28 kişiye ait kalıntı bulundu"
  ]
 }
