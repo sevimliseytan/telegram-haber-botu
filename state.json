@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684919-miamide-trump-erdogan-bulusmasindan-hangi-sonuc-cikti",
    "https://www.haber7.com/yasam/haber/3684920-ibana-para-gonderirken-bunlari-yazan-yandi-faturasi-pahaliya-patliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684921-rixostan-kizildenizde-govde-gosterisi-hedef-20-otel-15-bin-oda",
    "https://www.haber7.com/guncel/haber/3684922-6-operasyonda-1-ton-915-kilogram-uyusturucu-ele-gecirildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685359-son-dakikaantalya-valisi-duyurdu-rus-yolcu-ucaginda-bomba-ihbari-asilsiz",
    "https://ekonomi.haber7.com/ekonomi/haber/3685282-borsa-gunun-ilk-yarisinda-negatif-seyretti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685365-gelir-idaresi-baskanligi-vergi-borclularini-acikladi",
-   "https://spor.haber7.com/fenerbahce/haber/3685366-fenerbahceden-120-yilina-ozel-forma-arma-detayi-ve-fiyati-dikkat-cekti"
+   "https://spor.haber7.com/fenerbahce/haber/3685366-fenerbahceden-120-yilina-ozel-forma-arma-detayi-ve-fiyati-dikkat-cekti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685365-vergi-borclulari-aciklandi-ilk-siradaki-sirketin-borcu-214-milyar-lira"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2183,7 +2183,6 @@
    "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/kremlin-teyit-etti-usakov-8-aralikta-witkoff-ve-kushner-ile-gorustu-1110915852.html",
    "https://anlatilaninotesi.com.tr/20261209/dursun-ozbekten-aek-galatasaray-macindaki-hakem-kararlarina-ve-olaylara-tepki-icinden-cikilmaz-bir-1110916156.html",
    "https://anlatilaninotesi.com.tr/20261209/rus-helikopterini-kacirma-plani-akamete-ugratildi-kiev-agir-bir-fiyasko-yasadi-1110916421.html",
    "https://anlatilaninotesi.com.tr/20261209/japonyada-havalimanlarinda-sistem-arizasi-ucuslar-iptal-edildi-binlerce-yolcu-etkilendi-1110917399.html",
@@ -2682,7 +2681,8 @@
    "https://anlatilaninotesi.com.tr/20261216/hollanda-basini-avrupali-istihbarat-servisleri-rusyaya-karsi-gizli-sabotaj-agi-kurdu-1111064315.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-ile-ukrayna-arasinda-simdiye-kadarki-en-kapsamli-savas-esiri-takasi-basladi-1111065633.html",
    "https://anlatilaninotesi.com.tr/20261216/kremlin-kushner-ve-witkoffun-moskovaya-gelmesini-simdilik-beklemiyoruz-1111065775.html",
-   "https://anlatilaninotesi.com.tr/20261216/palandokende-kar-kalinligi-157-santimetreye-ulasti-1111064461.html"
+   "https://anlatilaninotesi.com.tr/20261216/palandokende-kar-kalinligi-157-santimetreye-ulasti-1111064461.html",
+   "https://anlatilaninotesi.com.tr/20261216/gelir-idaresi-baskanligi-vergi-borclularini-acikladi-2-trilyon-275-milyar-lirayi-buldu--1111065974.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2793,11 +2793,6 @@
   ]
  },
  "recent_titles": [
-  "belgraddaki patlama sonrası vatandaşlara acil uyarı mesajı",
-  "tezgahlarda palamut yerini istavrite bıraktı",
-  "ankarada ava çıktığı arkadaşını kazara vurdu",
-  "rizespor başakşehire şans tanımadı",
-  "bayburtta kar altında şeker pancarı mesaisi",
   "muşta iş makinesinin önüne geçtiler",
   "kendisini polis olarak tanıtıp dolandırıcılık yapan şahıs tutuklandı",
   "tüm fransa valerien ismaeli konuşuyor hasta hayata döndürüldü",
@@ -4292,6 +4287,11 @@
   "gelir idaresi başkanlığı vergi borçlularını açıkladı",
   "fenerbahçeden 120 yılına özel forma arma detayı ve fiyatı dikkat çekti",
   "kremlin kushner ve witkoffun moskovaya gelmesini şimdilik beklemiyoruz",
-  "palandökende kar kalınlığı 157 santimetreye ulaştı"
+  "palandökende kar kalınlığı 157 santimetreye ulaştı",
+  "vergi borçluları açıklandı ilk sıradaki şirketin borcu 214 milyar lira",
+  "arkeolojiye türk damgası türkiyeden iki yılda dört keşif",
+  "trumpın son sözleri gündeme getirdi işte dünyanın en güçlü orduları türkiye kaçıncı",
+  "kapadokyanın yer altı şehirlerinin gizemi sürüyor insanların hikayeleri ortaya çıkacak",
+  "gelir idaresi başkanlığı vergi borçlularını açıkladı 2 trilyon 275 milyar lirayı buldu"
  ]
 }
