@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684807-juventusta-kenan-yildiz-aylar-sonra-kadroda",
-   "https://www.haber7.com/mersin/3684808-mersinde-kaybolan-14-yasindaki-emineden-2-gundur-haber-yok",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684809-opecin-gunluk-ham-petrol-uretimi-kasimda-447-bin-varil-artti",
-   "https://www.haber7.com/teknoloji/haber/3684810-2027de-en-cok-resmi-izin-kullanacak-ulkeler-aciklandi-turkiyenin-kac-gunu-var",
-   "https://www.haber7.com/3sayfa/haber/3684811-antalyada-kuyumcuya-benzinli-saldiri-soygun-girisimi-kamerada",
-   "https://www.haber7.com/guncel/haber/3684796-cep-herkulunu-turkiyeye-kaciran-isimdi-40-yil-sonra-ayni-gun-kahreden-tesaduf",
    "https://spor.haber7.com/ikinci-lig/haber/3684812-kelechi-iheanacho-1-ligde-gule-oynaya-gol-atiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3684813-dunyaya-ihrac-ediliyordu-bir-zamanlarin-gozde-meslegi-yok-olma-tehlikesinde",
    "https://ekonomi.haber7.com/ekonomi/haber/3684814-kirikkalede-yeni-yol-hizmete-acildi-yillik-118-milyon-liralik-tasarruf-saglayacak",
@@ -1391,7 +1385,13 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685251-dolar-ve-euroda-gunun-ilk-fiyatlari-iste-guncel-rakamlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3685252-altin-fiyatlarinda-yeni-rota-dev-bankadan-dikkat-ceken-tahmin",
    "https://www.haber7.com/yasam/haber/3685253-kaciran-ceza-odeyecek-arac-sahipleri-dikkat-1-gun-bile-geciktirmeyin",
-   "https://www.haber7.com/yasam/haber/3685257-imdb-2026nin-en-populer-20-filmini-acikladi-zirvedeki-film-ters-kose-yapti"
+   "https://www.haber7.com/yasam/haber/3685257-imdb-2026nin-en-populer-20-filmini-acikladi-zirvedeki-film-ters-kose-yapti",
+   "https://www.haber7.com/guncel/haber/3685256-kasif-kozinoglu-sorusturmasi-iki-kurtlar-vadisi-pusu-oyuncusu-gozaltina-alindi",
+   "https://www.haber7.com/guncel/haber/3685255-hava-iyice-sertlesiyor-meteoroloji-5-ili-ozellikle-uyardi-etkisini-artiracak",
+   "https://spor.haber7.com/besiktas/haber/3685258-besiktasta-dusan-vlahovic-rekorunu-egale-etti",
+   "https://www.haber7.com/dunya/haber/3685259-lutuf-degil-zafer",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685260-ito-baskani-avdagicten-gelir-vergisi-cagrisi-ilk-uc-dilim-yukseltilmeli",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685261-takside-kredi-kartina-sifir-komisyon-adimi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2175,7 +2175,8 @@
    "https://www.mynet.com/magazin/tuzlu-kahve-de-beklenmedik-ayrilik-veda-sahnesi-bile-yazilmadi-130100609058",
    "https://www.mynet.com/magazin/sener-usumezsoy-odul-torenine-damga-vurdu-bir-kez-daha-soyundu-130100609064",
    "https://www.mynet.com/magazin/kizilcik-serbeti-151-bolum-2-fragman-izle-boyle-ters-kose-gormemistim-130100609067",
-   "https://www.mynet.com/magazin/kurtlar-vadisi-nin-deli-hikmet-i-ve-husnu-su-gozaltina-alindi-130100609070"
+   "https://www.mynet.com/magazin/kurtlar-vadisi-nin-deli-hikmet-i-ve-husnu-su-gozaltina-alindi-130100609070",
+   "https://www.mynet.com/magazin/estetikleriyle-gundemdeydi-ebru-gundes-ev-haliyle-begeni-topladi-130100609073"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261209/evinizin-ya-da-is-yerinizin-onune-duba-ya-saksi--koyuyorsaniz-dikkat-hapis-cezasi-bile-1110909228.html",
@@ -2787,8 +2788,6 @@
   ]
  },
  "recent_titles": [
-  "almanyaya gitmişti galatasarayda victor osimhen gelişmesi",
-  "israil ve iranın binlerce yıllık mesih ve mehdî beklentisini anlatan kitap siyondan kerbelâya",
   "selimiye yazma eser kütüphanesinden önemli sergi 450 yıllık 30 yazma eser",
   "afyonkarahisarda ilginç kaza alkollü sürücü kendini yumruklayıp arkadaşını sürükledi",
   "yaban keçisi katliamı 10 kişiye 4 milyon lira ceza",
@@ -4286,6 +4285,8 @@
   "beşiktaşta dusan vlahovic rekorunu egale etti",
   "lütuf değil zafer",
   "ito başkanı avdagiçten gelir vergisi çağrısı ilk üç dilim yükseltilmeli",
-  "kaşif kozinoğlu soruşturmasında sıcak gelişme 2 oyuncu gözaltına alındı"
+  "kaşif kozinoğlu soruşturmasında sıcak gelişme 2 oyuncu gözaltına alındı",
+  "takside kredi kartına sıfır komisyon adımı",
+  "estetikleriyle gündemdeydi ebru gündeş ev haliyle beğeni topladı"
  ]
 }
