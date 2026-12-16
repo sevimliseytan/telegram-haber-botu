@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684981-trafige-kasimda-128-bin-723-tasitin-kaydi-yapildi",
    "https://www.haber7.com/guncel/haber/3684983-413-internet-sitesine-erisim-engelleni-getirildi",
    "https://www.haber7.com/guncel/haber/3684972-beratin-cansiz-bedeni-bulunmustu-kayip-kardes-icin-seferberlik",
    "https://www.haber7.com/dunya/haber/3684984-g20-liderlerini-agirladigi-yemekte-trumptan-olay-sozler-bazilarina-en-ufak-saygim-yok",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685429-kayseride-kar-yagisi-etkili-oldu",
    "https://spor.haber7.com/futbol/haber/3685431-mhk-2027-fifa-hakemlerini-acikladi",
    "https://www.haber7.com/bursa/3685432-buyuksehir-direncli-kent-hedefiyle-2026da-ilklere-imza-atti",
-   "https://www.haber7.com/guncel/haber/3685434-turkiyenin-f-35-teslim-takvimi-belli-oluyor-mete-yarardan-6-9-ay-degerlendirmesi"
+   "https://www.haber7.com/guncel/haber/3685434-turkiyenin-f-35-teslim-takvimi-belli-oluyor-mete-yarardan-6-9-ay-degerlendirmesi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685437-ing-dolartl-beklentisini-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2188,7 +2188,6 @@
    "https://www.mynet.com/magazin/tuzlu-kahve-ye-gokhan-geliyor-serkan-keskin-projeye-dahil-oldu-130100609109"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/bartindaki-maden-kazasi-hayatini-kaybeden-isci-sayisi-2-oldu-1110920443.html",
    "https://anlatilaninotesi.com.tr/20261209/bati-medyasi-cia-cin-ile-rekabet-edebilmek-icin-gizli-verileri-abdli-yapay-zeka-sirketleriyle-1110920977.html",
    "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-japonyanin-hokkaidoya-fuze-konuslandirma-planini-hasmane-bir-adim-olarak-goruyoruz-1110921171.html",
    "https://anlatilaninotesi.com.tr/20261209/rusya-disisleri-bazi-ulkelerde-rus-karsitligi-devlet-politikasina-donustu-1110921479.html",
@@ -2687,7 +2686,8 @@
    "https://anlatilaninotesi.com.tr/20261216/malatya-depreminin-ardindan-osman-bektastan-sismik-bosluk-uyarisi-7lik-deprem-uretebilir-1111070584.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-ve-ukrayna-en-kapsamli-esir-takasinin-ikinci-asamasini-tamamladi-1111070746.html",
    "https://anlatilaninotesi.com.tr/20261216/avrupada-dogal-gaz-faturalari-yukseliyor-2027de-yeni-rekor-bekleniyor-1111069400.html",
-   "https://anlatilaninotesi.com.tr/20261216/anthropicin-kurucu-ortagindan-uyari-duzenlemeler-olmazsa-yapay-zekanin-kontrolu-kaybedilebilir-1111071085.html"
+   "https://anlatilaninotesi.com.tr/20261216/anthropicin-kurucu-ortagindan-uyari-duzenlemeler-olmazsa-yapay-zekanin-kontrolu-kaybedilebilir-1111071085.html",
+   "https://anlatilaninotesi.com.tr/20261216/trafik-sigortasinda-iyi-surucuye-yuzde-20ye-kadar-indirim-donemi-1111072516.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2800,15 +2800,6 @@
   ]
  },
  "recent_titles": [
-  "aksarayda arkadaşları bıçaklı kavgada yaralanan kadın oh iyi olmuş",
-  "fenerbahçeden maç biter bitmez trabzonspora gönderme",
-  "thy yönetim kurulu başkanı murat şeker lextalksta havacılığın geleceğini anlattı",
-  "trabzonspor thomas reis yönetiminde süper ligde ilk mağlubiyetini aldı",
-  "trabzonun yıldızları hakemden şikayetçi ilginç kararlar vardı",
-  "endonezyada ordu helikopteri düştü 6 asker hayatını kaybetti",
-  "çorumsamsun kara yolunda kar yağışı başladı sürücülere kritik uyarı",
-  "ülkeyi sarsan olay askeri tatbikatta korkunç kaza 6 asker öldü",
-  "kış gelince müşteriler sıraya giriyor 1936dan beri aynı dükkanda üretiyorlar",
   "bayern münih hoffenheima boyun eğdi",
   "kadıköyde tartışmalı pozisyonlar eski hakemler açıkladı",
   "vlahovicin serbest kalma bedeli ortaya çıktı",
@@ -4299,6 +4290,15 @@
   "mhk 2027 fifa hakemlerini açıkladı",
   "büyükşehir dirençli kent hedefiyle 2026da ilklere imza attı",
   "türkiyenin f35 teslim takvimi belli oluyor mete yarardan 69 ay değerlendirmesi",
-  "başkan süleyman aksoydan demokrasi çalıştayı için davet"
+  "başkan süleyman aksoydan demokrasi çalıştayı için davet",
+  "ing dolartl beklentisini açıkladı",
+  "hava kuvvetleri komutanından katarda eurofighter uçuşu",
+  "son dakika s400ler endonezyaya satılacak mı erdoğan açıkladı",
+  "kar kalınlığı 81 santimetreye ulaştı dağcılar ilerlemekte güçlük çekti",
+  "son dakika g20 zirvesinin ardından başkan erdoğandan önemli mesajlar",
+  "başkan erdoğandan avrupaya net mesaj türkiyeyi dışlayan hiçbir plan başarıya ulaşamaz",
+  "erdoğandan f35 ve kaan açıklaması abd dönüşü net mesajı verdi",
+  "trafik sigortasında iyi sürücüye yüzde 20ye kadar indirim dönemi",
+  "cumhurbaşkanı erdoğan made in eu açıklaması girilen bu yanlış yoldan dönülmeli"
  ]
 }
