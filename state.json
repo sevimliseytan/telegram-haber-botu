@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685067-istanbulda-baraj-kapaklari-acildi-tahliyeler-yapildi-pes-pese-tedbirler",
    "https://ekonomi.haber7.com/ekonomi/haber/3676193-temassiz-kart-kullanicilarina-uyari-hemen-aktif-edin-yapan-kurtuluyor",
    "https://www.haber7.com/3sayfa/haber/3685068-songul-ergun-cinayetinde-kan-donduran-detay-30-metre-suruklemis",
    "https://ekonomi.haber7.com/ekonomi/haber/3685070-aralik-ayi-sed-odemeleri-hesaplara-yatirildi-2-milyar-318-milyon-liralik-destek",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685521-turkiyeden-israile-suriye-tepkisi",
    "https://www.haber7.com/guncel/haber/3685521-turkiyeden-israile-suriye-tepkisi-bir-kez-daha-vurguluyoruz",
    "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
-   "https://www.haber7.com/guncel/haber/3685523-eyyup-kadir-inandan-izmir-icin-rota-yeniden-olusturuldu-paylasimi"
+   "https://www.haber7.com/guncel/haber/3685523-eyyup-kadir-inandan-izmir-icin-rota-yeniden-olusturuldu-paylasimi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685412-kizilirmak-milli-emlak-mudurlugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2189,7 +2189,6 @@
    "https://www.mynet.com/magazin/oyuncu-reha-beyoglu-hakkinda-10-yila-kadar-hapis-cezasi-talebi-130100609118"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/adanada-balikci-aglarindan-erkek-cesedi-cikti-1110929179.html",
    "https://anlatilaninotesi.com.tr/20261210/kushner-abd-ukrayna-ve-avrupali-ortaklar-bariscil-cozum-icin-calisiyor-1110929309.html",
    "https://anlatilaninotesi.com.tr/20261210/gorevden-uzaklastirilan-silivri-belediye-baskani-balcioglu-tahliye-oldu-1110929424.html",
    "https://anlatilaninotesi.com.tr/20261210/anayasa-mahkemesi-baskanligina-muhterem-ince-secildi-karar-resmi-gazetede-1110929550.html",
@@ -2688,7 +2687,8 @@
    "https://anlatilaninotesi.com.tr/20261216/dunyanin-en-iyi-100-yemegi-aciklandi-zirvenin-sahibi-turk-mutfagindan-1111079372.html",
    "https://anlatilaninotesi.com.tr/20261216/cumhurbaskani-yardimcisi-yilmaz-dunyayla-mukayese-ettiginizde-turk-lirasinin-degeri-dusmemistir-1111079482.html",
    "https://anlatilaninotesi.com.tr/20261216/iran-abdnin-deniz-ablukasina-katilan-ulkeler-ukuki-acidan-ve-tazminat-konusunda-hesap-vermelidir-1111079640.html",
-   "https://anlatilaninotesi.com.tr/20261216/zelenskiy-moskovada-muzakere-teklifini-yine-reddetti-1111079777.html"
+   "https://anlatilaninotesi.com.tr/20261216/zelenskiy-moskovada-muzakere-teklifini-yine-reddetti-1111079777.html",
+   "https://anlatilaninotesi.com.tr/20261217/irakta-gerilim-tirmaniyor-9-zirhli-tumen-harekete-gecti-1111080069.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2802,16 +2802,6 @@
   ]
  },
  "recent_titles": [
-  "çinin gansu eyaletindeki 58 büyüklüğünde depremde 39 kişi hayatını kaybetti",
-  "şoray uzundan yürek burkan serhat kılıç itirafı",
-  "sosyal medyada küresel kesinti whatsapp instagram ve facebooka erişilemiyor",
-  "kayseride kuzeninin otomobilini çalan şahıs yakalandı",
-  "belçikada sıra dışı yılbaşı önlemi gençlere ev hapsi verildi",
-  "daha 17 30 bölüm fragmanı yayınlandı izleyicilerden reyting düşecek tepkisi",
-  "meta platformlarında küresel erişim sorunu",
-  "israil basını eisenkot gelecek hafta trump ile görüşecek",
-  "küçükçekmecede 10 katlı binada yangın",
-  "bu ramazan oruç 29 gün tutulacak 2027 yılı ramazan ayı başlangıcı",
   "son dakika istanbulda 10 katlı binada yangın mahsur kalanlar var",
   "anthropic yapay zeka modellerinin nasıl çalıştığını bilmiyoruz",
   "erciyeste hafta sonu yoğunluğu kayak tutkunları iç anadolunun zirvesine akın etti",
@@ -4301,6 +4291,16 @@
   "türkiyeden israile suriye tepkisi",
   "türkiyeden israile suriye tepkisi bir kez daha vurguluyoruz",
   "komşu ülkede sıcak saatler başbakandan orduya talimat bölgede hareketlilik",
-  "eyyüp kadir inandan izmir için rota yeniden oluşturuldu paylaşımı"
+  "eyyüp kadir inandan izmir için rota yeniden oluşturuldu paylaşımı",
+  "kızılırmak milli emlak müdürlüğü",
+  "bayındır cumhuriyet başsavcılığı",
+  "istanbul sulh hukuk mahkemeleri satış memurluğu",
+  "kahramanmaraş 1 asliye hukuk mahkemesi",
+  "bursa satış memurluğu",
+  "istanbul 2 ağır ceza mahkemesi",
+  "malatya 3 asliye hukuk mahkemesi",
+  "divriği asliye hukuk mahkemesi",
+  "irakta gerilim tırmanıyor 9 zırhlı tümen harekete geçti",
+  "kobahidze gürcistan vize şantajı ve yaptırım uygulanması tehditlerine boyun eğmeyecek"
  ]
 }
