@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kultur/haber/3684975-turk-tarih-kurumunun-bilimsel-yayinlari-cemevlerine-ulastirilacak",
-   "https://www.haber7.com/guncel/haber/3684977-daltonlar-operasyonu-59-gozalti",
-   "https://www.haber7.com/dunya/haber/3684978-netanyahu-hapse-mi-giriyor-soykirim-suclarinin-onune-gecen-yolsuzluk-sarmali",
    "https://ekonomi.haber7.com/ekonomi/haber/3684980-insaat-uretim-endeksi-ekimde-yillik-bazda-yuzde-94-azaldi",
    "https://www.haber7.com/kayseri/3684979-kayseri-buyuksehir-uc-odul-birden-aldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684982-hizmet-uretim-endeksi-yillik-yuzde-11-artti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/usak/3685418-usakta-koyden-cikmayan-traktore-9-ayri-hgs-cezasi-geldi",
    "https://www.haber7.com/teknoloji/haber/3685422-xiaomi-18-pro-serisi-dunya-basininin-radarinda-ilk-testlerden-yuksek-puanlar",
    "https://www.haber7.com/guncel/haber/3685421-ozgur-ozelin-sozlerine-sozcu-tv-spikerlerinden-tepki-biz-hic-gulmedik",
-   "https://www.haber7.com/teknoloji/haber/3685424-gida-stogu-yapin-evde-nakit-para-tutun-uyarisi-yapildi-siber-saldirilar-hayati-vurdu"
+   "https://www.haber7.com/teknoloji/haber/3685424-gida-stogu-yapin-evde-nakit-para-tutun-uyarisi-yapildi-siber-saldirilar-hayati-vurdu",
+   "https://www.haber7.com/guncel/haber/3685427-caddede-yururken-bir-anda-yere-dusen-cocuk-oldu-olum-nedeni-arastiriliyor",
+   "https://www.haber7.com/dunya/haber/3685426-kremlinden-zelenskiyin-tek-sartli-teklifine-ilk-yanit",
+   "https://www.haber7.com/guncel/haber/3685429-kayseride-kar-yagisi-etkili-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2799,7 +2799,6 @@
   ]
  },
  "recent_titles": [
-  "devlet çoksesli korosundan dünya koro gününe özel cso ada ankarada konser",
   "derbide kazanan fenerbahçe oldu",
   "golcü yine sahnede bursaspor deplasmanda kazandı",
   "bursaspor sarıyer deplasmanında iki golle güldü",
@@ -4298,6 +4297,7 @@
   "anthropicin kurucu ortağından uyarı düzenlemeler olmazsa yapay zekanın kontrolü kaybedilebilir",
   "gıda stoğu yapın evde nakit para tutun uyarısı yapıldı siber saldırılar hayatı vurdu",
   "caddede yürürken bir anda yere düşen çocuk öldü ölüm nedeni araştırılıyor",
-  "kremlinden zelenskiyin tek şartlı teklifine ilk yanıt"
+  "kremlinden zelenskiyin tek şartlı teklifine ilk yanıt",
+  "kayseride kar yağışı etkili oldu"
  ]
 }
