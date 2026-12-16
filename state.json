@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684867-bakan-kurum-deprem-bolgesinde-indirimli-odeme-icin-sure-uzatiliyor",
-   "https://www.haber7.com/dunya/haber/3684868-cumhurbaskani-erdogan-aliyev-ve-pasinyan-bir-arada-g20-zirvesinde-dikkat-ceken-anlar",
-   "https://www.haber7.com/guncel/haber/3684867-bakan-kurum-duyurdu-sure-uzatiliyor-kanun-maddesi-mecliste",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684869-bakan-kurumdan-selcuk-ozdagin-toki-sozlerine-sert-cevap-burada-ahkam-kesiyorsun",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684870-avrupa-borsalari-karisik-seyirle-kapandi",
-   "https://spor.haber7.com/trabzonspor/haber/3684871-trabzonsporu-sarsan-haber-sakatlanan-salah-ingiltereye-gidiyor",
    "https://www.haber7.com/egitim/haber/3684872-acik-liseye-gecis-1-yilda-20-bin-artti-ancak-sonuclar-cok-riskli",
    "https://spor.haber7.com/besiktas/haber/3684874-gaziantepte-tartismali-pozisyon-besiktas-kirmizi-kart-bekledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684873-c-vitamini-deposu-tezgaha-cikti-kilosu-100-tl",
@@ -1391,7 +1385,13 @@
    "https://spor.haber7.com/fenerbahce/haber/3685311-taraftar-sordu-marco-asensio-sahalara-ne-zaman-donecegini-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685312-kokina-demetleri-tezgahlarin-yildizi-oldu-bu-yil-satislar-3e-katlandi-fiyati-300-tl",
    "https://www.haber7.com/yasam/haber/3670301-peynirin-tahtini-kapti-kemikleri-celik-gibi-yapiyor-zirveye-oturdu",
-   "https://www.haber7.com/guncel/haber/3685313-karsta-feci-kaza-1-olu-9-yarali"
+   "https://www.haber7.com/guncel/haber/3685313-karsta-feci-kaza-1-olu-9-yarali",
+   "https://www.haber7.com/guncel/haber/3685315-turkiyeden-pakistana-taziye-mesaji",
+   "https://www.haber7.com/ulkede-bugun/haber/3685314-evleri-yanarken-aglama-haydar-diyerek-esini-teselli-etmisti-yeni-evleri-insa-edildi",
+   "https://www.haber7.com/dunya/haber/3685317-abdde-evde-yangin-faciasi-6-kisi-oldu",
+   "https://spor.haber7.com/super-lig/haber/3685316-11-super-lig-kulubu-pfdkye-sevk-edlidi",
+   "https://www.haber7.com/dunya/haber/3685318-kuba-kolombiya-hukumetini-abdye-boyun-egmekle-sucladi",
+   "https://www.haber7.com/otomobil/haber/3684036-toyotanin-tahtini-solladi-1468-kilometre-menzilli-araciyla-rekorlari-altust-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2790,8 +2790,6 @@
   ]
  },
  "recent_titles": [
-  "beykozda toprak kayması 5 kişi tahliye edildi",
-  "eskişehirdeki zincirleme kazada bir kişi hayatını kaybetti",
   "sürgündeki katalan lider puigdemont ülkesine geri döndü",
   "kahve kraliçesi hayatını kaybetti",
   "israildeki yeni hükümetten ispanya kararı 5 ülkeyle anlaşma mesajı",
@@ -4289,6 +4287,8 @@
   "evleri yanarken ağlama haydar diyerek eşini teselli etmişti yeni evleri inşa edildi",
   "abdde evde yangın faciası 6 kişi öldü",
   "11 süper lig kulübü pfdkye sevk edlidi",
-  "küba kolombiya hükümetini abdye boyun eğmekle suçladı"
+  "küba kolombiya hükümetini abdye boyun eğmekle suçladı",
+  "toyotanın tahtını solladı 1468 kilometre menzilli aracıyla rekorları altüst etti",
+  "valiler için yeni dönem 370 kriterli sistem geliyor 1 ocakta devreye alınacak"
  ]
 }
