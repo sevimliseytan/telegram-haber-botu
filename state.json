@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti",
    "https://ekonomi.haber7.com/ekonomi/haber/3684912-asgari-ucret-zamminda-kritik-viraj-ak-parti-kulislerinde-konusulan-rakam-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3684913-yolcu-otobusu-devrildi-cok-sayida-yarali-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti-petrolde-sert-dusus",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685359-son-dakikaantalyaya-gelen-rus-yolcu-ucaginda-bomba-ihbari",
    "https://ekonomi.haber7.com/ekonomi/haber/3685361-vestelden-italya-hamlesi-satis-ve-dagitim-sirketi-kapatiliyor",
    "https://www.haber7.com/dunya/haber/3685362-g20de-tatli-anlar-meloniden-takaichiye-dostluk-hediyesi",
-   "https://www.haber7.com/medya/haber/3685363-gelinde-hancer-sessiz-kalmiyor-irem-intikam-icin-ne-yapacak"
+   "https://www.haber7.com/medya/haber/3685363-gelinde-hancer-sessiz-kalmiyor-irem-intikam-icin-ne-yapacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685339-samed-agirbas-geri-donusum-iscilerinin-emegi-sifir-atik-hareketinin-en-kiymetli-unsurlarindan-biri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2183,7 +2183,6 @@
    "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/irakta-amac-israile-karsi-direnis-cephesinin-bertaraf-edilmesi-1110914654.html",
    "https://anlatilaninotesi.com.tr/20261209/hindistanda-nipah-virusu-salgini-400den-fazla-kisi-karantinaya-alindi-1110911875.html",
    "https://anlatilaninotesi.com.tr/20261209/emekli-maasina-uc-kalemde-zam-formulu-masada-1110915098.html",
    "https://anlatilaninotesi.com.tr/20261209/kremlin-teyit-etti-usakov-8-aralikta-witkoff-ve-kushner-ile-gorustu-1110915852.html",
@@ -2682,7 +2681,8 @@
    "https://anlatilaninotesi.com.tr/20261216/odeme-turu-fark-etmeyecek-alisverislerde-yeni-uygulama-basliyor-1111063508.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-ukrayna-ordusunun-418-ihasi-dusuruldu-1111065152.html",
    "https://anlatilaninotesi.com.tr/20261216/dogal-gazda-kademeli-tarife-sisteminde-en-cok-merak-edilen-10-soru-ve-10-yanit-1111063708.html",
-   "https://anlatilaninotesi.com.tr/20261216/hollanda-basini-avrupali-istihbarat-servisleri-rusyaya-karsi-gizli-sabotaj-agi-kurdu-1111064315.html"
+   "https://anlatilaninotesi.com.tr/20261216/hollanda-basini-avrupali-istihbarat-servisleri-rusyaya-karsi-gizli-sabotaj-agi-kurdu-1111064315.html",
+   "https://anlatilaninotesi.com.tr/20261216/rusya-ile-ukrayna-arasinda-simdiye-kadarki-en-kapsamli-savas-esiri-takasi-basladi-1111065633.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2793,9 +2793,6 @@
   ]
  },
  "recent_titles": [
-  "burdurda mezarlıkta şok olay emekli astsubay başından vurulmuş halde bulundu",
-  "muşta depoda 13 bin 65 ton buğday eksik çıktı yerine saman ve strafor iddiası",
-  "istanbulda temizlik yaparken çatıdan düşerek can verdi",
   "halkbank gaziantep gençlikspora set vermedi",
   "iran dışişleri bakanı abdnin başarısızlığı sorunların askeri çözümü olmadığını kanıtladı",
   "dereye düşen 2 kardeş için arama çalışması başlatıldı",
@@ -4292,6 +4289,9 @@
   "g20de tatlı anlar meloniden takaichiye dostluk hediyesi",
   "gelinde hançer sessiz kalmıyor irem intikam için ne yapacak",
   "bakan bolat arnavutlukta iş dünyasıyla bir araya gelecek",
-  "vali canalp yapımı devam eden il emniyet müdürlüğü binasını ziyaret etti"
+  "vali canalp yapımı devam eden il emniyet müdürlüğü binasını ziyaret etti",
+  "samed ağırbaş geri dönüşüm işçilerinin emeği sıfır atık hareketinin en kıymetli unsurlarından biri",
+  "türkiye ile arnavutluk arasında 2 milyar dolarlık ticaret hedefi",
+  "rusya ile ukrayna arasında şimdiye kadarki en kapsamlı savaş esiri takası başladı"
  ]
 }
