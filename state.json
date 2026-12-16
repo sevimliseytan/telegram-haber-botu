@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684983-413-internet-sitesine-erisim-engeli-getirildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685006-butce-kasimda-143-milyar-lira-fazla-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3684930-asgari-ucrette-ikinci-toplanti-gerceklestirildi-milyonlarin-gozu-komisyonda",
    "https://www.haber7.com/guncel/haber/3685008-samsundan-kalkan-gemiye-kamikaze-dron-saldirisi-anlari-ortaya-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685459-avrupanin-coken-refah-devleti-masali-finlandiyada-ekmek-kuyruklari-uzadi",
    "https://www.haber7.com/guncel/haber/3685461-balikesirde-4-buyuklugunde-deprem",
    "https://www.haber7.com/guncel/haber/3685462-iki-kiz-kardesin-olumu-ile-ilgili-saniklardan-carpici-savunma",
-   "https://spor.haber7.com/trabzonspor/haber/3685463-firtinanin-genc-yildizina-serie-adan-talip-yonetim-kararini-verdi"
+   "https://spor.haber7.com/trabzonspor/haber/3685463-firtinanin-genc-yildizina-serie-adan-talip-yonetim-kararini-verdi",
+   "https://www.haber7.com/guncel/haber/3685464-terkos-golunde-kaybolan-enes-selimin-cansiz-bedeni-bulundu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2188,7 +2188,6 @@
    "https://www.mynet.com/magazin/tuzlu-kahve-ye-gokhan-geliyor-serkan-keskin-projeye-dahil-oldu-130100609109"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/nariskin-ab-askeri-urunleri-gelistirmeye-yonelik-finansmani-hizla-arttiriyor-1110922868.html",
    "https://anlatilaninotesi.com.tr/20261209/omega-3-arastirmasinda-yeni-bulgu-ayni-dozda-yuzde-25-daha-fazla-emilim-1110919171.html",
    "https://anlatilaninotesi.com.tr/20261209/fosil-yakit-kaynakli-karbon-saliminda-rekor-35-milyar-tona-ulasti-1110921303.html",
    "https://anlatilaninotesi.com.tr/20261209/dsoden-sitma-aciklamasi-vaka-sayisi-287-milyona-ulasti-1110921621.html",
@@ -2687,7 +2686,8 @@
    "https://anlatilaninotesi.com.tr/20261216/altin-iki-haftanin-en-dusuk-seviyesine-indi-gram-altin-6-bin-liranin-altini-gordu-1111074258.html",
    "https://anlatilaninotesi.com.tr/20261216/balik-tavuk-kirmizi-et-hangisi-depresyon-riskini-azaltabilir-1111071516.html",
    "https://anlatilaninotesi.com.tr/20261216/balikesirin-sindirgi-ilcesinde-4-buyuklugunde-deprem-1111074475.html",
-   "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-karadenizde-ukraynaya-askeri-yuk-tasiyan-gemi-vuruldu-1111074606.html"
+   "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-karadenizde-ukraynaya-askeri-yuk-tasiyan-gemi-vuruldu-1111074606.html",
+   "https://anlatilaninotesi.com.tr/20261216/israil-ordusu-guney-suriyedeki-bir-bm-tesisine-ates-acti-israil-basinina-gore-can-kayiplari-var-1111074978.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2800,8 +2800,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul valiliğinden sosyal medyada paylaşılan görüntülere ilişkin açıklama 5 lise öğrencisinden 4ü yakalandı",
-  "sattığı otomobilin parasını istedi kurşunların hedefi oldu dehşet anları kamerada",
   "formula 1 takımında çalışanlar ayaklandı israil bağlantısı sonrası fesih",
   "son dakika 2 ilde okullar bir gün tatil edildi",
   "trabzonspordan kadıköydeki taraftarlarına teşekkür",
@@ -4299,6 +4297,8 @@
   "balık tavuk kırmızı et hangisi depresyon riskini azaltabilir",
   "balıkesirin sındırgı ilçesinde 4 büyüklüğünde deprem",
   "fırtınanın genç yıldızına serie adan talip yönetim kararını verdi",
-  "rusya savunma bakanlığı karadenizde ukraynaya askeri yük taşıyan gemi vuruldu"
+  "rusya savunma bakanlığı karadenizde ukraynaya askeri yük taşıyan gemi vuruldu",
+  "terkos gölünde kaybolan enes selimin cansız bedeni bulundu",
+  "israil ordusu güney suriyedeki bir bm tesisine ateş açtı israil basınına göre can kayıpları var"
  ]
 }
