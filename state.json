@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3684962-ev-hayalleri-kabusa-dondu-ayni-daireyi-5-kisiye-satmislar",
-   "https://www.haber7.com/medya/haber/3684968-evlilikteki-5-bilissel-tuzak-ve-cozumleri-ulkede-hayatta-ele-alinacak",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684971-futbol-tarihinde-daha-once-boyle-bir-ceza-yok-dunya-devinin-207-puani-silinebilir",
    "https://ekonomi.haber7.com/ekonomi/haber/3684963-made-in-europe-taslagi-onaylandi-turk-otomotiv-sanayisi-icin-kritik-bekleyis",
    "https://ekonomi.haber7.com/ekonomi/haber/3684970-bitcoin-ve-ethereumda-kara-gun-ether-4-yilin-en-dusuk-seviyelerine-yaklasti",
    "https://www.haber7.com/guncel/haber/3684972-serikte-kaybolan-cocuk-icin-27-kilometrelik-alanda-arama",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/siyaset/haber/3685411-son-dakika-ak-partiden-erken-secim-aciklamasi-o-tarihten-once-yapilabilir",
    "https://www.haber7.com/antalya/3685409-serikte-dereye-dusen-murat-4-gundur-araniyor",
    "https://www.haber7.com/dunya/haber/3685413-ingilterede-kan-donduran-cinayet-tuyler-urperten-derin-dondurucu-detayi",
-   "https://www.haber7.com/guncel/haber/3685414-65-internet-sitesine-erisim-engeli"
+   "https://www.haber7.com/guncel/haber/3685414-65-internet-sitesine-erisim-engeli",
+   "https://www.haber7.com/memur/haber/3685415-saglik-bakanligina-38-bin-personel-alinacak-iste-kadro-dagilimi-ve-basvuru-detaylari",
+   "https://www.haber7.com/guncel/haber/3685416-meslek-fabrikasi-2026da-umut-olmaya-devam-etti-13-bin-kisiye-egitim-518-kisiye-is",
+   "https://www.haber7.com/yasam/haber/3681648-tuketmeyen-pisman-beynin-gucunu-ciddi-artiriyor-eksik-etmeyin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2188,7 +2188,6 @@
    "https://www.mynet.com/magazin/tuzlu-kahve-ye-gokhan-geliyor-serkan-keskin-projeye-dahil-oldu-130100609109"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261208/o-gun-burasi-kapatilsaydi-bugun-umutumuz-olmeyecekti-1110920558.html",
    "https://anlatilaninotesi.com.tr/20261209/zaharova-almanya-ukraynaya-askeri-yardimla-kendisini-ve-abyi-krize-surukluyor-1110920319.html",
    "https://anlatilaninotesi.com.tr/20261209/bartindaki-maden-kazasi-hayatini-kaybeden-isci-sayisi-2-oldu-1110920443.html",
    "https://anlatilaninotesi.com.tr/20261209/bati-medyasi-cia-cin-ile-rekabet-edebilmek-icin-gizli-verileri-abdli-yapay-zeka-sirketleriyle-1110920977.html",
@@ -2687,7 +2686,8 @@
    "https://anlatilaninotesi.com.tr/20261216/ingilterede-abd-askerlerine-yonelik-suclamalar-onlarca-dosya-amerikan-ordusuna-devredildi-1111066151.html",
    "https://anlatilaninotesi.com.tr/20261216/taksilerde-yeni-donem-basliyor-kredi-kartiyla-odemelerde-komisyon-donemi-bitiyor-1111070240.html",
    "https://anlatilaninotesi.com.tr/20261216/malatya-depreminin-ardindan-osman-bektastan-sismik-bosluk-uyarisi-7lik-deprem-uretebilir-1111070584.html",
-   "https://anlatilaninotesi.com.tr/20261216/rusya-ve-ukrayna-en-kapsamli-esir-takasinin-ikinci-asamasini-tamamladi-1111070746.html"
+   "https://anlatilaninotesi.com.tr/20261216/rusya-ve-ukrayna-en-kapsamli-esir-takasinin-ikinci-asamasini-tamamladi-1111070746.html",
+   "https://anlatilaninotesi.com.tr/20261216/avrupada-dogal-gaz-faturalari-yukseliyor-2027de-yeni-rekor-bekleniyor-1111069400.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2799,8 +2799,6 @@
   ]
  },
  "recent_titles": [
-  "trabzonspora fabinhodan iki kötü haber birden",
-  "bursa ve kütahyayı birbirine bağlayan yol dron ile görüntülendi",
   "kadıköyde tartışmalı pozisyonlar hakem penaltı noktasını gösterdi",
   "türkiye ve 7 ülke israilin gazzedeki son hava saldırısını sert kınama geldi",
   "trtden kabakçığın hayatı açıklaması o sahneler hiç yayınlanmadı",
@@ -4298,6 +4296,8 @@
   "65 internet sitesine erişim engeli",
   "sağlık bakanlığına 38 bin personel alınacak işte kadro dağılımı ve başvuru detayları",
   "meslek fabrikası 2026da umut olmaya devam etti 13 bin kişiye eğitim 518 kişiye iş",
-  "rusya ve ukrayna en kapsamlı esir takasının ikinci aşamasını tamamladı"
+  "rusya ve ukrayna en kapsamlı esir takasının ikinci aşamasını tamamladı",
+  "tüketmeyen pişman beynin gücünü ciddi artırıyor eksik etmeyin",
+  "avrupada doğal gaz faturaları yükseliyor 2027de yeni rekor bekleniyor"
  ]
 }
