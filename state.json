@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3684852-kartal-deplasmanda-golculeriyle-uctu",
-   "https://spor.haber7.com/super-lig/haber/3684879-volkan-demirel-galibiyeti-unuttu",
-   "https://spor.haber7.com/super-lig/haber/3684880-super-ligde-kritik-haftanin-ardindan-zirve-alev-aldi",
-   "https://www.haber7.com/guncel/haber/3684881-cumhurbaskani-erdogan-g20-zirvesinde-konusuyor",
-   "https://www.haber7.com/guncel/haber/3684881-erdogandan-g20de-net-mesaj-turkiyesiz-avrupa-ekonomisi-olmaz",
    "https://spor.haber7.com/besiktas/haber/3684882-buna-bir-nokta-koyalim-diyen-vlahovicten-transfer-iddialarina-cevap",
    "https://www.haber7.com/siyaset/haber/3684883-bakan-goktas-yalana-iftiraya-ve-manipulasyona-gecit-vermem",
    "https://spor.haber7.com/besiktas/haber/3684882-net-olarak-soyluyorum-diyen-vlahovicten-transfer-iddialarina-cevap",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3685321-hrant-dink-suikastinda-yeni-rapor-silahi-ogun-samast-ateslememis",
    "https://www.haber7.com/guncel/haber/3685323-sattigi-lahananin-icinden-cikti-3-gundur-sahibini-ariyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685325-fitchten-turkiye-ekonomisi-icin-buyume-uyarisi",
-   "https://www.haber7.com/guncel/haber/3685320-valiler-icin-yeni-donem-bakan-ciftci-duyurdu-1-ocakta-devreye-alinacak"
+   "https://www.haber7.com/guncel/haber/3685320-valiler-icin-yeni-donem-bakan-ciftci-duyurdu-1-ocakta-devreye-alinacak",
+   "https://www.haber7.com/guncel/haber/3685324-g20-zirvesi-sonrasi-israili-f-35-panigi-sardi-turkiyenin-saldirmazlik-rusveti",
+   "https://www.haber7.com/guncel/haber/3685326-4u-doktor-40-supheli-gozaltina-alinmisti-sorusturmasinin-detaylarina-ulasildi",
+   "https://www.haber7.com/dunya/haber/3685328-karar-sonrasi-homurdanan-yunana-abdden-f-35-mesaji",
+   "https://www.haber7.com/dunya/haber/3685327-brezilyada-kontrolunu-kaybeden-motosikletli-kopruden-suya-dustu",
+   "https://www.haber7.com/dunya/haber/3685329-pakistanda-otoyolda-silahli-saldiri-11-olu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2181,7 +2181,6 @@
    "https://www.mynet.com/magazin/18-yildir-mucadele-ediyor-tuba-unsal-hastaligini-acikladi-130100609079"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/lavrov-bati-tek-tarafli-ustunluk-saglamaya-ve-sorunlarini-baskalarinin-sirtindan-cozmeye-calisiyor-1110912108.html",
    "https://anlatilaninotesi.com.tr/20261209/kuantum-sonrasi-sifreleme-dunya-gundeminde-kuantum-bilgisayarlarda-ne-durumdayiz-q-day-ne-zaman-1110889368.html",
    "https://anlatilaninotesi.com.tr/20261209/15-bin-ogretmen-adayi-icin-basvurular-basladi-sartlar-neler-1110909445.html",
    "https://anlatilaninotesi.com.tr/20261209/turkiye-firincilar-federasyonu-baskani-acikladi-ekmek-fiyatlarina-zam-gelecek-mi--1110912331.html",
@@ -2680,7 +2679,8 @@
    "https://anlatilaninotesi.com.tr/20261216/yeni-partili-kayihan-pala-tuberkuloz-daire-baskanliginin-kapatilmasi-veremle-mucadeleyi-zayiflatir-1111060955.html",
    "https://anlatilaninotesi.com.tr/20261216/asgari-ucrette-ucuncu-toplanti-tarihi-belli-oldu-1111061214.html",
    "https://anlatilaninotesi.com.tr/20261216/trump-venezuelanin-petrol-rezervlerini-abdnin-saydi-1111061251.html",
-   "https://anlatilaninotesi.com.tr/20261216/toki-65-ilde-883-arsayi-satisa-cikariyor-yuzde-25-pesinat-48-ay-vade-imkani-1111061773.html"
+   "https://anlatilaninotesi.com.tr/20261216/toki-65-ilde-883-arsayi-satisa-cikariyor-yuzde-25-pesinat-48-ay-vade-imkani-1111061773.html",
+   "https://anlatilaninotesi.com.tr/20261216/emekli-olmak-isteyenler-dikkat-bir-gun-yuzunden-80-bin-lira-daha-fazla-odemek-zorunda-1111061964.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2790,7 +2790,6 @@
   ]
  },
  "recent_titles": [
-  "bursada şelalede mahsur kalan 2 kişi yaralı olarak kurtarıldı",
   "eskiden ilçeydiler şimdi plaka kodları var işte türkiyede il statüsüne geçen 14 yer",
   "muğlada çayda erkek cesedi bulundu",
   "mecliste secde tartışması özlem zengin dem partili vekile sert çıkıştı",
@@ -4289,6 +4288,7 @@
   "valiler için yeni dönem bakan çiftçi duyurdu 1 ocakta devreye alınacak",
   "karar sonrası homurdanan yunana abdden f35 mesajı",
   "brezilyada kontrolünü kaybeden motosikletli köprüden suya düştü",
-  "pakistanda otoyolda silahlı saldırı 11 ölü"
+  "pakistanda otoyolda silahlı saldırı 11 ölü",
+  "emekli olmak isteyenler dikkat bir gün yüzünden 80 bin lira daha fazla ödemek zorunda kalabilirsiniz"
  ]
 }
