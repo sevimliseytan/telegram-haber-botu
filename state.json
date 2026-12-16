@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3684949-160-milyar-dolara-sahip-buffettin-vasiyeti-ortaya-cikti-servet-birakmis",
-   "https://www.haber7.com/dunya/haber/3684949-160-milyar-dolara-sahip-buffettin-vasiyeti-ortaya-cikti-sadece-yuzde-1i-ailesine",
-   "https://www.haber7.com/dunya/haber/3684948-deasin-ele-baslarindan-suleyman-akkal-rakkada-yakalandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3684950-borsa-gune-dususle-basladi",
-   "https://www.haber7.com/siyaset/haber/3684952-ucumdan-erdoganin-adayligina-iliskin-net-mesaj-secim-icin-tarih-verdi",
-   "https://www.haber7.com/otomobil/haber/3684951-tsof-app-plakalar-ucretsiz-degisim-kapsaminda-degil",
    "https://www.haber7.com/guncel/haber/3684953-ana-yolda-esek-yarisi-surucunun-anlatimi-guldurdu",
    "https://www.haber7.com/guncel/haber/3684954-9-ilde-vatandaslik-dolandiriciligi-operasyonu-31-gozalti",
    "https://www.haber7.com/guncel/haber/3684955-adanada-dehset-alkol-almasina-izin-vermeyen-esini-ve-kendini-vurdu-1-olu",
@@ -1391,7 +1385,13 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685388-thy-9uncu-ozel-yolcu-salonunu-hong-kongda-acti",
    "https://www.haber7.com/teknoloji/haber/3685390-metaya-dolandiricilik-ve-istismar-davasi",
    "https://www.haber7.com/guncel/haber/3685389-istanbulda-2-katli-binada-korkutan-yangin",
-   "https://www.haber7.com/egitim/haber/3685392-universite-siralarindan-haber-merkezine-bik-ve-omuden-is-birligi"
+   "https://www.haber7.com/egitim/haber/3685392-universite-siralarindan-haber-merkezine-bik-ve-omuden-is-birligi",
+   "https://www.haber7.com/dunya/haber/3685391-pezeskiyan-abd-artik-hazir-diyerek-duyurdu",
+   "https://www.haber7.com/guncel/haber/3685393-ev-sahibi-olma-hayali-dolandiricilikla-bitti-sazan-sarmali-ile-400-bin-lirasini-aldilar",
+   "https://www.haber7.com/guncel/haber/3685394-istanbul-otogarinda-hareketli-saatler-yolcusuz-otobusten-435-bin-hap-cikti",
+   "https://www.haber7.com/dunya/haber/3685396-kazakistanin-35-yas-gunu",
+   "https://www.haber7.com/guncel/haber/3685395-mardinde-motosiklet-ile-hafif-ticari-arac-carpisti-2-olu-2-yarali",
+   "https://www.haber7.com/3sayfa/haber/3685397-elazigda-istinat-duvari-coktu-facianin-esiginden-donuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2187,7 +2187,6 @@
    "https://www.mynet.com/magazin/muge-anli-daki-sapik-sinan-aylar-sonra-ortaya-cikti-tepki-cekti-130100609103"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/evinin-camina-kar-topu-geldi-camdan-atladi-ve-cocuklari-darbetti-gozaltina-alinan-kisi-adli-1110916291.html",
    "https://anlatilaninotesi.com.tr/20261209/82-yasindaki-kadini-polisiz-diye-kandirdilar-3-kilo-altinini-aldilar--1110916531.html",
    "https://anlatilaninotesi.com.tr/20261209/formula-1de-2027-yaris-saatleri-aciklandi-turkiye-gpsi-ne-zaman-1110918743.html",
    "https://anlatilaninotesi.com.tr/20261209/istanbulda-bina-coktu-iceride-mahsur-kalanlar-oldugu-belirtiliyor-1110918880.html",
@@ -2686,7 +2685,8 @@
    "https://anlatilaninotesi.com.tr/20261216/malatyada-47-buyuklugunde-deprem-1111067445.html",
    "https://anlatilaninotesi.com.tr/20261216/turkiye-kubadan-elini-ayagini-cekti-surgun-iddialari-reddedilmeliydi-1111067746.html",
    "https://anlatilaninotesi.com.tr/20261216/siyasi-partilere-hazine-yardiminda-yuzde-44-artis-1111067980.html",
-   "https://anlatilaninotesi.com.tr/20261216/arca-corum-fkda-burak-yilmaz-ile-yollar-ayrildi-1111068387.html"
+   "https://anlatilaninotesi.com.tr/20261216/arca-corum-fkda-burak-yilmaz-ile-yollar-ayrildi-1111068387.html",
+   "https://anlatilaninotesi.com.tr/20261216/hrant-dink-cinayetiyle-ilgili-yeni-iddia-ogun-samast-cinayeti-tek-basina-islemedi-1111068780.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2798,10 +2798,6 @@
   ]
  },
  "recent_titles": [
-  "inter torino engelini aşamadı",
-  "ak partili adem yıldırımdan yeni partiye tepki listeyi açıkladı",
-  "beşiktaş ilbankı mağlup etti",
-  "türkiyeye soğuk ve yağışlı hava geliyor meteoroloji uzmanı gün gün açıkladı",
   "muhammed salah fenerbahçe maçını da boş geçmedi",
   "kadıköyde var devrede fenerbahçe penaltı kaçırdı",
   "kadıköyde var devrede hakem penaltı noktasını gösterdi",
@@ -4297,6 +4293,10 @@
   "ev sahibi olma hayali dolandırıcılıkla bitti sazan sarmalı ile 400 bin lirasını aldılar",
   "istanbul otogarında hareketli saatler yolcusuz otobüsten 435 bin hap çıktı",
   "kazakistanın 35 yaş günü",
-  "mardinde motosiklet ile hafif ticari araç çarpıştı 2 ölü 2 yaralı"
+  "mardinde motosiklet ile hafif ticari araç çarpıştı 2 ölü 2 yaralı",
+  "elazığda istinat duvarı çöktü facianın eşiğinden dönüldü",
+  "made in eu krizinde türkiyenin yol haritası diplomasi hukuk ve b planı devrede",
+  "otogar esnafı zorda ibbye tepkiler büyük",
+  "hrant dink cinayetiyle ilgili yeni iddia ogün samast cinayeti tek başına işlemedi"
  ]
 }
