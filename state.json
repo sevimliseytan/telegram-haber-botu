@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3684895-balikesirde-jandarmadan-bag-evine-kacak-tutun-baskini-binlerce-makaron-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3684896-eski-esini-bicaklayarak-oldurdu",
    "https://www.haber7.com/guncel/haber/3684897-cumhurbaskani-erdogan-ford-motor-company-ceosu-farleyi-kabul-etti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3684898-hull-city-tottenhami-devirdi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685347-made-in-eu-erteledi-turkiye-icin-belirsizlik-suruyor-gozler-17-aralikta",
    "https://ekonomi.haber7.com/ekonomi/haber/3685346-otomotiv-devinden-kritik-karar-italyadaki-fabrikada-uretim-duracak",
    "https://www.haber7.com/guncel/haber/3685348-chpdeki-para-sayma-goruntulerine-iliskin-davada-yeni-gelisme",
-   "https://spor.haber7.com/trabzonspor/haber/3685349-mohamed-salah-yok-iste-trabzonsporun-kamp-kadrosu"
+   "https://spor.haber7.com/trabzonspor/haber/3685349-mohamed-salah-yok-iste-trabzonsporun-kamp-kadrosu",
+   "https://www.haber7.com/kultur/haber/3685351-bakan-ersoy-ilk-kez-duyurdu-istanbulda-uluslararasi-dizi-ve-film-fuari-basliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2183,7 +2183,6 @@
    "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/istanbul-canakkale-arasi-2-saate-dusecek-bakan-uraloglu-yeni-otoyolun-detaylarini-acikladi-1110912931.html",
    "https://anlatilaninotesi.com.tr/20261209/pendikte-kaldirimdaki-kediye-tekme-atan-kisi-yakalandi--1110913549.html",
    "https://anlatilaninotesi.com.tr/20261209/abd-kongresi-raporu-cia-havana-sendromu-magdurlarindaki-beyin-hasarini-ortbas-etti-1110913680.html",
    "https://anlatilaninotesi.com.tr/20261209/bekir-bozdaga-son-veda-cumhurbaskani-erdogan-cenazede-gozyaslarini-tutamadi-1110914333.html",
@@ -2682,7 +2681,8 @@
    "https://anlatilaninotesi.com.tr/20261216/istanbulda-hava-kirliligi-artti-en-kirli-ve-en-temiz-havanin-oldugu-bolgeler-belli-oldu-1111062334.html",
    "https://anlatilaninotesi.com.tr/20261216/restoranda-39-kisi-dogal-gazdan-hastanelik-oldu-2-kisinin-durumu-agir-1111062605.html",
    "https://anlatilaninotesi.com.tr/20261215/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-965-asker-kaybetti-1111062734.html",
-   "https://anlatilaninotesi.com.tr/20261216/unlu-oyuncu-tuba-unsal-ciddi-diyerek-hastaligini-acikladi-18-yildir-mucadele-ediyorum-1111062854.html"
+   "https://anlatilaninotesi.com.tr/20261216/unlu-oyuncu-tuba-unsal-ciddi-diyerek-hastaligini-acikladi-18-yildir-mucadele-ediyorum-1111062854.html",
+   "https://anlatilaninotesi.com.tr/20261216/kim-jong-un-cin-sinirinda-gida-fabrikasi-ve-eglence-kompleksi-acti-1111063330.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2792,11 +2792,6 @@
   ]
  },
  "recent_titles": [
-  "endonezyada askeri helikopter düştü 6 ölü 1 yaralı",
-  "iyi partili selçuk türkoğlu meclisteki konuşmasının ardından kalp spazmı geçirdi",
-  "selçuk inan türkiye kupasında amacımız kupayı kazanmak",
-  "erzincanda yasak avlanarak 3 yaban keçisini vuran 10 kişiye rekor ceza verildi",
-  "orduda ayağı kırılan muhtar konuştu",
   "orduda yüksekten düşen kişiyi tutmaya çalışan muhtarın ayağı kırıldı",
   "özgür özelden besim dutlulu açıklaması görüştüm deyip kararını duyurdu",
   "iyi parti bursa milletvekili türkoğlu tbmmde kalp spazmı geçirdi",
@@ -4291,6 +4286,11 @@
   "chpdeki para sayma görüntülerine ilişkin davada yeni gelişme",
   "ünlü oyuncu tuba ünsal ciddi diyerek hastalığını açıkladı 18 yıldır mücadele ediyorum",
   "mohamed salah yok işte trabzonsporun kamp kadrosu",
-  "spor yaparken villasına girdiler ünlü fenomeni ve ailesi kelepçeyle bağladılar"
+  "spor yaparken villasına girdiler ünlü fenomeni ve ailesi kelepçeyle bağladılar",
+  "bakan ersoy ilk kez duyurdu istanbulda uluslararası dizi ve film fuarı başlıyor",
+  "böyle bahtsızlık görülmedi 3 kez isabet ettiyapay zeka katrilyonda bir ihtimal verdi",
+  "kar kalınlığı 1 metreyi aştı köylüler su için yola düştü",
+  "japonyada dış ticaret açığı beklentilerin üzerine çıktı",
+  "kim jongun çin sınırında gıda fabrikası ve eğlence kompleksi açtı"
  ]
 }
