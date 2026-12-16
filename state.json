@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684836-vali-yardimcisi-tugce-orhandan-torpil-iddialarina-yanit",
-   "https://www.haber7.com/siyaset/haber/3684837-erdogan-trump-gorusmesi-oncesi-kritik-degerlendirme-surpriz-gelismeler-olabilir",
-   "https://www.haber7.com/dunya/haber/3684839-irak-kuveyt-hattinda-onemli-temas-zeydi-kuveyt-emiri-seyh-es-sabah-ile-gorustu",
-   "https://spor.haber7.com/ikinci-lig/haber/3684840-futbolcular-isyan-bayragini-cekti-kulube-ihtarname-gonderdiler",
-   "https://www.haber7.com/siyaset/haber/3684828-yeni-parti-mykda-ekrem-imamoglu-kavgasi-diploma-istifa-ve-manisa-gerilimi",
-   "https://www.haber7.com/guncel/haber/3684841-icisleri-bakanligi-sindirgi-belediyesine-sorusturma-izni-verdi",
    "https://www.haber7.com/guncel/haber/3684842-milli-insansiz-savas-ucagi-kizilelma-gokyuzunde-sinirlari-zorluyor",
    "https://www.haber7.com/dunya/haber/3684838-israilli-bir-adam-atinada-38-bin-euroya-aldigi-evin-yasli-kiracisini-kapi-onune-koydu",
    "https://www.haber7.com/ordu/3684843-orduda-28inci-denemede-ehliyet-almaya-hak-kazandi-mutlulugu-gorulmeye-deger",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3685279-fotograflar-turkiyeden-geminid-meteor-yagmuru-goruntulendi",
    "https://www.haber7.com/guncel/haber/3685281-disi-atin-pesine-dustu-iki-yayla-arasinda-firari-oldu-21inci-denemede-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685282-borsa-gune-yukselisle-basladi",
-   "https://www.haber7.com/dunya/haber/3685283-avustralyada-akilalmaz-anlar-anne-ve-cocugun-trenle-burun-buruna-geldigi-an-kamerada"
+   "https://www.haber7.com/dunya/haber/3685283-avustralyada-akilalmaz-anlar-anne-ve-cocugun-trenle-burun-buruna-geldigi-an-kamerada",
+   "https://spor.haber7.com/galatasaray/haber/3685284-leroy-sane-galatasaray-camiasinin-gonlunu-fethetti-planlar-iptal",
+   "https://www.haber7.com/guncel/haber/3685286-diyarbakirda-sis-alarmi-ucak-seferleri-iptal-edildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685285-bakan-uraloglu-acikladi-ankara-nigde-otoyolu-6-yasinda",
+   "https://www.haber7.com/yasam/haber/3683425-kabuguyla-yiyin-kanserin-onune-geciyor-bagisikligi-kuvvetlendiriyor",
+   "https://www.haber7.com/adana/3685287-adanada-14-yasindaki-zeynepten-bir-haftadir-haber-yok",
+   "https://www.haber7.com/dunya/haber/3685289-miamide-sosyal-medya-mesaisi-pasinyan-dikkatleri-uzerine-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2176,10 +2176,10 @@
    "https://www.mynet.com/magazin/sener-usumezsoy-odul-torenine-damga-vurdu-bir-kez-daha-soyundu-130100609064",
    "https://www.mynet.com/magazin/kizilcik-serbeti-151-bolum-2-fragman-izle-boyle-ters-kose-gormemistim-130100609067",
    "https://www.mynet.com/magazin/kurtlar-vadisi-nin-deli-hikmet-i-ve-husnu-su-gozaltina-alindi-130100609070",
-   "https://www.mynet.com/magazin/estetikleriyle-gundemdeydi-ebru-gundes-ev-haliyle-begeni-topladi-130100609073"
+   "https://www.mynet.com/magazin/estetikleriyle-gundemdeydi-ebru-gundes-ev-haliyle-begeni-topladi-130100609073",
+   "https://www.mynet.com/magazin/vasiyetini-hazirladi-lale-belkis-miras-yuzunden-yegenlerini-sildi-130100609076"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/rusya-savunma-bakanligi-ukrayna-ordusu-son-24-saatte-1050den-fazla-asker-kaybetti-1110909937.html",
    "https://anlatilaninotesi.com.tr/20261209/son-dakika-haberleri-israil-meclisi-netanyahunun-yargi-duzenlemesinin-kilit-ayagini-iptal-etti-1110909594.html",
    "https://anlatilaninotesi.com.tr/20261209/unlu-yapimci-necati-akpinara-veda-yilmaz-erdogan-vasiyetini-okudu-gozyaslarini-tutamadi--1110911122.html",
    "https://anlatilaninotesi.com.tr/20261209/asgari-ucret-zamminda-ikinci-toplanti-tarihi-belli-oldu-1110911304.html",
@@ -2678,7 +2678,8 @@
    "https://anlatilaninotesi.com.tr/20261216/trabzonsporda-salahtan-kotu-haber-iki-kritik-maci-kaciracak-1111059757.html",
    "https://anlatilaninotesi.com.tr/20261216/spkdan-3-yatirim-fonunun-tasfiyesine-izin-ve-iki-yatirimciya-islem-yasagi-1111060141.html",
    "https://anlatilaninotesi.com.tr/20261216/kasif-kozinoglu-sorusturmasinda-sicak-gelisme-2-oyuncuya-gozalti-karari-1111060418.html",
-   "https://anlatilaninotesi.com.tr/20261216/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti-1111060650.html"
+   "https://anlatilaninotesi.com.tr/20261216/tcmb-kredi-ve-kmh-limit-buyumesine-dayali-zorunlu-karsilik-uygulamalarinin-suresini-uzatti-1111060650.html",
+   "https://anlatilaninotesi.com.tr/20261216/yeni-partili-kayihan-pala-tuberkuloz-daire-baskanliginin-kapatilmasi-veremle-mucadeleyi-zayiflatir-1111060955.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2788,11 +2789,6 @@
   ]
  },
  "recent_titles": [
-  "ekimde doğalgaz ithalatı geriledi",
-  "koltuk altından iple bağlandığı iddiaları sonrası valilik harekete geçti inceleme başlatıldı",
-  "fenerbahçe kuzeyboru deplasmanında kazandı",
-  "irem derici 20 yıllık dostu enis arıkanı neden sildiğini açıkladı",
-  "süleyman sebanın mirası ölümsüzleşti rahmi koça büyük onur",
   "thyden zemzem suyu taşıma hakkına ilişkin açıklama",
   "iğdırda bir şahıs park halindeki araçta ölü bulundu",
   "gazzede israil saldırısında hayatını kaybeden annenin karnındaki bebek acil ameliyatla kurtarıldı",
@@ -4287,6 +4283,11 @@
   "bakan uraloğlu açıkladı ankaraniğde otoyolu 6 yaşında",
   "kabuğuyla yiyin kanserin önüne geçiyor bağışıklığı kuvvetlendiriyor",
   "adanada 14 yaşındaki zeynepten bir haftadır haber yok",
-  "bakan bolattan reel sektöre sağlanacak 2 milyar avroluk finansmana ilişkin değerlendirme"
+  "bakan bolattan reel sektöre sağlanacak 2 milyar avroluk finansmana ilişkin değerlendirme",
+  "miamide sosyal medya mesaisi paşinyan dikkatleri üzerine çekti",
+  "çinde hatalı sollama can aldı 1 ölü",
+  "yeni nesil yazar kasalarda yeni dönem 1 ocak 2027de zorunlu oluyor",
+  "vasiyetini hazırladı lale belkıs miras yüzünden yeğenlerini sildi",
+  "yeni partili kayıhan pala tüberküloz daire başkanlığının kapatılması veremle mücadeleyi zayıflatır"
  ]
 }
