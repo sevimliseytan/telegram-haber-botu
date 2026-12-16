@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3684911-altin-gune-hareketli-basladi-fiyatlar-bir-anda-degisti-petrolde-sert-dusus",
-   "https://www.haber7.com/guncel/haber/3684914-yeni-nesil-silahli-suc-orgutlerine-operasyon-17-supheli-yakalandi",
    "https://www.haber7.com/seyahat/haber/3684915-beyaz-ortunun-ortasindaki-zumrut-amasyanin-dogal-guzellikleri-hayran-birakiyor",
    "https://www.haber7.com/guncel/haber/3684919-miamide-trump-erdogan-bulusmasindan-hangi-sonuc-cikti",
    "https://www.haber7.com/yasam/haber/3684920-ibana-para-gonderirken-bunlari-yazan-yandi-faturasi-pahaliya-patliyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/medya/haber/3685363-gelinde-hancer-sessiz-kalmiyor-irem-intikam-icin-ne-yapacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685339-samed-agirbas-geri-donusum-iscilerinin-emegi-sifir-atik-hareketinin-en-kiymetli-unsurlarindan-biri",
    "https://ekonomi.haber7.com/ekonomi/haber/3685364-turkiye-ile-arnavutluk-arasinda-2-milyar-dolarlik-ticaret-hedefi",
-   "https://www.haber7.com/guncel/haber/3685359-son-dakikaantalya-valisi-duyurdu-rus-yolcu-ucaginda-bomba-ihbari-asilsiz"
+   "https://www.haber7.com/guncel/haber/3685359-son-dakikaantalya-valisi-duyurdu-rus-yolcu-ucaginda-bomba-ihbari-asilsiz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685282-borsa-gunun-ilk-yarisinda-negatif-seyretti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685365-gelir-idaresi-baskanligi-vergi-borclularini-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2183,7 +2183,6 @@
    "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/hindistanda-nipah-virusu-salgini-400den-fazla-kisi-karantinaya-alindi-1110911875.html",
    "https://anlatilaninotesi.com.tr/20261209/emekli-maasina-uc-kalemde-zam-formulu-masada-1110915098.html",
    "https://anlatilaninotesi.com.tr/20261209/kremlin-teyit-etti-usakov-8-aralikta-witkoff-ve-kushner-ile-gorustu-1110915852.html",
    "https://anlatilaninotesi.com.tr/20261209/dursun-ozbekten-aek-galatasaray-macindaki-hakem-kararlarina-ve-olaylara-tepki-icinden-cikilmaz-bir-1110916156.html",
@@ -2682,7 +2681,8 @@
    "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-ukrayna-ordusunun-418-ihasi-dusuruldu-1111065152.html",
    "https://anlatilaninotesi.com.tr/20261216/dogal-gazda-kademeli-tarife-sisteminde-en-cok-merak-edilen-10-soru-ve-10-yanit-1111063708.html",
    "https://anlatilaninotesi.com.tr/20261216/hollanda-basini-avrupali-istihbarat-servisleri-rusyaya-karsi-gizli-sabotaj-agi-kurdu-1111064315.html",
-   "https://anlatilaninotesi.com.tr/20261216/rusya-ile-ukrayna-arasinda-simdiye-kadarki-en-kapsamli-savas-esiri-takasi-basladi-1111065633.html"
+   "https://anlatilaninotesi.com.tr/20261216/rusya-ile-ukrayna-arasinda-simdiye-kadarki-en-kapsamli-savas-esiri-takasi-basladi-1111065633.html",
+   "https://anlatilaninotesi.com.tr/20261216/kremlin-kushner-ve-witkoffun-moskovaya-gelmesini-simdilik-beklemiyoruz-1111065775.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2793,10 +2793,6 @@
   ]
  },
  "recent_titles": [
-  "iran dışişleri bakanı abdnin başarısızlığı sorunların askeri çözümü olmadığını kanıtladı",
-  "dereye düşen 2 kardeş için arama çalışması başlatıldı",
-  "karabükte offroad yapan sürücü kar kalınlığı boyuyla ölçtü",
-  "komandolar zorlu kış şartlarına daima hazır",
   "belgraddaki patlama sonrası vatandaşlara acil uyarı mesajı",
   "tezgahlarda palamut yerini istavrite bıraktı",
   "ankarada ava çıktığı arkadaşını kazara vurdu",
@@ -4292,6 +4288,10 @@
   "samed ağırbaş geri dönüşüm işçilerinin emeği sıfır atık hareketinin en kıymetli unsurlarından biri",
   "türkiye ile arnavutluk arasında 2 milyar dolarlık ticaret hedefi",
   "rusya ile ukrayna arasında şimdiye kadarki en kapsamlı savaş esiri takası başladı",
-  "son dakikaantalya valisi duyurdu rus yolcu uçağında bomba ihbarı asılsız"
+  "son dakikaantalya valisi duyurdu rus yolcu uçağında bomba ihbarı asılsız",
+  "gelir idaresi başkanlığı vergi borçlularını açıkladı",
+  "fenerbahçeden 120 yılına özel forma arma detayı ve fiyatı dikkat çekti",
+  "kremlin kushner ve witkoffun moskovaya gelmesini şimdilik beklemiyoruz",
+  "palandökende kar kalınlığı 157 santimetreye ulaştı"
  ]
 }
