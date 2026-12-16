@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684903-duzcede-52-bin-500-metrelik-hat-dosendi",
-   "https://www.haber7.com/guncel/haber/3684905-balkondan-gizlice-eve-giren-abla-kiz-kardesini-bicakladi",
-   "https://www.haber7.com/guncel/haber/3684904-abdde-gundem-baskan-erdogan-buyuk-yanki-uyandirdi-dunya-bu-kareyi-konusuyor",
    "https://www.haber7.com/otomobil/haber/3684906-arac-sahipleri-dikkat-resmi-gazetede-yayimlandi-yuzde-20-indirim-firsati",
    "https://www.haber7.com/guncel/haber/3684907-g20-liderleri-ve-esleri-aksam-yemeginde-bulustu",
    "https://www.haber7.com/dunya/haber/3684908-kolombiya-2-ulkeyle-iliskilerini-resmen-kesti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3685354-kosta-rikada-freni-bosalan-tir-dehset-sacti-13-yarali",
    "https://www.haber7.com/medya/haber/3685355-kalbim-sana-emanette-raja-babasini-kaybediyor-kendisini-affedebilecek-mi",
    "https://www.haber7.com/guncel/haber/3685356-ozgur-ozel-yine-alay-konusu-oldu-papagana-yeni-parti-dedirtmeye-calisti",
-   "https://spor.haber7.com/trabzonspor/haber/3685357-trabzonspordan-mohamed-salah-ve-fabinho-icin-sakatlik-aciklamasi"
+   "https://spor.haber7.com/trabzonspor/haber/3685357-trabzonspordan-mohamed-salah-ve-fabinho-icin-sakatlik-aciklamasi",
+   "https://www.haber7.com/medya/haber/3685358-bilmezler-ki-kalbimdesinde-nisan-toreninde-yanlis-anlasilma-neler-olacak",
+   "https://www.haber7.com/guncel/haber/3685359-son-dakikarus-ucagina-havada-bomba-ihbari",
+   "https://www.haber7.com/guncel/haber/3685360-5-kisi-hayatini-kaybetmisti-maltepedeki-bina-faciasinda-istenen-cezalar-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2792,7 +2792,6 @@
   ]
  },
  "recent_titles": [
-  "adanada yıkılan binaların seramiklerini söküp satıyor",
   "sakaryada karla kaplı yolda heyelan iki mahallenin ilçe merkeziyle bağı koptu",
   "liseli gençler tiktoka video atmak için camiye saygısızlık yaptı",
   "samsundaki ölümlü motosiklet kazasında araç sürücüsü tutuklandı",
@@ -4291,6 +4290,7 @@
   "trabzonspordan mohamed salah ve fabinho için sakatlık açıklaması",
   "bilmezler ki kalbimdesinde nişan töreninde yanlış anlaşılma neler olacak",
   "son dakikarus uçağına havada bomba ihbarı",
-  "maltepede 5 kişinin hayatını kaybettiği bina faciasında istenen cezalar belli oldu"
+  "maltepede 5 kişinin hayatını kaybettiği bina faciasında istenen cezalar belli oldu",
+  "5 kişi hayatını kaybetmişti maltepedeki bina faciasında istenen cezalar belli oldu"
  ]
 }
