@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3684891-bursada-asansor-bosluguna-dusen-isci-agir-yaralandi",
-   "https://spor.haber7.com/besiktas/haber/3684892-tiago-djalo-daha-iyi-olmayi-hedefliyoruz",
-   "https://www.haber7.com/guncel/haber/3684893-sariyerde-3-katli-ahsap-binada-yangin",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3684894-kenan-yildiz-103-gun-sonra-ilk-kez-ciktigi-macta-soku-yasadi",
    "https://www.haber7.com/3sayfa/haber/3684895-balikesirde-jandarmadan-bag-evine-kacak-tutun-baskini-binlerce-makaron-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3684896-eski-esini-bicaklayarak-oldurdu",
    "https://www.haber7.com/guncel/haber/3684897-cumhurbaskani-erdogan-ford-motor-company-ceosu-farleyi-kabul-etti",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3685338-netanyahu-ve-ailesini-olum-korkusu-sardi-evi-ve-korumalari-elinden-alinacak",
    "https://www.haber7.com/guncel/haber/3685344-turk-dunyasinda-dil-birligi-icin-yeni-adim",
    "https://www.haber7.com/guncel/haber/3685345-cuneyt-ozdemirden-hatay-cikisi-gercekten-ben-inanamiyorum",
-   "https://www.haber7.com/dunya/haber/3685328-karar-sonrasi-soke-olan-yunana-abdden-bir-turkiye-tokadi-daha"
+   "https://www.haber7.com/dunya/haber/3685328-karar-sonrasi-soke-olan-yunana-abdden-bir-turkiye-tokadi-daha",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685347-made-in-eu-erteledi-turkiye-icin-belirsizlik-suruyor-gozler-17-aralikta",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685346-otomotiv-devinden-kritik-karar-italyadaki-fabrikada-uretim-duracak",
+   "https://www.haber7.com/guncel/haber/3685348-chpdeki-para-sayma-goruntulerine-iliskin-davada-yeni-gelisme",
+   "https://spor.haber7.com/trabzonspor/haber/3685349-mohamed-salah-yok-iste-trabzonsporun-kamp-kadrosu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2179,7 +2179,8 @@
    "https://www.mynet.com/magazin/estetikleriyle-gundemdeydi-ebru-gundes-ev-haliyle-begeni-topladi-130100609073",
    "https://www.mynet.com/magazin/vasiyetini-hazirladi-lale-belkis-miras-yuzunden-yegenlerini-sildi-130100609076",
    "https://www.mynet.com/magazin/18-yildir-mucadele-ediyor-tuba-unsal-hastaligini-acikladi-130100609079",
-   "https://www.mynet.com/magazin/gamze-ozcelik-hastanelik-oldu-yeniden-korona-testi-verdi-130100609085"
+   "https://www.mynet.com/magazin/gamze-ozcelik-hastanelik-oldu-yeniden-korona-testi-verdi-130100609085",
+   "https://www.mynet.com/magazin/spor-yaparken-villasina-girdiler-unlu-fenomeni-ve-ailesi-kelepceyle-bagladilar-130100609088"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261209/istanbul-canakkale-arasi-2-saate-dusecek-bakan-uraloglu-yeni-otoyolun-detaylarini-acikladi-1110912931.html",
@@ -2791,8 +2792,6 @@
   ]
  },
  "recent_titles": [
-  "lazio derbide romayı yıktı",
-  "sakaryada sis ile kar buluşunca ortaya güzel manzaralar çıktı",
   "endonezyada askeri helikopter düştü 6 ölü 1 yaralı",
   "iyi partili selçuk türkoğlu meclisteki konuşmasının ardından kalp spazmı geçirdi",
   "selçuk inan türkiye kupasında amacımız kupayı kazanmak",
@@ -4290,6 +4289,8 @@
   "otomotiv devinden kritik karar italyadaki fabrikada üretim duracak",
   "karar sonrası şoke olan yunana abdden bir türkiye tokadı daha",
   "chpdeki para sayma görüntülerine ilişkin davada yeni gelişme",
-  "ünlü oyuncu tuba ünsal ciddi diyerek hastalığını açıkladı 18 yıldır mücadele ediyorum"
+  "ünlü oyuncu tuba ünsal ciddi diyerek hastalığını açıkladı 18 yıldır mücadele ediyorum",
+  "mohamed salah yok işte trabzonsporun kamp kadrosu",
+  "spor yaparken villasına girdiler ünlü fenomeni ve ailesi kelepçeyle bağladılar"
  ]
 }
