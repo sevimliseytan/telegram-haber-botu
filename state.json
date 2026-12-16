@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685023-500-milyar-dolarlik-anlasma-yaptigi-lidere-sok-cikis-trump-halinin-derdine-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685022-seddk-sigortacilik-sektorunde-yeni-duzenlemer-yapti",
    "https://www.haber7.com/guncel/haber/3685025-sivasta-yerlesim-yerlerine-kadar-indiler-vatandaslar-diken-ustunde",
    "https://www.haber7.com/guncel/haber/3685030-kanal-7-medya-grubundan-suriyeye-anlamli-ziyaret",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685478-gaziantepin-lezzet-mirasi-uluslararasi-basarilarla-taclandi",
    "https://www.haber7.com/otomobil/haber/3685479-avrupanin-4-buyuk-otomotiv-devinden-made-in-eu-uyarisi-tam-tersi-sonuclari-olabilir",
    "https://www.haber7.com/yasam/haber/3684961-dogal-gaz-faturasini-artiran-hata-evinde-koltugu-boyle-duran-daha-fazla-oduyor",
-   "https://www.haber7.com/guncel/haber/3685480-terkos-golunden-9-gun-sonra-aci-haber-enes-selimin-cansiz-bedeni-bulundu"
+   "https://www.haber7.com/guncel/haber/3685480-terkos-golunden-9-gun-sonra-aci-haber-enes-selimin-cansiz-bedeni-bulundu",
+   "https://www.haber7.com/guncel/haber/3685481-karla-kapli-yolda-kayan-minibus-yayalara-daldi-2-kadin-son-anda-kurtuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2188,7 +2188,6 @@
    "https://www.mynet.com/magazin/tuzlu-kahve-ye-gokhan-geliyor-serkan-keskin-projeye-dahil-oldu-130100609109"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261209/fosil-yakit-kaynakli-karbon-saliminda-rekor-35-milyar-tona-ulasti-1110921303.html",
    "https://anlatilaninotesi.com.tr/20261209/dsoden-sitma-aciklamasi-vaka-sayisi-287-milyona-ulasti-1110921621.html",
    "https://anlatilaninotesi.com.tr/20261209/savunma-analisti-dr-erturk-mi-8-helikopteri-operasyonu-rusya-icin-basari-ukrayna-icin-kayiptir-1110923522.html",
    "https://anlatilaninotesi.com.tr/20261209/ukrayna-ordusu-taganroga-fuzelerle-saldirdi-8-kisi-hayatini-kaybetti-1110923671.html",
@@ -2687,7 +2686,8 @@
    "https://anlatilaninotesi.com.tr/20261216/balikesirin-sindirgi-ilcesinde-4-buyuklugunde-deprem-1111074475.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-karadenizde-ukraynaya-askeri-yuk-tasiyan-gemi-vuruldu-1111074606.html",
    "https://anlatilaninotesi.com.tr/20261216/israil-ordusu-guney-suriyedeki-bir-bm-tesisine-ates-acti-israil-basinina-gore-can-kayiplari-var-1111074978.html",
-   "https://anlatilaninotesi.com.tr/20261216/merkel-merzin-ukrayna-politikasini-basarisizlik-olarak-nitelendiriyor-1111075152.html"
+   "https://anlatilaninotesi.com.tr/20261216/merkel-merzin-ukrayna-politikasini-basarisizlik-olarak-nitelendiriyor-1111075152.html",
+   "https://anlatilaninotesi.com.tr/20261216/almanyanin-gaz-depolari-bosaliyor-2011den-bu-yana-en-dusuk-seviye-1111074786.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2801,10 +2801,6 @@
   ]
  },
  "recent_titles": [
-  "gaziantep icra dairesi müdürlüğü",
-  "kastamonu 1 asliye hukuk mahkemesi",
-  "kayseri 16 asliye ceza mahkemesi hakimliği",
-  "samsun 2 sulh hukuk mahkemesi",
   "beykoz aile mahkemesi",
   "ankara 27 sulh hukuk mahkemesi",
   "denizli 4 sulh hukuk mahkemesi satış memurluğu",
@@ -4300,6 +4296,10 @@
   "antonio guterres yüreği buruk bırakıyor",
   "gaziantepin lezzet mirası uluslararası başarılarla taçlandı",
   "avrupanın 4 büyük otomotiv devinden made in eu uyarısı tam tersi sonuçları olabilir",
-  "terkos gölünden 9 gün sonra acı haber enes selimin cansız bedeni bulundu"
+  "terkos gölünden 9 gün sonra acı haber enes selimin cansız bedeni bulundu",
+  "karla kaplı yolda kayan minibüs yayalara daldı 2 kadın son anda kurtuldu",
+  "emine erdoğandan g20 paylaşımı dünya barışına hizmet etmesini temenni ediyorum",
+  "almanyanın gaz depoları boşalıyor 2011den bu yana en düşük seviye",
+  "içişleri bakan yardımcısı yiğitbaşı kadesten yapılan ihbara ortalama ulaşma süresi 67 dakika"
  ]
 }
