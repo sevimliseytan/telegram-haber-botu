@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685268-restoranda-gaz-zehirlenmesi-suphesi-23-kisi-hastaneye-kaldirildi-1inin-durumu-agir",
    "https://ekonomi.haber7.com/ekonomi/haber/3685271-spkden-yatirim-fonlarina-iliskin-rehberde-yeni-duzenleme",
    "https://www.haber7.com/guncel/haber/3685270-12-yilda-3-kez-yorgun-mermiyle-vuruldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685272-abdden-gelen-veri-emtiayi-vurdu-gumus-42-dolar-sinirinda-tutunmaya-calisiyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685717-turkiye-arnavutluk-arasinda-imzalar-atildi",
    "https://www.haber7.com/3sayfa/haber/3685718-adanada-yedek-parca-deposunda-yangin-11-isci-hastaneye-kaldirildi",
    "https://spor.haber7.com/ikinci-lig/haber/3685719-1-ligde-haftanin-hakemleri-aciklandi",
-   "https://www.haber7.com/guncel/haber/3685721-hasta-tasiyan-ambulans-kaza-yapti-yaralilar-var"
+   "https://www.haber7.com/guncel/haber/3685721-hasta-tasiyan-ambulans-kaza-yapti-yaralilar-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685693-merkez-bankasi-paylasti-aralik-enflasyonu-icin-ilk-sinyal-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/arjantinli-uzman-avrupa-baris-icinde-bir-arada-yasamak-istiyorsa-rusyanin-taleplerini-dikkate-1110948342.html",
    "https://anlatilaninotesi.com.tr/20261210/cocuklarin-sik-tukettigi-gidalar-mercek-altinda-kaygi-ve-hiperaktiviteyle-baglantili-1110948475.html",
    "https://anlatilaninotesi.com.tr/20261210/trump-erdogan-pazartesi-gunu-miamide-olacak-onunla-gorusmem-var-1110949405.html",
    "https://anlatilaninotesi.com.tr/20261210/libyali-eski-bakan-putin-batiya-cesaret-ve-kararlilikla-karsi-koyuyor-1110949646.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/binlerce-aday-bekliyordu-milli-egitim-akademisinde-hazirlik-egitimine-alinacak-ogretmen-adaylari-1111095690.html",
    "https://anlatilaninotesi.com.tr/20261217/trump-si-gorusmesinin-perde-arkasi-abd-ve-cin-rekabeti-nasil-sekillenecek-turkiyeyi-neler-bekliyor-1111090607.html",
    "https://anlatilaninotesi.com.tr/20261217/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-tuttu-1111096144.html",
-   "https://anlatilaninotesi.com.tr/20261217/dogalgazda-gizli-ikinci-kademe-limiti-asmadan-fazla-fatura-odeyebilirsiniz-1111096751.html"
+   "https://anlatilaninotesi.com.tr/20261217/dogalgazda-gizli-ikinci-kademe-limiti-asmadan-fazla-fatura-odeyebilirsiniz-1111096751.html",
+   "https://anlatilaninotesi.com.tr/20261217/ermenistan-basbakani-pasinyan-turkiye-ile-sinirin-acilmasina-iliskin-yol-haritasi-uzerinde-1111097145.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,8 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "bilmezler ki kalbimdesinde imlie evde istenmiyor ikili nasıl bir araya gelecek",
-  "rusya savunma bakanlığı son 24 saatte ukrayna ordusuna ait 583 iha düşürüldü",
   "su kaynaklarının miktarı ve kalitesi anlık izlenecek",
   "istanbulda sıcaklıklar yeniden artacak",
   "diyarbakırda sinek çayına uçan araçta bir kişi hayatını kaybetti",
@@ -4320,6 +4318,8 @@
   "adanada yedek parça deposunda yangın 11 işçi hastaneye kaldırıldı",
   "ingiltere merkez bankası politika faizini yüzde 4te sabit tuttu",
   "1 ligde haftanın hakemleri açıklandı",
-  "doğalgazda gizli ikinci kademe limiti aşmadan fazla fatura ödeyebilirsiniz"
+  "doğalgazda gizli ikinci kademe limiti aşmadan fazla fatura ödeyebilirsiniz",
+  "merkez bankası paylaştı aralık enflasyonu için ilk sinyal geldi",
+  "ermenistan başbakanı paşinyan türkiye ile sınırın açılmasına ilişkin yol haritası üzerinde anlaşmaya varıldı"
  ]
 }
