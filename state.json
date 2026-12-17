@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3685316-11-super-lig-kulubu-pfdkye-sevk-edlidi",
    "https://www.haber7.com/dunya/haber/3685318-kuba-kolombiya-hukumetini-abdye-boyun-egmekle-sucladi",
    "https://www.haber7.com/otomobil/haber/3684036-toyotanin-tahtini-solladi-1468-kilometre-menzilli-araciyla-rekorlari-altust-etti",
    "https://www.haber7.com/guncel/haber/3685319-karadenizde-dron-saldirisina-ugrayan-gemi-trabzonda-karaya-oturdu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685784-atasehirde-korkutan-yangin-santiyedeki-isci-konteynerleri-alevlere-teslim",
    "https://www.haber7.com/dunya/haber/3685786-fransanin-insan-haklari-maskesi-dustu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685787-nazar-degdi-diyen-acun-ilicali-kotu-haberi-duyurdu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3685788-super-ligin-2-devi-ayni-yildizin-pesinde"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3685788-super-ligin-2-devi-ayni-yildizin-pesinde",
+   "https://www.haber7.com/van/3685789-vanli-hayirsever-5-donumluk-tarlasini-jandarmaya-bagisladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/arjantinli-uzman-putinin-halkla-uzun-sureli-diyalogu-buyuk-deger-tasiyor-1110952437.html",
    "https://anlatilaninotesi.com.tr/20261210/istanbulda-sahte-dolar-operasyonu-basima-hazir-halde-9-bin-700-adet-ele-gecirildi-1110952279.html",
    "https://anlatilaninotesi.com.tr/20261210/japonya-hokkaidoya-hipersonik-baslikli-fuzeler-konuslandirdi-1110952681.html",
    "https://anlatilaninotesi.com.tr/20261210/iran-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-1110952831.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/iran-savasi-kuresel-enerji-piyasalarini-etkiledi-komur-tuketiminde-yeni-rekor-bekleniyor-1111098744.html",
    "https://anlatilaninotesi.com.tr/20261217/italyada-sosyal-medyaya-yas-siniri-13-yasindan-kucuklere-yasak-getirildi-1111100307.html",
    "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html",
-   "https://anlatilaninotesi.com.tr/20261217/putin-rusyanin-nato-ulkelerine-saldiracagi-iddialari-sacma-1111102147.html"
+   "https://anlatilaninotesi.com.tr/20261217/putin-rusyanin-nato-ulkelerine-saldiracagi-iddialari-sacma-1111102147.html",
+   "https://anlatilaninotesi.com.tr/20261217/amerikan-basini-yapay-zekanin-hatali-yuz-eslestirmesi-masum-insanlari-tutuklatiyor-1111102326.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,10 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "rusyada canlı yayında alkol içen adam şişeyi kızın yüzüne fırlattı o anlar kamerada",
-  "trabzonspor tüm kayıplarını deplasmanda yaşadı",
-  "burdurda üniversite merdivenlerini otomobiliyle inmeye kalktı yarı yolda kaldı",
-  "erzurumda istinat duvarı çöktü",
   "antalyadan üzen haber geldi dereye düşen iki kardeşten birinin cansız bedeni bulundu",
   "bakanlıktan kimliği olan herkese önemli çağrı tarihlerini kontrol edin",
   "türkiyede yılın otomobili yarışında yeni dönem artık tüm modeller yarışacak",
@@ -4320,6 +4316,10 @@
   "ataşehirde korkutan yangın şantiyedeki işçi konteynerleri alevlere teslim",
   "nazar değdi diyen acun ilıcalı kötü haberi duyurdu",
   "kırmızı bültenle aranıyordu kerem akarsu italyadan türkiyeye iade ediliyor",
-  "putin rusyanın nato ülkelerine saldıracağı iddiaları saçma"
+  "putin rusyanın nato ülkelerine saldıracağı iddiaları saçma",
+  "vanlı hayırsever 5 dönümlük tarlasını jandarmaya bağışladı",
+  "süper lig ekibinin kalecisinden tffye çağrı bu durum hoş değil",
+  "hindistanda dağdan kopan dev kayalar araçları pert etti",
+  "amerikan basını yapay zekanın hatalı yüz eşleştirmesi masum insanları tutuklatıyor"
  ]
 }
