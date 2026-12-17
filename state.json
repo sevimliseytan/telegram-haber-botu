@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685319-karadenizde-dron-saldirisina-ugrayan-gemi-trabzonda-karaya-oturdu",
-   "https://www.haber7.com/guncel/haber/3685320-valiler-icin-yeni-donem-370-kriterli-sistem-geliyor-1-ocakta-devreye-alinacak",
-   "https://www.haber7.com/dunya/haber/3685322-son-itirafi-pes-dedirtti-nvidianin-ceosu-gundemden-dusmuyor",
    "https://www.haber7.com/guncel/haber/3685321-hrant-dink-suikastinda-yeni-rapor-silahi-ogun-samast-ateslememis",
    "https://www.haber7.com/guncel/haber/3685323-sattigi-lahananin-icinden-cikti-3-gundur-sahibini-ariyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685325-fitchten-turkiye-ekonomisi-icin-buyume-uyarisi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3685788-super-ligin-2-devi-ayni-yildizin-pesinde",
    "https://www.haber7.com/van/3685789-vanli-hayirsever-5-donumluk-tarlasini-jandarmaya-bagisladi",
    "https://spor.haber7.com/super-lig/haber/3685790-super-lig-ekibinin-kalecisinden-tffye-cagri-bu-durum-hos-degil",
-   "https://www.haber7.com/dunya/haber/3685793-brezilyada-dehset-anlari-beton-bariyeri-parcalayip-baraj-golune-uctu"
+   "https://www.haber7.com/dunya/haber/3685793-brezilyada-dehset-anlari-beton-bariyeri-parcalayip-baraj-golune-uctu",
+   "https://www.haber7.com/siyaset/haber/3685714-turk-hava-kuvvetlerini-gelistirmek-icin-yeni-adim-f-16-block-70ler-alinabilir",
+   "https://spor.haber7.com/galatasaray/haber/3685792-mourinho-istemis-ama-alamamisti-trabzonsporun-eski-golcusu-galatasaray-yolunda",
+   "https://spor.haber7.com/besiktas/haber/3685794-serdal-adali-devreye-girdi-kartaldan-yeni-quaresma-icin-dev-butce"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/japonya-hokkaidoya-hipersonik-baslikli-fuzeler-konuslandirdi-1110952681.html",
    "https://anlatilaninotesi.com.tr/20261210/iran-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-1110952831.html",
    "https://anlatilaninotesi.com.tr/20261210/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-1110953129.html",
    "https://anlatilaninotesi.com.tr/20261210/macron-ukraynaya-hava-savunma-destegi-icin-muttefikler-pariste-bulusacak-1110953639.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html",
    "https://anlatilaninotesi.com.tr/20261217/putin-rusyanin-nato-ulkelerine-saldiracagi-iddialari-sacma-1111102147.html",
    "https://anlatilaninotesi.com.tr/20261217/amerikan-basini-yapay-zekanin-hatali-yuz-eslestirmesi-masum-insanlari-tutuklatiyor-1111102326.html",
-   "https://anlatilaninotesi.com.tr/20261217/yapay-zeknin-sahibi-devletin-kendisiyse-kim-mudahale-edecek-1111102446.html"
+   "https://anlatilaninotesi.com.tr/20261217/yapay-zeknin-sahibi-devletin-kendisiyse-kim-mudahale-edecek-1111102446.html",
+   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-abd-ticaret-bakani-duyurdu-alice-huang-hakkinda-iddianame-duzenlenecek-1111102866.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,9 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "su kaynakları akıllı sistemlerle anlık izlenecek",
-  "rojda demirer memleketini ve aşiretini açıkladı benimle gurur duyuyorlar",
-  "kolajen deposu virüslere karşı kalkan oluyor hastalıkları yok ediyor",
   "kahreden ölüm balık tutarken hayatını kaybetti",
   "nbade rocketsın 7 maçlık galibiyet serisine bulls son verdi",
   "yedi koltuklu yeni chevrolet captiva xl tanıtıldı işte özellikleri",
@@ -4320,6 +4317,9 @@
   "brezilyada dehşet anları beton bariyeri parçalayıp baraj gölüne uçtu",
   "türk hava kuvvetlerini geliştirmek için yeni adım f16 block70ler alınabilir",
   "mourinho istemiş ama alamamıştı trabzonsporun eski golcüsü galatasaray yolunda",
-  "yapay zekânın sahibi devletin kendisiyse kim müdahale edecek"
+  "yapay zekânın sahibi devletin kendisiyse kim müdahale edecek",
+  "serdal adalı devreye girdi kartaldan yeni quaresma için dev bütçe",
+  "75 ülkeden son dakika israil duyurusu suriye için harekete geçildi",
+  "abd ticaret bakanı duyurdu alice huang hakkında iddianame düzenlenecek"
  ]
 }
