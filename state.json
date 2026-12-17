@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685195-haksiaddan-pakistan-baskonsolosluguna-ziyaret",
-   "https://www.haber7.com/dunya/haber/3685196-istanbulda-sicak-saatler-tahran-seferli-ucakta-7-saatlik-gecikme-kontuarlarda-yogunluk",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685198-siper-urun-2den-tarihi-basari-havada-rota-degistirip-ikinci-hedefi-vurdu",
-   "https://www.haber7.com/guncel/haber/3685197-sivasta-alarm-veren-goruntu-binlerce-ton-urun-tehlikede-30-aralika-kadar-sure-verildi",
-   "https://www.haber7.com/tarih-ve-fikir/haber/3685199-cumhuriyetin-boyle-bir-yalana-ihtiyaci-vardi-sultan-evini-yakar-ulkesine-ihanet-etmezdi",
-   "https://spor.haber7.com/super-lig/haber/3685200-kocaelispordan-mali-yukumluluklere-iliskin-aciklama",
-   "https://www.haber7.com/dunya/haber/3685201-komsu-ulkeden-irana-buyuk-sok-basbakandan-orduya-talimat-72-saat-sure-verildi",
-   "https://spor.haber7.com/voleybol/haber/3685202-galatasaray-sampiyonlar-liginde-set-vermedi",
    "https://www.haber7.com/kitap/haber/3685203-kibris-kitabi-ankarada-tanitildi-hukuk-ve-siyaset-tartismalari",
    "https://www.haber7.com/guncel/haber/3685204-katarin-ankara-buyukelciligince-milli-gun-resepsiyonu-duzenlendi",
    "https://www.haber7.com/tunceli/3685205-tuncelide-kadinlari-hedef-alan-iftira-listesi-sorusturmasinda-4-gozalti",
@@ -1391,7 +1383,15 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685639-petrol-ofisi-ve-medline-saglik-grubundan-istasyonlarda-acil-saglik-destegi-icin-is-birligi",
    "https://www.haber7.com/guncel/haber/3685638-carpici-cikis-f-35lerin-parasinin-yarisini-geri-kazaniyorduk-kac-adet-siparis-etmistik",
    "https://www.haber7.com/saglik/haber/3685640-uzmandan-uyari-sislik-ve-karin-agrisini-hafife-almayin",
-   "https://www.haber7.com/guncel/haber/3685637-hakkaride-uyusturucu-operasyonu-406-kilo-madde-ele-gecirildi"
+   "https://www.haber7.com/guncel/haber/3685637-hakkaride-uyusturucu-operasyonu-406-kilo-madde-ele-gecirildi",
+   "https://www.haber7.com/yasam/haber/3685253-tarihi-geciren-ceza-odeyecek-arac-sahipleri-dikkat-masraf-cikariyor",
+   "https://www.haber7.com/guncel/haber/3685642-bulent-turandan-parlamenter-sisteme-donus-isteyenlere-cevap",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685641-turkiye-yollarindaki-elektrikli-otomobil-sayisi-515-bini-asti",
+   "https://www.haber7.com/dunya/haber/3685643-fransiz-eski-bakandan-tarihi-ab-itirafi-turkiyeye-yalan-bir-vaatte-bulunduk",
+   "https://spor.haber7.com/spor/haber/3685645-imza-toreninde-umit-ozata-buyuk-sok-sorulan-soru-ortami-gerdi",
+   "https://www.haber7.com/guncel/haber/3685646-sakaryadaki-bungalovda-gizli-kamera-davasinda-verilen-kararin-gerekcesi-aciklandi",
+   "https://www.haber7.com/guncel/haber/3685647-boluda-kum-yuklu-kamyon-devrildi-1-yarali",
+   "https://www.haber7.com/dunya/haber/3685648-sogukta-cirilciplak-biraktilar-israil-askerlerinin-barbarligi-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2197,7 +2197,6 @@
    "https://www.mynet.com/magazin/ebru-gundes-in-ev-ayakkabilarinin-fiyati-dudak-ucuklatti-servet-degerinde-130100609163"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/imamoglu-insaata-sorusturma-mevlut-imamoglu-gozaltina-alindi-1110936037.html",
    "https://anlatilaninotesi.com.tr/20261210/akom-gun-vererek-uyardi-metrekareye-35-kilogram-yagmur-bekleniyor-1110936338.html",
    "https://anlatilaninotesi.com.tr/20261210/benzine-zam-bekleniyor-gece-yarisi-pompaya-yansiyacak-1110936797.html",
    "https://anlatilaninotesi.com.tr/20261210/koruma-altindaki-yaban-kecilerini-vurdular-kacak-avcilara-25-milyon-para-cezasi--1110936985.html",
@@ -2696,7 +2695,8 @@
    "https://anlatilaninotesi.com.tr/20261217/bakan-ersoydan-moskovada-turkiye-ile-rusya-arasinda-2027-icin-yeni-ucuslar-masada-1111087625.html",
    "https://anlatilaninotesi.com.tr/20261217/abde-butce-krizi-ukraynaya-45-milyar-euroluk-ek-kredi-karari-ocak-ayina-kaldi-1111088646.html",
    "https://anlatilaninotesi.com.tr/20261217/tuik-verileri-acikladi-konut-satislari-dustu-is-yeri-satislari-artti-1111086419.html",
-   "https://anlatilaninotesi.com.tr/20261217/milyonlarca-kisiyi-ilgilendiriyor-gecerli-trafik-sigortasi-olmayan-araclarin-muayeneleri-1111089219.html"
+   "https://anlatilaninotesi.com.tr/20261217/milyonlarca-kisiyi-ilgilendiriyor-gecerli-trafik-sigortasi-olmayan-araclarin-muayeneleri-1111089219.html",
+   "https://anlatilaninotesi.com.tr/20261217/istanbullular-trafige-dikkat-avrupa-otoyolu-bayrampasa-mevkisinde-calisma-basliyor-1111089352.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2811,9 +2811,6 @@
   ]
  },
  "recent_titles": [
-  "miadan kritik kuantum raporu türkiye için şifreleme planı",
-  "milli teknolojiye 2027de güçlü destek hedefler belli oldu",
-  "t harfi ile başlayan ülke dedi ortalığı karıştırdı",
   "istanbul silivride 4 aylık bebeği balkondan düşüp öldü anne tutuklandı ifadesi ortaya çıktı",
   "istanbulda ege buluşması egeliler dayanışma gecesinde bir araya geldi",
   "meta ve microsoftu aynı gün vurdu uçuşlar peş peşe iptal edildi",
@@ -4310,6 +4307,9 @@
   "fransız eski bakandan tarihi ab itirafı türkiyeye yalan bir vaatte bulunduk",
   "imza töreninde ümit özata büyük şok sorulan soru ortamı gerdi",
   "sakaryadaki bungalovda gizli kamera davasında verilen kararın gerekçesi açıklandı",
-  "boluda kum yüklü kamyon devrildi 1 yaralı"
+  "boluda kum yüklü kamyon devrildi 1 yaralı",
+  "soğukta çırılçıplak bıraktılar israil askerlerinin barbarlığı kamerada",
+  "commerzbank 2027 sonu için rakam verdi gümüş altını sollayacak",
+  "istanbullular trafiğe dikkat avrupa otoyolu bayrampaşa mevkisinde çalışma başlıyor"
  ]
 }
