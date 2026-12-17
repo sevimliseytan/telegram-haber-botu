@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685251-dolar-ve-euroda-gunun-ilk-fiyatlari-iste-guncel-rakamlar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685252-altin-fiyatlarinda-yeni-rota-dev-bankadan-dikkat-ceken-tahmin",
    "https://www.haber7.com/yasam/haber/3685253-kaciran-ceza-odeyecek-arac-sahipleri-dikkat-1-gun-bile-geciktirmeyin",
    "https://www.haber7.com/yasam/haber/3685257-imdb-2026nin-en-populer-20-filmini-acikladi-zirvedeki-film-ters-kose-yapti",
    "https://www.haber7.com/guncel/haber/3685256-kasif-kozinoglu-sorusturmasi-iki-kurtlar-vadisi-pusu-oyuncusu-gozaltina-alindi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3685701-30-ay-hapis-cezasi-bulunan-unlu-rapci-ati242-antalyada-tutuklandi",
    "https://www.haber7.com/guncel/haber/3685664-dijital-yayinciligin-yuzu-haber7coma-15-yillik-kesintisiz-uyelik-odulu-takdim-edildi",
    "https://www.haber7.com/guncel/haber/3685700-numan-kurtulmus-dijital-dunya-oligarklari-en-az-uyusturucu-kartelleri-kadar-tehlikeli",
-   "https://www.haber7.com/medya/haber/3685702-sobacidan-dijital-dunya-uyarisi-cocuklarin-yerine-degil-lehine-dusunuyoruz"
+   "https://www.haber7.com/medya/haber/3685702-sobacidan-dijital-dunya-uyarisi-cocuklarin-yerine-degil-lehine-dusunuyoruz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685703-istanbul-havalimanindan-tarihi-basari-madrid-paris-ve-londrayi-geride-birakti",
+   "https://www.haber7.com/3sayfa/haber/3685704-bursada-24-yasindaki-hekim-evinde-olu-bulundu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2202,7 +2202,6 @@
    "https://www.mynet.com/magazin/unlu-rapci-ati242-turkiye-ye-doner-donmez-tutuklandi-130100609181"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/enerji-uzmani-ozkol-putinin-akkuyu-aciklamasi-turkiye-rusya-enerji-isbirligi-acisindan-onemli-1110946748.html",
    "https://anlatilaninotesi.com.tr/20261210/diplomasi-analisti-sachdevden-putinin-sozlerine-iliskin-degerlendirme-kuresel-guney-kimligini-1110946319.html",
    "https://anlatilaninotesi.com.tr/20261210/mahkemeden-emsal-karar-anne-baba-ve-iki-cocugun-yaralandigi-kazada-araba-silah-sayildi--1110947076.html",
    "https://anlatilaninotesi.com.tr/20261210/son-dakika-haberleri-abdde-tuketici-fiyatlari-kasimda-geriledi-enflasyon-yuksek-seyrini-koruyor-1110947604.html",
@@ -2701,7 +2700,8 @@
    "https://anlatilaninotesi.com.tr/20261217/dunyaca-unlu-milyonluk-canta-zincir-markette-satisa-cikti-stoklar-aninda-tukendi-sosyal-medya-1111094028.html",
    "https://anlatilaninotesi.com.tr/20261217/abdde-65-yillik-gelenek-sona-erebilir-115-trilyon-dolarlik-savunma-tasarisi-reddedildi-1111094155.html",
    "https://anlatilaninotesi.com.tr/20261217/lavrov-ukrayna-krizi-ateskesle-degil-temel-nedenler-ortadan-kaldirilarak-cozumlenmeli-1111094522.html",
-   "https://anlatilaninotesi.com.tr/20261217/2019da-durdurulmustu-dolmabahce-levazim-tunelinde-calismalar-7-yil-sonra-yeniden-baslayacak-1111094827.html"
+   "https://anlatilaninotesi.com.tr/20261217/2019da-durdurulmustu-dolmabahce-levazim-tunelinde-calismalar-7-yil-sonra-yeniden-baslayacak-1111094827.html",
+   "https://anlatilaninotesi.com.tr/20261217/avrupa-parlamentosundan-made-in-eu-yasasi-icin-muzakere-yetkisine-onay-1111095111.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2820,7 +2820,6 @@
   ]
  },
  "recent_titles": [
-  "yeni partinin yedeği belli oldu partinin adı ve logosu değiştirildi",
   "savaş kapıya dayandı geniş çaplı bir çatışmaya dönüşebilir",
   "siyasi partilerin 2027de alacağı hazine yardımı belli oldu işte parti parti rakamlar",
   "galatasarayda binlerce taraftarın karşıladığı yıldızın bileti kesildi gitmek istemiyor",
@@ -4319,6 +4318,7 @@
   "ünlü rapçi ati242 türkiyeye döner dönmez tutuklandı",
   "sobacıdan dijital dünya uyarısı çocukların yerine değil lehine düşünüyoruz",
   "istanbul havalimanından tarihi başarı madrid paris ve londrayı geride bıraktı",
-  "bursada 24 yaşındaki hekim evinde ölü bulundu"
+  "bursada 24 yaşındaki hekim evinde ölü bulundu",
+  "avrupa parlamentosundan made in eu yasası için müzakere yetkisine onay"
  ]
 }
