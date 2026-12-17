@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yerel-yonetimler/haber/3685157-komekten-kadin-emegini-dunyaya-tasiyacak-hamle-2-calistay-basladi",
-   "https://www.haber7.com/guncel/haber/3685160-doktorun-hakli-isyani-gorenlerin-yuzunu-guldurdu",
    "https://spor.haber7.com/spor/haber/3685159-ringde-yedigi-yumruk-sonrasinda-perugu-havaya-ucan-sporcu-hakemi-kahkahaya-bogdu",
    "https://www.haber7.com/yerel-secim/haber/3685158-konyada-18-altin-dokunuslar-festivali-sanat-atolye-ve-anlamli-kermes-bir-arada",
    "https://www.haber7.com/dunya/haber/3685161-kdcde-ebola-krizi-suruyor-vakalar-13-bini-asti",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685601-ev-alacaklar-ve-satacaklar-dikkat-konut-satislarinda-son-rakamlar-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685600-maasi-93-bin-lirayi-buluyor-hazine-ve-maliye-bakanligi-100-kisilik-kadro-acti",
    "https://www.haber7.com/3sayfa/haber/3685599-ummugul-hemsireden-aci-haber",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685602-abdden-cin-iran-rusya-ve-kuzey-kore-araclarina-2042ye-kadar-yasak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685602-abdden-cin-iran-rusya-ve-kuzey-kore-araclarina-2042ye-kadar-yasak",
+   "https://www.haber7.com/eskisehir/3685597-eskisehirde-genc-cift-dugun-masraflarini-karton-toplayarak-karsiliyor",
+   "https://www.haber7.com/guncel/haber/3685603-son-dakika-ak-partiden-israile-sert-tepki"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2195,7 +2195,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-aciklandi-tum-mirasini-tek-bir-kisiye-birakmis-130100609154"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/harc-ve-ucretlerde-yeni-donem-yil-bitmeden-alan-daha-az-odeyecek-1110934818.html",
    "https://anlatilaninotesi.com.tr/20261210/putin-canli-yayinda-halkin-ve-gazetecilerin-sorularini-yanitlayacak-1110935012.html",
    "https://anlatilaninotesi.com.tr/20261210/gumruklerde-2027-tarifesi-belli-oldu-usulsuzluk-cezasi-tutari-ve-fazla-calisma-ucretleri-yeniden-1110935138.html",
    "https://anlatilaninotesi.com.tr/20261210/yonetmelik-degisti-apartmanlarda-elektrikli-araclari-prizden-sarj-etmek-yasaklaniyor-neler-1110912265.html",
@@ -2694,7 +2693,8 @@
    "https://anlatilaninotesi.com.tr/20261217/indirim-reklamlarina-denetim-47-milyon-tlyi-asan-ceza-kesildi-1111085162.html",
    "https://anlatilaninotesi.com.tr/20261217/bmde-rusyanin-sundugu-nazizmin-yuceltilmesiyle-mucadele-karar-tasarisi-kabul-edildi-1111085978.html",
    "https://anlatilaninotesi.com.tr/20261217/ankarada-bir-kis-masali-findikkiran-balesi-1111085676.html",
-   "https://anlatilaninotesi.com.tr/20261217/kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-1111085842.html"
+   "https://anlatilaninotesi.com.tr/20261217/kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-1111085842.html",
+   "https://anlatilaninotesi.com.tr/20261217/arastirma-ortaya-koydu-dunya-genelinde-cogu-kisinin-daha-fazla-tuketmesi-gereken-bir-besin-var-1111086167.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2809,11 +2809,6 @@
   ]
  },
  "recent_titles": [
-  "bayrampaşada devrilen direğin altında kalmaktan kurtulduğu anlar kamerada",
-  "azerbaycan ve özbekistan zengezur koridoru için imza attı",
-  "şanlıurfada taş sopa ve küreklerin kullanıldığı kavga kameraya yansıdı",
-  "istanbulda veliler adına sahte senet iddiası onlarca veli milyonlarca lira borçlu",
-  "metanın ardından microsoftta da küresel kesinti 250den fazla uçuş iptal edildi",
   "g20nin babası eski kanada başbakanı paul martin hayatını kaybetti",
   "asgari ücret zammını bahane edenlere müsamaha yok 81 ilde sıkı denetim",
   "borsa haftanın ilk iş gününe yükselişle başladı",
@@ -4308,6 +4303,11 @@
   "abdden çin iran rusya ve kuzey kore araçlarına 2042ye kadar yasak",
   "bmde rusyanın sunduğu nazizmin yüceltilmesiyle mücadele karar tasarısı kabul edildi",
   "ankarada bir kış masalı fındıkkıran balesi",
-  "kadir inanırın mirasını kime bıraktığı belli oldu"
+  "kadir inanırın mirasını kime bıraktığı belli oldu",
+  "son dakika ak partiden israile sert tepki",
+  "eski sportif direktöründen mason greenwood için olay iddialar",
+  "görenler bu hareketi konuşuyor kul hakkına girerdim diyerek not bıraktı",
+  "öğretmen çiftin sahip çıktığı tilki yeniden doğal yaşamına bırakıldı",
+  "araştırma ortaya koydu dünya genelinde çoğu kişinin daha fazla tüketmesi gereken bir besin var"
  ]
 }
