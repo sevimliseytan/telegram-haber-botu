@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685169-erdogan-konustu-trump-mukabele-etti-f-35leriniz-hazir-cok-cabuk-alacaksiniz-bu-ucaklari",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685170-arda-guler-rekor-tazeledi-yeni-piyasa-degerleri-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685162-turk-dunyasini-birbirine-baglayacak-hat-baskan-erdogan-trump-ve-4-lider-imzayi-atti",
    "https://www.haber7.com/siyaset/haber/3685132-uzman-isim-degerlendirdi-abd-isterse-caatsa-yaptirimlarini-bir-gunde-kaldirabilir",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685610-hesap-odemede-yeni-donem-pos-cihazlarina-hic-vermeyecegim-tusu-geliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685611-vodafone-grubu-ust-uste-dorduncu-kez-cdpnin-iklim-a-listesinde",
    "https://www.haber7.com/dunya/haber/3685613-micotakisten-ankara-itirafi-atinada-turkiye-korkusu-butceyi-patlatti",
-   "https://www.haber7.com/3sayfa/haber/3685614-izmirde-8-kilo-esrar-ele-gecirildi-1-gozalti"
+   "https://www.haber7.com/3sayfa/haber/3685614-izmirde-8-kilo-esrar-ele-gecirildi-1-gozalti",
+   "https://www.haber7.com/yasam/haber/3685605-kazanin-ardindan-arabaya-biraktigi-not-takdir-topladi-gorenleri-duygulandiran-yazi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2195,7 +2195,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-aciklandi-tum-mirasini-tek-bir-kisiye-birakmis-130100609154"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/putin-canli-yayinda-halkin-ve-gazetecilerin-sorularini-yanitlayacak-1110935012.html",
    "https://anlatilaninotesi.com.tr/20261210/gumruklerde-2027-tarifesi-belli-oldu-usulsuzluk-cezasi-tutari-ve-fazla-calisma-ucretleri-yeniden-1110935138.html",
    "https://anlatilaninotesi.com.tr/20261210/yonetmelik-degisti-apartmanlarda-elektrikli-araclari-prizden-sarj-etmek-yasaklaniyor-neler-1110912265.html",
    "https://anlatilaninotesi.com.tr/20261210/eski-nba-yildizindan-dikkat-ceken-itiraf-bahisciler-icin-mac-performansini-degistirdi-1110935680.html",
@@ -2694,7 +2693,8 @@
    "https://anlatilaninotesi.com.tr/20261217/bmde-rusyanin-sundugu-nazizmin-yuceltilmesiyle-mucadele-karar-tasarisi-kabul-edildi-1111085978.html",
    "https://anlatilaninotesi.com.tr/20261217/ankarada-bir-kis-masali-findikkiran-balesi-1111085676.html",
    "https://anlatilaninotesi.com.tr/20261217/kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-1111085842.html",
-   "https://anlatilaninotesi.com.tr/20261217/arastirma-ortaya-koydu-dunya-genelinde-cogu-kisinin-daha-fazla-tuketmesi-gereken-bir-besin-var-1111086167.html"
+   "https://anlatilaninotesi.com.tr/20261217/arastirma-ortaya-koydu-dunya-genelinde-cogu-kisinin-daha-fazla-tuketmesi-gereken-bir-besin-var-1111086167.html",
+   "https://anlatilaninotesi.com.tr/20261217/kozinoglunun-olumune-iliskin-sorusturma-gozaltina-alinan-iki-oyuncu-adli-kontrolle-serbest-1111086884.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2809,11 +2809,6 @@
   ]
  },
  "recent_titles": [
-  "ankarada uyuşturucu operasyonlarında 38 tutuklama",
-  "antarktika üzerinde son 48 yılın en büyük ozon deliklerinden biri açıldı",
-  "şırnakta devrilen tırda sıkışan sürücü kurtarıldı",
-  "pülümürde bozayılar ilçe merkezine indi çöp konteynerlerini devirdi",
-  "2027de başlıyor 5 yılda bir evinize denetime gelecekler",
   "dmitriyevden abdye yatırım ve normalleşme mesajı",
   "siber güvenlikte gizli tehlike tek tık büyük risk doğurur",
   "türkiye ile masada sona gelindi sınırları tb3 ile koruyacaklar",
@@ -4308,6 +4303,11 @@
   "vodafone grubu üst üste dördüncü kez cdpnin iklim a listesinde",
   "miçotakisten ankara itirafı atinada türkiye korkusu bütçeyi patlattı",
   "izmirde 8 kilo esrar ele geçirildi 1 gözaltı",
-  "ales sonuçları açıklandı"
+  "ales sonuçları açıklandı",
+  "kazanın ardından arabaya bıraktığı not takdir topladı görenleri duygulandıran yazı",
+  "türkiye ile islam kalkınma bankası arasında iş birliği 4 alanda mutabakat imzalandı",
+  "bakan gürlek güçlü adaletin yol haritasını açıkladı",
+  "kerem aktürkoğlu sessizliğini bozdu başkaları da vardı ama günah keçisi ben oldum",
+  "kozinoğlunun ölümüne ilişkin soruşturma gözaltına alınan iki oyuncu adli kontrolle serbest"
  ]
 }
