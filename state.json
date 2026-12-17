@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685223-istanbulda-pes-dedirten-goruntu-luks-araciyla-gelip-dilenmeye-gitti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685224-arac-sahipleri-dikkat-akaryakitta-otv-tutarlari-belirlendi-resmi-gazetede-yayimlandi",
    "https://www.haber7.com/siyaset/haber/3685225-cumhurbaskani-erdogan-g20-liderler-zirvesinin-ardindan-abdden-ayrildi",
    "https://www.haber7.com/dunya/haber/3685226-trumptan-son-dakika-aciklamalari",
    "https://ekonomi.haber7.com/ekonomi/haber/3685227-tcmb-kredi-buyumesine-bagli-zorunlu-karsilik-uygulamalarini-uzatti",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685677-dogalgaz-faturasinin-yuzde-70ini-devlet-oduyor-10-tllik-gazin-gercek-maliyeti-aciklandi",
    "https://www.haber7.com/medya/haber/3685678-bilmezler-ki-kalbimdesinde-cheeninin-gizli-plani-imlie-gercekleri-ne-zaman-gorecek",
    "https://www.haber7.com/seyahat/haber/3685679-2-bin-yillik-kalp-seklindeki-pembe-gol-canakkalenin-dogal-guzelligi-inceleniyor",
-   "https://spor.haber7.com/spor/haber/3685680-en-cok-seyircisi-olan-takimlar-aciklandi-zirvedeki-takimdan-dunya-devlerine-buyuk-fark"
+   "https://spor.haber7.com/spor/haber/3685680-en-cok-seyircisi-olan-takimlar-aciklandi-zirvedeki-takimdan-dunya-devlerine-buyuk-fark",
+   "https://www.haber7.com/medya/haber/3685681-gelinde-iremin-plani-aralarinda-yeniden-olusan-buzlar-nasil-eriyecek",
+   "https://www.haber7.com/guncel/haber/3685682-1-gunluk-bebek-agac-altinda-bulunmustu-kan-donduran-detaylar-ortaya-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2814,7 +2814,6 @@
   ]
  },
  "recent_titles": [
-  "istanbula yalancı bahar geliyor sıcaklıklar artacak",
   "iğdırda şüpheli olay 4üncü kattan düşen suzan öldü",
   "bu mikroba dikkat kalıcı görme kaybı yapıyor iltihaba yol açıyor",
   "şanlıurfada yenidoğan bebeği terk ettiler",
@@ -4313,6 +4312,7 @@
   "bilmezler ki kalbimdesinde cheeninin gizli planı imlie gerçekleri ne zaman görecek",
   "2 bin yıllık kalp şeklindeki pembe göl çanakkalenin doğal güzelliği inceleniyor",
   "en çok seyircisi olan takımlar açıklandı zirvedeki takımdan dünya devlerine büyük fark",
-  "gelinde iremin planı aralarında yeniden oluşan buzlar nasıl eriyecek"
+  "gelinde iremin planı aralarında yeniden oluşan buzlar nasıl eriyecek",
+  "1 günlük bebek ağaç altında bulunmuştu kan donduran detaylar ortaya çıktı"
  ]
 }
