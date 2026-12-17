@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685302-otomobil-piyasasinda-dengeler-degisti-iste-arac-aliminda-yeni-tercih",
    "https://ekonomi.haber7.com/ekonomi/haber/3685304-konut-fiyat-endeksi-kasimda-aylik-bazda-yuzde-13-artti",
    "https://spor.haber7.com/fenerbahce/haber/3685305-aziz-yildirim-harekete-gecti-yeni-hedefi-fenercelona",
    "https://ekonomi.haber7.com/ekonomi/haber/3685306-bakan-goktas-duyurdu-229-milyon-105-bin-lira-odeme-yapildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685758-ambulans-ile-otomobil-carpisti-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3685759-arastirma-okullarda-telefon-yasagi-zorbalik-ve-disiplinsizligi-azaltiyor",
    "https://www.haber7.com/guncel/haber/3685761-tokatta-is-yerinde-patlama-2-kisi-yaralandi",
-   "https://www.haber7.com/guncel/haber/3685764-valilik-uyardi-gece-saatlerinde-baslayacak"
+   "https://www.haber7.com/guncel/haber/3685764-valilik-uyardi-gece-saatlerinde-baslayacak",
+   "https://www.haber7.com/3sayfa/haber/3685767-kendisini-kaciran-kisinin-aracindan-atlayan-kiz-agir-yaralandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/vietnamli-uzman-rassvet-projesi-rusyanin-teknolojik-bagimsizligini-guclendirebilir-1110950300.html",
    "https://anlatilaninotesi.com.tr/20261210/son-dakika-haberleri-israilde-eisenkot-hukumeti-guvenoyu-aldi-netanyahu-donemi-sona-erdi-1110950428.html",
    "https://anlatilaninotesi.com.tr/20261210/ankara-valiliginden-aciklama-okullar-tatil-edildi-1110950846.html",
    "https://anlatilaninotesi.com.tr/20261210/kredi-ve-kart-borclarinda-yeni-yapilandirma-kulisi-60-aya-varan-vade-gundemde-1110950954.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/anne-babalar-dikkat-cocuklarin-fotograflarini-sosyal-medyada-paylasmanin-riskleri-neler--1111075343.html",
    "https://anlatilaninotesi.com.tr/20261217/dunyanin-en-iyi-100-peyniri-aciklandi-turkiyeden-sadece-bir-peynir-listeye-girebildi-1111098582.html",
    "https://anlatilaninotesi.com.tr/20261217/putin-dunyadaki-catisma-potansiyeli-artiyor-1111098990.html",
-   "https://anlatilaninotesi.com.tr/20261217/lukasenko-belarusa-yonelik-tehdit-durumunda-oresniki-kullaniriz-uyarisinda-bulundu-1111099477.html"
+   "https://anlatilaninotesi.com.tr/20261217/lukasenko-belarusa-yonelik-tehdit-durumunda-oresniki-kullaniriz-uyarisinda-bulundu-1111099477.html",
+   "https://anlatilaninotesi.com.tr/20261217/made-in-europe-karari-avrupa-birliginin-cokusunu-de-gosteriyor-1111099622.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,10 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "sevilmeyince küsen koyun zıplaya zıplaya gitti",
-  "59 yaşındaki nicole kidman kaslı kollarıyla gündem oldu formunun sırrı meğer 8020 kuralıymış",
-  "yazar seyfettin araç edebiyatın zenginliği her okuyucunun aynı hikâyeyi farklı yorumlamasında",
-  "eskişehirde kazada hayatını kaybeden genç babanın cenazesinde yürekler burkuldu",
   "antalyada kuyumcuyu benzin dökerek soymaya çalıştı",
   "almanya ekonomisinde büyüme alarmı ifo 2026 2027 ve 2028 tahminlerini düşürdü",
   "serikte dereye düşen 2 kardeşten beratın cansız bedeni bulundu",
@@ -4320,6 +4316,10 @@
   "araştırma okullarda telefon yasağı zorbalık ve disiplinsizliği azaltıyor",
   "tokatta iş yerinde patlama 2 kişi yaralandı",
   "valilik uyardı gece saatlerinde başlayacak",
-  "lukaşenko belarusa yönelik tehdit durumunda oreşniki kullanırız uyarısında bulundu"
+  "lukaşenko belarusa yönelik tehdit durumunda oreşniki kullanırız uyarısında bulundu",
+  "kendisini kaçıran kişinin aracından atlayan kız ağır yaralandı",
+  "made in europe kararı avrupa birliğinin çöküşünü de gösteriyor",
+  "faiz artırımı nedir merkez bankaları faizi artırınca ne oluyor",
+  "taksilerde yeni dönem 25 aralıka kadar süre verildi tüm esnaf için zorunlu olacak"
  ]
 }
