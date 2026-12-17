@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685313-karsta-feci-kaza-1-olu-9-yarali",
    "https://www.haber7.com/guncel/haber/3685315-turkiyeden-pakistana-taziye-mesaji",
    "https://www.haber7.com/ulkede-bugun/haber/3685314-evleri-yanarken-aglama-haydar-diyerek-esini-teselli-etmisti-yeni-evleri-insa-edildi",
    "https://www.haber7.com/dunya/haber/3685317-abdde-evde-yangin-faciasi-6-kisi-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/seyahat/haber/3685782-tasteatlas-acikladi-dunyanin-en-iyi-mutfaklari-listesinde-turkiyenin-yeri-belli-oldu",
    "https://www.haber7.com/teknoloji/haber/3685783-gelecegin-rotasi-wired-future-summitte-cizildi",
    "https://www.haber7.com/guncel/haber/3685784-atasehirde-santiyedeki-isci-konteynerlerinde-yangin",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685785-ziraat-bankasindan-ihracatcilara-ozel-kart-bankkart-ihracat"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685785-ziraat-bankasindan-ihracatcilara-ozel-kart-bankkart-ihracat",
+   "https://www.haber7.com/guncel/haber/3685784-atasehirde-korkutan-yangin-santiyedeki-isci-konteynerleri-alevlere-teslim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/vietnamli-uzman-nato-bir-tehdit-kaynagi-1110951836.html",
    "https://anlatilaninotesi.com.tr/20261210/rizede-aranan-cinayet-zanlisi-ali-apar-yakalandi--1110952328.html",
    "https://anlatilaninotesi.com.tr/20261210/arjantinli-uzman-putinin-halkla-uzun-sureli-diyalogu-buyuk-deger-tasiyor-1110952437.html",
    "https://anlatilaninotesi.com.tr/20261210/istanbulda-sahte-dolar-operasyonu-basima-hazir-halde-9-bin-700-adet-ele-gecirildi-1110952279.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/havalimaninda-yakalanmisti-unlu-rap-yildizi-ati242-tutuklandi-1111100996.html",
    "https://anlatilaninotesi.com.tr/20261217/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-oldu-1111101189.html",
    "https://anlatilaninotesi.com.tr/20261217/iran-savasi-kuresel-enerji-piyasalarini-etkiledi-komur-tuketiminde-yeni-rekor-bekleniyor-1111098744.html",
-   "https://anlatilaninotesi.com.tr/20261217/italyada-sosyal-medyaya-yas-siniri-13-yasindan-kucuklere-yasak-getirildi-1111100307.html"
+   "https://anlatilaninotesi.com.tr/20261217/italyada-sosyal-medyaya-yas-siniri-13-yasindan-kucuklere-yasak-getirildi-1111100307.html",
+   "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,9 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "son 17 gün başvurmayanlar 4108 tl fazla ödeyecek",
-  "trabzonda istinat duvarı çöken apartmanın son hali görüntülendi",
-  "trabzonsporun tüm kayıpları dış sahada",
   "bursada zincirleme trafik kazası ölü ve yaralılar var",
   "rusyada canlı yayında alkol içen adam şişeyi kızın yüzüne fırlattı o anlar kamerada",
   "trabzonspor tüm kayıplarını deplasmanda yaşadı",
@@ -4320,6 +4317,9 @@
   "iran savaşı küresel enerji piyasalarını etkiledi kömür tüketiminde yeni rekor bekleniyor",
   "italyada sosyal medyaya yaş sınırı 13 yaşından küçüklere yasak getirildi",
   "ziraat bankasından ihracatçılara özel kart bankkart ihracat",
-  "fransanın insan hakları maskesi düştü"
+  "fransanın insan hakları maskesi düştü",
+  "ataşehirde korkutan yangın şantiyedeki işçi konteynerleri alevlere teslim",
+  "nazar değdi diyen acun ilıcalı kötü haberi duyurdu",
+  "kırmızı bültenle aranıyordu kerem akarsu italyadan türkiyeye iade ediliyor"
  ]
 }
