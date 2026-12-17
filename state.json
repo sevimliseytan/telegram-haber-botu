@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685214-rojin-kabais-sorusturmasinda-9-supheliye-hapis-cezasi-talebi",
    "https://www.haber7.com/guncel/haber/3685215-konyanin-4-ilcesinde-okullar-tatil-edildi",
    "https://www.haber7.com/dunya/haber/3685216-cumhurbaskani-erdogan-macronla-gorustu",
    "https://spor.haber7.com/basketbol/haber/3685217-nbade-oylama-basladi-alperen-sengun-adaylar-arasinda",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685655-rojin-kabaisin-babasindan-fethi-kabir-aciklamasi-savcilik-kabul-etti",
    "https://www.haber7.com/guncel/haber/3685656-turk-hava-kuvvetleri-romanya-hava-sahasindaki-nato-gorevini-surduruyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685657-ajetten-kktc-ucuslarinda-yuzde-25-indirim",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685658-piyasalarda-yil-sonu-alarmi-altin-ve-borsada-kritik-beklenti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685658-piyasalarda-yil-sonu-alarmi-altin-ve-borsada-kritik-beklenti",
+   "https://spor.haber7.com/super-lig/haber/3685659-super-ligde-haftanin-hakemleri-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2199,8 +2199,6 @@
    "https://www.mynet.com/magazin/babasina-bobregini-satti-deniyordu-ferdi-tayfur-un-buyuk-oglu-sert-cikti-130100609169"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/petrolun-ekonomik-ustunlugunu-yapay-zeka-aldi-turkiye-gelismeleri-takip-etmeli-1110939647.html",
-   "https://anlatilaninotesi.com.tr/20261210/irandan-abdnin-askeri-saldiri-ihtimali-sifir-degil-aciklamasi-amerikan-basinindan-yeni-risk-1110939832.html",
    "https://anlatilaninotesi.com.tr/20261210/ptt-memurlari-yeni-kurumlarina-geciyor-1110940298.html",
    "https://anlatilaninotesi.com.tr/20261210/turkiyeden-4-kadin-fizikci-dunyanin-ilk-100-kadin-bilim-insani-arasinda-yer-aldi-1110941098.html",
    "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html",
@@ -2698,7 +2696,9 @@
    "https://anlatilaninotesi.com.tr/20261217/turkiyede-2026da-en-cok-siparis-verilen-yemek-belli-oldu-1111090157.html",
    "https://anlatilaninotesi.com.tr/20261217/dink-ailesinin-avukati-anlattihrant-dink-cinayetine-iliskin-2-yeni-raporda-neler-var-1111090349.html",
    "https://anlatilaninotesi.com.tr/20261217/israil-isgal-altindaki-bati-seriada-3-binin-uzerinde-konut-yerlesim-planinin-ilerletilmesini-1111090873.html",
-   "https://anlatilaninotesi.com.tr/20261217/tff-duyurdu-haftanin-hakemleri-belli-oldu-1111091063.html"
+   "https://anlatilaninotesi.com.tr/20261217/tff-duyurdu-haftanin-hakemleri-belli-oldu-1111091063.html",
+   "https://anlatilaninotesi.com.tr/20261217/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu-1111091534.html",
+   "https://anlatilaninotesi.com.tr/20261217/g20-trumpin-cenaze-toreniydi-turkiye-trump-yoluna-son-anda-dahil-edildi-1111091677.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2813,11 +2813,6 @@
   ]
  },
  "recent_titles": [
-  "eyüpsultanda sepetli vinç devrildi yaralılar var",
-  "yenidoğan çetesi soruşturmasıyla gündem olmuştu özel reyap istanbul hastanesi satılıyor istenen rakam belli oldu",
-  "hüseyin yayman cumhurbaşkanımızın ilk fırsatta şama gitmesi söz konusu",
-  "samsungdan yeni batarya teknolojisi telefonların kapasitesi artacak",
-  "trumptan suudi arabistana umarım anlaşmayı yaparlar",
   "italyanlar teyit edildi diyerek gece yarısı romelu lukaku gelişmesini duyurdular",
   "bakan ersoy gastronomi dünyasıyla akmde buluştu",
   "ivanka trump babasının teklifini reddetti bm büyükelçiliği teklifine ret yanıtı geldi",
@@ -4312,6 +4307,11 @@
   "israil işgal altındaki batı şeriada 3 binin üzerinde konut yerleşim planının ilerletilmesini onayladı",
   "piyasalarda yıl sonu alarmı altın ve borsada kritik beklenti",
   "tff duyurdu haftanın hakemleri belli oldu",
-  "hülya avşarın kızı zehra çilingiroğlunun ehliyetine el konuldu"
+  "hülya avşarın kızı zehra çilingiroğlunun ehliyetine el konuldu",
+  "süper ligde haftanın hakemleri belli oldu",
+  "vanda beyaz karga görüldü güzelliği mest etti",
+  "kalbim sana emanette rajanın zorlu yas süreci durumdan kurtulabilecek mi",
+  "g20 trumpın cenaze töreniydi türkiye trump yoluna son anda dahil edildi",
+  "piyasaların gözü ecbde üçüncü faiz artışı bekleniyor altın yükselişte"
  ]
 }
