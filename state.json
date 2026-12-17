@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685176-eisenkot-netanyahu-doneminin-ozel-kalem-mudurunu-gorevden-aldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685177-imf-dunyanin-en-buyuk-musluman-ekonomilerini-acikladi-ne-s-arabistan-ne-bae-ne-de-katar",
    "https://www.haber7.com/guncel/haber/3685178-turkiye-filistinli-emel-bebege-umut-oldu-istanbulda-tedavi-altina-alindi",
    "https://www.haber7.com/dunya/haber/3685179-trumptan-son-dakika-turkiye-aciklamasi-tum-ulkelere-bunu-unutmayin-deyip-seslendi",
    "https://www.haber7.com/dunya/haber/3685179-trumptan-son-dakika-turkiye-aciklamasi-tum-ulkelere-seslendi-bunu-unutmayin",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3685620-fransada-kilise-yetimhanesi-skandali-din-gorevlisinden-istismar-itirafi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685622-konya-istanbul-yht-hatti-12-yasinda",
    "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirilmisti-2027de-basliyor",
-   "https://www.haber7.com/bursa/3685624-bursada-karisini-18-yerinden-bicaklayarak-olduren-sanigin-cezasi-bozuldu"
+   "https://www.haber7.com/bursa/3685624-bursada-karisini-18-yerinden-bicaklayarak-olduren-sanigin-cezasi-bozuldu",
+   "https://www.haber7.com/guncel/haber/3685623-meteoroloji-uzmanindan-2027-icin-kritik-uyari-kuraklik-riski-kapida",
+   "https://www.haber7.com/dunya/haber/3685625-abdnin-gizli-iran-aracisi-dolandirici-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2196,7 +2196,6 @@
    "https://www.mynet.com/magazin/halil-ergun-asgari-ucret-beklentisi-soruldu-elindeki-telefonu-gosterip-cevap-verdi-130100609160"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/yonetmelik-degisti-apartmanlarda-elektrikli-araclari-prizden-sarj-etmek-yasaklaniyor-neler-1110912265.html",
    "https://anlatilaninotesi.com.tr/20261210/eski-nba-yildizindan-dikkat-ceken-itiraf-bahisciler-icin-mac-performansini-degistirdi-1110935680.html",
    "https://anlatilaninotesi.com.tr/20261210/trumptan-irandaki-nukleer-tesise-olasi-saldiri-imasi-1110935910.html",
    "https://anlatilaninotesi.com.tr/20261210/israil-yeni-sizma-tehdidine-karsi-suriye-sinirindaki-askeri-varligini-artiriyor-1110936132.html",
@@ -2695,7 +2694,8 @@
    "https://anlatilaninotesi.com.tr/20261217/kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-1111085842.html",
    "https://anlatilaninotesi.com.tr/20261217/arastirma-ortaya-koydu-dunya-genelinde-cogu-kisinin-daha-fazla-tuketmesi-gereken-bir-besin-var-1111086167.html",
    "https://anlatilaninotesi.com.tr/20261217/kozinoglunun-olumune-iliskin-sorusturma-gozaltina-alinan-iki-oyuncu-adli-kontrolle-serbest-1111086884.html",
-   "https://anlatilaninotesi.com.tr/20261217/aranan-hukumlu-eglence-merkezinde-canli-yayin-yaparken-yakalandi-o-anlari-kaydetti-1111087489.html"
+   "https://anlatilaninotesi.com.tr/20261217/aranan-hukumlu-eglence-merkezinde-canli-yayin-yaparken-yakalandi-o-anlari-kaydetti-1111087489.html",
+   "https://anlatilaninotesi.com.tr/20261217/bakan-ersoydan-moskovada-turkiye-ile-rusya-arasinda-2027-icin-yeni-ucuslar-masada-1111087625.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2810,9 +2810,6 @@
   ]
  },
  "recent_titles": [
-  "israilde 7 ekim saldırıları için bağımsız komisyon kuruluyor",
-  "uzaylılar bizimle nasıl iletişim kurabilir bilim insanlarının yeni bir fikri var",
-  "antalyada plakasının rakamını bantla değiştirdi 140 bin lira para cezası yedi",
   "uzak şehir 77 bölüm 3 tanıtımı yayınlandı seyirciden sadakat tepkisi",
   "sosyal medyada makyaj videoları paylaşan kadın tazminatından oldu",
   "ticaret bakanlığından asgari ücret uyarısı fiyat artışlarına dikkat",
@@ -4309,6 +4306,9 @@
   "aranan hükümlü eğlence merkezinde canlı yayın yaparken yakalandı o anları kaydetti",
   "bursada karısını 18 yerinden bıçaklayarak öldüren sanığın cezası bozuldu",
   "meteoroloji uzmanından 2027 için kritik uyarı kuraklık riski kapıda",
-  "halil ergün asgari ücret beklentisi soruldu elindeki telefonu gösterip cevap verdi"
+  "halil ergün asgari ücret beklentisi soruldu elindeki telefonu gösterip cevap verdi",
+  "abdnin gizli iran aracısı dolandırıcı çıktı",
+  "beşiktaşın sır gibi sakladığı transferi belli oldu brezilyalı kanat geliyor",
+  "bakan ersoydan moskovada türkiye ile rusya arasında 2027 için yeni uçuşlar masada"
  ]
 }
