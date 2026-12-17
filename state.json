@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3685334-ukraynada-arda-turan-icin-buyuk-iddia",
    "https://ekonomi.haber7.com/ekonomi/haber/3685335-dogal-gaz-faturasinda-yeni-hesap-donemi-22-milyon-aboneyi-ilgilendiren-tum-detaylar",
    "https://ekonomi.haber7.com/ekonomi/haber/3685336-altinda-bekleyis-sona-mi-eriyor-mart-ayi-sinyali",
    "https://www.haber7.com/dunya/haber/3685338-netanyahu-ve-ailesini-olume-terk-edecekler-evi-ve-korumalari-elinden-alinacak",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685801-bardakci-numan-bey-turk-devlet-adamlarinin-yerine-getirmeye-cekindikleri-bir-isi-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685802-avrupaya-made-in-eu-cagrisi-yanlistan-suratle-donulmesini-umit-ediyoruz",
    "https://spor.haber7.com/super-lig/haber/3685803-corum-fknin-iki-teknik-direktor-adayi-fenerbahce-ve-trabzonsporun-eski-hocalari",
-   "https://www.haber7.com/guncel/haber/3685804-45-kiloluk-sirt-cantasiyla-mekkeye-yuruyen-alman-aktor-suriye-sinirinda-yardim-bekliyor"
+   "https://www.haber7.com/guncel/haber/3685804-45-kiloluk-sirt-cantasiyla-mekkeye-yuruyen-alman-aktor-suriye-sinirinda-yardim-bekliyor",
+   "https://spor.haber7.com/ikinci-lig/haber/3685806-sis-nedeniyle-ertelenmisti-1-lig-macinda-puanlar-paylasildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/kirmizi-bultenle-aranan-organize-suc-orgutu-uyesi-ozdemir-davran-sirbistanda-turkiyeye-iade-edilmek-1110953758.html",
    "https://anlatilaninotesi.com.tr/20261210/ukraynali-gazetecilerden-zelenskiyle-kapali-toplantilara-boykot-cagrisi-1110955636.html",
    "https://anlatilaninotesi.com.tr/20261211/bakan-uraloglundan-hgs-aciklamasi-hizli-ve-pratik-bir-gecisi-ilerleyen-gunlerde-hayata-geciriyoruz-1110955751.html",
    "https://anlatilaninotesi.com.tr/20261211/cumhurbaskanligi-genel-sekreterligi-ile-bazi-bakanliklara-dair-atama-ve-gorevden-alma-kararlari-1110956287.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/belousov-dhcnin-tamamen-kontrol-altina-alinmasi-icin-ukrayna-ordusunun-asilacak-son-savunma-hatti-1111103758.html",
    "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleir-abd-temsilciler-meclisi-trumpin-epstein-vetosunu-415e-karsi-5-oyla-reddetti-1111104092.html",
    "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-ingilterede-700-yillik-lordlar-kamarasi-kaldiriliyor-yerine-secilmis-senato-gelecek-1111104370.html",
-   "https://anlatilaninotesi.com.tr/20261217/bakan-tekinden-ogretmen-atamasi-aciklamasi-1111104675.html"
+   "https://anlatilaninotesi.com.tr/20261217/bakan-tekinden-ogretmen-atamasi-aciklamasi-1111104675.html",
+   "https://anlatilaninotesi.com.tr/20261217/belcikada-istifa-eden-basbakan-de-wever-erken-secime-kapiyi-araladi-1111105031.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2822,9 +2822,6 @@
   ]
  },
  "recent_titles": [
-  "abdullah kiğılıya veda cenaze töreninde dikkat çeken detay",
-  "naim süleymanoğlunu türkiyeye getiren rasim arda ölü bulundu",
-  "annesinin yanından çocuğunu kaçırma teşebbüsü kamerada",
   "vali canalp makam aracını engelli ve yaşlı vatandaşlara tahsis etti",
   "murat ceylanın yerine survivor sunuculuğu için eski isim konuşuluyor",
   "ömer gedik kedileri için film arıyor",
@@ -4321,6 +4318,9 @@
   "ingilterede 700 yıllık lordlar kamarası kaldırılıyor yerine seçilmiş senato gelecek",
   "bakan tekinden öğretmen ataması açıklaması",
   "çorum fknın iki teknik direktör adayı fenerbahçe ve trabzonsporun eski hocaları",
-  "45 kiloluk sırt çantasıyla mekkeye yürüyen alman aktör suriye sınırında yardım bekliyor"
+  "45 kiloluk sırt çantasıyla mekkeye yürüyen alman aktör suriye sınırında yardım bekliyor",
+  "sis nedeniyle ertelenmişti 1 lig maçında puanlar paylaşıldı",
+  "birleşmiş milletler dünya turizm örgütü tescilledi türkiye dünya dördüncüsü",
+  "belçikada istifa eden başbakan de wever erken seçime kapıyı araladı"
  ]
 }
