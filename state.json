@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685362-g20de-tatli-anlar-meloniden-takaichiye-dostluk-hediyesi",
-   "https://www.haber7.com/medya/haber/3685363-gelinde-hancer-sessiz-kalmiyor-irem-intikam-icin-ne-yapacak",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685339-samed-agirbas-geri-donusum-iscilerinin-emegi-sifir-atik-hareketinin-en-kiymetli-unsurlarindan-biri",
    "https://ekonomi.haber7.com/ekonomi/haber/3685364-turkiye-ile-arnavutluk-arasinda-2-milyar-dolarlik-ticaret-hedefi",
    "https://www.haber7.com/guncel/haber/3685359-son-dakikaantalya-valisi-duyurdu-rus-yolcu-ucaginda-bomba-ihbari-asilsiz",
    "https://ekonomi.haber7.com/ekonomi/haber/3685282-borsa-gunun-ilk-yarisinda-negatif-seyretti",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685830-aymden-kripto-piyasasinda-kritik-karar-spknin-bazi-yetkileri-iptal-edildi",
    "https://www.haber7.com/guncel/haber/3685831-unlu-sunucu-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3685832-kigilinin-aile-albumunden-erenkoy-izleri-cilehaneye-giden-yol-sultanhamamdan-gecti",
-   "https://www.haber7.com/guncel/haber/3685833-bakan-ciftciden-konyada-seb-i-arus-mesaji-gazze-ve-insan-vakti-vurgusu"
+   "https://www.haber7.com/guncel/haber/3685833-bakan-ciftciden-konyada-seb-i-arus-mesaji-gazze-ve-insan-vakti-vurgusu",
+   "https://www.haber7.com/dunya/haber/3685834-komsu-ulkede-kritik-gelisme-bolgeyi-teslim-aldilar",
+   "https://www.haber7.com/guncel/haber/3685835-bir-ilimizde-egitime-1-gun-ara-verildi",
+   "https://www.haber7.com/guncel/haber/3685836-piknikcilerin-buldugu-kafatasi-korkunc-gercegi-ortaya-cikardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/meteoroloji-bu-kez-pes-pese-uyardi-turkiyeyi-nasil-bir-gun-bekliyor-1110957030.html",
    "https://anlatilaninotesi.com.tr/20261211/napolyonun-iki-asirlik-kilici-gizemli-bir-aliciya-satildi-milyonlar-odedi-1110957764.html",
    "https://anlatilaninotesi.com.tr/20261211/fbidan-trumpa-sira-disi-unvan-artik-o-da-ozel-ajan-1110957929.html",
    "https://anlatilaninotesi.com.tr/20261211/yeni-parti-genel-baskan-yardimcisi-ve-zonguldak-milletvekili-deniz-yavuzyilmaz-istifa-etti-1110958160.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/fico-zelenskiy-ab-zirvesinde-para-istedi-ancak-atmosfer-bu-kez-farkliydi-1111105944.html",
    "https://anlatilaninotesi.com.tr/20261217/bakan-memisoglu-acikladi-halkin-yuzde-65i-kilolu-yuzde-33u-tutun-bagimlisi-1111106066.html",
    "https://anlatilaninotesi.com.tr/20261217/ibbden-kentsel-donusum-destegi-konut-ve-is-yerleri-icin-odeme-miktari-belli-oldu-1111106252.html",
-   "https://anlatilaninotesi.com.tr/20261217/rusyadan-israile-suriyede-istikrari-bozacak-adimlardan-kacinma-cagrisi-1111106392.html"
+   "https://anlatilaninotesi.com.tr/20261217/rusyadan-israile-suriyede-istikrari-bozacak-adimlardan-kacinma-cagrisi-1111106392.html",
+   "https://anlatilaninotesi.com.tr/20261217/burnham-muhalefet-lideri-badenochu-rusya-ile-gerilimi-tirmandirmak-istemekle-sucladi-1111106545.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2822,8 +2822,6 @@
   ]
  },
  "recent_titles": [
-  "kelechi iheanacho 1 ligde güle oynaya gol atıyor",
-  "dünyaya ihraç ediliyordu bir zamanların gözde mesleği yok olma tehlikesinde",
   "kırıkkalede yeni yol hizmete açıldı yıllık 118 milyon liralık tasarruf sağlayacak",
   "doğalgaz kesintisi karsı etkiledi valilikten beklenen açıklama geldi",
   "çapraz çayında kadın cesedi bulundu detaylar kahretti",
@@ -4321,6 +4319,8 @@
   "kiğılının aile albümünden erenköy izleri çilehaneye giden yol sultanhamamdan geçti",
   "bakan çiftçiden konyada şebi arus mesajı gazze ve insan vakti vurgusu",
   "komşu ülkede kritik gelişme bölgeyi teslim aldılar",
-  "bir ilimizde eğitime 1 gün ara verildi"
+  "bir ilimizde eğitime 1 gün ara verildi",
+  "piknikçilerin bulduğu kafatası korkunç gerçeği ortaya çıkardı",
+  "burnham muhalefet lideri badenochu rusya ile gerilimi tırmandırmak istemekle suçladı"
  ]
 }
