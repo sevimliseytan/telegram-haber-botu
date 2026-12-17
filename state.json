@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685293-pentagon-yuzlerce-askeri-ilk-kez-bolgeye-gonderiyor-isgal-hazirligi-basladi",
-   "https://www.haber7.com/dunya/haber/3685244-g20de-zirve-diplomasisi-pekin-washington-hattinda-ne-konusuldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685292-acun-ilicaliya-dev-gelir-yine-turnayi-gozunden-vurdu",
    "https://www.haber7.com/ulkede-bugun/haber/3685294-adanada-7-milyon-tlsini-yatirdi-icralik-oldu",
    "https://www.haber7.com/guncel/haber/3685295-burdurda-kavga-bir-kisi-yaralandi-gozaltilar-var",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3685741-esenyurtta-korkutan-yikim-ani-15-katli-bina-saniyeler-icinde-boyle-coktu",
    "https://www.haber7.com/dunya/haber/3685742-barisin-anahtari-ankarada-zelenskiy-turkiyeyi-isaret-etti",
    "https://www.haber7.com/guncel/haber/3685744-on-yargilara-aldirmadi-erkek-berberinde-ustaligini-konusturdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685749-cevre-bakanligi-498-personel-alacak-basvurular-basladi-iste-kadro-dagilimi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685749-cevre-bakanligi-498-personel-alacak-basvurular-basladi-iste-kadro-dagilimi",
+   "https://www.haber7.com/siyaset/haber/3685748-bbp-lideri-mustafa-destici-asgari-ucret-42-bin-lira-olsun",
+   "https://www.haber7.com/dunya/haber/3685751-irandan-hurmuz-aciklamasi-abdye-ait-iha-dusuruldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/putinin-aciklamalari-akkuyunun-belirlenen-takvim-cercevesinde-ilerlemesi-onemli-bir-gelisme-1110949031.html",
    "https://anlatilaninotesi.com.tr/20261210/rus-ordusu-zaporojyedeki-dinyeper-hidroelektrik-santralinin-uzerindeki-viyadugu-vurdu-1110950137.html",
    "https://anlatilaninotesi.com.tr/20261210/vietnamli-uzman-rassvet-projesi-rusyanin-teknolojik-bagimsizligini-guclendirebilir-1110950300.html",
    "https://anlatilaninotesi.com.tr/20261210/son-dakika-haberleri-israilde-eisenkot-hukumeti-guvenoyu-aldi-netanyahu-donemi-sona-erdi-1110950428.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/istanbulda-mezar-ucretlerine-yuzde-100e-varan-zam-teklifi-bos-mezar-yeri-670-bin-tlye-cikiyor-1111097917.html",
    "https://anlatilaninotesi.com.tr/20261217/kosova-meclisinde-iktidar-ve-muhalefet-milletvekilleri-arasinda-arbede-cikti-1111098065.html",
    "https://anlatilaninotesi.com.tr/20261217/anne-babalar-dikkat-cocuklarin-fotograflarini-sosyal-medyada-paylasmanin-riskleri-neler--1111075343.html",
-   "https://anlatilaninotesi.com.tr/20261217/dunyanin-en-iyi-100-peyniri-aciklandi-turkiyeden-sadece-bir-peynir-listeye-girebildi-1111098582.html"
+   "https://anlatilaninotesi.com.tr/20261217/dunyanin-en-iyi-100-peyniri-aciklandi-turkiyeden-sadece-bir-peynir-listeye-girebildi-1111098582.html",
+   "https://anlatilaninotesi.com.tr/20261217/putin-dunyadaki-catisma-potansiyeli-artiyor-1111098990.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,9 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "manchester citynin kural ihlali davasında temyiz süreci başlıyor",
-  "formula 1de ferrari takım patronu frederic vasseur istifa etti",
-  "bizzat fabrizio romano açıkladı victor osimhen ocak ayında galatasaraydan ayrılacak mı",
   "rusya eski kömür ocaklarını veri merkezlerine dönüştürecek",
   "bosna savaşı 31 yıl önce bugün dayton anlaşmasıyla sona erdi",
   "zihni güçlendiriyor düzenli yediğinizde faydaları saymakla bitmiyor",
@@ -4320,6 +4317,9 @@
   "barışın anahtarı ankarada zelenskiy türkiyeyi işaret etti",
   "ön yargılara aldırmadı erkek berberinde ustalığını konuşturdu",
   "çevre bakanlığı 498 personel alacak başvurular başladı işte kadro dağılımı",
-  "bbp lideri mustafa destici asgari ücret 42 bin lira olsun"
+  "bbp lideri mustafa destici asgari ücret 42 bin lira olsun",
+  "irandan hürmüz açıklaması abdye ait iha düşürüldü",
+  "gazzede 3 günlük yapışık ikizler hayatını kaybetti",
+  "putin dünyada çatışma potansiyeli artıyor"
  ]
 }
