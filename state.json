@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685329-pakistanda-otoyolda-silahli-saldiri-11-olu",
    "https://www.haber7.com/guncel/haber/3685330-54-ilde-nitelikli-dolandiricilik-operasyonu-185-supheli-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685331-igiad-2027-yili-insani-gecim-ucretini-acikladi",
    "https://www.haber7.com/yasam/haber/3685332-goren-donup-bir-daha-bakiyor-euronun-tursusunu-kurdu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/futbol/haber/3685796-genc-futbolcular-birbirine-girdi-gol-sonrasi-saha-savas-alanina-dondu",
    "https://www.haber7.com/guncel/haber/3685797-kardes-aile-sosyal-konut-projesinin-temeli-atildi-167-yetim-aileye-yuva-olacak",
    "https://www.haber7.com/guncel/haber/3685798-karabukte-heyelan-evin-duvarini-yikti-butun-emegimi-buraya-doktum-feryadi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3685799-idman-oncesi-kuleye-tirmandi-kendini-yakmakla-tehdit-etti"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3685799-idman-oncesi-kuleye-tirmandi-kendini-yakmakla-tehdit-etti",
+   "https://spor.haber7.com/galatasaray/haber/3685800-galatasarayli-futbolcularin-kan-tahlilleri-yapildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-1110953129.html",
    "https://anlatilaninotesi.com.tr/20261210/macron-ukraynaya-hava-savunma-destegi-icin-muttefikler-pariste-bulusacak-1110953639.html",
    "https://anlatilaninotesi.com.tr/20261210/trabzonspor-konferans-liginde-jabloneci-2-0-maglup-etti-1110953592.html",
    "https://anlatilaninotesi.com.tr/20261210/israilin-yeni-basbakani-gadi-eisenkot-oldu-1110954069.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/amerikan-basini-yapay-zekanin-hatali-yuz-eslestirmesi-masum-insanlari-tutuklatiyor-1111102326.html",
    "https://anlatilaninotesi.com.tr/20261217/yapay-zeknin-sahibi-devletin-kendisiyse-kim-mudahale-edecek-1111102446.html",
    "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-abd-ticaret-bakani-duyurdu-alice-huang-hakkinda-iddianame-duzenlenecek-1111102866.html",
-   "https://anlatilaninotesi.com.tr/20261217/degtyarev-rus-sporculari-kabul-etmeyen-avrupa-ulkeleri-turnuva-duzenleyemeyecek-1111103047.html"
+   "https://anlatilaninotesi.com.tr/20261217/degtyarev-rus-sporculari-kabul-etmeyen-avrupa-ulkeleri-turnuva-duzenleyemeyecek-1111103047.html",
+   "https://anlatilaninotesi.com.tr/20261217/iki-tayyip-erdogan-var-1111103194.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,8 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "nasanın roman uzay teleskobu rekor kırdı gizli dünyalar ortaya çıkacak",
-  "petrol fiyatlarındaki yükseliş faiz artırımı endişelerini körükledi altın yüzde 1den fazla geriledi",
   "milyonlarca vatandaşı ilgilendiriyor bakanlık uyardı tarihleri kontrol edin",
   "izmirde agil alesgerin imza gününe yoğun ilgi",
   "kapalı garajda facia anne kapıyı açınca dehşete düştü 2 genç yoğun bakımda",
@@ -4320,6 +4318,8 @@
   "genç futbolcular birbirine girdi gol sonrası saha savaş alanına döndü",
   "kardeş aile sosyal konut projesinin temeli atıldı 167 yetim aileye yuva olacak",
   "karabükte heyelan evin duvarını yıktı bütün emeğimi buraya döktüm feryadı",
-  "idman öncesi kuleye tırmandı kendini yakmakla tehdit etti"
+  "idman öncesi kuleye tırmandı kendini yakmakla tehdit etti",
+  "galatasaraylı futbolcuların kan tahlilleri yapıldı",
+  "iki tayyip erdoğan var"
  ]
 }
