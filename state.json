@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685247-tarihin-coplugunde-siyaset-eselemek",
-   "https://www.haber7.com/mugla/3685246-muglada-cinayet-kocasini-oldurdu",
    "https://www.haber7.com/saglik/haber/3685248-diz-kireclenmesinin-2045te-658-milyon-kisiyi-etkilemesi-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685249-asgari-ucrette-kritik-hafta-gozler-ucuncu-toplantiya-cevrildi",
    "https://www.haber7.com/guncel/haber/3685250-saglam-karakterli-ve-imanli-bir-genclik-yedi-hilal",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3685696-israilden-dikkat-ceken-turkiye-hamlesi-eisenkot-trumptan-yardim-isteyecek",
    "https://www.haber7.com/guncel/haber/3685697-imamoglunun-diploma-sorusturmasinda-yeni-gelisme-belcikaya-19-soru",
    "https://spor.haber7.com/super-lig/haber/3685698-kasimpasa-ve-fenerbahce-arasinda-47-randevu",
-   "https://www.haber7.com/egitim/haber/3685699-meb-akademisinde-beklenen-liste-aciklandi-asil-ve-yedek-adaylar-belli-oldu"
+   "https://www.haber7.com/egitim/haber/3685699-meb-akademisinde-beklenen-liste-aciklandi-asil-ve-yedek-adaylar-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirildi-2027de-resmen-basliyor",
+   "https://www.haber7.com/guncel/haber/3685701-30-ay-hapis-cezasi-bulunan-unlu-rapci-ati242-antalyada-tutuklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2198,7 +2198,8 @@
    "https://www.mynet.com/magazin/pinar-altug-un-iddiali-secimi-tam-not-aldi-bakan-bir-daha-bakti-130100609166",
    "https://www.mynet.com/magazin/babasina-bobregini-satti-deniyordu-ferdi-tayfur-un-buyuk-oglu-sert-cikti-130100609169",
    "https://www.mynet.com/magazin/omur-gedik-babasina-veda-etti-gozyaslarina-boguldu-130100609175",
-   "https://www.mynet.com/magazin/caglar-ertugrul-saclarini-sariya-boyatti-son-hali-gundem-oldu-130100609178"
+   "https://www.mynet.com/magazin/caglar-ertugrul-saclarini-sariya-boyatti-son-hali-gundem-oldu-130100609178",
+   "https://www.mynet.com/magazin/unlu-rapci-ati242-turkiye-ye-doner-donmez-tutuklandi-130100609181"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261210/enerji-uzmani-ozkol-putinin-akkuyu-aciklamasi-turkiye-rusya-enerji-isbirligi-acisindan-onemli-1110946748.html",
@@ -2814,13 +2815,11 @@
    "https://www.turkiyehaberajansi.com/mhp-istanbul-il-baskani-volkan-yilmaz-dan-idealist-basin-platformu-na-carpici-mesajlar-istanbul-sahipsiz-degil-kaderine-terk-edilemez/132024/",
    "https://www.turkiyehaberajansi.com/yigitbasi-kadin-cinayetlerinde-son-3-yilda-dusus-oldu/132030/",
    "https://www.turkiyehaberajansi.com/ozel-harekat-baskani-tercanoglu-na-hayirli-olsun-ziyareti/132031/",
-   "https://www.turkiyehaberajansi.com/emekli-polis-ucak-yolculugunda-975-tl-silah-tasima-ucreti-istenince-isyan-etti/132032/"
+   "https://www.turkiyehaberajansi.com/emekli-polis-ucak-yolculugunda-975-tl-silah-tasima-ucreti-istenince-isyan-etti/132032/",
+   "https://www.turkiyehaberajansi.com/ucak-yolculugu-icin-975-tl-silah-tasima-ucreti-istenince-isyan-etti/132032/"
   ]
  },
  "recent_titles": [
-  "öğrencilere ulaşım müjdesi destek tutarı artırıldı bakan göktaş duyurdu",
-  "bursada hareket halindeki otomobilin camını sildi ceza aldı",
-  "italyan basını kirli planı ifşa etti doğu akdenizde mavi vatana karşı dörtlü kumpas",
   "antalyada kaybolan iki kardeşten acı haber 8 yaşındaki beratın cansız bedeni bulundu",
   "türkiye küresel veri trafiğinin yeni stratejik köprüsü olmaya hazırlanıyor",
   "kremlin putin bu akşam g20 zirvesine hitap edecek",
@@ -4317,6 +4316,9 @@
   "meb akademisinde beklenen liste açıklandı asıl ve yedek adaylar belli oldu",
   "çağlar ertuğrul saçlarını sarıya boyattı son hali gündem oldu",
   "2019da durdurulmuştu dolmabahçelevazım tünelinde çalışmalar 7 yıl sonra yeniden başlayacak",
-  "uçak yolculuğu için 975 tl silah taşıma ücreti istenince isyan etti"
+  "uçak yolculuğu için 975 tl silah taşıma ücreti istenince isyan etti",
+  "30 ay hapis cezası bulunan ünlü rapçi ati242 antalyada tutuklandı",
+  "numan kurtulmuş dijital dünya oligarkları en az uyuşturucu kartelleri kadar tehlikeli",
+  "ünlü rapçi ati242 türkiyeye döner dönmez tutuklandı"
  ]
 }
