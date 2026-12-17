@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685353-japonyada-dis-ticaret-acigi-beklentilerin-uzerine-cikti",
-   "https://www.haber7.com/dunya/haber/3685354-kosta-rikada-freni-bosalan-tir-dehset-sacti-13-yarali",
    "https://www.haber7.com/medya/haber/3685355-kalbim-sana-emanette-raja-babasini-kaybediyor-kendisini-affedebilecek-mi",
    "https://www.haber7.com/guncel/haber/3685356-ozgur-ozel-yine-alay-konusu-oldu-papagana-yeni-parti-dedirtmeye-calisti",
    "https://spor.haber7.com/trabzonspor/haber/3685357-trabzonspordan-mohamed-salah-ve-fabinho-icin-sakatlik-aciklamasi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685820-istanbulda-aylik-ogrenci-abonmanlarina-indirim-her-gecis-1-lira-oldu",
    "https://www.haber7.com/guncel/haber/3685822-konya-buyuksehir-uluslararasi-ogrenen-sehirler-bulusmasina-ev-sahipligi-yapti",
    "https://www.haber7.com/siyaset/haber/3685823-mhpli-yucel-buluttan-vahdettin-tartismalarina-ders-gibi-sozler",
-   "https://www.haber7.com/egitim/haber/3685824-tiktok-akimlari-okullara-yayilirken-uzmanlar-uyardi-bazi-cocuklar-zorla-katiliyor"
+   "https://www.haber7.com/egitim/haber/3685824-tiktok-akimlari-okullara-yayilirken-uzmanlar-uyardi-bazi-cocuklar-zorla-katiliyor",
+   "https://spor.haber7.com/fenerbahce/haber/3685825-super-lig-devinden-bidon-hamlesi",
+   "https://www.haber7.com/siyaset/haber/3685826-ak-partili-canbeyden-muhalefete-g20-yaniti-g20de-turkiye-etkisini-kabul-edelim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/trumptan-fede-elestiri-faiz-politikasi-tam-bir-delilik-abdnin-kotu-duruma-dusmesini-istiyor-gibi-1110956865.html",
    "https://anlatilaninotesi.com.tr/20261211/meteoroloji-bu-kez-pes-pese-uyardi-turkiyeyi-nasil-bir-gun-bekliyor-1110957030.html",
    "https://anlatilaninotesi.com.tr/20261211/napolyonun-iki-asirlik-kilici-gizemli-bir-aliciya-satildi-milyonlar-odedi-1110957764.html",
    "https://anlatilaninotesi.com.tr/20261211/fbidan-trumpa-sira-disi-unvan-artik-o-da-ozel-ajan-1110957929.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/abnin-2028-2034-butcesinde-ukrayna-yardimi-cikmazi-1111105671.html",
    "https://anlatilaninotesi.com.tr/20261217/fico-zelenskiy-ab-zirvesinde-para-istedi-ancak-atmosfer-bu-kez-farkliydi-1111105944.html",
    "https://anlatilaninotesi.com.tr/20261217/bakan-memisoglu-acikladi-halkin-yuzde-65i-kilolu-yuzde-33u-tutun-bagimlisi-1111106066.html",
-   "https://anlatilaninotesi.com.tr/20261217/ibbden-kentsel-donusum-destegi-konut-ve-is-yerleri-icin-odeme-miktari-belli-oldu-1111106252.html"
+   "https://anlatilaninotesi.com.tr/20261217/ibbden-kentsel-donusum-destegi-konut-ve-is-yerleri-icin-odeme-miktari-belli-oldu-1111106252.html",
+   "https://anlatilaninotesi.com.tr/20261217/rusyadan-israile-suriyede-istikrari-bozacak-adimlardan-kacinma-cagrisi-1111106392.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2822,8 +2822,6 @@
   ]
  },
  "recent_titles": [
-  "bakan abdulkadir uraloğlu balışeyhsulakyurt yolunun açılışını gerçekleştirdi",
-  "antalyada kuyumcuya benzinli saldırı soygun girişimi kamerada",
   "amasyada 72 köy yolu kardan kapalı",
   "niğdede 2 çırağını dövmekle suçlanan berber 2 ay sonra tahliye oldu",
   "niğdede çıraklarını döven şahıs tahliye edildi",
@@ -4321,6 +4319,8 @@
   "mhpli yücel buluttan vahdettin tartışmalarına ders gibi sözler",
   "tiktok akımları okullara yayılırken uzmanlar uyardı bazı çocuklar zorla katılıyor",
   "süper lig devinden bidon hamlesi",
-  "ibbden kentsel dönüşüm desteği konut ve iş yerleri için ödeme miktarı belli oldu"
+  "ibbden kentsel dönüşüm desteği konut ve iş yerleri için ödeme miktarı belli oldu",
+  "ak partili canbeyden muhalefete g20 yanıtı g20de türkiye etkisini kabul edelim",
+  "rusyadan israile suriyede istikrarı bozacak adımlardan kaçınma çağrısı"
  ]
 }
