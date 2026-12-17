@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685103-rusyadan-482-milyar-dolarlik-itiraf-petrol-anlasmasi-ulkeye-servet-kazandirdi",
    "https://www.haber7.com/siyaset/haber/3685105-chpde-salicinin-ardindan-kilicdarogluna-bir-rakip-daha-muharrem-ince-de-geliyor",
    "https://www.haber7.com/ekonomi/haber/3685106-fransada-metaya-275-milyon-avroluk-para-cezasi",
    "https://www.haber7.com/mersin/3685108-mersinde-3-bin-600-meyve-fidaninda-hastalik-tespit-edildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685540-turkiye-korkusu-harekete-gecirdi-israil-abdye-yeni-bir-f-35-teklifine-hazirlaniyor",
    "https://www.haber7.com/seyahat/haber/3685547-ejderha-detayi-ilgi-cekiyor-adanadaki-ulu-cami-5-asirdir-ayakta",
    "https://www.haber7.com/guncel/haber/3685549-cumhurbaskanligi-ve-bagli-kurumlarin-butcesi-tbmmden-gecti-durandan-tesekkur-mesaji",
-   "https://www.haber7.com/guncel/haber/3685549-durandan-tesekkur-mesaji-cumhurbaskanligi-ve-bagli-kurumlarin-butcesi-kabul-edildi"
+   "https://www.haber7.com/guncel/haber/3685549-durandan-tesekkur-mesaji-cumhurbaskanligi-ve-bagli-kurumlarin-butcesi-kabul-edildi",
+   "https://www.haber7.com/guncel/haber/3685553-eskisehirde-iki-motosikletin-carpistigi-anlar-kask-kamerasinda"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2193,7 +2193,6 @@
    "https://www.mynet.com/magazin/cagla-sikel-beyaz-elbisesiyle-sov-yapti-kim-der-iki-cocuk-annesi-130100609148"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/japonyada-yazilim-krizi-110dan-fazla-ucus-iptal-edildi-1110932841.html",
    "https://anlatilaninotesi.com.tr/20261210/real-madrid-zirvede-sampiyonlar-liginde-26-gollu-gece-1110933052.html",
    "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html",
    "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
@@ -2692,7 +2691,8 @@
    "https://anlatilaninotesi.com.tr/20261217/trump-epstein-dosyalarina-iliskin-yasa-tasarisini-veto-etti-1111083144.html",
    "https://anlatilaninotesi.com.tr/20261217/plastik-poset-fiyatina-zam-1-ocakta-yeni-donem-basliyor-1111083434.html",
    "https://anlatilaninotesi.com.tr/20261217/galatasarayin-eski-yildizi-mauro-icardi-mujdeli-haberi-duyurdu-seni-bekliyoruz-1111083723.html",
-   "https://anlatilaninotesi.com.tr/20261217/nvidia-ceosu-huangdan-yeni-iliski-itirafi--baska-yabanci-uyruklu-kadinlarla-da-iliskim-vardi-1111083854.html"
+   "https://anlatilaninotesi.com.tr/20261217/nvidia-ceosu-huangdan-yeni-iliski-itirafi--baska-yabanci-uyruklu-kadinlarla-da-iliskim-vardi-1111083854.html",
+   "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2807,11 +2807,6 @@
   ]
  },
  "recent_titles": [
-  "lavrovun kıyafet tercihi tüm dikkatleri üzerine çekti",
-  "ne tarihi eser ne define toprağın altından tam 80 kiloluk ekmek çıktı",
-  "brent petrolde 4 ayın en düşük seviyesi görüldü piyasaları hareketlendiren gelişme",
-  "abden çine ekonomik ilişkilerde denge ve eşit rekabet çağrısı",
-  "meta çöktü paylaşımı gündem oldu 42 saat sonra internet kapanacak",
   "muhsin köse abd ziyaretinde cumhurbaşkanı erdoğana eşlik etti",
   "otomobil pazarında 2027 uyarısı satışlar 900 bine kadar gerileyebilir",
   "istanbulda 12 katlı binada yangın çıktı itfaiye üst katlarda mahsur kalan 30 kişiyi kurtardı",
@@ -4306,6 +4301,11 @@
   "çağla şıkel beyaz elbisesiyle şov yaptı kim der iki çocuk annesi",
   "nvidia ceosu huangdan yeni ilişki itirafı başka yabancı uyruklu kadınlarla da ilişkim vardı",
   "cumhurbaşkanlığı ve bağlı kurumların bütçesi tbmmden geçti durandan teşekkür mesajı",
-  "durandan teşekkür mesajı cumhurbaşkanlığı ve bağlı kurumların bütçesi kabul edildi"
+  "durandan teşekkür mesajı cumhurbaşkanlığı ve bağlı kurumların bütçesi kabul edildi",
+  "eskişehirde iki motosikletin çarpıştığı anlar kask kamerasında",
+  "aldatıcı indirim reklamlarına 47 milyon lirayı aşan ceza",
+  "dolar ve euro kaç tl oldu işte güncel fiyatlar",
+  "sivasta başsavcı doktor eşini öldürdü",
+  "gözde tatil ülkesi taylanda giriş ücreti geliyor türk turistleri de kapsıyor"
  ]
 }
