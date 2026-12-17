@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3685369-kapadokyanin-yer-alti-sehirlerinin-gizemi-suruyor-insanlarin-hikayeleri-ortaya-cikacak",
    "https://www.haber7.com/dunya/haber/3685370-modern-cagin-gorunmeyen-salgini-seulden-yalnizliga-dev-butce",
    "https://ekonomi.haber7.com/ekonomi/haber/3685372-kongodan-45-sirkete-ihracat-freni-son-bir-yilin-dibini-goren-bakir-bir-anda-firladi",
    "https://www.haber7.com/guncel/haber/3685371-ankarada-kamyonun-carptigi-ahsen-zehranin-son-goruntuleri-ortaya-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/otomobil/haber/3685839-abdden-cin-dahil-dort-ulkeye-otomobil-ambargosu",
    "https://www.haber7.com/guncel/haber/3685841-msbden-dikkat-ceken-paylasim-hazir-ates-firtinadan-tam-isabet",
    "https://spor.haber7.com/fenerbahce/haber/3685842-guendouzi-kerem-akturkoglu-kavgasi-iddialarina-fenerbahceden-aciklama",
-   "https://spor.haber7.com/uefa-konferans-ligi/haber/3685829-kizilyildiz-trabzonspor-canli"
+   "https://spor.haber7.com/uefa-konferans-ligi/haber/3685829-kizilyildiz-trabzonspor-canli",
+   "https://www.haber7.com/dunya/haber/3685843-korku-filminden-farksiz-abdde-bir-kamyon-kasasindan-15-ceset-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/kuzey-koreden-sert-cikis-abd-ve-guney-kore-nukleer-guclerimizin-hedefidir-1110958364.html",
    "https://anlatilaninotesi.com.tr/20261211/fbia-buyuk-siber-saldiri-100-bin-kisinin-bilgileri-calindi-1110958511.html",
    "https://anlatilaninotesi.com.tr/20261211/hamastan-israilin-yeni-hukumetine-dikkat-ceken-mesaj-isgalin-niteligini-degistirmez-1110958777.html",
    "https://anlatilaninotesi.com.tr/20261211/melania-trump-alyoskideki-insani-yardim-misyonu-harika-bir-basariydi-1110959020.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/burnham-muhalefet-lideri-badenochu-rusya-ile-gerilimi-tirmandirmak-istemekle-sucladi-1111106545.html",
    "https://anlatilaninotesi.com.tr/20261217/iran-hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi-1111106698.html",
    "https://anlatilaninotesi.com.tr/20261217/trumpin-veto-karari-gecersiz-kilindi-epstein-tasarisi-abd-senatosunda-kabul-edilerek-yasalasti-1111106835.html",
-   "https://anlatilaninotesi.com.tr/20261217/mecliste-kabul-edildi-izmirde-riskli-yapilar-icin-kira-ve-tasinma-destegi-karari-1111106977.html"
+   "https://anlatilaninotesi.com.tr/20261217/mecliste-kabul-edildi-izmirde-riskli-yapilar-icin-kira-ve-tasinma-destegi-karari-1111106977.html",
+   "https://anlatilaninotesi.com.tr/20261217/zaharova-rusya-japonya-ile-diyaloga-acik-1111107125.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2822,9 +2822,6 @@
   ]
  },
  "recent_titles": [
-  "celta vigo kalecisi ionut raduya soygun şoku ellerini bağlayıp odaya kilitlediler",
-  "altının kilogram fiyatı 6 milyon 140 bin liraya düştü",
-  "avrupada 50 milyar euroluk ticaret türk otomotivi için kritik gün",
   "abdullah kiğılı son yolculuğuna uğurlandı",
   "avrupaya 200 milyon euroluk fabrika çıkarması ispanyada dev tesis kuruluyor",
   "konyada araç devrildi yaşlı kadın ısrarla kazanın nerede olduğunu sordu",
@@ -4321,6 +4318,9 @@
   "msbden dikkat çeken paylaşım hazır ateş fırtınadan tam isabet",
   "mecliste kabul edildi izmirde riskli yapılar için kira ve taşınma desteği kararı",
   "guendouzi  kerem aktürkoğlu kavgası iddialarına fenerbahçeden açıklama",
-  "kızılyıldıztrabzonspor canli"
+  "kızılyıldıztrabzonspor canli",
+  "korku filminden farksız abdde bir kamyon kasasından 15 ceset çıktı",
+  "büyük çamlıca camii başmüezzini alphaytanın kameti dinleyenlerin gönlüne dokundu",
+  "zaharova rusya japonya ile diyaloğa açık"
  ]
 }
