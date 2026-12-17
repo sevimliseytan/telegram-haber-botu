@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685331-igiad-2027-yili-insani-gecim-ucretini-acikladi",
    "https://www.haber7.com/yasam/haber/3685332-goren-donup-bir-daha-bakiyor-euronun-tursusunu-kurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685333-catismalar-petrol-devlerine-yaradi-karlari-yuzde-54-artti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685334-ukraynada-arda-turan-icin-buyuk-iddia",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685798-karabukte-heyelan-evin-duvarini-yikti-butun-emegimi-buraya-doktum-feryadi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685799-idman-oncesi-kuleye-tirmandi-kendini-yakmakla-tehdit-etti",
    "https://spor.haber7.com/galatasaray/haber/3685800-galatasarayli-futbolcularin-kan-tahlilleri-yapildi",
-   "https://www.haber7.com/guncel/haber/3685801-bardakci-numan-bey-turk-devlet-adamlarinin-yerine-getirmeye-cekindikleri-bir-isi-yapti"
+   "https://www.haber7.com/guncel/haber/3685801-bardakci-numan-bey-turk-devlet-adamlarinin-yerine-getirmeye-cekindikleri-bir-isi-yapti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685802-avrupaya-made-in-eu-cagrisi-yanlistan-suratle-donulmesini-umit-ediyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/israilin-yeni-basbakani-gadi-eisenkot-oldu-1110954069.html",
    "https://anlatilaninotesi.com.tr/20261210/amasradaki-maden-ocagi-sorusturmasinda-4-tutuklama-bir-kisi-daha-gozaltinda-1110955163.html",
    "https://anlatilaninotesi.com.tr/20261210/kirmizi-bultenle-aranan-organize-suc-orgutu-uyesi-ozdemir-davran-sirbistanda-turkiyeye-iade-edilmek-1110953758.html",
    "https://anlatilaninotesi.com.tr/20261210/ukraynali-gazetecilerden-zelenskiyle-kapali-toplantilara-boykot-cagrisi-1110955636.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/degtyarev-rus-sporculari-kabul-etmeyen-avrupa-ulkeleri-turnuva-duzenleyemeyecek-1111103047.html",
    "https://anlatilaninotesi.com.tr/20261217/iki-tayyip-erdogan-var-1111103194.html",
    "https://anlatilaninotesi.com.tr/20261217/belousov-dhcnin-tamamen-kontrol-altina-alinmasi-icin-ukrayna-ordusunun-asilacak-son-savunma-hatti-1111103758.html",
-   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleir-abd-temsilciler-meclisi-trumpin-epstein-vetosunu-415e-karsi-5-oyla-reddetti-1111104092.html"
+   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleir-abd-temsilciler-meclisi-trumpin-epstein-vetosunu-415e-karsi-5-oyla-reddetti-1111104092.html",
+   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-ingilterede-700-yillik-lordlar-kamarasi-kaldiriliyor-yerine-secilmis-senato-gelecek-1111104370.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2822,8 +2822,6 @@
   ]
  },
  "recent_titles": [
-  "galatasarayın rakibi karıştı başlarında beşiktaşın eski hocası var",
-  "küresel dinleme ağının perde arkası deşifre oldu bakın arkasından kim çıktı",
   "karadenizde iha saldırısına uğrayan gemi rizede karaya oturdu",
   "sinopta ev yangını",
   "bopun kapsamı değişti sırada kafkasya ve hazar var",
@@ -4321,6 +4319,8 @@
   "bardakçı numan bey türk devlet adamlarının yerine getirmeye çekindikleri bir işi yaptı",
   "belousov dhcnin tamamen kontrol altına alınması için ukrayna ordusunun aşılacak son savunma hattı kaldı",
   "abd temsilciler meclisi trumpın epstein vetosunu 415e karşı 5 oyla reddetti",
-  "şehirleşme ve yaşam maliyetleri gayrimenkul tercihlerini nasıl etkiliyor"
+  "şehirleşme ve yaşam maliyetleri gayrimenkul tercihlerini nasıl etkiliyor",
+  "avrupaya made in eu çağrısı yanlıştan süratle dönülmesini ümit ediyoruz",
+  "ingilterede 700 yıllık lordlar kamarası kaldırılıyor yerine seçilmiş senato gelecek"
  ]
 }
