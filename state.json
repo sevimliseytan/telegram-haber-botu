@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685215-konyanin-6-ilcesinde-okullar-tatil-edildi",
-   "https://www.haber7.com/guncel/haber/3685234-hatayda-39-buyuklugunde-deprem",
-   "https://www.haber7.com/dunya/haber/3685235-trump-g20-hatirasi-dedi-erdogan-kirmadi-turkiye-yazili-cam-isimlik-ankaraya-getiriyor",
-   "https://www.haber7.com/guncel/haber/3685236-manisa-buyuksehir-belediyesinde-18-milyarlik-rant-iddiasi-ve-aykut-erdogdu-detayi",
    "https://www.haber7.com/saglik/haber/3685237-uzman-isim-uyardi-cocukluk-cagindaki-obezite-sirozun-zeminini-hazirliyor",
    "https://www.haber7.com/seyahat/haber/3685238-palandokenden-rekor-turkiyedeki-en-yuksek-kar-kalinliklari-belli-oldu",
    "https://www.haber7.com/dunya/haber/3685244-miamide-zirve-diplomasi-pekin-washington-hattinda-ne-konusuldu",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685689-1431-milyon-ton-uretim-ve-33-milyar-dolar-ihracat-tarimda-tarihi-rekor-kapida",
    "https://www.haber7.com/samsun/3685688-samsunda-satirla-islenen-cinayet-davasinda-karar",
    "https://ekonomi.haber7.com/ekonomi/haber/3685691-made-in-eu-yasasi-avrupa-parlamentosunda-kabul-edildi",
-   "https://www.haber7.com/siyaset/haber/3685668-chpden-dikkat-ceken-ittifak-mesaji-kusoglu-6li-masayi-isaret-etti-ornek-bir-hareketti"
+   "https://www.haber7.com/siyaset/haber/3685668-chpden-dikkat-ceken-ittifak-mesaji-kusoglu-6li-masayi-isaret-etti-ornek-bir-hareketti",
+   "https://www.haber7.com/guncel/haber/3685692-uzman-isim-milyonlarin-bekledigi-haberi-duyurdu-istanbula-ocakta-kar-yagacak-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685693-tcmb-aralikta-yillik-tuketici-enflasyonunun-gerilemesi-bekleniyor",
+   "https://www.haber7.com/guncel/haber/3685694-kastamonuda-tamirde-facia-lastikten-firlayan-jant-soforu-bitkisel-hayata-soktu",
+   "https://www.haber7.com/guncel/haber/3685695-iletisim-baskani-durandan-dijital-beka-uyarisi-teslim-olmayacagiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2200,7 +2200,6 @@
    "https://www.mynet.com/magazin/omur-gedik-babasina-veda-etti-gozyaslarina-boguldu-130100609175"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/ankara-icin-meteorolojiden-kritik-uyari-yarin-sabah-geliyor-1110945873.html",
    "https://anlatilaninotesi.com.tr/20261210/putinden-peskova-turk-basini-esprisi-ardindan-akkuyu-mesaji-geldi-ekonomiye-cok-olumlu-yansiyacak-1110946139.html",
    "https://anlatilaninotesi.com.tr/20261210/enerji-uzmani-ozkol-putinin-akkuyu-aciklamasi-turkiye-rusya-enerji-isbirligi-acisindan-onemli-1110946748.html",
    "https://anlatilaninotesi.com.tr/20261210/diplomasi-analisti-sachdevden-putinin-sozlerine-iliskin-degerlendirme-kuresel-guney-kimligini-1110946319.html",
@@ -2699,7 +2698,8 @@
    "https://anlatilaninotesi.com.tr/20261217/g3-g7-ve-g20-nedir-kuresel-gucun-masalarinda-kimler-var-1111088793.html",
    "https://anlatilaninotesi.com.tr/20261217/nepalden-israilin-bm-tesisi-saldirisina-iliskin-cagri-sorumlular-hesap-vermeli-1111093377.html",
    "https://anlatilaninotesi.com.tr/20261217/dunyaca-unlu-milyonluk-canta-zincir-markette-satisa-cikti-stoklar-aninda-tukendi-sosyal-medya-1111094028.html",
-   "https://anlatilaninotesi.com.tr/20261217/abdde-65-yillik-gelenek-sona-erebilir-115-trilyon-dolarlik-savunma-tasarisi-reddedildi-1111094155.html"
+   "https://anlatilaninotesi.com.tr/20261217/abdde-65-yillik-gelenek-sona-erebilir-115-trilyon-dolarlik-savunma-tasarisi-reddedildi-1111094155.html",
+   "https://anlatilaninotesi.com.tr/20261217/lavrov-ukrayna-krizi-ateskesle-degil-temel-nedenler-ortadan-kaldirilarak-cozumlenmeli-1111094522.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2816,8 +2816,6 @@
   ]
  },
  "recent_titles": [
-  "israil kabinesi 7 ekim saldırısıyla ilgili soruşturma başlatmayı kabul etti",
-  "bursada tiktok fenomenine 300 kişi dava açtı",
   "2027de finans sektöründen 10 beklenti",
   "eisenkotun seçim vaadiydi 7 ekim için devlet soruşturma komisyonu kuruldu",
   "muratbeye uluslararası arenada bir ödül daha",
@@ -4315,6 +4313,8 @@
   "tcmb aralıkta yıllık tüketici enflasyonunun gerilemesi bekleniyor",
   "ömür gedik babasına veda etti gözyaşlarına boğuldu",
   "chpden dikkat çeken ittifak mesajı kuşoğlu 6lı masayı işaret etti örnek bir hareketti",
-  "kastamonuda tamirde facia lastikten fırlayan jant şoförü bitkisel hayata soktu"
+  "kastamonuda tamirde facia lastikten fırlayan jant şoförü bitkisel hayata soktu",
+  "iletişim başkanı durandan dijital beka uyarısı teslim olmayacağız",
+  "lavrov ukrayna krizi ateşkesle değil temel nedenler ortadan kaldırılarak çözümlenmeli"
  ]
 }
