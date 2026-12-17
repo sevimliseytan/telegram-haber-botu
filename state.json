@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685312-kokina-demetleri-tezgahlarin-yildizi-oldu-bu-yil-satislar-3e-katlandi-fiyati-300-tl",
-   "https://www.haber7.com/yasam/haber/3670301-peynirin-tahtini-kapti-kemikleri-celik-gibi-yapiyor-zirveye-oturdu",
    "https://www.haber7.com/guncel/haber/3685313-karsta-feci-kaza-1-olu-9-yarali",
    "https://www.haber7.com/guncel/haber/3685315-turkiyeden-pakistana-taziye-mesaji",
    "https://www.haber7.com/ulkede-bugun/haber/3685314-evleri-yanarken-aglama-haydar-diyerek-esini-teselli-etmisti-yeni-evleri-insa-edildi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685780-istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi",
    "https://www.haber7.com/guncel/haber/3685781-adanada-bir-apartmanin-istinat-duvari-coktu",
    "https://www.haber7.com/seyahat/haber/3685782-tasteatlas-acikladi-dunyanin-en-iyi-mutfaklari-listesinde-turkiyenin-yeri-belli-oldu",
-   "https://www.haber7.com/teknoloji/haber/3685783-gelecegin-rotasi-wired-future-summitte-cizildi"
+   "https://www.haber7.com/teknoloji/haber/3685783-gelecegin-rotasi-wired-future-summitte-cizildi",
+   "https://www.haber7.com/guncel/haber/3685784-atasehirde-santiyedeki-isci-konteynerlerinde-yangin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685785-ziraat-bankasindan-ihracatcilara-ozel-kart-bankkart-ihracat"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/ingiltere-tarihinde-bir-ilk-bir-ulkenin-tum-vatandaslarina-vize-engeli-1110951393.html",
    "https://anlatilaninotesi.com.tr/20261210/vietnamli-uzman-nato-bir-tehdit-kaynagi-1110951836.html",
    "https://anlatilaninotesi.com.tr/20261210/rizede-aranan-cinayet-zanlisi-ali-apar-yakalandi--1110952328.html",
    "https://anlatilaninotesi.com.tr/20261210/arjantinli-uzman-putinin-halkla-uzun-sureli-diyalogu-buyuk-deger-tasiyor-1110952437.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/taksilerde-yeni-donem-25-aralika-kadar-sure-verildi-tum-esnaf-icin-zorunlu-olacak-1111099113.html",
    "https://anlatilaninotesi.com.tr/20261217/havalimaninda-yakalanmisti-unlu-rap-yildizi-ati242-tutuklandi-1111100996.html",
    "https://anlatilaninotesi.com.tr/20261217/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-oldu-1111101189.html",
-   "https://anlatilaninotesi.com.tr/20261217/iran-savasi-kuresel-enerji-piyasalarini-etkiledi-komur-tuketiminde-yeni-rekor-bekleniyor-1111098744.html"
+   "https://anlatilaninotesi.com.tr/20261217/iran-savasi-kuresel-enerji-piyasalarini-etkiledi-komur-tuketiminde-yeni-rekor-bekleniyor-1111098744.html",
+   "https://anlatilaninotesi.com.tr/20261217/italyada-sosyal-medyaya-yas-siniri-13-yasindan-kucuklere-yasak-getirildi-1111100307.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,8 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul arnavutköyde cadde adeta buz pistine döndü 10 araç kazaya karıştı",
-  "konyada şebi arus coşkusu sürüyor sema programlarına yoğun ilgi",
   "son 17 gün başvurmayanlar 4108 tl fazla ödeyecek",
   "trabzonda istinat duvarı çöken apartmanın son hali görüntülendi",
   "trabzonsporun tüm kayıpları dış sahada",
@@ -4320,6 +4318,8 @@
   "geleceğin rotası wired future summitte çizildi",
   "ataşehirde şantiyedeki işçi konteynerlerinde yangın",
   "iran savaşı küresel enerji piyasalarını etkiledi kömür tüketiminde yeni rekor bekleniyor",
-  "italyada sosyal medyaya yaş sınırı 13 yaşından küçüklere yasak getirildi"
+  "italyada sosyal medyaya yaş sınırı 13 yaşından küçüklere yasak getirildi",
+  "ziraat bankasından ihracatçılara özel kart bankkart ihracat",
+  "fransanın insan hakları maskesi düştü"
  ]
 }
