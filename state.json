@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685274-erdogan-aciklayacak-s-400lerin-rotasi-degisiyor",
-   "https://www.haber7.com/teknoloji/haber/3685276-openai-ve-microsofta-dava-acmisti-new-york-times-googlea-izin-verdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685271-spk-serbest-ozel-fonlara-sirket-sermayesinde-yuzde-10-ust-siniri-getirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685278-altinda-2027-alarmi-caldi-dev-bankadan-korkutan-tahmin",
-   "https://www.haber7.com/guncel/haber/3685277-kirklarelinde-yeni-nesil-suc-orgutleri-operasyonunda-1-supheli-yakalandi",
-   "https://www.haber7.com/guncel/haber/3685280-biz-susalim-resimler-konussun",
    "https://www.haber7.com/guncel/haber/3685279-fotograflar-turkiyeden-geminid-meteor-yagmuru-goruntulendi",
    "https://www.haber7.com/guncel/haber/3685281-disi-atin-pesine-dustu-iki-yayla-arasinda-firari-oldu-21inci-denemede-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685282-borsa-gune-yukselisle-basladi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/sivas/3685723-sivasta-bir-ogrenci-okul-penceresinden-dustu-durumu-kritik",
    "https://ekonomi.haber7.com/ekonomi/haber/3685725-yozgatta-kaz-mesaisi-basladi-karsa-bile-buradan-gonderiliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685724-tumbifed-7-akademi-bilim-ve-kultur-odulleri-sahiplerini-buluyor",
-   "https://www.haber7.com/guncel/haber/3685727-izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti"
+   "https://www.haber7.com/guncel/haber/3685727-izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti",
+   "https://www.haber7.com/guncel/haber/3685726-3-yasindaki-elif-mavinin-hayatini-kaybettigi-kazada-karar-cikti",
+   "https://www.haber7.com/guncel/haber/3685728-maslakta-korkunc-kaza-biri-takla-atti-digerinin-motoru-yola-firladi",
+   "https://www.haber7.com/yasam/haber/3685730-hakkaride-minibusun-altinda-kalan-anne-konustu-kizimin-cigliklari-aklimdan-cikmiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685729-milyonlarca-motosiklet-sahibine-1-ocak-uyarasi-zorunlu-oluyor",
+   "https://www.haber7.com/teknoloji/haber/3685731-turkiyeyi-dislayan-proje-cokmustu-enerjide-vanalar-yine-turkiyenin-elinde",
+   "https://www.haber7.com/yasam/haber/3680040-istanbulun-burnunun-dibinde-koye-yerlesene-1-milyon-lira-verilecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/libyali-eski-bakan-putin-batiya-cesaret-ve-kararlilikla-karsi-koyuyor-1110949646.html",
    "https://anlatilaninotesi.com.tr/20261210/katilimcilar-maskelerini-takip-geldi-projede-amacimiz-dislanmisligi-ortadan-kaldirmak-1110949770.html",
    "https://anlatilaninotesi.com.tr/20261210/putinin-aciklamalari-akkuyunun-belirlenen-takvim-cercevesinde-ilerlemesi-onemli-bir-gelisme-1110949031.html",
    "https://anlatilaninotesi.com.tr/20261210/rus-ordusu-zaporojyedeki-dinyeper-hidroelektrik-santralinin-uzerindeki-viyadugu-vurdu-1110950137.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/dogalgazda-gizli-ikinci-kademe-limiti-asmadan-fazla-fatura-odeyebilirsiniz-1111096751.html",
    "https://anlatilaninotesi.com.tr/20261217/ermenistan-basbakani-pasinyan-turkiye-ile-sinirin-acilmasina-iliskin-yol-haritasi-uzerinde-1111097145.html",
    "https://anlatilaninotesi.com.tr/20261217/istanbulda-mezar-ucretlerine-yuzde-100e-varan-zam-teklifi-bos-mezar-yeri-670-bin-tlye-cikiyor-1111097917.html",
-   "https://anlatilaninotesi.com.tr/20261217/kosova-meclisinde-iktidar-ve-muhalefet-milletvekilleri-arasinda-arbede-cikti-1111098065.html"
+   "https://anlatilaninotesi.com.tr/20261217/kosova-meclisinde-iktidar-ve-muhalefet-milletvekilleri-arasinda-arbede-cikti-1111098065.html",
+   "https://anlatilaninotesi.com.tr/20261217/anne-babalar-dikkat-cocuklarin-fotograflarini-sosyal-medyada-paylasmanin-riskleri-neler--1111075343.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,10 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "öğrencilerin ulaşım desteği 2027de 3 bin liraya çıkıyor",
-  "kallastan tel avive yeşil ışık gelen ilk işaretler olumlu",
-  "görme engelli 21 yaşındaki türk müzisyenin başarısı eseri new yorkta seslendirildi",
-  "aydında uyuşturucu operasyonuna 1 tutuklama",
   "antalyada dereye düşen kardeşlerden birinin cansız bedenine ulaşıldı",
   "yılın son temettülerinde yatırımcıya 47 milyar tl",
   "kazakistan nasanın artemis anlaşmalarına katıldı",
@@ -4320,6 +4316,10 @@
   "maslakta korkunç kaza biri takla attı diğerinin motoru yola fırladı",
   "hakkâride minibüsün altında kalan anne konuştu kızımın çığlıkları aklımdan çıkmıyor",
   "milyonlarca motosiklet sahibine 1 ocak uyarası zorunlu oluyor",
-  "türkiyeyi dışlayan proje çökmüştü enerjide vanalar yine türkiyenin elinde"
+  "türkiyeyi dışlayan proje çökmüştü enerjide vanalar yine türkiyenin elinde",
+  "istanbulun burnunun dibinde köye yerleşene 1 milyon lira verilecek",
+  "manisada 15 tlye alıcı bulamıyor korede ise 1400 liraya kapış kapış gidiyor",
+  "bıçaklı soyguncu hayatının dayağını yedi",
+  "anne babalar dikkat çocukların fotoğraflarını sosyal medyada paylaşmanın riskleri neler"
  ]
 }
