@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3685311-taraftar-sordu-marco-asensio-sahalara-ne-zaman-donecegini-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685312-kokina-demetleri-tezgahlarin-yildizi-oldu-bu-yil-satislar-3e-katlandi-fiyati-300-tl",
    "https://www.haber7.com/yasam/haber/3670301-peynirin-tahtini-kapti-kemikleri-celik-gibi-yapiyor-zirveye-oturdu",
    "https://www.haber7.com/guncel/haber/3685313-karsta-feci-kaza-1-olu-9-yarali",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3685779-dilin-inceliklerine-adanan-bir-omur-ayvazogluna-yasayan-degerler-odulu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685780-istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi",
    "https://www.haber7.com/guncel/haber/3685781-adanada-bir-apartmanin-istinat-duvari-coktu",
-   "https://www.haber7.com/seyahat/haber/3685782-tasteatlas-acikladi-dunyanin-en-iyi-mutfaklari-listesinde-turkiyenin-yeri-belli-oldu"
+   "https://www.haber7.com/seyahat/haber/3685782-tasteatlas-acikladi-dunyanin-en-iyi-mutfaklari-listesinde-turkiyenin-yeri-belli-oldu",
+   "https://www.haber7.com/teknoloji/haber/3685783-gelecegin-rotasi-wired-future-summitte-cizildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,8 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/uykusuzlugun-gozden-kacan-nedeni-kusursuz-uyuma-cabasi-1110948661.html",
-   "https://anlatilaninotesi.com.tr/20261210/uniceften-763-milyar-dolarlik-yardim-cagrisi-203-milyon-cocuk-insani-yardima-ihtiyac-duyacak-1110948870.html",
    "https://anlatilaninotesi.com.tr/20261210/ingiltere-tarihinde-bir-ilk-bir-ulkenin-tum-vatandaslarina-vize-engeli-1110951393.html",
    "https://anlatilaninotesi.com.tr/20261210/vietnamli-uzman-nato-bir-tehdit-kaynagi-1110951836.html",
    "https://anlatilaninotesi.com.tr/20261210/rizede-aranan-cinayet-zanlisi-ali-apar-yakalandi--1110952328.html",
@@ -2702,7 +2700,9 @@
    "https://anlatilaninotesi.com.tr/20261217/made-in-europe-karari-avrupa-birliginin-cokusunu-de-gosteriyor-1111099622.html",
    "https://anlatilaninotesi.com.tr/20261217/faiz-artirimi-nedir-merkez-bankalari-faizi-artirinca-ne-oluyor-1111066431.html",
    "https://anlatilaninotesi.com.tr/20261217/taksilerde-yeni-donem-25-aralika-kadar-sure-verildi-tum-esnaf-icin-zorunlu-olacak-1111099113.html",
-   "https://anlatilaninotesi.com.tr/20261217/havalimaninda-yakalanmisti-unlu-rap-yildizi-ati242-tutuklandi-1111100996.html"
+   "https://anlatilaninotesi.com.tr/20261217/havalimaninda-yakalanmisti-unlu-rap-yildizi-ati242-tutuklandi-1111100996.html",
+   "https://anlatilaninotesi.com.tr/20261217/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-oldu-1111101189.html",
+   "https://anlatilaninotesi.com.tr/20261217/iran-savasi-kuresel-enerji-piyasalarini-etkiledi-komur-tuketiminde-yeni-rekor-bekleniyor-1111098744.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,10 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "iatadan uyarı spacexin uydu fırlatmaları havalimanlarında kaosa yol açabilir",
-  "2009da yan dal kararı dönüm noktası oldu bebek ölümleri yüzde 446 geriledi",
-  "kazdağlarında bulutlar dağları sardı ortaya kartpostallık manzara çıktı",
-  "rusyadan telegram ve youtube reklamlarına ceza kararı",
   "istanbul arnavutköyde cadde adeta buz pistine döndü 10 araç kazaya karıştı",
   "konyada şebi arus coşkusu sürüyor sema programlarına yoğun ilgi",
   "son 17 gün başvurmayanlar 4108 tl fazla ödeyecek",
@@ -4320,6 +4316,10 @@
   "istanbulda en pahalı mezar yeri 428 bin 97 lira olarak belirlendi",
   "adanada bir apartmanın istinat duvarı çöktü",
   "tasteatlas açıkladı dünyanın en iyi mutfakları listesinde türkiyenin yeri belli oldu",
-  "havalimanında yakalanmıştı ünlü rap yıldızı ati242 tutuklandı"
+  "havalimanında yakalanmıştı ünlü rap yıldızı ati242 tutuklandı",
+  "geleceğin rotası wired future summitte çizildi",
+  "ataşehirde şantiyedeki işçi konteynerlerinde yangın",
+  "iran savaşı küresel enerji piyasalarını etkiledi kömür tüketiminde yeni rekor bekleniyor",
+  "italyada sosyal medyaya yaş sınırı 13 yaşından küçüklere yasak getirildi"
  ]
 }
