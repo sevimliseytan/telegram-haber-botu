@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685261-takside-kredi-kartina-sifir-komisyon-adimi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685261-takside-kredi-kartina-komisyon-donemi-bitiyor-iste-detaylar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685263-aselsan-koc-ve-sabanci-holdingin-piyasa-degerini-katladi",
    "https://www.haber7.com/guncel/haber/3685262-atlasi-katleden-alcaklardan-yeni-tehdit-bu-kez-de-ikizini-hedef-aldilar",
    "https://www.haber7.com/yasam/haber/3685264-tokiden-yeni-mujde-10-bin-tl-taksitle-ev-imkani-elinizi-cabuk-tutun",
    "https://ekonomi.haber7.com/ekonomi/haber/3685265-brent-petrolun-varili-8373-dolardan-islem-goruyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3685707-8-ton-kacak-baliga-el-konuldu-taze-urunler-hayir-kurumlarina-devredildi",
    "https://spor.haber7.com/spor/haber/3685708-fenerbahcenin-yildiz-oyuncusu-ngolo-kante-uskudarda-cami-cikisi-goruntulendi",
    "https://www.haber7.com/guncel/haber/3685709-zeytin-toplayan-adamdan-aci-haber-geldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685710-abden-tiktoka-191-milyar-euro-ceza"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685710-abden-tiktoka-191-milyar-euro-ceza",
+   "https://www.haber7.com/guncel/haber/3685711-vanin-yuzyillik-mirasi-resik-tescillendi-artik-koruma-altinda",
+   "https://www.haber7.com/guncel/haber/3685712-ak-partiden-rasid-gannusi-aciklamasi-adil-bir-cozum-bulunmali",
+   "https://www.haber7.com/3sayfa/haber/3685713-karsta-hastane-otoparkindaki-otomobil-alev-alev-yandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2202,7 +2202,6 @@
    "https://www.mynet.com/magazin/unlu-rapci-ati242-turkiye-ye-doner-donmez-tutuklandi-130100609181"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/icisleri-bakanligi-duyurdu-ahmet-turk-ve-sofya-alagas-goreve-iade-edildi-1110947837.html",
    "https://anlatilaninotesi.com.tr/20261210/kuzey-kibristaki-gemi-kazasi-sonrasi-cenazeleri-karistirilan-2-kisinin-defin-yerleri-degistirildi-1110947931.html",
    "https://anlatilaninotesi.com.tr/20261210/israilin-eisenkot-liderligindeki-yeni-koalisyonunun-guvenlik-kabinesi-aciklandi-1110948156.html",
    "https://anlatilaninotesi.com.tr/20261210/arjantinli-uzman-avrupa-baris-icinde-bir-arada-yasamak-istiyorsa-rusyanin-taleplerini-dikkate-1110948342.html",
@@ -2701,7 +2700,8 @@
    "https://anlatilaninotesi.com.tr/20261217/avrupa-parlamentosundan-made-in-eu-yasasi-icin-muzakere-yetkisine-onay-1111095111.html",
    "https://anlatilaninotesi.com.tr/20261217/ankara-kirikkale-delice-otoyolunun-ucte-ikisinden-fazlasi-tamamlandi-1111094443.html",
    "https://anlatilaninotesi.com.tr/20261217/ab-kendi-topraklarinda-duzenlenen-musabakalara-rus-takimlarinin-katilmasini-yasakladi-1111095571.html",
-   "https://anlatilaninotesi.com.tr/20261217/binlerce-aday-bekliyordu-milli-egitim-akademisinde-hazirlik-egitimine-alinacak-ogretmen-adaylari-1111095690.html"
+   "https://anlatilaninotesi.com.tr/20261217/binlerce-aday-bekliyordu-milli-egitim-akademisinde-hazirlik-egitimine-alinacak-ogretmen-adaylari-1111095690.html",
+   "https://anlatilaninotesi.com.tr/20261217/trump-si-gorusmesinin-perde-arkasi-abd-ve-cin-rekabeti-nasil-sekillenecek-turkiyeyi-neler-bekliyor-1111090607.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2820,8 +2820,6 @@
   ]
  },
  "recent_titles": [
-  "savaş borç petrol şoku trilyonlarca dolar kayıp kapıda 2027de bu 8 risk patlayabilir",
-  "ata sporu beyaz karlar üzerine taşındı karsta ciritçiler hünerlerini sergiledi",
   "fenerbahçenin eski antrenöründen hamsili trabzonspor galibiyeti kutlaması",
   "otomotiv sanayisi ilk 11 ayda ihracat liderliğini korudu iç pazar daraldı",
   "yönetmen faysal soysalın gazze mesajı hindistandaki ödül töreninde sansür tartışmasına yol açtı",
@@ -4319,6 +4317,8 @@
   "zeytin toplayan adamdan acı haber geldi",
   "abden tiktoka 191 milyar euro ceza",
   "vanın yüzyıllık mirası reşik tescillendi artık koruma altında",
-  "ak partiden raşid gannuşi açıklaması adil bir çözüm bulunmalı"
+  "ak partiden raşid gannuşi açıklaması adil bir çözüm bulunmalı",
+  "karsta hastane otoparkındaki otomobil alev alev yandı",
+  "trumpşi görüşmesinin perde arkası abd ve çin rekabeti nasıl şekillenecek türkiyeyi neler bekliyor"
  ]
 }
