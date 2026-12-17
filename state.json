@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3684773-tomarza-sulh-hukuk-mah-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3684771-corum-2-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3684770-corum-2-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3684768-kutahya-2-sulh-hukuk-mahkemesi-hakimligi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685664-dijital-yayinciligin-yuzu-haber7coma-15-yillik-prestij-odulu-takdim-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685665-konut-fiyatlarindaki-artis-65-senenin-en-dusuk-seviyesinde",
    "https://www.haber7.com/teknoloji/haber/3685666-zeiss-kamera-teknolojisi-ilk-kez-fe-serisinde-vivo-v80-serisi-turkiyede",
-   "https://www.haber7.com/dunya/haber/3685667-taylandda-dehset-anlari-freni-bosalan-beton-mikseri-restorana-daldi-9-yarali"
+   "https://www.haber7.com/dunya/haber/3685667-taylandda-dehset-anlari-freni-bosalan-beton-mikseri-restorana-daldi-9-yarali",
+   "https://www.haber7.com/siyaset/haber/3685668-chpli-kusoglundan-dikkat-ceken-6li-masa-cikisi-ornek-bir-hareketti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2199,7 +2199,6 @@
    "https://www.mynet.com/magazin/babasina-bobregini-satti-deniyordu-ferdi-tayfur-un-buyuk-oglu-sert-cikti-130100609169"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/nvidia-jensen-huangin-maasini-15-milyon-dolardan-1-dolara-indirdi-1110941942.html",
    "https://anlatilaninotesi.com.tr/20261210/prof-dr-aziz-celik-2016daki-oran-korunsa-asgari-ucret-54-55-bin-lira-olabilir-1110942303.html",
    "https://anlatilaninotesi.com.tr/20261210/murat-gulibrahimoglu-hakkinda-kirmizi-bulten-talebi--1110942858.html",
    "https://anlatilaninotesi.com.tr/20261210/rus-uzman-korotcenko-ingiltere-ve-fransanin-nukleer-kapasitesi-rusyanin-ciddi-olcude-gerisinde-1110943585.html",
@@ -2698,7 +2697,8 @@
    "https://anlatilaninotesi.com.tr/20261217/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu-1111091534.html",
    "https://anlatilaninotesi.com.tr/20261217/g20-trumpin-cenaze-toreniydi-turkiye-trump-yoluna-son-anda-dahil-edildi-1111091677.html",
    "https://anlatilaninotesi.com.tr/20261217/piyasalarin-gozu-ecbde-ucuncu-faiz-artisi-bekleniyor-altin-yukseliste-1111091857.html",
-   "https://anlatilaninotesi.com.tr/20261217/rusya-savunma-bakanligi-son-24-saatte-binden-fazla-ukrayna-ihasi-dusuruldu-1111092046.html"
+   "https://anlatilaninotesi.com.tr/20261217/rusya-savunma-bakanligi-son-24-saatte-binden-fazla-ukrayna-ihasi-dusuruldu-1111092046.html",
+   "https://anlatilaninotesi.com.tr/20261217/prof-dr-orhan-sen-en-cok-merak-edilen-soruyu-yanitladi-yilbasinda-istanbula-kar-yagacak-mi--1111092409.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2813,12 +2813,6 @@
   ]
  },
  "recent_titles": [
-  "güvercinler birden zombi gibi davranmaya başladı nedeni bilinmiyor",
-  "aselsandan yerli malı haftası vurgusu",
-  "volkswagenin milyar dolarlık gümrük vergisi itirazı reddedildi",
-  "antalya serikte dereye düşen 2 kardeş için arama çalışmaları ikinci gününde devam ediyor",
-  "bursada 2 kişinin hayatını kaybettiği kazada alkollü sürücünün 119 kilometre hız yaptığı ortaya çıktı",
-  "siirtte kar nedeni ile kapanan 117 köy yolu ulaşıma açıldı",
   "abdde alışveriş merkezine silahlı saldırı 1 ölü",
   "konserlerini iptal etmişti selami şahin sağlık iddialarına yanıt verdi",
   "kim milyoner olmak isterde anıtkabir sorusuna verilen yanıt gündem oldu",
@@ -4312,6 +4306,12 @@
   "dijital yayıncılığın yüzü haber7coma 15 yıllık prestij ödülü takdim edildi",
   "konut fiyatlarındaki artış 65 senenin en düşük seviyesinde",
   "zeiss kamera teknolojisi ilk kez fe serisinde vivo v80 serisi türkiyede",
-  "taylandda dehşet anları freni boşalan beton mikseri restorana daldı 9 yaralı"
+  "taylandda dehşet anları freni boşalan beton mikseri restorana daldı 9 yaralı",
+  "chpli kuşoğlundan dikkat çeken 6lı masa çıkışı örnek bir hareketti",
+  "abdden f35 için yasal şart uyarısı",
+  "görüşmeyi duyurdular ismail kartal her an sürpriz bir imza atabilir",
+  "balıkesirde otomobil dereye uçtu 1 yaralı",
+  "resmi gazetede yayımlandı hisseli tapularda yeni dönem başladı",
+  "prof dr orhan şen en çok merak edilen soruyu yanıtladı yılbaşında istanbula kar yağacak mı"
  ]
 }
