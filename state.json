@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685323-sattigi-lahananin-icinden-cikti-3-gundur-sahibini-ariyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685325-fitchten-turkiye-ekonomisi-icin-buyume-uyarisi",
    "https://www.haber7.com/guncel/haber/3685320-valiler-icin-yeni-donem-bakan-ciftci-duyurdu-1-ocakta-devreye-alinacak",
    "https://www.haber7.com/guncel/haber/3685324-g20-zirvesi-sonrasi-israili-f-35-panigi-sardi-turkiyenin-saldirmazlik-rusveti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3685714-turk-hava-kuvvetlerini-gelistirmek-icin-yeni-adim-f-16-block-70ler-alinabilir",
    "https://spor.haber7.com/galatasaray/haber/3685792-mourinho-istemis-ama-alamamisti-trabzonsporun-eski-golcusu-galatasaray-yolunda",
    "https://spor.haber7.com/besiktas/haber/3685794-serdal-adali-devreye-girdi-kartaldan-yeni-quaresma-icin-dev-butce",
-   "https://www.haber7.com/dunya/haber/3685795-75-ulkeden-son-dakika-israil-duyurusu-suriye-icin-harekete-gecildi"
+   "https://www.haber7.com/dunya/haber/3685795-75-ulkeden-son-dakika-israil-duyurusu-suriye-icin-harekete-gecildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685672-resmi-gazetede-yayimlandi-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/iran-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-1110952831.html",
    "https://anlatilaninotesi.com.tr/20261210/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-1110953129.html",
    "https://anlatilaninotesi.com.tr/20261210/macron-ukraynaya-hava-savunma-destegi-icin-muttefikler-pariste-bulusacak-1110953639.html",
    "https://anlatilaninotesi.com.tr/20261210/trabzonspor-konferans-liginde-jabloneci-2-0-maglup-etti-1110953592.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/putin-rusyanin-nato-ulkelerine-saldiracagi-iddialari-sacma-1111102147.html",
    "https://anlatilaninotesi.com.tr/20261217/amerikan-basini-yapay-zekanin-hatali-yuz-eslestirmesi-masum-insanlari-tutuklatiyor-1111102326.html",
    "https://anlatilaninotesi.com.tr/20261217/yapay-zeknin-sahibi-devletin-kendisiyse-kim-mudahale-edecek-1111102446.html",
-   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-abd-ticaret-bakani-duyurdu-alice-huang-hakkinda-iddianame-duzenlenecek-1111102866.html"
+   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-abd-ticaret-bakani-duyurdu-alice-huang-hakkinda-iddianame-duzenlenecek-1111102866.html",
+   "https://anlatilaninotesi.com.tr/20261217/degtyarev-rus-sporculari-kabul-etmeyen-avrupa-ulkeleri-turnuva-duzenleyemeyecek-1111103047.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,9 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "kahreden ölüm balık tutarken hayatını kaybetti",
-  "nbade rocketsın 7 maçlık galibiyet serisine bulls son verdi",
-  "yedi koltuklu yeni chevrolet captiva xl tanıtıldı işte özellikleri",
   "kelechi iheanacho leicester citydeki performansını geride bıraktı",
   "milyonlarca kişiyi ilgilendiriyor hemen kimlik kartlarınızı kontrol edin",
   "sahne tarzıyla gündem oluyor şarkıcı zaradan transparan tepkilerine imalı yanıt",
@@ -4320,6 +4317,9 @@
   "yapay zekânın sahibi devletin kendisiyse kim müdahale edecek",
   "serdal adalı devreye girdi kartaldan yeni quaresma için dev bütçe",
   "75 ülkeden son dakika israil duyurusu suriye için harekete geçildi",
-  "abd ticaret bakanı duyurdu alice huang hakkında iddianame düzenlenecek"
+  "abd ticaret bakanı duyurdu alice huang hakkında iddianame düzenlenecek",
+  "resmi gazetede yayımlandı aymden milyonları ilgilendiren hisseli arazi kararı",
+  "75 ülkeden son dakika israil ve suriye duyurusu resmen ilan ettiler",
+  "degtyarev rus sporcuları kabul etmeyen avrupa ülkeleri turnuva düzenleyemeyecek"
  ]
 }
