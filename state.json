@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3685110-yapay-zeka-destekli-teftis-mevzuat-asistani-tanitim-programi-gerceklestirildi",
-   "https://www.haber7.com/yasam/haber/3684920-ibana-para-atarken-bunlari-yazan-yandi-faturasi-pahaliya-patliyor",
-   "https://www.haber7.com/seyahat/haber/3685113-hakkaride-sasirtan-doga-olayi-sis-tabakasi-sehri-adeta-carsaf-gibi-kapladi",
-   "https://www.haber7.com/teknoloji/haber/3685119-nowa-gamesin-yeni-mmorpg-oyunu-awon-online-duyuruldu",
    "https://spor.haber7.com/galatasaray/haber/3685115-galatasaraydan-filistine-tam-destek-durusumuzun-arkasindayiz",
    "https://www.haber7.com/guncel/haber/3685114-g20-zirvesini-uzman-isim-haber7ye-degerlendirdi-turkiye-abdnin-gozunde-vazgecilmez",
    "https://www.haber7.com/dunya/haber/3685118-atinada-israil-baglantili-telekulak-depremi-hukumete-derin-devlet-elestirisi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685554-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
    "https://www.haber7.com/3sayfa/haber/3685556-sivasta-bassavci-doktor-esini-oldurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685558-vergi-yuzsuzleri-aciklandi",
-   "https://www.haber7.com/elazig/3685556-elazigda-lapa-lapa-yagdi-233-koy-yolu-ulasima-kapandi"
+   "https://www.haber7.com/elazig/3685556-elazigda-lapa-lapa-yagdi-233-koy-yolu-ulasima-kapandi",
+   "https://www.haber7.com/guncel/haber/3685559-meteoroloji-17-aralik-hava-durumu-raporunu-yayimlandi-kar-yagmur-ve-firtina-geliyor",
+   "https://www.haber7.com/dunya/haber/3685560-avrupa-ice-kapanirken-turkiye-dunya-siyasetinin-merkezine-yuruyor",
+   "https://www.haber7.com/dunya/haber/3685561-gazzede-siddetli-yagmur-sonrasi-binlerce-cadir-su-altinda-kaldi",
+   "https://www.haber7.com/guncel/haber/3685562-malatyadaki-depremin-ardindan-iki-uzmandan-ayni-aciklama-beklenen-buyuklugu-soylediler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2193,7 +2193,6 @@
    "https://www.mynet.com/magazin/cagla-sikel-beyaz-elbisesiyle-sov-yapti-kim-der-iki-cocuk-annesi-130100609148"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/real-madrid-zirvede-sampiyonlar-liginde-26-gollu-gece-1110933052.html",
    "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html",
    "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
    "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html",
@@ -2692,7 +2691,8 @@
    "https://anlatilaninotesi.com.tr/20261217/plastik-poset-fiyatina-zam-1-ocakta-yeni-donem-basliyor-1111083434.html",
    "https://anlatilaninotesi.com.tr/20261217/galatasarayin-eski-yildizi-mauro-icardi-mujdeli-haberi-duyurdu-seni-bekliyoruz-1111083723.html",
    "https://anlatilaninotesi.com.tr/20261217/nvidia-ceosu-huangdan-yeni-iliski-itirafi--baska-yabanci-uyruklu-kadinlarla-da-iliskim-vardi-1111083854.html",
-   "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html"
+   "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html",
+   "https://anlatilaninotesi.com.tr/20261217/2027de-ihracati-yasaklanan-cicek-soganlari-belirlendi-1111085029.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2807,16 +2807,6 @@
   ]
  },
  "recent_titles": [
-  "savaşlar ve istihbarat üzerine",
-  "yitik ilim hazinemizin büyük kâşifi prof dr fuat sezgin",
-  "eskişehirde 21 yaşındaki hastada kanlı dışkılama şikâyeti kanser çıktı",
-  "denizlide kulüp başkanına saldırı eski başkan tutuklandı",
-  "g20nin kurucusu paul martin hayatını kaybetti",
-  "istanbulda maldivleri andıran manzarada kano keyfi",
-  "gram altında yön aşağı döndü fed dalgası devam ediyor",
-  "depoları doldurmak için salı gecesini bekleyin motorine 35 tlyi aşan indirim geliyor",
-  "dolar ve euro haftaya nasıl başladı işte güncel fiyatlar",
-  "hatayda iş yerinden 200 bin tllik vurgun yaptılar",
   "erzurumda buz tutan şadırvana rağmen abdest alıyorlar",
   "anthropic ceosu amodei yapay zeka modellerinin nasıl çalıştığını tam olarak bilmiyoruz",
   "türkiye haftalık çalışma süresinde avrupanın zirvesinde",
@@ -4306,6 +4296,16 @@
   "meteoroloji 17 aralık hava durumu raporunu yayımlandı kar yağmur ve fırtına geliyor",
   "elazığda lapa lapa yağdı 233 köy yolu ulaşıma kapandı",
   "avrupa içe kapanırken türkiye dünya siyasetinin merkezine yürüyor",
-  "gazzede şiddetli yağmur sonrası binlerce çadır su altında kaldı"
+  "gazzede şiddetli yağmur sonrası binlerce çadır su altında kaldı",
+  "malatyadaki depremin ardından iki uzmandan aynı açıklama beklenen büyüklüğü söylediler",
+  "altın yatırımcıları dikkat gram altın güne nasıl başladı",
+  "bahçelievler basın ekspres yolunda kamyonet devrildi trafik yoğunluğu oluştu",
+  "başarının anahtarı hedefler mi ve hayaller mi",
+  "işler iyiyken gerek yok kötüyken imkân yok",
+  "terminatör sahaya mı iniyor",
+  "trafikte bunu yapmayın para cepten çıkıyor tüm sürücüleri ilgilendiriyor",
+  "trumptan epstein vetosu",
+  "fırtına sırbistan deplasmanında kızılyıldıztrabzonspor muhtemel 11ler",
+  "2027de ihracatı yasaklanan çiçek soğanları belirlendi"
  ]
 }
