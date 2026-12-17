@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3684763-kahramankazan-2-asliye-ceza-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3684762-turkoglu-sulh-hukuk-mahkemesi",
-   "https://www.haber7.com/dunya/haber/3685216-macron-ve-merzle-gorusen-erdogandan-abye-made-in-eu-tepkisi",
-   "https://www.haber7.com/dunya/haber/3685220-g20nin-bildirisinde-karadeniz-detayi-2-ulkeden-onay-cikmadi",
    "https://www.haber7.com/dunya/haber/3685220-g20nin-bildirisinde-karadeniz-detayi-2-ulke-metni-kabul-etmedi",
    "https://spor.haber7.com/basketbol/haber/3685221-fenerbahce-israil-ekibini-dagitti-tribunlerden-filistine-tam-destek",
    "https://spor.haber7.com/galatasaray/haber/3685222-osimhen-yeniden-ameliyat-mi-olacak-uzman-isim-acikladi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3685670-balikesirde-otomobil-dereye-uctu-1-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3685672-resmi-gazetede-yayimlandi-hisseli-tapularda-yeni-donem-basladi",
    "https://www.haber7.com/guncel/haber/3685638-kritik-isim-duyurdu-f-35lerde-unutulan-yuzde-50-detayi-kac-adet-siparis-etmistik",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685673-youtube-shorts-ile-para-kazanma-donemi-2026-iste-guncel-sartlar-ve-izlenme-basina-kazanc"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685673-youtube-shorts-ile-para-kazanma-donemi-2026-iste-guncel-sartlar-ve-izlenme-basina-kazanc",
+   "https://www.haber7.com/guncel/haber/3685664-dijital-yayinciligin-yuzu-haber7coma-prestij-odulu-takdim-edildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685674-istanbul-ticaret-borsasinda-gidada-arz-guvenligi-ele-alindi",
+   "https://www.haber7.com/teknoloji/haber/3685675-honor-ve-arri-sinematik-goruntuleme-icin-laboratuvar-kuruyor",
+   "https://www.haber7.com/dunya/haber/3685676-ankaranin-kurdugu-masa-avrupada-toplaniyor-bakan-fidan-r4e4-icin-almanyada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2199,7 +2199,6 @@
    "https://www.mynet.com/magazin/babasina-bobregini-satti-deniyordu-ferdi-tayfur-un-buyuk-oglu-sert-cikti-130100609169"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/merkez-bankasinin-faiz-karari-aciklandi-1110943499.html",
    "https://anlatilaninotesi.com.tr/20261210/bmden-gida-guvenligi-uyarisi-mikroplastikler-ve-kalici-kimyasallar-sofralara-ulasiyor-1110943911.html",
    "https://anlatilaninotesi.com.tr/20261210/cumhurbaskani-erdogana-suikast-timinde-yer-aliyordu-eski-yuzbasi-karatepeye-4-kez-agirlastirilmis-1110944442.html",
    "https://anlatilaninotesi.com.tr/20261210/dis-politika-uzmani-cebi-putinin-oresnik-ve-guvenlik-garantisi-mesajlari-net-bir-kirmizi-cizgi-1110945488.html",
@@ -2698,7 +2697,8 @@
    "https://anlatilaninotesi.com.tr/20261217/prof-dr-orhan-sen-en-cok-merak-edilen-soruyu-yanitladi-yilbasinda-istanbula-kar-yagacak-mi--1111092409.html",
    "https://anlatilaninotesi.com.tr/20261217/kremlinden-kaliningrad-etrafindaki-gerilime-tepki-guvenlik-onlemleri-almamizi-gerektiriyor-1111092552.html",
    "https://anlatilaninotesi.com.tr/20261217/filipinlerde-devlet-baskan-yardimcisi-sara-duterte-azil-davasinda-suclu-bulundu-1111092710.html",
-   "https://anlatilaninotesi.com.tr/20261217/aym-karar-verdi-hisseli-tapularda-yeni-donem--1111093033.html"
+   "https://anlatilaninotesi.com.tr/20261217/aym-karar-verdi-hisseli-tapularda-yeni-donem--1111093033.html",
+   "https://anlatilaninotesi.com.tr/20261217/turkiye-abd-hattinda-f-35-hareketliligi-trumpin-aciklamalari-ne-anlama-geliyor--1111069816.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2814,7 +2814,6 @@
   ]
  },
  "recent_titles": [
-  "silivride 4 aylık bebek balkondan düşüp öldü tutuklanan annenin ifadesi ortaya çıktı",
   "vicdanları sızlatan olay yeni doğan bebeği ağacın altına bıraktılar",
   "artvinde trt yayını sırasında kaza genç kız yaralandı muhabir yardıma koştu",
   "android autonun yeni tasarımı herkese açıldı açık tema ve youtube geliyor",
@@ -4313,6 +4312,7 @@
   "youtube shorts ile para kazanma dönemi 2026 işte güncel şartlar ve izlenme başına kazanç",
   "honor ve arri sinematik görüntüleme için laboratuvar kuruyor",
   "aym karar verdi hisseli tapularda yeni dönem",
-  "türkiyeabd hattında f35 hareketliliği trumpın açıklamaları ne anlama geliyor"
+  "türkiyeabd hattında f35 hareketliliği trumpın açıklamaları ne anlama geliyor",
+  "ankaranın kurduğu masa avrupada toplanıyor bakan fidan r4e4 için almanyada"
  ]
 }
