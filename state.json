@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3685264-tokiden-mujde-10-bin-tl-taksitle-ev-firsati-geliyor-elinizi-cabuk-tutun",
-   "https://www.haber7.com/dunya/haber/3685310-g20-zirvesinde-samimi-anlar-erdogan-ve-si-cinpingin-sohbeti-objektiflere-yansidi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685309-asgari-ucrette-onemli-gelisme-tarih-belli-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3685311-taraftar-sordu-marco-asensio-sahalara-ne-zaman-donecegini-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685312-kokina-demetleri-tezgahlarin-yildizi-oldu-bu-yil-satislar-3e-katlandi-fiyati-300-tl",
    "https://www.haber7.com/yasam/haber/3670301-peynirin-tahtini-kapti-kemikleri-celik-gibi-yapiyor-zirveye-oturdu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3685773-yilin-890-firarisi-geliyor-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685775-antalya-havalimani-kasimda-15-milyondan-fazla-yolcu-agirladi",
    "https://spor.haber7.com/super-lig/haber/3685778-basaksehir-olivier-kemen-ile-sozlesme-uzatti",
-   "https://www.haber7.com/kultur/haber/3685779-dilin-inceliklerine-adanan-bir-omur-ayvazogluna-yasayan-degerler-odulu"
+   "https://www.haber7.com/kultur/haber/3685779-dilin-inceliklerine-adanan-bir-omur-ayvazogluna-yasayan-degerler-odulu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685780-istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-olarak-belirlendi",
+   "https://www.haber7.com/guncel/haber/3685781-adanada-bir-apartmanin-istinat-duvari-coktu",
+   "https://www.haber7.com/seyahat/haber/3685782-tasteatlas-acikladi-dunyanin-en-iyi-mutfaklari-listesinde-turkiyenin-yeri-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2203,7 +2203,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/kredi-ve-kart-borclarinda-yeni-yapilandirma-kulisi-60-aya-varan-vade-gundemde-1110950954.html",
    "https://anlatilaninotesi.com.tr/20261210/uykusuzlugun-gozden-kacan-nedeni-kusursuz-uyuma-cabasi-1110948661.html",
    "https://anlatilaninotesi.com.tr/20261210/uniceften-763-milyar-dolarlik-yardim-cagrisi-203-milyon-cocuk-insani-yardima-ihtiyac-duyacak-1110948870.html",
    "https://anlatilaninotesi.com.tr/20261210/ingiltere-tarihinde-bir-ilk-bir-ulkenin-tum-vatandaslarina-vize-engeli-1110951393.html",
@@ -2702,7 +2701,8 @@
    "https://anlatilaninotesi.com.tr/20261217/lukasenko-belarusa-yonelik-tehdit-durumunda-oresniki-kullaniriz-uyarisinda-bulundu-1111099477.html",
    "https://anlatilaninotesi.com.tr/20261217/made-in-europe-karari-avrupa-birliginin-cokusunu-de-gosteriyor-1111099622.html",
    "https://anlatilaninotesi.com.tr/20261217/faiz-artirimi-nedir-merkez-bankalari-faizi-artirinca-ne-oluyor-1111066431.html",
-   "https://anlatilaninotesi.com.tr/20261217/taksilerde-yeni-donem-25-aralika-kadar-sure-verildi-tum-esnaf-icin-zorunlu-olacak-1111099113.html"
+   "https://anlatilaninotesi.com.tr/20261217/taksilerde-yeni-donem-25-aralika-kadar-sure-verildi-tum-esnaf-icin-zorunlu-olacak-1111099113.html",
+   "https://anlatilaninotesi.com.tr/20261217/havalimaninda-yakalanmisti-unlu-rap-yildizi-ati242-tutuklandi-1111100996.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2821,8 +2821,6 @@
   ]
  },
  "recent_titles": [
-  "abdliler saldırıya uğrayan caminin etrafında toplandı",
-  "mardinde kira tartışmasında öldürülen kardeş için ağabeye 20 yeğenlere 15er yıl hapis",
   "iatadan uyarı spacexin uydu fırlatmaları havalimanlarında kaosa yol açabilir",
   "2009da yan dal kararı dönüm noktası oldu bebek ölümleri yüzde 446 geriledi",
   "kazdağlarında bulutlar dağları sardı ortaya kartpostallık manzara çıktı",
@@ -4320,6 +4318,8 @@
   "başakşehir olivier kemen ile sözleşme uzattı",
   "dilin inceliklerine adanan bir ömür ayvazoğluna yaşayan değerler ödülü",
   "istanbulda en pahalı mezar yeri 428 bin 97 lira olarak belirlendi",
-  "adanada bir apartmanın istinat duvarı çöktü"
+  "adanada bir apartmanın istinat duvarı çöktü",
+  "tasteatlas açıkladı dünyanın en iyi mutfakları listesinde türkiyenin yeri belli oldu",
+  "havalimanında yakalanmıştı ünlü rap yıldızı ati242 tutuklandı"
  ]
 }
