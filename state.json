@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685086-yuzde-100-zam-talep-edildi-istanbuldaki-en-pahali-mezar-yeri-670-bin-liraya-yukseliyor",
-   "https://spor.haber7.com/besiktas/haber/3685152-besiktas-gozunu-karartti-joe-willock-icin-kesenin-agzi-acildi",
-   "https://www.haber7.com/guncel/haber/3685153-aile-ve-evlilikte-mutlu-birlikteligin-5-buyuk-sirri-ulkede-hayatta-ele-alinacak",
-   "https://www.haber7.com/guncel/haber/3685155-konya-buyuksehir-iklimi-uygun-ilcelerde-antep-fistigi-uretimini-destekliyor",
-   "https://www.haber7.com/kultur/haber/3685154-konyada-mevlana-haftasina-ozel-manevi-solen",
-   "https://www.haber7.com/guncel/haber/3685156-gaziantepte-engelleri-sahnede-astilar-performanslari-ayakta-alkislandi",
    "https://www.haber7.com/yerel-yonetimler/haber/3685157-komekten-kadin-emegini-dunyaya-tasiyacak-hamle-2-calistay-basladi",
    "https://www.haber7.com/guncel/haber/3685160-doktorun-hakli-isyani-gorenlerin-yuzunu-guldurdu",
    "https://spor.haber7.com/spor/haber/3685159-ringde-yedigi-yumruk-sonrasinda-perugu-havaya-ucan-sporcu-hakemi-kahkahaya-bogdu",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/yasam/haber/3685568-trafikte-sakin-yapmayin-para-cepten-cikiyor-suruculeri-ilgilendiriyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685595-agridan-avrupaya-eksi-40-derecede-yetisiyor",
    "https://www.haber7.com/dunya/haber/3685594-hirvatistanda-sirp-aile-icin-anit-krizi-hukumet-ortagi-koalisyondan-cekildi",
-   "https://spor.haber7.com/spor/haber/3685596-italya-kupasinda-saha-karisti-scott-mctominay-kanlar-icinde-kaldi"
+   "https://spor.haber7.com/spor/haber/3685596-italya-kupasinda-saha-karisti-scott-mctominay-kanlar-icinde-kaldi",
+   "https://www.haber7.com/ulkede-bugun/haber/3685597-eskisehirde-genc-cift-dugun-masraflarini-karton-toplayarak-karsiliyor",
+   "https://www.haber7.com/guncel/haber/3685598-igdirda-2-tir-kafa-kafaya-carpisti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685601-ev-alacaklar-ve-satacaklar-dikkat-konut-satislarinda-son-rakamlar-aciklandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685600-maasi-93-bin-lirayi-buluyor-hazine-ve-maliye-bakanligi-100-kisilik-kadro-acti",
+   "https://www.haber7.com/3sayfa/haber/3685599-ummugul-hemsireden-aci-haber",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685602-abdden-cin-iran-rusya-ve-kuzey-kore-araclarina-2042ye-kadar-yasak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2195,8 +2195,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-aciklandi-tum-mirasini-tek-bir-kisiye-birakmis-130100609154"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html",
-   "https://anlatilaninotesi.com.tr/20261210/yilin-son-faiz-karari-bugun-aciklanacak-beklentiler-ne-yonde-1110934169.html",
    "https://anlatilaninotesi.com.tr/20261210/harc-ve-ucretlerde-yeni-donem-yil-bitmeden-alan-daha-az-odeyecek-1110934818.html",
    "https://anlatilaninotesi.com.tr/20261210/putin-canli-yayinda-halkin-ve-gazetecilerin-sorularini-yanitlayacak-1110935012.html",
    "https://anlatilaninotesi.com.tr/20261210/gumruklerde-2027-tarifesi-belli-oldu-usulsuzluk-cezasi-tutari-ve-fazla-calisma-ucretleri-yeniden-1110935138.html",
@@ -2694,7 +2692,9 @@
    "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html",
    "https://anlatilaninotesi.com.tr/20261217/2027de-ihracati-yasaklanan-cicek-soganlari-belirlendi-1111085029.html",
    "https://anlatilaninotesi.com.tr/20261217/indirim-reklamlarina-denetim-47-milyon-tlyi-asan-ceza-kesildi-1111085162.html",
-   "https://anlatilaninotesi.com.tr/20261217/bmde-rusyanin-sundugu-nazizmin-yuceltilmesiyle-mucadele-karar-tasarisi-kabul-edildi-1111085978.html"
+   "https://anlatilaninotesi.com.tr/20261217/bmde-rusyanin-sundugu-nazizmin-yuceltilmesiyle-mucadele-karar-tasarisi-kabul-edildi-1111085978.html",
+   "https://anlatilaninotesi.com.tr/20261217/ankarada-bir-kis-masali-findikkiran-balesi-1111085676.html",
+   "https://anlatilaninotesi.com.tr/20261217/kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-1111085842.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
