@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3685175-orkun-kokcuden-sergen-yalcin-sozleri-basaracagimiza-eminim",
-   "https://www.haber7.com/dunya/haber/3685169-erdogan-konustu-trump-mukabele-etti-s400-sorunu-cozuldu-f-35ler-hazir",
    "https://www.haber7.com/dunya/haber/3685176-eisenkot-netanyahu-doneminin-ozel-kalem-mudurunu-gorevden-aldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685177-imf-dunyanin-en-buyuk-musluman-ekonomilerini-acikladi-ne-s-arabistan-ne-bae-ne-de-katar",
    "https://www.haber7.com/guncel/haber/3685178-turkiye-filistinli-emel-bebege-umut-oldu-istanbulda-tedavi-altina-alindi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/fenerbahce/haber/3685618-kerem-akturkoglu-sessizligini-bozdu-baskalari-da-vardi-ama-gunah-kecisi-ben-oldum",
    "https://ekonomi.haber7.com/ekonomi/haber/3685619-cevreyi-korumaya-2025te-604-milyar-lira-harcandi",
    "https://www.haber7.com/dunya/haber/3685620-fransada-kilise-yetimhanesi-skandali-din-gorevlisinden-istismar-itirafi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685622-konya-istanbul-yht-hatti-12-yasinda"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685622-konya-istanbul-yht-hatti-12-yasinda",
+   "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirilmisti-2027de-basliyor",
+   "https://www.haber7.com/bursa/3685624-bursada-karisini-18-yerinden-bicaklayarak-olduren-sanigin-cezasi-bozuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2192,7 +2192,8 @@
    "https://www.mynet.com/magazin/yeralti-28-bolum-1-fragman-izle-olmek-icin-gun-bir-gun-130100609142",
    "https://www.mynet.com/magazin/cagla-sikel-beyaz-elbisesiyle-sov-yapti-kim-der-iki-cocuk-annesi-130100609148",
    "https://www.mynet.com/magazin/kasif-kozinoglu-sorusturmasi-kurtlar-vadisi-nin-deli-hikmet-i-ve-deli-husnu-su-icin-karar-130100609151",
-   "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-aciklandi-tum-mirasini-tek-bir-kisiye-birakmis-130100609154"
+   "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-aciklandi-tum-mirasini-tek-bir-kisiye-birakmis-130100609154",
+   "https://www.mynet.com/magazin/halil-ergun-asgari-ucret-beklentisi-soruldu-elindeki-telefonu-gosterip-cevap-verdi-130100609160"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261210/yonetmelik-degisti-apartmanlarda-elektrikli-araclari-prizden-sarj-etmek-yasaklaniyor-neler-1110912265.html",
@@ -2809,9 +2810,6 @@
   ]
  },
  "recent_titles": [
-  "asgari ücret zammı öncesi fiyat denetimi",
-  "antalyada oluşan hortum itfaiye istasyonunda hasara sebep oldu",
-  "adanada robotik cerrahiyle yıllardır yaşadığı idrar kaçırma sorunundan kurtuldu",
   "israilde 7 ekim saldırıları için bağımsız komisyon kuruluyor",
   "uzaylılar bizimle nasıl iletişim kurabilir bilim insanlarının yeni bir fikri var",
   "antalyada plakasının rakamını bantla değiştirdi 140 bin lira para cezası yedi",
@@ -4308,6 +4306,9 @@
   "fransada kilise yetimhanesi skandalı din görevlisinden istismar itirafı",
   "konya  istanbul yht hattı 12 yaşında",
   "telefonlara geri dönüyor yıllar önce kaldırılmıştı 2027de başlıyor",
-  "aranan hükümlü eğlence merkezinde canlı yayın yaparken yakalandı o anları kaydetti"
+  "aranan hükümlü eğlence merkezinde canlı yayın yaparken yakalandı o anları kaydetti",
+  "bursada karısını 18 yerinden bıçaklayarak öldüren sanığın cezası bozuldu",
+  "meteoroloji uzmanından 2027 için kritik uyarı kuraklık riski kapıda",
+  "halil ergün asgari ücret beklentisi soruldu elindeki telefonu gösterip cevap verdi"
  ]
 }
