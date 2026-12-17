@@ -892,18 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685114-g20-zirvesini-uzman-isim-haber7ye-degerlendirdi-turkiye-abdnin-gozunde-vazgecilmez",
-   "https://www.haber7.com/dunya/haber/3685118-atinada-israil-baglantili-telekulak-depremi-hukumete-derin-devlet-elestirisi",
-   "https://www.haber7.com/guncel/haber/3685116-ateskese-ragmen-lubnana-saldiri-duzenledi-israilin-asil-amaci-ne",
-   "https://www.haber7.com/3sayfa/haber/3685121-batmanda-takla-atan-otomobilin-surucusu-oldu",
-   "https://www.haber7.com/dunya/haber/3685122-gannusi-hakkinda-karar-tunus-mahkemesi-onayladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685022-seddkdan-sigortacilikta-yeni-duzenleme-altin-hisse-senedi-ve-fonlarda-kurallar-degisti",
-   "https://www.haber7.com/guncel/haber/3685124-ailesi-hareketsiz-halde-buldu-antalyada-38-yasindaki-kadinin-supheli-olumu",
-   "https://www.haber7.com/guncel/haber/3685123-tsk-120-pilot-alacak-basvuru-sartlari-belli-oldu",
-   "https://www.haber7.com/3sayfa/haber/3685125-izmirde-yilbasi-oncesi-kacak-icki-operasyonu-2-gozalti",
-   "https://spor.haber7.com/besiktas/haber/3685126-serdal-adalidan-dusan-vlahovic-icin-taraftarlarin-yuregine-su-serpen-aciklama",
-   "https://www.haber7.com/guncel/haber/3685128-istanbul-merkezli-12-ilde-yasa-disi-bahis-operasyonu-9-tutuklama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685127-rus-is-dunyasi-abd-yaptirimlarinin-kaldirilmasinda-ilerleme-gormuyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685129-abdde-ufe-4-ayin-ardindan-geriledi",
    "https://www.haber7.com/kultur/haber/3685130-bakan-ersoy-ali-kapisi-kultur-ve-cemevi-acilisini-gerceklestirdi",
    "https://www.haber7.com/medya/haber/3685133-aile-ve-evlilikte-mutlu-birlikteligin-5-buyuk-sirri-ulkede-hayatta",
@@ -1391,7 +1379,19 @@
    "https://www.haber7.com/dunya/haber/3685560-avrupa-ice-kapanirken-turkiye-dunya-siyasetinin-merkezine-yuruyor",
    "https://www.haber7.com/dunya/haber/3685561-gazzede-siddetli-yagmur-sonrasi-binlerce-cadir-su-altinda-kaldi",
    "https://www.haber7.com/guncel/haber/3685562-malatyadaki-depremin-ardindan-iki-uzmandan-ayni-aciklama-beklenen-buyuklugu-soylediler",
-   "https://www.haber7.com/guncel/haber/3685562-malatyadaki-depremin-ardindan-2-uzmandan-korkutan-aciklama-iste-beklenen-buyukluk"
+   "https://www.haber7.com/guncel/haber/3685562-malatyadaki-depremin-ardindan-2-uzmandan-korkutan-aciklama-iste-beklenen-buyukluk",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685564-altin-yatirimcilari-dikkat-gram-altin-gune-nasil-basladi",
+   "https://www.haber7.com/guncel/haber/3685563-bahcelievler-basin-ekspres-yolunda-kamyonet-devrildi-trafik-yogunlugu-olustu",
+   "https://www.haber7.com/guncel/haber/3685567-basarinin-anahtari-hedefler-mi-ve-hayaller-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685566-isler-iyiyken-gerek-yok-kotuyken-imkan-yok",
+   "https://www.haber7.com/dunya/haber/3685565-terminator-sahaya-mi-iniyor",
+   "https://www.haber7.com/yasam/haber/3685568-trafikte-bunu-yapmayin-para-cepten-cikiyor-tum-suruculeri-ilgilendiriyor",
+   "https://www.haber7.com/dunya/haber/3685569-trumptan-epstein-vetosu",
+   "https://spor.haber7.com/uefa-konferans-ligi/haber/3685570-firtina-sirbistan-deplasmaninda-kizilyildiz-trabzonspor-muhtemel-11ler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685572-zengezur-barisin-koridoru-mu-kuresel-rekabetin-yeni-cephesi-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685571-akaryakitta-otv-duzenlemesi-resmilesti-benzin-ve-motorine-indirim-gelecek-mi",
+   "https://www.haber7.com/siyaset/haber/3685573-milletvekili-dokunulmazligi-hukuki-sorumluluktan-kacis-rampasi-mi",
+   "https://www.haber7.com/otomobil/haber/3685574-bir-donemin-sonu-manuel-araclarda-debriyaja-basma-donemi-sona-eriyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2193,7 +2193,6 @@
    "https://www.mynet.com/magazin/cagla-sikel-beyaz-elbisesiyle-sov-yapti-kim-der-iki-cocuk-annesi-130100609148"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261210/james-webbden-tarihi-kesif-gunes-sistemi-disinda-uc-uydu-izi-1110933333.html",
    "https://anlatilaninotesi.com.tr/20261210/sayistaydan-ibbnin-reklam-ihalelerine-iliskin-kritik-tespit-311-milyonluk-fark-1110933605.html",
    "https://anlatilaninotesi.com.tr/20261210/rusya-olimpiyat-komitesi-heyeti-hong-kongdaki-anoc-genel-kuruluna-katildi-1110934058.html",
    "https://anlatilaninotesi.com.tr/20261210/yilin-son-faiz-karari-bugun-aciklanacak-beklentiler-ne-yonde-1110934169.html",
@@ -2692,7 +2691,8 @@
    "https://anlatilaninotesi.com.tr/20261217/galatasarayin-eski-yildizi-mauro-icardi-mujdeli-haberi-duyurdu-seni-bekliyoruz-1111083723.html",
    "https://anlatilaninotesi.com.tr/20261217/nvidia-ceosu-huangdan-yeni-iliski-itirafi--baska-yabanci-uyruklu-kadinlarla-da-iliskim-vardi-1111083854.html",
    "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html",
-   "https://anlatilaninotesi.com.tr/20261217/2027de-ihracati-yasaklanan-cicek-soganlari-belirlendi-1111085029.html"
+   "https://anlatilaninotesi.com.tr/20261217/2027de-ihracati-yasaklanan-cicek-soganlari-belirlendi-1111085029.html",
+   "https://anlatilaninotesi.com.tr/20261217/indirim-reklamlarina-denetim-47-milyon-tlyi-asan-ceza-kesildi-1111085162.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2807,10 +2807,6 @@
   ]
  },
  "recent_titles": [
-  "volvo ceosundan çalışanlara alarm mesajı durum kritik",
-  "asgari ücret zammı öncesi kritik süreç tüm türkiyede ekipler sahaya indi",
-  "kar ve tipi nedeniyle 42 yerleşim yeri ulaşıma kapandı",
-  "dünya 372 trilyon dolar borçlu şimdi kim düşünsün",
   "hamastan lapide tepki açıklamalar israili gazzedeki suçlardan kurtarmaz",
   "tekirdağda 10 aracın karıştığı zincirleme kazada 3 kişi yaralandı",
   "asenadan eşi kani kudulu paylaşım kocam da kocam",
@@ -4306,6 +4302,10 @@
   "malatyadaki depremin ardından 2 uzmandan korkutan açıklama işte beklenen büyüklük",
   "zengezur barışın koridoru mu küresel rekabetin yeni cephesi mi",
   "akaryakıtta ötv düzenlemesi resmileşti benzin ve motorine indirim gelecek mi",
-  "milletvekili dokunulmazlığı hukuki sorumluluktan kaçış rampası mı"
+  "milletvekili dokunulmazlığı hukuki sorumluluktan kaçış rampası mı",
+  "bir dönemin sonu manuel araçlarda debriyaja basma dönemi sona eriyor",
+  "adanada bir haftadır kayıp olan çocuk bulundu",
+  "kuruyemiş",
+  "indirim reklamlarına denetim 47 milyon tlyi aşan ceza kesildi"
  ]
 }
