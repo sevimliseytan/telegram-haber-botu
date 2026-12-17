@@ -892,15 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yerel-secim/haber/3685158-konyada-18-altin-dokunuslar-festivali-sanat-atolye-ve-anlamli-kermes-bir-arada",
-   "https://www.haber7.com/dunya/haber/3685161-kdcde-ebola-krizi-suruyor-vakalar-13-bini-asti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685162-turk-dunyasini-birbirine-baglayacak-hat-baskan-erdogan-trump-ve-4-lider-imzayi-atiyor",
-   "https://www.haber7.com/siyaset/haber/3685163-ahmet-turkten-ziyarete-gelen-yeni-parti-lideri-ozgur-ozel-tepki",
-   "https://spor.haber7.com/galatasaray/haber/3685164-bircogunuzdan-utaniyorum-diyen-osimhenden-transfer-iddialarina-cok-sert-tepki",
-   "https://www.haber7.com/dunya/haber/3685165-kayip-kiz-kardesler-beton-bloklarin-altina-gomulu-halde-bulundu",
-   "https://www.haber7.com/kayseri/3685166-erciyes-kayak-merkezi-yogun-ilgi-goruyor",
-   "https://spor.haber7.com/galatasaray/haber/3685167-galatasaraydan-amedspora-gorusmeler-basliyor",
-   "https://www.haber7.com/rize/3685168-minibus-karsi-seride-gecti-1-olu-1-yarali",
    "https://www.haber7.com/dunya/haber/3685169-cumhurbaskani-recep-tayyip-erdogan-g20-liderler-zirvesinde-konusuyor",
    "https://www.haber7.com/dunya/haber/3685169-erdogan-konustu-trump-mukabele-etti-f-35leriniz-hazir-cok-cabuk-alacaksiniz-bu-ucaklari",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685170-arda-guler-rekor-tazeledi-yeni-piyasa-degerleri-aciklandi",
@@ -1391,7 +1382,16 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685602-abdden-cin-iran-rusya-ve-kuzey-kore-araclarina-2042ye-kadar-yasak",
    "https://www.haber7.com/eskisehir/3685597-eskisehirde-genc-cift-dugun-masraflarini-karton-toplayarak-karsiliyor",
    "https://www.haber7.com/guncel/haber/3685603-son-dakika-ak-partiden-israile-sert-tepki",
-   "https://www.haber7.com/guncel/haber/3685603-son-dakika-bm-tesisini-hedef-almislardi-ak-partiden-israile-sert-tepki"
+   "https://www.haber7.com/guncel/haber/3685603-son-dakika-bm-tesisini-hedef-almislardi-ak-partiden-israile-sert-tepki",
+   "https://spor.haber7.com/fenerbahce/haber/3685604-eski-sportif-direktorunden-mason-greenwood-icin-olay-iddialar",
+   "https://www.haber7.com/yasam/haber/3685605-gorenler-bu-hareketi-konusuyor-kul-hakkina-girerdim-diyerek-not-birakti",
+   "https://www.haber7.com/guncel/haber/3685606-ogretmen-ciftin-sahip-ciktigi-tilki-yeniden-dogal-yasamina-birakildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685609-kripto-devi-harekete-gecti-banka-kuruyor",
+   "https://www.haber7.com/yasam/haber/3685608-cezasi-280-bin-tl-varsa-hemen-degistirin-son-15-gununuz-kaldi",
+   "https://www.haber7.com/dunya/haber/3685607-abdde-yeni-silah-tasima-duzenlemesi-halka-acik-milli-parklarda-serbest",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685610-hesap-odemede-yeni-donem-pos-cihazlarina-hic-vermeyecegim-tusu-geliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685611-vodafone-grubu-ust-uste-dorduncu-kez-cdpnin-iklim-a-listesinde",
+   "https://www.haber7.com/dunya/haber/3685613-micotakisten-ankara-itirafi-atinada-turkiye-korkusu-butceyi-patlatti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2809,7 +2809,6 @@
   ]
  },
  "recent_titles": [
-  "çayın yerine için c vitamini bombası bağışıklığınızı uçuruyor",
   "fenerbahçe ve tffden abdullah kiğılı için başsağlığı mesajı",
   "uzmanından sahte içki uyarısı erken müdahale kalıcı hasarı önleyebilir",
   "ankarada uyuşturucu operasyonlarında 38 tutuklama",
@@ -4308,6 +4307,7 @@
   "cezası 280 bin tl varsa hemen değiştirin son 15 gününüz kaldı",
   "abdde yeni silah taşıma düzenlemesi halka açık milli parklarda serbest",
   "hesap ödemede yeni dönem pos cihazlarına hiç vermeyeceğim tuşu geliyor",
-  "vodafone grubu üst üste dördüncü kez cdpnin iklim a listesinde"
+  "vodafone grubu üst üste dördüncü kez cdpnin iklim a listesinde",
+  "miçotakisten ankara itirafı atinada türkiye korkusu bütçeyi patlattı"
  ]
 }
