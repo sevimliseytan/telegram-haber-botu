@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685532-almanyadan-surpriz-suriye-karari-yillar-sonra-bir-ilk-anlasma-saglandi",
-   "https://www.haber7.com/dunya/haber/3685532-almanya-ve-suriye-anlasti-yillar-sonra-bir-ilk",
    "https://www.haber7.com/guncel/haber/3685533-esini-oldurmustu-ogretmen-hakkinda-karar",
    "https://spor.haber7.com/fenerbahce/haber/3685534-kerem-akturkoglundan-fenerbahce-karari",
    "https://www.haber7.com/dunya/haber/3685535-zelenskiyden-putinin-moskova-davetine-ret-turkiye-detayi-dikkat-cekti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3685998-yeni-nesil-suc-orgutu-operasyonu-16-gozalti",
    "https://www.haber7.com/3sayfa/haber/3686000-gaziantepte-seyir-halindeki-otomobil-alevlere-teslim-oldu-demir-yiginina-dondu",
    "https://www.haber7.com/nigde/3685966-japonyanin-fujisi-varsa-turkiyenin-de-hasan-dagi-var",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686001-ecb-baskanligina-atanan-hernandez-de-cos-bis-genel-mudurlugu-gorevinden-ayrildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686001-ecb-baskanligina-atanan-hernandez-de-cos-bis-genel-mudurlugu-gorevinden-ayrildi",
+   "https://www.haber7.com/dunya/haber/3685929-abd-meclisinden-dogu-akdeniz-tasarisi-turkiyeyi-yok-saydilar",
+   "https://www.haber7.com/dunya/haber/3686002-guney-kibris-lideri-10-turk-sirketini-biz-yaptirim-listesine-eklettik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2209,7 +2209,8 @@
    "https://www.mynet.com/magazin/yagmur-yuksel-iddiali-tarziyla-tam-not-aldi-su-gibi-130100609214",
    "https://www.mynet.com/magazin/beyaz-kelebekler-in-kurucu-uyesi-ender-akacan-hayatini-kaybetti-130100609217",
    "https://www.mynet.com/magazin/unlulerin-zayiflama-uzmani-ozlem-posbasoglu-na-kara-para-aklama-sorusturmasi-130100609223",
-   "https://www.mynet.com/magazin/aslihan-guner-ekrana-donuyor-trt-ile-anlasti-130100609226"
+   "https://www.mynet.com/magazin/aslihan-guner-ekrana-donuyor-trt-ile-anlasti-130100609226",
+   "https://www.mynet.com/magazin/cem-yigit-uzumoglu-yeni-rolu-icin-2-5-ayda-19-kilo-verdi-130100609229"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261211/son-dakika-ekonomi-haberleri-piyasalarda-yapay-zeka-kaygisi-yatirimcilar-hisse-senetlerinden-uzaklasip-dolara-yoneldi-1110970942.html",
@@ -2832,8 +2833,6 @@
   ]
  },
  "recent_titles": [
-  "tom barrack şam komşularıyla barış istediğini israil de sınırında güvenlik ve sükunet istediğini açıkça ortaya koydu",
-  "fastan tepki çeken israil kararı ilk kez büyükelçi atadılar",
   "israil genelkurmay başkanı ordu siyasi oyunun tarafı değil",
   "suudi arabistanda erken uyarı sistemi devreye girdi",
   "riyadda erken uyarı sistemi devreye girdi",
@@ -4331,6 +4330,8 @@
   "2027de kural tanımaz sürücülerin cebi yanacak",
   "gaziantepte seyir halindeki otomobil alevlere teslim oldu demir yığınına döndü",
   "ecb başkanlığına atanan hernandez de cos bis genel müdürlüğü görevinden ayrıldı",
-  "abd meclisinden doğu akdeniz tasarısı türkiyeyi yok saydılar"
+  "abd meclisinden doğu akdeniz tasarısı türkiyeyi yok saydılar",
+  "güney kıbrıs lideri 10 türk şirketini biz yaptırım listesine eklettik",
+  "cem yiğit üzümoğlu yeni rolü için 25 ayda 19 kilo verdi"
  ]
 }
