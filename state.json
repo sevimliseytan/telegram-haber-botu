@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685686-aselsanin-ejderhasi-51-dronu-fuzesiz-etkisiz-hale-getirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685687-akkuyu-ngs-2-guc-unitesinde-kilit-koruma-sistemlerinden-birinin-montaji-tamamlandi",
    "https://www.haber7.com/3sayfa/haber/3685688-samsunda-satirla-islenen-cinayet-davasinda-karar",
    "https://www.haber7.com/dunya/haber/3685690-20-yildir-firari-olan-savas-suclusu-bosna-hersekte-yakalandi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3686147-16-macta-21-gole-katki-yapti-super-ligin-yildizi-zaferi-yorumladi",
    "https://www.haber7.com/dunya/haber/3686148-basbakan-halki-boyle-uyardi-nakit-para-ve-kagit-harita-saklayin",
    "https://spor.haber7.com/fenerbahce/haber/3686149-emre-belozoglu-uzgun-olmamiz-gerekiyor",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3686150-dunya-kupasina-gidemedigi-icin-kovulmustu-simdi-namaglup-tarih-yaziyor"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3686150-dunya-kupasina-gidemedigi-icin-kovulmustu-simdi-namaglup-tarih-yaziyor",
+   "https://www.haber7.com/dunya/haber/3686151-bmden-yapay-zeka-kurallari-asti-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/turkiye-abdde-camiye-duzenlenen-silahli-saldiriyi-kinadi-1110983498.html",
    "https://anlatilaninotesi.com.tr/20261212/rusyanin-g20-zirvesi-heyetine-disisleri-bakani-lavrov-baskanlik-edecek-1110983667.html",
    "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-son-24-saatte-1484-ukrayna-ihasi-dusuruldu-1110984048.html",
    "https://anlatilaninotesi.com.tr/20261212/fatih-terimin-what-can-i-do-sometimes-sozunun-patentini-aldigi-ortaya-cikti-12-kez-basvurmus-1110984184.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-guvenlik-konularini-yapici-yaklasim-sergileyen-tum-taraflarla-gorusmeye-hazir-1111129854.html",
    "https://anlatilaninotesi.com.tr/20261218/fenerbahce-kasimpasa-deplasmaninda-puan-kaybetti-1111130204.html",
    "https://anlatilaninotesi.com.tr/20261218/rusya-disisleri-ukrayna-karadenizdeki-deniz-koridorunu-askeri-sevkiyat-icin-kullaniyor-1111130349.html",
-   "https://anlatilaninotesi.com.tr/20261218/galatasarayda-ayrilik-hazirligi-leroy-sane-menajer-ariyor-1111130473.html"
+   "https://anlatilaninotesi.com.tr/20261218/galatasarayda-ayrilik-hazirligi-leroy-sane-menajer-ariyor-1111130473.html",
+   "https://anlatilaninotesi.com.tr/20261218/bakan-gurlekten-13-yargi-paketi-aciklamasi-1111130834.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,8 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "3 milyar 371 milyon tllik yasa dışı bahis operasyonu 25 gözaltı",
-  "abden g20 zirvesinde putin çağrısı barış neden bugün olmasın",
   "su seviyesi yükseldi ömerli barajında su tahliyesi yapıldı",
   "istanbulda panik anları 2 katlı metruk bina çöktü",
   "evinin süt ihtiyacını karşılamak istedi bir ineği 100 etti",
@@ -4339,6 +4337,8 @@
   "16 maçta 21 gole katkı yaptı süper ligin yıldızı zaferi yorumladı",
   "başbakan halkı böyle uyardı nakit para ve kağıt harita saklayın",
   "emre belözoğlu üzgün olmamız gerekiyor",
-  "dünya kupasına gidemediği için kovulmuştu şimdi namağlup tarih yazıyor"
+  "dünya kupasına gidemediği için kovulmuştu şimdi namağlup tarih yazıyor",
+  "bmden yapay zeka kuralları aştı uyarısı",
+  "bakan gürlekten 13 yargı paketi açıklaması"
  ]
 }
