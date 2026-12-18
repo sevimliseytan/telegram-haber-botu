@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685653-turkiye-gri-listeden-cikti-ama-sinav-devam-ediyor",
-   "https://www.haber7.com/guncel/haber/3685644-son-dakika-f-35te-yeni-asama-msb-surpriz-detayi-duyurdu-surec-nasil-isleyecek",
    "https://www.haber7.com/istanbul/3685654-istanbulda-kan-donduran-olay-12-yasindaki-mira-baba-kursunu-kurbani-oldu",
    "https://www.haber7.com/guncel/haber/3685655-rojin-kabaisin-babasindan-fethi-kabir-aciklamasi-savcilik-kabul-etti",
    "https://www.haber7.com/guncel/haber/3685656-turk-hava-kuvvetleri-romanya-hava-sahasindaki-nato-gorevini-surduruyor",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686119-500-bin-liralik-degeri-olan-araca-234-bin-lira-hayalet-onarim-faturasi-cikardilar",
    "https://spor.haber7.com/diger-branslar/haber/3686120-buyuk-gurur-yasatti-milli-sporcumuz-dunya-ikincisi",
    "https://spor.haber7.com/fenerbahce/haber/3686121-fenerbahcede-surpriz-gelisme-maca-dakikalar-kala-kadrodan-cikarildi",
-   "https://spor.haber7.com/super-lig/haber/3686123-amed-goztepe-ilk-11ler-belli-oldu"
+   "https://spor.haber7.com/super-lig/haber/3686123-amed-goztepe-ilk-11ler-belli-oldu",
+   "https://spor.haber7.com/fenerbahce/haber/3686122-kasimpasa-fenerbahce-ilk-11ler-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3686118-bakan-gulerden-s-400-aciklamasi-elimizden-cikarmak-istiyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/bakanlik-duyurdu-dogal-gaz-tuketim-destegi-birim-tutarlari-yuzde-160-artirildi-1110980803.html",
    "https://anlatilaninotesi.com.tr/20261212/turkiyede-her-3-kisiden-2si-dinlenirken-bile-kendini-suclu-hissediyor-yarini-dusunurken-bugunu-1110942506.html",
    "https://anlatilaninotesi.com.tr/20261212/abdnin-ortadoguda-uyguladigi-israil-lehine-askeri-ustunluk-politikasi-turkiyeyi-nasil-etkiliyor-1110966633.html",
    "https://anlatilaninotesi.com.tr/20261212/dunyanin-en-yasli-insani-ethel-caterham-117-yasinda-hayatini-kaybetti-1110981309.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/italya-aciklarinda-gocmen-faciasi-6si-cocuk-14-kisi-hayatini-kaybetti-1111127156.html",
    "https://anlatilaninotesi.com.tr/20261218/istanbulda-trafik-yogunlugu-yuzde-87ye-ulasti-1111127353.html",
    "https://anlatilaninotesi.com.tr/20261218/abnin-made-in-eu-duzenlemesi-nedir-turkiyeyi-nasil-etkileyecek-1111116933.html",
-   "https://anlatilaninotesi.com.tr/20261218/abdde-nvidia-skandali-buyuyor-senato-bakan-bessent-ve-greeri-de-dinlemek-istiyor-1111127770.html"
+   "https://anlatilaninotesi.com.tr/20261218/abdde-nvidia-skandali-buyuyor-senato-bakan-bessent-ve-greeri-de-dinlemek-istiyor-1111127770.html",
+   "https://anlatilaninotesi.com.tr/20261218/10-ayda-bin-949-isci-oldu-savasta-miyiz-1111127996.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,9 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "israil meclisinde namaz atışması kapı aralığından alınan kayıt tartışma başlattı",
-  "tvtan dikkat çekici ai prodüksiyonlu reklam filmi",
-  "trabzonspora kızılyıldız karşısında portekizli hakem",
   "bilgisayarları değiştirecek teknoloji dünya skydiveın özelliklerini konuşuyor",
   "istanbul valiliğinden fırtına uyarısı rüzgarın hızı 75 kilometreye ulaşacak",
   "kanal 7 medya grubundan suriyeye anlamlı ziyaret",
@@ -4339,6 +4336,9 @@
   "büyük gurur yaşattı milli sporcumuz dünya ikincisi",
   "fenerbahçede sürpriz gelişme maça dakikalar kala kadrodan çıkarıldı",
   "amedgöztepe ilk 11ler belli oldu",
-  "kasımpaşa  fenerbahçe ilk 11ler belli oldu"
+  "kasımpaşa  fenerbahçe ilk 11ler belli oldu",
+  "bakan gülerden s400 açıklaması elimizden çıkarmak istiyoruz",
+  "10 ayda bin 949 işçi öldü savaşta mıyız",
+  "husiler taizin güneyinde 19dan fazla köyü ele geçirdiklerini açıkladı"
  ]
 }
