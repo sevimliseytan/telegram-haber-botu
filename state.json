@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685561-gazzede-siddetli-yagmur-sonrasi-binlerce-cadir-su-altinda-kaldi",
-   "https://www.haber7.com/guncel/haber/3685562-malatyadaki-depremin-ardindan-iki-uzmandan-ayni-aciklama-beklenen-buyuklugu-soylediler",
-   "https://www.haber7.com/guncel/haber/3685562-malatyadaki-depremin-ardindan-2-uzmandan-korkutan-aciklama-iste-beklenen-buyukluk",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685564-altin-yatirimcilari-dikkat-gram-altin-gune-nasil-basladi",
-   "https://www.haber7.com/guncel/haber/3685563-bahcelievler-basin-ekspres-yolunda-kamyonet-devrildi-trafik-yogunlugu-olustu",
    "https://www.haber7.com/guncel/haber/3685567-basarinin-anahtari-hedefler-mi-ve-hayaller-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685566-isler-iyiyken-gerek-yok-kotuyken-imkan-yok",
    "https://www.haber7.com/dunya/haber/3685565-terminator-sahaya-mi-iniyor",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3686015-s-400-caatsa-ve-f-35-denkleminde-5-kritik-asama",
    "https://www.haber7.com/guncel/haber/3686016-samsunda-22-yil-once-islenen-cinayetin-suphelisi-istanbulda-yakalandi",
    "https://www.haber7.com/seyahat/haber/3686017-polonya-ve-isveci-degil-artvini-tercih-ettiler-savsat-zirveleri-kayakcilari-cezbediyor",
-   "https://www.haber7.com/guncel/haber/3686016-fotografi-yaslandirildi-yuz-binlerce-kisi-tarandi-22-yillik-firari-yakalandi"
+   "https://www.haber7.com/guncel/haber/3686016-fotografi-yaslandirildi-yuz-binlerce-kisi-tarandi-22-yillik-firari-yakalandi",
+   "https://www.haber7.com/yasam/haber/3685568-trafikte-yapmayin-ciddi-masraf-cikariyor-arac-sahiplerini-ilgilendiriyor",
+   "https://spor.haber7.com/super-lig/haber/3686018-amed-evinde-goztepeye-karsi",
+   "https://www.haber7.com/yasam/haber/3685961-suruculer-dikkat-e-devletten-girip-sorgulayin-yoksa-ret-yiyebilirsiniz",
+   "https://www.haber7.com/guncel/haber/3686019-ozlem-gurses-maymun-punch-icin-hazirlanan-yapay-zeka-videosunu-gercek-sanip-agladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686020-asgari-ucret-zammi-oncesi-kritik-zirve"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2214,7 +2214,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-ve-kivanc-tatlitug-doyasiya-eglendi-birlikte-halay-cektiler-130100609232"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/beysehir-golunde-buz-kirildi-suya-dusen-kadin-hayatini-kaybetti-1110974154.html",
    "https://anlatilaninotesi.com.tr/20261211/mustafa-hos-bu-ulkenin-kurtarici-gazeteciye-degil-gercekten-gazeteciye-ihtiyaci-var-1110974483.html",
    "https://anlatilaninotesi.com.tr/20261211/mit-baskani-kalin-kurallarin-kurumlarin-ve-normlarin-asindigi-bir-evrendeyiz-1110974704.html",
    "https://anlatilaninotesi.com.tr/20261211/israilin-yeni-basbakani-eisenkot-orduyu-buyutme-sozu-verdi-netanyahu-ile-gorustu-1110974944.html",
@@ -2713,7 +2712,8 @@
    "https://anlatilaninotesi.com.tr/20261218/peruda-toprak-kaymasi-en-az-19-kisi-hayatini-kaybetti-1111119137.html",
    "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-abnin-dondurulmus-varliklara-el-koymasini-hirsizlik-olarak-taniyacagiz-1111119997.html",
    "https://anlatilaninotesi.com.tr/20261218/sarja-baglanan-elektrikli-otomobil-alev-aldi-otoparkta-13-arac-hasar-gordu-1111120786.html",
-   "https://anlatilaninotesi.com.tr/20261218/kremlin-kirim-koprusu-yalnizca-sivil-amaclarla-kullaniliyor-1111121152.html"
+   "https://anlatilaninotesi.com.tr/20261218/kremlin-kirim-koprusu-yalnizca-sivil-amaclarla-kullaniliyor-1111121152.html",
+   "https://anlatilaninotesi.com.tr/20261218/turkiye-dijital-telif-yasasinda-harekete-gececek-dev-sirketler-telif-odeyecek-1111121334.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2830,16 +2830,11 @@
    "https://www.turkiyehaberajansi.com/emekli-polis-ucak-yolculugunda-975-tl-silah-tasima-ucreti-istenince-isyan-etti/132032/",
    "https://www.turkiyehaberajansi.com/ucak-yolculugu-icin-975-tl-silah-tasima-ucreti-istenince-isyan-etti/132032/",
    "https://www.turkiyehaberajansi.com/sehirlesme-ve-yasam-maliyetleri-gayrimenkul-tercihlerini-nasil-etkiliyor/132033/",
-   "https://www.turkiyehaberajansi.com/2027-de-kural-tanimaz-suruculerin-cebi-yanacak/132034/"
+   "https://www.turkiyehaberajansi.com/2027-de-kural-tanimaz-suruculerin-cebi-yanacak/132034/",
+   "https://www.turkiyehaberajansi.com/meslektaslarina-polis-intiharlari-onlenmelidir-diye-cagri-da-bulundu/132035/"
   ]
  },
  "recent_titles": [
-  "miamide trumperdoğan buluşmasından hangi sonuç çıktı",
-  "ibana para gönderirken bunları yazan yandı faturası pahalıya patlıyor",
-  "rixostan kızıldenizde gövde gösterisi hedef 20 otel 15 bin oda",
-  "6 operasyonda 1 ton 915 kilogram uyuşturucu ele geçirildi",
-  "trafik sigortasında indirim fırsatı sürücü takip sistemi varsa yüzde 20 indirim yapılacak",
-  "yer rize babası 7 yıldır kayıp akıbetini öğrenmek istiyor",
   "bakan gürlek operasyonu duyurdu 4ü doktor 44 şüpheli hakkında gözaltı kararı",
   "bakan gürlek duyurdu 13 ilde yasa dışı cerrahi müdahale operasyonu 39 gözaltı",
   "akaryakıta çifte indirim geliyor motorin ve benzinde tabela değişecek",
@@ -4333,6 +4328,12 @@
   "fotoğrafı yaşlandırıldı yüz binlerce kişi tarandı 22 yıllık firari yakalandı",
   "trafikte yapmayın ciddi masraf çıkarıyor araç sahiplerini ilgilendiriyor",
   "amed evinde göztepeye karşı",
-  "özlem gürses maymun punch için hazırlanan yapay zeka videosunu gerçek sanıp ağladı"
+  "özlem gürses maymun punch için hazırlanan yapay zeka videosunu gerçek sanıp ağladı",
+  "asgari ücret zammı öncesi kritik zirve",
+  "hürmüz riski ve iran ablukası navlunu şişiriyor goldmandan 2027 tahmini",
+  "şanlıurfada ters yönde ilerleyen sürücüye 90 bin tl ceza",
+  "dünyayı sarsan türk deha 300 akademisyen levent alpögeyi hedefe koydu hapse atın",
+  "türkiye dijital telif yasasında harekete geçecek dev şirketler telif ödeyecek",
+  "meslektaşlarına  polis intiharları önlenmelidir  diye çağrı da bulundu"
  ]
 }
