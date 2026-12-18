@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirilmisti-2027de-basliyor",
    "https://www.haber7.com/bursa/3685624-bursada-karisini-18-yerinden-bicaklayarak-olduren-sanigin-cezasi-bozuldu",
    "https://www.haber7.com/guncel/haber/3685623-meteoroloji-uzmanindan-2027-icin-kritik-uyari-kuraklik-riski-kapida",
    "https://www.haber7.com/dunya/haber/3685625-abdnin-gizli-iran-aracisi-dolandirici-cikti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/aydin/3686084-aydinda-vurulmus-halde-bulundu-1-milyon-115-bin-943-tl-ceza-kesildi",
    "https://www.haber7.com/dunya/haber/3686086-r4-grubundan-berlinde-ortak-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3686085-abdnin-cari-acigi-ucuncu-ceyrekte-yuzde-39-artti",
-   "https://spor.haber7.com/fenerbahce/haber/3686088-kasimpasa-macina-saatler-kala-fenerbahceye-kotu-haber"
+   "https://spor.haber7.com/fenerbahce/haber/3686088-kasimpasa-macina-saatler-kala-fenerbahceye-kotu-haber",
+   "https://spor.haber7.com/super-lig/haber/3686090-super-lig-ekibi-galatasarayin-iki-futbolcusuna-talip-oldu-baskan-tek-tek-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/hamastan-baris-konseyine-gazze-cagrisi-israil-saldirilari-durdurulsun-1110977965.html",
    "https://anlatilaninotesi.com.tr/20261212/netanyahudan-yeniden-iktidara-gelme-iddiasi-eisenkotun-sakagina-dayanmis-19-silah--1110978099.html",
    "https://anlatilaninotesi.com.tr/20261212/abd-medyasi-venezuela-modeli-kubaya-uygulanacak-rubio-ve-trumpin-onayi-bekleniyor-1110978236.html",
    "https://anlatilaninotesi.com.tr/20261212/turkiye-genelinde-yagisli-hava-etkili-olacak-bazi-bolgelerde-kuvvetli-yagis-ve-firtina-bekleniyor-1110978577.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/bakan-ciftciden-ahmet-ozer-aciklamasi-her-an-icin-goreve-iade-edilebilir-1111124965.html",
    "https://anlatilaninotesi.com.tr/20261218/ciftci-goc-politikasindaki-hedeflerimizden-birisi-de-1-milyon-yabanci-ogrenci-1111125169.html",
    "https://anlatilaninotesi.com.tr/20261218/abnin-sanayi-duzenlemesi-turkiyeyi-otomotivde-kapsam-disinda-birakabilir-1111125616.html",
-   "https://anlatilaninotesi.com.tr/20261218/zaharova-baricteki-patlamada-rusyanin-rolu-oldugu-yonundeki-iddialar-igrenc-1111125790.html"
+   "https://anlatilaninotesi.com.tr/20261218/zaharova-baricteki-patlamada-rusyanin-rolu-oldugu-yonundeki-iddialar-igrenc-1111125790.html",
+   "https://anlatilaninotesi.com.tr/20261218/sgk-uzmani-acikladi-emeklilere-yuzde-60-zam-iddialari-gercek-mi-1111125995.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,9 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "420 aileye hayvancılık desteği 10 bin 500 küçükbaş hayvan dağıtıldı",
-  "g20de güldüren aksaklık aracının kapısı açılmayan meloni mahsur kaldı",
-  "emine erdoğan melania trumpın ev sahipliğinde düzenlenen yemeğe katıldı",
   "akrobasi uçağı yere çakıldı pilottan kazayla ilgili itiraf",
   "bir ülke fenerbahçenin kaptanını konuşuyor",
   "mhpli çetinkayanın oğlu trafik kazasında hayatını kaybetti",
@@ -4339,6 +4336,9 @@
   "aydında vurulmuş halde bulundu 1 milyon 115 bin 943 tl ceza kesildi",
   "r4 grubundan berlinde ortak açıklama",
   "abdnin cari açığı üçüncü çeyrekte yüzde 39 arttı",
-  "kasımpaşa maçına saatler kala fenerbahçeye kötü haber"
+  "kasımpaşa maçına saatler kala fenerbahçeye kötü haber",
+  "süper lig ekibi galatasarayın iki futbolcusuna talip oldu başkan tek tek açıkladı",
+  "orta koridorda 10 yıllık dev imza yükler türkiye üzerinden avrupaya akıyor",
+  "sgk uzmanı açıkladı emeklilere yüzde 60 zam iddiaları gerçek mi"
  ]
 }
