@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685665-konut-fiyatlarindaki-artis-65-senenin-en-dusuk-seviyesinde",
    "https://www.haber7.com/teknoloji/haber/3685666-zeiss-kamera-teknolojisi-ilk-kez-fe-serisinde-vivo-v80-serisi-turkiyede",
    "https://www.haber7.com/dunya/haber/3685667-taylandda-dehset-anlari-freni-bosalan-beton-mikseri-restorana-daldi-9-yarali",
    "https://www.haber7.com/siyaset/haber/3685668-chpli-kusoglundan-dikkat-ceken-6li-masa-cikisi-ornek-bir-hareketti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3686128-acun-ilicaliya-buyuk-sok-hull-cityye-sorusturma-baslatildi",
    "https://www.haber7.com/dunya/haber/3686129-trumptan-suriye-hamlesi-israile-mesaj-gonderdi",
    "https://www.haber7.com/egitim/haber/3686130-cogu-evde-bu-sorun-var-14-saat-ac-kalan-cocuk-kahvalti-yapmadan-evden-cikiyor",
-   "https://www.haber7.com/guncel/haber/3686131-soforu-rahatsizlanan-yolcu-otobusu-sarampole-devrildi-13-yarali"
+   "https://www.haber7.com/guncel/haber/3686131-soforu-rahatsizlanan-yolcu-otobusu-sarampole-devrildi-13-yarali",
+   "https://www.haber7.com/guncel/haber/3686132-ayni-masada-otururken-silahini-cikarip-kursun-yagdirdi-pastanedeki-dehset-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/yargitaydan-emsal-karar-tek-basina-tatile-giden-es-agir-kusurlu-bulundu-1110982811.html",
    "https://anlatilaninotesi.com.tr/20261212/istanbulda-saganak-alarmi-valilik-kuvvetli-geliyor-diye-uyardi-1110982955.html",
    "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-g20-liderler-zirvesi-icin-abdye-gidecek-3-oturumda-konusma-yapacak-1110983070.html",
    "https://anlatilaninotesi.com.tr/20261212/elektrikli-arac-sahiplerini-ilgilendiriyor-kamu-kurumlari-ve-ortak-alanlara-sarj-istasyonu-geliyor-1110983223.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/bakan-gulerden-s-400-aciklamasi-elimizden-cikarmak-istiyoruz-1111129080.html",
    "https://anlatilaninotesi.com.tr/20261218/medvedev-avrupalilar-rusyayi-stratejik-yenilgiye-ugratamayacak-1111129224.html",
    "https://anlatilaninotesi.com.tr/20261218/almanyada-istihbarat-servislerine-genis-yetki-veren-yasa-onaylandi-1111129341.html",
-   "https://anlatilaninotesi.com.tr/20261218/galatasaray-duyurdu-kupa-macinin-yeri-degisti-1111129539.html"
+   "https://anlatilaninotesi.com.tr/20261218/galatasaray-duyurdu-kupa-macinin-yeri-degisti-1111129539.html",
+   "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-guvenlik-konularini-yapici-yaklasim-sergileyen-tum-taraflarla-gorusmeye-hazir-1111129854.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,8 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "antalyada beyin ölümü gerçekleşen gencin organları 3 kişiye umut oldu",
-  "megan foxtan michele morrone ve özel hayat itirafı",
   "uzak şehirin 77 bölümüne ateş ve nare sahneleri izleyiciler paylaşmaya doyamadı",
   "kurtlar vadisinin nevzatı tiktoka girdi necati şaşmaz yorumu",
   "14 aralık reyting sonuçları uzak şehir mi altı üstü istanbul mu",
@@ -4339,6 +4337,8 @@
   "çoğu evde bu sorun var 14 saat aç kalan çocuk kahvaltı yapmadan evden çıkıyor",
   "almanyada istihbarata geniş yetki veren yasaya onay sunucularına sızmak gizlice mülk aramak serbest",
   "şoförü rahatsızlanan yolcu otobüsü şarampole devrildi 13 yaralı",
-  "galatasaray duyurdu kupa maçının yeri değişti"
+  "galatasaray duyurdu kupa maçının yeri değişti",
+  "aynı masada otururken silahını çıkarıp kurşun yağdırdı pastanedeki dehşet kamerada",
+  "zaharova rusya güvenlik konularını yapıcı yaklaşım sergileyen tüm taraflarla görüşmeye hazır"
  ]
 }
