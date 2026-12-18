@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3685412-kizilirmak-milli-emlak-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3685404-bayindir-cumhuriyet-bassavciligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685112-istanbul-sulh-hukuk-mahkemeleri-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3685111-kahramanmaras-1-asliye-hukuk-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3685980-bir-film-nasil-hayat-bulur-senaryodan-beyaz-perdeye-uzanan-zorlu-yolculuk",
    "https://www.haber7.com/3sayfa/haber/3685981-bagcilarda-oyuncak-silahla-marketi-soyan-hirsiz-kiskivrak-yakalandi",
    "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
-   "https://www.haber7.com/guncel/haber/3685982-elektrikli-otomobil-patladi-7-arac-demir-yiginina-dondu-13-arac-hasar-aldi"
+   "https://www.haber7.com/guncel/haber/3685982-elektrikli-otomobil-patladi-7-arac-demir-yiginina-dondu-13-arac-hasar-aldi",
+   "https://www.haber7.com/dunya/haber/3685983-yunanistanda-anket-depremi-yuzde-512-istifa-dedi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2212,7 +2212,6 @@
    "https://www.mynet.com/magazin/aslihan-guner-ekrana-donuyor-trt-ile-anlasti-130100609226"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/fransiz-uzman-pele-kiev-muzakereleri-uc-nedenle-reddetti-avrupa-ekonomik-olarak-tukendi-1110970347.html",
    "https://anlatilaninotesi.com.tr/20261211/yapay-zeka-uretimi-eserler-neden-daha-az-begeniliyor-1110970498.html",
    "https://anlatilaninotesi.com.tr/20261211/epsteinin-defterindeki-ismin-turkiyedeki-ortagi-1110970689.html",
    "https://anlatilaninotesi.com.tr/20261211/son-dakika-ekonomi-haberleri-piyasalarda-yapay-zeka-kaygisi-yatirimcilar-hisse-senetlerinden-uzaklasip-dolara-yoneldi-1110970942.html",
@@ -2711,7 +2710,8 @@
    "https://anlatilaninotesi.com.tr/20261218/afad-duyurdu-kahramanmarasta-39-buyuklugunde-deprem-1111116046.html",
    "https://anlatilaninotesi.com.tr/20261218/hindistanda-komur-madeni-faciasinda-can-kaybi-42ye-cikti-1111116227.html",
    "https://anlatilaninotesi.com.tr/20261218/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu-1111116643.html",
-   "https://anlatilaninotesi.com.tr/20261218/tansiyon-dalgalanmalarina-iliskin-yeni-arastirma-felc-ve-olum-riskiyle-baglantili-1111101730.html"
+   "https://anlatilaninotesi.com.tr/20261218/tansiyon-dalgalanmalarina-iliskin-yeni-arastirma-felc-ve-olum-riskiyle-baglantili-1111101730.html",
+   "https://anlatilaninotesi.com.tr/20261218/ogrenci-affiyla-443-bin-869-ogrenci-yeniden-universiteli-oldu-98-yasinda-hukuk-fakultesine-geri-1111117652.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2831,8 +2831,6 @@
   ]
  },
  "recent_titles": [
-  "tiago djalo daha iyi olmayı hedefliyoruz",
-  "sarıyerde 3 katlı ahşap binada yangın",
   "türkiyenin yeni hava gücü f35 işte savaş uçağının tüm özellikleri",
   "zonguldakta otomobille çarpışan motosikletin sürücüsü öldü",
   "kenan yıldız 103 gün sonra ilk kez çıktığı maçta şoku yaşadı",
@@ -4330,6 +4328,8 @@
   "bağcılarda oyuncak silahla marketi soyan hırsız kıskıvrak yakalandı",
   "togg almak isteyenlere müjde 670 bin tl veren aracı kapıyor",
   "elektrikli otomobil patladı 7 araç demir yığınına döndü 13 araç hasar aldı",
-  "tansiyon dalgalanmalarına ilişkin yeni araştırma felç ve ölüm riskiyle bağlantılı"
+  "tansiyon dalgalanmalarına ilişkin yeni araştırma felç ve ölüm riskiyle bağlantılı",
+  "yunanistanda anket depremi yüzde 512 istifa dedi",
+  "öğrenci affıyla 443 bin 869 öğrenci yeniden üniversiteli oldu 98 yaşında hukuk fakültesine geri döndü"
  ]
 }
