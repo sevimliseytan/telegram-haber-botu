@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685633-yilbasi-oncesi-operasyon-5-kisi-gozaltina-alindi",
    "https://www.haber7.com/seyahat/haber/3685632-denizlide-gizemli-kesif-gun-yuzune-cikarilan-2-bin-yillik-sisede-tilsim-detayi",
    "https://www.haber7.com/teknoloji/haber/3685634-idc-bitdefenderi-orta-olcekli-isletmelerde-guvenlik-liderleri-arasinda-gosterdi",
    "https://www.haber7.com/guncel/haber/3685637-hakkaride-nefes-kesen-operasyon-406-kilo-ele-gecirildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/otomobil/haber/3686097-ikinci-el-arac-alacaklara-ekspertiz-uyarisi",
    "https://www.haber7.com/yerel-yonetimler/haber/3686098-gencleri-bekleyen-tehlike-masaya-yatirildi-cekmekoyden-turkiyeye-cagri",
    "https://www.haber7.com/dunya/haber/3686099-bakan-fidan-alman-mevkidasi-ile-bir-araya-geldi",
-   "https://www.haber7.com/guncel/haber/3686100-saglik-bakani-memisoglu-tip-fakultesi-ogrencilerine-cerrahi-etik-dersi-verdi"
+   "https://www.haber7.com/guncel/haber/3686100-saglik-bakani-memisoglu-tip-fakultesi-ogrencilerine-cerrahi-etik-dersi-verdi",
+   "https://www.haber7.com/guncel/haber/3686101-erzurumda-500-yillik-gelenek-1001-hatim-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/sirbistanin-baskenti-belgradda-sanayi-bolgesinde-siddetli-patlama-1110980020.html",
    "https://anlatilaninotesi.com.tr/20261212/trump-ve-zelenskiy-arasinda-gergin-telefon-gorusmesi-1110980239.html",
    "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-ukraynanin-enerji-ve-ulasim-altyapi-tesisleri-vuruldu-1110980476.html",
    "https://anlatilaninotesi.com.tr/20261212/kubadan-abdye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-1110980647.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/nesli-tukenme-altindaki-karakulagi-avladi-11-milyon-lira-ceza-kesildi--1111126243.html",
    "https://anlatilaninotesi.com.tr/20261218/fransada-protesto-hazirligi-70-bin-polis-ve-jandarma-gorevlendirilecek-1111123577.html",
    "https://anlatilaninotesi.com.tr/20261218/dsoden-gazze-aciklamasi-yaklasik-45-bin-kisi-kalici-hasar-riskiyle-karsi-karsiya-1111125386.html",
-   "https://anlatilaninotesi.com.tr/20261218/gerasimov-ukrayna-ordusu-sivilleri-canli-kalkan-olarak-kullanmayi-surduruyor-1111126931.html"
+   "https://anlatilaninotesi.com.tr/20261218/gerasimov-ukrayna-ordusu-sivilleri-canli-kalkan-olarak-kullanmayi-surduruyor-1111126931.html",
+   "https://anlatilaninotesi.com.tr/20261218/italya-aciklarinda-gocmen-faciasi-6si-cocuk-14-kisi-hayatini-kaybetti-1111127156.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,9 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "sivasta büyüleyen güzellik kışın dahi donmayan gökpınar gölü karlar altında mest etti",
-  "pubg mobile dünya şampiyonası espor müzik ve eğlence dünyasını istanbulda buluşturdu",
-  "new yorkta iki uçak pistte çarpıştı 3 yaralı",
   "benzin ve motorine indirim geliyor akaryakıt fiyatları ne kadar olacak",
   "arda turandan acun ilıcalıya sizinle gurur duyuyorum",
   "yıllarca süt topladı ardından 25 ton kapasiteli süt işleme tesisi kurdu",
@@ -4339,6 +4336,9 @@
   "gerasimov ukrayna ordusu sivilleri canlı kalkan olarak kullanmayı sürdürüyor",
   "gençleri bekleyen tehlike masaya yatırıldı çekmeköyden türkiyeye çağrı",
   "bakan fidan alman mevkidaşı ile bir araya geldi",
-  "sağlık bakanı memişoğlu tıp fakültesi öğrencilerine cerrahi etik dersi verdi"
+  "sağlık bakanı memişoğlu tıp fakültesi öğrencilerine cerrahi etik dersi verdi",
+  "erzurumda 500 yıllık gelenek 1001 hatim başladı",
+  "abdnin türkiyesiz hesabında büyük açık erdoğanın kapısını çalmak zorundalar",
+  "italya açıklarında göçmen faciası 6sı çocuk 14 kişi hayatını kaybetti"
  ]
 }
