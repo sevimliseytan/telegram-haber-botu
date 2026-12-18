@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3685411-son-dakika-ak-partiden-erken-secim-aciklamasi-o-tarihten-once-yapilabilir",
    "https://www.haber7.com/antalya/3685409-serikte-dereye-dusen-murat-4-gundur-araniyor",
    "https://www.haber7.com/dunya/haber/3685413-ingilterede-kan-donduran-cinayet-tuyler-urperten-derin-dondurucu-detayi",
    "https://www.haber7.com/guncel/haber/3685414-65-internet-sitesine-erisim-engeli",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685866-trumptan-secim-surprizi-birlikte-girin-bu-ikiliyi-kim-yenebilir",
    "https://www.haber7.com/siyaset/haber/3685867-ekrem-imamogluna-yasak-yolda-siyasi-hayatina-mal-olabilir",
    "https://www.haber7.com/dunya/haber/3685868-1974te-cesedi-bulundu-52-yil-sonra-kimligi-belirlendi",
-   "https://www.haber7.com/dunya/haber/3685869-trump-hedef-gosterdi-abd-askeri-harekata-hazirlaniyor-savas-resti-bedeli-agir-olur"
+   "https://www.haber7.com/dunya/haber/3685869-trump-hedef-gosterdi-abd-askeri-harekata-hazirlaniyor-savas-resti-bedeli-agir-olur",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685870-ev-is-yeri-ve-arsa-sahiplerini-ilgilendiriyor-gercek-deger-donemi-basliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2200,10 +2200,10 @@
    "https://www.mynet.com/magazin/omur-gedik-babasina-veda-etti-gozyaslarina-boguldu-130100609175",
    "https://www.mynet.com/magazin/caglar-ertugrul-saclarini-sariya-boyatti-son-hali-gundem-oldu-130100609178",
    "https://www.mynet.com/magazin/unlu-rapci-ati242-turkiye-ye-doner-donmez-tutuklandi-130100609181",
-   "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184"
+   "https://www.mynet.com/magazin/kadir-inanir-in-vasiyeti-kriz-cikardi-yegenleri-itiraz-etti-130100609184",
+   "https://www.mynet.com/magazin/masterchef-zeynep-sena-gultepe-tesetture-girdi-son-hali-gundem-oldu-130100609190"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/tatlises-26-bin-liralik-dogal-gaz-faturasina-isyan-etti-sosyal-medyada-gundem-oldu--1110963395.html",
    "https://anlatilaninotesi.com.tr/20261211/boluda-30lik-bir-deprem-daha-meydana-geldi-afad-verileri-paylasti-1110963522.html",
    "https://anlatilaninotesi.com.tr/20261211/iett-otobusu-ile-minibus-carpisti-yaralilar-var--1110963807.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbul-icin-yeniden-yagisli-ve-soguk-hava-uyarisi-kar-yagacak-mi-1110963925.html",
@@ -2702,7 +2702,8 @@
    "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-disisleri-bakanligi-bazi-sistemlerini-kapatti-1111109858.html",
    "https://anlatilaninotesi.com.tr/20261218/turkiyede-hava-degisiyor-sicakliklar-6-derece-artacak-1111110018.html",
    "https://anlatilaninotesi.com.tr/20261218/altin-3700-dolarda-zorlaniyor-tekrar-ne-zaman-yukselecek-1111110541.html",
-   "https://anlatilaninotesi.com.tr/20261218/elektronik-cihazdan-beyaz-esyaya-yeni-maliyet-2027-tarifesi-belli-1111110792.html"
+   "https://anlatilaninotesi.com.tr/20261218/elektronik-cihazdan-beyaz-esyaya-yeni-maliyet-2027-tarifesi-belli-1111110792.html",
+   "https://anlatilaninotesi.com.tr/20261218/arastirma-ortaya-cikardi-cime-5-dakika-dokununca-vucutta-neler-oluyor-1111111107.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2822,9 +2823,6 @@
   ]
  },
  "recent_titles": [
-  "15 yaşındaki kaleci beşiktaşa imza attı",
-  "kütahyada elektrikli ısıtıcı kablosundan duman çıktı kadın hayatını kaybetti",
-  "vladimir zelensky güvenlik garantileri için abd ile çalışmayı sürdürüyoruz",
   "anadolunun 25 milyon yıllık lezzet atlası insanlığın ortak sofrası",
   "muğlada bir sürücü yolda gördüğü türk bayrağını yerden aldı",
   "son dakika dünyanın gözü bu görüşmede abdde kritik erdoğantrump zirvesi",
@@ -4321,6 +4319,9 @@
   "trump hedef gösterdi abd askeri harekata hazırlanıyor savaş resti bedeli ağır olur",
   "türkiyede hava değişiyor sıcaklıklar 6 derece artacak",
   "altın 3 bin 700 dolarda zorlanıyor tekrar ne zaman yükselecek",
-  "elektronik cihazdan beyaz eşyaya yeni maliyet 2027 tarifesi belli"
+  "elektronik cihazdan beyaz eşyaya yeni maliyet 2027 tarifesi belli",
+  "ev iş yeri ve arsa sahiplerini ilgilendiriyor gerçek değer dönemi başlıyor",
+  "masterchef zeynep sena gültepe tesettüre girdi son hali gündem oldu",
+  "araştırma ortaya çıkardı çime 5 dakika dokununca vücutta neler oluyor"
  ]
 }
