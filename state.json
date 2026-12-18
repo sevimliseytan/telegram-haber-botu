@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685637-hakkaride-nefes-kesen-operasyon-406-kilo-ele-gecirildi",
    "https://spor.haber7.com/basketbol/haber/3685636-alperen-sengunden-15-sayi-luka-doncic-kobe-bryantin-rekorunu-kirdi",
    "https://www.haber7.com/dunya/haber/3685635-nepalde-ikinci-kattan-dusen-cocugu-babasi-havada-yakaladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685639-petrol-ofisi-ve-medline-saglik-grubundan-istasyonlarda-acil-saglik-destegi-icin-is-birligi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686100-saglik-bakani-memisoglu-tip-fakultesi-ogrencilerine-cerrahi-etik-dersi-verdi",
    "https://www.haber7.com/guncel/haber/3686101-erzurumda-500-yillik-gelenek-1001-hatim-basladi",
    "https://www.haber7.com/guncel/haber/3686102-abdnin-turkiyesiz-hesabinda-buyuk-acik-erdoganin-kapisini-calmak-zorundalar",
-   "https://www.haber7.com/guncel/haber/3686103-700-yillik-ilim-ve-irfan-mirasi-yeniden-ihya-ediliyor"
+   "https://www.haber7.com/guncel/haber/3686103-700-yillik-ilim-ve-irfan-mirasi-yeniden-ihya-ediliyor",
+   "https://spor.haber7.com/besiktas/haber/3686104-besiktasin-genc-yildizi-ehliyet-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,8 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/trump-ve-zelenskiy-arasinda-gergin-telefon-gorusmesi-1110980239.html",
-   "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-ukraynanin-enerji-ve-ulasim-altyapi-tesisleri-vuruldu-1110980476.html",
    "https://anlatilaninotesi.com.tr/20261212/kubadan-abdye-yanit-egemenligimizi-ve-ulkemizi-teslim-etmeyecegiz-1110980647.html",
    "https://anlatilaninotesi.com.tr/20261212/bakanlik-duyurdu-dogal-gaz-tuketim-destegi-birim-tutarlari-yuzde-160-artirildi-1110980803.html",
    "https://anlatilaninotesi.com.tr/20261212/turkiyede-her-3-kisiden-2si-dinlenirken-bile-kendini-suclu-hissediyor-yarini-dusunurken-bugunu-1110942506.html",
@@ -2716,7 +2714,9 @@
    "https://anlatilaninotesi.com.tr/20261218/fransada-protesto-hazirligi-70-bin-polis-ve-jandarma-gorevlendirilecek-1111123577.html",
    "https://anlatilaninotesi.com.tr/20261218/dsoden-gazze-aciklamasi-yaklasik-45-bin-kisi-kalici-hasar-riskiyle-karsi-karsiya-1111125386.html",
    "https://anlatilaninotesi.com.tr/20261218/gerasimov-ukrayna-ordusu-sivilleri-canli-kalkan-olarak-kullanmayi-surduruyor-1111126931.html",
-   "https://anlatilaninotesi.com.tr/20261218/italya-aciklarinda-gocmen-faciasi-6si-cocuk-14-kisi-hayatini-kaybetti-1111127156.html"
+   "https://anlatilaninotesi.com.tr/20261218/italya-aciklarinda-gocmen-faciasi-6si-cocuk-14-kisi-hayatini-kaybetti-1111127156.html",
+   "https://anlatilaninotesi.com.tr/20261218/istanbulda-trafik-yogunlugu-yuzde-87ye-ulasti-1111127353.html",
+   "https://anlatilaninotesi.com.tr/20261218/abnin-made-in-eu-duzenlemesi-nedir-turkiyeyi-nasil-etkileyecek-1111116933.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,7 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "yıllarca süt topladı ardından 25 ton kapasiteli süt işleme tesisi kurdu",
   "yıllarca süt topladı 2 ay önce süt işleme tesisi kurdu",
   "svr münih güvenlik konferansı yönetimi rusyayı çevreleme konsepti üzerinde çalışıyor",
   "bütçe kasımda 143 milyar lira fazla verdi",
@@ -4339,6 +4338,7 @@
   "abdnin türkiyesiz hesabında büyük açık erdoğanın kapısını çalmak zorundalar",
   "italya açıklarında göçmen faciası 6sı çocuk 14 kişi hayatını kaybetti",
   "700 yıllık ilim ve irfan mirası yeniden ihya ediliyor",
-  "beşiktaşın genç yıldızı ehliyet aldı"
+  "beşiktaşın genç yıldızı ehliyet aldı",
+  "abnin made in eu düzenlemesi nedir türkiyeyi nasıl etkileyecek"
  ]
 }
