@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3685547-ejderha-detayi-ilgi-cekiyor-adanadaki-ulu-cami-5-asirdir-ayakta",
-   "https://www.haber7.com/guncel/haber/3685549-cumhurbaskanligi-ve-bagli-kurumlarin-butcesi-tbmmden-gecti-durandan-tesekkur-mesaji",
-   "https://www.haber7.com/guncel/haber/3685549-durandan-tesekkur-mesaji-cumhurbaskanligi-ve-bagli-kurumlarin-butcesi-kabul-edildi",
-   "https://www.haber7.com/guncel/haber/3685553-eskisehirde-iki-motosikletin-carpistigi-anlar-kask-kamerasinda",
    "https://ekonomi.haber7.com/ekonomi/haber/3685552-aldatici-indirim-reklamlarina-47-milyon-lirayi-asan-ceza",
    "https://ekonomi.haber7.com/ekonomi/haber/3685554-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
    "https://www.haber7.com/3sayfa/haber/3685556-sivasta-bassavci-doktor-esini-oldurdu",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685918-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
    "https://www.haber7.com/dunya/haber/3686007-fransada-skandal-yahudi-okulu-iddiasi-orduya-yardima-gonderiliyorlar",
    "https://www.haber7.com/dunya/haber/3686007-fransada-yahudi-okulu-skandali-ogrencileri-orduya-yardima-gondermisler",
-   "https://spor.haber7.com/besiktas/haber/3686008-italiano-ve-vlahovic-referans-oldu-besiktas-sirp-duvar-icin-gorusmelere-basladi"
+   "https://spor.haber7.com/besiktas/haber/3686008-italiano-ve-vlahovic-referans-oldu-besiktas-sirp-duvar-icin-gorusmelere-basladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686009-kesenin-agzi-acildi-emekliye-40-bin-tl-promosyon-iste-banka-banka-rakamlar",
+   "https://www.haber7.com/teknoloji/haber/3686010-turkcellden-6gnin-kuresel-standartlarina-222-teknik-katki",
+   "https://www.haber7.com/yasam/haber/3685939-unlu-futbolcunun-yatirimi-takdir-topladi-milyonluk-servetine-ragmen-sasirtan-tercih",
+   "https://www.haber7.com/antalya/3686011-antalyada-dereye-dusen-murati-arama-calismalari-6-gunde-suruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2214,8 +2214,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-ve-kivanc-tatlitug-doyasiya-eglendi-birlikte-halay-cektiler-130100609232"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/sariyerde-istinat-duvari-ve-yol-coktu--1110972852.html",
-   "https://anlatilaninotesi.com.tr/20261211/avustralyada-siber-saldiri-dalgasi-suruyor-unlu-magaza-zincirinin-musteri-verileri-ele-gecirildi-1110972958.html",
    "https://anlatilaninotesi.com.tr/20261211/rus-askeri-analist-kaliningradin-savunmasi-oresnik-ve-iskender-m-sistemleriyle-guclendirilebilir-1110973321.html",
    "https://anlatilaninotesi.com.tr/20261211/gazzede-kis-firtinalari-cadirlari-su-basti-11-gunluk-bebek-soguktan-hayatini-kaybetti-1110973475.html",
    "https://anlatilaninotesi.com.tr/20261211/beysehir-golunde-buz-kirildi-suya-dusen-kadin-hayatini-kaybetti-1110974154.html",
@@ -2713,7 +2711,9 @@
    "https://anlatilaninotesi.com.tr/20261218/unlu-oyuncu-cem-yigit-uzumoglu-yeni-rolu-icin-25-ayda-19-kilo-verdi-sirrini-paylasti-1111119309.html",
    "https://anlatilaninotesi.com.tr/20261218/epstein-dosyalarinda-trumpin-vetosu-asildi-simdi-ne-olacak-1111119415.html",
    "https://anlatilaninotesi.com.tr/20261218/hizbullah-taktik-degisikligine-gidiyor-ulkede-ic-savas-riski-var-1111119578.html",
-   "https://anlatilaninotesi.com.tr/20261218/rusya-savunma-bakanligindan-haftalik-bilanco-ukrayna-ordusu-7-binden-fazla-asker-kaybetti-1111119793.html"
+   "https://anlatilaninotesi.com.tr/20261218/rusya-savunma-bakanligindan-haftalik-bilanco-ukrayna-ordusu-7-binden-fazla-asker-kaybetti-1111119793.html",
+   "https://anlatilaninotesi.com.tr/20261218/peruda-toprak-kaymasi-en-az-19-kisi-hayatini-kaybetti-1111119137.html",
+   "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-abnin-dondurulmus-varliklara-el-koymasini-hirsizlik-olarak-taniyacagiz-1111119997.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2834,7 +2834,6 @@
   ]
  },
  "recent_titles": [
-  "kocaelide 7 yaşındaki çocuğu istismar ettiği iddia edilen şahıs cilveliydi aranıyordu dedi serbest bırakıldı",
   "yurt dışında 2026 yılında 8 karyakin satranç kulübü açıldı",
   "altın güne hareketli başladı fiyatlar bir anda değişti",
   "bloombergden s400 iddiası türkiye transferi başlattı",
@@ -4333,6 +4332,7 @@
   "turkcellden 6gnin küresel standartlarına 222 teknik katkı",
   "ünlü futbolcunun yatırımı takdir topladı milyonluk servetine rağmen şaşırtan tercih",
   "serenay sarıkaya ve kıvanç tatlıtuğ doyasıya eğlendi birlikte halay çektiler",
-  "rusya savunma bakanlığından haftalık bilanço ukrayna ordusu 7 binden fazla asker kaybetti"
+  "rusya savunma bakanlığından haftalık bilanço ukrayna ordusu 7 binden fazla asker kaybetti",
+  "zaharova rusya abnin dondurulmuş varlıklara el koymasını hırsızlık olarak tanıyacağız"
  ]
 }
