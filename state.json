@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3685668-chpden-dikkat-ceken-ittifak-mesaji-kusoglu-6li-masayi-isaret-etti-ornek-bir-hareketti",
-   "https://www.haber7.com/guncel/haber/3685692-uzman-isim-milyonlarin-bekledigi-haberi-duyurdu-istanbula-ocakta-kar-yagacak-mi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685693-tcmb-aralikta-yillik-tuketici-enflasyonunun-gerilemesi-bekleniyor",
-   "https://www.haber7.com/guncel/haber/3685694-kastamonuda-tamirde-facia-lastikten-firlayan-jant-soforu-bitkisel-hayata-soktu",
    "https://www.haber7.com/guncel/haber/3685695-iletisim-baskani-durandan-dijital-beka-uyarisi-teslim-olmayacagiz",
    "https://www.haber7.com/dunya/haber/3685696-israilden-dikkat-ceken-turkiye-hamlesi-eisenkot-trumptan-yardim-isteyecek",
    "https://www.haber7.com/guncel/haber/3685697-imamoglunun-diploma-sorusturmasinda-yeni-gelisme-belcikaya-19-soru",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/fenerbahce/haber/3686149-emre-belozoglu-bircok-yalanla-mucadele-etmeniz-gerekiyor",
    "https://spor.haber7.com/super-lig/haber/3686154-orban-satilacak-mi-amedsporun-hocasi-mac-sonu-acikladi",
    "https://www.haber7.com/guncel/haber/3686155-istanbul-bogazinda-motosiklet-kaskli-erkek-cesedi-bulundu",
-   "https://www.haber7.com/dunya/haber/3686156-bakan-fidandan-avrupali-bakanlara-made-in-europe-uyarisi-jeostratejik-kirilma-olabilir"
+   "https://www.haber7.com/dunya/haber/3686156-bakan-fidandan-avrupali-bakanlara-made-in-europe-uyarisi-jeostratejik-kirilma-olabilir",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685777-buyukcekmece-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685776-silivri-icra-ve-iflas-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685774-tirebolu-2-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685772-istanbul-19-aile-mahkemesi-hakimligi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-son-24-saatte-1484-ukrayna-ihasi-dusuruldu-1110984048.html",
    "https://anlatilaninotesi.com.tr/20261212/fatih-terimin-what-can-i-do-sometimes-sozunun-patentini-aldigi-ortaya-cikti-12-kez-basvurmus-1110984184.html",
    "https://anlatilaninotesi.com.tr/20261212/istanbulda-kamyon-yayalara-carpti-1-kisi-hayatini-kaybetti-yaralilar-var-1110984588.html",
    "https://anlatilaninotesi.com.tr/20261212/haydarpasa-tren-gari-yeniden-trenle-bulustu-ilk-test-surusu-yapildi-1110984696.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/rusya-disisleri-ukrayna-karadenizdeki-deniz-koridorunu-askeri-sevkiyat-icin-kullaniyor-1111130349.html",
    "https://anlatilaninotesi.com.tr/20261218/galatasarayda-ayrilik-hazirligi-leroy-sane-menajer-ariyor-1111130473.html",
    "https://anlatilaninotesi.com.tr/20261218/bakan-gurlekten-13-yargi-paketi-aciklamasi-1111130834.html",
-   "https://anlatilaninotesi.com.tr/20261218/fransiz-sunucu-zelenskiynin-paris-ziyaretlerini-bankaya-gitmeye-benzetti-1111131107.html"
+   "https://anlatilaninotesi.com.tr/20261218/fransiz-sunucu-zelenskiynin-paris-ziyaretlerini-bankaya-gitmeye-benzetti-1111131107.html",
+   "https://anlatilaninotesi.com.tr/20261219/acun-ilicalinin-hull-citysine-kredi-sorusturmasi-1111131215.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,15 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "btmnin yeşil girişimleri yatırımcılarla buluştu",
-  "iraklı siyasetçi şoygunun önerileri bm sistemindeki krizin doğrudan yansıması",
-  "yapay zeka ajanları da oyuna dalıyor siber saldırıyı bırakıp tetris ve pong oynadılar",
-  "peskov putinin g20 liderler zirvesinde yaptığı kapsayıcı konuşması dünya genelinde analiz ediliyor",
-  "mohamed salahın kaçıracağı maçlar belli oldu",
-  "east of edenın yıldızı florence pugh itiraf etti o durumlarda asla rahat değilim",
-  "şarkıcı ilyas yalçıntaş uyuşturucu davası için adliyeye geldi",
-  "mhp lideri bahçeliden dünya türk dili ailesi günü mesajı",
-  "meteoroloji peş peşe duyurdu fırtına kar ve sağanak kapıda istanbul valiliği uyardı",
   "israil dışişleri bakanı lapid gazzede insani trajedi yaşandığını itiraf etti",
   "balıkçıların yüzü güldü denizden bin kasa balıkla döndüler",
   "türk vatandaşlarına schengen vizesinde yeni dönem kimler 5 yıllık vize alabilir",
@@ -4339,6 +4330,15 @@
   "orban satılacak mı amedsporun hocası maç sonu açıkladı",
   "istanbul boğazında motosiklet kasklı erkek cesedi bulundu",
   "fransız sunucu zelenskiynin paris ziyaretlerini bankaya gitmeye benzetti",
-  "bakan fidandan avrupalı bakanlara made in europe uyarısı jeostratejik kırılma olabilir"
+  "bakan fidandan avrupalı bakanlara made in europe uyarısı jeostratejik kırılma olabilir",
+  "istanbul 19 aile mahkemesi hakimliği",
+  "uşak 1 sulh hukuk satış memurluğu",
+  "ağrı icra dairesi müdürlüğü",
+  "istanbul 16 asliye hukuk mahkemesi",
+  "istanbul 11 tüketici mahkemesi hakimliği",
+  "keşan aile mahkemesi hakimliği",
+  "sakarya sulh hukuk mahkemesi",
+  "kilis 2 ağır ceza mahkemesi başkanlığı",
+  "acun ilıcalının hull citysine kredi soruşturması"
  ]
 }
