@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685490-papadan-israile-son-dakika-gazze-mesaji",
-   "https://www.haber7.com/guncel/haber/3685466-israil-suriyede-bm-tesisini-yanlislikla-vurdu-tepkiler-pes-pese-geldi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3685491-shakhtar-donetskte-arda-turan-karari",
-   "https://www.haber7.com/guncel/haber/3685492-bakan-gulerden-terorsuz-turkiye-mesaji-tarihi-bir-onem-tasimaktadir",
-   "https://www.haber7.com/dunya/haber/3685493-romanyada-supheli-cisim-panigi-turk-f-16lari-havalandi",
-   "https://spor.haber7.com/besiktas/haber/3685495-vincenzo-italianodan-taraftarlara-cagri",
    "https://www.haber7.com/dunya/haber/3685494-abdden-irana-buyuk-darbe-pezeskiyan-kabul-etti",
    "https://www.haber7.com/guncel/haber/3685496-bakan-ciftci-sehitlerimizin-emaneti-attigimiz-her-adimda-vicdanimizin-pusulasi-olacak",
    "https://www.haber7.com/dunya/haber/3685497-abd-tom-barrack-hakkindaki-kararini-acikladi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3685945-eskisehirde-pes-dedirten-olay-carpip-kacti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685944-ankarada-made-in-eu-toplantisi-ab-buyukelcileri-de-masada",
    "https://www.haber7.com/guncel/haber/3685947-golede-sicaklik-eksi-269-dereceyi-gordu",
-   "https://www.haber7.com/guncel/haber/3685945-eskisehirde-pes-dedirten-olay-carpip-kacti-yarali-yasam-savasi-veriyor"
+   "https://www.haber7.com/guncel/haber/3685945-eskisehirde-pes-dedirten-olay-carpip-kacti-yarali-yasam-savasi-veriyor",
+   "https://spor.haber7.com/galatasaray/haber/3685949-galatasarayda-transfer-plani-degisti-hedefte-eski-trabzonsporlu-var",
+   "https://www.haber7.com/guncel/haber/3685948-sucuk-ve-cayda-boya-kahvede-ilac-tespit-edildi-bakanlik-markalari-tek-tek-duyurdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685950-sabiha-gokcen-havalimaninda-genis-katilimli-acil-durum-tatbikati-duzenlendi",
+   "https://www.haber7.com/ulkede-bugun/haber/3685951-denizlide-bir-anlik-denge-kaybi-4-cocuk-annesini-hayattan-kopardi-trajik-olay-kamerada",
+   "https://www.haber7.com/guncel/haber/3685952-son-dakika-kahramanmarasta-39-buyuklugunde-deprem",
+   "https://www.haber7.com/dunya/haber/3685955-israil-savunma-bakanliginda-kritik-atama-skandal-cagrisiyla-tepki-cekmisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2210,7 +2210,6 @@
    "https://www.mynet.com/magazin/beyaz-kelebekler-in-kurucu-uyesi-ender-akacan-hayatini-kaybetti-130100609217"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/resmi-ilan-fiyat-tarifesi-guncellendi-ucretler-ne-kadar-oldu-1110969188.html",
    "https://anlatilaninotesi.com.tr/20261211/zulfikar-dogana-50-sedat-simavi-odullerinde-radyo-odulu-1110969503.html",
    "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-g20-ziyaretini-iptal-etti-1110969702.html",
    "https://anlatilaninotesi.com.tr/20261211/cumhurbaskani-erdogan-turk-dunyasiyla-iliskilerimizde-yeni-sayfalar-actik-1110969865.html",
@@ -2709,7 +2708,8 @@
    "https://anlatilaninotesi.com.tr/20261218/istanbulda-sahte-polisler-16-yasindaki-cocugu-kacirmaya-calisti-supheliler-yakalandi--1111115115.html",
    "https://anlatilaninotesi.com.tr/20261218/hakemler-sorusturmasinda-iki-eski-futbolcu-gozaltina-alindi-1111115263.html",
    "https://anlatilaninotesi.com.tr/20261218/kadir-inanirin-geride-biraktigi-serveti-ortaya-cikti-hastaligi-sirasinda-satilmis-1111115397.html",
-   "https://anlatilaninotesi.com.tr/20261218/emekli-duzenlemesinin-meclise-gelecegi-tarih-belli-oldu-1111115744.html"
+   "https://anlatilaninotesi.com.tr/20261218/emekli-duzenlemesinin-meclise-gelecegi-tarih-belli-oldu-1111115744.html",
+   "https://anlatilaninotesi.com.tr/20261218/kiev-yakinlarindaki-patlamanin-bilancosu-200-fuze-ve-585-ton-patlayici-kul-oldu-1111115849.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2829,10 +2829,6 @@
   ]
  },
  "recent_titles": [
-  "euroleaguede takım sayısı yeni sezonda 24e çıkacak",
-  "g20de şi cinpingin içeceğine çinli görevliler müdahale etti kendi termosundan içti",
-  "vincenzo italiano rakibi aşmak kolay olmadı",
-  "volkan demirel ilk golde faul var",
   "iranlı uzman insan hakları tüm insanları koruma yükümlülüğüdür",
   "bakan kurumdan selçuk özdağ ve gökhan günaydına sert yanıt",
   "g20 zirvesinde gazetecilere 3 dolarlık trump suyu satılıyor",
@@ -4328,6 +4324,10 @@
   "sabiha gökçen havalimanında geniş katılımlı acil durum tatbikatı düzenlendi",
   "denizlide bir anlık denge kaybı 4 çocuk annesini hayattan kopardı trajik olay kamerada",
   "son dakika kahramanmaraşta 39 büyüklüğünde deprem",
-  "emekli düzenlemesinin meclise geleceği tarih belli oldu"
+  "emekli düzenlemesinin meclise geleceği tarih belli oldu",
+  "israil savunma bakanlığında kritik atama skandal çağrısıyla tepki çekmişti",
+  "philadelphia 76ers 4 maçlık yenilgi serisine son verdi",
+  "tarih verildi emekliye maaş düzenlemesi meclis geliyor",
+  "kiev yakınlarındaki patlamanın bilançosu 200 füze ve 585 ton patlayıcı kül oldu"
  ]
 }
