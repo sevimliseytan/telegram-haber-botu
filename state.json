@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685480-terkos-golunden-9-gun-sonra-aci-haber-enes-selimin-cansiz-bedeni-bulundu",
    "https://www.haber7.com/guncel/haber/3685481-karla-kapli-yolda-kayan-minibus-yayalara-daldi-2-kadin-son-anda-kurtuldu",
    "https://www.haber7.com/guncel/haber/3685482-emine-erdogandan-g20-paylasimi-dunya-barisina-hizmet-etmesini-temenni-ediyorum",
    "https://www.haber7.com/siyaset/haber/3685483-chpden-yenilik-partisiyle-birlesme-iddiasina-aciklama",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685930-petrol-arama-faaliyetlerinde-yeni-hamle-tpaoya-5-yillik-ruhsat-cikti",
    "https://spor.haber7.com/super-lig/haber/3685932-cagdas-atanin-ilk-transferi-besiktastan-anlasma-saglandi",
    "https://www.haber7.com/dunya/haber/3685933-samda-tarihi-eve-donus-yaklasik-4-milyon-suriyeli-vatanina-dondu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685934-turkiyenin-sosyal-yardim-faturasi-aciklandi-2025te-harcamalar-yuzde-375-artti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685934-turkiyenin-sosyal-yardim-faturasi-aciklandi-2025te-harcamalar-yuzde-375-artti",
+   "https://www.haber7.com/guncel/haber/3685937-ibb-metro-acilisinda-kilicdaroglu-ozel-ayrismasi-biri-daveti-geri-cevirdi-digeri-gidiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2209,7 +2209,6 @@
    "https://www.mynet.com/magazin/yagmur-yuksel-iddiali-tarziyla-tam-not-aldi-su-gibi-130100609214"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/ahmet-turk-25-ay-sonra-mardin-buyuksehir-belediye-baskanligina-dondu-cumhurbaskani-erdogan-ile-1110967670.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-umraniye-atasehir-goztepe-metro-hattinin-acilis-tarihi-belli-oldu-yolculuk-suresini-21-1110967878.html",
    "https://anlatilaninotesi.com.tr/20261211/cekyadan-cok-guclu-siber-saldiri-aciklamasi-kimlik-pasaport-ehliyet-islemleri-durdu-1110968045.html",
    "https://anlatilaninotesi.com.tr/20261211/bursada-marangoz-atolyesinde-patlama-yaralilar-var-araclar-hasar-gordu-1110968646.html",
@@ -2708,7 +2707,8 @@
    "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html",
    "https://anlatilaninotesi.com.tr/20261218/tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-tespit-edildi-1111113800.html",
    "https://anlatilaninotesi.com.tr/20261218/devrim-muhafizlari-komutani-belki-de-hurmuz-bogazindaki-mayin-sayisi-bogazdaki-balik-sayisina-1111114568.html",
-   "https://anlatilaninotesi.com.tr/20261218/turkiye-hayvancilikta-ithalata-bagimli-hale-geldi-1111114715.html"
+   "https://anlatilaninotesi.com.tr/20261218/turkiye-hayvancilikta-ithalata-bagimli-hale-geldi-1111114715.html",
+   "https://anlatilaninotesi.com.tr/20261218/istanbulda-sahte-polisler-16-yasindaki-cocugu-kacirmaya-calisti-supheliler-yakalandi--1111115115.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2828,11 +2828,6 @@
   ]
  },
  "recent_titles": [
-  "rus uzman sarmat günümüzün en güçlü füzesidir",
-  "kartal deplasmanda golcüleriyle uçtu",
-  "g20 zirvesinde bir şişe trump logolu suyun fiyatı 3 dolar",
-  "esenler erokspor van sporu iki golle geçti",
-  "2026 süper kupa organizasyon toplantısı rivada yapıldı",
   "beşiktaş deplasmanda gaziantep fkyi 31 yendi",
   "iran bugün hürmüz boğazında mayına çarpan 6ncı petrol tankeri alev aldı",
   "fenerbahçe euroleague maçları için almanyaya geldi",
@@ -4327,6 +4322,11 @@
   "petrol arama faaliyetlerinde yeni hamle tpaoya 5 yıllık ruhsat çıktı",
   "çağdaş atanın ilk transferi beşiktaştan anlaşma sağlandı",
   "şamda tarihi eve dönüş yaklaşık 4 milyon suriyeli vatanına döndü",
-  "türkiyenin sosyal yardım faturası açıklandı 2025te harcamalar yüzde 375 arttı"
+  "türkiyenin sosyal yardım faturası açıklandı 2025te harcamalar yüzde 375 arttı",
+  "ibb metro açılışında kılıçdaroğluözel ayrışması biri daveti geri çevirdi diğeri gidiyor",
+  "anne babalar dikkat kış aylarında çocukları bekleyen 3 büyük enfeksiyon",
+  "real madridde büyük kriz genç oyuncu jose mourinhoya rest çekti",
+  "ngolo kante garibanların yanında halkın restoranı hamlesi ile bir kez daha örnek oldu",
+  "istanbulda sahte polisler 16 yaşındaki çocuğu kaçırmaya çalıştı şüpheliler yakalandı"
  ]
 }
