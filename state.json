@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685554-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
-   "https://www.haber7.com/3sayfa/haber/3685556-sivasta-bassavci-doktor-esini-oldurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685558-vergi-yuzsuzleri-aciklandi",
    "https://www.haber7.com/elazig/3685556-elazigda-lapa-lapa-yagdi-233-koy-yolu-ulasima-kapandi",
    "https://www.haber7.com/guncel/haber/3685559-meteoroloji-17-aralik-hava-durumu-raporunu-yayimlandi-kar-yagmur-ve-firtina-geliyor",
    "https://www.haber7.com/dunya/haber/3685560-avrupa-ice-kapanirken-turkiye-dunya-siyasetinin-merkezine-yuruyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/teknoloji/haber/3686010-turkcellden-6gnin-kuresel-standartlarina-222-teknik-katki",
    "https://www.haber7.com/yasam/haber/3685939-unlu-futbolcunun-yatirimi-takdir-topladi-milyonluk-servetine-ragmen-sasirtan-tercih",
    "https://www.haber7.com/antalya/3686011-antalyada-dereye-dusen-murati-arama-calismalari-6-gunde-suruyor",
-   "https://www.haber7.com/guncel/haber/3686012-hakkari-merkezli-10-ilde-operasyon-48-gozalti"
+   "https://www.haber7.com/guncel/haber/3686012-hakkari-merkezli-10-ilde-operasyon-48-gozalti",
+   "https://www.haber7.com/seyahat/haber/3686013-2026da-turkiyede-gerceklestirilen-en-onemli-10-arkeolojik-kesif-listelendi",
+   "https://www.haber7.com/guncel/haber/3686014-eurofighter-typhoonda-bir-esik-daha-gecildi-ikinci-turk-pilot-ilk-yalniz-ucusunu-yapti",
+   "https://www.haber7.com/guncel/haber/3686015-s-400-caatsa-ve-f-35-denkleminde-5-kritik-asama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2214,7 +2214,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-ve-kivanc-tatlitug-doyasiya-eglendi-birlikte-halay-cektiler-130100609232"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/rus-askeri-analist-kaliningradin-savunmasi-oresnik-ve-iskender-m-sistemleriyle-guclendirilebilir-1110973321.html",
    "https://anlatilaninotesi.com.tr/20261211/gazzede-kis-firtinalari-cadirlari-su-basti-11-gunluk-bebek-soguktan-hayatini-kaybetti-1110973475.html",
    "https://anlatilaninotesi.com.tr/20261211/beysehir-golunde-buz-kirildi-suya-dusen-kadin-hayatini-kaybetti-1110974154.html",
    "https://anlatilaninotesi.com.tr/20261211/mustafa-hos-bu-ulkenin-kurtarici-gazeteciye-degil-gercekten-gazeteciye-ihtiyaci-var-1110974483.html",
@@ -2713,7 +2712,8 @@
    "https://anlatilaninotesi.com.tr/20261218/hizbullah-taktik-degisikligine-gidiyor-ulkede-ic-savas-riski-var-1111119578.html",
    "https://anlatilaninotesi.com.tr/20261218/rusya-savunma-bakanligindan-haftalik-bilanco-ukrayna-ordusu-7-binden-fazla-asker-kaybetti-1111119793.html",
    "https://anlatilaninotesi.com.tr/20261218/peruda-toprak-kaymasi-en-az-19-kisi-hayatini-kaybetti-1111119137.html",
-   "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-abnin-dondurulmus-varliklara-el-koymasini-hirsizlik-olarak-taniyacagiz-1111119997.html"
+   "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-abnin-dondurulmus-varliklara-el-koymasini-hirsizlik-olarak-taniyacagiz-1111119997.html",
+   "https://anlatilaninotesi.com.tr/20261218/sarja-baglanan-elektrikli-otomobil-alev-aldi-otoparkta-13-arac-hasar-gordu-1111120786.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2834,9 +2834,6 @@
   ]
  },
  "recent_titles": [
-  "şoygu sputnik için yazdı şiö ve brics ülkeleri adil bir uluslararası stratejik rezervler sistemi oluşturabilir",
-  "asgari ücret zammında kritik viraj ak parti kulislerinde konuşulan rakam ortaya çıktı",
-  "trumpın g20 liderlerine vereceği sıra dışı hediye ortaya çıktı",
   "yolcu otobüsü devrildi çok sayıda yaralı var",
   "bitcoinde sert düşüş 34 bin dolar senaryosu gündemde",
   "altın güne hareketli başladı fiyatlar bir anda değişti petrolde sert düşüş",
@@ -4333,6 +4330,9 @@
   "zaharova rusya abnin dondurulmuş varlıklara el koymasını hırsızlık olarak tanıyacağız",
   "hakkari merkezli 10 ilde operasyon 48 gözaltı",
   "2026da türkiyede gerçekleştirilen en önemli 10 arkeolojik keşif listelendi",
-  "eurofighter typhoonda bir eşik daha geçildi ikinci türk pilot ilk yalnız uçuşunu yaptı"
+  "eurofighter typhoonda bir eşik daha geçildi ikinci türk pilot ilk yalnız uçuşunu yaptı",
+  "s400 caatsa ve f35 denkleminde 5 kritik aşama",
+  "samsunda 22 yıl önce işlenen cinayetin şüphelisi istanbulda yakalandı",
+  "şarja bağlanan elektrikli otomobil alev aldı otoparkta 13 araç hasar gördü"
  ]
 }
