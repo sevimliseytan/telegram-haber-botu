@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685451-halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi",
-   "https://www.haber7.com/3sayfa/haber/3685450-erkek-arkadasini-olduren-kadin-icin-istenen-ceza-belli-oldu",
-   "https://spor.haber7.com/ikinci-lig/haber/3685452-umit-ozat-yillar-sonra-teknik-direktorluge-dondu-2-maci-fenerbahceyle",
-   "https://www.haber7.com/sivas/3685453-sivasta-servis-minibusu-sarampole-devrildi-9-yarali",
-   "https://www.haber7.com/seyahat/haber/3685454-dagdan-fiskiran-su-selaleye-donustu-antalyada-irmak-ile-bulusan-sular-mest-etti",
-   "https://www.haber7.com/guncel/haber/3685455-erdoganin-g20-temaslarina-iliskin-aciklama-macron-ve-merz-detayi",
    "https://www.haber7.com/guncel/haber/3685457-gida-yuklu-kamyonetin-korkutan-kazasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685456-bakan-goktas-tobb-ankara-kadin-girisimciler-kurulu-5-il-kurul-toplantisinda-konustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685458-almanya-ilave-dogal-gaz-tedariki-icin-yeni-ihale-acti",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/istanbul/3685903-umraniyede-sahte-polisler-16-yasindaki-cocugu-evden-almaya-calistilar",
    "https://www.haber7.com/guncel/haber/3685902-tekirdagda-seyir-halindeki-kamyon-yarilan-yolun-icine-dustu",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3685904-trabzonsporun-konferans-ligindeki-muhtemel-rakipleri-belli-oldu-4unden-1i-gelecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685905-ticaret-bakanligindan-made-in-eu-aciklamasi-girisimler-araliksiz-suruyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685905-ticaret-bakanligindan-made-in-eu-aciklamasi-girisimler-araliksiz-suruyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-1-ocakta-yeni-kural-geliyor-artik-zorunlu-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685908-kripto-para-hirsizliginda-tarihi-rekor-calinan-varliklarin-degeri-10-milyar-dolara-ulasti",
+   "https://www.haber7.com/yasam/haber/3685907-karsta-dondurucu-soguk-sicak-suyu-havaya-serpti-saniyeler-icinde-buharlasti",
+   "https://www.haber7.com/dunya/haber/3685906-beyaz-adam-kabuguna-cekiliyor",
+   "https://www.haber7.com/3sayfa/haber/3685909-izmirde-coraplara-gizlenmis-2-bin-168-sentetik-ecza-ele-gecirildi",
+   "https://www.haber7.com/dunya/haber/3685910-yeni-eurolar-tanitildi-2030da-dolasima-girecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2208,7 +2208,6 @@
    "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/bakan-kacir-duyurdu-yerli-yapay-zeka-bilge-kullanima-sunuldu-1110966440.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-huzurevi-sakinleri-icin-hastaneye-gidis-gelislerinde-ucretsiz-taksi-saglanacak-1110966938.html",
    "https://anlatilaninotesi.com.tr/20261211/italyan-ciftcilerden-brukselde-yapay-protein-protestosu-gida-egemenligimiz-tehlikede-1110963221.html",
    "https://anlatilaninotesi.com.tr/20261211/ahmet-turk-25-ay-sonra-mardin-buyuksehir-belediye-baskanligina-dondu-cumhurbaskani-erdogan-ile-1110967670.html",
@@ -2707,7 +2706,8 @@
    "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html",
    "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html",
    "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html",
-   "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html"
+   "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html",
+   "https://anlatilaninotesi.com.tr/20261218/tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-tespit-edildi-1111113800.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2827,8 +2827,6 @@
   ]
  },
  "recent_titles": [
-  "deniz altı kablolarında türkiyenin stratejik önemi artıyor",
-  "gaziantep fkbeşiktaş canli",
   "putin g20 zirvesindeki konuşmasına başladı",
   "italiano bir eskiği daha açıkladı hasta olduğu için yok",
   "putinden dünyaya mesaj nükleer savaşta kazanan olmaz",
@@ -4326,6 +4324,8 @@
   "karsta dondurucu soğuk sıcak suyu havaya serpti saniyeler içinde buharlaştı",
   "beyaz adam kabuğuna çekiliyor",
   "izmirde çoraplara gizlenmiş 2 bin 168 sentetik ecza ele geçirildi",
-  "ticaret bakanlığından made in eu açıklaması düzenleme henüz yasalaşmadı"
+  "ticaret bakanlığından made in eu açıklaması düzenleme henüz yasalaşmadı",
+  "yeni eurolar tanıtıldı 2030da dolaşıma girecek",
+  "tayvanda 23 yıl sonra ilk yerel kaynaklı zika virüsü tespit edildi"
  ]
 }
