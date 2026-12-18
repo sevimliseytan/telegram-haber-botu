@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/usak/3685418-usakta-koyden-cikmayan-traktore-9-ayri-hgs-cezasi-geldi",
    "https://www.haber7.com/teknoloji/haber/3685422-xiaomi-18-pro-serisi-dunya-basininin-radarinda-ilk-testlerden-yuksek-puanlar",
    "https://www.haber7.com/guncel/haber/3685421-ozgur-ozelin-sozlerine-sozcu-tv-spikerlerinden-tepki-biz-hic-gulmedik",
    "https://www.haber7.com/teknoloji/haber/3685424-gida-stogu-yapin-evde-nakit-para-tutun-uyarisi-yapildi-siber-saldirilar-hayati-vurdu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3685876-tom-barrack-iddiasi-komsuda-panige-neden-oldu-osmanliya-hayran-bir-isim",
    "https://www.haber7.com/guncel/haber/3685877-konteyner-kenti-talan-ettiler-6-kisi-tutuklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685878-resmi-gazetede-yayimlandi-taksilerde-yeni-donem",
-   "https://www.haber7.com/seyahat/haber/3685879-balikesirdeki-cennet-tasvirli-tarihi-cami-medine-ve-istanbul-detaylariyla-goz-dolduruyor"
+   "https://www.haber7.com/seyahat/haber/3685879-balikesirdeki-cennet-tasvirli-tarihi-cami-medine-ve-istanbul-detaylariyla-goz-dolduruyor",
+   "https://spor.haber7.com/super-lig/haber/3685884-kanarya-zorlu-deplasmanda-kasimpasa-fenerbahce-muhtemel-11ler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2207,7 +2207,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-yilbasi-partisinde-costukca-costu-dansi-gundem-oldu-130100609208"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/abd-siyasetinde-2028-hareketliligi-rubio-baskanlik-yarisi-icin-trumpa-veda-etmeye-hazirlaniyor-1110965156.html",
    "https://anlatilaninotesi.com.tr/20261211/fidan-orta-dogudaki-savasin-kuresel-etkilerini-goruyoruz-1110964939.html",
    "https://anlatilaninotesi.com.tr/20261211/dunyanin-sevgisini-kazanan-yavru-maymun-punch-hayatini-kaybetti-1110965739.html",
    "https://anlatilaninotesi.com.tr/20261211/rusyanin-ozel-askeri-harekati-suruyor-haftalik-surecte-5-yerlesim-yeri-kontrol-altina-alindi-1110965871.html",
@@ -2706,7 +2705,8 @@
    "https://anlatilaninotesi.com.tr/20261218/hakan-fidan-berlinde-sekiz-ulkeyi-guvenlik-masasinda-bulusturuyor-1111111728.html",
    "https://anlatilaninotesi.com.tr/20261218/115-isik-yili-oteden-gelen-radyo-sinyali-bilim-dunyasini-heyecanlandirdi-baska-bir-gezegenden-mi-1111112081.html",
    "https://anlatilaninotesi.com.tr/20261218/bahis-sorusturmasi-tff-yoneticisi-tahir-ediz-kiray-gozaltinda-1111112361.html",
-   "https://anlatilaninotesi.com.tr/20261218/kubada-sira-disi-olay-insanlarin-ustune-gokten-patates-puresi-ve-bildiri-yagdi-1111112530.html"
+   "https://anlatilaninotesi.com.tr/20261218/kubada-sira-disi-olay-insanlarin-ustune-gokten-patates-puresi-ve-bildiri-yagdi-1111112530.html",
+   "https://anlatilaninotesi.com.tr/20261218/luganskin-merkezinde-yolcu-minibusune-saldiri-3-olu-8-yarali-1111112938.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2826,8 +2826,6 @@
   ]
  },
  "recent_titles": [
-  "italya futbol federasyonu başkanlığına adriano galliani seçildi",
-  "trabzonspor kızılyıldız maçı hazırlıklarına başladı",
   "aydında bıçaklı kavga 1 kişi öldü 1 kişi tutuklandı",
   "gaziantep fkbeşiktaş ilk 11ler belli oldu",
   "aksarayda kuyumcudan 12 altın yüzük çalan 4 şüpheli tutuklandı",
@@ -4325,6 +4323,8 @@
   "konteyner kenti talan ettiler 6 kişi tutuklandı",
   "serenay sarıkaya yılbaşı partisinde coştukça coştu dansı gündem oldu",
   "resmi gazetede yayımlandı taksilerde yeni dönem",
-  "balıkesirdeki cennet tasvirli tarihi cami medine ve istanbul detaylarıyla göz dolduruyor"
+  "balıkesirdeki cennet tasvirli tarihi cami medine ve istanbul detaylarıyla göz dolduruyor",
+  "kanarya zorlu deplasmanda kasımpaşafenerbahçe muhtemel 11ler",
+  "luganskın merkezinde yolcu minibüsüne saldırı 3 ölü 8 yaralı"
  ]
 }
