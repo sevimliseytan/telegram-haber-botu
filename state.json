@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685427-caddede-yururken-bir-anda-yere-dusen-cocuk-oldu-olum-nedeni-arastiriliyor",
-   "https://www.haber7.com/dunya/haber/3685426-kremlinden-zelenskiyin-tek-sartli-teklifine-ilk-yanit",
-   "https://www.haber7.com/guncel/haber/3685429-kayseride-kar-yagisi-etkili-oldu",
-   "https://spor.haber7.com/futbol/haber/3685431-mhk-2027-fifa-hakemlerini-acikladi",
    "https://www.haber7.com/bursa/3685432-buyuksehir-direncli-kent-hedefiyle-2026da-ilklere-imza-atti",
    "https://www.haber7.com/guncel/haber/3685434-turkiyenin-f-35-teslim-takvimi-belli-oluyor-mete-yarardan-6-9-ay-degerlendirmesi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685437-ing-dolartl-beklentisini-acikladi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/super-lig/haber/3685884-kanarya-zorlu-deplasmanda-kasimpasa-fenerbahce-muhtemel-11ler",
    "https://www.haber7.com/dunya/haber/3685871-mecliste-kavga-cikti-eski-basbakan-vekile-tokat-atti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685878-resmi-gazetede-yayimlandi-taksilerde-yeni-donem-yillardir-suren-uygulama-tarih-oldu",
-   "https://www.haber7.com/guncel/haber/3685888-genclerin-ve-yaslilarin-parti-tercihi"
+   "https://www.haber7.com/guncel/haber/3685888-genclerin-ve-yaslilarin-parti-tercihi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685889-bankacilik-ucretlerinde-yeni-duzenleme-iste-2027nin-eft-fast-ve-havale-ucretleri",
+   "https://www.haber7.com/guncel/haber/3685891-istanbulu-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-yapmak-icin-ilk-adim-atildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685890-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
+   "https://spor.haber7.com/galatasaray/haber/3685892-galatasaray-victor-osimhen-icin-harekete-geciyor-dava-acilacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2204,10 +2204,10 @@
    "https://www.mynet.com/magazin/masterchef-zeynep-sena-gultepe-tesetture-girdi-son-hali-gundem-oldu-130100609190",
    "https://www.mynet.com/magazin/daha-17-30-bolum-2-fragmani-izle-senarist-delirtti-bizi-130100609199",
    "https://www.mynet.com/magazin/buse-varol-gelin-evi-nden-ayriliyor-yerine-bakin-kim-geliyor-130100609205",
-   "https://www.mynet.com/magazin/serenay-sarikaya-yilbasi-partisinde-costukca-costu-dansi-gundem-oldu-130100609208"
+   "https://www.mynet.com/magazin/serenay-sarikaya-yilbasi-partisinde-costukca-costu-dansi-gundem-oldu-130100609208",
+   "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/dunyanin-sevgisini-kazanan-yavru-maymun-punch-hayatini-kaybetti-1110965739.html",
    "https://anlatilaninotesi.com.tr/20261211/rusyanin-ozel-askeri-harekati-suruyor-haftalik-surecte-5-yerlesim-yeri-kontrol-altina-alindi-1110965871.html",
    "https://anlatilaninotesi.com.tr/20261211/kievin-merkezinde-otomobil-infilak-etti-oluler-var-1110966331.html",
    "https://anlatilaninotesi.com.tr/20261211/bakan-kacir-duyurdu-yerli-yapay-zeka-bilge-kullanima-sunuldu-1110966440.html",
@@ -2706,7 +2706,8 @@
    "https://anlatilaninotesi.com.tr/20261218/bahis-sorusturmasi-tff-yoneticisi-tahir-ediz-kiray-gozaltinda-1111112361.html",
    "https://anlatilaninotesi.com.tr/20261218/kubada-sira-disi-olay-insanlarin-ustune-gokten-patates-puresi-ve-bildiri-yagdi-1111112530.html",
    "https://anlatilaninotesi.com.tr/20261218/luganskin-merkezinde-yolcu-minibusune-saldiri-3-olu-8-yarali-1111112938.html",
-   "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html"
+   "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html",
+   "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2826,12 +2827,6 @@
   ]
  },
  "recent_titles": [
-  "gazeteci mustafa hoş tmonun lisanslı deposundaki buğday vurgununu anlattı",
-  "yılbaşı öncesi 29 ilde sahte içki operasyonu 46 bin 681 litreye el konuldu",
-  "g20 zirvesi aile fotoğrafında dikkat çeken kare",
-  "aydında taksicinin bıçaklanarak öldürülmesi güvenlik kamerasında",
-  "israil iç istihbarat teşkilatı eisenkota yönelik suikast şüphesi taşıyoruz",
-  "kaliteli uykunun sırrı araştırıldı gün ışığı derin uykuyu destekleyebilir",
   "abdlilerin 2027den beklentisi halk fiyatların düşmesini ve savaşın bitmesini istiyor",
   "g20 liderler zirvesinde dikkat çeken aile fotoğrafı erdoğan ile trump yan yana",
   "trumptan g20 zirvesinde açıklamalar",
@@ -4325,6 +4320,12 @@
   "resmi gazetede yayımlandı taksilerde yeni dönem yıllardır süren uygulama tarih oldu",
   "gençlerin ve yaşlıların parti tercihi",
   "bankacılık ücretlerinde yeni düzenleme işte 2027nin eft fast ve havale ücretleri",
-  "istanbulu dünyanın önde gelen tahkim merkezlerinden biri yapmak için ilk adım atıldı"
+  "istanbulu dünyanın önde gelen tahkim merkezlerinden biri yapmak için ilk adım atıldı",
+  "galatasaray victor osimhen için harekete geçiyor dava açılacak",
+  "gelir idaresinin taşra teşkilatında yeni dönem",
+  "made in eu dayatmasına avdagiçten sert çıkış tek taraflı adımlarla yok sayamazsınız",
+  "kadir inanırın serveti belli oldu jülide kurala bakın neler kaldı",
+  "düğün masrafları için karton toplamaya başladılar ido tatlısesten destek geldi",
+  "14 ilde yasa dışı bahis operasyonu 27 tutuklama var"
  ]
 }
