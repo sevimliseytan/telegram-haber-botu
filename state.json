@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685598-igdirda-2-tir-kafa-kafaya-carpisti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685601-ev-alacaklar-ve-satacaklar-dikkat-konut-satislarinda-son-rakamlar-aciklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685600-maasi-93-bin-lirayi-buluyor-hazine-ve-maliye-bakanligi-100-kisilik-kadro-acti",
    "https://www.haber7.com/3sayfa/haber/3685599-ummugul-hemsireden-aci-haber",
    "https://ekonomi.haber7.com/ekonomi/haber/3685602-abdden-cin-iran-rusya-ve-kuzey-kore-araclarina-2042ye-kadar-yasak",
    "https://www.haber7.com/eskisehir/3685597-eskisehirde-genc-cift-dugun-masraflarini-karton-toplayarak-karsiliyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/seyahat/haber/3686064-temel-kazisinda-surpriz-kesif-kahramanmarastaki-insaatta-calismalar-durduruldu",
    "https://www.haber7.com/guncel/haber/3686063-kadin-girisimcilerin-turkiyeye-acilan-kapisi-teknoloji-yarisinda-kazanan-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686065-trafik-cezalarinin-etkisi-rakamlara-yansidi-bakan-ciftci-tek-tek-acikladi",
-   "https://www.haber7.com/dunya/haber/3686066-rusya-besik-gibi-sallandi-72-olculdu"
+   "https://www.haber7.com/dunya/haber/3686066-rusya-besik-gibi-sallandi-72-olculdu",
+   "https://www.haber7.com/dunya/haber/3686066-rusya-ve-japonya-besik-gibi-sallandi-72-olculdu",
+   "https://spor.haber7.com/futbol/haber/3686067-uefa-acikladi-ilk-kez-verilecek-odulun-adaylari-aciklandi",
+   "https://www.haber7.com/medya/haber/3686068-trt-1in-yeni-dizisi-gunesli-gunlerin-galasi-gerceklesti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html",
    "https://anlatilaninotesi.com.tr/20261211/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-var-1110977219.html",
    "https://anlatilaninotesi.com.tr/20261212/abdnin-nato-daimi-temsilcisi-whitaker-ukrayna-konusunda-onumuzdeki-aylarda-anlasma-saglanabilir-1110977376.html",
    "https://anlatilaninotesi.com.tr/20261212/cevdet-yilmaz-turkuaz-kart-sahibi-sayisini-500e-cikarmayi-hedefliyoruz-1110977495.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/hurmuzde-yeni-asama-petrol-fiyatlari-haftayi-yuzde-5in-uzerinde-yukselisle-kapatmaya-hazirlaniyor-1111122969.html",
    "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html",
    "https://anlatilaninotesi.com.tr/20261218/kuresel-goc-haritasi-nasil-degisiyor-turkiye-bu-tablonun-neresinde-1111123793.html",
-   "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-abde-made-in-europe-gorusmeleri-askiya-alindi-uye-ulkeler-ucuncu-kez-uzlasamadi-1111124449.html"
+   "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-abde-made-in-europe-gorusmeleri-askiya-alindi-uye-ulkeler-ucuncu-kez-uzlasamadi-1111124449.html",
+   "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-japonyanin-kuzeydeki-adasi-hokkaidonun-dogusunda-72-buyuklugunde-deprem-1111124868.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2839,12 +2839,6 @@
   ]
  },
  "recent_titles": [
-  "made in europe taslağı onaylandı türk otomotiv sanayisi için süreç belirsizliğini koruyor",
-  "trabzonda ev hayalleri kabusa döndü aynı daireyi 5 kişiye satmışlar",
-  "bursada toplam 33 yıl kesinleşmiş hapis cezasıyla aranan 3 hükümlü yakalandı",
-  "mersinde kaybolan 14 yaşındaki emine sağ bulundu",
-  "atina ve israilin lobi kuşatması çöktü yunan medyası f35 şokuyla sarsıldı",
-  "ekvadorda artan şiddet olayları nedeniyle 7 eyalette ohal ilan edildi",
   "tem otoyolunda feci kaza kilometrelerce araç kuyruğu oluştu",
   "evlilikteki 5 bilişsel tuzak ve çözümleri ülkede hayatta ele alınacak",
   "futbol tarihinde daha önce böyle bir ceza yok dünya devinin 207 puanı silinebilir",
@@ -4338,6 +4332,12 @@
   "kadın girişimcilerin türkiyeye açılan kapısı teknoloji yarışında kazanan belli oldu",
   "trafik cezalarının etkisi rakamlara yansıdı bakan çiftçi tek tek açıkladı",
   "rusya beşik gibi sallandı 72 ölçüldü",
-  "uefa açıkladı ilk kez verilecek ödülün adayları açıklandı"
+  "uefa açıkladı ilk kez verilecek ödülün adayları açıklandı",
+  "trt 1in yeni dizisi güneşli günlerin galası gerçekleşti",
+  "öğrenci dostu gaziantepte ulaşımda bir yıldır biniş ücreti 1 tlnin altında",
+  "cumhurbaşkanı erdoğan izmir koordinasyon toplantısına katıldı",
+  "putinden rus ekonomisi için yapay zeka talimatı küresel rekabetin tek yolu dedi",
+  "japonyanın kuzeydeki adası hokkaidonun doğusunda 72 büyüklüğünde deprem",
+  "bakan çiftçiden ahmet özer açıklaması her an için göreve iade edilebilir"
  ]
 }
