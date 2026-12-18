@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/bursa/3685432-buyuksehir-direncli-kent-hedefiyle-2026da-ilklere-imza-atti",
-   "https://www.haber7.com/guncel/haber/3685434-turkiyenin-f-35-teslim-takvimi-belli-oluyor-mete-yarardan-6-9-ay-degerlendirmesi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685437-ing-dolartl-beklentisini-acikladi",
-   "https://www.haber7.com/dunya/haber/3685439-hava-kuvvetleri-komutanindan-katarda-eurofighter-ucusu",
    "https://www.haber7.com/guncel/haber/3685441-son-dakika-s-400ler-endonezyaya-satilacak-mi-erdogan-acikladi",
    "https://www.haber7.com/guncel/haber/3685440-kar-kalinligi-81-santimetreye-ulasti-dagcilar-ilerlemekte-gucluk-cekti",
    "https://www.haber7.com/guncel/haber/3685446-erdogandan-yeni-israil-hukumetine-iliskin-aciklama-sahadaki-adimlara-bakacagiz",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685889-bankacilik-ucretlerinde-yeni-duzenleme-iste-2027nin-eft-fast-ve-havale-ucretleri",
    "https://www.haber7.com/guncel/haber/3685891-istanbulu-dunyanin-onde-gelen-tahkim-merkezlerinden-biri-yapmak-icin-ilk-adim-atildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685890-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
-   "https://spor.haber7.com/galatasaray/haber/3685892-galatasaray-victor-osimhen-icin-harekete-geciyor-dava-acilacak"
+   "https://spor.haber7.com/galatasaray/haber/3685892-galatasaray-victor-osimhen-icin-harekete-geciyor-dava-acilacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685894-gelir-idaresinin-tasra-teskilatinda-yeni-donem",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685893-made-in-eu-dayatmasina-avdagicten-sert-cikis-tek-tarafli-adimlarla-yok-sayamazsiniz",
+   "https://www.haber7.com/yasam/haber/3685895-kadir-inanirin-serveti-belli-oldu-julide-kurala-bakin-neler-kaldi",
+   "https://www.haber7.com/bursa/3685896-baskan-vekili-biba-egitim-destegi-odemeleri-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2208,7 +2208,6 @@
    "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/rusyanin-ozel-askeri-harekati-suruyor-haftalik-surecte-5-yerlesim-yeri-kontrol-altina-alindi-1110965871.html",
    "https://anlatilaninotesi.com.tr/20261211/kievin-merkezinde-otomobil-infilak-etti-oluler-var-1110966331.html",
    "https://anlatilaninotesi.com.tr/20261211/bakan-kacir-duyurdu-yerli-yapay-zeka-bilge-kullanima-sunuldu-1110966440.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-huzurevi-sakinleri-icin-hastaneye-gidis-gelislerinde-ucretsiz-taksi-saglanacak-1110966938.html",
@@ -2707,7 +2706,8 @@
    "https://anlatilaninotesi.com.tr/20261218/kubada-sira-disi-olay-insanlarin-ustune-gokten-patates-puresi-ve-bildiri-yagdi-1111112530.html",
    "https://anlatilaninotesi.com.tr/20261218/luganskin-merkezinde-yolcu-minibusune-saldiri-3-olu-8-yarali-1111112938.html",
    "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html",
-   "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html"
+   "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html",
+   "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2827,11 +2827,6 @@
   ]
  },
  "recent_titles": [
-  "abdlilerin 2027den beklentisi halk fiyatların düşmesini ve savaşın bitmesini istiyor",
-  "g20 liderler zirvesinde dikkat çeken aile fotoğrafı erdoğan ile trump yan yana",
-  "trumptan g20 zirvesinde açıklamalar",
-  "avrupada maaş haritası çıktı en çok kazandıran ülkeler",
-  "vincenzo italianodan sakatlık itirafı",
   "ismail yüksekten örnek davranış maaşını şehit ailelerine bağışladı",
   "basketbolda kadınlar türkiye kupası dörtlü finali kocaelide oynanacak",
   "trumptan rusyaukrayna ateşkesiyle ilgili açıklama",
@@ -4326,6 +4321,11 @@
   "made in eu dayatmasına avdagiçten sert çıkış tek taraflı adımlarla yok sayamazsınız",
   "kadir inanırın serveti belli oldu jülide kurala bakın neler kaldı",
   "düğün masrafları için karton toplamaya başladılar ido tatlısesten destek geldi",
-  "14 ilde yasa dışı bahis operasyonu 27 tutuklama var"
+  "14 ilde yasa dışı bahis operasyonu 27 tutuklama var",
+  "başkan vekili biba eğitim desteği ödemeleri başladı",
+  "abd çin otomobillerinin satışını en az 2042 yılına kadar yasaklayacak",
+  "ödeme yapacaklar dikkat 1 ocakta yeni kural geliyor artık zorunlu oldu",
+  "üst düzey kamu yöneticileri için minimalist mesleki yaşam önerileri",
+  "abd medyası rubio zelenskiynin telefonlarına çıkmıyor"
  ]
 }
