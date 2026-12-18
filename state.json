@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685539-bakanlik-son-kararini-verdi-plastik-posete-zam",
    "https://www.haber7.com/dunya/haber/3685540-turkiye-korkusu-harekete-gecirdi-israil-abdye-yeni-bir-f-35-teklifine-hazirlaniyor",
    "https://www.haber7.com/seyahat/haber/3685547-ejderha-detayi-ilgi-cekiyor-adanadaki-ulu-cami-5-asirdir-ayakta",
    "https://www.haber7.com/guncel/haber/3685549-cumhurbaskanligi-ve-bagli-kurumlarin-butcesi-tbmmden-gecti-durandan-tesekkur-mesaji",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/mersin/3686005-sabah-gokyuzunde-belirmisti-gizemli-cismin-sirri-cozuldu",
    "https://www.haber7.com/guncel/haber/3686006-unlulerin-zayiflama-uzmanina-operasyon-4-supheli-gozaltina-alindi-masak-inceleme-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685918-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
-   "https://www.haber7.com/dunya/haber/3686007-fransada-skandal-yahudi-okulu-iddiasi-orduya-yardima-gonderiliyorlar"
+   "https://www.haber7.com/dunya/haber/3686007-fransada-skandal-yahudi-okulu-iddiasi-orduya-yardima-gonderiliyorlar",
+   "https://www.haber7.com/dunya/haber/3686007-fransada-yahudi-okulu-skandali-ogrencileri-orduya-yardima-gondermisler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2213,7 +2213,6 @@
    "https://www.mynet.com/magazin/cem-yigit-uzumoglu-yeni-rolu-icin-2-5-ayda-19-kilo-verdi-130100609229"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-6-ulkenin-goc-sistemleri-hacklendi-harry-meghan-sam-altman-ve-dunya-liderlerinin-pasaport-bilgileri-1110971131.html",
    "https://anlatilaninotesi.com.tr/20261211/ukrayna-basini-kievdeki-patlamada-ukraynali-tuggeneral-hayatini-kaybetti-1110971455.html",
    "https://anlatilaninotesi.com.tr/20261211/iranli-uzman-tahranin-israil-baglantili-gemilere-hurmuz-bogazini-kapatacagi-uyarisi-ciddiye-1110971855.html",
    "https://anlatilaninotesi.com.tr/20261211/sgk-uzmani-anlatti-asgari-ucrete-zam-gelse-de-hesap-degismiyor-1110972704.html",
@@ -2712,7 +2711,8 @@
    "https://anlatilaninotesi.com.tr/20261218/ogrenci-affiyla-443-bin-869-ogrenci-yeniden-universiteli-oldu-98-yasinda-hukuk-fakultesine-geri-1111117652.html",
    "https://anlatilaninotesi.com.tr/20261218/medvedcuktan-merze-agir-suclama-nazizmin-comert-yatirimcisi-1111118423.html",
    "https://anlatilaninotesi.com.tr/20261218/yuksek-tansiyona-karsi-yeni-arastirma-kaymak-agaci-meyvesi-6-ayda-her-seyi-degistirdi-1111118226.html",
-   "https://anlatilaninotesi.com.tr/20261218/unlu-isimlere-hizmet-veriyordu-guzellik-merkezi-sahibi-ozlem-posbasoglu-gozaltina-alindi--1111118974.html"
+   "https://anlatilaninotesi.com.tr/20261218/unlu-isimlere-hizmet-veriyordu-guzellik-merkezi-sahibi-ozlem-posbasoglu-gozaltina-alindi--1111118974.html",
+   "https://anlatilaninotesi.com.tr/20261218/unlu-oyuncu-cem-yigit-uzumoglu-yeni-rolu-icin-25-ayda-19-kilo-verdi-sirrini-paylasti-1111119309.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2833,9 +2833,6 @@
   ]
  },
  "recent_titles": [
-  "balkondan gizlice eve giren abla kız kardeşini bıçakladı",
-  "abdde gündem başkan erdoğan büyük yankı uyandırdı dünya bu kareyi konuşuyor",
-  "araç sahipleri dikkat resmi gazetede yayımlandı yüzde 20 indirim fırsatı",
   "g20 liderleri ve eşleri akşam yemeğinde buluştu",
   "kolombiya 2 ülkeyle ilişkilerini resmen kesti",
   "trumptan g20nin kurucu ülkesine veto zirveye davet etmedi",
@@ -4332,6 +4329,9 @@
   "sabah gökyüzünde belirmişti gizemli cismin sırrı çözüldü",
   "ünlülerin zayıflama uzmanına operasyon 4 şüpheli gözaltına alındı masak inceleme yaptı",
   "borsa günün ilk yarısında pozitif seyretti",
-  "fransada skandal yahudi okulu iddiası orduya yardıma gönderiliyorlar"
+  "fransada skandal yahudi okulu iddiası orduya yardıma gönderiliyorlar",
+  "fransada yahudi okulu skandalı öğrencileri orduya yardıma göndermişler",
+  "ünlü oyuncu cem yiğit üzümoğlu yeni rolü için 25 ayda 19 kilo verdi sırrını paylaştı",
+  "epstein dosyalarında trumpın vetosu aşıldı şimdi ne olacak"
  ]
 }
