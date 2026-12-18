@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3685104-artvin-2-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685095-istanbul-13-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685094-malatya-3-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685092-divrigi-asliye-hukuk-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3685984-yilmaz-ozdilden-muhalefete-tepki-turkiye-f-35-konusuyor-ozel-papaganla-poz-veriyor",
    "https://spor.haber7.com/super-lig/haber/3685985-kasimpasada-fenerbahce-maci-oncesi-uzucu-haber-annesini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685986-asgari-ucret-zammina-sayili-gunler-kaldi-butun-odemeler-maasla-birlikte-degisecek",
-   "https://www.haber7.com/guncel/haber/3685987-evlat-vahseti-tartistigi-babasini-oldurdu"
+   "https://www.haber7.com/guncel/haber/3685987-evlat-vahseti-tartistigi-babasini-oldurdu",
+   "https://spor.haber7.com/galatasaray/haber/3685988-okan-buruk-alanyaspor-macinda-2-dalyasini-yapabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2212,7 +2212,6 @@
    "https://www.mynet.com/magazin/aslihan-guner-ekrana-donuyor-trt-ile-anlasti-130100609226"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/yapay-zeka-uretimi-eserler-neden-daha-az-begeniliyor-1110970498.html",
    "https://anlatilaninotesi.com.tr/20261211/epsteinin-defterindeki-ismin-turkiyedeki-ortagi-1110970689.html",
    "https://anlatilaninotesi.com.tr/20261211/son-dakika-ekonomi-haberleri-piyasalarda-yapay-zeka-kaygisi-yatirimcilar-hisse-senetlerinden-uzaklasip-dolara-yoneldi-1110970942.html",
    "https://anlatilaninotesi.com.tr/20261211/son-dakika-haberleri-6-ulkenin-goc-sistemleri-hacklendi-harry-meghan-sam-altman-ve-dunya-liderlerinin-pasaport-bilgileri-1110971131.html",
@@ -2711,7 +2710,8 @@
    "https://anlatilaninotesi.com.tr/20261218/hindistanda-komur-madeni-faciasinda-can-kaybi-42ye-cikti-1111116227.html",
    "https://anlatilaninotesi.com.tr/20261218/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu-1111116643.html",
    "https://anlatilaninotesi.com.tr/20261218/tansiyon-dalgalanmalarina-iliskin-yeni-arastirma-felc-ve-olum-riskiyle-baglantili-1111101730.html",
-   "https://anlatilaninotesi.com.tr/20261218/ogrenci-affiyla-443-bin-869-ogrenci-yeniden-universiteli-oldu-98-yasinda-hukuk-fakultesine-geri-1111117652.html"
+   "https://anlatilaninotesi.com.tr/20261218/ogrenci-affiyla-443-bin-869-ogrenci-yeniden-universiteli-oldu-98-yasinda-hukuk-fakultesine-geri-1111117652.html",
+   "https://anlatilaninotesi.com.tr/20261218/medvedcuktan-merze-agir-suclama-nazizmin-comert-yatirimcisi-1111118423.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2831,8 +2831,6 @@
   ]
  },
  "recent_titles": [
-  "malatyada eski eşini kızının yanında bıçakla öldürdü",
-  "kocaelide terör örgütlerine yönelik 9 farklı operasyon düzenlendi",
   "premier ligde manchester city depremi 207 puan silinebilir",
   "kenan yıldız 113 gün sonra sahalara döndü",
   "hull cityyi tottenham da durduramadı",
@@ -4330,6 +4328,8 @@
   "yılmaz özdilden muhalefete tepki türkiye f35 konuşuyor özel papağanla poz veriyor",
   "kasımpaşada fenerbahçe maçı öncesi üzücü haber annesini kaybetti",
   "asgari ücret zammına sayılı günler kaldı bütün ödemeler maaşla birlikte değişecek",
-  "evlat vahşeti tartıştığı babasını öldürdü"
+  "evlat vahşeti tartıştığı babasını öldürdü",
+  "okan buruk alanyaspor maçında 2 dalyasını yapabilir",
+  "medvedçuktan merze ağır suçlama nazizmin cömert yatırımcısı"
  ]
 }
