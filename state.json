@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685677-dogalgaz-faturasinin-yuzde-70ini-devlet-oduyor-10-tllik-gazin-gercek-maliyeti-aciklandi",
-   "https://www.haber7.com/medya/haber/3685678-bilmezler-ki-kalbimdesinde-cheeninin-gizli-plani-imlie-gercekleri-ne-zaman-gorecek",
-   "https://www.haber7.com/seyahat/haber/3685679-2-bin-yillik-kalp-seklindeki-pembe-gol-canakkalenin-dogal-guzelligi-inceleniyor",
    "https://spor.haber7.com/spor/haber/3685680-en-cok-seyircisi-olan-takimlar-aciklandi-zirvedeki-takimdan-dunya-devlerine-buyuk-fark",
    "https://www.haber7.com/medya/haber/3685681-gelinde-iremin-plani-aralarinda-yeniden-olusan-buzlar-nasil-eriyecek",
    "https://www.haber7.com/guncel/haber/3685682-1-gunluk-bebek-agac-altinda-bulunmustu-kan-donduran-detaylar-ortaya-cikti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3686139-sumeyye-gannusi-babami-hapisler-susturamazlar",
    "https://www.haber7.com/guncel/haber/3686141-seccade-yakip-sosyal-medyadan-paylasti-supheli-gozaltina-alindi",
    "https://www.haber7.com/dunya/haber/3686139-sumeyye-gannusi-babami-hapisle-susturamazlar",
-   "https://www.haber7.com/kitap/haber/3686142-hayati-sirdan-yeni-kitap-secere-gunahsiz-kitap"
+   "https://www.haber7.com/kitap/haber/3686142-hayati-sirdan-yeni-kitap-secere-gunahsiz-kitap",
+   "https://spor.haber7.com/fenerbahce/haber/3686143-fenerbahce-taraftarlarindan-yonetim-istifa-tezahuratlari",
+   "https://spor.haber7.com/fenerbahce/haber/3686144-herkes-kendine-sormali-diyen-fenerbahcenin-yildizi-puan-kayiplarinin-sebebini-acikladi",
+   "https://www.haber7.com/guncel/haber/3686145-istanbulun-barajlarinda-son-durum"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/elektrikli-arac-sahiplerini-ilgilendiriyor-kamu-kurumlari-ve-ortak-alanlara-sarj-istasyonu-geliyor-1110983223.html",
    "https://anlatilaninotesi.com.tr/20261212/turkiye-abdde-camiye-duzenlenen-silahli-saldiriyi-kinadi-1110983498.html",
    "https://anlatilaninotesi.com.tr/20261212/rusyanin-g20-zirvesi-heyetine-disisleri-bakani-lavrov-baskanlik-edecek-1110983667.html",
    "https://anlatilaninotesi.com.tr/20261212/rusya-savunma-bakanligi-son-24-saatte-1484-ukrayna-ihasi-dusuruldu-1110984048.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/galatasaray-duyurdu-kupa-macinin-yeri-degisti-1111129539.html",
    "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-guvenlik-konularini-yapici-yaklasim-sergileyen-tum-taraflarla-gorusmeye-hazir-1111129854.html",
    "https://anlatilaninotesi.com.tr/20261218/fenerbahce-kasimpasa-deplasmaninda-puan-kaybetti-1111130204.html",
-   "https://anlatilaninotesi.com.tr/20261218/rusya-disisleri-ukrayna-karadenizdeki-deniz-koridorunu-askeri-sevkiyat-icin-kullaniyor-1111130349.html"
+   "https://anlatilaninotesi.com.tr/20261218/rusya-disisleri-ukrayna-karadenizdeki-deniz-koridorunu-askeri-sevkiyat-icin-kullaniyor-1111130349.html",
+   "https://anlatilaninotesi.com.tr/20261218/galatasarayda-ayrilik-hazirligi-leroy-sane-menajer-ariyor-1111130473.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,7 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "küresel gıda ve içecek sektörü istanbulda bir araya geldi",
   "mazdadan abdde dev geri çağırma 142 binden fazla araçta ölümcül hava yastığı riski",
   "gazzede kan hala akıyor",
   "galatasarayın rakibinde teknik direktör istifa etti",
@@ -4339,6 +4338,7 @@
   "fenerbahçe taraftarlarından yönetim istifa tezahüratları",
   "herkes kendine sormalı diyen fenerbahçenin yıldızı puan kayıplarının sebebini açıkladı",
   "rusya dışişleri ukrayna karadenizdeki deniz koridorunu askeri sevkiyat için kullanıyor",
-  "galatasarayda ayrılık hazırlığı leroy sane menajer arıyor"
+  "galatasarayda ayrılık hazırlığı leroy sane menajer arıyor",
+  "istanbulun barajlarında son durum"
  ]
 }
