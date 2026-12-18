@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685484-guney-kibrista-israil-operasyonu-iha-sirketini-satin-aldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685485-gaziantep-havalimaninda-ulasimin-yeni-rotasi-havalines-ve-havabus",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685486-calisma-bakani-isikhandan-asgari-ucret-aciklamasi",
-   "https://www.haber7.com/guncel/haber/3685487-malatyadan-kahreden-haber-olu-ve-yaralilar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3685486-calisma-bakani-isikhandan-asgari-ucret-aciklamasi-amacimiz-en-iyi-noktada-bulusmak",
    "https://spor.haber7.com/fenerbahce/haber/3685488-fenerbahcede-lukaku-gelismesi",
    "https://spor.haber7.com/spor/haber/3685489-gib-resmen-acikladi-vergi-borclulari-listesinde-3-unlu-futbolcu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3685937-ibb-metro-acilisinda-kilicdaroglu-ozel-ayrismasi-biri-daveti-geri-cevirdi-digeri-gidiyor",
    "https://www.haber7.com/saglik/haber/3685936-anne-babalar-dikkat-kis-aylarinda-cocuklari-bekleyen-3-buyuk-enfeksiyon",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685938-real-madridde-buyuk-kriz-genc-oyuncu-jose-mourinhoya-rest-cekti",
-   "https://www.haber7.com/yasam/haber/3685939-ngolo-kante-yine-gonulleri-fethetti-halkin-restorani-hamlesi-ile-bir-kez-daha-ornek-oldu"
+   "https://www.haber7.com/yasam/haber/3685939-ngolo-kante-yine-gonulleri-fethetti-halkin-restorani-hamlesi-ile-bir-kez-daha-ornek-oldu",
+   "https://www.haber7.com/guncel/haber/3685940-sgknin-e-devlet-hizmetlerini-kullanim-sayisi-14-milyari-asti",
+   "https://www.haber7.com/guncel/haber/3685941-baba-ogulun-para-tartismasi-cinayetle-sonuclandi",
+   "https://www.haber7.com/guncel/haber/3685942-maziden-atiye-edirne-fatihin-kasri-sinanin-kubbesi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685946-faturalarda-devlet-destegi-devam-ediyor-605-milyar-liralik-butcenin-ayrintilari-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2210,7 +2210,6 @@
    "https://www.mynet.com/magazin/beyaz-kelebekler-in-kurucu-uyesi-ender-akacan-hayatini-kaybetti-130100609217"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/cekyadan-cok-guclu-siber-saldiri-aciklamasi-kimlik-pasaport-ehliyet-islemleri-durdu-1110968045.html",
    "https://anlatilaninotesi.com.tr/20261211/bursada-marangoz-atolyesinde-patlama-yaralilar-var-araclar-hasar-gordu-1110968646.html",
    "https://anlatilaninotesi.com.tr/20261211/resmi-ilan-fiyat-tarifesi-guncellendi-ucretler-ne-kadar-oldu-1110969188.html",
    "https://anlatilaninotesi.com.tr/20261211/zulfikar-dogana-50-sedat-simavi-odullerinde-radyo-odulu-1110969503.html",
@@ -2709,7 +2708,8 @@
    "https://anlatilaninotesi.com.tr/20261218/devrim-muhafizlari-komutani-belki-de-hurmuz-bogazindaki-mayin-sayisi-bogazdaki-balik-sayisina-1111114568.html",
    "https://anlatilaninotesi.com.tr/20261218/turkiye-hayvancilikta-ithalata-bagimli-hale-geldi-1111114715.html",
    "https://anlatilaninotesi.com.tr/20261218/istanbulda-sahte-polisler-16-yasindaki-cocugu-kacirmaya-calisti-supheliler-yakalandi--1111115115.html",
-   "https://anlatilaninotesi.com.tr/20261218/hakemler-sorusturmasinda-iki-eski-futbolcu-gozaltina-alindi-1111115263.html"
+   "https://anlatilaninotesi.com.tr/20261218/hakemler-sorusturmasinda-iki-eski-futbolcu-gozaltina-alindi-1111115263.html",
+   "https://anlatilaninotesi.com.tr/20261218/kadir-inanirin-geride-biraktigi-serveti-ortaya-cikti-hastaligi-sirasinda-satilmis-1111115397.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2829,9 +2829,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğan g20 zirvesinde konuşuyor",
-  "içişleri bakanlığından tuğçe orhan açıklaması kaymakamlık sınavında türkiye 14üncüsü oldu",
-  "süper ligde görünüm 15 hafta geride kaldı",
   "erdoğandan g20de net mesaj türkiyesiz avrupa ekonomisi olmaz",
   "buna bir nokta koyalım diyen vlahovicten transfer iddialarına cevap",
   "bakan göktaş yalana iftiraya ve manipülasyona geçit vermem",
@@ -4328,6 +4325,9 @@
   "baba oğulun para tartışması cinayetle sonuçlandı",
   "mâziden atiye edirne fatihin kasrı sinanın kubbesi",
   "hakemler soruşturmasında iki eski futbolcu gözaltına alındı",
-  "kadir inanırın geride bıraktığı serveti ortaya çıktı hastalığı sırasında satılmış"
+  "kadir inanırın geride bıraktığı serveti ortaya çıktı hastalığı sırasında satılmış",
+  "faturalarda devlet desteği devam ediyor 605 milyar liralık bütçenin ayrıntıları açıklandı",
+  "eskişehirde pes dedirten olay çarpıp kaçtı",
+  "ankarada made in eu toplantısı ab büyükelçileri de masada"
  ]
 }
