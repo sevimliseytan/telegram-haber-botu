@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685471-eisenkot-hukumeti-bati-seriada-yasa-disi-konut-insasina-ilk-onayini-verdi",
-   "https://www.haber7.com/guncel/haber/3685466-israil-suriyede-bm-tesisini-yanlislikla-vurdu-2-olu-15-yarali",
-   "https://spor.haber7.com/super-lig/haber/3685472-fatih-tekkenin-yeni-adresi-belli-oluyor-imza-an-meselesi",
-   "https://www.haber7.com/guncel/haber/3685473-milyonlarca-surucu-dikkat-trafikte-bu-hatayi-yapan-yandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685475-borsa-gunu-dususle-tamamladi",
    "https://spor.haber7.com/trabzonspor/haber/3685474-salahin-sahalara-donecegi-mac-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685476-bakan-uraloglundan-trump-yolu-mesaji-yapim-calismalarinin-baslamasini-bekliyoruz",
    "https://www.haber7.com/dunya/haber/3685477-antonio-guterres-yuregi-buruk-birakiyor",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/dunya/haber/3685920-sokaga-benzin-filistinlilere-hedef-tahtasi-tel-avivde-sokaklar-yangin-yeri",
    "https://www.haber7.com/guncel/haber/3685921-firari-fetocu-cevheri-guvenden-17-25-aralik-itirafi-biz-duzenledik",
    "https://ekonomi.haber7.com/ekonomi/haber/3685922-lcw-limitlessa-european-excellence-awardsdan-odul",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685923-japonya-merkez-bankasindan-31-yilin-rekoru-faiz-yuzde-15e-yukseldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685923-japonya-merkez-bankasindan-31-yilin-rekoru-faiz-yuzde-15e-yukseldi",
+   "https://www.haber7.com/teknoloji/haber/3685924-argeladan-kurumlarda-yapay-zeka-kullanimi-icin-yerli-cozum",
+   "https://www.haber7.com/yasam/haber/3685925-ogrencilere-ucret-mujdesi-2027de-artiyor-sevindiren-haber-geldi",
+   "https://www.haber7.com/guncel/haber/3685927-bakan-yusuf-tekin-bseunun-gelistirdigi-yerli-ve-milli-ihalari-imzaladi",
+   "https://spor.haber7.com/futbol/haber/3685926-mhk-sorusturmasi-kapsaminda-yasin-kolla-baglantili-iki-eski-futbolcu-gozaltina-alindi",
+   "https://www.haber7.com/siyaset/haber/3685928-yeni-partide-gokhan-gunaydin-krizi-ozgur-ozel-kurmaylarini-uyardi-dikkatli-olun"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2205,7 +2205,8 @@
    "https://www.mynet.com/magazin/daha-17-30-bolum-2-fragmani-izle-senarist-delirtti-bizi-130100609199",
    "https://www.mynet.com/magazin/buse-varol-gelin-evi-nden-ayriliyor-yerine-bakin-kim-geliyor-130100609205",
    "https://www.mynet.com/magazin/serenay-sarikaya-yilbasi-partisinde-costukca-costu-dansi-gundem-oldu-130100609208",
-   "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211"
+   "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211",
+   "https://www.mynet.com/magazin/yagmur-yuksel-iddiali-tarziyla-tam-not-aldi-su-gibi-130100609214"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261211/ahmet-turk-25-ay-sonra-mardin-buyuksehir-belediye-baskanligina-dondu-cumhurbaskani-erdogan-ile-1110967670.html",
@@ -2827,8 +2828,6 @@
   ]
  },
  "recent_titles": [
-  "c vitamini deposu tezgaha çıktı kilosu 100 tl",
-  "gazzede şiddetli yağmurlar binlerce çadırı suyun altında bırakabilir",
   "hürmüz boğazında petrol tankeri deniz mayınına çarptı yangın çıktı",
   "g20de ilginç anlar abd dışişleri bakanı rubio salondan hızla ayrıldı",
   "dünyanın en ölümcül iki ülkesi açıklandı",
@@ -4326,6 +4325,8 @@
   "japonya merkez bankasından 31 yılın rekoru faiz yüzde 15e yükseldi",
   "öğrencilere ücret müjdesi 2027de artıyor sevindiren haber geldi",
   "bakan yusuf tekin bşeünün geliştirdiği yerli ve millî ihaları imzaladı",
-  "mhk soruşturması kapsamında yasin kolla bağlantılı iki eski futbolcu gözaltına alındı"
+  "mhk soruşturması kapsamında yasin kolla bağlantılı iki eski futbolcu gözaltına alındı",
+  "yeni partide gökhan günaydın krizi özgür özel kurmaylarını uyardı dikkatli olun",
+  "yağmur yüksel iddialı tarzıyla tam not aldı su gibi"
  ]
 }
