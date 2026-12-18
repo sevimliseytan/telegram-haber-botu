@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685502-14-yil-dokunulmayan-samdaki-evin-son-hali-zamanin-durdugu-o-anlar-gundem-oldu",
-   "https://www.haber7.com/dunya/haber/3685501-trumptan-son-dakika-turkiye-duyurusu-bomba-f-35-ve-f-16-mesaji",
-   "https://www.haber7.com/guncel/haber/3685504-iletisim-baskani-durandan-g20-liderler-zirvesine-iliskin-paylasim",
-   "https://spor.haber7.com/trabzonspor/haber/3685505-thomas-reistan-salah-aciklamasi-yarin-ilk-kez",
    "https://www.haber7.com/guncel/haber/3685506-gamze-ozcelik-hastanelik-oldu",
    "https://spor.haber7.com/dunya-ligleri/haber/3685507-ronaldo-geri-sayima-gecti-991-golunu-atti",
    "https://www.haber7.com/dunya/haber/3685508-irandan-tum-ulkelere-son-dakika-uyarisi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/kobi/haber/3685956-kosgeb-destegiyle-urun-cesitliligini-artirdi-ihracata-hazirlaniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685957-turkiyenin-ekim-ayi-uluslararasi-yatirim-pozisyonu-verileri-aciklandi",
    "https://spor.haber7.com/futbol/haber/3685958-mhp-milletvekili-meclisten-victor-osimhene-seslendi-kutahyaya-gel",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685944-ankarada-made-in-eu-toplantisi-ab-buyukelcileriyle-kritik-gorusme"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685944-ankarada-made-in-eu-toplantisi-ab-buyukelcileriyle-kritik-gorusme",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3685959-citye-verilecek-ceza-haalandin-takimini-degistirebilir-dunya-devi-pusuda",
+   "https://www.haber7.com/guncel/haber/3685960-izmirde-gocmenleri-tasiyan-bot-batti-3-can-kaybi-3-kayip",
+   "https://www.haber7.com/yasam/haber/3685961-araci-olanlar-dikkat-e-devletten-sorgulayin-yoksa-ret-yiyebilirsiniz",
+   "https://spor.haber7.com/besiktas/haber/3685962-besiktasta-gozler-yarina-cevrildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2207,7 +2207,8 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-yilbasi-partisinde-costukca-costu-dansi-gundem-oldu-130100609208",
    "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211",
    "https://www.mynet.com/magazin/yagmur-yuksel-iddiali-tarziyla-tam-not-aldi-su-gibi-130100609214",
-   "https://www.mynet.com/magazin/beyaz-kelebekler-in-kurucu-uyesi-ender-akacan-hayatini-kaybetti-130100609217"
+   "https://www.mynet.com/magazin/beyaz-kelebekler-in-kurucu-uyesi-ender-akacan-hayatini-kaybetti-130100609217",
+   "https://www.mynet.com/magazin/unlulerin-zayiflama-uzmani-ozlem-posbasoglu-na-kara-para-aklama-sorusturmasi-130100609223"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261211/cumhurbaskani-erdogan-turk-dunyasiyla-iliskilerimizde-yeni-sayfalar-actik-1110969865.html",
@@ -2829,13 +2830,6 @@
   ]
  },
  "recent_titles": [
-  "putinden abd ve avrupa ile iş birliğine yeşil ışık",
-  "ak partili çelebi türkiye bugün dünyanın arabulucusudur",
-  "bursada asansör boşluğuna düşen genç ağır yaralandı",
-  "seriyi 6 maça taşıdı dusan vlahovic atmaya devam ediyor",
-  "muğlada merdivenden düşen inşaat işçisi öldü",
-  "italiano kötü haberi duyurdu iki maçta aramızda olmayacak",
-  "kimse karamsarlığa düşmesin diyen volkan demirelden transfer açıklaması",
   "ömer onan almanyada fenerbahçe taraftarının desteğine güveniyor",
   "yanan elektrik kablosunun dumanından zehirlenerek öldü",
   "gaziantep fk  beşiktaş maçında renkli anlar minik taraftar uyudu",
@@ -4328,6 +4322,13 @@
   "hindistanda kömür madeni faciasında can kaybı 42ye çıktı",
   "ankarada made in eu toplantısı ab büyükelçileriyle kritik görüşme",
   "izmirde göçmenleri taşıyan bot battı 3 can kaybı 3 kayıp",
-  "aracı olanlar dikkat edevletten sorgulayın yoksa ret yiyebilirsiniz"
+  "aracı olanlar dikkat edevletten sorgulayın yoksa ret yiyebilirsiniz",
+  "beşiktaşta gözler yarına çevrildi",
+  "altın ve borsada 2027 senaryosu 5 bin dolar tahmini ve yükseliş için kritik tarih",
+  "istanbul havalimanında operasyon rusların 12 valizinden çıkanlar şaşkına çevirdi",
+  "su kaybında kritik hedef açıklandı belediyelere 2028 ve 2033 için yüzde 25 sınırı",
+  "japonyanın fujisi varsa türkiyenin de hasan dağı var",
+  "karayiplerde sıcak saatler abd vurdu 3 kişi öldü",
+  "ünlülerin zayıflama uzmanı özlem posbaşoğluna kara para aklama soruşturması"
  ]
 }
