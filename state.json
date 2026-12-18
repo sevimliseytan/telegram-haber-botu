@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3685587-aleksey-batrakovun-menajerinden-galatasaray-yonetimine-buyuk-ovgu",
-   "https://www.haber7.com/guncel/haber/3685585-son-dakika-saglik-bakanligindan-81-ile-genelge-gonderildi-talimat-verildi-artik-yasak",
    "https://www.haber7.com/yasam/haber/3685589-turkiyedeki-milyonlarca-telefon-14-gun-sonra-kapanacak-iste-nedeni",
    "https://www.haber7.com/guncel/haber/3685588-17-25-aralik-kumpasinin-uzerinde-13-yil-gecti-koku-disaridaki-ihanet-sebekesi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685591-2027de-yapay-zekanin-basarisini-is-sonuclari-belirleyecek",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686046-tarimsal-destek-odemeleri-hesaplara-aktarilacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3686049-abden-made-in-eu-karari",
    "https://spor.haber7.com/besiktas/haber/3686050-emmanuel-agbadoudan-yonetimin-talebine-ret",
-   "https://www.haber7.com/guncel/haber/3686052-ak-parti-dugmeye-basti-turizm-ve-sinema-sektorunde-yeni-donem-basliyor"
+   "https://www.haber7.com/guncel/haber/3686052-ak-parti-dugmeye-basti-turizm-ve-sinema-sektorunde-yeni-donem-basliyor",
+   "https://www.haber7.com/guncel/haber/3686051-sosyal-medyada-feto-operasyonu-3-bin-247-hesaba-erisim-engeli-getirildi",
+   "https://www.haber7.com/guncel/haber/3686053-istanbulda-ruzgar-etkisini-artiracak-valilik-uyardi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/avrupa-parlamentosu-milletvekillerinden-rusya-ile-diyalog-icin-calisma-grubu-onerisi-1110976747.html",
    "https://anlatilaninotesi.com.tr/20261211/imamoglu-insaata-sorusturma-mevlut-imamoglu-gozaltina-alindi-1110936037.html",
    "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html",
    "https://anlatilaninotesi.com.tr/20261211/abdde-islam-merkezine-silahli-saldiri-cok-sayida-yarali-var-1110977219.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/fransa-menzili-artirilmis-yeni-nesil-scalp-seyir-fuzesi-gelistirecek-1111122703.html",
    "https://anlatilaninotesi.com.tr/20261218/istanbul-icin-kritik-kuvvetli-ruzgar-uyarisi-hizi-60-kilometreyi-bulacak-1111122850.html",
    "https://anlatilaninotesi.com.tr/20261218/hurmuzde-yeni-asama-petrol-fiyatlari-haftayi-yuzde-5in-uzerinde-yukselisle-kapatmaya-hazirlaniyor-1111122969.html",
-   "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html"
+   "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html",
+   "https://anlatilaninotesi.com.tr/20261218/kuresel-goc-haritasi-nasil-degisiyor-turkiye-bu-tablonun-neresinde-1111123793.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2839,9 +2839,6 @@
   ]
  },
  "recent_titles": [
-  "tşof app plakalar ücretsiz değişim kapsamında değil",
-  "uçumdan erdoğanın adaylığına ilişkin net mesaj seçim için tarih verdi",
-  "ana yolda eşek yarışı sürücünün anlatımı güldürdü",
   "9 ilde vatandaşlık dolandırıcılığı operasyonu 31 gözaltı",
   "adanada aile katliamı önce eşini sonra kendini vurdu",
   "otobandaki düğün konvoyu sürücülere pahalıya patladı",
@@ -4338,6 +4335,9 @@
   "emmanuel agbadoudan yönetimin talebine ret",
   "ak parti düğmeye bastı turizm ve sinema sektöründe yeni dönem başlıyor",
   "sosyal medyada fetö operasyonu 3 bin 247 hesaba erişim engeli getirildi",
-  "istanbul valiliği uyardı kuvvetli rüzgar etkili olacak"
+  "istanbul valiliği uyardı kuvvetli rüzgar etkili olacak",
+  "istanbulda rüzgar etkisini artıracak valilik uyardı",
+  "mardinde her gün türk bayrağı önünde durup dua ediyor",
+  "küresel göç haritası nasıl değişiyor türkiye bu tablonun neresinde"
  ]
 }
