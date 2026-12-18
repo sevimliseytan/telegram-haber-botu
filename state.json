@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685521-turkiyeden-israile-suriye-tepkisi-bir-kez-daha-vurguluyoruz",
-   "https://www.haber7.com/dunya/haber/3685522-komsu-ulkede-sicak-saatler-basbakandan-orduya-talimat-bolgede-hareketlilik",
-   "https://www.haber7.com/guncel/haber/3685523-eyyup-kadir-inandan-izmir-icin-rota-yeniden-olusturuldu-paylasimi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685412-kizilirmak-milli-emlak-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3685404-bayindir-cumhuriyet-bassavciligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685112-istanbul-sulh-hukuk-mahkemeleri-satis-memurlugu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3685977-halilarin-arasindan-servet-cikti-23-milyon-tllik-altinin-sahibine-teslim-ettiler",
    "https://www.haber7.com/guncel/haber/3685978-bakan-ersoydan-turizm-2027-hamlesi-her-sehrin-kendi-yol-haritasi-olacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685979-ingilterede-durum-kritik-1952den-bu-yana-kasim-ayinda-boylesi-gorulmedi",
-   "https://www.haber7.com/yasam/haber/3685980-bir-film-nasil-hayat-bulur-senaryodan-beyaz-perdeye-uzanan-zorlu-yolculuk"
+   "https://www.haber7.com/yasam/haber/3685980-bir-film-nasil-hayat-bulur-senaryodan-beyaz-perdeye-uzanan-zorlu-yolculuk",
+   "https://www.haber7.com/3sayfa/haber/3685981-bagcilarda-oyuncak-silahla-marketi-soyan-hirsiz-kiskivrak-yakalandi",
+   "https://www.haber7.com/otomobil/haber/3682471-togg-almak-isteyenlere-mujde-670-bin-tl-veren-araci-kapiyor",
+   "https://www.haber7.com/guncel/haber/3685982-elektrikli-otomobil-patladi-7-arac-demir-yiginina-dondu-13-arac-hasar-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2212,7 +2212,6 @@
    "https://www.mynet.com/magazin/aslihan-guner-ekrana-donuyor-trt-ile-anlasti-130100609226"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/hgs-gecis-ihlallerinde-sms-donemi-yeni-odeme-sistemi-geliyor-1110970162.html",
    "https://anlatilaninotesi.com.tr/20261211/fransiz-uzman-pele-kiev-muzakereleri-uc-nedenle-reddetti-avrupa-ekonomik-olarak-tukendi-1110970347.html",
    "https://anlatilaninotesi.com.tr/20261211/yapay-zeka-uretimi-eserler-neden-daha-az-begeniliyor-1110970498.html",
    "https://anlatilaninotesi.com.tr/20261211/epsteinin-defterindeki-ismin-turkiyedeki-ortagi-1110970689.html",
@@ -2711,7 +2710,8 @@
    "https://anlatilaninotesi.com.tr/20261218/kiev-yakinlarindaki-patlamanin-bilancosu-200-fuze-ve-585-ton-patlayici-kul-oldu-1111115849.html",
    "https://anlatilaninotesi.com.tr/20261218/afad-duyurdu-kahramanmarasta-39-buyuklugunde-deprem-1111116046.html",
    "https://anlatilaninotesi.com.tr/20261218/hindistanda-komur-madeni-faciasinda-can-kaybi-42ye-cikti-1111116227.html",
-   "https://anlatilaninotesi.com.tr/20261218/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu-1111116643.html"
+   "https://anlatilaninotesi.com.tr/20261218/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu-1111116643.html",
+   "https://anlatilaninotesi.com.tr/20261218/tansiyon-dalgalanmalarina-iliskin-yeni-arastirma-felc-ve-olum-riskiyle-baglantili-1111101730.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2831,8 +2831,6 @@
   ]
  },
  "recent_titles": [
-  "rus uzman hiçbir ülke hedeflerine hipersonik hızda uçabilen savaş başlıkları olan stratejik füzelere sahip değil",
-  "trabzonsporda salah gelişmesi yıldız isim ingiltere yolcusu",
   "tiago djalo daha iyi olmayı hedefliyoruz",
   "sarıyerde 3 katlı ahşap binada yangın",
   "türkiyenin yeni hava gücü f35 işte savaş uçağının tüm özellikleri",
@@ -4330,6 +4328,8 @@
   "ingilterede durum kritik 1952den bu yana kasım ayında böylesi görülmedi",
   "bir film nasıl hayat bulur senaryodan beyaz perdeye uzanan zorlu yolculuk",
   "bağcılarda oyuncak silahla marketi soyan hırsız kıskıvrak yakalandı",
-  "togg almak isteyenlere müjde 670 bin tl veren aracı kapıyor"
+  "togg almak isteyenlere müjde 670 bin tl veren aracı kapıyor",
+  "elektrikli otomobil patladı 7 araç demir yığınına döndü 13 araç hasar aldı",
+  "tansiyon dalgalanmalarına ilişkin yeni araştırma felç ve ölüm riskiyle bağlantılı"
  ]
 }
