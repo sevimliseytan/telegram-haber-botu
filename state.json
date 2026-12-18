@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685613-micotakisten-ankara-itirafi-atinada-turkiye-korkusu-butceyi-patlatti",
-   "https://www.haber7.com/3sayfa/haber/3685614-izmirde-8-kilo-esrar-ele-gecirildi-1-gozalti",
-   "https://www.haber7.com/yasam/haber/3685605-kazanin-ardindan-arabaya-biraktigi-not-takdir-topladi-gorenleri-duygulandiran-yazi",
    "https://www.haber7.com/ulkede-bugun/haber/3685556-kar-bastirdi-4-ilde-yollar-kapandi",
    "https://www.haber7.com/egitim/haber/3685615-ales-sonuclari-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685616-turkiye-ile-islam-kalkinma-bankasi-arasinda-is-birligi-4-alanda-mutabakat-imzalandi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3686075-esin-tatardan-mhp-gaziantep-il-baskanligina-ziyaret",
    "https://www.haber7.com/dunya/haber/3686074-yunan-gazeteci-turkiyenin-stratejisi-acisindan-elverisli-bir-ortam",
    "https://www.haber7.com/guncel/haber/3686076-silahli-saldiriya-mudahale-ederken-hayatini-kaybeden-uzman-cavus-son-yolculuguna-ugurlandi",
-   "https://www.haber7.com/guncel/haber/3686079-gundem-olan-ceza-haberine-valilikten-jet-cevap-gercek-bambaska-cikti"
+   "https://www.haber7.com/guncel/haber/3686079-gundem-olan-ceza-haberine-valilikten-jet-cevap-gercek-bambaska-cikti",
+   "https://www.haber7.com/guncel/haber/3686075-ersin-tatardan-mhp-gaziantep-il-baskanligina-ziyaret",
+   "https://www.haber7.com/kayseri/3686078-baskan-buyukkilica-engelsiz-sehir-kayseri-tesekkuru",
+   "https://spor.haber7.com/galatasaray/haber/3686080-galatasarayda-gozden-dusen-kaan-ayhana-avrupadan-iki-talip"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2217,7 +2217,6 @@
    "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/cevdet-yilmaz-turkuaz-kart-sahibi-sayisini-500e-cikarmayi-hedefliyoruz-1110977495.html",
    "https://anlatilaninotesi.com.tr/20261212/kaliforniyada-yapay-zeka-icin-yeni-guvenlik-adimi-kurumlara-hazirlik-talimati-1110977842.html",
    "https://anlatilaninotesi.com.tr/20261212/hamastan-baris-konseyine-gazze-cagrisi-israil-saldirilari-durdurulsun-1110977965.html",
    "https://anlatilaninotesi.com.tr/20261212/netanyahudan-yeniden-iktidara-gelme-iddiasi-eisenkotun-sakagina-dayanmis-19-silah--1110978099.html",
@@ -2716,7 +2715,8 @@
    "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-abde-made-in-europe-gorusmeleri-askiya-alindi-uye-ulkeler-ucuncu-kez-uzlasamadi-1111124449.html",
    "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-japonyanin-kuzeydeki-adasi-hokkaidonun-dogusunda-72-buyuklugunde-deprem-1111124868.html",
    "https://anlatilaninotesi.com.tr/20261218/bakan-ciftciden-ahmet-ozer-aciklamasi-her-an-icin-goreve-iade-edilebilir-1111124965.html",
-   "https://anlatilaninotesi.com.tr/20261218/ciftci-goc-politikasindaki-hedeflerimizden-birisi-de-1-milyon-yabanci-ogrenci-1111125169.html"
+   "https://anlatilaninotesi.com.tr/20261218/ciftci-goc-politikasindaki-hedeflerimizden-birisi-de-1-milyon-yabanci-ogrenci-1111125169.html",
+   "https://anlatilaninotesi.com.tr/20261218/abnin-sanayi-duzenlemesi-turkiyeyi-otomotivde-kapsam-disinda-birakabilir-1111125616.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2840,10 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "daltonlar operasyonu 59 gözaltı",
-  "netanyahu hapse mi giriyor soykırım suçlarının önüne geçen yolsuzluk sarmalı",
-  "inşaat üretim endeksi ekimde yıllık bazda yüzde 94 azaldı",
-  "kayseri büyükşehir üç ödül birden aldı",
   "hizmet üretim endeksi yıllık yüzde 11 arttı",
   "trafiğe kasımda 128 bin 723 taşıtın kaydı yapıldı",
   "413 internet sitesine erişim engelleni getirildi",
@@ -4339,6 +4335,10 @@
   "edirne emniyet müdürü ayhan başarılı polisleri ödüllendirdi",
   "gündem olan ceza haberine valilikten jet cevap gerçek bambaşka çıktı",
   "başkan büyükkılıça engelsiz şehir kayseri teşekkürü",
-  "çiftçi göç politikasındaki hedeflerimizden birisi de 1 milyon yabancı öğrenci"
+  "çiftçi göç politikasındaki hedeflerimizden birisi de 1 milyon yabancı öğrenci",
+  "galatasarayda gözden düşen kaan ayhana avrupadan iki talip",
+  "niyazi sayının 113 eseri konyada sanatseverlerle buluştu",
+  "26 gündür aranan genç kadından acı haber ormanda cesedi bulundu",
+  "abnin sanayi düzenlemesi türkiyeyi otomotivde kapsam dışında bırakabilir"
  ]
 }
