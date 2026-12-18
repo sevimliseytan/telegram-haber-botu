@@ -892,20 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685695-iletisim-baskani-durandan-dijital-beka-uyarisi-teslim-olmayacagiz",
-   "https://www.haber7.com/dunya/haber/3685696-israilden-dikkat-ceken-turkiye-hamlesi-eisenkot-trumptan-yardim-isteyecek",
-   "https://www.haber7.com/guncel/haber/3685697-imamoglunun-diploma-sorusturmasinda-yeni-gelisme-belcikaya-19-soru",
-   "https://spor.haber7.com/super-lig/haber/3685698-kasimpasa-ve-fenerbahce-arasinda-47-randevu",
-   "https://www.haber7.com/egitim/haber/3685699-meb-akademisinde-beklenen-liste-aciklandi-asil-ve-yedek-adaylar-belli-oldu",
-   "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirildi-2027de-resmen-basliyor",
-   "https://www.haber7.com/guncel/haber/3685701-30-ay-hapis-cezasi-bulunan-unlu-rapci-ati242-antalyada-tutuklandi",
-   "https://www.haber7.com/guncel/haber/3685664-dijital-yayinciligin-yuzu-haber7coma-15-yillik-kesintisiz-uyelik-odulu-takdim-edildi",
-   "https://www.haber7.com/guncel/haber/3685700-numan-kurtulmus-dijital-dunya-oligarklari-en-az-uyusturucu-kartelleri-kadar-tehlikeli",
-   "https://www.haber7.com/medya/haber/3685702-sobacidan-dijital-dunya-uyarisi-cocuklarin-yerine-degil-lehine-dusunuyoruz",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685703-istanbul-havalimanindan-tarihi-basari-madrid-paris-ve-londrayi-geride-birakti",
-   "https://www.haber7.com/3sayfa/haber/3685704-bursada-24-yasindaki-hekim-evinde-olu-bulundu",
-   "https://www.haber7.com/bursa/3685704-bursada-24-yasindaki-hekim-evinde-olu-bulundu",
-   "https://www.haber7.com/3sayfa/haber/3685705-fatihte-kentsel-donusume-giren-binada-erkek-cesedi-bulundu",
    "https://spor.haber7.com/futbol/haber/3685706-pep-guardioladan-filistine-bir-destek-daha-lajee-celtic-formasini-giydi",
    "https://www.haber7.com/guncel/haber/3685707-8-ton-kacak-baliga-el-konuldu-taze-urunler-hayir-kurumlarina-devredildi",
    "https://spor.haber7.com/spor/haber/3685708-fenerbahcenin-yildiz-oyuncusu-ngolo-kante-uskudarda-cami-cikisi-goruntulendi",
@@ -1391,7 +1377,21 @@
    "https://www.haber7.com/resmi-ilanlar/haber/3685777-buyukcekmece-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3685776-silivri-icra-ve-iflas-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3685774-tirebolu-2-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3685772-istanbul-19-aile-mahkemesi-hakimligi"
+   "https://www.haber7.com/resmi-ilanlar/haber/3685772-istanbul-19-aile-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685770-usak-1-sulh-hukuk-satis-memurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685769-agri-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685768-nurdagi-2-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685766-istanbul-16-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685765-nurdagi-2-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685763-nurdagi-2-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685762-istanbul-11-tuketici-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685760-kesan-aile-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685750-tatvan-3-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685747-sakarya-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685746-manavgat-3-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685745-mersin-1-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3685743-kilis-2-agir-ceza-mahkemesi-baskanligi",
+   "https://spor.haber7.com/diger-branslar/haber/3686157-milli-tekvandocular-takim-halinde-avrupa-sampiyonu-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2840,7 +2840,6 @@
   ]
  },
  "recent_titles": [
-  "israil dışişleri bakanı lapid gazzede insani trajedi yaşandığını itiraf etti",
   "balıkçıların yüzü güldü denizden bin kasa balıkla döndüler",
   "türk vatandaşlarına schengen vizesinde yeni dönem kimler 5 yıllık vize alabilir",
   "istanbulda baraj kapakları açıldı tahliyeler yapıldı peş peşe tedbirler",
@@ -4339,6 +4338,7 @@
   "keşan aile mahkemesi hakimliği",
   "sakarya sulh hukuk mahkemesi",
   "kilis 2 ağır ceza mahkemesi başkanlığı",
-  "acun ilıcalının hull citysine kredi soruşturması"
+  "acun ilıcalının hull citysine kredi soruşturması",
+  "milli tekvandocular takım halinde avrupa şampiyonu oldu"
  ]
 }
