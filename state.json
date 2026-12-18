@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/gaziantep/3685447-gaziantep-buyuksehir-kentin-saglik-ihtiyacina-destek-oluyor",
-   "https://www.haber7.com/dunya/haber/3685448-ispanyada-tarihinin-en-sicak-yili",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685449-emekli-zamminda-60-30-10-formulu-gundemde-2027-maaslari-icin-3-asamali-plan",
    "https://ekonomi.haber7.com/ekonomi/haber/3685451-halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi",
    "https://www.haber7.com/3sayfa/haber/3685450-erkek-arkadasini-olduren-kadin-icin-istenen-ceza-belli-oldu",
    "https://spor.haber7.com/ikinci-lig/haber/3685452-umit-ozat-yillar-sonra-teknik-direktorluge-dondu-2-maci-fenerbahceyle",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685900-unlu-gayrimenkul-sirketi-turkiyeden-cekildi-iste-nedeni",
    "https://ekonomi.haber7.com/ekonomi/haber/3685901-brent-petrolun-varili-8939-dolardan-islem-goruyor",
    "https://www.haber7.com/guncel/haber/3685902-seyir-halindeki-kamyon-yarilan-yolun-icine-dustu",
-   "https://www.haber7.com/istanbul/3685903-umraniyede-sahte-polisler-16-yasindaki-cocugu-evden-almaya-calistilar"
+   "https://www.haber7.com/istanbul/3685903-umraniyede-sahte-polisler-16-yasindaki-cocugu-evden-almaya-calistilar",
+   "https://www.haber7.com/guncel/haber/3685902-tekirdagda-seyir-halindeki-kamyon-yarilan-yolun-icine-dustu",
+   "https://spor.haber7.com/uefa-konferans-ligi/haber/3685904-trabzonsporun-konferans-ligindeki-muhtemel-rakipleri-belli-oldu-4unden-1i-gelecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685905-ticaret-bakanligindan-made-in-eu-aciklamasi-girisimler-araliksiz-suruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2208,7 +2208,6 @@
    "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/kievin-merkezinde-otomobil-infilak-etti-oluler-var-1110966331.html",
    "https://anlatilaninotesi.com.tr/20261211/bakan-kacir-duyurdu-yerli-yapay-zeka-bilge-kullanima-sunuldu-1110966440.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-huzurevi-sakinleri-icin-hastaneye-gidis-gelislerinde-ucretsiz-taksi-saglanacak-1110966938.html",
    "https://anlatilaninotesi.com.tr/20261211/italyan-ciftcilerden-brukselde-yapay-protein-protestosu-gida-egemenligimiz-tehlikede-1110963221.html",
@@ -2707,7 +2706,8 @@
    "https://anlatilaninotesi.com.tr/20261218/luganskin-merkezinde-yolcu-minibusune-saldiri-3-olu-8-yarali-1111112938.html",
    "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html",
    "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html",
-   "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html"
+   "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html",
+   "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2827,12 +2827,6 @@
   ]
  },
  "recent_titles": [
-  "eşinin tiktok videolarını mahkemeye taşıdı yargıtaydan dikkat çeken karar",
-  "nestle siber saldırı iddialarını doğruladı peki neler çalındı",
-  "elektrik ve elektronik sektörü gelecek yıl 21 milyar dolarlık ihracat öngörüyor",
-  "abden siber saldırılar nedeniyle iranlı 3 kişi ve bir kuruluşa yaptırım",
-  "deikin yeni yıl hedefi küresel değer zincirlerindeki türk şirketlerin sayısı artırılacak",
-  "donald trump g20 liderler zirvesi açılış konuşmasını yaptı",
   "deniz altı kablolarında türkiyenin stratejik önemi artıyor",
   "gaziantep fkbeşiktaş canli",
   "putin g20 zirvesindeki konuşmasına başladı",
@@ -4326,6 +4320,12 @@
   "ünlü gayrimenkul şirketi türkiyeden çekildi işte nedeni",
   "seyir halindeki kamyon yarılan yolun içine düştü",
   "ümraniyede sahte polisler 16 yaşındaki çocuğu evden almaya çalıştılar",
-  "trabzonsporun konferans ligindeki muhtemel rakipleri belli oldu 4ünden 1i gelecek"
+  "trabzonsporun konferans ligindeki muhtemel rakipleri belli oldu 4ünden 1i gelecek",
+  "ticaret bakanlığından made in eu açıklaması girişimler aralıksız sürüyor",
+  "kripto para hırsızlığında tarihi rekor çalınan varlıkların değeri 10 milyar dolara ulaştı",
+  "karsta dondurucu soğuk sıcak suyu havaya serpti saniyeler içinde buharlaştı",
+  "beyaz adam kabuğuna çekiliyor",
+  "izmirde çoraplara gizlenmiş 2 bin 168 sentetik ecza ele geçirildi",
+  "ticaret bakanlığından made in eu açıklaması düzenleme henüz yasalaşmadı"
  ]
 }
