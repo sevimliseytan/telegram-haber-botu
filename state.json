@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685466-israil-suriyede-bm-tesisini-yanlislikla-vurdu-olu-ve-yaralilar-var",
-   "https://www.haber7.com/guncel/haber/3685468-g20de-imzalar-atildi-zengezur-koridoru-neden-bu-kadar-onemli",
-   "https://spor.haber7.com/birinci-lig/haber/3685467-1-lig-ekibi-kar-yagisi-altinda-calisti",
-   "https://spor.haber7.com/basketbol/haber/3685465-basketbolda-yilin-imzasi-kedi-eysan-artik-kadroda",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685469-super-lig-devlerine-gun-dogdu-frankfurttan-can-uzun-icin-surpriz-karar",
    "https://www.haber7.com/guncel/haber/3685470-uluslararasi-tarim-sehirleri-birliginde-bayrak-degisimi",
    "https://www.haber7.com/dunya/haber/3685471-eisenkot-hukumeti-bati-seriada-yasa-disi-konut-insasina-ilk-onayini-verdi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3685916-kredi-kartiyla-odemede-yeni-donem-4-farkli-secenek-sunulacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685918-borsa-gune-yukselisle-basladi",
    "https://spor.haber7.com/fenerbahce/haber/3685917-fenerbahcede-yaprak-dokumu-tam-7-ismin-bileti-kesildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685889-eft-fast-ve-havale-ucretlerine-yuzde-21-zam-iste-yeni-fiyatlar"
+   "https://ekonomi.haber7.com/ekonomi/haber/3685889-eft-fast-ve-havale-ucretlerine-yuzde-21-zam-iste-yeni-fiyatlar",
+   "https://www.haber7.com/dunya/haber/3685915-filistin-kararina-turkiye-de-destek-verdi-israil-ve-abdi-kizdiran-gelisme",
+   "https://www.haber7.com/ulkede-bugun/haber/3685919-tehlikeli-kaya-bali-hasadi-fiyatini-duyunca-25-metre-yukseklige-cikti",
+   "https://www.haber7.com/dunya/haber/3685920-sokaga-benzin-filistinlilere-hedef-tahtasi-tel-avivde-sokaklar-yangin-yeri",
+   "https://www.haber7.com/guncel/haber/3685921-firari-fetocu-cevheri-guvenden-17-25-aralik-itirafi-biz-duzenledik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2208,7 +2208,6 @@
    "https://www.mynet.com/magazin/dugun-masraflari-icin-karton-toplamaya-basladilar-ido-tatlises-ten-destek-geldi-130100609211"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/italyan-ciftcilerden-brukselde-yapay-protein-protestosu-gida-egemenligimiz-tehlikede-1110963221.html",
    "https://anlatilaninotesi.com.tr/20261211/ahmet-turk-25-ay-sonra-mardin-buyuksehir-belediye-baskanligina-dondu-cumhurbaskani-erdogan-ile-1110967670.html",
    "https://anlatilaninotesi.com.tr/20261211/istanbulda-umraniye-atasehir-goztepe-metro-hattinin-acilis-tarihi-belli-oldu-yolculuk-suresini-21-1110967878.html",
    "https://anlatilaninotesi.com.tr/20261211/cekyadan-cok-guclu-siber-saldiri-aciklamasi-kimlik-pasaport-ehliyet-islemleri-durdu-1110968045.html",
@@ -2707,7 +2706,8 @@
    "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html",
    "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html",
    "https://anlatilaninotesi.com.tr/20261218/tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-tespit-edildi-1111113800.html",
-   "https://anlatilaninotesi.com.tr/20261218/devrim-muhafizlari-komutani-belki-de-hurmuz-bogazindaki-mayin-sayisi-bogazdaki-balik-sayisina-1111114568.html"
+   "https://anlatilaninotesi.com.tr/20261218/devrim-muhafizlari-komutani-belki-de-hurmuz-bogazindaki-mayin-sayisi-bogazdaki-balik-sayisina-1111114568.html",
+   "https://anlatilaninotesi.com.tr/20261218/turkiye-hayvancilikta-ithalata-bagimli-hale-geldi-1111114715.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2827,10 +2827,6 @@
   ]
  },
  "recent_titles": [
-  "tşof genel başkanı yiğiner app olarak tabir edilen plakalar hiçbir şekilde ücretsiz değişime tabi değildir",
-  "avrupa borsaları karışık seyirle kapandı",
-  "trabzonsporu sarsan haber sakatlanan salah ingiltereye gidiyor",
-  "g20 zirvesine damga vuran görüntü erdoğan trump ve şi yan yana",
   "g20 zirvesinde dünya liderlerini donald trumpın altın heykeli karşıladı",
   "açık liseye geçiş 1 yılda 20 bin arttı ancak sonuçlar çok riskli",
   "yerli malı haftasında kemal kılıçdaroğluna anamur muzu ikramı",
@@ -4326,6 +4322,10 @@
   "filistin kararına türkiye de destek verdi israil ve abdi kızdıran gelişme",
   "tehlikeli kaya balı hasadı fiyatını duyunca 25 metre yüksekliğe çıktı",
   "sokağa benzin filistinlilere hedef tahtası tel avivde sokaklar yangın yeri",
-  "devrim muhafızları komutanı belki de hürmüz boğazındaki mayın sayısı boğazdaki balık sayısına eşitlenmiştir"
+  "devrim muhafızları komutanı belki de hürmüz boğazındaki mayın sayısı boğazdaki balık sayısına eşitlenmiştir",
+  "firari fetöcü cevheri güvenden 1725 aralık itirafı biz düzenledik",
+  "lcw limitlessa european excellence awardsdan ödül",
+  "argeladan kurumlarda yapay zeka kullanımı için yerli çözüm",
+  "türkiye hayvancılıkta ithalata bağımlı hale geldi"
  ]
 }
