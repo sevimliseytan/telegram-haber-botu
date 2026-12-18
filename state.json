@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685583-mhpden-asgari-ucret-aciklamasi-sinir-cizdi-refah-payi-talep-etti",
    "https://www.haber7.com/guncel/haber/3685256-kozinoglu-sorusturmasi-gozaltina-alinan-kurtlar-vadisi-pusu-oyunculari-icin-karar-verildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685584-made-in-euda-kritik-gun-turkiyeyi-nasil-etkileyecek",
    "https://spor.haber7.com/galatasaray/haber/3685587-aleksey-batrakovun-menajerinden-galatasaray-yonetimine-buyuk-ovgu",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686020-bakan-bolattan-asgari-ucret-zammi-oncesi-kritik-zirve",
    "https://www.haber7.com/guncel/haber/3686044-kastamonuda-heyelan-50-metrelik-yol-coktu-ulasim-durduruldu",
    "https://www.haber7.com/guncel/haber/3686047-tem-otoyolunda-zincirleme-kaza-kilometrelerce-arac-kuyrugu-olustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686046-tarimsal-destek-odemeleri-hesaplara-aktarilacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686046-tarimsal-destek-odemeleri-hesaplara-aktarilacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686049-abden-made-in-eu-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2216,7 +2216,6 @@
    "https://www.mynet.com/magazin/derya-ulug-ile-asil-gok-un-balayi-rotasi-belli-oldu-miami-den-romantik-kareler-130100609238"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261211/kucukcekmecede-yaklasik-yarim-tonluk-uyusturucu-operasyonu-arabada-482-kilo-uyusturucu-ele-1110976416.html",
    "https://anlatilaninotesi.com.tr/20261211/avrupa-parlamentosu-milletvekillerinden-rusya-ile-diyalog-icin-calisma-grubu-onerisi-1110976747.html",
    "https://anlatilaninotesi.com.tr/20261211/imamoglu-insaata-sorusturma-mevlut-imamoglu-gozaltina-alindi-1110936037.html",
    "https://anlatilaninotesi.com.tr/20261211/zaharova-rusyaya-yonelik-yeni-yaptirim-karari-ab-ulkelerine-zarar-verir-1110976927.html",
@@ -2715,7 +2714,8 @@
    "https://anlatilaninotesi.com.tr/20261218/kirmizi-bultenle-araniyordu-fatih-uzunyayla-turkiyeye-getirildi-1111122572.html",
    "https://anlatilaninotesi.com.tr/20261218/fransa-menzili-artirilmis-yeni-nesil-scalp-seyir-fuzesi-gelistirecek-1111122703.html",
    "https://anlatilaninotesi.com.tr/20261218/istanbul-icin-kritik-kuvvetli-ruzgar-uyarisi-hizi-60-kilometreyi-bulacak-1111122850.html",
-   "https://anlatilaninotesi.com.tr/20261218/hurmuzde-yeni-asama-petrol-fiyatlari-haftayi-yuzde-5in-uzerinde-yukselisle-kapatmaya-hazirlaniyor-1111122969.html"
+   "https://anlatilaninotesi.com.tr/20261218/hurmuzde-yeni-asama-petrol-fiyatlari-haftayi-yuzde-5in-uzerinde-yukselisle-kapatmaya-hazirlaniyor-1111122969.html",
+   "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2837,8 +2837,6 @@
   ]
  },
  "recent_titles": [
-  "bursada fiyatı yükselen kestane cevizi geride bıraktı",
-  "yeni euro banknotlarının tasarımı belli oldu",
   "katarın petrol gemisine bilinmeyen bir cisim isabet etti",
   "160 milyar dolara sahip buffettin vasiyeti ortaya çıktı servet bırakmış",
   "deaşın ele başlarından süleyman akkal rakkada yakalandı",
@@ -4336,6 +4334,8 @@
   "hürmüzde yeni aşama petrol fiyatları haftayı yüzde 5in üzerinde yükselişle kapatmaya hazırlanıyor",
   "bakan bolattan asgari ücret zammı öncesi kritik zirve",
   "kastamonuda heyelan 50 metrelik yol çöktü ulaşım durduruldu",
-  "tarımsal destek ödemeleri hesaplara aktarılacak"
+  "tarımsal destek ödemeleri hesaplara aktarılacak",
+  "abden made in eu kararı",
+  "rus uzman ukraynanın lojistik çöküşü rusyanın ilerleyişini 15 kat hızlandırdı"
  ]
 }
