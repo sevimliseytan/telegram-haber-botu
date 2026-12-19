@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/dunya-ligleri/haber/3685817-en-nesyrinin-23-dakikalik-sovu-galibiyeti-getirdi",
-   "https://www.haber7.com/guncel/haber/3685816-iddeften-arnavutlukta-anlamli-organizasyon-140-cocuk-sunnet-edildi",
    "https://www.haber7.com/dunya/haber/3685818-birlesmis-milletlerden-son-dakika-israil-karari",
    "https://www.haber7.com/siyaset/haber/3685819-cumhurbaskani-erdogandan-hazreti-mevlananin-753-vuslat-yil-donumu-mesaji",
    "https://ekonomi.haber7.com/ekonomi/haber/3685821-cevdet-yilmazdan-tbmmde-emekli-mesaji-iyilestirmeleri-yeterli-bulmuyoruz",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686257-bitcoin-yatirimcisina-kotu-haber-200-bin-dolarlik-tahmin-100-bin-dolara-indirildi",
    "https://www.haber7.com/guncel/haber/3686259-muglada-42-buyuklugunde-deprem",
    "https://ekonomi.haber7.com/ekonomi/haber/3686258-kredi-karti-borcu-olan-herkesi-ilgilendiriyor-yapilandirmada-bu-hatayi-yapan-yandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686260-6g-masasinda-turk-imzasi-turkcell-222-dokumanin-ucte-birinde-lider-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686260-6g-masasinda-turk-imzasi-turkcell-222-dokumanin-ucte-birinde-lider-oldu",
+   "https://spor.haber7.com/besiktas/haber/3686262-son-dakika-resmen-aciklandi-besiktas-borca-batti",
+   "https://www.haber7.com/3sayfa/haber/3686261-odun-toplamak-icin-gitti-ucurumdan-dusup-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2226,7 +2226,6 @@
    "https://www.mynet.com/magazin/cemre-baysel-pes-pese-paylasti-dogal-guzel-130100609292"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html",
    "https://anlatilaninotesi.com.tr/20261212/3-bin-yillik-uyku-aliskanliklari-incelendi-kusursuz-uyuma-cabasi-uykusuzluga-neden-olabilir-1110987635.html",
    "https://anlatilaninotesi.com.tr/20261212/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-kral-istifayi-kabul-etti-1110988282.html",
    "https://anlatilaninotesi.com.tr/20261212/unlulere-yonelik-uyusturucu-sorusturmasinda-gozaltina-alinmisti-unlu-sunucu-murat-ceylanin-test-1110988614.html",
@@ -2725,7 +2724,8 @@
    "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html",
    "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html",
    "https://anlatilaninotesi.com.tr/20261219/petrol-tasima-maliyetleri-2027de-ne-olacak-1111117409.html",
-   "https://anlatilaninotesi.com.tr/20261219/vanda-sismik-bosluk-mercek-altinda-yikici-deprem-potansiyeline-dikkat-cekildi-1111134670.html"
+   "https://anlatilaninotesi.com.tr/20261219/vanda-sismik-bosluk-mercek-altinda-yikici-deprem-potansiyeline-dikkat-cekildi-1111134670.html",
+   "https://anlatilaninotesi.com.tr/20261219/tellere-asili-ayakkabilarin-altindan-otomobil-hirsizligi-cikti-1111134913.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2849,7 +2849,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaraydan amedspora görüşmeler başlıyor",
   "minibüs karşı şeride geçti 1 ölü 1 yaralı",
   "cumhurbaşkanı recep tayyip erdoğan g20 liderler zirvesinde konuşuyor",
   "erdoğan konuştu trump mukabele etti f35leriniz hazır çok çabuk alacaksınız bu uçakları",
@@ -4348,6 +4347,7 @@
   "6g masasında türk imzası turkcell 222 dokümanın üçte birinde lider oldu",
   "son dakika resmen açıklandı beşiktaş borca battı",
   "odun toplamak için gitti uçurumdan düşüp öldü",
-  "cemre baysel peş peşe paylaştı doğal güzel"
+  "cemre baysel peş peşe paylaştı doğal güzel",
+  "tellere asılı ayakkabıların altından otomobil hırsızlığı çıktı"
  ]
 }
