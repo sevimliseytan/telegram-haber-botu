@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685931-istanbuldan-yurt-disina-kaciracaklardi-havalimaninda-ele-gecirildiler",
    "https://ekonomi.haber7.com/ekonomi/haber/3685930-petrol-arama-faaliyetlerinde-yeni-hamle-tpaoya-5-yillik-ruhsat-cikti",
    "https://spor.haber7.com/super-lig/haber/3685932-cagdas-atanin-ilk-transferi-besiktastan-anlasma-saglandi",
    "https://www.haber7.com/dunya/haber/3685933-samda-tarihi-eve-donus-yaklasik-4-milyon-suriyeli-vatanina-dondu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/birinci-lig/haber/3686377-8-1lik-yenilgi-sonrasi-basin-toplantisini-terk-etti",
    "https://www.haber7.com/dunya/haber/3686378-italyada-gocmen-faciasi-19-kisi-oldu",
    "https://www.haber7.com/guncel/haber/3686379-otomobille-carpisan-motosikletin-16-yasindaki-surucusu-hayatini-kaybetti",
-   "https://www.haber7.com/siyaset/haber/3686380-yeni-parti-diyarbakir-milletvekili-sezgin-tanrikuluna-sert-cevap-haddine-degil"
+   "https://www.haber7.com/siyaset/haber/3686380-yeni-parti-diyarbakir-milletvekili-sezgin-tanrikuluna-sert-cevap-haddine-degil",
+   "https://www.haber7.com/guncel/haber/3686381-istanbul-valiligi-duyurdu-2-polis-gorevden-uzaklastirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2232,7 +2232,6 @@
    "https://www.mynet.com/magazin/dizisi-biter-bitmez-teklif-yagdi-aybuke-yilmaz-iddiali-diziye-girdi-130100609310"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/zelenskiy-trump-savasin-sona-ermesi-icin-rusyanin-zaferinden-baska-yol-gormuyor-1110991597.html",
    "https://anlatilaninotesi.com.tr/20261212/icisleri-bakani-ciftci-gorevine-iade-edilen-belediye-baskanlarina-iliskin-sorulari-yanitladi-1110991735.html",
    "https://anlatilaninotesi.com.tr/20261212/trump-zelenskiyden-baris-anlasmasi-yapmasini-istedim-1110991931.html",
    "https://anlatilaninotesi.com.tr/20261212/galatasaray-teknik-direktoru-buruk-aek-macinda-yaptiklarim-hataydi-1110992061.html",
@@ -2731,7 +2730,8 @@
    "https://anlatilaninotesi.com.tr/20261219/alman-siyasetci-frohnmaier-merz-ukraynada-barisin-onundeki-en-buyuk-engel-1111138914.html",
    "https://anlatilaninotesi.com.tr/20261219/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-son-10-yilin-ortalamasinin-iki-katina-1111139073.html",
    "https://anlatilaninotesi.com.tr/20261219/rusya-savunma-bakanligi-rubikon-birlikleri-ukrayna-ihalarini-lazer-sistemiyle-dusurdu-1111139261.html",
-   "https://anlatilaninotesi.com.tr/20261219/italya-aciklarinda-gocmen-botu-kayaliklara-carpti-olu-sayisi-19a-yukseldi-1111139459.html"
+   "https://anlatilaninotesi.com.tr/20261219/italya-aciklarinda-gocmen-botu-kayaliklara-carpti-olu-sayisi-19a-yukseldi-1111139459.html",
+   "https://anlatilaninotesi.com.tr/20261219/bati-basini-zalujniy-ilk-firsatta-zelenskiye-meydan-okumaya-hazirlaniyor-1111139671.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2855,8 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaşta dusan vlahovic rekorunu egale etti",
-  "lütuf değil zafer",
   "ito başkanı avdagiçten gelir vergisi çağrısı ilk üç dilim yükseltilmeli",
   "kaşif kozinoğlu soruşturmasında sıcak gelişme 2 oyuncu gözaltına alındı",
   "takside kredi kartına sıfır komisyon adımı",
@@ -4354,6 +4352,8 @@
   "81lik yenilgi sonrası basın toplantısını terk etti",
   "italyada göçmen faciası 19 kişi öldü",
   "otomobille çarpışan motosikletin 16 yaşındaki sürücüsü hayatını kaybetti",
-  "yeni parti diyarbakır milletvekili sezgin tanrıkuluna sert cevap haddine değil"
+  "yeni parti diyarbakır milletvekili sezgin tanrıkuluna sert cevap haddine değil",
+  "istanbul valiliği duyurdu 2 polis görevden uzaklaştırıldı",
+  "batı basını zalujnıy ilk fırsatta zelenskiye meydan okumaya hazırlanıyor"
  ]
 }
