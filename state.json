@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685916-kredi-kartiyla-odemede-yeni-donem-4-farkli-secenek-sunulacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685918-borsa-gune-yukselisle-basladi",
    "https://spor.haber7.com/fenerbahce/haber/3685917-fenerbahcede-yaprak-dokumu-tam-7-ismin-bileti-kesildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685889-eft-fast-ve-havale-ucretlerine-yuzde-21-zam-iste-yeni-fiyatlar",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3686363-galatasaray-alanyaspor-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686364-9-ilde-yasa-disi-ureme-hucresi-ticareti-44-supheli-3-tutuklama",
    "https://spor.haber7.com/birinci-lig/haber/3686365-tff-1-ligde-8-1lik-tarihi-skor-hikmet-karamanin-takimi-gozunu-super-lige-dikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686366-enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686366-enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu",
+   "https://spor.haber7.com/super-lig/haber/3686367-ilhan-paluttan-galibiyet-yorumu-iyi-degiliz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2232,7 +2232,6 @@
    "https://www.mynet.com/magazin/dizisi-biter-bitmez-teklif-yagdi-aybuke-yilmaz-iddiali-diziye-girdi-130100609310"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/burnham-ingilterenin-rusyayla-savasa-hazirlanip-hazirlanmadigi-sorusuna-dogrudan-yanit-vermedi-1110990465.html",
    "https://anlatilaninotesi.com.tr/20261212/bati-basini-trump-zelenskiyden-putinle-gorusmek-uzere-moskovaya-gitmesini-istedi-1110990948.html",
    "https://anlatilaninotesi.com.tr/20261212/hazine-ve-maliye-bakani-simsek-yillik-enflasyonu-sinirli-da-olsa-dusuren-birkac-ulkeden-biriyiz-1110991292.html",
    "https://anlatilaninotesi.com.tr/20261212/zelenskiy-trump-savasin-sona-ermesi-icin-rusyanin-zaferinden-baska-yol-gormuyor-1110991597.html",
@@ -2731,7 +2730,8 @@
    "https://anlatilaninotesi.com.tr/20261219/saturnun-uydusu-titanda-yasamin-olusumuna-isik-tutabilecek-molekul-tespit-edildi-1111138113.html",
    "https://anlatilaninotesi.com.tr/20261219/bati-basini-avrupa-istihbarati-rusyayla-gerilimin-tirmanmasindan-endiseli-1111138341.html",
    "https://anlatilaninotesi.com.tr/20261219/rihanna-evine-duzenlenen-silahli-saldiriyi-anlatti-ruhum-bedenimden-cikti-1111138649.html",
-   "https://anlatilaninotesi.com.tr/20261219/alman-siyasetci-frohnmaier-merz-ukraynada-barisin-onundeki-en-buyuk-engel-1111138914.html"
+   "https://anlatilaninotesi.com.tr/20261219/alman-siyasetci-frohnmaier-merz-ukraynada-barisin-onundeki-en-buyuk-engel-1111138914.html",
+   "https://anlatilaninotesi.com.tr/20261219/el-ninonun-etkisiyle-atmosferdeki-karbondioksit-artis-hizi-son-10-yilin-ortalamasinin-iki-katina-1111139073.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2855,8 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "manisa büyükşehir belediyesinde 18 milyarlık rant iddiası ve aykut erdoğdu detayı",
-  "uzman isim uyardı çocukluk çağındaki obezite sirozun zeminini hazırlıyor",
   "palandökenden rekor türkiyedeki en yüksek kar kalınlıkları belli oldu",
   "miamide zirve diplomasi pekinwashington hattında ne konuşuldu",
   "trafik sigortasına güvenenler dikkat kaza anında ortada kalabilirsiniz",
@@ -4354,6 +4352,8 @@
   "9 ilde yasa dışı üreme hücresi ticareti 44 şüpheli 3 tutuklama",
   "tff 1 ligde 81lik tarihi skor hikmet karamanın takımı gözünü süper lige dikti",
   "enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-  "alman siyasetçi frohnmaier merz ukraynada barışın önündeki en büyük engel"
+  "alman siyasetçi frohnmaier merz ukraynada barışın önündeki en büyük engel",
+  "ilhan paluttan galibiyet yorumu iyi değiliz",
+  "el ninonun etkisiyle atmosferdeki karbondioksit artış hızı son 10 yılın ortalamasının iki katına çıktı"
  ]
 }
