@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685727-izmirde-iscilerin-kaldigi-konteynerde-yangin-cikti",
-   "https://www.haber7.com/guncel/haber/3685726-3-yasindaki-elif-mavinin-hayatini-kaybettigi-kazada-karar-cikti",
    "https://www.haber7.com/guncel/haber/3685728-maslakta-korkunc-kaza-biri-takla-atti-digerinin-motoru-yola-firladi",
    "https://www.haber7.com/yasam/haber/3685730-hakkaride-minibusun-altinda-kalan-anne-konustu-kizimin-cigliklari-aklimdan-cikmiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685729-milyonlarca-motosiklet-sahibine-1-ocak-uyarasi-zorunlu-oluyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3686172-yeni-harita-yayimlandi-meteorolojiden-kuvvetli-ruzgar-ve-saganak-uyarisi",
    "https://www.haber7.com/dunya/haber/3686173-cin-yaogan-sinifi-yer-gozlem-uydusunu-firlatti",
    "https://www.haber7.com/guncel/haber/3686174-israilin-yiktigi-tarihi-kemaliye-medresesinin-duvari-egitim-cadirlarinin-uzerine-coktu",
-   "https://www.haber7.com/guncel/haber/3686175-anthropicin-piyasa-degeri-2-trilyon-dolari-asti"
+   "https://www.haber7.com/guncel/haber/3686175-anthropicin-piyasa-degeri-2-trilyon-dolari-asti",
+   "https://www.haber7.com/egitim/haber/3686176-e-yds-bugun-yapilacak",
+   "https://www.haber7.com/guncel/haber/3686177-arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2214,7 +2214,8 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-ve-kivanc-tatlitug-doyasiya-eglendi-birlikte-halay-cektiler-130100609232",
    "https://www.mynet.com/magazin/zuhal-topal-yemekteyiz-e-devam-edemedi-hastaligi-nuksetti-130100609235",
    "https://www.mynet.com/magazin/derya-ulug-ile-asil-gok-un-balayi-rotasi-belli-oldu-miami-den-romantik-kareler-130100609238",
-   "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241"
+   "https://www.mynet.com/magazin/sevcan-orhan-belediye-baskani-nisanlisini-ozledi-200-gundur-tutuklu-130100609241",
+   "https://www.mynet.com/magazin/kanli-nigar-da-kriz-cikti-hulya-avsar-ayrildi-murat-dalkilic-tepki-gosterdi-130100609253"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261212/mhp-lideri-bahceli-bir-partinin-genel-baskaninin-dokunulmazliginin-kaldirilmasini-dogru-bulmam--1110985361.html",
@@ -2840,8 +2841,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda en pahalı mezar yerinin 670 bin liraya yükseltilmesi istendi",
-  "15 temmuzda hain talimatı veren generalden akılalmaz pişkinlik zaman aşımı yok mu",
   "sergen yalçın a milli takımdaki tek sorunu açıkladı",
   "park halindeki tıra çarpan otomobilde 4 kişi yaşamını yitirdi",
   "işgalin yeni komutanı 18 ay verdi eisenkottan hamas mesajı",
@@ -4339,6 +4338,8 @@
   "çin yaogan sınıfı yer gözlem uydusunu fırlattı",
   "israilin yıktığı tarihi kemaliye medresesinin duvarı eğitim çadırlarının üzerine çöktü",
   "anthropicin piyasa değeri 2 trilyon doları aştı",
-  "eyds bugün yapılacak"
+  "eyds bugün yapılacak",
+  "araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
+  "kanlı nigarda kriz çıktı hülya avşar ayrıldı murat dalkılıç tepki gösterdi"
  ]
 }
