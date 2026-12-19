@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3685806-sis-nedeniyle-ertelenmisti-1-lig-macinda-puanlar-paylasildi",
-   "https://ekonomi.haber7.com/turizm/haber/3685805-birlesmis-milletler-dunya-turizm-orgutu-tescilledi-turkiye-dunya-dorduncusu",
-   "https://www.haber7.com/siyaset/haber/3685807-eskisehir-turkiyenin-en-pahali-ulasimina-sahip-sehri-oldu-unluceden-yuzde-25-zam",
-   "https://www.haber7.com/siyaset/haber/3685808-tbmm-baskani-kurtulmustan-gannusi-tepkisi-muebbet-hapis-karari-dogru-degil",
-   "https://spor.haber7.com/spor/haber/3685809-bursali-yuzuculerden-biri-altin-toplam-uc-madalya",
-   "https://www.haber7.com/dunya/haber/3685791-hindistanda-dagdan-kopan-dev-kayalar-araclari-pert-etti",
-   "https://www.haber7.com/saglik/haber/3685810-bakan-memisoglu-korkutan-veriyi-acikladi-turkiyede-sigaraya-baslama-yasi-dustu",
-   "https://www.haber7.com/kultur/haber/3685811-yildiz-holding-anadolunun-nakis-gelenegini-bir-ilmek-bin-zarafet-ile-gelecege-tasiyor",
    "https://www.haber7.com/kultur/haber/3685813-turk-edebiyatinin-bilinen-ilk-sehrengizi-rumkaleyi-anlatiyor",
    "https://spor.haber7.com/super-lig/haber/3685812-mhk-baskani-taylor-dev-mactaki-kararlari-yorumladi",
    "https://www.haber7.com/konya/3685814-baskan-altay-turkiyeye-ornek-olan-cevreci-aileyi-tas-binada-agirladi",
@@ -1391,7 +1383,15 @@
    "https://www.haber7.com/dunya/haber/3686248-alman-cumhurbaskanligina-turk-aday",
    "https://www.haber7.com/guncel/haber/3686245-tellere-asilan-ayakkabilarin-sirri-cozuldu-istanbulda-pes-artik-dedirten-isaretlesme",
    "https://spor.haber7.com/fenerbahce/haber/3686247-omer-urundul-emre-belozoglunun-greenwood-tercihine-isyan-etti-inanilir-gibi-degil",
-   "https://www.haber7.com/dunya/haber/3686249-bakin-gelin-ne-istedi-mehir-talebini-duyan-damat-nikahi-terk-etti"
+   "https://www.haber7.com/dunya/haber/3686249-bakin-gelin-ne-istedi-mehir-talebini-duyan-damat-nikahi-terk-etti",
+   "https://www.haber7.com/guncel/haber/3686251-vatandaslar-g20-liderler-zirvesindeki-diplomatik-kazanimlara-cimer-yoluyla-tesekkur-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686250-turistik-dogu-ekspresi-seferleri-basliyor-2026-2027-kis-sezonunun-tarihi-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3686253-bakan-ciftci-2-bin-763-kontrol-noktasi-kapatildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686252-plastik-poset-satis-fiyati-1-lira-30-kurus-olarak-guncellendi",
+   "https://spor.haber7.com/galatasaray/haber/3686254-galatasarayda-sok-ayrilik-isil-alben-donemi-sona-erdi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685673-youtube-shorts-ile-para-kazanma-donemi-2026-iste-guncel-sartlar-ve-izlenme-basina-kazanc",
+   "https://www.haber7.com/guncel/haber/3686255-sehit-ogretmenin-doktor-kardesinden-sehit-annesine-duygulandiran-not",
+   "https://www.haber7.com/dunya/haber/3686256-abdli-emekli-albay-macgregor-israilin-turkiyeye-saldirmasi-icin-aptal-olmasi-lazim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2224,7 +2224,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-serveti-merak-ediliyor-doviz-hesaplari-ve-90-milyon-tl-detayi-130100609286"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html",
    "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html",
    "https://anlatilaninotesi.com.tr/20261212/3-bin-yillik-uyku-aliskanliklari-incelendi-kusursuz-uyuma-cabasi-uykusuzluga-neden-olabilir-1110987635.html",
    "https://anlatilaninotesi.com.tr/20261212/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-kral-istifayi-kabul-etti-1110988282.html",
@@ -2723,7 +2722,8 @@
    "https://anlatilaninotesi.com.tr/20261219/rus-ordusundan-gece-bombardimani-ukraynadaki-enerji-tesisleri-vuruldu-1111133658.html",
    "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html",
    "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html",
-   "https://anlatilaninotesi.com.tr/20261219/petrol-tasima-maliyetleri-2027de-ne-olacak-1111117409.html"
+   "https://anlatilaninotesi.com.tr/20261219/petrol-tasima-maliyetleri-2027de-ne-olacak-1111117409.html",
+   "https://anlatilaninotesi.com.tr/20261219/vanda-sismik-bosluk-mercek-altinda-yikici-deprem-potansiyeline-dikkat-cekildi-1111134670.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2847,8 +2847,6 @@
   ]
  },
  "recent_titles": [
-  "türk dünyasını birbirine bağlayacak hat başkan erdoğan trump ve 4 lider imzayı atıyor",
-  "ahmet türkten ziyarete gelen yeni parti lideri özgür özel tepki",
   "rusya ve ukrayna kapsamlı esir takasının ilk aşamasını gerçekleştirdi",
   "trump rotası anlaşması için imzalar atılıyor abd başkanı erdoğan çok yardımcı oldu",
   "galatasaraylı yıldız futbolcu victor osimhen son noktayı koydu",
@@ -4346,6 +4344,8 @@
   "bakan çiftçi 2 bin 763 kontrol noktası kapatıldı",
   "plastik poşet satış fiyatı 1 lira 30 kuruş olarak güncellendi",
   "galatasarayda şok ayrılık işıl alben dönemi sona erdi",
-  "şehit öğretmenin doktor kardeşinden şehit annesine duygulandıran not"
+  "şehit öğretmenin doktor kardeşinden şehit annesine duygulandıran not",
+  "abdli emekli albay macgregor israilin türkiyeye saldırması için aptal olması lazım",
+  "vanda sismik boşluk mercek altında yıkıcı deprem potansiyeline dikkat çekildi"
  ]
 }
