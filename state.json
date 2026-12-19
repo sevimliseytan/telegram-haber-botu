@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3685826-ak-partili-canbeyden-muhalefete-g20-yaniti-g20de-turkiye-etkisini-kabul-edelim",
-   "https://www.haber7.com/guncel/haber/3685773-yilin-890-firarisi-geldi-kerem-akarsu-italyadan-turkiyeye-iade-edildi",
-   "https://spor.haber7.com/fenerbahce/haber/3685825-super-lig-devinden-breno-bidon-hamlesi",
-   "https://spor.haber7.com/besiktas/haber/3685828-milli-yildiz-besiktas-icin-tum-teklifleri-reddetti",
-   "https://www.haber7.com/teknoloji/haber/3685827-bakan-kacir-ciddede-kaustu-ziyaret-etti-iki-ulke-arasinda-teknoloji-is-birligi",
    "https://spor.haber7.com/uefa-konferans-ligi/haber/3685829-kizilyildiz-trabzonspor-ilk-11ler-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685830-aymden-kripto-piyasasinda-kritik-karar-spknin-bazi-yetkileri-iptal-edildi",
    "https://www.haber7.com/guncel/haber/3685831-unlu-sunucu-gozaltina-alindi",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/dunya/haber/3686268-gazzede-donduran-kabus-1-aylik-bebek-can-verdi",
    "https://www.haber7.com/siyaset/haber/3686267-150-yillik-anayasal-birikim-yeni-anayasa-calismalarina-isik-tutacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3686269-roketsandan-kuresel-govde-gosterisi-100den-fazla-ulkeye-ihracat-3-bin-tedarikci",
-   "https://spor.haber7.com/besiktas/haber/3686266-serdal-adalidan-rakiplere-ve-hakemlere-dikkat-ceken-mesaj-ligin-tepesinde-olabilirdik"
+   "https://spor.haber7.com/besiktas/haber/3686266-serdal-adalidan-rakiplere-ve-hakemlere-dikkat-ceken-mesaj-ligin-tepesinde-olabilirdik",
+   "https://spor.haber7.com/spor/haber/3686270-canli-yayinda-cileden-cikti-serdar-adalidan-kes-sesini-cikisi",
+   "https://www.haber7.com/teknoloji/haber/3686271-veri-artik-disari-cikmiyor-yerli-yapay-zeka-bilgede-yabanci-kaynaga-kapi-kapali",
+   "https://www.haber7.com/seyahat/haber/3686273-kar-yagisiyla-guzelligi-ikiye-katlandi-bursadaki-selale-hayran-birakti",
+   "https://www.haber7.com/saglik/haber/3686272-anne-karninda-tespit-edildi-3-aylik-bebege-robotik-ameliyat-yapildi",
+   "https://www.haber7.com/dunya/haber/3686274-15-milyar-insan-kullaniyor-israil-acigini-bulup-uygulamaya-sizdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2849,7 +2849,6 @@
   ]
  },
  "recent_titles": [
-  "orkun kökçüden sergen yalçın sözleri başaracağımıza eminim",
   "erdoğan konuştu trump mukabele etti s400 sorunu çözüldü f35ler hazır",
   "eisenkot netanyahu döneminin özel kalem müdürünü görevden aldı",
   "mustafa hoş kasım ayında yaşamını yitiren 175 işçinin isimlerini dakikalarca tek tek saydı",
@@ -4348,6 +4347,7 @@
   "veri artık dışarı çıkmıyor yerli yapay zekâ bilgede yabancı kaynağa kapı kapalı",
   "kar yağışıyla güzelliği ikiye katlandı bursadaki şelale hayran bıraktı",
   "anne karnında tespit edildi 3 aylık bebeğe robotik ameliyat yapıldı",
-  "erzurum eksi 23 derecede buz kesti araçlar çalışmadı"
+  "erzurum eksi 23 derecede buz kesti araçlar çalışmadı",
+  "15 milyar insan kullanıyor israil açığını bulup uygulamaya sızdı"
  ]
 }
