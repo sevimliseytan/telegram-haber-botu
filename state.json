@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685870-ev-is-yeri-ve-arsa-sahiplerini-ilgilendiriyor-gercek-deger-donemi-basliyor",
-   "https://www.haber7.com/dunya/haber/3685871-meclite-kavga-cikti-eski-basbakan-vekile-tokat-atti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685872-piyasalar-hareketli-surpriz-sonrasi-altinda-art-arda-kayiplar-petrol-ucusa-gecti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685873-japonyadan-faiz-larari-31-yilin-en-yuksek-seviyesine-cikardi",
    "https://www.haber7.com/guncel/haber/3685874-cagla-tugaltay-cinayeti-dosyasinda-yeni-gelisme-savcilara-feto-incelemesi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3686323-japonyadan-8-buyuklugunde-deprem-uyarisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686324-yabanci-sermayeli-sirketler-turkiyede-144-milyon-kisiye-is-verdi",
    "https://spor.haber7.com/trabzonspor/haber/3686325-trabzonsporda-paul-onuachu-defteri-kapaniyor-menajeri-masaya-oturdu",
-   "https://www.haber7.com/ulkede-bugun/haber/3686326-samsunda-8-ayda-ceza-ustune-ceza-yedi-makbuzlar-boyunu-asti"
+   "https://www.haber7.com/ulkede-bugun/haber/3686326-samsunda-8-ayda-ceza-ustune-ceza-yedi-makbuzlar-boyunu-asti",
+   "https://www.haber7.com/samsun/3686326-samsunda-8-ayda-ceza-ustune-ceza-yedi-makbuzlar-boyunu-asti",
+   "https://www.haber7.com/siyaset/haber/3686328-tbmmde-samimi-anlar-turkes-kardesler-baristi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2854,7 +2854,6 @@
   ]
  },
  "recent_titles": [
-  "çorum 2 asliye hukuk mahkemesi",
   "kütahya 2 sulh hukuk mahkemesi hakimliği",
   "erzincan 1 sulh hukuk mahkemesi hakimliği",
   "büyükçekmece icra dairesi müdürlüğü",
@@ -4353,6 +4352,7 @@
   "japonyadan 8 büyüklüğünde deprem uyarısı",
   "yabancı sermayeli şirketler türkiyede 144 milyon kişiye iş verdi",
   "trabzonsporda paul onuachu defteri kapanıyor menajeri masaya oturdu",
-  "samsunda 8 ayda ceza üstüne ceza yedi makbuzlar boyunu aştı"
+  "samsunda 8 ayda ceza üstüne ceza yedi makbuzlar boyunu aştı",
+  "tbmmde samimi anlar türkeş kardeşler barıştı"
  ]
 }
