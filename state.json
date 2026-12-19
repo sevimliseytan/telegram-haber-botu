@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685945-eskisehirde-pes-dedirten-olay-carpip-kacti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685944-ankarada-made-in-eu-toplantisi-ab-buyukelcileri-de-masada",
    "https://www.haber7.com/guncel/haber/3685947-golede-sicaklik-eksi-269-dereceyi-gordu",
    "https://www.haber7.com/guncel/haber/3685945-eskisehirde-pes-dedirten-olay-carpip-kacti-yarali-yasam-savasi-veriyor",
    "https://spor.haber7.com/galatasaray/haber/3685949-galatasarayda-transfer-plani-degisti-hedefte-eski-trabzonsporlu-var",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3686388-haalandi-durduramadilar-hull-city-manchester-deplasmanindan-cikamadi",
    "https://www.haber7.com/guncel/haber/3686389-ekmegin-icinden-poset-parcasi-cikti",
    "https://www.haber7.com/guncel/haber/3686390-bakan-fidan-buyukelciler-konferansi-genel-degerlendirme-toplantisina-katildi",
-   "https://spor.haber7.com/galatasaray/haber/3686391-okan-buruktan-puan-kaybi-sonrasi-aciklama-dusunmuyorduk"
+   "https://spor.haber7.com/galatasaray/haber/3686391-okan-buruktan-puan-kaybi-sonrasi-aciklama-dusunmuyorduk",
+   "https://www.haber7.com/siyaset/haber/3686392-kursuye-diploma-ekrem-imamoglu-yazili-pankartla-cikti-tansiyon-yukseldi",
+   "https://spor.haber7.com/birinci-lig/haber/3686393-istanbulda-geriden-gelerek-3-puani-aldilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2232,7 +2232,6 @@
    "https://www.mynet.com/magazin/dizisi-biter-bitmez-teklif-yagdi-aybuke-yilmaz-iddiali-diziye-girdi-130100609310"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/rusya-disisleri-abnin-arktik-stratejisi-rusyaya-karsi-catismaci-nitelikte-1110992277.html",
    "https://anlatilaninotesi.com.tr/20261212/disisleri-bakani-fidan-ege-ve-dogu-akdenizde-turkiyenin-hak-ve-menfaatlerini-korumak-konusunda-da-o-1110992799.html",
    "https://anlatilaninotesi.com.tr/20261213/rusyanin-yeni-guzellik-kralicesi-belli-oldu-tacin-sahibi-viktoriya-rojinskaya-1110993449.html",
    "https://anlatilaninotesi.com.tr/20261213/ukrayna-enerji-bakani-smigal-ukrayna-nukleer-uretim-stratejisini-gelistirmeye-calisiyor-1110993665.html",
@@ -2731,7 +2730,8 @@
    "https://anlatilaninotesi.com.tr/20261219/bati-basini-zalujniy-ilk-firsatta-zelenskiye-meydan-okumaya-hazirlaniyor-1111139671.html",
    "https://anlatilaninotesi.com.tr/20261219/nato-yetkilisinden-buyuk-sirketlere-savasa-hazirlanin-cagrisi-1111139849.html",
    "https://anlatilaninotesi.com.tr/20261219/buyukelci-versinin-karlov-cinayeti-davasini-takip-etmeyi-surdurecegiz-1111139985.html",
-   "https://anlatilaninotesi.com.tr/20261219/bilim-insanlari-zaman-algisini-etkileyen-beyin-kimyasalini-belirledi-1111140138.html"
+   "https://anlatilaninotesi.com.tr/20261219/bilim-insanlari-zaman-algisini-etkileyen-beyin-kimyasalini-belirledi-1111140138.html",
+   "https://anlatilaninotesi.com.tr/20261219/cinde-11-yil-sonra-ilk-mers-vakalari-goruldu-1-kisi-hayatini-kaybetti-1111140347.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2855,7 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "erdoğan açıklayacak s400lerin rotası değişiyor",
   "openai ve microsofta dava açmıştı new york times googlea izin verdi",
   "spk serbest özel fonlara şirket sermayesinde yüzde 10 üst sınırı getirdi",
   "tcmb kredi ve kmh limit büyümesine dayalı zorunlu karşılık uygulamalarının süresini uzattı",
@@ -4354,6 +4353,7 @@
   "bakan fidan büyükelçiler konferansı genel değerlendirme toplantısına katıldı",
   "okan buruktan puan kaybı sonrası açıklama düşünmüyorduk",
   "kürsüye diploma ekrem imamoğlu yazılı pankartla çıktı tansiyon yükseldi",
-  "istanbulda geriden gelerek 3 puanı aldılar"
+  "istanbulda geriden gelerek 3 puanı aldılar",
+  "çinde 11 yıl sonra ilk mers vakaları görüldü 1 kişi hayatını kaybetti"
  ]
 }
