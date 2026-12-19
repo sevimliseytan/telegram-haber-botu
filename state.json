@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3685799-idman-oncesi-kuleye-tirmandi-kendini-yakmakla-tehdit-etti",
-   "https://spor.haber7.com/galatasaray/haber/3685800-galatasarayli-futbolcularin-kan-tahlilleri-yapildi",
-   "https://www.haber7.com/guncel/haber/3685801-bardakci-numan-bey-turk-devlet-adamlarinin-yerine-getirmeye-cekindikleri-bir-isi-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685802-avrupaya-made-in-eu-cagrisi-yanlistan-suratle-donulmesini-umit-ediyoruz",
    "https://spor.haber7.com/super-lig/haber/3685803-corum-fknin-iki-teknik-direktor-adayi-fenerbahce-ve-trabzonsporun-eski-hocalari",
    "https://www.haber7.com/guncel/haber/3685804-45-kiloluk-sirt-cantasiyla-mekkeye-yuruyen-alman-aktor-suriye-sinirinda-yardim-bekliyor",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/seyahat/haber/3686243-kalabalik-gitti-denizin-rengi-degisti-kizkalesinin-kis-guzelligi-buyuledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686244-ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek",
    "https://www.haber7.com/kars/3686222-karsta-ikram-edilen-bir-durumle-basladi-iyilik-hareketine-donustu",
-   "https://www.haber7.com/guncel/haber/3686245-tellere-asilan-ayakkabilarin-sirrini-cozuldu-istanbulda-pes-artik-dedirten-isaretlesme"
+   "https://www.haber7.com/guncel/haber/3686245-tellere-asilan-ayakkabilarin-sirrini-cozuldu-istanbulda-pes-artik-dedirten-isaretlesme",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor",
+   "https://spor.haber7.com/fenerbahce/haber/3686247-omer-urundul-emre-belozoglunun-greenwood-tercihine-isyan-etti-nasil-oluyor-da",
+   "https://www.haber7.com/dunya/haber/3686248-alman-cumhurbaskanligina-turk-aday"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2224,7 +2224,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-serveti-merak-ediliyor-doviz-hesaplari-ve-90-milyon-tl-detayi-130100609286"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html",
    "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html",
    "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html",
    "https://anlatilaninotesi.com.tr/20261212/3-bin-yillik-uyku-aliskanliklari-incelendi-kusursuz-uyuma-cabasi-uykusuzluga-neden-olabilir-1110987635.html",
@@ -2723,7 +2722,8 @@
    "https://anlatilaninotesi.com.tr/20261219/meteoroloji-ve-akomdan-istanbul-icin-yeni-uyari-sali-gunune-dikkat-1111133400.html",
    "https://anlatilaninotesi.com.tr/20261219/rus-ordusundan-gece-bombardimani-ukraynadaki-enerji-tesisleri-vuruldu-1111133658.html",
    "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html",
-   "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html"
+   "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html",
+   "https://anlatilaninotesi.com.tr/20261219/petrol-tasima-maliyetleri-2027de-ne-olacak-1111117409.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2847,8 +2847,6 @@
   ]
  },
  "recent_titles": [
-  "konya büyükşehir iklimi uygun ilçelerde antep fıstığı üretimini destekliyor",
-  "konyada mevlâna haftasına özel manevi şölen",
   "gaziantepte engelleri sahnede aştılar performansları ayakta alkışlandı",
   "komekten kadın emeğini dünyaya taşıyacak hamle 2 çalıştay başladı",
   "doktorun haklı isyanı görenlerin yüzünü güldürdü",
@@ -4346,6 +4344,8 @@
   "tellere asılan ayakkabıların sırrını çözüldü istanbulda pes artık dedirten işaretleşme",
   "araç sahipleri dikkat motorine zam geliyor",
   "ömer üründül emre belözoğlunun greenwood tercihine isyan etti nasıl oluyor da",
-  "kadir inanırın serveti merak ediliyor döviz hesapları ve 90 milyon tl detayı"
+  "kadir inanırın serveti merak ediliyor döviz hesapları ve 90 milyon tl detayı",
+  "alman cumhurbaşkanlığına türk aday",
+  "petrol taşıma maliyetleri 2027de ne olacak"
  ]
 }
