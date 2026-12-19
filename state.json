@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3685714-turk-hava-kuvvetlerini-gelistirmek-icin-yeni-adim-f-16-block-70ler-alinabilir",
-   "https://spor.haber7.com/galatasaray/haber/3685792-mourinho-istemis-ama-alamamisti-trabzonsporun-eski-golcusu-galatasaray-yolunda",
-   "https://spor.haber7.com/besiktas/haber/3685794-serdal-adali-devreye-girdi-kartaldan-yeni-quaresma-icin-dev-butce",
-   "https://www.haber7.com/dunya/haber/3685795-75-ulkeden-son-dakika-israil-duyurusu-suriye-icin-harekete-gecildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685672-resmi-gazetede-yayimlandi-aymden-milyonlari-ilgilendiren-hisseli-arazi-karari",
    "https://www.haber7.com/dunya/haber/3685795-75-ulkeden-son-dakika-israil-ve-suriye-duyurusu-resmen-ilan-ettiler",
    "https://ekonomi.haber7.com/ekonomi/haber/3685593-borsa-gunu-yukselisle-tamamladi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3686232-abdli-siyasetci-israil-icin-artik-amerikan-kani-akmasin",
    "https://www.haber7.com/guncel/haber/3686234-turkiyenin-en-soguk-bolgesi-termometreler-eksi-32ye-dayandi",
    "https://spor.haber7.com/fenerbahce/haber/3686236-bulent-timurlenkten-fenerbahceye-sampiyonluk-uyarisi",
-   "https://www.haber7.com/saglik/haber/3686239-izmirde-ilginc-vaka-8-aylik-hamileyken-kor-oldu"
+   "https://www.haber7.com/saglik/haber/3686239-izmirde-ilginc-vaka-8-aylik-hamileyken-kor-oldu",
+   "https://www.haber7.com/izmir/3686239-izmirde-ilginc-vaka-8-aylik-hamileyken-kor-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686238-tcmb-2027-takvimini-acikladi-faiz-kararlari-icin-8-kritik-toplanti-yapilacak",
+   "https://www.haber7.com/guncel/haber/3686237-icisleri-bakanligi-duyurdu-kirmizi-bultenle-aranan-lider-camgoz-turkiyeye-getiriliyor",
+   "https://www.haber7.com/dunya/haber/3686240-gazzede-yaptiklari-resimleri-paylasan-kardeslerin-instagram-hesabi-gerekcesiz-kapatildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2846,7 +2846,6 @@
   ]
  },
  "recent_titles": [
-  "98 yaşındaki ingiliz şınav çekme rekoru kırdı",
   "cumhurbaşkanı erdoğandan dünya türk dili ailesi günü mesajı",
   "abdde üretici fiyatları kasımda yıllık bazda beklentilerin altında arttı",
   "sudanlı uzman şoygunun girişimi uluslararası yardım sisteminde dengeyi yeniden sağlayabilir",
@@ -4345,6 +4344,7 @@
   "bülent timurlenkten fenerbahçeye şampiyonluk uyarısı",
   "izmirde ilginç vaka 8 aylık hamileyken kör oldu",
   "tcmb 2027 takvimini açıkladı faiz kararları için 8 kritik toplantı yapılacak",
-  "içişleri bakanlığı duyurdu kırmızı bültenle aranan lider camgöz türkiyeye getiriliyor"
+  "içişleri bakanlığı duyurdu kırmızı bültenle aranan lider camgöz türkiyeye getiriliyor",
+  "gazzede yaptıkları resimleri paylaşan kardeşlerin instagram hesabı gerekçesiz kapatıldı"
  ]
 }
