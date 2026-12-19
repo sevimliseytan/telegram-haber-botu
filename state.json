@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685890-dolar-ve-euro-kac-tl-oldu-iste-guncel-fiyatlar",
-   "https://spor.haber7.com/galatasaray/haber/3685892-galatasaray-victor-osimhen-icin-harekete-geciyor-dava-acilacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3685894-gelir-idaresinin-tasra-teskilatinda-yeni-donem",
    "https://ekonomi.haber7.com/ekonomi/haber/3685893-made-in-eu-dayatmasina-avdagicten-sert-cikis-tek-tarafli-adimlarla-yok-sayamazsiniz",
    "https://www.haber7.com/yasam/haber/3685895-kadir-inanirin-serveti-belli-oldu-julide-kurala-bakin-neler-kaldi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/birinci-lig/haber/3686338-1-ligde-nefes-kesen-mac-901de-gelen-gol-ucunculuge-tasidi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686340-sanayiciye-34-milyon-tllik-enerji-destegi-2027-basvuru-sartlari-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686341-fabrikada-korkunc-olum-helezona-dustu",
-   "https://www.haber7.com/bursa/3686342-bursada-sosyal-belediyecilikte-yeni-donem"
+   "https://www.haber7.com/bursa/3686342-bursada-sosyal-belediyecilikte-yeni-donem",
+   "https://www.haber7.com/dunya/haber/3686343-sirplar-on-ayak-oldu-israilin-karanlik-sirketi-bosna-hersekte",
+   "https://www.haber7.com/dunya/haber/3686344-turkiyeden-yola-cikan-3-gemiye-saldiri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2232,7 +2232,6 @@
    "https://www.mynet.com/magazin/dizisi-biter-bitmez-teklif-yagdi-aybuke-yilmaz-iddiali-diziye-girdi-130100609310"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/ap-milletvekili-uhryk-von-der-leyen-ukrayna-ugruna-abnin-cikarlarina-ihanet-ediyor-1110989847.html",
    "https://anlatilaninotesi.com.tr/20261212/beyaz-saray-trump-g20-liderler-zirvesinde-cumhurbaskani-erdogan-ile-ikili-gorusme-yapacak-1110989962.html",
    "https://anlatilaninotesi.com.tr/20261212/yeni-zelandali-eski-bakan-robson-nato-feshedilmeli-ya-da-12-kurucu-uyesiyle-sinirlandirilmali-1110990126.html",
    "https://anlatilaninotesi.com.tr/20261212/iran-abdye-ait-mq-9-tipi-iha-dusurdugunu-duyurdu-dusurulen-iha-sayisi-59a-yukseldi-1110990278.html",
@@ -2731,7 +2730,8 @@
    "https://anlatilaninotesi.com.tr/20261219/arda-turana-hakeme-yonelik-sozleri-nedeniyle-men-ve-para-cezasi-1111137057.html",
    "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html",
    "https://anlatilaninotesi.com.tr/20261219/suikasta-ugrayan-rus-buyukelci-karlov-anildi-1111137311.html",
-   "https://anlatilaninotesi.com.tr/20261219/abdde-saglik-sistemi-tartismalarina-yol-acan-luigi-mangione-davasinda-karar--1111137832.html"
+   "https://anlatilaninotesi.com.tr/20261219/abdde-saglik-sistemi-tartismalarina-yol-acan-luigi-mangione-davasinda-karar--1111137832.html",
+   "https://anlatilaninotesi.com.tr/20261219/saturnun-uydusu-titanda-yasamin-olusumuna-isik-tutabilecek-molekul-tespit-edildi-1111138113.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2855,8 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçe tarfin hapoel tel avivi 7565 mağlup etti",
-  "peskov esir askerlerin akıbeti takas sürecindeki herkes için mutlak öncelik",
   "cumhurbaşkanı erdoğan g20 liderler zirvesinin ardından abdden ayrıldı",
   "trumptan son dakika açıklamaları",
   "tcmb kredi büyümesine bağlı zorunlu karşılık uygulamalarını uzattı",
@@ -4354,6 +4352,8 @@
   "sanayiciye 34 milyon tllik enerji desteği 2027 başvuru şartları belli oldu",
   "fabrikada korkunç ölüm helezona düştü",
   "bursada sosyal belediyecilikte yeni dönem",
-  "sırplar ön ayak oldu israilin karanlık şirketi bosnahersekte"
+  "sırplar ön ayak oldu israilin karanlık şirketi bosnahersekte",
+  "trabzonspora müjde salah geri döndü peki kocaelispor maçında oynayacak mı",
+  "satürnün uydusu titanda yaşamın oluşumuna ışık tutabilecek molekül tespit edildi"
  ]
 }
