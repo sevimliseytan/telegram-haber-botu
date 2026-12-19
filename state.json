@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685744-on-yargilara-aldirmadi-erkek-berberinde-ustaligini-konusturdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685749-cevre-bakanligi-498-personel-alacak-basvurular-basladi-iste-kadro-dagilimi",
-   "https://www.haber7.com/siyaset/haber/3685748-bbp-lideri-mustafa-destici-asgari-ucret-42-bin-lira-olsun",
    "https://www.haber7.com/dunya/haber/3685751-irandan-hurmuz-aciklamasi-abdye-ait-iha-dusuruldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685753-avrupa-merkez-bankasi-faiz-kararini-acikladi",
    "https://www.haber7.com/dunya/haber/3685752-gazzede-3-gunluk-yapisik-ikizler-hayatini-kaybetti",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/super-lig/haber/3686196-rams-parkta-iki-yildiz-yok-galatasaray-alanyaspor-muhtemel-11ler",
    "https://ekonomi.haber7.com/ekonomi/haber/3686197-is-hayatindan-yuvaya-aile-kurmak-ve-cocuk-buyutmek-engelsiz-bir-toplum-icin-iii",
    "https://www.haber7.com/seyahat/haber/3686199-palandoken-fark-atti-turkiyenin-kayak-merkezlerinde-kar-kalinliklari-aciklandi",
-   "https://www.haber7.com/guncel/haber/3686203-a101de-milyonluk-canta-dar-gelirlinin-marketinde-luksun-boylesi"
+   "https://www.haber7.com/guncel/haber/3686203-a101de-milyonluk-canta-dar-gelirlinin-marketinde-luksun-boylesi",
+   "https://www.haber7.com/teknoloji/haber/3686205-kaanda-heyecan-dorukta-gunler-kaldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686206-made-in-eu-krizi-buyuyor-bakan-bolat-acikladi-avrupada-250-bin-kisi-isini-kaybedebilir",
+   "https://www.haber7.com/guncel/haber/3686207-konya-sevginin-manevi-baskenti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2222,7 +2222,6 @@
    "https://www.mynet.com/magazin/o-ses-turkiye-yilbasi-ozel-in-konuklari-belli-oldu-kanallardan-izin-cikmadi-130100609277"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/rus-disisleri-bakan-yardimcisi-grusko-dunya-artik-hicbir-zaman-abnin-ya-da-natonun-yerkuresi-1110985843.html",
    "https://anlatilaninotesi.com.tr/20261212/bursa-ogrencileri-tasiyan-minibus-araclara-ve-duvara-carpti-cok-sayida-ogrenci-yarali-1110986090.html",
    "https://anlatilaninotesi.com.tr/20261212/yapay-zekanin-cozemedigi-3-buyuk-matematik-problemi-birini-cozene-1-milyon-dolar-verilecek-1110986459.html",
    "https://anlatilaninotesi.com.tr/20261212/sosyal-medyadan-bekir-bozdagin-hatirasina-hakaret-ettigi-iddia-edilen-bir-kisi-tutuklandi-1110986872.html",
@@ -2721,7 +2720,8 @@
    "https://anlatilaninotesi.com.tr/20261219/seccade-yakma-goruntuleri-gundem-olmustu-supheli-gozaltinda-1111132422.html",
    "https://anlatilaninotesi.com.tr/20261219/abdde-su-borusunun-patlamasi-sonucu-dev-obruk-olustu-4-bina-tahliye-edildi-1111132718.html",
    "https://anlatilaninotesi.com.tr/20261219/motorine-zam-geliyor-akaryakit-fiyatlari-degisecek-1111132861.html",
-   "https://anlatilaninotesi.com.tr/20261219/2-istanbulda-yeni-metro-hatti-bugun-aciliyor-13-kilometrelik-yol-21-dakika-surecek-1111133029.html"
+   "https://anlatilaninotesi.com.tr/20261219/2-istanbulda-yeni-metro-hatti-bugun-aciliyor-13-kilometrelik-yol-21-dakika-surecek-1111133029.html",
+   "https://anlatilaninotesi.com.tr/20261219/afad-duyurdu-mugla-aciklarinda-4-buyuklugunde-deprem-1111133282.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2845,9 +2845,6 @@
   ]
  },
  "recent_titles": [
-  "hakkaride şaşırtan doğa olayı sis tabakası şehri adeta çarşaf gibi kapladı",
-  "nowa gamesin yeni mmorpg oyunu awon online duyuruldu",
-  "galatasaraydan filistine tam destek duruşumuzun arkasındayız",
   "g20 zirvesini uzman isim haber7ye değerlendirdi türkiye abdnin gözünde vazgeçilmez",
   "atinada israil bağlantılı telekulak depremi hükümete derin devlet eleştirisi",
   "ateşkese rağmen lübnana saldırı düzenledi israilin asıl amacı ne",
@@ -4344,6 +4341,9 @@
   "o ses türkiye yılbaşı özelin konukları belli oldu kanallardan izin çıkmadı",
   "a101de milyonluk çanta dar gelirlinin marketinde lüksün böylesi",
   "kaanda heyecan dorukta günler kaldı",
-  "made in eu krizi büyüyor bakan bolat açıkladı avrupada 250 bin kişi işini kaybedebilir"
+  "made in eu krizi büyüyor bakan bolat açıkladı avrupada 250 bin kişi işini kaybedebilir",
+  "konya  sevginin manevi başkenti",
+  "2027 ssk ve bağkur emekli maaşı ne kadar olacak yüzde 949 cepte gözler 4 ocakta",
+  "afad duyurdu muğla açıklarında 4 büyüklüğünde deprem"
  ]
 }
