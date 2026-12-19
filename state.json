@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685781-adanada-bir-apartmanin-istinat-duvari-coktu",
-   "https://www.haber7.com/seyahat/haber/3685782-tasteatlas-acikladi-dunyanin-en-iyi-mutfaklari-listesinde-turkiyenin-yeri-belli-oldu",
-   "https://www.haber7.com/teknoloji/haber/3685783-gelecegin-rotasi-wired-future-summitte-cizildi",
    "https://www.haber7.com/guncel/haber/3685784-atasehirde-santiyedeki-isci-konteynerlerinde-yangin",
    "https://ekonomi.haber7.com/ekonomi/haber/3685785-ziraat-bankasindan-ihracatcilara-ozel-kart-bankkart-ihracat",
    "https://www.haber7.com/guncel/haber/3685784-atasehirde-korkutan-yangin-santiyedeki-isci-konteynerleri-alevlere-teslim",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3686221-cezayirli-kaleciden-insanlik-dersi-yarali-rakibe-mudahalesi-gundem-oldu",
    "https://www.haber7.com/ulkede-bugun/haber/3686222-karsta-ikram-edilen-bir-durumle-basladi-iyilik-hareketine-donustu",
    "https://www.haber7.com/guncel/haber/3686223-ihhdan-yemene-yardim-eli-taizdeki-okul-icin-yeni-destek-plani",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686225-sosyal-sermaye-ve-guvenin-tukenisi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686225-sosyal-sermaye-ve-guvenin-tukenisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686224-elektrik-ve-elektronik-ihracatinda-tarihi-rekor-ilk-kez-20-milyar-dolar-asildi",
+   "https://www.haber7.com/kultur/haber/3686226-turk-ve-arap-kulturleri-istanbul-universitesindeki-festivalde-bir-araya-geldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686227-googleda-deprem-uc-yillik-yonetici-aldatmacalarini-gizliyor-diyerek-kacti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2845,7 +2845,6 @@
   ]
  },
  "recent_titles": [
-  "metrobüs duraklarıyla ilgili iettden açıklama birleşecek mi kapanacak mı",
   "ukraynada insani yardım aracına fpv dron saldırısı",
   "şeyma subaşından cumhurbaşkanı erdoğan için çok konuşulacak yorum inanılmaz reis",
   "avukat su erdemden ahmet şıka yanıt soğuk cüzdanı ispatlarsan hibe etmeye hazırız",
@@ -4344,6 +4343,7 @@
   "ihhdan yemene yardım eli taizdeki okul için yeni destek planı",
   "sosyal sermaye ve güvenin tükenişi",
   "elektrik ve elektronik ihracatında tarihi rekor ilk kez 20 milyar dolar aşıldı",
-  "türk ve arap kültürleri istanbul üniversitesindeki festivalde bir araya geldi"
+  "türk ve arap kültürleri istanbul üniversitesindeki festivalde bir araya geldi",
+  "googleda deprem üç yıllık yönetici aldatmacalarını gizliyor diyerek kaçtı"
  ]
 }
