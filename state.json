@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3685823-mhpli-yucel-buluttan-vahdettin-tartismalarina-ders-gibi-sozler",
-   "https://www.haber7.com/egitim/haber/3685824-tiktok-akimlari-okullara-yayilirken-uzmanlar-uyardi-bazi-cocuklar-zorla-katiliyor",
-   "https://spor.haber7.com/fenerbahce/haber/3685825-super-lig-devinden-bidon-hamlesi",
    "https://www.haber7.com/siyaset/haber/3685826-ak-partili-canbeyden-muhalefete-g20-yaniti-g20de-turkiye-etkisini-kabul-edelim",
    "https://www.haber7.com/guncel/haber/3685773-yilin-890-firarisi-geldi-kerem-akarsu-italyadan-turkiyeye-iade-edildi",
    "https://spor.haber7.com/fenerbahce/haber/3685825-super-lig-devinden-breno-bidon-hamlesi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/ulkede-bugun/haber/3686264-serikte-dereye-dusen-murati-arama-calismalarinda-7nci-gun",
    "https://www.haber7.com/3sayfa/haber/3686265-ankarada-5-bin-110-litre-kacak-icki-ele-gecirildi-6-gozalti",
    "https://spor.haber7.com/besiktas/haber/3686266-besiktasta-hedef-buyudu-serdal-adali-avrupa-icin-tarih-verdi",
-   "https://www.haber7.com/dunya/haber/3686268-gazzede-donduran-kabus-1-aylik-bebek-can-verdi"
+   "https://www.haber7.com/dunya/haber/3686268-gazzede-donduran-kabus-1-aylik-bebek-can-verdi",
+   "https://www.haber7.com/siyaset/haber/3686267-150-yillik-anayasal-birikim-yeni-anayasa-calismalarina-isik-tutacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686269-roketsandan-kuresel-govde-gosterisi-100den-fazla-ulkeye-ihracat-3-bin-tedarikci",
+   "https://spor.haber7.com/besiktas/haber/3686266-serdal-adalidan-rakiplere-ve-hakemlere-dikkat-ceken-mesaj-ligin-tepesinde-olabilirdik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2226,7 +2226,6 @@
    "https://www.mynet.com/magazin/cemre-baysel-pes-pese-paylasti-dogal-guzel-130100609292"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/3-bin-yillik-uyku-aliskanliklari-incelendi-kusursuz-uyuma-cabasi-uykusuzluga-neden-olabilir-1110987635.html",
    "https://anlatilaninotesi.com.tr/20261212/belcikada-hukumet-butce-anlasmazligi-nedeniyle-dustu-kral-istifayi-kabul-etti-1110988282.html",
    "https://anlatilaninotesi.com.tr/20261212/unlulere-yonelik-uyusturucu-sorusturmasinda-gozaltina-alinmisti-unlu-sunucu-murat-ceylanin-test-1110988614.html",
    "https://anlatilaninotesi.com.tr/20261212/ingilterede-zorunlu-askerlik-yeniden-gundemde-basbakan-burnham-ihtimali-dislamadi-1110988729.html",
@@ -2725,7 +2724,8 @@
    "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html",
    "https://anlatilaninotesi.com.tr/20261219/petrol-tasima-maliyetleri-2027de-ne-olacak-1111117409.html",
    "https://anlatilaninotesi.com.tr/20261219/vanda-sismik-bosluk-mercek-altinda-yikici-deprem-potansiyeline-dikkat-cekildi-1111134670.html",
-   "https://anlatilaninotesi.com.tr/20261219/tellere-asili-ayakkabilarin-altindan-otomobil-hirsizligi-cikti-1111134913.html"
+   "https://anlatilaninotesi.com.tr/20261219/tellere-asili-ayakkabilarin-altindan-otomobil-hirsizligi-cikti-1111134913.html",
+   "https://anlatilaninotesi.com.tr/20261219/erzurum-eksi-23-derecede-buz-kesti-araclar-calismadi-1111135589.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2849,12 +2849,6 @@
   ]
  },
  "recent_titles": [
-  "almanya rusyaya resti çekti merz artırıyoruz diyerek ilan etti",
-  "türk futbolunda yılın en iyileri ödüllerini aldı",
-  "istanbulda trafik yoğunluğu yüzde 89a ulaştı",
-  "büyükelçi verşinin istanbuldaki worldfood fuarında rusya standını açtı",
-  "antalyadan yürek yakan haber 2 çocuk hayatını kaybetti",
-  "peskov ukrayna tahılının belarus üzerinden taşınması gündemde değil",
   "orkun kökçüden sergen yalçın sözleri başaracağımıza eminim",
   "erdoğan konuştu trump mukabele etti s400 sorunu çözüldü f35ler hazır",
   "eisenkot netanyahu döneminin özel kalem müdürünü görevden aldı",
@@ -4348,6 +4342,12 @@
   "beşiktaşta hedef büyüdü serdal adalı avrupa için tarih verdi",
   "gazzede donduran kabus 1 aylık bebek can verdi",
   "150 yıllık anayasal birikim yeni anayasa çalışmalarına ışık tutacak",
-  "roketsandan küresel gövde gösterisi 100den fazla ülkeye ihracat 3 bin tedarikçi"
+  "roketsandan küresel gövde gösterisi 100den fazla ülkeye ihracat 3 bin tedarikçi",
+  "serdal adalıdan rakiplere ve hakemlere dikkat çeken mesaj ligin tepesinde olabilirdik",
+  "canlı yayında çileden çıktı serdar adalıdan kes sesini çıkışı",
+  "veri artık dışarı çıkmıyor yerli yapay zekâ bilgede yabancı kaynağa kapı kapalı",
+  "kar yağışıyla güzelliği ikiye katlandı bursadaki şelale hayran bıraktı",
+  "anne karnında tespit edildi 3 aylık bebeğe robotik ameliyat yapıldı",
+  "erzurum eksi 23 derecede buz kesti araçlar çalışmadı"
  ]
 }
