@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3685924-argeladan-kurumlarda-yapay-zeka-kullanimi-icin-yerli-cozum",
-   "https://www.haber7.com/yasam/haber/3685925-ogrencilere-ucret-mujdesi-2027de-artiyor-sevindiren-haber-geldi",
    "https://www.haber7.com/guncel/haber/3685927-bakan-yusuf-tekin-bseunun-gelistirdigi-yerli-ve-milli-ihalari-imzaladi",
    "https://spor.haber7.com/futbol/haber/3685926-mhk-sorusturmasi-kapsaminda-yasin-kolla-baglantili-iki-eski-futbolcu-gozaltina-alindi",
    "https://www.haber7.com/siyaset/haber/3685928-yeni-partide-gokhan-gunaydin-krizi-ozgur-ozel-kurmaylarini-uyardi-dikkatli-olun",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3686372-trumptan-bomba-israil-karari-abd-kongresi-ayaklandi-pes-pese-tepkiler",
    "https://spor.haber7.com/galatasaray/haber/3686363-galatasaray-alanyaspor-canli",
    "https://www.haber7.com/dunya/haber/3686374-israil-basbakanlik-ofisinde-netanyahu-belgeleri-yok-etti-ve-bilgisayarlari-sifirladi",
-   "https://spor.haber7.com/galatasaray/haber/3686375-galatasaraya-kotu-haber-cezali-duruma-dustu"
+   "https://spor.haber7.com/galatasaray/haber/3686375-galatasaraya-kotu-haber-cezali-duruma-dustu",
+   "https://www.haber7.com/dunya/haber/3686372-trumptan-bomba-israil-karari-abdyi-ayaga-kaldiran-gelisme-resmen-onayladilar",
+   "https://www.haber7.com/dunya/haber/3686376-iran-son-dakika-duyurdu-hurmuzde-pes-pese-patlamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2855,9 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "altın fiyatlarında yeni rota dev bankadan dikkat çeken tahmin",
-  "kaçıran ceza ödeyecek araç sahipleri dikkat 1 gün bile geciktirmeyin",
-  "imdb 2026nın en popüler 20 filmini açıkladı zirvedeki film ters köşe yaptı",
   "kaşif kozinoğlu soruşturması iki kurtlar vadisi oyuncusu gözaltına alındı",
   "hava iyice sertleşiyor meteoroloji 5 ili özellikle uyardı etkisini artıracak",
   "beşiktaşta dusan vlahovic rekorunu egale etti",
@@ -4354,6 +4351,9 @@
   "israil başbakanlık ofisinde netanyahu belgeleri yok etti ve bilgisayarları sıfırladı",
   "italya açıklarında göçmen botu kayalıklara çarptı ölü sayısı 19a yükseldi",
   "galatasaraya kötü haber cezalı duruma düştü",
-  "trumptan bomba israil kararı abdyi ayağa kaldıran gelişme resmen onayladılar"
+  "trumptan bomba israil kararı abdyi ayağa kaldıran gelişme resmen onayladılar",
+  "iran son dakika duyurdu hürmüzde peş peşe patlamalar",
+  "81lik yenilgi sonrası basın toplantısını terk etti",
+  "italyada göçmen faciası 19 kişi öldü"
  ]
 }
