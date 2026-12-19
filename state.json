@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/adana/3685850-adana-yuregirde-motosiklet-devrildi-19-yasindaki-2-genc-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685851-borcu-olanlar-dikkat-kredi-karti-faizlerine-yeni-duzenleme-resmi-gazetede-yayimlandi",
    "https://www.haber7.com/guncel/haber/3685852-orhan-gencebay-saglik-durumunu-acikladi",
    "https://spor.haber7.com/fenerbahce/haber/3685853-taraftarlar-filistin-bayragi-acti-fenerbahce-israil-takimini-dagitti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686297-milyonluk-hermes-canta-satisa-cikmis-ayni-gun-tukenmisti-a101in-sahibinden-ilk-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3686306-savunma-sanayisinde-tersine-beyin-gocu-yurt-disindan-donus-basvurulari-3-kat-artti",
    "https://www.haber7.com/eskisehir/3686307-eskisehirde-kardesinin-kimligiyle-polisi-kandirmaya-calisan-surucuye-242-bin-tl-ceza",
-   "https://www.haber7.com/guncel/haber/3686308-istanbulda-13-ilcede-8-saatlik-kesinti-sokaklar-tek-tek-aciklandi"
+   "https://www.haber7.com/guncel/haber/3686308-istanbulda-13-ilcede-8-saatlik-kesinti-sokaklar-tek-tek-aciklandi",
+   "https://www.haber7.com/dunya/haber/3686274-15-milyar-insan-kullaniyor-israil-acigini-bulup-wechate-sizdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2225,10 +2225,10 @@
    "https://www.mynet.com/magazin/bakan-ersoy-duyurdu-555-yillik-hat-sanati-mirasi-dijital-dunyada-bulustu-130100609289",
    "https://www.mynet.com/magazin/cemre-baysel-pes-pese-paylasti-dogal-guzel-130100609292",
    "https://www.mynet.com/magazin/akasya-duragi-nin-dilek-i-pelin-sonmez-son-haliyle-gundemde-yillar-yaramis-130100609295",
-   "https://www.mynet.com/magazin/dogukan-gungor-ev-kazasi-gecirdi-degneklerle-yuruyebiliyor-130100609298"
+   "https://www.mynet.com/magazin/dogukan-gungor-ev-kazasi-gecirdi-degneklerle-yuruyebiliyor-130100609298",
+   "https://www.mynet.com/magazin/masterchef-sampiyonu-sergen-ozen-vergi-yuzsuzleri-listesiyle-gundeme-geldi-aciklama-yapti-130100609301"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/cevre-sehircilik-ve-iklim-degisikligi-bakanligi-imar-affi-iddialarini-yalanladi-gercegi-1110989416.html",
    "https://anlatilaninotesi.com.tr/20261212/ab-konseyi-baskani-costa-avrupa-ukraynayi-silahlandirmayi-surdurecek-1110989548.html",
    "https://anlatilaninotesi.com.tr/20261212/zelenskiyin-eski-basin-sozcusu-mendel-ukraynada-baris-kelimesinin-dile-getirilmesi-ihanet-olarak-1110989696.html",
    "https://anlatilaninotesi.com.tr/20261212/ap-milletvekili-uhryk-von-der-leyen-ukrayna-ugruna-abnin-cikarlarina-ihanet-ediyor-1110989847.html",
@@ -2727,7 +2727,8 @@
    "https://anlatilaninotesi.com.tr/20261219/bahceli-acikladi-mhpde-kurultay-tarihi-belli-oldu-1111136179.html",
    "https://anlatilaninotesi.com.tr/20261219/rus-birlikleri-zaporojye-bolgesinde-kusatma-altina-alinan-ukraynali-askerlerin-cikis-yollarini-1111136607.html",
    "https://anlatilaninotesi.com.tr/20261219/yikanmaya-gonderilen-halidan-330-gram-altin-cikti-bulan-calisan-odullendirildi-1111136913.html",
-   "https://anlatilaninotesi.com.tr/20261219/arda-turana-hakeme-yonelik-sozleri-nedeniyle-men-ve-para-cezasi-1111137057.html"
+   "https://anlatilaninotesi.com.tr/20261219/arda-turana-hakeme-yonelik-sozleri-nedeniyle-men-ve-para-cezasi-1111137057.html",
+   "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2851,8 +2852,6 @@
   ]
  },
  "recent_titles": [
-  "israilde ortalık karıştı futbol sahası savaş alanına döndü 13 gözaltı",
-  "bakan gürlekten fon soruşturması mesajı kimseyi ayırt etmeden sorumluları çıkarıyoruz",
   "milli sporculardan hırvatistanda 3 madalya",
   "nba allstar oylaması başladı alperen şengün yeniden allstar olmak istiyor",
   "kushner ve witkoff esir takasını gözlemlemek üzere belarusa gidecek",
@@ -4350,6 +4349,8 @@
   "savunma sanayisinde tersine beyin göçü yurt dışından dönüş başvuruları 3 kat arttı",
   "eskişehirde kardeşinin kimliğiyle polisi kandırmaya çalışan sürücüye 242 bin tl ceza",
   "arda turana hakeme yönelik sözleri nedeniyle men ve para cezası",
-  "istanbulda 13 ilçede 8 saatlik kesinti sokaklar tek tek açıklandı"
+  "istanbulda 13 ilçede 8 saatlik kesinti sokaklar tek tek açıklandı",
+  "masterchef şampiyonu sergen özen vergi yüzsüzleri listesiyle gündeme geldi açıklama yaptı",
+  "istanbulda tem otoyolunun edirne yönü gece trafiğe kapatılacak"
  ]
 }
