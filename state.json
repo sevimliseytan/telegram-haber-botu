@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685736-son-dakika-avrupa-parlamentosundan-onay-cikti-tarihi-israil-karari",
-   "https://www.haber7.com/antalya/3685739-antalyada-aci-bekleyis-dereye-dusen-murati-arama-calismalari-5-gunde-suruyor",
-   "https://www.haber7.com/guncel/haber/3685738-izmirde-korkutan-yangin",
-   "https://www.haber7.com/guncel/haber/3685740-g20de-erdogan-ruzgari-eski-turk-diplomatlarin-hazimsizligi-dikkat-cekti",
-   "https://www.haber7.com/guncel/haber/3685741-esenyurtta-korkutan-yikim-ani-15-katli-bina-saniyeler-icinde-boyle-coktu",
    "https://www.haber7.com/dunya/haber/3685742-barisin-anahtari-ankarada-zelenskiy-turkiyeyi-isaret-etti",
    "https://www.haber7.com/guncel/haber/3685744-on-yargilara-aldirmadi-erkek-berberinde-ustaligini-konusturdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685749-cevre-bakanligi-498-personel-alacak-basvurular-basladi-iste-kadro-dagilimi",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3686191-turkiyeyi-dislayan-hicbir-plan-basariya-ulasamaz",
    "https://ekonomi.haber7.com/ekonomi/haber/3686192-altin-fiyatlarinda-kritik-hafta-gozler-23-aralik-carsamba-gununde-masada-3-senaryo-var",
    "https://www.haber7.com/3sayfa/haber/3686193-durusma-16-saat-surdu-dorukhan-buyukisik-davasinda-8-saniga-tahliye",
-   "https://www.haber7.com/guncel/haber/3686194-kuzey-marmara-tunelinde-korkutan-anlar-tahliye-anonsu-verildi-araclarinizi-terk-edin"
+   "https://www.haber7.com/guncel/haber/3686194-kuzey-marmara-tunelinde-korkutan-anlar-tahliye-anonsu-verildi-araclarinizi-terk-edin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686195-emekli-maas-duzenlemesinde-takvim-netlesti",
+   "https://www.haber7.com/izmir/3686193-durusma-16-saat-surdu-dorukhan-buyukisik-davasinda-8-saniga-tahliye",
+   "https://spor.haber7.com/super-lig/haber/3686196-rams-parkta-iki-yildiz-yok-galatasaray-alanyaspor-muhtemel-11ler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686197-is-hayatindan-yuvaya-aile-kurmak-ve-cocuk-buyutmek-engelsiz-bir-toplum-icin-iii",
+   "https://www.haber7.com/seyahat/haber/3686199-palandoken-fark-atti-turkiyenin-kayak-merkezlerinde-kar-kalinliklari-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2218,7 +2218,8 @@
    "https://www.mynet.com/magazin/kanli-nigar-da-kriz-cikti-hulya-avsar-ayrildi-murat-dalkilic-tepki-gosterdi-130100609253",
    "https://www.mynet.com/magazin/star-tv-fisini-cekti-sevdigim-sensin-icin-final-karari-verildi-130100609262",
    "https://www.mynet.com/magazin/kizilcik-serbeti-nde-yaprak-dokumu-uc-isim-birden-veda-etti-130100609268",
-   "https://www.mynet.com/magazin/fenomen-cifte-kara-para-sorusturmasi-luks-araclarina-el-konuldu-130100609274"
+   "https://www.mynet.com/magazin/fenomen-cifte-kara-para-sorusturmasi-luks-araclarina-el-konuldu-130100609274",
+   "https://www.mynet.com/magazin/o-ses-turkiye-yilbasi-ozel-in-konuklari-belli-oldu-kanallardan-izin-cikmadi-130100609277"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261212/rus-disisleri-bakan-yardimcisi-grusko-dunya-artik-hicbir-zaman-abnin-ya-da-natonun-yerkuresi-1110985843.html",
@@ -2844,8 +2845,6 @@
   ]
  },
  "recent_titles": [
-  "mersinde 3 bin 600 meyve fidanında hastalık tespit edildi",
-  "doğal gazda kademeli tarifeye dikkat faturanız yüzde 54 artabilir",
   "şarkıcı ilyas yalçıntaş hakkında karar açıklandı",
   "yapay zekâ destekli teftiş mevzuat asistanı tanıtım programı gerçekleştirildi",
   "türkiyeden dünyaya açılan sağlık ürünleri neden çıkmıyor",
@@ -4343,6 +4342,8 @@
   "rams parkta iki yıldız yok galatasarayalanyaspor muhtemel 11ler",
   "emekli maaş düzenlemesinde takvim netleşti",
   "iş hayatından yuvaya aile kurmak ve çocuk büyütmek engelsiz bir toplum içiniii",
-  "istanbulda yeni metro hattı bugün açılıyor 13 kilometrelik yol 21 dakika sürecek"
+  "istanbulda yeni metro hattı bugün açılıyor 13 kilometrelik yol 21 dakika sürecek",
+  "palandöken fark attı türkiyenin kayak merkezlerinde kar kalınlıkları açıklandı",
+  "o ses türkiye yılbaşı özelin konukları belli oldu kanallardan izin çıkmadı"
  ]
 }
