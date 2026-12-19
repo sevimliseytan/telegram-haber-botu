@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685905-ticaret-bakanligindan-made-in-eu-aciklamasi-girisimler-araliksiz-suruyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-1-ocakta-yeni-kural-geliyor-artik-zorunlu-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685908-kripto-para-hirsizliginda-tarihi-rekor-calinan-varliklarin-degeri-10-milyar-dolara-ulasti",
    "https://www.haber7.com/yasam/haber/3685907-karsta-dondurucu-soguk-sicak-suyu-havaya-serpti-saniyeler-icinde-buharlasti",
    "https://www.haber7.com/dunya/haber/3685906-beyaz-adam-kabuguna-cekiliyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3686353-erdogan-ile-gorusmustu-tarih-verip-mujdeleri-pespese-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3686354-spot-piyasada-dogal-gaz-ve-elektrik-fiyatlari",
    "https://www.haber7.com/guncel/haber/3686355-koordinasyon-toplantisi-fotografina-yorum-izmir-buyuk-bir-hizmet-atagiyla-tanisacak",
-   "https://spor.haber7.com/super-lig/haber/3686356-hamit-altintop-super-lig-ekibine-sportif-direktor-oluyor"
+   "https://spor.haber7.com/super-lig/haber/3686356-hamit-altintop-super-lig-ekibine-sportif-direktor-oluyor",
+   "https://spor.haber7.com/super-lig/haber/3686356-anlasma-tamam-hamit-altintop-super-lig-ekibine-sportif-direktor-oluyor",
+   "https://www.haber7.com/guncel/haber/3686357-domuz-saldirisina-ugrayan-kisi-askeri-helikopterle-hastaneye-kaldirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2232,7 +2232,6 @@
    "https://www.mynet.com/magazin/dizisi-biter-bitmez-teklif-yagdi-aybuke-yilmaz-iddiali-diziye-girdi-130100609310"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/beyaz-saray-trump-g20-liderler-zirvesinde-cumhurbaskani-erdogan-ile-ikili-gorusme-yapacak-1110989962.html",
    "https://anlatilaninotesi.com.tr/20261212/yeni-zelandali-eski-bakan-robson-nato-feshedilmeli-ya-da-12-kurucu-uyesiyle-sinirlandirilmali-1110990126.html",
    "https://anlatilaninotesi.com.tr/20261212/iran-abdye-ait-mq-9-tipi-iha-dusurdugunu-duyurdu-dusurulen-iha-sayisi-59a-yukseldi-1110990278.html",
    "https://anlatilaninotesi.com.tr/20261212/burnham-ingilterenin-rusyayla-savasa-hazirlanip-hazirlanmadigi-sorusuna-dogrudan-yanit-vermedi-1110990465.html",
@@ -2731,7 +2730,8 @@
    "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html",
    "https://anlatilaninotesi.com.tr/20261219/suikasta-ugrayan-rus-buyukelci-karlov-anildi-1111137311.html",
    "https://anlatilaninotesi.com.tr/20261219/abdde-saglik-sistemi-tartismalarina-yol-acan-luigi-mangione-davasinda-karar--1111137832.html",
-   "https://anlatilaninotesi.com.tr/20261219/saturnun-uydusu-titanda-yasamin-olusumuna-isik-tutabilecek-molekul-tespit-edildi-1111138113.html"
+   "https://anlatilaninotesi.com.tr/20261219/saturnun-uydusu-titanda-yasamin-olusumuna-isik-tutabilecek-molekul-tespit-edildi-1111138113.html",
+   "https://anlatilaninotesi.com.tr/20261219/bati-basini-avrupa-istihbarati-rusyayla-gerilimin-tirmanmasindan-endiseli-1111138341.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2855,10 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "trumptan ezber bozan kırım çıkışı ukraynanın kalbi dedi zelenskiyi topa tuttu",
-  "tuzlu kahvede beklenmedik ayrılık veda sahnesi bile yazılmadı",
-  "polisler ne olduğunu anlayınca acil durum ilan edildi kiralık kamyonette 15 ceset 28 kişiye ait kalıntı bulundu",
-  "altın için dev bankadan 2027 tahmini hangi seviyeler görülecek",
   "16 aralık 2026 gazete manşetleri  jet gibi çözülecek",
   "meksika devlet başkanı sheinbaumdan küba halkı için insani adım talebi",
   "2022den bu yana ilk kez g20 zirvesi sonuç bildirgesinde ukraynaya yer verilmedi",
@@ -4354,6 +4350,10 @@
   "erdoğan ile görüşmüştü müjdeleri peşpeşe duyurdu",
   "spot piyasada doğal gaz ve elektrik fiyatları",
   "koordinasyon toplantısı fotoğrafına yorum izmir büyük bir hizmet atağıyla tanışacak",
-  "hamit altıntop süper lig ekibine sportif direktör oluyor"
+  "hamit altıntop süper lig ekibine sportif direktör oluyor",
+  "domuz saldırısına uğrayan kişi askeri helikopterle hastaneye kaldırıldı",
+  "bakan baktan yeni dünya buluşmasında dev destek vurgusu",
+  "batı basını avrupa istihbaratı rusyayla gerilimin tırmanmasından endişeli",
+  "rihanna evine düzenlenen silahlı saldırıyı anlattı ruhum bedenimden çıktı"
  ]
 }
