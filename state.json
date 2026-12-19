@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3685795-75-ulkeden-son-dakika-israil-ve-suriye-duyurusu-resmen-ilan-ettiler",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685593-borsa-gunu-yukselisle-tamamladi",
-   "https://spor.haber7.com/futbol/haber/3685796-genc-futbolcular-birbirine-girdi-gol-sonrasi-saha-savas-alanina-dondu",
    "https://www.haber7.com/guncel/haber/3685797-kardes-aile-sosyal-konut-projesinin-temeli-atildi-167-yetim-aileye-yuva-olacak",
    "https://www.haber7.com/guncel/haber/3685798-karabukte-heyelan-evin-duvarini-yikti-butun-emegimi-buraya-doktum-feryadi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3685799-idman-oncesi-kuleye-tirmandi-kendini-yakmakla-tehdit-etti",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686238-tcmb-2027-takvimini-acikladi-faiz-kararlari-icin-8-kritik-toplanti-yapilacak",
    "https://www.haber7.com/guncel/haber/3686237-icisleri-bakanligi-duyurdu-kirmizi-bultenle-aranan-lider-camgoz-turkiyeye-getiriliyor",
    "https://www.haber7.com/dunya/haber/3686240-gazzede-yaptiklari-resimleri-paylasan-kardeslerin-instagram-hesabi-gerekcesiz-kapatildi",
-   "https://www.haber7.com/3sayfa/haber/3686241-kaya-bali-toplarken-300-metrelik-ucuruma-dusup-oldu"
+   "https://www.haber7.com/3sayfa/haber/3686241-kaya-bali-toplarken-300-metrelik-ucuruma-dusup-oldu",
+   "https://spor.haber7.com/basketbol/haber/3686242-alperen-sengunden-25-sayilik-gosteri-nbade-rockets-grizzliesi-dagitti",
+   "https://www.haber7.com/seyahat/haber/3686243-kalabalik-gitti-denizin-rengi-degisti-kizkalesinin-kis-guzelligi-buyuledi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686244-ipard-iii-ile-kirsal-kalkinmaya-52-milyon-liralik-destek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2223,7 +2223,6 @@
    "https://www.mynet.com/magazin/daha-17-nin-leyla-si-ceren-ayruk-un-sabah-rutini-gundem-oldu-50-kere-zipliyorum-130100609283"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261212/yapay-zeka-simdi-de-koku-uretiyor-tarif-edilen-kokulari-olusturabilecek-1110987036.html",
    "https://anlatilaninotesi.com.tr/20261212/abd-baskan-yardimcisi-vanceten-abd-icin-devrim-uyarisi-bu-sorunlari-cozmezsek-devrim-yasanacak-1110987344.html",
    "https://anlatilaninotesi.com.tr/20261212/cumhurbaskani-erdogan-suudi-arabistan-veliaht-prensi-muhammed-bin-selman-ile-telefonda-gorustu-1110987473.html",
    "https://anlatilaninotesi.com.tr/20261212/dmitriyev-stephen-miller-trumpin-bati-medeniyetini-korumasina-yardimci-oluyor-1110988159.html",
@@ -2722,7 +2721,8 @@
    "https://anlatilaninotesi.com.tr/20261219/afad-duyurdu-mugla-aciklarinda-4-buyuklugunde-deprem-1111133282.html",
    "https://anlatilaninotesi.com.tr/20261219/meteoroloji-ve-akomdan-istanbul-icin-yeni-uyari-sali-gunune-dikkat-1111133400.html",
    "https://anlatilaninotesi.com.tr/20261219/rus-ordusundan-gece-bombardimani-ukraynadaki-enerji-tesisleri-vuruldu-1111133658.html",
-   "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html"
+   "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html",
+   "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2846,8 +2846,6 @@
   ]
  },
  "recent_titles": [
-  "rusya ve ukrayna arasında en kapsamlı esir takası lantratova ukraynalı mevkidaşı lubinets ile bir araya geldi",
-  "antalyada faciayı çığlıklar önledi tırın altında kalan adam son anda kurtarıldı",
   "ingiltere başbakanından yapay zeka uyarısı tehlikeli bir olaya belki de haftalar kaldı",
   "uefa duyurdu futbolda yeni kural başlıyor",
   "yüzde 100 zam talep edildi istanbuldaki en pahalı mezar yeri 670 bin liraya yükseliyor",
@@ -4345,6 +4343,8 @@
   "gazzede yaptıkları resimleri paylaşan kardeşlerin instagram hesabı gerekçesiz kapatıldı",
   "kaya balı toplarken 300 metrelik uçuruma düşüp öldü",
   "alperen şengünden 25 sayılık gösteri nbade rockets grizzliesı dağıttı",
-  "kalabalık gitti denizin rengi değişti kızkalesinin kış güzelliği büyüledi"
+  "kalabalık gitti denizin rengi değişti kızkalesinin kış güzelliği büyüledi",
+  "ipard iii ile kırsal kalkınmaya 52 milyon liralık destek",
+  "yargıtaydan kreş nedeniyle istifa eden işçiye ilişkin karar kıdem tazminatında talep şartı"
  ]
 }
