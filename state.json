@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685902-tekirdagda-seyir-halindeki-kamyon-yarilan-yolun-icine-dustu",
-   "https://spor.haber7.com/uefa-konferans-ligi/haber/3685904-trabzonsporun-konferans-ligindeki-muhtemel-rakipleri-belli-oldu-4unden-1i-gelecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3685905-ticaret-bakanligindan-made-in-eu-aciklamasi-girisimler-araliksiz-suruyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-1-ocakta-yeni-kural-geliyor-artik-zorunlu-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3685908-kripto-para-hirsizliginda-tarihi-rekor-calinan-varliklarin-degeri-10-milyar-dolara-ulasti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3686350-yemende-alarm-veren-tablo-ihhdan-dunyaya-cagri",
    "https://www.haber7.com/guncel/haber/3686352-gol-buz-tuttu-tehlike-unutuldu-yasak-dinlemeyip-uzerine-ciktilar",
    "https://www.haber7.com/guncel/haber/3686353-erdogan-ile-gorusmustu-tarih-verip-mujdeleri-pespese-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686354-spot-piyasada-dogal-gaz-ve-elektrik-fiyatlari"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686354-spot-piyasada-dogal-gaz-ve-elektrik-fiyatlari",
+   "https://www.haber7.com/guncel/haber/3686355-koordinasyon-toplantisi-fotografina-yorum-izmir-buyuk-bir-hizmet-atagiyla-tanisacak",
+   "https://spor.haber7.com/super-lig/haber/3686356-hamit-altintop-super-lig-ekibine-sportif-direktor-oluyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2855,7 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "yeni zelandadan siber saldırı uyarısı üç günlük stok yapın",
   "trumptan ezber bozan kırım çıkışı ukraynanın kalbi dedi zelenskiyi topa tuttu",
   "tuzlu kahvede beklenmedik ayrılık veda sahnesi bile yazılmadı",
   "polisler ne olduğunu anlayınca acil durum ilan edildi kiralık kamyonette 15 ceset 28 kişiye ait kalıntı bulundu",
@@ -4354,6 +4353,7 @@
   "göl buz tuttu tehlike unutuldu yasak dinlemeyip üzerine çıktılar",
   "erdoğan ile görüşmüştü müjdeleri peşpeşe duyurdu",
   "spot piyasada doğal gaz ve elektrik fiyatları",
-  "koordinasyon toplantısı fotoğrafına yorum izmir büyük bir hizmet atağıyla tanışacak"
+  "koordinasyon toplantısı fotoğrafına yorum izmir büyük bir hizmet atağıyla tanışacak",
+  "hamit altıntop süper lig ekibine sportif direktör oluyor"
  ]
 }
