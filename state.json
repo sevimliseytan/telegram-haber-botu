@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685953-tarih-verildi-emekliye-maas-duzenlemesi-meclise-geliyor",
    "https://www.haber7.com/guncel/haber/3685969-korkunc-kaza-tira-arkadan-carpan-otomobil-surucusu-oldu",
    "https://www.haber7.com/dunya/haber/3685968-haaretz-israil-duvara-carpti-kurallari-ankara-yaziyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3685970-anthropicten-bilim-insanlarina-acik-cagri-yapay-zekanin-buldugu-270-kesfi-arastirin",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686408-kimyasal-madde-deposunda-yangin-ekipler-seferber-oldu",
    "https://www.haber7.com/guncel/haber/3686410-ahmet-davutoglunun-danismani-ufuk-karci-hayatini-kaybetti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686411-iki-macta-3-kirmizi-kart-7-gol-bundesliganin-lideri-degisti",
-   "https://www.haber7.com/dunya/haber/3686412-hava-sahasini-ihlal-ettiler-f-16lar-pes-pese-havalandi-natodan-savas-hazirligi"
+   "https://www.haber7.com/dunya/haber/3686412-hava-sahasini-ihlal-ettiler-f-16lar-pes-pese-havalandi-natodan-savas-hazirligi",
+   "https://www.haber7.com/guncel/haber/3686413-vanda-57-buyuklugunde-deprem"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2232,7 +2232,6 @@
    "https://www.mynet.com/magazin/dizisi-biter-bitmez-teklif-yagdi-aybuke-yilmaz-iddiali-diziye-girdi-130100609310"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/ukrayna-enerji-bakani-smigal-ukrayna-nukleer-uretim-stratejisini-gelistirmeye-calisiyor-1110993665.html",
    "https://anlatilaninotesi.com.tr/20261213/dogalgazda-kademeli-tarife-rehberi-tuketim-limitleri-fatura-hesaplamasi-ve-tasarruf-onerileri--1110886143.html",
    "https://anlatilaninotesi.com.tr/20261213/yeni-soguk-hava-dalgasi-geliyor-29-il-icin-sari-alarm-verildi-1110993792.html",
    "https://anlatilaninotesi.com.tr/20261213/belcika-basbakani-de-wever-istifa-etti-barut-yuklu-bir-gemide-kibritlere-degil-dumene-uzanmaliyiz-1110994001.html",
@@ -2731,7 +2730,8 @@
    "https://anlatilaninotesi.com.tr/20261219/bilim-insanlari-zaman-algisini-etkileyen-beyin-kimyasalini-belirledi-1111140138.html",
    "https://anlatilaninotesi.com.tr/20261219/cinde-11-yil-sonra-ilk-mers-vakalari-goruldu-1-kisi-hayatini-kaybetti-1111140347.html",
    "https://anlatilaninotesi.com.tr/20261219/fico-ukraynali-siyasetciler-barisin-saglanmasinin-onunde-engel-olusturuyor-1111140526.html",
-   "https://anlatilaninotesi.com.tr/20261219/arap-koalisyonu-ras-isa-limanini-hedef-aldi-husilerden-suudi-arabistanin-limanlarina-saldiri-1111140639.html"
+   "https://anlatilaninotesi.com.tr/20261219/arap-koalisyonu-ras-isa-limanini-hedef-aldi-husilerden-suudi-arabistanin-limanlarina-saldiri-1111140639.html",
+   "https://anlatilaninotesi.com.tr/20261220/fransadaki-protestolarda-gozalti-sayisi-662ye-yukseldi-1111141033.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2855,8 +2855,6 @@
   ]
  },
  "recent_titles": [
-  "israili f35 korkusu sardı türkiye hamlesini durdurmak için yeni plan",
-  "tarım üfe kasımda aylık bazda yüzde 246 arttı",
   "eticarete ilişkin ihlallerde uygulanacak idari para cezaları yeniden belirlendi",
   "toplu taşıma otobüslerini kullanacak şoför bulamıyorlar personel açığı kapanmıyor",
   "akrobatik hareketler yapan motosiklet sürücüsüne 86 bin tl ceza",
@@ -4354,6 +4352,8 @@
   "kimyasal madde deposunda yangın ekipler seferber oldu",
   "ahmet davutoğlunun danışmanı ufuk karcı hayatını kaybetti",
   "iki maçta 3 kırmızı kart 7 gol bundesliganın lideri değişti",
-  "hava sahasını ihlal ettiler f16lar peş peşe havalandı natodan savaş hazırlığı"
+  "hava sahasını ihlal ettiler f16lar peş peşe havalandı natodan savaş hazırlığı",
+  "vanda 57 büyüklüğünde deprem",
+  "fransadaki protestolarda gözaltı sayısı 662ye yükseldi"
  ]
 }
