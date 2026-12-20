@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3686033-juventus-ve-roma-karsi-karsiya-fenerbahceli-yildiz-icin-15-milyon-euro-detayi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-yeni-kural-geliyor-artik-zorunlu-oldu",
    "https://www.haber7.com/guncel/haber/3686037-bakan-ciftci-duyurdu-sinir-asan-suclara-karsi-turkpol-ve-islampol-hazirligi",
    "https://www.haber7.com/guncel/haber/3686038-bakan-ciftci-daha-eylemlerini-gerceklestiremeden-onlari-paketledik",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686483-baskent-kulisinde-mehmet-sahinden-onemli-aciklamalar",
    "https://www.haber7.com/guncel/haber/3686484-turkiyeden-dunyada-bir-ilk-hibrit-itkili-fuze-sistemi-f1in-ucuslu-testleri-suruyor",
    "https://www.haber7.com/ulkede-bugun/haber/3686485-ardahanda-isiran-soguk-termometreler-eksi-31-dereceyi-gosterdi",
-   "https://www.haber7.com/dunya/haber/3686486-tel-aviv-karisti-gostericiler-otoyolu-kapatip-meydanlari-atese-verdi"
+   "https://www.haber7.com/dunya/haber/3686486-tel-aviv-karisti-gostericiler-otoyolu-kapatip-meydanlari-atese-verdi",
+   "https://www.haber7.com/guncel/haber/3686480-tumbifed-7-akademi-bilim-ve-kultur-odulleri-sahiplerini-buldu-iste-odul-alan-isimler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2241,7 +2241,6 @@
    "https://www.mynet.com/magazin/aleyna-solaker-guller-ve-gunahlar-den-ayrildi-hoscakal-azra-130100609340"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/aile-ve-sosyal-hizmetler-bakanligina-7-bin-personel-atanacak-1110997885.html",
    "https://anlatilaninotesi.com.tr/20261213/abdde-camiye-saldiri-sonrasi-musluman-toplum-liderlerinden-yetkililere-cagri-irkci-soylemlerinizi-1110998327.html",
    "https://anlatilaninotesi.com.tr/20261213/kereste-fabrikasindaki-patlama-1-isci-oldu-1110998069.html",
    "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-jitomir-ve-cernigov-bolgelerinde-ukrayna-askeri-sanayi-isletmelerini-besleyen-trafo-1110998865.html",
@@ -2740,7 +2739,8 @@
    "https://anlatilaninotesi.com.tr/20261220/zincir-magazalarda-yeni-donem-bez-canta-ve-file-ucretsiz-mi-olacak-1111145439.html",
    "https://anlatilaninotesi.com.tr/20261220/turistik-dogu-ekspresinin-33-saatlik-yolculugu-yarin-basliyor-1111145728.html",
    "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
-   "https://anlatilaninotesi.com.tr/20261220/kanadanin-ardindan-malezyada-da-siber-saldiri-bankalar-islemlere-sinir-getirdi-1111146695.html"
+   "https://anlatilaninotesi.com.tr/20261220/kanadanin-ardindan-malezyada-da-siber-saldiri-bankalar-islemlere-sinir-getirdi-1111146695.html",
+   "https://anlatilaninotesi.com.tr/20261220/rubio-moskova-ve-kiev-barisa-henuz-hazir-degil-1111147169.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2864,10 +2864,6 @@
   ]
  },
  "recent_titles": [
-  "samed ağırbaş geri dönüşüm işçilerinin emeği sıfır atık hareketinin en kıymetli unsurlarından biri",
-  "türkiye ile arnavutluk arasında 2 milyar dolarlık ticaret hedefi",
-  "rusya ile ukrayna arasında şimdiye kadarki en kapsamlı savaş esiri takası başladı",
-  "son dakikaantalya valisi duyurdu rus yolcu uçağında bomba ihbarı asılsız",
   "gelir idaresi başkanlığı vergi borçlularını açıkladı",
   "fenerbahçeden 120 yılına özel forma arma detayı ve fiyatı dikkat çekti",
   "kremlin kushner ve witkoffun moskovaya gelmesini şimdilik beklemiyoruz",
@@ -4363,6 +4359,10 @@
   "tel aviv karıştı göstericiler otoyolu kapatıp meydanları ateşe verdi",
   "4 ülke tarafından aranan 5 kişi istanbulda yakalandı",
   "cooper flagg 48 sayı ile şov yaptı mavericks bullsu farklı geçti",
-  "kanadanın ardından malezyada da siber saldırı bankalar işlemlere sınır getirdi"
+  "kanadanın ardından malezyada da siber saldırı bankalar işlemlere sınır getirdi",
+  "tümbifed 7 akademi bilim ve kültür ödülleri sahiplerini buldu işte ödül alan isimler",
+  "avrasya tünelinden ülke ekonomisine 10 yılda 31 milyar dolarlık katkı",
+  "pariste kırmızı alarm fransada yine karıştı",
+  "rubio moskova ve kiev barışa henüz hazır değil"
  ]
 }
