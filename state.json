@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686118-bakan-gulerden-s-400-aciklamasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686119-500-bin-liralik-degeri-olan-araca-234-bin-lira-hayalet-onarim-faturasi-cikardilar",
-   "https://spor.haber7.com/diger-branslar/haber/3686120-buyuk-gurur-yasatti-milli-sporcumuz-dunya-ikincisi",
-   "https://spor.haber7.com/fenerbahce/haber/3686121-fenerbahcede-surpriz-gelisme-maca-dakikalar-kala-kadrodan-cikarildi",
    "https://spor.haber7.com/super-lig/haber/3686123-amed-goztepe-ilk-11ler-belli-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3686122-kasimpasa-fenerbahce-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686118-bakan-gulerden-s-400-aciklamasi-elimizden-cikarmak-istiyoruz",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3686558-istanbulda-700-yillik-mirasa-sahip-vakif-acildi",
    "https://www.haber7.com/3sayfa/haber/3686557-antalyada-aci-olay-yarali-diye-geldikleri-hastanede-evlatlarinin-oldugunu-ogrendiler",
    "https://www.haber7.com/saglik/haber/3686556-bakan-memisoglu-duyurdu-yerli-kalp-akciger-makinesi-seri-uretime-hazir",
-   "https://www.haber7.com/seyahat/haber/3686559-gaziantepin-unutulmaya-yuz-tutmus-lezzetinin-puf-noktalarini-ustasi-paylasti"
+   "https://www.haber7.com/seyahat/haber/3686559-gaziantepin-unutulmaya-yuz-tutmus-lezzetinin-puf-noktalarini-ustasi-paylasti",
+   "https://www.haber7.com/antalya/3686557-antalyada-aci-olay-yarali-diye-geldikleri-hastanede-evlatlarinin-oldugunu-ogrendiler",
+   "https://www.haber7.com/yasam/haber/3684920-ibana-para-transferi-yaparken-bunlari-yazan-yandi-pahaliya-patliyor",
+   "https://spor.haber7.com/super-lig/haber/3686555-super-ligde-gunun-ikinci-maci-samsunspor-gaziantep-fk-canli",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686560-asgari-ucret-icin-gozler-3-toplantida"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2873,7 +2873,6 @@
   ]
  },
  "recent_titles": [
-  "büyükşehir dirençli kent hedefiyle 2026da ilklere imza attı",
   "türkiyenin f35 teslim takvimi belli oluyor mete yarardan 69 ay değerlendirmesi",
   "başkan süleyman aksoydan demokrasi çalıştayı için davet",
   "ing dolartl beklentisini açıkladı",
@@ -4372,6 +4371,7 @@
   "antalyada acı olay yaralı diye geldikleri hastanede evlatlarının öldüğünü öğrendiler",
   "bakan memişoğlu duyurdu yerli kalp akciğer makinesi seri üretime hazır",
   "gaziantepin unutulmaya yüz tutmuş lezzetinin püf noktalarını ustası paylaştı",
-  "tünel sayesinde boğaz hattındaki trafik yoğunluğu azalacak"
+  "tünel sayesinde boğaz hattındaki trafik yoğunluğu azalacak",
+  "asgari ücret için gözler 3 toplantıda"
  ]
 }
