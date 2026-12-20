@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686095-f-35-fiyaskosu-yunan-basininda",
-   "https://www.haber7.com/guncel/haber/3686096-bodrumda-su-hatti-arizasi-tonlarca-su-sokaklara-akti",
-   "https://www.haber7.com/otomobil/haber/3686097-ikinci-el-arac-alacaklara-ekspertiz-uyarisi",
-   "https://www.haber7.com/yerel-yonetimler/haber/3686098-gencleri-bekleyen-tehlike-masaya-yatirildi-cekmekoyden-turkiyeye-cagri",
-   "https://www.haber7.com/dunya/haber/3686099-bakan-fidan-alman-mevkidasi-ile-bir-araya-geldi",
    "https://www.haber7.com/guncel/haber/3686100-saglik-bakani-memisoglu-tip-fakultesi-ogrencilerine-cerrahi-etik-dersi-verdi",
    "https://www.haber7.com/guncel/haber/3686101-erzurumda-500-yillik-gelenek-1001-hatim-basladi",
    "https://www.haber7.com/guncel/haber/3686102-abdnin-turkiyesiz-hesabinda-buyuk-acik-erdoganin-kapisini-calmak-zorundalar",
@@ -1391,7 +1386,12 @@
    "https://spor.haber7.com/turkiye-kupasi/haber/3686534-galatasaray-musspor-macinin-hazirliklarina-basladi",
    "https://spor.haber7.com/fenerbahce/haber/3686535-fenerbahcede-abdullah-kigili-icin-mevlit-okutuldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3686536-tzobdan-ciftci-borclarinin-faizsiz-en-az-1-yil-ertelenmesi-talebi",
-   "https://www.haber7.com/dunya/haber/3686528-son-dakika-2-aracta-patlama-iranda-kanli-suikast-olenlerin-kimligi-dikkat-cekti"
+   "https://www.haber7.com/dunya/haber/3686528-son-dakika-2-aracta-patlama-iranda-kanli-suikast-olenlerin-kimligi-dikkat-cekti",
+   "https://www.haber7.com/yasam/haber/3686537-kizilaydan-duzenli-bagis-cagrisi-15-dakikanizi-ayirarak-3-kisiye-hayat-verin",
+   "https://www.haber7.com/guncel/haber/3686538-20-kisiyle-taksi-duragini-bastilar-telsizi-alip-artik-burasi-bizim-dediler",
+   "https://www.haber7.com/saglik/haber/3686539-alzheimer-parkinson-ve-felc-riski-yapay-zeka-ile-onceden-belirlenecek",
+   "https://www.haber7.com/dunya/haber/3686540-rum-kesiminden-dogu-akdenizde-alcak-adim-plan-ortaya-cikti",
+   "https://www.haber7.com/siyaset/haber/3686541-ak-partili-faruk-acar-acikladi-ana-muhalefet-partisine-buyuk-fark"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2866,13 +2866,11 @@
    "https://www.turkiyehaberajansi.com/ferdi-tayfur-a-veda-degil-vefa-kitabi/132036/",
    "https://www.turkiyehaberajansi.com/edirne-emniyet-muduru-ayhan-basarili-polisleri-odullendirdi/132037/",
    "https://www.turkiyehaberajansi.com/polis-akademisi-75-komiser-yardimcisi-adayi-alacak/132038/",
-   "https://www.turkiyehaberajansi.com/polis-kizi-sarkici-ebru-yasar-in-aci-gunu/132039/"
+   "https://www.turkiyehaberajansi.com/polis-kizi-sarkici-ebru-yasar-in-aci-gunu/132039/",
+   "https://www.turkiyehaberajansi.com/kagithane-de-turan-sokak-yenilendi-ve-alandaki-parka-sehit-sercan-bas-adi-verildi/132029/"
   ]
  },
  "recent_titles": [
-  "kriptoda 9 milyar dolarlık rekor vurgun kaybın yüzde 83ünü kuzey kore süpürdü",
-  "imfden zambiyaya 143 milyar dolarlık kredi",
-  "taksilerde yeni dönem başlıyor kredi kartıyla ödemelerde komisyon dönemi bitiyor",
   "son dakika ak partiden erken seçim açıklaması o tarihten önce yapılabilir",
   "ingilterede kan donduran cinayet tüyler ürperten derin dondurucu detayı",
   "malatya depreminin ardından osman bektaştan sismik boşluk uyarısı 7lik deprem üretebilir",
@@ -4369,6 +4367,9 @@
   "son dakika 2 araçta patlama iranda kanlı suikast ölenlerin kimliği dikkat çekti",
   "20 kişiyle taksi durağını bastılar telsizi alıp artık burası bizim dediler",
   "alzheimer parkinson ve felç riski yapay zeka ile önceden belirlenecek",
-  "rum kesiminden doğu akdenizde alçak adım plan ortaya çıktı"
+  "rum kesiminden doğu akdenizde alçak adım plan ortaya çıktı",
+  "ak partili faruk acar açıkladı ana muhalefet partisine büyük fark",
+  "850 bin avroluk kanser tedavisi türkiyede yerli imkanlarla 15 hastaya uygulandı",
+  "kâğıthanede turan sokak yenilendi ve alandaki parka şehit sercan baş adı verildi"
  ]
 }
