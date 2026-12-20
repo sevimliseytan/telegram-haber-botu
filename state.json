@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3686123-amed-goztepe-ilk-11ler-belli-oldu",
-   "https://spor.haber7.com/fenerbahce/haber/3686122-kasimpasa-fenerbahce-ilk-11ler-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686118-bakan-gulerden-s-400-aciklamasi-elimizden-cikarmak-istiyoruz",
    "https://ekonomi.haber7.com/ekonomi/haber/3686124-fransanin-kamu-borcu-3-trilyon-631-milyar-avroyu-asarak-rekor-kirdi",
    "https://spor.haber7.com/super-lig/haber/3686125-kasimpasa-taraftarlarindan-emre-belozogluna-mesaj",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/antalya/3686557-antalyada-aci-olay-yarali-diye-geldikleri-hastanede-evlatlarinin-oldugunu-ogrendiler",
    "https://www.haber7.com/yasam/haber/3684920-ibana-para-transferi-yaparken-bunlari-yazan-yandi-pahaliya-patliyor",
    "https://spor.haber7.com/super-lig/haber/3686555-super-ligde-gunun-ikinci-maci-samsunspor-gaziantep-fk-canli",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686560-asgari-ucret-icin-gozler-3-toplantida"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686560-asgari-ucret-icin-gozler-3-toplantida",
+   "https://spor.haber7.com/trabzonspor/haber/3686518-transferde-eli-guclendi-112-milyon-euroluk-yildiz-trabzonspora-geliyor",
+   "https://spor.haber7.com/fenerbahce/haber/3686561-fenerbahcede-semedonun-yerine-flas-isim-imam-olmak-isteyen-yildiz-gundemde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2246,7 +2246,6 @@
    "https://www.mynet.com/magazin/ozcan-deniz-neden-batti-her-seyi-tek-tek-anlatti-130100609358"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/hamile-yolcu-istanbul-havalimaninda-dogum-yapti-1111001429.html",
    "https://anlatilaninotesi.com.tr/20261213/50-cc-motosikletler-icin-de-zorunlu-olacak-1-ocakta-baslayacak-1111002047.html",
    "https://anlatilaninotesi.com.tr/20261213/koltuk-altindan-iple-baglandigi-iddialari-sonrasi-valilik-harekete-gecti-inceleme-baslatildi-1111002407.html",
    "https://anlatilaninotesi.com.tr/20261213/gazzede-israil-saldirisinda-hayatini-kaybeden-annenin-karnindaki-bebek-acil-ameliyatla-kurtarildi-1111002739.html",
@@ -2745,7 +2744,8 @@
    "https://anlatilaninotesi.com.tr/20261220/rusya-harkov-bolgesinin-berejniy-yerlesiminde-kontrolu-sagladi-1111148199.html",
    "https://anlatilaninotesi.com.tr/20261220/dereye-dusmustu-antalyada-10-yasindaki-murat-cakar-icin-27-kilometrelik-hat-taraniyor-1111148478.html",
    "https://anlatilaninotesi.com.tr/20261220/kemal-kilicdaroglu-amedspor-bizim-ikinci-takimimiz-1111148656.html",
-   "https://anlatilaninotesi.com.tr/20261220/tzob-genel-baskani-bayraktardan-ciftci-borclari-icin-cagri-faizsiz-olarak-en-az-1-yil-ertelenmeli-1111148916.html"
+   "https://anlatilaninotesi.com.tr/20261220/tzob-genel-baskani-bayraktardan-ciftci-borclari-icin-cagri-faizsiz-olarak-en-az-1-yil-ertelenmeli-1111148916.html",
+   "https://anlatilaninotesi.com.tr/20261220/asgari-ucrette-ucuncu-toplanti-oncesi-masada-neler-var-1111149074.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2873,10 +2873,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyenin f35 teslim takvimi belli oluyor mete yarardan 69 ay değerlendirmesi",
-  "başkan süleyman aksoydan demokrasi çalıştayı için davet",
-  "ing dolartl beklentisini açıkladı",
-  "hava kuvvetleri komutanından katarda eurofighter uçuşu",
   "son dakika s400ler endonezyaya satılacak mı erdoğan açıkladı",
   "kar kalınlığı 81 santimetreye ulaştı dağcılar ilerlemekte güçlük çekti",
   "son dakika g20 zirvesinin ardından başkan erdoğandan önemli mesajlar",
@@ -4372,6 +4368,10 @@
   "bakan memişoğlu duyurdu yerli kalp akciğer makinesi seri üretime hazır",
   "gaziantepin unutulmaya yüz tutmuş lezzetinin püf noktalarını ustası paylaştı",
   "tünel sayesinde boğaz hattındaki trafik yoğunluğu azalacak",
-  "asgari ücret için gözler 3 toplantıda"
+  "asgari ücret için gözler 3 toplantıda",
+  "fenerbahçede semedonun yerine flaş isim imam olmak isteyen yıldız gündemde",
+  "yeni partinin kararına kılıçdaroğlundan tepki bunu yapmak zorundasınız",
+  "ak partili gökçekten sert çıkış asla bu milletin bütçesini yapamayacaksınız",
+  "asgari ücrette üçüncü toplantı öncesi masada neler var"
  ]
 }
