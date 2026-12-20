@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3685918-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
    "https://www.haber7.com/dunya/haber/3686007-fransada-skandal-yahudi-okulu-iddiasi-orduya-yardima-gonderiliyorlar",
    "https://www.haber7.com/dunya/haber/3686007-fransada-yahudi-okulu-skandali-ogrencileri-orduya-yardima-gondermisler",
    "https://spor.haber7.com/besiktas/haber/3686008-italiano-ve-vlahovic-referans-oldu-besiktas-sirp-duvar-icin-gorusmelere-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/ulkede-bugun/haber/3686456-artvinde-goruntulendi-les-yiyenin-nesli-tehdit-altinda",
    "https://www.haber7.com/yasam/haber/3686457-255-kilo-altin-cikti-dev-kayanin-icinden-toplandi-tarihte-bir-ilk",
    "https://www.haber7.com/guncel/haber/3686458-vanda-57-buyuklugunde-depremdeki-panik-anlari-kamerada",
-   "https://www.haber7.com/guncel/haber/3686459-81-ile-genelge-gitti-bicak-satisi-yapan-yandi"
+   "https://www.haber7.com/guncel/haber/3686459-81-ile-genelge-gitti-bicak-satisi-yapan-yandi",
+   "https://www.haber7.com/dunya/haber/3686460-buz-kutleleri-nehri-tikadi-mezarligi-su-basti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2238,7 +2238,6 @@
    "https://www.mynet.com/magazin/ekin-su-culculoglu-londra-da-kapidan-dondu-benim-kim-oldugumu-biliyor-musun-130100609334"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/hindistanda-hayvanat-bahcesinden-kacan-kaplan-fillerin-de-katildigi-calismalarla-8-gun-sonra-canli-1110996098.html",
    "https://anlatilaninotesi.com.tr/20261213/kadikoyde-dev-randevu-fenerbahce-trabzonspor-muhtemel-11ler-1110996650.html",
    "https://anlatilaninotesi.com.tr/20261213/abdde-metroda-oldurulen-cinli-gocmen-jacky-liang-icin-binlerce-kisi-sokaga-cikti-cinayetin-mazereti-1110996726.html",
    "https://anlatilaninotesi.com.tr/20261213/arac-kuyrugu-olustu-kirklarelinde-derekoy-sinir-kapisinda-trafik-yogunlugu-yasaniyor-1110997468.html",
@@ -2737,7 +2736,8 @@
    "https://anlatilaninotesi.com.tr/20261220/turkiyede-hava-ikiye-bolundu-iki-kent-arasinda-26-derece-fark-ruzgarin-hizi-saatte-60-kmyi-bulacak-1111142288.html",
    "https://anlatilaninotesi.com.tr/20261220/van-sabaha-kadar-sallandi-57lik-depremin-ardindan-82-artci-oldu-1111144150.html",
    "https://anlatilaninotesi.com.tr/20261220/van-depremi-sonrasi-muradiyede-acik-ogretim-sinavi-ertelendi-1111144679.html",
-   "https://anlatilaninotesi.com.tr/20261220/kanadada-yasanan-siber-saldirinin-ardindan-rekor-veri-sizintisi-350-bin-kisinin-bilgileri-risk-1111144900.html"
+   "https://anlatilaninotesi.com.tr/20261220/kanadada-yasanan-siber-saldirinin-ardindan-rekor-veri-sizintisi-350-bin-kisinin-bilgileri-risk-1111144900.html",
+   "https://anlatilaninotesi.com.tr/20261220/besiktas-ve-fenerbahce-icin-ingiltereden-mateo-kovacic-savasi-1111145177.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2861,9 +2861,6 @@
   ]
  },
  "recent_titles": [
-  "rojin kabaiş dosyasında yeni gelişme 9 şüpheliye hapis istemi",
-  "genç fikirlere 25 milyon tl destek",
-  "türkiyede üretildi hyundai ioniq 3 euro ncap testlerinden 5 yıldız aldı",
   "rusya savunma bakanlığı ukrayna ordusu son 24 saatte 965 asker kaybetti",
   "israilde eski savunma bakanı katzdan yeni hükümete işgali sürdürün çağrısı",
   "türk dünyasında dil birliği için yeni adım",
@@ -4360,6 +4357,9 @@
   "artvinde görüntülendi leş yiyenin nesli tehdit altında",
   "255 kilo altın çıktı dev kayanın içinden toplandı tarihte bir ilk",
   "vanda 57 büyüklüğünde depremdeki panik anları kamerada",
-  "81 ile genelge gitti bıçak satışı yapan yandı"
+  "81 ile genelge gitti bıçak satışı yapan yandı",
+  "buz kütleleri nehri tıkadı mezarlığı su bastı",
+  "yapay zeka devinden itiraf gibi açıklama kontrol edemiyoruz",
+  "beşiktaş ve fenerbahçe için ingiltereden mateo kovacic savaşı"
  ]
 }
