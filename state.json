@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686029-kirmizi-bultenle-aranan-fatih-uzunyayla-yunanistandan-turkiyeye-getirildi",
-   "https://www.haber7.com/guncel/haber/3686035-bakan-ciftci-yeni-goreve-iadeler-olabilir-suriyelilere-vatandaslik-sorusuna-net-cevap",
    "https://spor.haber7.com/fenerbahce/haber/3686033-juventus-ve-roma-karsi-karsiya-fenerbahceli-yildiz-icin-15-milyon-euro-detayi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-yeni-kural-geliyor-artik-zorunlu-oldu",
    "https://www.haber7.com/guncel/haber/3686037-bakan-ciftci-duyurdu-sinir-asan-suclara-karsi-turkpol-ve-islampol-hazirligi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/medya/haber/3686481-asiyede-konakta-sular-durulmuyor-duyduklarindan-sonra-ne-yapacak",
    "https://spor.haber7.com/galatasaray/haber/3686482-ridvan-dilmenden-galatasaray-icin-bomba-iddia-okan-hoca-ile-kopmus-artik",
    "https://www.haber7.com/guncel/haber/3686483-baskent-kulisinde-mehmet-sahinden-onemli-aciklamalar",
-   "https://www.haber7.com/guncel/haber/3686484-turkiyeden-dunyada-bir-ilk-hibrit-itkili-fuze-sistemi-f1in-ucuslu-testleri-suruyor"
+   "https://www.haber7.com/guncel/haber/3686484-turkiyeden-dunyada-bir-ilk-hibrit-itkili-fuze-sistemi-f1in-ucuslu-testleri-suruyor",
+   "https://www.haber7.com/ulkede-bugun/haber/3686485-ardahanda-isiran-soguk-termometreler-eksi-31-dereceyi-gosterdi",
+   "https://www.haber7.com/dunya/haber/3686486-tel-aviv-karisti-gostericiler-otoyolu-kapatip-meydanlari-atese-verdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2241,7 +2241,6 @@
    "https://www.mynet.com/magazin/aleyna-solaker-guller-ve-gunahlar-den-ayrildi-hoscakal-azra-130100609340"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/trump-acikladi-kremlin-dogruladi-putin-g20ye-video-konferans-yoluyla-katilacak-1110997772.html",
    "https://anlatilaninotesi.com.tr/20261213/aile-ve-sosyal-hizmetler-bakanligina-7-bin-personel-atanacak-1110997885.html",
    "https://anlatilaninotesi.com.tr/20261213/abdde-camiye-saldiri-sonrasi-musluman-toplum-liderlerinden-yetkililere-cagri-irkci-soylemlerinizi-1110998327.html",
    "https://anlatilaninotesi.com.tr/20261213/kereste-fabrikasindaki-patlama-1-isci-oldu-1110998069.html",
@@ -2740,7 +2739,8 @@
    "https://anlatilaninotesi.com.tr/20261220/besiktas-ve-fenerbahce-icin-ingiltereden-mateo-kovacic-savasi-1111145177.html",
    "https://anlatilaninotesi.com.tr/20261220/zincir-magazalarda-yeni-donem-bez-canta-ve-file-ucretsiz-mi-olacak-1111145439.html",
    "https://anlatilaninotesi.com.tr/20261220/turistik-dogu-ekspresinin-33-saatlik-yolculugu-yarin-basliyor-1111145728.html",
-   "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html"
+   "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
+   "https://anlatilaninotesi.com.tr/20261220/kanadanin-ardindan-malezyada-da-siber-saldiri-bankalar-islemlere-sinir-getirdi-1111146695.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2864,10 +2864,6 @@
   ]
  },
  "recent_titles": [
-  "g20de tatlı anlar meloniden takaichiye dostluk hediyesi",
-  "gelinde hançer sessiz kalmıyor irem intikam için ne yapacak",
-  "bakan bolat arnavutlukta iş dünyasıyla bir araya gelecek",
-  "vali canalp yapımı devam eden il emniyet müdürlüğü binasını ziyaret etti",
   "samed ağırbaş geri dönüşüm işçilerinin emeği sıfır atık hareketinin en kıymetli unsurlarından biri",
   "türkiye ile arnavutluk arasında 2 milyar dolarlık ticaret hedefi",
   "rusya ile ukrayna arasında şimdiye kadarki en kapsamlı savaş esiri takası başladı",
@@ -4363,6 +4359,10 @@
   "rıdvan dilmenden galatasaray için bomba iddia okan hoca ile kopmuş artık",
   "başkent kulisinde mehmet şahinden önemli açıklamalar",
   "türkiyeden dünyada bir ilk hibrit itkili füze sistemi f1in uçuşlu testleri sürüyor",
-  "ardahanda ısıran soğuk termometreler eksi 31 dereceyi gördü"
+  "ardahanda ısıran soğuk termometreler eksi 31 dereceyi gördü",
+  "tel aviv karıştı göstericiler otoyolu kapatıp meydanları ateşe verdi",
+  "4 ülke tarafından aranan 5 kişi istanbulda yakalandı",
+  "cooper flagg 48 sayı ile şov yaptı mavericks bullsu farklı geçti",
+  "kanadanın ardından malezyada da siber saldırı bankalar işlemlere sınır getirdi"
  ]
 }
