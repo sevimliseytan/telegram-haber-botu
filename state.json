@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3685774-tirebolu-2-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685772-istanbul-19-aile-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3685770-usak-1-sulh-hukuk-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3685769-agri-icra-dairesi-mudurlugu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3686598-bahceli-meclise-geldi",
    "https://www.haber7.com/siyaset/haber/3686598-musavat-dervisoglu-devlet-bahceliyi-gordugu-gibi-ayaga-kalkti-ceketini-ilikledi",
    "https://spor.haber7.com/super-lig/haber/3686581-kartal-doludizgin-evinde-fark-atti-zirveye-mesaj-gonderdi",
-   "https://www.haber7.com/dunya/haber/3686599-lubnan-ve-suriye-sinirindaki-son-sinir-kapisi-da-acildi-kritik-turkiye-detayi"
+   "https://www.haber7.com/dunya/haber/3686599-lubnan-ve-suriye-sinirindaki-son-sinir-kapisi-da-acildi-kritik-turkiye-detayi",
+   "https://www.haber7.com/dunya/haber/3686600-kripto-milyarderi-kendi-sehrini-kuruyor-vergi-yok-kendi-mahkemeleri-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2246,7 +2246,6 @@
    "https://www.mynet.com/magazin/ozcan-deniz-neden-batti-her-seyi-tek-tek-anlatti-130100609358"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/bakan-gurlek-duyurdu-dort-ilde-5-ila-14-yillik-faili-mechul-4-cinayet-aydinlatildi-1111005164.html",
    "https://anlatilaninotesi.com.tr/20261213/kediler-ve-sahipleri-arasindaki-bag-incelendi-hormon-seviyelerinde-baglanti-bulundu-1111004356.html",
    "https://anlatilaninotesi.com.tr/20261213/bilim-insanlarindan-iklim-uyarisi-dort-yildan-az-sure-kaldi-1111005373.html",
    "https://anlatilaninotesi.com.tr/20261213/turkiye-ve-7-ulkeden-israilin-gazzedeki-son-hava-saldirisina-en-guclu-sekilde-kinama-1111005775.html",
@@ -2745,7 +2744,8 @@
    "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html",
    "https://anlatilaninotesi.com.tr/20261220/gaziantepte-11-yasindaki-cocuk-130-metrelik-kuyuya-dustu-kurtarma-calismalari-basladi-1111152121.html",
    "https://anlatilaninotesi.com.tr/20261220/deprem-sonrasi-ilce-genelinde-egitime-2-gun-ara-verildi-1111152461.html",
-   "https://anlatilaninotesi.com.tr/20261220/abd-karayiplerde-bir-tekneyi-daha-vurdu-4-kisi-hayatini-kaybetti-1111153057.html"
+   "https://anlatilaninotesi.com.tr/20261220/abd-karayiplerde-bir-tekneyi-daha-vurdu-4-kisi-hayatini-kaybetti-1111153057.html",
+   "https://anlatilaninotesi.com.tr/20261220/ak-parti-grup-baskanvekili-zenginden-fon-cikisi-bu-listeler-aciklansin-1111153327.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2873,9 +2873,6 @@
   ]
  },
  "recent_titles": [
-  "avrupanın 4 büyük otomotiv devinden made in eu uyarısı tam tersi sonuçları olabilir",
-  "terkos gölünden 9 gün sonra acı haber enes selimin cansız bedeni bulundu",
-  "karla kaplı yolda kayan minibüs yayalara daldı 2 kadın son anda kurtuldu",
   "emine erdoğandan g20 paylaşımı dünya barışına hizmet etmesini temenni ediyorum",
   "almanyanın gaz depoları boşalıyor 2011den bu yana en düşük seviye",
   "içişleri bakan yardımcısı yiğitbaşı kadesten yapılan ihbara ortalama ulaşma süresi 67 dakika",
@@ -4372,6 +4369,9 @@
   "abd karayiplerde bir tekneyi daha vurdu 4 kişi hayatını kaybetti",
   "müsavat dervişoğlu devlet bahçeliyi gördüğü gibi ayağa kalktı ceketini ilikledi",
   "kartal doludizgin evinde fark attı zirveye mesaj gönderdi",
-  "lübnan ve suriye sınırındaki son sınır kapısı da açıldı kritik türkiye detayı"
+  "lübnan ve suriye sınırındaki son sınır kapısı da açıldı kritik türkiye detayı",
+  "kripto milyarderi kendi şehrini kuruyor vergi yok kendi mahkemeleri olacak",
+  "vlahovicten çılgın seri rekora ortak oldu",
+  "ak parti grup başkanvekili zenginden fon çıkışı bu listeler açıklansın"
  ]
 }
