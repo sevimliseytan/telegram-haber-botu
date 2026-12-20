@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686145-istanbulun-barajlarinda-son-durum-uzmanindan-2027-uyarisi",
    "https://spor.haber7.com/super-lig/haber/3686147-16-macta-21-gole-katki-yapti-super-ligin-yildizi-zaferi-yorumladi",
    "https://www.haber7.com/dunya/haber/3686148-basbakan-halki-boyle-uyardi-nakit-para-ve-kagit-harita-saklayin",
    "https://spor.haber7.com/fenerbahce/haber/3686149-emre-belozoglu-uzgun-olmamiz-gerekiyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686587-japonyadaki-deprem-erzincanda-kaydedildi",
    "https://www.haber7.com/guncel/haber/3686588-sislide-gecekondu-yangini-mahalleli-sokaga-dokuldu",
    "https://spor.haber7.com/super-lig/haber/3686589-gaziantep-fkdan-volkan-demirel-karari",
-   "https://www.haber7.com/guncel/haber/3686590-trafikte-yol-kesip-cama-yumruk-attilar-magandalara-360-bin-lira-ceza-kesildi"
+   "https://www.haber7.com/guncel/haber/3686590-trafikte-yol-kesip-cama-yumruk-attilar-magandalara-360-bin-lira-ceza-kesildi",
+   "https://www.haber7.com/guncel/haber/3686590-trafikte-yol-kesip-aynasini-kirdilar-magandalara-360-bin-lira-ceza"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2246,7 +2246,6 @@
    "https://www.mynet.com/magazin/ozcan-deniz-neden-batti-her-seyi-tek-tek-anlatti-130100609358"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/orduda-yuksekten-dusen-kisiyi-tutmaya-calisan-muhtarin-ayagi-kirildi-1111004720.html",
    "https://anlatilaninotesi.com.tr/20261213/ozgur-ozelden-besim-dutlulu-aciklamasi-gorevine-devam-edecek-1111004836.html",
    "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-ukrayna-askeri-sanayi-isletmelerine-elektrik-saglayan-uc-trafo-merkezini-vurdu-1111005046.html",
    "https://anlatilaninotesi.com.tr/20261213/bakan-gurlek-duyurdu-dort-ilde-5-ila-14-yillik-faili-mechul-4-cinayet-aydinlatildi-1111005164.html",
@@ -2745,7 +2744,8 @@
    "https://anlatilaninotesi.com.tr/20261220/vandaki-deprem-sonrasi-234-artci-son-duruma-iliskin-afaddan-bilgilendirme-geldi-1111150344.html",
    "https://anlatilaninotesi.com.tr/20261220/yapay-zeka-caginda-ilk-isini-arayan-gencler-neden-zorlaniyor-1111150518.html",
    "https://anlatilaninotesi.com.tr/20261220/basin-ilan-kurumu-yonetmeligine-degisiklik-gazetecilerin-calisma-sartlari-degisti-1111151108.html",
-   "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html"
+   "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html",
+   "https://anlatilaninotesi.com.tr/20261220/gaziantepte-11-yasindaki-cocuk-130-metrelik-kuyuya-dustu-kurtarma-calismalari-basladi-1111152121.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2873,9 +2873,6 @@
   ]
  },
  "recent_titles": [
-  "israil ordusu güney suriyedeki bir bm tesisine ateş açtı israil basınına göre can kayıpları var",
-  "israil suriyede bm tesisini yanlışlıkla vurdu ölü ve yaralılar var",
-  "sahaya girip oyunu durdurmuştu parke artık ona emanet denerek görev verildi",
   "başkan özdemirden emşav genel merkezine ziyaret",
   "g20de imzalar atıldı zengezur koridoru neden bu kadar önemli",
   "1 lig ekibi kar yağışı altında çalıştı",
@@ -4372,6 +4369,9 @@
   "şişlide gecekondu yangını mahalleli sokağa döküldü",
   "gaziantep fkdan volkan demirel kararı",
   "dmm türk f16ları somali federal güçlerini yanlışlıkla bombaladı iddiaları tamamen asılsızdır",
-  "trafikte yol kesip cama yumruk attılar magandalara 360 bin lira ceza kesildi"
+  "trafikte yol kesip cama yumruk attılar magandalara 360 bin lira ceza kesildi",
+  "trafikte yol kesip aynasını kırdılar magandalara 360 bin lira ceza",
+  "beşiktaşçaykur rizespor canli",
+  "gaziantepte 11 yaşındaki çocuk 130 metrelik kuyuya düştü kurtarma çalışmaları başladı"
  ]
 }
