@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3686059-tff-baskan-vekili-hastaneye-kaldirildi",
-   "https://www.haber7.com/ulkede-bugun/haber/3686054-mardinde-her-gun-turk-bayraginin-onunde-durup-dua-ediyor",
-   "https://spor.haber7.com/uefa-konferans-ligi/haber/3686060-konferans-liginde-sampiyonluk-hesabi-trabzonsporun-kupayi-kazanma-ihtimali-aciklandi",
-   "https://www.haber7.com/teknoloji/haber/3686061-operator-devine-59-milyon-dolarlik-veri-ihlali-faturasi",
-   "https://www.haber7.com/seyahat/haber/3686064-temel-kazisinda-surpriz-kesif-kahramanmarastaki-insaatta-calismalar-durduruldu",
    "https://www.haber7.com/guncel/haber/3686063-kadin-girisimcilerin-turkiyeye-acilan-kapisi-teknoloji-yarisinda-kazanan-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686065-trafik-cezalarinin-etkisi-rakamlara-yansidi-bakan-ciftci-tek-tek-acikladi",
    "https://www.haber7.com/dunya/haber/3686066-rusya-besik-gibi-sallandi-72-olculdu",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3686497-afla-birlikte-443-bin-869-kisi-yeniden-universiteli-oldu",
    "https://www.haber7.com/guncel/haber/3686498-bakan-ersoy-turkiye-maarif-vakfini-ziyaret-etti",
    "https://www.haber7.com/ulkede-bugun/haber/3686499-serikte-dereye-dusen-murati-arama-calismalarinda-8inci-gun",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686501-altinda-dusus-surecek-mi-uzmanlarin-2027-tahmini-aciklandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686501-altinda-dusus-surecek-mi-uzmanlarin-2027-tahmini-aciklandi",
+   "https://www.haber7.com/antalya/3686499-serikte-dereye-dusen-murati-arama-calismalarinda-8inci-gun",
+   "https://www.haber7.com/teknoloji/haber/3686500-dunyanin-hafizasi-degisti-bir-zamanlar-boyle-gorunuyorlardi",
+   "https://spor.haber7.com/trabzonspor/haber/3686502-trabzonsporda-kocaelispor-maci-oncesi-salah-seferberligi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-yeni-kural-geliyor-artik-zorunlu-oldu",
+   "https://www.haber7.com/guncel/haber/3686503-yaya-gecidinde-motor-dehseti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2866,7 +2866,6 @@
   ]
  },
  "recent_titles": [
-  "hindistanda acı bilanço kömür madeni faciasında 18 ölü",
   "turkcell 5g lansmanına 2026 avrupa mükemmellik ödülü",
   "malatyada 47 büyüklüğünde deprem",
   "trabzonspor sırbistanda sahaya çıkacak işte uefa konferans liginde haftanın programı",
@@ -4365,6 +4364,7 @@
   "bakan ersoy türkiye maarif vakfını ziyaret etti",
   "altında düşüş sürecek mi uzmanların 2027 tahmini açıklandı",
   "dünyanın hafızası değişti bir zamanlar böyle görünüyorlardı",
-  "trabzonsporda kocaelispor maçı öncesi salah seferberliği"
+  "trabzonsporda kocaelispor maçı öncesi salah seferberliği",
+  "yaya geçidinde motor dehşeti"
  ]
 }
