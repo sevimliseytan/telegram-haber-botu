@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686014-eurofighter-typhoonda-bir-esik-daha-gecildi-ikinci-turk-pilot-ilk-yalniz-ucusunu-yapti",
    "https://www.haber7.com/guncel/haber/3686015-s-400-caatsa-ve-f-35-denkleminde-5-kritik-asama",
    "https://www.haber7.com/guncel/haber/3686016-samsunda-22-yil-once-islenen-cinayetin-suphelisi-istanbulda-yakalandi",
    "https://www.haber7.com/seyahat/haber/3686017-polonya-ve-isveci-degil-artvini-tercih-ettiler-savsat-zirveleri-kayakcilari-cezbediyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3686465-canli-yayinda-kapkac-muhabir-neye-ugradigini-sasirdi",
    "https://www.haber7.com/yasam/haber/3686467-koklu-havayolu-sirketi-faaliyetine-son-veriyor-bir-donem-kapaniyor",
    "https://www.haber7.com/guncel/haber/3686466-kahramanmarasta-cikan-yanginda-anne-ve-2-kizi-yasamini-yitirdi",
-   "https://spor.haber7.com/galatasaray/haber/3686468-bulent-timurlenk-gsaraydan-gonderilmesi-gereken-isimleri-acikladi-cekirge-sicrayamadi"
+   "https://spor.haber7.com/galatasaray/haber/3686468-bulent-timurlenk-gsaraydan-gonderilmesi-gereken-isimleri-acikladi-cekirge-sicrayamadi",
+   "https://www.haber7.com/guncel/haber/3686469-bakan-ciftciden-vandaki-depremle-ilgili-aciklama-205-artci-sarsinti-kaydedildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2239,7 +2239,6 @@
    "https://www.mynet.com/magazin/oyku-karayel-moda-da-kafe-acmis-fatih-altayli-dan-senin-neyine-sorusu-130100609337"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/arac-kuyrugu-olustu-kirklarelinde-derekoy-sinir-kapisinda-trafik-yogunlugu-yasaniyor-1110997468.html",
    "https://anlatilaninotesi.com.tr/20261213/trump-acikladi-kremlin-dogruladi-putin-g20ye-video-konferans-yoluyla-katilacak-1110997772.html",
    "https://anlatilaninotesi.com.tr/20261213/aile-ve-sosyal-hizmetler-bakanligina-7-bin-personel-atanacak-1110997885.html",
    "https://anlatilaninotesi.com.tr/20261213/abdde-camiye-saldiri-sonrasi-musluman-toplum-liderlerinden-yetkililere-cagri-irkci-soylemlerinizi-1110998327.html",
@@ -2738,7 +2737,8 @@
    "https://anlatilaninotesi.com.tr/20261220/kanadada-yasanan-siber-saldirinin-ardindan-rekor-veri-sizintisi-350-bin-kisinin-bilgileri-risk-1111144900.html",
    "https://anlatilaninotesi.com.tr/20261220/besiktas-ve-fenerbahce-icin-ingiltereden-mateo-kovacic-savasi-1111145177.html",
    "https://anlatilaninotesi.com.tr/20261220/zincir-magazalarda-yeni-donem-bez-canta-ve-file-ucretsiz-mi-olacak-1111145439.html",
-   "https://anlatilaninotesi.com.tr/20261220/turistik-dogu-ekspresinin-33-saatlik-yolculugu-yarin-basliyor-1111145728.html"
+   "https://anlatilaninotesi.com.tr/20261220/turistik-dogu-ekspresinin-33-saatlik-yolculugu-yarin-basliyor-1111145728.html",
+   "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2862,8 +2862,6 @@
   ]
  },
  "recent_titles": [
-  "spor yaparken villasına girdiler ünlü fenomeni ve ailesi kelepçeyle bağladılar",
-  "bakan ersoy ilk kez duyurdu istanbulda uluslararası dizi ve film fuarı başlıyor",
   "böyle bahtsızlık görülmedi 3 kez isabet ettiyapay zeka katrilyonda bir ihtimal verdi",
   "kar kalınlığı 1 metreyi aştı köylüler su için yola düştü",
   "japonyada dış ticaret açığı beklentilerin üzerine çıktı",
@@ -4361,6 +4359,8 @@
   "kahramanmaraşta çıkan yangında anne ve 2 kızı yaşamını yitirdi",
   "bülent timurlenk gsaraydan gönderilmesi gereken isimleri açıkladı çekirge sıçrayamadı",
   "öykü karayel modada kafe açmış fatih altaylıdan senin neyine sorusu",
-  "turistik doğu ekspresinin 33 saatlik yolculuğu yarın başlıyor"
+  "turistik doğu ekspresinin 33 saatlik yolculuğu yarın başlıyor",
+  "bakan çiftçiden vandaki depremle ilgili açıklama 205 artçı sarsıntı kaydedildi",
+  "erzuruma inen yolcu uçağının kapısı eksi 21 derecede dondu yolcular mahsur kaldı"
  ]
 }
