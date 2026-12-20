@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3685984-yilmaz-ozdilden-muhalefete-tepki-turkiye-f-35-konusuyor-ozel-papaganla-poz-veriyor",
-   "https://spor.haber7.com/super-lig/haber/3685985-kasimpasada-fenerbahce-maci-oncesi-uzucu-haber-annesini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3685986-asgari-ucret-zammina-sayili-gunler-kaldi-butun-odemeler-maasla-birlikte-degisecek",
    "https://www.haber7.com/guncel/haber/3685987-evlat-vahseti-tartistigi-babasini-oldurdu",
    "https://spor.haber7.com/galatasaray/haber/3685988-okan-buruk-alanyaspor-macinda-2-dalyasini-yapabilir",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686426-kacak-emlakcilara-goz-actirilmayacak-ilan-sisteminde-yeni-donem",
    "https://ekonomi.haber7.com/ekonomi/haber/3686427-gram-altinda-dusus-suruyor-yatirimcilar-dikkat",
    "https://www.haber7.com/kultur/haber/3686428-3417-milyon-dolarlik-tazminat-golgesindeki-annas-archive-durma-noktasina-geldi",
-   "https://www.haber7.com/seyahat/haber/3686429-sivasta-kayak-keyfi-gece-de-surdu-yildiz-daginda-gece-kayagina-yogun-ilgi"
+   "https://www.haber7.com/seyahat/haber/3686429-sivasta-kayak-keyfi-gece-de-surdu-yildiz-daginda-gece-kayagina-yogun-ilgi",
+   "https://www.haber7.com/dunya/haber/3686430-kuba-lideri-diaz-canelden-abdye-sert-tepki-mudahale-icin-hicbir-gerekce-yok",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686431-motorine-zam-bekleniyor-litre-fiyati-90-tlyi-asacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2233,7 +2233,8 @@
    "https://www.mynet.com/magazin/mal-varligini-tek-tek-saymisti-ozcan-deniz-den-itiraf-30-yillik-birikimim-gitti-130100609316",
    "https://www.mynet.com/magazin/fizik-profesoru-mete-atature-duygu-sarisin-i-ailesinden-istedi-130100609319",
    "https://www.mynet.com/magazin/omur-usta-13-bolumde-neler-olacak-seyirciye-ikiye-bolen-fragman-130100609325",
-   "https://www.mynet.com/magazin/aybuke-pusat-li-fragman-gundem-oldu-esref-tek-2-bolum-ne-zaman-yayinlanacak-130100609331"
+   "https://www.mynet.com/magazin/aybuke-pusat-li-fragman-gundem-oldu-esref-tek-2-bolum-ne-zaman-yayinlanacak-130100609331",
+   "https://www.mynet.com/magazin/pazar-aksami-televizyonda-neler-var-20-aralik-2026-tv-yayin-akisi-ve-bu-aksamki-diziler-130100609328"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261213/resmi-gazetede-yayimlandi-malttan-uretilen-biralar-icin-otv-artirildi-1110994256.html",
@@ -2859,7 +2860,6 @@
   ]
  },
  "recent_titles": [
-  "son itirafı pes dedirtti nvidianın ceosu gündemden düşmüyor",
   "hrant dink suikastında yeni rapor silahı ogün samast ateşlememiş",
   "sattığı lahananın içinden çıktı 3 gündür sahibini arıyor",
   "fitchten türkiye ekonomisi için büyüme uyarısı",
@@ -4358,6 +4358,7 @@
   "sivasta kayak keyfi gece de sürdü yıldız dağında gece kayağına yoğun ilgi",
   "küba lideri diazcanelden abdye sert tepki müdahale için hiçbir gerekçe yok",
   "motorine zam bekleniyor litre fiyatı 90 tlyi aşacak",
-  "aybüke pusatlı fragman gündem oldu eşref tek 2 bölüm ne zaman yayınlanacak"
+  "aybüke pusatlı fragman gündem oldu eşref tek 2 bölüm ne zaman yayınlanacak",
+  "pazar akşamı televizyonda neler var 20 aralık 2026 tv yayın akışı ve bu akşamki diziler"
  ]
 }
