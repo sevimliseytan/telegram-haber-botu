@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686082-26-gundur-aranan-adamdan-aci-haber-ormanda-cesedi-bulundu",
    "https://www.haber7.com/kultur/haber/3686083-konyada-seb-i-arus-gecesi-bakanlardan-mevlana-ve-gazze-mesaji",
    "https://www.haber7.com/aydin/3686084-aydinda-vurulmus-halde-bulundu-1-milyon-115-bin-943-tl-ceza-kesildi",
    "https://www.haber7.com/dunya/haber/3686086-r4-grubundan-berlinde-ortak-aciklama",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3686521-levent-tuzemenden-okan-buruka-deniz-gul-tepkisi",
    "https://www.haber7.com/guncel/haber/3686522-canini-hice-sayan-gencin-metro-yolcugu-korkuttu",
    "https://www.haber7.com/dunya/haber/3686524-eski-abd-kongre-uyesi-gaetz-israil-icin-savasmayi-birakmaliyiz",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3686523-fenerbahceye-rakip-olacak-umit-ozatin-emre-belozoglu-sozleri-gundem-oldu"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3686523-fenerbahceye-rakip-olacak-umit-ozatin-emre-belozoglu-sozleri-gundem-oldu",
+   "https://www.haber7.com/guncel/haber/3686525-aydinda-arinin-soktugu-kisi-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2244,7 +2244,6 @@
    "https://www.mynet.com/magazin/devrim-ozkan-o-ses-turkiye-yilbasi-ozel-de-sarki-soyleyecek-130100609352"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/putin-rusya-avrupadan-gelebilecek-olasi-bir-saldiriyi-puskurtmeye-hazir-1110999803.html",
    "https://anlatilaninotesi.com.tr/20261213/israilde-eisenkot-hukumetine-karsi-protestoda-arbede-netanyahudan-daha-yeni-basliyoruz-aciklamasi-1111001163.html",
    "https://anlatilaninotesi.com.tr/20261213/rusyanin-ozel-askeri-harekati-suruyor-son-bir-gunde-ukrayna-ordusu-1020-asker-kaybetti-1111001800.html",
    "https://anlatilaninotesi.com.tr/20261213/hamile-yolcu-istanbul-havalimaninda-dogum-yapti-1111001429.html",
@@ -2743,7 +2742,8 @@
    "https://anlatilaninotesi.com.tr/20261220/hindistanda-sosyal-medyada-13-yas-altina-ebeveyn-onayi-onerisi-1111146935.html",
    "https://anlatilaninotesi.com.tr/20261220/suudi-arabistanin-enerji-altyapisi-hedefte-ciddedeki-gaz-tesisi-vuruldu-1111147332.html",
    "https://anlatilaninotesi.com.tr/20261220/amerikan-ruyasi-bitiyor-72-yil-sonra-bir-ilk-abdden-goc-edenlerin-sayisi-ulkeye-gelen-gocu-gecti-1111147747.html",
-   "https://anlatilaninotesi.com.tr/20261220/rusya-harkov-bolgesinin-berejniy-yerlesiminde-kontrolu-sagladi-1111148199.html"
+   "https://anlatilaninotesi.com.tr/20261220/rusya-harkov-bolgesinin-berejniy-yerlesiminde-kontrolu-sagladi-1111148199.html",
+   "https://anlatilaninotesi.com.tr/20261220/dereye-dusmustu-antalyada-10-yasindaki-murat-cakar-icin-27-kilometrelik-hat-taraniyor-1111148478.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2869,9 +2869,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul otogarında hareketli saatler yolcusuz otobüsten 435 bin hap çıktı",
-  "kazakistanın 35 yaş günü",
-  "mardinde motosiklet ile hafif ticari araç çarpıştı 2 ölü 2 yaralı",
   "elazığda istinat duvarı çöktü facianın eşiğinden dönüldü",
   "made in eu krizinde türkiyenin yol haritası diplomasi hukuk ve b planı devrede",
   "otogar esnafı zorda ibbye tepkiler büyük",
@@ -4368,6 +4365,9 @@
   "devrim özkan o ses türkiye yılbaşı özelde şarkı söyleyecek",
   "eski abd kongre üyesi gaetz israil için savaşmayı bırakmalıyız",
   "rusya harkov bölgesinin berejnıy yerleşiminde kontrolü sağladı",
-  "fenerbahçeye rakip olacak ümit özatın emre belözoğlu sözleri gündem oldu"
+  "fenerbahçeye rakip olacak ümit özatın emre belözoğlu sözleri gündem oldu",
+  "aydında arının soktuğu kişi öldü",
+  "eskişehirde otomobil ile motosiklet çarpıştı 1 yaralı",
+  "dereye düşmüştü antalyada 10 yaşındaki murat çakar için 27 kilometrelik hat taranıyor"
  ]
 }
