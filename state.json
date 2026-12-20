@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686163-camiyi-korurken-sehit-olmustu-david-alstonun-hac-yolculugu-ortaya-cikti",
    "https://www.haber7.com/dunya/haber/3686164-basbakan-zeydiden-net-talimat-silahli-gruplara-yer-yok",
    "https://www.haber7.com/dunya/haber/3686165-eski-itc-baskani-hasan-turanin-oglu-aracta-olu-bulundu",
    "https://www.haber7.com/dunya/haber/3686166-yunanistandan-uc-ulkeye-kustah-istek-turkiyeye-satmayin",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3686618-milli-yildiz-tek-golle-takimina-zaferi-getirdi",
    "https://www.haber7.com/guncel/haber/3686619-turkiye-notam-yayimladi-iki-il-arasinda-700-kilometrelik-alani-kapsiyor-tam-160-bin-feet",
    "https://spor.haber7.com/ikinci-lig/haber/3686620-bursaspordan-tffye-secim-cagrisi-ertugrul-dogana-seslendiler",
-   "https://spor.haber7.com/trabzonspor/haber/3686621-ertugrul-dogandan-taraftarini-heyecanlandiran-sozler-dunya-yildizini-acikladi"
+   "https://spor.haber7.com/trabzonspor/haber/3686621-ertugrul-dogandan-taraftarini-heyecanlandiran-sozler-dunya-yildizini-acikladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686622-emekli-maaslariyla-ilgili-aciklama-cevdet-yilmaz-iyilestirme-icin-kaynak-gosterdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2246,7 +2246,6 @@
    "https://www.mynet.com/magazin/ozcan-deniz-neden-batti-her-seyi-tek-tek-anlatti-130100609358"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/the-six-million-dollar-man-the-fall-guy-gibi-yapimlarin-yildizi-lee-majors-hayatini-kaybetti--1111006069.html",
    "https://anlatilaninotesi.com.tr/20261213/derbide-kazanan-fenerbahce-oldu-1111006472.html",
    "https://anlatilaninotesi.com.tr/20261213/izmirde-karaya-oturan-teknede-429-kilogram-uyusturucu-bulundu-10-supheli-gozaltina-alindi-1111006614.html",
    "https://anlatilaninotesi.com.tr/20261213/istanbul-valiliginden-sosyal-medyada-paylasilan-goruntulere-iliskin-aciklama-5-lise-ogrencisinden-1111006951.html",
@@ -2745,7 +2744,8 @@
    "https://anlatilaninotesi.com.tr/20261220/ak-parti-grup-baskanvekili-zenginden-fon-cikisi-bu-listeler-aciklansin-1111153327.html",
    "https://anlatilaninotesi.com.tr/20261220/besiktas-sahasinda-caykur-rizesporu-3-0-yendi-zirveyle-fark-4-puana-indi-1111153756.html",
    "https://anlatilaninotesi.com.tr/20261220/ailemiz-istanbul-projesi-istanbul-valisi-gulden-ahmet-hakana-ev-ziyareti-1111154089.html",
-   "https://anlatilaninotesi.com.tr/20261220/gurbulak-gumruk-kapisinda-aracta-yapilan-aramada-214-kilo-uyusturucu-ele-gecirildi-1111154500.html"
+   "https://anlatilaninotesi.com.tr/20261220/gurbulak-gumruk-kapisinda-aracta-yapilan-aramada-214-kilo-uyusturucu-ele-gecirildi-1111154500.html",
+   "https://anlatilaninotesi.com.tr/20261220/yilmaz-2027-yili-butcemizi-kuresel-belirsizliklerin-arttigi-bir-donemin-sartlarini-dikkate-alarak-1111154620.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2873,8 +2873,6 @@
   ]
  },
  "recent_titles": [
-  "vincenzo italianodan taraftarlara çağrı",
-  "abdden irana büyük darbe pezeşkiyan kabul etti yeni yollar arıyoruz",
   "abdden irana büyük darbe pezeşkiyan kabul etti",
   "bakan çiftçi şehitlerimizin emaneti attığımız her adımda vicdanımızın pusulası olacak",
   "abd tom barrack hakkındaki kararını açıkladı",
@@ -4372,6 +4370,8 @@
   "türkiye notam yayımladı iki il arasında 700 kilometrelik alanı kapsıyor tam 160 bin feet",
   "bursaspordan tffye seçim çağrısı ertuğrul doğana seslendiler",
   "ertuğrul doğandan taraftarını heyecanlandıran sözler dünya yıldızını açıkladı",
-  "gürbulak gümrük kapısında araçta yapılan aramada 214 kilo uyuşturucu ele geçirildi"
+  "gürbulak gümrük kapısında araçta yapılan aramada 214 kilo uyuşturucu ele geçirildi",
+  "emekli maaşlarıyla ilgili açıklama cevdet yılmaz iyileştirme için kaynak gösterdi",
+  "yılmaz 2027 yılı bütçemizi küresel belirsizliklerin arttığı bir dönemin şartlarını dikkate alarak hazırladık"
  ]
 }
