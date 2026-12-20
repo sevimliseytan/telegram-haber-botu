@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686115-bakan-kacirdan-avrupaya-made-in-eu-mesaji",
-   "https://spor.haber7.com/trabzonspor/haber/3686116-trabzonspor-ile-papara-yollarini-ayirdi-kapa-bildirildi",
-   "https://spor.haber7.com/diger-branslar/haber/3686117-milli-sporcudan-dunya-sampiyonasinda-altin-madalya",
    "https://www.haber7.com/guncel/haber/3686118-bakan-gulerden-s-400-aciklamasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686119-500-bin-liralik-degeri-olan-araca-234-bin-lira-hayalet-onarim-faturasi-cikardilar",
    "https://spor.haber7.com/diger-branslar/haber/3686120-buyuk-gurur-yasatti-milli-sporcumuz-dunya-ikincisi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3686553-pakistanda-liderlerden-pes-pese-turkiye-mesaji",
    "https://spor.haber7.com/super-lig/haber/3686555-super-ligde-gunun-ikinci-maci-samsunspor-gaziantep-fk",
    "https://www.haber7.com/istanbul/3686554-fatihte-2-bin-500-cocugun-bisiklet-hayali-gercek-oldu",
-   "https://www.haber7.com/guncel/haber/3686558-istanbulda-700-yillik-mirasa-sahip-vakif-acildi"
+   "https://www.haber7.com/guncel/haber/3686558-istanbulda-700-yillik-mirasa-sahip-vakif-acildi",
+   "https://www.haber7.com/3sayfa/haber/3686557-antalyada-aci-olay-yarali-diye-geldikleri-hastanede-evlatlarinin-oldugunu-ogrendiler",
+   "https://www.haber7.com/saglik/haber/3686556-bakan-memisoglu-duyurdu-yerli-kalp-akciger-makinesi-seri-uretime-hazir",
+   "https://www.haber7.com/seyahat/haber/3686559-gaziantepin-unutulmaya-yuz-tutmus-lezzetinin-puf-noktalarini-ustasi-paylasti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2868,12 +2868,11 @@
    "https://www.turkiyehaberajansi.com/edirne-emniyet-muduru-ayhan-basarili-polisleri-odullendirdi/132037/",
    "https://www.turkiyehaberajansi.com/polis-akademisi-75-komiser-yardimcisi-adayi-alacak/132038/",
    "https://www.turkiyehaberajansi.com/polis-kizi-sarkici-ebru-yasar-in-aci-gunu/132039/",
-   "https://www.turkiyehaberajansi.com/kagithane-de-turan-sokak-yenilendi-ve-alandaki-parka-sehit-sercan-bas-adi-verildi/132029/"
+   "https://www.turkiyehaberajansi.com/kagithane-de-turan-sokak-yenilendi-ve-alandaki-parka-sehit-sercan-bas-adi-verildi/132029/",
+   "https://www.turkiyehaberajansi.com/bu-tunel-sayesinde-bogaz-hattindaki-trafik-yogunlugu-azalacak/132040/"
   ]
  },
  "recent_titles": [
-  "kayseride kar yağışı etkili oldu",
-  "mhk 2027 fifa hakemlerini açıkladı",
   "büyükşehir dirençli kent hedefiyle 2026da ilklere imza attı",
   "türkiyenin f35 teslim takvimi belli oluyor mete yarardan 69 ay değerlendirmesi",
   "başkan süleyman aksoydan demokrasi çalıştayı için davet",
@@ -4371,6 +4370,8 @@
   "tzob genel başkanı bayraktardan çiftçi borçları için çağrı faizsiz olarak en az 1 yıl ertelenmeli",
   "istanbulda 700 yıllık mirasa sahip vakıf açıldı",
   "antalyada acı olay yaralı diye geldikleri hastanede evlatlarının öldüğünü öğrendiler",
-  "bakan memişoğlu duyurdu yerli kalp akciğer makinesi seri üretime hazır"
+  "bakan memişoğlu duyurdu yerli kalp akciğer makinesi seri üretime hazır",
+  "gaziantepin unutulmaya yüz tutmuş lezzetinin püf noktalarını ustası paylaştı",
+  "tünel sayesinde boğaz hattındaki trafik yoğunluğu azalacak"
  ]
 }
