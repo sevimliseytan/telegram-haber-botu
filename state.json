@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kitap/haber/3686142-hayati-sirdan-yeni-kitap-secere-gunahsiz-kitap",
-   "https://spor.haber7.com/fenerbahce/haber/3686143-fenerbahce-taraftarlarindan-yonetim-istifa-tezahuratlari",
-   "https://spor.haber7.com/fenerbahce/haber/3686144-herkes-kendine-sormali-diyen-fenerbahcenin-yildizi-puan-kayiplarinin-sebebini-acikladi",
    "https://www.haber7.com/guncel/haber/3686145-istanbulun-barajlarinda-son-durum",
    "https://ekonomi.haber7.com/ekonomi/haber/3686146-nvidia-ceosu-huangin-serveti-78-milyar-dolar-eridi-ona-ragmen-en-zenginler-arasinda",
    "https://www.haber7.com/guncel/haber/3686145-istanbulun-barajlarinda-son-durum-uzmanindan-2027-uyarisi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686582-asgari-ucret-ne-kadar-olacak-4-farkli-senaryo-ortaya-cikti",
    "https://www.haber7.com/dunya/haber/3686583-irandan-son-dakika-karari-tum-kamu-kurumlari-tatil-edildi",
    "https://www.haber7.com/saglik/haber/3686584-avrupada-ilk-kez-goruldu-yeni-virus-varyanti-alarmi-5-kiside-tespit-edildi",
-   "https://www.haber7.com/siyaset/haber/3686585-yilin-son-secim-anketi-sonuclari-aciklandi-iste-partilerin-oy-oranlari-zirvede-fark-var"
+   "https://www.haber7.com/siyaset/haber/3686585-yilin-son-secim-anketi-sonuclari-aciklandi-iste-partilerin-oy-oranlari-zirvede-fark-var",
+   "https://www.haber7.com/guncel/haber/3686586-tekirdagda-takla-atan-arac-restoranin-bahcesine-girdi-o-anlar-kamerada",
+   "https://www.haber7.com/guncel/haber/3686587-japonyadaki-deprem-erzincanda-kaydedildi",
+   "https://www.haber7.com/guncel/haber/3686588-sislide-gecekondu-yangini-mahalleli-sokaga-dokuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2246,7 +2246,6 @@
    "https://www.mynet.com/magazin/ozcan-deniz-neden-batti-her-seyi-tek-tek-anlatti-130100609358"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/abdde-mahkemeden-trumpin-washingtondaki-golf-sahasi-projesine-engel-1111004120.html",
    "https://anlatilaninotesi.com.tr/20261213/orduda-yuksekten-dusen-kisiyi-tutmaya-calisan-muhtarin-ayagi-kirildi-1111004720.html",
    "https://anlatilaninotesi.com.tr/20261213/ozgur-ozelden-besim-dutlulu-aciklamasi-gorevine-devam-edecek-1111004836.html",
    "https://anlatilaninotesi.com.tr/20261213/rus-gucleri-ukrayna-askeri-sanayi-isletmelerine-elektrik-saglayan-uc-trafo-merkezini-vurdu-1111005046.html",
@@ -2745,7 +2744,8 @@
    "https://anlatilaninotesi.com.tr/20261220/turkiyenin-estetik-haritasi-degisti-en-cok-tercih-edilen-ameliyat-belli-oldu-1111150095.html",
    "https://anlatilaninotesi.com.tr/20261220/vandaki-deprem-sonrasi-234-artci-son-duruma-iliskin-afaddan-bilgilendirme-geldi-1111150344.html",
    "https://anlatilaninotesi.com.tr/20261220/yapay-zeka-caginda-ilk-isini-arayan-gencler-neden-zorlaniyor-1111150518.html",
-   "https://anlatilaninotesi.com.tr/20261220/basin-ilan-kurumu-yonetmeligine-degisiklik-gazetecilerin-calisma-sartlari-degisti-1111151108.html"
+   "https://anlatilaninotesi.com.tr/20261220/basin-ilan-kurumu-yonetmeligine-degisiklik-gazetecilerin-calisma-sartlari-degisti-1111151108.html",
+   "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2873,9 +2873,6 @@
   ]
  },
  "recent_titles": [
-  "balıkesirin sındırgı ilçesinde 4 büyüklüğünde deprem",
-  "fırtınanın genç yıldızına serie adan talip yönetim kararını verdi",
-  "rusya savunma bakanlığı karadenizde ukraynaya askeri yük taşıyan gemi vuruldu",
   "terkos gölünde kaybolan enes selimin cansız bedeni bulundu",
   "israil ordusu güney suriyedeki bir bm tesisine ateş açtı israil basınına göre can kayıpları var",
   "israil suriyede bm tesisini yanlışlıkla vurdu ölü ve yaralılar var",
@@ -4372,6 +4369,9 @@
   "basın ilan kurumu yönetmeliğine değişiklik gazetecilerin çalışma şartları değişti",
   "yılın son seçim anketi sonuçları açıklandı işte partilerin oy oranları zirvede fark var",
   "tekirdağda takla atan araç restoranın bahçesine girdi o anlar kamerada",
-  "japonyadaki deprem erzincanda kaydedildi"
+  "japonyadaki deprem erzincanda kaydedildi",
+  "şişlide gecekondu yangını mahalleli sokağa döküldü",
+  "gaziantep fkdan volkan demirel kararı",
+  "dmm türk f16ları somali federal güçlerini yanlışlıkla bombaladı iddiaları tamamen asılsızdır"
  ]
 }
