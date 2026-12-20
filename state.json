@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686016-fotografi-yaslandirildi-yuz-binlerce-kisi-tarandi-22-yillik-firari-yakalandi",
-   "https://www.haber7.com/yasam/haber/3685568-trafikte-yapmayin-ciddi-masraf-cikariyor-arac-sahiplerini-ilgilendiriyor",
-   "https://spor.haber7.com/super-lig/haber/3686018-amed-evinde-goztepeye-karsi",
-   "https://www.haber7.com/yasam/haber/3685961-suruculer-dikkat-e-devletten-girip-sorgulayin-yoksa-ret-yiyebilirsiniz",
-   "https://www.haber7.com/guncel/haber/3686019-ozlem-gurses-maymun-punch-icin-hazirlanan-yapay-zeka-videosunu-gercek-sanip-agladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686020-asgari-ucret-zammi-oncesi-kritik-zirve",
    "https://www.haber7.com/guncel/haber/3686005-sabah-gokyuzunde-belirmisti-gizemli-cismin-sirri-cozuldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3686021-hurmuz-riski-ve-iran-ablukasi-navlunu-sisiriyor-goldmandan-2027-tahmini",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3686469-bakan-ciftciden-vandaki-depremle-ilgili-aciklama-205-artci-sarsinti-kaydedildi",
    "https://www.haber7.com/dunya/haber/3686470-vance-protestocularla-tartisti-oradan-bagiracaginiza-gelin-buradan-konusun",
    "https://www.haber7.com/dunya/haber/3686471-kuba-devlet-baskani-diaz-canel-burasi-isgalci-abd-icin-cehennem-olacak",
-   "https://www.haber7.com/guncel/haber/3686420-bazi-belediyeler-vergi-yuzsuzleri-listesine-girdi"
+   "https://www.haber7.com/guncel/haber/3686420-bazi-belediyeler-vergi-yuzsuzleri-listesine-girdi",
+   "https://www.haber7.com/yasam/haber/3686463-sivasta-saskina-ceviren-anlar-ayi-3-metre-yukseklikteki-cite-tirmandi",
+   "https://www.haber7.com/sirnak/3686473-sirnakta-bahari-oldurulen-supheli-tutuklandi",
+   "https://www.haber7.com/dunya/haber/3686472-gazzede-insani-dram-devam-ediyor-saganak-yagis-cadirlari-sular-altinda-birakti",
+   "https://www.haber7.com/guncel/haber/3686474-elazigda-kamyonet-agaca-carpip-yan-yatti-1-yarali",
+   "https://spor.haber7.com/galatasaray/haber/3686475-nihat-kahveciden-galatasarayli-yildiz-icin-olay-cikis-verin-besiktasa"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2236,7 +2236,8 @@
    "https://www.mynet.com/magazin/aybuke-pusat-li-fragman-gundem-oldu-esref-tek-2-bolum-ne-zaman-yayinlanacak-130100609331",
    "https://www.mynet.com/magazin/pazar-aksami-televizyonda-neler-var-20-aralik-2026-tv-yayin-akisi-ve-bu-aksamki-diziler-130100609328",
    "https://www.mynet.com/magazin/ekin-su-culculoglu-londra-da-kapidan-dondu-benim-kim-oldugumu-biliyor-musun-130100609334",
-   "https://www.mynet.com/magazin/oyku-karayel-moda-da-kafe-acmis-fatih-altayli-dan-senin-neyine-sorusu-130100609337"
+   "https://www.mynet.com/magazin/oyku-karayel-moda-da-kafe-acmis-fatih-altayli-dan-senin-neyine-sorusu-130100609337",
+   "https://www.mynet.com/magazin/guller-ve-gunahlar-in-azra-si-aleyna-solaker-guller-ve-gunahlar-dan-ayrildi-130100609340"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261213/trump-acikladi-kremlin-dogruladi-putin-g20ye-video-konferans-yoluyla-katilacak-1110997772.html",
@@ -2862,9 +2863,6 @@
   ]
  },
  "recent_titles": [
-  "kosta rikada freni boşalan tır dehşet saçtı 13 yaralı",
-  "kalbim sana emanette raja babasını kaybediyor kendisini affedebilecek mi",
-  "özgür özel yine alay konusu oldu papağana yeni parti dedirtmeye çalıştı",
   "rusya savunma bakanlığı ukrayna ordusunun 418 ihası düşürüldü",
   "hollanda basını avrupalı istihbarat servisleri rusyaya karşı gizli sabotaj ağı kurdu",
   "trabzonspordan mohamed salah ve fabinho için sakatlık açıklaması",
@@ -4361,6 +4359,9 @@
   "bazı belediyeler vergi yüzsüzleri listesine girdi",
   "şırnakta baharı öldürülen şüpheli tutuklandı",
   "gazzede insani dram devam ediyor sağanak yağış çadırları sular altında bıraktı",
-  "elazığda kamyonet ağaca çarpıp yan yattı 1 yaralı"
+  "elazığda kamyonet ağaca çarpıp yan yattı 1 yaralı",
+  "nihat kahveciden galatasaraylı yıldız için olay çıkış verin beşiktaşa",
+  "hava yolu sektörüne 24 yılda 351 milyar dolar yatırım",
+  "güller ve günahların azrası aleyna solaker güller ve günahlardan ayrıldı"
  ]
 }
