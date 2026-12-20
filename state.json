@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686066-son-dakika-iki-ulke-71-ile-sallandi-iste-korkutan-depreme-dair-ilk-bilgiler",
    "https://www.haber7.com/kultur/haber/3686081-niyazi-sayinin-113-eseri-konyada-sanatseverlerle-bulustu",
    "https://www.haber7.com/guncel/haber/3686082-26-gundur-aranan-adamdan-aci-haber-ormanda-cesedi-bulundu",
    "https://www.haber7.com/kultur/haber/3686083-konyada-seb-i-arus-gecesi-bakanlardan-mevlana-ve-gazze-mesaji",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/izmir/3686520-gelecegin-denizcilerine-korfezde-uygulamali-egitim",
    "https://www.haber7.com/yasam/haber/3685961-suruculer-dikkat-e-devletten-girip-sorgulayin-yoksa-ret-yiyebilirsiniz",
    "https://spor.haber7.com/galatasaray/haber/3686521-levent-tuzemenden-okan-buruka-deniz-gul-tepkisi",
-   "https://www.haber7.com/guncel/haber/3686522-canini-hice-sayan-gencin-metro-yolcugu-korkuttu"
+   "https://www.haber7.com/guncel/haber/3686522-canini-hice-sayan-gencin-metro-yolcugu-korkuttu",
+   "https://www.haber7.com/dunya/haber/3686524-eski-abd-kongre-uyesi-gaetz-israil-icin-savasmayi-birakmaliyiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2244,7 +2244,6 @@
    "https://www.mynet.com/magazin/devrim-ozkan-o-ses-turkiye-yilbasi-ozel-de-sarki-soyleyecek-130100609352"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/iran-devrim-muhafizlari-ordusu-hurmuz-bogazinda-3-petrol-tankerinde-patlama--1110999416.html",
    "https://anlatilaninotesi.com.tr/20261213/putin-rusya-avrupadan-gelebilecek-olasi-bir-saldiriyi-puskurtmeye-hazir-1110999803.html",
    "https://anlatilaninotesi.com.tr/20261213/israilde-eisenkot-hukumetine-karsi-protestoda-arbede-netanyahudan-daha-yeni-basliyoruz-aciklamasi-1111001163.html",
    "https://anlatilaninotesi.com.tr/20261213/rusyanin-ozel-askeri-harekati-suruyor-son-bir-gunde-ukrayna-ordusu-1020-asker-kaybetti-1111001800.html",
@@ -2743,7 +2742,8 @@
    "https://anlatilaninotesi.com.tr/20261220/rubio-moskova-ve-kiev-barisa-henuz-hazir-degil-1111147169.html",
    "https://anlatilaninotesi.com.tr/20261220/hindistanda-sosyal-medyada-13-yas-altina-ebeveyn-onayi-onerisi-1111146935.html",
    "https://anlatilaninotesi.com.tr/20261220/suudi-arabistanin-enerji-altyapisi-hedefte-ciddedeki-gaz-tesisi-vuruldu-1111147332.html",
-   "https://anlatilaninotesi.com.tr/20261220/amerikan-ruyasi-bitiyor-72-yil-sonra-bir-ilk-abdden-goc-edenlerin-sayisi-ulkeye-gelen-gocu-gecti-1111147747.html"
+   "https://anlatilaninotesi.com.tr/20261220/amerikan-ruyasi-bitiyor-72-yil-sonra-bir-ilk-abdden-goc-edenlerin-sayisi-ulkeye-gelen-gocu-gecti-1111147747.html",
+   "https://anlatilaninotesi.com.tr/20261220/rusya-harkov-bolgesinin-berejniy-yerlesiminde-kontrolu-sagladi-1111148199.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2869,8 +2869,6 @@
   ]
  },
  "recent_titles": [
-  "üniversite sıralarından haber merkezine bik ve omüden iş birliği",
-  "pezeşkiyan abd artık hazır diyerek duyurdu",
   "ev sahibi olma hayali dolandırıcılıkla bitti sazan sarmalı ile 400 bin lirasını aldılar",
   "istanbul otogarında hareketli saatler yolcusuz otobüsten 435 bin hap çıktı",
   "kazakistanın 35 yaş günü",
@@ -4368,6 +4366,8 @@
   "tolgahan sayışman ve rabia soytürk aynı dizide başkasının şarkısından tanıtım geldi",
   "levent tüzemenden okan buruka deniz gül tepkisi",
   "canını hiçe sayan gencin metro yolcuğu korkuttu",
-  "devrim özkan o ses türkiye yılbaşı özelde şarkı söyleyecek"
+  "devrim özkan o ses türkiye yılbaşı özelde şarkı söyleyecek",
+  "eski abd kongre üyesi gaetz israil için savaşmayı bırakmalıyız",
+  "rusya harkov bölgesinin berejnıy yerleşiminde kontrolü sağladı"
  ]
 }
