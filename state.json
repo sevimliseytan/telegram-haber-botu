@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686257-bitcoin-yatirimcisina-kotu-haber-200-bin-dolarlik-tahmin-100-bin-dolara-indirildi",
-   "https://www.haber7.com/guncel/haber/3686259-muglada-42-buyuklugunde-deprem",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686258-kredi-karti-borcu-olan-herkesi-ilgilendiriyor-yapilandirmada-bu-hatayi-yapan-yandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686260-6g-masasinda-turk-imzasi-turkcell-222-dokumanin-ucte-birinde-lider-oldu",
    "https://spor.haber7.com/besiktas/haber/3686262-son-dakika-resmen-aciklandi-besiktas-borca-batti",
    "https://www.haber7.com/3sayfa/haber/3686261-odun-toplamak-icin-gitti-ucurumdan-dusup-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3686263-haftanin-kazandiranlari-belli-oldu-iste-yatirim-araclarinin-haftalik-getirisi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/yasam/haber/3686703-market-raflarinda-yasaklaniyor-izin-verilmeyecek-2027de-boyle-satilacak",
    "https://www.haber7.com/guncel/haber/3686704-22-ilde-dev-uyusturucu-operasyonu-869-kg-madde-ele-gecirildi-137-tutuklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3686705-evlenecek-genclere-1-milyar-tlden-fazla-odeme-cocuk-sahibi-olanlarin-borcu-siliniyor",
-   "https://www.haber7.com/guncel/haber/3686706-ibb-115-milyar-lira-butce-ayirmisti-mezarliklar-batakliga-dondu"
+   "https://www.haber7.com/guncel/haber/3686706-ibb-115-milyar-lira-butce-ayirmisti-mezarliklar-batakliga-dondu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686708-turkiyeden-bagimsizlik-hamlesi-cip-uretiminde-yeni-adim",
+   "https://www.haber7.com/saglik/haber/3686707-kabus-10-yildir-devam-ediyor-gogsundeki-dinmeyen-agri-eve-hapsetti",
+   "https://www.haber7.com/siyaset/haber/3686709-ak-partili-yayman-ikinci-25-yil-icin-haziriz-turkiye-cagini-aciyoruz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686710-kasim-kampanyalari-e-ticaret-lojistigine-ivme-kazandirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2255,7 +2255,6 @@
    "https://www.mynet.com/magazin/pazar-aksaminin-reyting-sonuclari-aciklandi-omur-usta-zirvede-daha-17-takipte-130100609412"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/metanin-ardindan-microsoftta-da-kuresel-kesinti-250den-fazla-ucus-iptal-edildi-1111011936.html",
    "https://anlatilaninotesi.com.tr/20261214/dmitriyevden-abdye-yatirim-ve-normallesme-mesaji-1111012119.html",
    "https://anlatilaninotesi.com.tr/20261214/sosyal-medyada-makyaj-videolari-paylasan-kadin-tazminatindan-oldu-1111012385.html",
    "https://anlatilaninotesi.com.tr/20261214/ticaret-bakanligindan-asgari-ucret-uyarisi-fiyat-artislarina-dikkat-1111012235.html",
@@ -2754,7 +2753,8 @@
    "https://anlatilaninotesi.com.tr/20261221/burs-miktarlari-artti-tubitak-duyurdu--arastirmaci-ve-ogrencilere-sunulan-miktar-yukseldi-1111159523.html",
    "https://anlatilaninotesi.com.tr/20261221/akaryakita-zam-bekleniyor-bu-gece-yarisi-tabelalar-degisecek-1111159809.html",
    "https://anlatilaninotesi.com.tr/20261221/yargitay-son-noktayi--koydu-sosyal-medyadaki-randevu-mesajlari-zina-sayildi-1111160201.html",
-   "https://anlatilaninotesi.com.tr/20261221/alkolsuz-iceceklere-yeni-duzenleme-geliyor-limonataya-yuzde-10-limon-suyu-sarti-1111160351.html"
+   "https://anlatilaninotesi.com.tr/20261221/alkolsuz-iceceklere-yeni-duzenleme-geliyor-limonataya-yuzde-10-limon-suyu-sarti-1111160351.html",
+   "https://anlatilaninotesi.com.tr/20261221/gayrettepe-yangininda-kardesini-kaybeden-fatma-getizmen-davanin-basindan-beri-olasi-kast-istiyoruz-1111160737.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2883,8 +2883,6 @@
   ]
  },
  "recent_titles": [
-  "fırtına sırbistan deplasmanında kızılyıldıztrabzonspor muhtemel 11ler",
-  "2027de ihracatı yasaklanan çiçek soğanları belirlendi",
   "malatyadaki depremin ardından 2 uzmandan korkutan açıklama işte beklenen büyüklük",
   "zengezur barışın koridoru mu küresel rekabetin yeni cephesi mi",
   "akaryakıtta ötv düzenlemesi resmileşti benzin ve motorine indirim gelecek mi",
@@ -4382,6 +4380,8 @@
   "ibb 115 milyar lira bütçe ayırmıştı mezarlıklar bataklığa döndü",
   "türkiyeden bağımsızlık hamlesi çip üretiminde yeni adım",
   "kabus 10 yıldır devam ediyor göğsündeki dinmeyen ağrı eve hapsetti",
-  "ak partili yayman ikinci 25 yıl için hazırız türkiye çağını açıyoruz"
+  "ak partili yayman ikinci 25 yıl için hazırız türkiye çağını açıyoruz",
+  "kasım kampanyaları eticaret lojistiğine ivme kazandırdı",
+  "gayrettepe yangınında kardeşini kaybeden fatma getizmen davanın başından beri olası kast istiyoruz"
  ]
 }
