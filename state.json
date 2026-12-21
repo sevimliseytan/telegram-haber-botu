@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686319-beyaz-saraya-kadin-ajan-tuzagi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686320-turkiye-ekonomisi-icin-2027-uyarisi-is-dunyasindan-uretim-ve-yatirim-cagrisi",
-   "https://www.haber7.com/kultur/haber/3686321-dunya-capinda-fenomen-muzikal-wicked-istanbul-ve-ankaraya-geliyor",
-   "https://www.haber7.com/guncel/haber/3686322-suleyman-basadan-deprem-uyarisi-cografya-kader-degildir-felaketi-biz-hazirliyoruz",
-   "https://www.haber7.com/dunya/haber/3686323-japonyadan-8-buyuklugunde-deprem-uyarisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686324-yabanci-sermayeli-sirketler-turkiyede-144-milyon-kisiye-is-verdi",
    "https://spor.haber7.com/trabzonspor/haber/3686325-trabzonsporda-paul-onuachu-defteri-kapaniyor-menajeri-masaya-oturdu",
    "https://www.haber7.com/ulkede-bugun/haber/3686326-samsunda-8-ayda-ceza-ustune-ceza-yedi-makbuzlar-boyunu-asti",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3686767-bingolde-ticari-taksi-ile-otomobil-carpisti-3-yarali",
    "https://www.haber7.com/medya/haber/3686768-gelinde-iremin-hanceri-kiskandirma-cabalari-daha-ne-kadar-dayanabilecek",
    "https://spor.haber7.com/trabzonspor/haber/3686769-ingiliz-basini-bonservisi-duyurdu-trabzonspor-tottenham-ile-el-sikisti",
-   "https://spor.haber7.com/trabzonspor/haber/3686770-trabzonsporda-ernest-muci-soku-kocaelispor-macinda-forma-giyemeyecek"
+   "https://spor.haber7.com/trabzonspor/haber/3686770-trabzonsporda-ernest-muci-soku-kocaelispor-macinda-forma-giyemeyecek",
+   "https://www.haber7.com/sakarya/3686764-ciplak-elle-yilan-yakaliyordu-yurt-disindan-reddedilmeyecek-bir-teklif-aldi",
+   "https://www.haber7.com/guncel/haber/3686772-bikten-gazete-ve-haber-sitelerine-yapay-zeka-kisitlamasi",
+   "https://www.haber7.com/dunya/haber/3686771-sirbistanda-eski-basbakan-vucevic-gozaltina-alindi",
+   "https://www.haber7.com/guncel/haber/3686773-2026da-turkiyeyi-yasa-bogan-kayiplar-aramizdan-ayrilan-unlu-isimler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686774-emekli-zamminda-kritik-viraj-60-30-10-modelinde-gozler-meclis-takviminde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2256,10 +2256,10 @@
    "https://www.mynet.com/magazin/14-20-aralik-haftalik-reyting-sonuclari-yeni-dizi-tasacak-bu-deniz-i-tahtindan-etti-130100609415",
    "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421",
    "https://www.mynet.com/magazin/daha-17-31-bolum-fragmani-yayinlandi-x-te-yorum-patlamasi-yasandi-senarist-diziyi-rezil-etti-130100609385",
-   "https://www.mynet.com/magazin/52-yasindaki-mel-c-nin-genclik-sirri-ortaya-cikti-kereviz-sapi-suyu-degil-130100609424"
+   "https://www.mynet.com/magazin/52-yasindaki-mel-c-nin-genclik-sirri-ortaya-cikti-kereviz-sapi-suyu-degil-130100609424",
+   "https://www.mynet.com/magazin/lale-belkis-aci-haberi-verdi-beyaz-kelebekler-in-solisti-ulku-ust-sarpkan-hayatini-kaybetti-130100609427"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/kalp-yetmezligi-tedavisinde-yeni-kesif-nar-tuketimiyle-olusan-molekul-umut-veriyor-1111016343.html",
    "https://anlatilaninotesi.com.tr/20261214/irandan-sahel-ulkelerine-ziyaret-ilk-dortlu-toplanti-nijerde-yapilacak-1111015195.html",
    "https://anlatilaninotesi.com.tr/20261214/yazar-ziya-sakir-yilmaz-gecmisin-mirasini-tasimak-zorunda-degilsiniz-1111016735.html",
    "https://anlatilaninotesi.com.tr/20261214/rus-askeri-uzman-matviycuk-sarmat-fuzeleri-nato-fuze-savunma-sistemleri-icin-neredeyse-ulasilamaz-1111016938.html",
@@ -2758,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/yasa-disi-bahis-tahir-ediz-kiray-adliyeye-sevk-edildi-1111164674.html",
    "https://anlatilaninotesi.com.tr/20261221/pentagon-kontrollu-f-35ler-turkiyeye-uygun-degil-bu-tarihi-bir-hata-1111165573.html",
    "https://anlatilaninotesi.com.tr/20261221/canli-yayinda-muhabirin-telefonu-calindi-hirsiz-kendini-cekti-1111165331.html",
-   "https://anlatilaninotesi.com.tr/20261221/buyukelci-karlov-rus-disislerinde-anildi-lavrov-konustu-tum-yasamini-ulkesine-hizmet-etmeye-adadi-1111166272.html"
+   "https://anlatilaninotesi.com.tr/20261221/buyukelci-karlov-rus-disislerinde-anildi-lavrov-konustu-tum-yasamini-ulkesine-hizmet-etmeye-adadi-1111166272.html",
+   "https://anlatilaninotesi.com.tr/20261221/40-yillik-arazi-anlasmazligi-sona-erdi-iki-dava-sonuclandi-1111166648.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2883,14 +2884,11 @@
    "https://www.turkiyehaberajansi.com/polis-kizi-sarkici-ebru-yasar-in-aci-gunu/132039/",
    "https://www.turkiyehaberajansi.com/kagithane-de-turan-sokak-yenilendi-ve-alandaki-parka-sehit-sercan-bas-adi-verildi/132029/",
    "https://www.turkiyehaberajansi.com/bu-tunel-sayesinde-bogaz-hattindaki-trafik-yogunlugu-azalacak/132040/",
-   "https://www.turkiyehaberajansi.com/kilicdaroglu-ndan-diyarbakir-ziyareti-kayyim-uygulamasinin-kalkmasi-lazim/132041/"
+   "https://www.turkiyehaberajansi.com/kilicdaroglu-ndan-diyarbakir-ziyareti-kayyim-uygulamasinin-kalkmasi-lazim/132041/",
+   "https://www.turkiyehaberajansi.com/turk-siirinin-dunyaya-acilan-sesi-osman-ozturk/132043/"
   ]
  },
  "recent_titles": [
-  "uzmandan uyarı şişlik ve karın ağrısını hafife almayın",
-  "tarihi geçiren ceza ödeyecek araç sahipleri dikkat masraf çıkarıyor",
-  "ebru gündeşin ev ayakkabılarının fiyatı dudak uçuklattı servet değerinde",
-  "milyonlarca kişiyi ilgilendiriyor geçerli trafik sigortası olmayan araçların muayeneleri yapılamayacak",
   "hakkaride uyuşturucu operasyonu 406 kilo madde ele geçirildi",
   "bülent turandan parlamenter sisteme dönüş isteyenlere cevap",
   "türkiye yollarındaki elektrikli otomobil sayısı 515 bini aştı",
@@ -4386,6 +4384,10 @@
   "trabzonsporda ernest muçi şoku kocaelispor maçında forma giyemeyecek",
   "bikten gazete ve haber sitelerine yapay zeka kısıtlaması",
   "sırbistanda eski başbakan vucevic gözaltına alındı",
-  "2026da türkiyeyi yasa boğan kayıplar aramızdan ayrılan ünlü isimler"
+  "2026da türkiyeyi yasa boğan kayıplar aramızdan ayrılan ünlü isimler",
+  "emekli zammında kritik viraj 603010 modelinde gözler meclis takviminde",
+  "lale belkıs acı haberi verdi beyaz kelebeklerin solisti ülkü üst sarpkan hayatını kaybetti",
+  "40 yıllık arazi anlaşmazlığı sona erdi iki dava sonuçlandı",
+  "türk şiirinin dünyaya açılan sesi osman öztürk"
  ]
 }
