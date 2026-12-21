@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686203-a101de-milyonluk-canta-dar-gelirlinin-marketinde-luksun-boylesi",
    "https://www.haber7.com/teknoloji/haber/3686205-kaanda-heyecan-dorukta-gunler-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686206-made-in-eu-krizi-buyuyor-bakan-bolat-acikladi-avrupada-250-bin-kisi-isini-kaybedebilir",
    "https://www.haber7.com/guncel/haber/3686207-konya-sevginin-manevi-baskenti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar",
    "https://www.haber7.com/dunya/haber/3686640-suriyede-turk-lirasi-donemi-bitiyor",
    "https://www.haber7.com/guncel/haber/3686641-kis-sert-geciyor-64-il-sifirin-altinda-eksi-31i-gorduk",
-   "https://www.haber7.com/dunya/haber/3686642-maduroya-oynadigi-bahisle-hayatini-karartti"
+   "https://www.haber7.com/dunya/haber/3686642-maduroya-oynadigi-bahisle-hayatini-karartti",
+   "https://www.haber7.com/seyahat/haber/3686643-golyazida-kis-guzelligi-yukselen-sular-mahallenin-manzarasini-degistiriyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2251,7 +2251,6 @@
    "https://www.mynet.com/magazin/48-yasindaki-selma-ergec-guzellik-sirrini-acikladi-prusyali-dadisindan-kalma-aliskanligi-sasirtti-130100609394"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/cinin-kuzeybatisinda-meydana-gelen-depremde-37-kisi-hayatini-kaybetti-1111008934.html",
    "https://anlatilaninotesi.com.tr/20261214/meteorolojiden-pes-pese-uyarilar-kar-don-ve-firtina-kapida-1111008323.html",
    "https://anlatilaninotesi.com.tr/20261214/meta-yine-sallantida-facebook-instagram-ve-whatsapp-coktu-1111009047.html",
    "https://anlatilaninotesi.com.tr/20261214/iran-kuveytteki-abd-ussune-saldiri-duzenledigini-duyurdu-1111009328.html",
@@ -2750,7 +2749,8 @@
    "https://anlatilaninotesi.com.tr/20261221/yilin-son-kabine-toplantisi-bugun-17-milyon-emeklinin-gozu-bestepede-gundemde-neler-olacak-1111156430.html",
    "https://anlatilaninotesi.com.tr/20261221/israilde-netanyahu-yanlisi-gosterilerde-43-polis-yaralandi-1111156633.html",
    "https://anlatilaninotesi.com.tr/20261221/arda-guler-real-madridde-ronaldonun-rekorunu-kirdi-1111156822.html",
-   "https://anlatilaninotesi.com.tr/20261221/the-four-seasonsin-efsane-sesi-frankie-valli-hayatini-kaybetti-1111157189.html"
+   "https://anlatilaninotesi.com.tr/20261221/the-four-seasonsin-efsane-sesi-frankie-valli-hayatini-kaybetti-1111157189.html",
+   "https://anlatilaninotesi.com.tr/20261221/yapay-zeka-yuzunden-googleda-ikinci-istifa-cok-hizli-ilerliyor-1111157413.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2879,8 +2879,6 @@
   ]
  },
  "recent_titles": [
-  "komşu ülkede sıcak saatler başbakandan orduya talimat bölgede hareketlilik",
-  "eyyüp kadir inandan izmir için rota yeniden oluşturuldu paylaşımı",
   "kızılırmak milli emlak müdürlüğü",
   "bayındır cumhuriyet başsavcılığı",
   "istanbul sulh hukuk mahkemeleri satış memurluğu",
@@ -4378,6 +4376,8 @@
   "arda güler real madridde ronaldonun rekorunu kırdı",
   "maduroya oynadığı bahisle hayatını kararttı",
   "the four seasonsın efsane sesi frankie valli hayatını kaybetti",
-  "48 yaşındaki selma ergeç güzellik sırrını açıkladı prusyalı dadısından kalma alışkanlığı şaşırttı"
+  "48 yaşındaki selma ergeç güzellik sırrını açıkladı prusyalı dadısından kalma alışkanlığı şaşırttı",
+  "gölyazıda kış güzelliği yükselen sular mahallenin manzarasını değiştiriyor",
+  "yapay zeka yüzünden googleda ikinci istifa çok hızlı ilerliyor"
  ]
 }
