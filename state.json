@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686415-tel-aviv-karisti-israilli-eski-bakan-ben-gvir-polis-mudahalesiyle-yere-kapaklandi",
    "https://www.haber7.com/guncel/haber/3686416-vandaki-deprem-sonrasi-vatandaslar-soguk-havaya-ragmen-disariya-cikti",
    "https://www.haber7.com/guncel/haber/3686417-ak-partili-kaynak-bu-memlekete-bir-insan-nasil-bu-kadar-dusmanlik-yapar",
    "https://www.haber7.com/guncel/haber/3686418-vandaki-deprem-sonrasi-sener-usumezsoydan-ilk-aciklama",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3686876-filistine-destek-uefayi-cildirtti-besiktasa-skandal-ceza-iddiasi",
    "https://www.haber7.com/3sayfa/haber/3686877-sanliurfada-cok-sayida-uzun-namlulu-silah-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3686878-ibbye-yonelik-yolsuzluk-davasinda-mutalaa-aciklandi",
-   "https://spor.haber7.com/trabzonspor/haber/3686866-firtina-905te-yikildi-trabzonspora-evinde-kocaelispor-darbesi"
+   "https://spor.haber7.com/trabzonspor/haber/3686866-firtina-905te-yikildi-trabzonspora-evinde-kocaelispor-darbesi",
+   "https://spor.haber7.com/futbol/haber/3686879-hakemler-dosyasi-sorusturmasinda-4-supheli-tutuklama-talebiyle-sevk-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/rus-uzman-hicbir-ulke-hedeflerine-hipersonik-hizda-ucabilen-savas-basliklari-olan-stratejik-1111031484.html",
    "https://anlatilaninotesi.com.tr/20261215/trabzonsporda-salah-gelismesi-yildiz-isim-ingiltere-yolcusu-1111031813.html",
    "https://anlatilaninotesi.com.tr/20261215/premier-ligde-manchester-city-depremi-207-puan-silinebilir-1111032274.html",
    "https://anlatilaninotesi.com.tr/20261215/tom-barrack-sam-komsulariyla-baris-istedigini-israil-de-sinirinda-guvenlik-ve-sukunet-istedigini-1111032565.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/ak-parti-grubu-ve-dem-parti-heyeti-mecliste-bir-araya-geldi-1111176059.html",
    "https://anlatilaninotesi.com.tr/20261221/21-aralik-en-uzun-gece-sinopta-yasanacak-1111176536.html",
    "https://anlatilaninotesi.com.tr/20261221/polonya-kaliningradla-sinir-bolgesinde-700-kilometrelik-bir-tahkimat-hatti-olusturuyor-1111176668.html",
-   "https://anlatilaninotesi.com.tr/20261221/ibb-davasi-1234-sayfalik-mutaala-mahkemeye-sunuldu-1111176902.html"
+   "https://anlatilaninotesi.com.tr/20261221/ibb-davasi-1234-sayfalik-mutaala-mahkemeye-sunuldu-1111176902.html",
+   "https://anlatilaninotesi.com.tr/20261221/trabzonspor-kocaelispora-905de-yenildi-1111177110.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2891,9 +2891,6 @@
   ]
  },
  "recent_titles": [
-  "manisada 15 tlye alıcı bulamıyor korede ise 1400 liraya kapış kapış gidiyor",
-  "bıçaklı soyguncu hayatının dayağını yedi",
-  "anne babalar dikkat çocukların fotoğraflarını sosyal medyada paylaşmanın riskleri neler",
   "adıyamanda 24 öğrenci hastaneye kaldırıldı",
   "vincenzo italiano dokunuşu beşiktaşın yedeklerinden büyük katkı avrupada 2 sıradalar",
   "dünyanın en iyi 100 peyniri açıklandı türkiyeden sadece bir peynir listeye girebildi",
@@ -4390,6 +4387,9 @@
   "filistine destek uefayı çıldırttı beşiktaşa skandal ceza iddiası",
   "ibbye yönelik yolsuzluk davasında mütalaa açıklandı",
   "fırtına 905te yıkıldı trabzonspora evinde kocaelispor darbesi",
-  "ibb davası 1234 sayfalık mütaala mahkemeye sunuldu"
+  "ibb davası 1234 sayfalık mütaala mahkemeye sunuldu",
+  "hakemler dosyası soruşturmasında 4 şüpheli tutuklama talebiyle sevk edildi",
+  "karadenizdeki notamın ardından roketsandan dikkat çeken paylaşım",
+  "trabzonspor kocaelispora 905de yenildi"
  ]
 }
