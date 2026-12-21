@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686421-sabihadan-kalkan-ucak-erzurumda-buz-kesti",
    "https://www.haber7.com/dunya/haber/3686422-sara-suriyenin-2027-hedeflerini-acikladi",
    "https://www.haber7.com/dunya/haber/3686422-suriyede-yeni-donem-sara-tum-dunyaya-ilan-etti",
    "https://www.haber7.com/siyaset/haber/3686423-turkesten-cumhurbaskaninin-gorev-suresi-sinirini-kaldirma-teklifi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3686881-basbakan-kacirilabilirim-deyip-acikladi-tum-ulkede-abd-alarmi-guvenlik-onlemi-almislar",
    "https://spor.haber7.com/super-lig/haber/3686864-beklenen-guncelleme-yapildi-super-ligin-en-pahali-yildizlari-belli-oldu",
    "https://spor.haber7.com/trabzonspor/haber/3686882-thomas-reis-maglubiyeti-sacma-diyerek-yorumladi",
-   "https://www.haber7.com/dunya/haber/3686883-iran-ordusu-duyurdu-abdye-ait-iha-dusuruldu"
+   "https://www.haber7.com/dunya/haber/3686883-iran-ordusu-duyurdu-abdye-ait-iha-dusuruldu",
+   "https://spor.haber7.com/futbol/haber/3686879-milli-takimlar-sorumlusuydu-tff-yoneticisi-tutuklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/tom-barrack-sam-komsulariyla-baris-istedigini-israil-de-sinirinda-guvenlik-ve-sukunet-istedigini-1111032565.html",
    "https://anlatilaninotesi.com.tr/20261215/mansur-abbas-acikladi-eisenkot-hukumetine-katilmak-istiyoruz-1111034251.html",
    "https://anlatilaninotesi.com.tr/20261215/g20-liderler-zirvesi-basliyor-liderler-tek-tek-alana-geliyor-1111021115.html",
    "https://anlatilaninotesi.com.tr/20261215/asgari-ucrette-kritik-gun-ikinci-toplanti-bugun-yapilacak-1111034721.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/ibb-davasi-1234-sayfalik-mutaala-mahkemeye-sunuldu-1111176902.html",
    "https://anlatilaninotesi.com.tr/20261221/trabzonspor-kocaelispora-905de-yenildi-1111177110.html",
    "https://anlatilaninotesi.com.tr/20261221/ankarada-402-internet-sitesine-erisim-engeli--1111176849.html",
-   "https://anlatilaninotesi.com.tr/20261221/rusya-ukraynada-neo-nazizmin-yayilmasina-iliskin-materyalleri-almanyaya-teslim-etti-1111177491.html"
+   "https://anlatilaninotesi.com.tr/20261221/rusya-ukraynada-neo-nazizmin-yayilmasina-iliskin-materyalleri-almanyaya-teslim-etti-1111177491.html",
+   "https://anlatilaninotesi.com.tr/20261221/andrey-karlovun-esi-marina-karlova-turk-halkinin-destegini-ve-vefasini-hic-unutmayacagim-1111178129.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2891,8 +2891,6 @@
   ]
  },
  "recent_titles": [
-  "g20de erdoğan rüzgarı eski türk diplomatların hazımsızlığı dikkat çekti",
-  "esenyurtta korkutan yıkım anı 15 katlı bina saniyeler içinde böyle çöktü",
   "barışın anahtarı ankarada zelenskiy türkiyeyi işaret etti",
   "ön yargılara aldırmadı erkek berberinde ustalığını konuşturdu",
   "çevre bakanlığı 498 personel alacak başvurular başladı işte kadro dağılımı",
@@ -4390,6 +4388,8 @@
   "rusya ukraynada neonazizmin yayılmasına ilişkin materyalleri almanyaya teslim etti",
   "beklenen güncelleme yapıldı süper ligin en pahalı yıldızları belli oldu",
   "thomas reis mağlubiyeti saçma diyerek yorumladı",
-  "iran ordusu duyurdu abdye ait iha düşürüldü"
+  "iran ordusu duyurdu abdye ait iha düşürüldü",
+  "milli takımlar sorumlusuydu tff yöneticisi tutuklandı",
+  "andrey karlovun eşi marina karlova türk halkının desteğini ve vefasını hiç unutmayacağım"
  ]
 }
