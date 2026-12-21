@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686209-new-yorkta-patlama-cadde-coktu-binalar-bosaltildi",
    "https://www.haber7.com/teknoloji/haber/3686205-kaandan-muthis-haber-geldi-heyecan-dorukta-gunleri-sayiyoruz",
    "https://ekonomi.haber7.com/ekonomi/haber/3686208-2027-ssk-ve-bag-kur-emekli-maasi-ne-kadar-olacak-iste-zamli-maas-hesabi",
    "https://www.haber7.com/medya/haber/3686210-durmusun-rotasi-bu-hafta-afrikayi-gosteriyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686653-goc-dogru-yonetildiginde-guce-donusur",
    "https://www.haber7.com/guncel/haber/3686654-sozun-agirligi-durusun-surekliligi-abdulhamit-gul",
    "https://ekonomi.haber7.com/ekonomi/haber/3686655-2013ten-beri-en-agir-darbe-altin-neden-dusuyor-3-kritik-gelisme-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3686656-rasit-kucuk-hoca-ile-hayat-hikayesini-konustuk-74"
+   "https://www.haber7.com/guncel/haber/3686656-rasit-kucuk-hoca-ile-hayat-hikayesini-konustuk-74",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686657-akaryakitta-tabela-yeniden-degisiyor-sali-gunu-pompaya-yansiyacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2252,7 +2252,6 @@
    "https://www.mynet.com/magazin/burak-ozcivit-taskent-te-sahneye-donem-kostumu-ve-atla-girdi-para-icin-deger-mi-130100609397"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/meta-yine-sallantida-facebook-instagram-ve-whatsapp-coktu-1111009047.html",
    "https://anlatilaninotesi.com.tr/20261214/iran-kuveytteki-abd-ussune-saldiri-duzenledigini-duyurdu-1111009328.html",
    "https://anlatilaninotesi.com.tr/20261214/erdoganin-miamide-ilk-gorusmesi-gozler-trumpa-cevrildi-1111009459.html",
    "https://anlatilaninotesi.com.tr/20261214/belcikada-sira-disi-yilbasi-onlemi-genclere-ev-hapsi-verildi-1111009666.html",
@@ -2751,7 +2750,8 @@
    "https://anlatilaninotesi.com.tr/20261221/arda-guler-real-madridde-ronaldonun-rekorunu-kirdi-1111156822.html",
    "https://anlatilaninotesi.com.tr/20261221/the-four-seasonsin-efsane-sesi-frankie-valli-hayatini-kaybetti-1111157189.html",
    "https://anlatilaninotesi.com.tr/20261221/yapay-zeka-yuzunden-googleda-ikinci-istifa-cok-hizli-ilerliyor-1111157413.html",
-   "https://anlatilaninotesi.com.tr/20261221/bakan-isikhandan-emekliye-refah-payi-aciklamasi-1111157786.html"
+   "https://anlatilaninotesi.com.tr/20261221/bakan-isikhandan-emekliye-refah-payi-aciklamasi-1111157786.html",
+   "https://anlatilaninotesi.com.tr/20261221/rus-ordusu-zaporojyede-ukrayna-ordusunun-kullandigi-vantoviy-koprusunu-vurdu-1111157914.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2880,9 +2880,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul 2 ağır ceza mahkemesi",
-  "malatya 3 asliye hukuk mahkemesi",
-  "divriği asliye hukuk mahkemesi",
   "irakta gerilim tırmanıyor 9 zırhlı tümen harekete geçti",
   "kobahidze gürcistan vize şantajı ve yaptırım uygulanması tehditlerine boyun eğmeyecek",
   "türkiye satranç federasyonu ile turkcell arasında sponsorluk anlaşması imzalandı",
@@ -4379,6 +4376,9 @@
   "burak özçivit taşkentte sahneye dönem kostümü ve atla girdi para için değer mi",
   "sözün ağırlığı duruşun sürekliliği abdulhamit gül",
   "2013ten beri en ağır darbe altın neden düşüyor 3 kritik gelişme belli oldu",
-  "raşit küçük hoca ile hayat hikayesini konuştuk  74"
+  "raşit küçük hoca ile hayat hikayesini konuştuk  74",
+  "akaryakıtta tabela yeniden değişiyor salı günü pompaya yansıyacak",
+  "gaziantepte acı olay sondaj kuyusuna düşen harun efenin cansız bedeni bulundu",
+  "rus ordusu zaporojyede ukrayna ordusunun kullandığı vantoviy köprüsünü vurdu"
  ]
 }
