@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686277-yasa-disi-cinsiyet-degistirme-sorusturmasinda-orgut-lideri-hakkinda-carpici-detay",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686279-insaat-sektorunde-yeni-donem-muteahhitlerin-sartlari-yeniden-belirlendi",
-   "https://www.haber7.com/guncel/haber/3686280-deprem-riski-tasiyan-kentte-kritik-arastirma-fay-hatti-icin-hendekler-acilacak",
-   "https://www.haber7.com/guncel/haber/3686281-malatyada-konteyner-kenti-yagmaladilar-6-kisi-tutuklandi-valilikten-aciklama-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686282-turkiye-ve-islam-kalkinma-bankasi-arasinda-yesil-sanayi-is-birligi",
    "https://spor.haber7.com/fenerbahce/haber/3686283-beraberlik-sonrasi-fbahcede-kritik-zirve-aziz-yildirim-emre-belozoglu-ile-gorusecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3686284-is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686724-her-derde-deva-yalanina-bakanlik-freni-ilac-gibi-satanlara-agir-ceza-yolda",
    "https://www.haber7.com/medya/haber/3686725-oscar-adayi-misir-adasinin-yonetmeni-ovashviliye-onur-odulu",
    "https://www.haber7.com/guncel/haber/3686726-sadakatasi-dernegi-siirtte-yasayan-552-aileye-giyim-destegi-ulastirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686708-turkiyeden-bagimsizlik-hamlesi-kuresel-cip-krizine-yerli-kalkan"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686708-turkiyeden-bagimsizlik-hamlesi-kuresel-cip-krizine-yerli-kalkan",
+   "https://spor.haber7.com/diger-branslar/haber/3686728-gaziantepte-spor-soleni-basliyor-672-sporcuya-milyonluk-odul",
+   "https://www.haber7.com/dunya/haber/3686727-suudi-arabistanda-limana-saldiri-olu-ve-yaralilar-var-misilleme-hazirligi",
+   "https://spor.haber7.com/diger-branslar/haber/3686729-bagcilarin-gururu-emine-arslan-dunya-sampiyonu-oldu",
+   "https://www.haber7.com/guncel/haber/3686730-teknik-direktor-okan-buruk-ve-emre-belozoglundan-gazze-etkinligine-destek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2257,7 +2257,6 @@
    "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/chpli-omer-fethi-gurer-lisansli-depoculuk-tmo-uzerinden-para-kazandiran-bir-sisteme-donusmus-1111013228.html",
    "https://anlatilaninotesi.com.tr/20261214/oguz-kaan-salici-chp-genel-baskanligina-adayligini-acikladi-1111013127.html",
    "https://anlatilaninotesi.com.tr/20261214/abd-basini-epstein-cezaevinden-ciktiktan-sonra-istismar-agini-yeniden-kurdu-1111013996.html",
    "https://anlatilaninotesi.com.tr/20261214/bakimevinde-kotu-muamele-ve-ihmal-iddialari-samsun-valiliginden-mufettis-duyurusu-1111013863.html",
@@ -2756,7 +2755,8 @@
    "https://anlatilaninotesi.com.tr/20261221/istanbulda-9-saatlik-su-kesintisi-iski-etkilenecek-mahalleleri-acikladi-1111161200.html",
    "https://anlatilaninotesi.com.tr/20261221/kanser-tedavisinde-yeni-donem-turkiyenin-ilk-proton-tedavi-cihazi-2027de-hizmete-girecek-1111161366.html",
    "https://anlatilaninotesi.com.tr/20261221/zam-oncesi-bankalarin-emekli-promosyonlari-belli-oldu-35-bin-tlye-ulasan-odemeler-1111161640.html",
-   "https://anlatilaninotesi.com.tr/20261221/istanbulda-yalanci-bahar-bitiyor-mu-akom-iki-gune-dikkat-cekti-1111159134.html"
+   "https://anlatilaninotesi.com.tr/20261221/istanbulda-yalanci-bahar-bitiyor-mu-akom-iki-gune-dikkat-cekti-1111159134.html",
+   "https://anlatilaninotesi.com.tr/20261221/israilde-protestolar-siddetleniyor-eisenkot-teslim-olmayacagiz-golan-ic-savasa-izin-vermeyecegiz-1111162357.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2885,12 +2885,6 @@
   ]
  },
  "recent_titles": [
-  "hırvatistanda sırp aile için anıt krizi hükümet ortağı koalisyondan çekildi",
-  "kadir inanırın vasiyeti açıklandı tüm mirasını tek bir kişiye bırakmış",
-  "italya kupasında saha karıştı scott mctominay kanlar içinde kaldı",
-  "eskişehirde genç çift düğün masraflarını karton toplayarak karşılıyor",
-  "iğdırda 2 tir kafa kafaya çarpıştı",
-  "ev alacaklar ve satacaklar dikkat konut satışlarında son rakamlar açıklandı",
   "maaşı 93 bin lirayı buluyor hazine ve maliye bakanlığı 100 kişilik kadro açtı",
   "ümmügül hemşireden acı haber",
   "abdden çin iran rusya ve kuzey kore araçlarına 2042ye kadar yasak",
@@ -4384,6 +4378,12 @@
   "suudi arabistanda limana saldırı ölü ve yaralılar var misilleme hazırlığı",
   "bağcıların gururu emine arslan dünya şampiyonu oldu",
   "van depremi sorulunca kaslarımı konuşalım dedi şener üşümezsoy canlı yayından alındı",
-  "istanbulda yalancı bahar bitiyor mu akom iki güne dikkat çekti"
+  "istanbulda yalancı bahar bitiyor mu akom iki güne dikkat çekti",
+  "teknik direktör okan buruk ve emre belözoğlundan gazze etkinliğine destek",
+  "kabuğuyla yiyin kanserin önüne geçiyor bağışıklığı kuvvetlendiriyor",
+  "unesco listesindeki simenada skandal görüntü tarihi lahitler çöplüğe döndü",
+  "makine ihracatı ocakkasım döneminde 26 milyar dolar oldu",
+  "trabzon sallandı uzman isim riske dikkat çekti küçük sarsıntı büyük uyarı",
+  "israilde protestolar şiddetleniyor eisenkot teslim olmayacağız golan iç savaşa izin vermeyeceğiz"
  ]
 }
