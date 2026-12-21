@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3686299-iyiligi-siar-edindi-copten-topladigi-ekmekleri-hayvanlara-ulastiriyor",
-   "https://www.haber7.com/3sayfa/haber/3686301-23-yildir-aranan-cinayet-ve-yagma-zanlisi-yakalandi",
    "https://www.haber7.com/yasam/haber/3684788-milyonlarca-vatandasi-ilgilendiriyor-bakanlik-uyardi-tarihleri-kontrol-edin",
    "https://www.haber7.com/guncel/haber/3686302-jandarmadan-70-ilde-yasa-disi-bahis-ve-kumar-operasyonu-bin-196-gozalti",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686303-arda-turana-ukraynada-sok-men-edildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/siyaset/haber/3686744-insanlik-ittifaki-yeniden-galatada-bir-araya-gelecek-bilal-erdogandan-onemli-cagri",
    "https://www.haber7.com/guncel/haber/3686745-sehit-annesi-icin-hasta-kaydina-yazdigi-not-gundem-olmustu-doktora-plaket-verildi",
    "https://www.haber7.com/dunya/haber/3686746-ukrayna-kirim-koprusunu-iha-ve-fuzelerle-vurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-sendikalara-asgari-ucret-ziyareti-gozler-ucuncu-toplantida"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-sendikalara-asgari-ucret-ziyareti-gozler-ucuncu-toplantida",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686748-tpaonun-adresi-belli-oldu-trakyada-yeni-dogal-gaz-sondaji",
+   "https://www.haber7.com/siyaset/haber/3686750-yeni-partide-gerilim-buyuyor-ozelden-simulasyon-hamlesi-imamoglu-detayi-dikkat-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2257,7 +2257,6 @@
    "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/kim-milyoner-olmak-isterde-anitkabir-sorusuna-verilen-yanit-gundem-oldu-1111014870.html",
    "https://anlatilaninotesi.com.tr/20261214/istanbula-yalanci-bahar-geliyor-sicakliklar-artacak-1111015033.html",
    "https://anlatilaninotesi.com.tr/20261214/sayistaydan-ibb-tespiti-istanbuldaki-hafriyatin-yuzde-44u-kontrolsuz-dokuldu-1111015349.html",
    "https://anlatilaninotesi.com.tr/20261214/eisenkotun-secim-vaadiydi-7-ekim-icin-devlet-sorusturma-komisyonu-kuruldu-1111015535.html",
@@ -2756,7 +2755,8 @@
    "https://anlatilaninotesi.com.tr/20261221/ab-ulkeleri-made-in-euda-yine-uzlasamadi-gorusmeler-yeni-yila-kaldi-1111163312.html",
    "https://anlatilaninotesi.com.tr/20261221/super-lig-devlerinden-filistin-cagrisi-herkes-sussa-biz-susmayiz-filistin-icin-galatadayiz-1111163388.html",
    "https://anlatilaninotesi.com.tr/20261221/her-derde-deva-tanitimi-yasak-influencer-ve-yapay-zeka-icerikler-dahil-1111163566.html",
-   "https://anlatilaninotesi.com.tr/20261221/turkiye-son-37-yilin-en-yagisli-ekim-ve-kasim-donemini-yasadi-1111159780.html"
+   "https://anlatilaninotesi.com.tr/20261221/turkiye-son-37-yilin-en-yagisli-ekim-ve-kasim-donemini-yasadi-1111159780.html",
+   "https://anlatilaninotesi.com.tr/20261221/bakan-isikhandan-sendikalara-ziyaret-hak-is-ve-turk-is-ile-bir-araya-geldi-1111164434.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2885,9 +2885,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye ile islam kalkınma bankası arasında iş birliği 4 alanda mutabakat imzalandı",
-  "bakan gürlek güçlü adaletin yol haritasını açıkladı",
-  "kerem aktürkoğlu sessizliğini bozdu başkaları da vardı ama günah keçisi ben oldum",
   "kozinoğlunun ölümüne ilişkin soruşturma gözaltına alınan iki oyuncu adli kontrolle serbest",
   "kar bastırdı 4 ilde yollar kapandı",
   "bakan gürlek açıkladı istanbul için önemli mesaj",
@@ -4384,6 +4381,9 @@
   "bakan işıkhandan sendikalara asgari ücret ziyareti gözler üçüncü toplantıda",
   "tpaonun adresi belli oldu trakyada yeni doğal gaz sondajı",
   "bakan bolat balkan ülkeleri yatırım işbirliği forumuna katılacak",
-  "türkiye son 37 yılın en yağışlı ekim ve kasım dönemini yaşadı"
+  "türkiye son 37 yılın en yağışlı ekim ve kasım dönemini yaşadı",
+  "yeni partide gerilim büyüyor özelden simülasyon hamlesi imamoğlu detayı dikkat çekti",
+  "yağış haritası değişti istanbul dahil 10 ilde 66 yılın rekoru kırıldı",
+  "bakan işıkhandan sendikalara ziyaret hakiş ve türkiş ile bir araya geldi"
  ]
 }
