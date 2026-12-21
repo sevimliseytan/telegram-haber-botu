@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3686325-trabzonsporda-paul-onuachu-defteri-kapaniyor-menajeri-masaya-oturdu",
    "https://www.haber7.com/ulkede-bugun/haber/3686326-samsunda-8-ayda-ceza-ustune-ceza-yedi-makbuzlar-boyunu-asti",
    "https://www.haber7.com/samsun/3686326-samsunda-8-ayda-ceza-ustune-ceza-yedi-makbuzlar-boyunu-asti",
    "https://www.haber7.com/siyaset/haber/3686328-tbmmde-samimi-anlar-turkes-kardesler-baristi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3686771-sirbistanda-eski-basbakan-vucevic-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3686773-2026da-turkiyeyi-yasa-bogan-kayiplar-aramizdan-ayrilan-unlu-isimler",
    "https://ekonomi.haber7.com/ekonomi/haber/3686774-emekli-zamminda-kritik-viraj-60-30-10-modelinde-gozler-meclis-takviminde",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686775-bakanliktan-tarimda-yeni-uygulama-mobil-tarim-araci-hizmete-hazirlaniyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686775-bakanliktan-tarimda-yeni-uygulama-mobil-tarim-araci-hizmete-hazirlaniyor",
+   "https://www.haber7.com/dunya/haber/3686778-israil-fasa-ilk-buyukelcisini-atadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/lale-belkis-aci-haberi-verdi-beyaz-kelebekler-in-solisti-ulku-ust-sarpkan-hayatini-kaybetti-130100609427"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/rus-askeri-uzman-matviycuk-sarmat-fuzeleri-nato-fuze-savunma-sistemleri-icin-neredeyse-ulasilamaz-1111016938.html",
    "https://anlatilaninotesi.com.tr/20261214/yazar-seyfettin-arac-edebiyatin-zenginligi-her-okuyucunun-ayni-hikyeyi-farkli-yorumlamasinda-1111017318.html",
    "https://anlatilaninotesi.com.tr/20261214/iatadan-uyari-spacexin-uydu-firlatmalari-havalimanlarinda-kaosa-yol-acabilir-1111017529.html",
    "https://anlatilaninotesi.com.tr/20261214/antalyadan-uzen-haber-geldi-dereye-dusen-iki-kardesten-birinin-cansiz-bedeni-bulundu-1111017828.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/buyukelci-karlov-rus-disislerinde-anildi-lavrov-konustu-tum-yasamini-ulkesine-hizmet-etmeye-adadi-1111166272.html",
    "https://anlatilaninotesi.com.tr/20261221/40-yillik-arazi-anlasmazligi-sona-erdi-iki-dava-sonuclandi-1111166648.html",
    "https://anlatilaninotesi.com.tr/20261221/dsoden-kongoda-ateskes-cagrisi-catismalar-ebola-salginini-korukluyor-1111166426.html",
-   "https://anlatilaninotesi.com.tr/20261221/yerel-yonetimlerden-trumpa-dava-ontario-golunun-isim-degisikligine-itiraz-1111164838.html"
+   "https://anlatilaninotesi.com.tr/20261221/yerel-yonetimlerden-trumpa-dava-ontario-golunun-isim-degisikligine-itiraz-1111164838.html",
+   "https://anlatilaninotesi.com.tr/20261221/beyaz-kelebeklerin-solistiydi-sarkici-ulku-ust-sarpkan-yasamini-yitirdi-1111167772.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2889,12 +2889,6 @@
   ]
  },
  "recent_titles": [
-  "fransız eski bakandan tarihi ab itirafı türkiyeye yalan bir vaatte bulunduk",
-  "imza töreninde ümit özata büyük şok sorulan soru ortamı gerdi",
-  "sakaryadaki bungalovda gizli kamera davasında verilen kararın gerekçesi açıklandı",
-  "boluda kum yüklü kamyon devrildi 1 yaralı",
-  "soğukta çırılçıplak bıraktılar israil askerlerinin barbarlığı kamerada",
-  "commerzbank 2027 sonu için rakam verdi gümüş altını sollayacak",
   "istanbullular trafiğe dikkat avrupa otoyolu bayrampaşa mevkisinde çalışma başlıyor",
   "eşinin kalbi durdu 112 doktorunun yönlendirmesiyle hayata döndürdü",
   "vakıfbanktan ihracata 2 milyar euro",
@@ -4388,6 +4382,12 @@
   "türk şiirinin dünyaya açılan sesi osman öztürk",
   "dsöden kongoda ateşkes çağrısı çatışmalar ebola salgınını körüklüyor",
   "yerel yönetimlerden trumpa dava ontario gölünün isim değişikliğine itiraz",
-  "bakanlıktan tarımda yeni uygulama mobil tarım aracı hizmete hazırlanıyor"
+  "bakanlıktan tarımda yeni uygulama mobil tarım aracı hizmete hazırlanıyor",
+  "israil fasa ilk büyükelçisini atadı",
+  "gürbulak sınır kapısında 1 milyar 271 milyon tl2lik uyuşturucu ele geçirildi",
+  "250 kiloya dayanmıştı afyonkarahisarda mucize",
+  "tbmm başkanı kurtulmuş anayasa ve parlamentonun 150 yılında konuşuyor",
+  "cumhurbaşkanı erdoğandan önemli açıklamalar",
+  "beyaz kelebeklerin solistiydi şarkıcı ülkü üst sarpkan yaşamını yitirdi"
  ]
 }
