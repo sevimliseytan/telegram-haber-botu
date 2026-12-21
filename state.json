@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686318-mark-zuckerberg-4uncu-kez-baba-oldu",
    "https://www.haber7.com/dunya/haber/3686319-beyaz-saraya-kadin-ajan-tuzagi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686320-turkiye-ekonomisi-icin-2027-uyarisi-is-dunyasindan-uretim-ve-yatirim-cagrisi",
    "https://www.haber7.com/kultur/haber/3686321-dunya-capinda-fenomen-muzikal-wicked-istanbul-ve-ankaraya-geliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686766-kiralik-bungalov-ve-arac-kiralama-tuzagina-darbe-196-tutuklama",
    "https://www.haber7.com/guncel/haber/3686767-bingolde-ticari-taksi-ile-otomobil-carpisti-3-yarali",
    "https://www.haber7.com/medya/haber/3686768-gelinde-iremin-hanceri-kiskandirma-cabalari-daha-ne-kadar-dayanabilecek",
-   "https://spor.haber7.com/trabzonspor/haber/3686769-ingiliz-basini-bonservisi-duyurdu-trabzonspor-tottenham-ile-el-sikisti"
+   "https://spor.haber7.com/trabzonspor/haber/3686769-ingiliz-basini-bonservisi-duyurdu-trabzonspor-tottenham-ile-el-sikisti",
+   "https://spor.haber7.com/trabzonspor/haber/3686770-trabzonsporda-ernest-muci-soku-kocaelispor-macinda-forma-giyemeyecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2259,7 +2259,6 @@
    "https://www.mynet.com/magazin/52-yasindaki-mel-c-nin-genclik-sirri-ortaya-cikti-kereviz-sapi-suyu-degil-130100609424"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-583-iha-dusuruldudusurdugu--1111016176.html",
    "https://anlatilaninotesi.com.tr/20261214/kalp-yetmezligi-tedavisinde-yeni-kesif-nar-tuketimiyle-olusan-molekul-umut-veriyor-1111016343.html",
    "https://anlatilaninotesi.com.tr/20261214/irandan-sahel-ulkelerine-ziyaret-ilk-dortlu-toplanti-nijerde-yapilacak-1111015195.html",
    "https://anlatilaninotesi.com.tr/20261214/yazar-ziya-sakir-yilmaz-gecmisin-mirasini-tasimak-zorunda-degilsiniz-1111016735.html",
@@ -2758,7 +2757,8 @@
    "https://anlatilaninotesi.com.tr/20261221/dso-avrupada-ilk-kez-mpox-virusu-tespit-edilmesi-uzerine-alarma-gecti-afrika-disinda-ilk-kez-1111163830.html",
    "https://anlatilaninotesi.com.tr/20261221/yasa-disi-bahis-tahir-ediz-kiray-adliyeye-sevk-edildi-1111164674.html",
    "https://anlatilaninotesi.com.tr/20261221/pentagon-kontrollu-f-35ler-turkiyeye-uygun-degil-bu-tarihi-bir-hata-1111165573.html",
-   "https://anlatilaninotesi.com.tr/20261221/canli-yayinda-muhabirin-telefonu-calindi-hirsiz-kendini-cekti-1111165331.html"
+   "https://anlatilaninotesi.com.tr/20261221/canli-yayinda-muhabirin-telefonu-calindi-hirsiz-kendini-cekti-1111165331.html",
+   "https://anlatilaninotesi.com.tr/20261221/buyukelci-karlov-rus-disislerinde-anildi-lavrov-konustu-tum-yasamini-ulkesine-hizmet-etmeye-adadi-1111166272.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2887,10 +2887,6 @@
   ]
  },
  "recent_titles": [
-  "abde bütçe krizi ukraynaya 45 milyar euroluk ek kredi kararı ocak ayına kaldı",
-  "tüik verileri açıkladı konut satışları düştü iş yeri satışları arttı",
-  "petrol ofisi ve medline sağlık grubundan istasyonlarda acil sağlık desteği için iş birliği",
-  "çarpıcı çıkış f35lerin parasının yarısını geri kazanıyorduk kaç adet sipariş etmiştik",
   "uzmandan uyarı şişlik ve karın ağrısını hafife almayın",
   "tarihi geçiren ceza ödeyecek araç sahipleri dikkat masraf çıkarıyor",
   "ebru gündeşin ev ayakkabılarının fiyatı dudak uçuklattı servet değerinde",
@@ -4386,6 +4382,10 @@
   "ingiliz basını bonservisi duyurdu trabzonspor tottenham ile el sıkıştı",
   "52 yaşındaki mel cnin gençlik sırrı ortaya çıktı kereviz sapı suyu değil",
   "canlı yayında muhabirin telefonu çalındı hırsız kendini çekti",
-  "büyükelçi karlov rus dışişlerinde anıldı lavrov konuştu tüm yaşamını ülkesine hizmet etmeye adadı"
+  "büyükelçi karlov rus dışişlerinde anıldı lavrov konuştu tüm yaşamını ülkesine hizmet etmeye adadı",
+  "trabzonsporda ernest muçi şoku kocaelispor maçında forma giyemeyecek",
+  "bikten gazete ve haber sitelerine yapay zeka kısıtlaması",
+  "sırbistanda eski başbakan vucevic gözaltına alındı",
+  "2026da türkiyeyi yasa boğan kayıplar aramızdan ayrılan ünlü isimler"
  ]
 }
