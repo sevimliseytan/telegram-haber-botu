@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686361-turkcell-kendi-yapay-zeka-elcilerini-yetistiriyor",
    "https://spor.haber7.com/super-lig/haber/3686331-hasret-7-maca-cikti-erzurumspor-istanbulda-1-puanla-yetindi",
    "https://www.haber7.com/otomobil/haber/3686362-tofas-2026nin-en-basarili-16-tedarikcisini-odullendirdi",
    "https://spor.haber7.com/galatasaray/haber/3686363-galatasaray-alanyaspor-ilk-11ler-belli-oldu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/futbol/haber/3686816-ezeli-rakipler-filistin-icin-birlesiyor-dort-buyuklerin-yildizlari-ayni-takimda",
    "https://www.haber7.com/guncel/haber/3686817-turkiyenin-deprem-haritasi-yenilendi-en-guvenli-6-sehir-belli-oldu",
    "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirildi-2027de-resmen-basliyor",
-   "https://www.haber7.com/guncel/haber/3686818-vandaki-54luk-depremin-ardindan-uzmandan-aciklama"
+   "https://www.haber7.com/guncel/haber/3686818-vandaki-54luk-depremin-ardindan-uzmandan-aciklama",
+   "https://www.haber7.com/guncel/haber/3686818-vandaki-54luk-depremin-ardindan-uzmanlardan-pes-pese-aciklama-daha-buyugu-olabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/g20-liderler-zirvesi-basliyor-liderler-tek-tek-alana-geliyor-1111021115.html",
    "https://anlatilaninotesi.com.tr/20261214/-kontrolu-sizde-olmayan-hicbir-unsur-guvenlik-saglayamaz-1111022866.html",
    "https://anlatilaninotesi.com.tr/20261214/gaziantep-fk---besiktas-macinin-ilk-11leri-belli-oldu-1111023581.html",
    "https://anlatilaninotesi.com.tr/20261214/mustafa-hos-tmodaki-bugday-vurgununu-anlatti-1111023993.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/afad-duyurdu-vanda-54-buyuklugunde-deprem-1111169492.html",
    "https://anlatilaninotesi.com.tr/20261221/celal-sengorden-istanbul-depremi-tartismasinda-jeologlara-sert-sozler-bir-ben-etmiyorlar-1111170386.html",
    "https://anlatilaninotesi.com.tr/20261221/nariskin-avrupali-seckinler-2030a-kadar-rusya-ile-savasa-hazir-olunacagina-inaniyor-1111169943.html",
-   "https://anlatilaninotesi.com.tr/20261221/van-bir-kez-daha-sallandi-prof-dr-suleyman-pampal-uyardi-bunun-artci-oldugunu-soylemek-mumkun-degil-1111170111.html"
+   "https://anlatilaninotesi.com.tr/20261221/van-bir-kez-daha-sallandi-prof-dr-suleyman-pampal-uyardi-bunun-artci-oldugunu-soylemek-mumkun-degil-1111170111.html",
+   "https://anlatilaninotesi.com.tr/20261221/jd-vance-turning-point-etkinliginde-asla-vance-diyerek-yuhalandi-2028-adaylik-ihtimali-geriledi-1111170979.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2890,10 +2890,6 @@
   ]
  },
  "recent_titles": [
-  "youtube shorts ile para kazanma dönemi 2026 işte güncel şartlar ve izlenme başına kazanç",
-  "honor ve arri sinematik görüntüleme için laboratuvar kuruyor",
-  "aym karar verdi hisseli tapularda yeni dönem",
-  "türkiyeabd hattında f35 hareketliliği trumpın açıklamaları ne anlama geliyor",
   "ankaranın kurduğu masa avrupada toplanıyor bakan fidan r4e4 için almanyada",
   "doğalgaz faturasının yüzde 70ini devlet ödüyor 10 tllik gazın gerçek maliyeti açıklandı",
   "bilmezler ki kalbimdesinde cheeninin gizli planı imlie gerçekleri ne zaman görecek",
@@ -4389,6 +4385,10 @@
   "vandaki 54lük depremin ardından uzmandan açıklama",
   "celal şengörden istanbul depremi tartışmasında jeologlara sert sözler bir ben etmiyorlar",
   "narışkin avrupalı seçkinler 2030a kadar rusya ile savaşa hazır olunacağına inanıyor",
-  "van bir kez daha sallandı prof dr süleyman pampal uyardı bunun artçı olduğunu söylemek mümkün değil"
+  "van bir kez daha sallandı prof dr süleyman pampal uyardı bunun artçı olduğunu söylemek mümkün değil",
+  "vandaki 54lük depremin ardından uzmanlardan peş peşe açıklama daha büyüğü olabilir",
+  "abdden çine çip ambargosu genişliyor nvidiayı da etkileyecek yasa gündemde",
+  "erzincandaki sazlıkta buz kırıldı offroad aracı suya gömüldü",
+  "jd vance turning point etkinliğinde asla vance diyerek yuhalandı 2028 adaylık ihtimali geriledi"
  ]
 }
