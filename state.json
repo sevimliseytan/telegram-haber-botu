@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/bursa/3686342-bursada-sosyal-belediyecilikte-yeni-donem",
-   "https://www.haber7.com/dunya/haber/3686343-sirplar-on-ayak-oldu-israilin-karanlik-sirketi-bosna-hersekte",
    "https://www.haber7.com/dunya/haber/3686344-turkiyeden-yola-cikan-3-gemiye-saldiri",
    "https://spor.haber7.com/trabzonspor/haber/3686345-trabzonspora-mujde-salah-geri-dondu-peki-kocaelispor-macinda-oynayacak-mi",
    "https://www.haber7.com/konya/3686346-konya-uluslararasi-konparlamento26ya-ev-sahipligi-yapiyor",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/siyaset/haber/3686795-son-secim-anketi-sonuclari-yayinlandi-vatandastan-fon-sorusuna-dikkat-ceken-yanit",
    "https://www.haber7.com/guncel/haber/3686783-son-dakika-cumhurbaskani-erdogan-dusmanin-cigneyemedigi-gazi-meclise-silah-dogrultuldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3686794-turistik-dogu-ekspresi-yeniden-raylarda",
-   "https://www.haber7.com/dunya/haber/3686797-baede-kamyon-ile-otobus-carpisti-12-olu-31-yarali"
+   "https://www.haber7.com/dunya/haber/3686797-baede-kamyon-ile-otobus-carpisti-12-olu-31-yarali",
+   "https://www.haber7.com/yasam/haber/3686798-motosikletli-ciftin-keciyle-imtihani-once-carptilar-sonra-saldiriya-ugradilar",
+   "https://spor.haber7.com/super-lig/haber/3686799-super-lig-gol-kralliginda-kiyasiya-yaris-iki-yildiz-farki-aciyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/turabi-daha-ilk-gunden-acun-ilicali-yi-kizdirdi-bizi-neden-soktun-olaya-130100609430"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/2027-hazine-yardimlari-belli-oldu-hangi-parti-ne-kadar-para-alacak-1111017939.html",
    "https://anlatilaninotesi.com.tr/20261214/bopun-kapsami-degisti-sirada-kafkasya-ve-hazar-var-1111018994.html",
    "https://anlatilaninotesi.com.tr/20261214/rusyadan-ateskes-aciklamasi-1111019720.html",
    "https://anlatilaninotesi.com.tr/20261214/ayni-cinsiyetten-kisilerin-nisan-ve-evlilik-torenlerine-4-yila-kadar-hapis-cezasi-gundemde-1111019990.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/prof-dr-sambur-nato-yeni-savaslarin-pesinde-1111167097.html",
    "https://anlatilaninotesi.com.tr/20261221/tbmm-baskani-kurtulmustan-yeni-anayasa-mesaji-1982-anayasasinin-devam-etmesi-dusunulemez-1111168183.html",
    "https://anlatilaninotesi.com.tr/20261221/trumptan-ara-secimlere-hile-iddiasi-postayla-oy-kullanma-sureci-kontrolden-cikti-1111168252.html",
-   "https://anlatilaninotesi.com.tr/20261221/cumhurbaskani-erdogan-son-iki-anayasamiz-dogrudan-darbe-urunudur-1111167920.html"
+   "https://anlatilaninotesi.com.tr/20261221/cumhurbaskani-erdogan-son-iki-anayasamiz-dogrudan-darbe-urunudur-1111167920.html",
+   "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2889,7 +2889,6 @@
   ]
  },
  "recent_titles": [
-  "israil işgal altındaki batı şeriada 3 binin üzerinde konut yerleşim planının ilerletilmesini onayladı",
   "piyasalarda yıl sonu alarmı altın ve borsada kritik beklenti",
   "tff duyurdu haftanın hakemleri belli oldu",
   "hülya avşarın kızı zehra çilingiroğlunun ehliyetine el konuldu",
@@ -4388,6 +4387,7 @@
   "son dakika cumhurbaşkanı erdoğan düşmanın çiğneyemediği gazi meclise silah doğrultuldu",
   "turabi daha ilk günden acun ilıcalıyı kızdırdı bizi neden soktun olaya",
   "baede kamyon ile otobüs çarpıştı 12 ölü 31 yaralı",
-  "motosikletli çiftin keçiyle imtihanı önce çarptılar sonra saldırıya uğradılar"
+  "motosikletli çiftin keçiyle imtihanı önce çarptılar sonra saldırıya uğradılar",
+  "süper lig gol krallığında kıyasıya yarış iki yıldız farkı açıyor"
  ]
 }
