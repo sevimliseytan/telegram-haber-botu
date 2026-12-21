@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686274-15-milyar-insan-tehlikede-israil-acigi-bulup-sizdi-uygulamayi-acman-yetiyor",
-   "https://www.haber7.com/guncel/haber/3686347-sehir-sehir-vicdan-sinir-sinir-adalet-bingolde-yogun-katilim",
    "https://www.haber7.com/guncel/haber/3686348-tem-otoyolunda-calisma-edirne-yonu-trafige-kapatilacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3686349-abdeki-made-in-eu-krizi-surerken-stellantis-rotasini-turkiyeye-cevirdi",
    "https://www.haber7.com/izmir/3686351-izmir-otogarinda-28-yil-sonra-donusum-basliyor",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3686799-super-lig-gol-kralliginda-kiyasiya-yaris-iki-yildiz-farki-aciyor",
    "https://www.haber7.com/guncel/haber/3686800-kuzey-marmara-otoyolunda-zincirleme-kaza-yaralilar-var",
    "https://www.haber7.com/dunya/haber/3686801-suriyede-ogrenci-yurdunda-yangin-50-yarali",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhan-asgari-ucret-komisyonunun-yapisini-degistirecegiz"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhan-asgari-ucret-komisyonunun-yapisini-degistirecegiz",
+   "https://www.haber7.com/guncel/haber/3686802-bakan-goktas-muradiyedeki-deprem-icin-ilk-etapta-10-milyon-lira-kaynak-aktardik",
+   "https://spor.haber7.com/besiktas/haber/3686803-oynamak-istiyorum-demisti-besiktas-liverpoolun-yildizi-icin-atak-yapti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/kizilcik-serbeti-nde-yeni-kriz-o-sahne-sosyal-medyayi-salladi-130100607567",
    "https://www.mynet.com/magazin/goruntuler-infial-yaratmisti-demet-akalin-kucuk-kizi-buldu-130100607564",
    "https://www.mynet.com/magazin/sile-belediyesi-yolsuzluk-davasinda-sila-taniklik-yapti-625-bin-lira-ucretle-ilgili-bir-bilgim-yok-hatirlamiyorum-130100607561",
    "https://www.mynet.com/magazin/sibil-cetinkaya-dan-inanc-aciklamasi-dua-etmek-benim-en-buyuk-motivasyon-kaynagim-130100607528",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/daha-17-31-bolum-fragmani-yayinlandi-x-te-yorum-patlamasi-yasandi-senarist-diziyi-rezil-etti-130100609385",
    "https://www.mynet.com/magazin/52-yasindaki-mel-c-nin-genclik-sirri-ortaya-cikti-kereviz-sapi-suyu-degil-130100609424",
    "https://www.mynet.com/magazin/lale-belkis-aci-haberi-verdi-beyaz-kelebekler-in-solisti-ulku-ust-sarpkan-hayatini-kaybetti-130100609427",
-   "https://www.mynet.com/magazin/turabi-daha-ilk-gunden-acun-ilicali-yi-kizdirdi-bizi-neden-soktun-olaya-130100609430"
+   "https://www.mynet.com/magazin/turabi-daha-ilk-gunden-acun-ilicali-yi-kizdirdi-bizi-neden-soktun-olaya-130100609430",
+   "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/bopun-kapsami-degisti-sirada-kafkasya-ve-hazar-var-1111018994.html",
    "https://anlatilaninotesi.com.tr/20261214/rusyadan-ateskes-aciklamasi-1111019720.html",
    "https://anlatilaninotesi.com.tr/20261214/ayni-cinsiyetten-kisilerin-nisan-ve-evlilik-torenlerine-4-yila-kadar-hapis-cezasi-gundemde-1111019990.html",
    "https://anlatilaninotesi.com.tr/20261214/torpil-iddialari-gundem-olmustu-burdur-vali-yardimcisi-orhandan-sinav-belgeli-paylasim-1111020984.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/tbmm-baskani-kurtulmustan-yeni-anayasa-mesaji-1982-anayasasinin-devam-etmesi-dusunulemez-1111168183.html",
    "https://anlatilaninotesi.com.tr/20261221/trumptan-ara-secimlere-hile-iddiasi-postayla-oy-kullanma-sureci-kontrolden-cikti-1111168252.html",
    "https://anlatilaninotesi.com.tr/20261221/cumhurbaskani-erdogan-son-iki-anayasamiz-dogrudan-darbe-urunudur-1111167920.html",
-   "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html"
+   "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html",
+   "https://anlatilaninotesi.com.tr/20261221/abd-basini-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clintonla-temas-kurmayi-dusunuyor-1111169173.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2889,10 +2889,6 @@
   ]
  },
  "recent_titles": [
-  "vanda beyaz karga görüldü güzelliği mest etti",
-  "kalbim sana emanette rajanın zorlu yas süreci durumdan kurtulabilecek mi",
-  "g20 trumpın cenaze töreniydi türkiye trump yoluna son anda dahil edildi",
-  "piyasaların gözü ecbde üçüncü faiz artışı bekleniyor altın yükselişte",
   "izmirde uyuşturucu operasyonu 39 gözaltı",
   "rusya savunma bakanlığı son 24 saatte binden fazla ukrayna ihası düşürüldü",
   "mhpden asgari ücret açıklaması 39 bin 500 lirayı işaret etti",
@@ -4388,6 +4384,10 @@
   "kuzey marmara otoyolunda zincirleme kaza yaralılar var",
   "suriyede öğrenci yurdunda yangın 50 yaralı",
   "bakan göktaş muradiyedeki deprem için ilk etapta 10 milyon lira kaynak aktardık",
-  "bakan işıkhan asgari ücret komisyonunun yapısını değiştireceğiz"
+  "bakan işıkhan asgari ücret komisyonunun yapısını değiştireceğiz",
+  "oynamak istiyorum demişti beşiktaş liverpoolun yıldızı için atak yaptı",
+  "ingiltere 700 yıllık lordlar kamarasının geleceğini tartışıyor",
+  "harry potter 1 bölüm ne zaman saat kaçta işte merakla beklenen tarih",
+  "abd basını trump yönetimi gazze barış kurulu için hillary clintonla temas kurmayı düşünüyor"
  ]
 }
