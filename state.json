@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686246-arac-sahipleri-dikkat-motorine-zam-geliyor",
    "https://spor.haber7.com/fenerbahce/haber/3686247-omer-urundul-emre-belozoglunun-greenwood-tercihine-isyan-etti-nasil-oluyor-da",
    "https://www.haber7.com/dunya/haber/3686248-alman-cumhurbaskanligina-turk-aday",
    "https://www.haber7.com/guncel/haber/3686245-tellere-asilan-ayakkabilarin-sirri-cozuldu-istanbulda-pes-artik-dedirten-isaretlesme",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686692-adanada-cay-tartismasi-kanli-bitti-supheli-21-gun-sonra-teslim-oldu",
    "https://www.haber7.com/guncel/haber/3686694-ispanyada-firtinada-4-bin-400-elektrikli-aracin-bulundugu-limanda-yangin-cikti",
    "https://www.haber7.com/ulkede-bugun/haber/3686693-sanliurfada-caresiz-birakan-olay-once-tavuklari-simdi-de-kecileri-calindi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686695-tuketici-guven-endeksi-aralikta-aylik-bazda-yuzde-14-azalarak-856-oldu"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686695-tuketici-guven-endeksi-aralikta-aylik-bazda-yuzde-14-azalarak-856-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686697-arac-alip-satacaklar-dikkat-yargitaydan-emsal-karar-geldi-9-yillik-mucadelenin-sonu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2255,7 +2255,6 @@
    "https://www.mynet.com/magazin/pazar-aksaminin-reyting-sonuclari-aciklandi-omur-usta-zirvede-daha-17-takipte-130100609412"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/vakifbank-dunya-kulupler-sampiyonasinda-5-kez-sampiyon-oldu-1111010028.html",
    "https://anlatilaninotesi.com.tr/20261214/istanbulda-12-katli-binada-yangin-cikti-itfaiye-ust-katlarda-mahsur-kalan-30-kisiyi-kurtardi-1111011025.html",
    "https://anlatilaninotesi.com.tr/20261214/gram-altinda-yon-asagi-dondu-fed-dalgasi-devam-ediyor-1111010146.html",
    "https://anlatilaninotesi.com.tr/20261214/is-insani-abdullah-kigili-hayatini-kaybetti-1111011715.html",
@@ -2754,7 +2753,8 @@
    "https://anlatilaninotesi.com.tr/20261221/21-aralik-ne-gunu-en-uzun-gece-bugun-mu-1111158194.html",
    "https://anlatilaninotesi.com.tr/20261221/gazeteci-hrant-dinkin-oldurulmesine-iliskin-yeni-sorusturma-1111158760.html",
    "https://anlatilaninotesi.com.tr/20261221/otomotiv-sektoru-made-in-euya-itiraz-etti-gumruk-birligine-aykiri-avrupali-ureticileride-vurur-1111158950.html",
-   "https://anlatilaninotesi.com.tr/20261221/tuik-acikladi-tuketici-guveni-aralik-ayinda-geriledi-1111159245.html"
+   "https://anlatilaninotesi.com.tr/20261221/tuik-acikladi-tuketici-guveni-aralik-ayinda-geriledi-1111159245.html",
+   "https://anlatilaninotesi.com.tr/20261221/burs-miktarlari-artti-tubitak-duyurdu--arastirmaci-ve-ogrencilere-sunulan-miktar-yukseldi-1111159523.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2883,11 +2883,6 @@
   ]
  },
  "recent_titles": [
-  "durandan teşekkür mesajı cumhurbaşkanlığı ve bağlı kurumların bütçesi kabul edildi",
-  "eskişehirde iki motosikletin çarpıştığı anlar kask kamerasında",
-  "aldatıcı indirim reklamlarına 47 milyon lirayı aşan ceza",
-  "dolar ve euro kaç tl oldu işte güncel fiyatlar",
-  "sivasta başsavcı doktor eşini öldürdü",
   "gözde tatil ülkesi taylanda giriş ücreti geliyor türk turistleri de kapsıyor",
   "vergi yüzsüzleri açıklandı",
   "meteoroloji 17 aralık hava durumu raporunu yayımlandı kar yağmur ve fırtına geliyor",
@@ -4382,6 +4377,11 @@
   "adanada çay tartışması kanlı bitti şüpheli 21 gün sonra teslim oldu",
   "şanlıurfada çaresiz bırakan olay önce tavukları şimdi de keçileri çalındı",
   "tüketici güven endeksi aralıkta aylık bazda yüzde 14 azalarak 856 oldu",
-  "tüik açıkladı tüketici güveni aralık ayında geriledi"
+  "tüik açıkladı tüketici güveni aralık ayında geriledi",
+  "araç alıp satacaklar dikkat yargıtaydan emsal karar geldi 9 yıllık mücadelenin sonu",
+  "yurt dışı üfe kasımda aylık yüzde 059 azaldı yıllık yüzde 3132 arttı",
+  "yasin kol soruşturmasında yeni gelişme 2si eski futbolcu 6 şüpheli adliyede",
+  "burs miktarları arttı tübitak duyurdu araştırmacı ve öğrencilere sunulan miktar yükseldi",
+  "akaryakıta zam bekleniyor bu gece yarısı tabelalar değişecek"
  ]
 }
