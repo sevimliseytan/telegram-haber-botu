@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3686392-kursuye-diploma-ekrem-imamoglu-yazili-pankartla-cikti-tansiyon-yukseldi",
-   "https://spor.haber7.com/birinci-lig/haber/3686393-istanbulda-geriden-gelerek-3-puani-aldilar",
    "https://www.haber7.com/dunya/haber/3686394-cinde-11-yil-sonra-ilk-kez-goruldu",
    "https://spor.haber7.com/super-lig/haber/3686395-ugur-ucardan-oyuncularina-tebrik",
    "https://www.haber7.com/guncel/haber/3686396-kardes-kavgasi-kanli-bitti-19-yasindaki-genc-agabeyini-oldurdu",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686858-volkswagende-ocak-ayinda-grev-yolu-acildi",
    "https://www.haber7.com/guncel/haber/3686859-dem-parti-imrali-heyeti-tbmm-baskani-kurtulmusla-gorustu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686857-1974ten-2026ya-52-yil-sonra-ayni-senaryo-iki-devin-biri-zirvede-biri-dipte",
-   "https://spor.haber7.com/fenerbahce/haber/3686861-fenerbahcede-beklenmedik-gelisme-baris-gokturk-istifa-etti"
+   "https://spor.haber7.com/fenerbahce/haber/3686861-fenerbahcede-beklenmedik-gelisme-baris-gokturk-istifa-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686862-borsa-gunu-yukselisle-tamamladi-iste-en-cok-kazandiran",
+   "https://www.haber7.com/dunya/haber/3686863-sudanda-facia-cok-sayida-olu-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/meteorolojiden-denizlerde-firtina-uyarisi-1111026446.html",
    "https://anlatilaninotesi.com.tr/20261214/tsof-genel-baskani-yiginer-app-olarak-tabir-edilen-plakalar-hicbir-sekilde-ucretsiz-degisime-tabi-1111026573.html",
    "https://anlatilaninotesi.com.tr/20261214/bakan-kurum-duyurdu-deprem-bolgesinde-indirimli-odeme-suresi-uzatiliyor-1111026915.html",
    "https://anlatilaninotesi.com.tr/20261214/rus-uzman-sarmat-gunumuzun-en-guclu-fuzesidir-1111027034.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/netanyahu-eisenkot-ve-liberman-irana-saldiri-emrimi-iptal-etti-yashar-nefes-alir-gibi-yalan-1111172212.html",
    "https://anlatilaninotesi.com.tr/20261221/ucm-icin-felaketlerle-dolu-bir-yil-2026nin-sonuclari-kurumun-klinik-olumunu-dogruladi-1111172136.html",
    "https://anlatilaninotesi.com.tr/20261221/dunya-altin-konseyinden-2027de-altin-icin-3-senaryo-yuzde-15-dusebilir-ya-da-yuzde-20-yukselebilir-1111173718.html",
-   "https://anlatilaninotesi.com.tr/20261221/kas-kaybi-ve-demans-arasindaki-baglanti-risk-yuzde-42-artiyor-1111172497.html"
+   "https://anlatilaninotesi.com.tr/20261221/kas-kaybi-ve-demans-arasindaki-baglanti-risk-yuzde-42-artiyor-1111172497.html",
+   "https://anlatilaninotesi.com.tr/20261221/putin-rusya-sadece-gaz-uretimini-genisletmekte-kalmayip-isleme-derinligini-de-artiriyor-1111173912.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2891,8 +2891,6 @@
   ]
  },
  "recent_titles": [
-  "fatihte kentsel dönüşüme giren binada erkek cesedi bulundu",
-  "pep guardioladan filistine bir destek daha lajee celtic formasını giydi",
   "8 ton kaçak balığa el konuldu taze ürünler hayır kurumlarına devredildi",
   "fenerbahçenin yıldız oyuncusu ngolo kante üsküdarda cami çıkışı görüntülendi",
   "ankarakırıkkaledelice otoyolunun üçte ikisinden fazlası tamamlandı",
@@ -4390,6 +4388,8 @@
   "1974ten 2026ya 52 yıl sonra aynı senaryo iki devin biri zirvede biri dipte",
   "fenerbahçede beklenmedik gelişme barış göktürk istifa etti",
   "borsa günü yükselişle tamamladı işte en çok kazandıran",
-  "kas kaybı ve demans arasındaki bağlantı risk yüzde 42 artıyor"
+  "kas kaybı ve demans arasındaki bağlantı risk yüzde 42 artıyor",
+  "sudanda facia çok sayıda ölü var",
+  "putin rusya sadece gaz üretimini genişletmekte kalmayıp işleme derinliğini de artırıyor"
  ]
 }
