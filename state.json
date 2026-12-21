@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/izmir/3686193-durusma-16-saat-surdu-dorukhan-buyukisik-davasinda-8-saniga-tahliye",
    "https://spor.haber7.com/super-lig/haber/3686196-rams-parkta-iki-yildiz-yok-galatasaray-alanyaspor-muhtemel-11ler",
    "https://ekonomi.haber7.com/ekonomi/haber/3686197-is-hayatindan-yuvaya-aile-kurmak-ve-cocuk-buyutmek-engelsiz-bir-toplum-icin-iii",
    "https://www.haber7.com/seyahat/haber/3686199-palandoken-fark-atti-turkiyenin-kayak-merkezlerinde-kar-kalinliklari-aciklandi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686635-apartmanda-hayasizca-hareketlerde-bulunmustu-zanli-yakalandi",
    "https://www.haber7.com/dunya/haber/3686636-eski-israilli-casus-pollarddan-kustah-cagri-turkiyeye-savas-acmaliyiz",
    "https://www.haber7.com/dunya/haber/3686637-abd-istihbarati-sirbistandaki-fabrikayi-rusya-patlatti",
-   "https://www.haber7.com/dunya/haber/3686638-iissten-turkiye-vurgusu-krizleri-cozen-ulke"
+   "https://www.haber7.com/dunya/haber/3686638-iissten-turkiye-vurgusu-krizleri-cozen-ulke",
+   "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2246,7 +2246,6 @@
    "https://www.mynet.com/magazin/ozcan-deniz-neden-batti-her-seyi-tek-tek-anlatti-130100609358"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261213/izmirde-karaya-oturan-teknede-429-kilogram-uyusturucu-bulundu-10-supheli-gozaltina-alindi-1111006614.html",
    "https://anlatilaninotesi.com.tr/20261213/istanbul-valiliginden-sosyal-medyada-paylasilan-goruntulere-iliskin-aciklama-5-lise-ogrencisinden-1111006951.html",
    "https://anlatilaninotesi.com.tr/20261213/trabzonspordan-15-yil-sonra-kadikoyde-deplasman-tribununde-yer-alan-taraftarina-tesekkur-1111007072.html",
    "https://anlatilaninotesi.com.tr/20261213/sinopta-ve-samsunun-ilcelerinde-okullar-tatil-edildi-1111007364.html",
@@ -2745,7 +2744,8 @@
    "https://anlatilaninotesi.com.tr/20261220/ailemiz-istanbul-projesi-istanbul-valisi-gulden-ahmet-hakana-ev-ziyareti-1111154089.html",
    "https://anlatilaninotesi.com.tr/20261220/gurbulak-gumruk-kapisinda-aracta-yapilan-aramada-214-kilo-uyusturucu-ele-gecirildi-1111154500.html",
    "https://anlatilaninotesi.com.tr/20261220/yilmaz-2027-yili-butcemizi-kuresel-belirsizliklerin-arttigi-bir-donemin-sartlarini-dikkate-alarak-1111154620.html",
-   "https://anlatilaninotesi.com.tr/20261221/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1111155184.html"
+   "https://anlatilaninotesi.com.tr/20261221/2027-yili-butcesi-tbmm-genel-kurulunda-kabul-edildi-1111155184.html",
+   "https://anlatilaninotesi.com.tr/20261221/meteoroloji-uyardi-saganak-ve-kuvvetli-ruzgar-geliyor-batida-yagmur-doguda-dondurucu-soguk-var-1111155413.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2874,9 +2874,6 @@
   ]
  },
  "recent_titles": [
-  "fransız siyasetçi philippot g20 zirvesi macron merz ve von der leyen için itibar kaybı oldu",
-  "esenler erokspor yunanistan takımını rahat geçti",
-  "ingilterede camilere bombalı saldırı tehdidi müslüman temizliği başlıyor",
   "dünyanın en iyi 100 yemeği açıklandı zirvenin sahibi türk mutfağından",
   "doğu akdenizde kritik hamle askeri ihtiyaçları türkiye karşılayacak",
   "ingilterede camilere bombalı saldırı tehdidi alçak mesaj yolladılar",
@@ -4373,6 +4370,9 @@
   "apartmanda hayasızca hareketlerde bulunmuştu zanlı yakalandı",
   "eski israilli casus pollarddan küstah çağrı türkiyeye savaş açmalıyız",
   "abd istihbaratı sırbistandaki fabrikayı rusya patlattı",
-  "iissten türkiye vurgusu krizleri çözen ülke"
+  "iissten türkiye vurgusu krizleri çözen ülke",
+  "şii milisler yıllar sonra çekildi geride sadece acı bıraktılar",
+  "meteoroloji uyardı sağanak ve kuvvetli rüzgar geliyor batıda yağmur doğuda dondurucu soğuk var",
+  "2027 asgari ücretinde kritik hafta gözler üçüncü toplantıda"
  ]
 }
