@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3686360-sifirda-yil-sonu-indirimleri-ikinci-elde-pazarlik-payini-artirdi",
-   "https://www.haber7.com/guncel/haber/3686355-dolmabahcedeki-izmir-toplantisindaki-fotografin-anlami",
    "https://ekonomi.haber7.com/ekonomi/haber/3686361-turkcell-kendi-yapay-zeka-elcilerini-yetistiriyor",
    "https://spor.haber7.com/super-lig/haber/3686331-hasret-7-maca-cikti-erzurumspor-istanbulda-1-puanla-yetindi",
    "https://www.haber7.com/otomobil/haber/3686362-tofas-2026nin-en-basarili-16-tedarikcisini-odullendirdi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686815-rusyanin-altin-maden-rezervlerinin-bu-yil-5182-ton-arttigi-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686815-altin-rezervinde-kuresel-yaris-kizisti-turkiye-aralik-ayi-tahminiyle-listeye-girdi",
    "https://spor.haber7.com/futbol/haber/3686816-ezeli-rakipler-filistin-icin-birlesiyor-dort-buyuklerin-yildizlari-ayni-takimda",
-   "https://www.haber7.com/guncel/haber/3686817-turkiyenin-deprem-haritasi-yenilendi-en-guvenli-6-sehir-belli-oldu"
+   "https://www.haber7.com/guncel/haber/3686817-turkiyenin-deprem-haritasi-yenilendi-en-guvenli-6-sehir-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3685621-telefonlara-geri-donuyor-yillar-once-kaldirildi-2027de-resmen-basliyor",
+   "https://www.haber7.com/guncel/haber/3686818-vandaki-54luk-depremin-ardindan-uzmandan-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/torpil-iddialari-gundem-olmustu-burdur-vali-yardimcisi-orhandan-sinav-belgeli-paylasim-1111020984.html",
    "https://anlatilaninotesi.com.tr/20261214/rus-gucleri-ukrayna-askeri-sanayi-isletmelerine-elektrik-saglayan-iki-trafo-merkezini-vurdu-1111021374.html",
    "https://anlatilaninotesi.com.tr/20261214/sakarya-valisi-canalp-makam-aracini-vakfa-tahsis-etti-1111021886.html",
    "https://anlatilaninotesi.com.tr/20261214/g20-liderler-zirvesi-basliyor-liderler-tek-tek-alana-geliyor-1111021115.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html",
    "https://anlatilaninotesi.com.tr/20261221/abd-basini-trump-yonetimi-gazze-baris-kurulu-icin-hillary-clintonla-temas-kurmayi-dusunuyor-1111169173.html",
    "https://anlatilaninotesi.com.tr/20261221/istanbulda-bazi-reklam-panolarinda-yetkisiz-icerikler-yayimlandi-ibb-sorusturma-baslatti-1111169363.html",
-   "https://anlatilaninotesi.com.tr/20261221/afad-duyurdu-vanda-54-buyuklugunde-deprem-1111169492.html"
+   "https://anlatilaninotesi.com.tr/20261221/afad-duyurdu-vanda-54-buyuklugunde-deprem-1111169492.html",
+   "https://anlatilaninotesi.com.tr/20261221/celal-sengorden-istanbul-depremi-tartismasinda-jeologlara-sert-sozler-bir-ben-etmiyorlar-1111170386.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2890,9 +2890,6 @@
   ]
  },
  "recent_titles": [
-  "kritik isim duyurdu f35lerde unutulan yüzde 50 detayı kaç adet sipariş etmiştik",
-  "istanbul ticaret borsasında gıdada arz güvenliği ele alındı",
-  "filipinlerde devlet başkan yardımcısı sara duterte azil davasında suçlu bulundu",
   "yiğitbaşı  kadın cinayetlerinde son 3 yılda düşüş oldu",
   "youtube shorts ile para kazanma dönemi 2026 işte güncel şartlar ve izlenme başına kazanç",
   "honor ve arri sinematik görüntüleme için laboratuvar kuruyor",
@@ -4389,6 +4386,9 @@
   "ezeli rakipler filistin için birleşiyor dört büyüklerin yıldızları aynı takımda",
   "altın rezervinde küresel yarış kızıştı türkiye aralık ayı tahminiyle listeye girdi",
   "türkiyenin deprem haritası yenilendi en güvenli 6 şehir belli oldu",
-  "telefonlara geri dönüyor yıllar önce kaldırıldı 2027de resmen başlıyor"
+  "telefonlara geri dönüyor yıllar önce kaldırıldı 2027de resmen başlıyor",
+  "vandaki 54lük depremin ardından uzmandan açıklama",
+  "celal şengörden istanbul depremi tartışmasında jeologlara sert sözler bir ben etmiyorlar",
+  "narışkin avrupalı seçkinler 2030a kadar rusya ile savaşa hazır olunacağına inanıyor"
  ]
 }
