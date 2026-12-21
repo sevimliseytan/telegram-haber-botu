@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686313-israile-7-milyar-dolarlik-silah-satisina-onay",
-   "https://www.haber7.com/siyaset/haber/3686314-kayip-daireler-copten-cikmis",
-   "https://www.haber7.com/dunya/haber/3686315-siciryadan-genclere-500-euro-hibe-amac-gocu-durdurmak",
-   "https://www.haber7.com/guncel/haber/3686316-kilicdaroglundan-imamoglu-itirafi-sakin-gitme-dedim-dinlemedi",
-   "https://www.haber7.com/yasam/haber/3684961-dogal-gaz-faturasini-artiran-hata-evinde-koltugu-boyle-duran-daha-fazla-oduyor",
-   "https://www.haber7.com/kultur/haber/3686317-1700-yillik-aya-elena-kilisesi-karla-kapli-sillede-ziyaretcilerini-agirliyor",
-   "https://spor.haber7.com/super-lig/haber/3686288-konyaspordan-kritik-3-puan-eyupsporu-eli-bos-gonderdi",
    "https://www.haber7.com/dunya/haber/3686318-mark-zuckerberg-4uncu-kez-baba-oldu",
    "https://www.haber7.com/dunya/haber/3686319-beyaz-saraya-kadin-ajan-tuzagi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686320-turkiye-ekonomisi-icin-2027-uyarisi-is-dunyasindan-uretim-ve-yatirim-cagrisi",
@@ -1391,7 +1384,14 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686760-hesabi-oderken-surpriz-ucret-donemi-bitiyor-bakanliktan-kuver-ve-servis-ucreti-uyarisi",
    "https://www.haber7.com/medya/haber/3686761-kalbim-sana-emanette-rajaya-anne-tokadi-hayata-donebilecek-mi",
    "https://www.haber7.com/medya/haber/3686762-bilmezler-ki-kalbimdesinde-cheeninin-oyunu-bozuluyor-askin-baslangici-olabilir-mi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-asgari-ucret-surecine-iliskin-aciklama"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-asgari-ucret-surecine-iliskin-aciklama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686763-vodafone-turkiyede-20-yili-geride-birakti-yatirimi-630-milyar-tlyi-asti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686765-turkcellin-yazilim-gelistirme-gucune-yapay-zeka-destegi-saka",
+   "https://www.haber7.com/sakarya/3686764-ciplak-elle-yilan-yakaliyordu-yurt-disinda-reddedilmeyecek-bir-teklif-aldi",
+   "https://www.haber7.com/guncel/haber/3686766-kiralik-bungalov-ve-arac-kiralama-tuzagina-darbe-196-tutuklama",
+   "https://www.haber7.com/guncel/haber/3686767-bingolde-ticari-taksi-ile-otomobil-carpisti-3-yarali",
+   "https://www.haber7.com/medya/haber/3686768-gelinde-iremin-hanceri-kiskandirma-cabalari-daha-ne-kadar-dayanabilecek",
+   "https://spor.haber7.com/trabzonspor/haber/3686769-ingiliz-basini-bonservisi-duyurdu-trabzonspor-tottenham-ile-el-sikisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2255,10 +2255,10 @@
    "https://www.mynet.com/magazin/pazar-aksaminin-reyting-sonuclari-aciklandi-omur-usta-zirvede-daha-17-takipte-130100609412",
    "https://www.mynet.com/magazin/14-20-aralik-haftalik-reyting-sonuclari-yeni-dizi-tasacak-bu-deniz-i-tahtindan-etti-130100609415",
    "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421",
-   "https://www.mynet.com/magazin/daha-17-31-bolum-fragmani-yayinlandi-x-te-yorum-patlamasi-yasandi-senarist-diziyi-rezil-etti-130100609385"
+   "https://www.mynet.com/magazin/daha-17-31-bolum-fragmani-yayinlandi-x-te-yorum-patlamasi-yasandi-senarist-diziyi-rezil-etti-130100609385",
+   "https://www.mynet.com/magazin/52-yasindaki-mel-c-nin-genclik-sirri-ortaya-cikti-kereviz-sapi-suyu-degil-130100609424"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/kremlin-putin-bu-aksam-g20-zirvesine-hitap-edecek-1111015799.html",
    "https://anlatilaninotesi.com.tr/20261214/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-583-iha-dusuruldudusurdugu--1111016176.html",
    "https://anlatilaninotesi.com.tr/20261214/kalp-yetmezligi-tedavisinde-yeni-kesif-nar-tuketimiyle-olusan-molekul-umut-veriyor-1111016343.html",
    "https://anlatilaninotesi.com.tr/20261214/irandan-sahel-ulkelerine-ziyaret-ilk-dortlu-toplanti-nijerde-yapilacak-1111015195.html",
@@ -2757,7 +2757,8 @@
    "https://anlatilaninotesi.com.tr/20261221/bakan-isikhandan-sendikalara-ziyaret-hak-is-ve-turk-is-ile-bir-araya-geldi-1111164434.html",
    "https://anlatilaninotesi.com.tr/20261221/dso-avrupada-ilk-kez-mpox-virusu-tespit-edilmesi-uzerine-alarma-gecti-afrika-disinda-ilk-kez-1111163830.html",
    "https://anlatilaninotesi.com.tr/20261221/yasa-disi-bahis-tahir-ediz-kiray-adliyeye-sevk-edildi-1111164674.html",
-   "https://anlatilaninotesi.com.tr/20261221/pentagon-kontrollu-f-35ler-turkiyeye-uygun-degil-bu-tarihi-bir-hata-1111165573.html"
+   "https://anlatilaninotesi.com.tr/20261221/pentagon-kontrollu-f-35ler-turkiyeye-uygun-degil-bu-tarihi-bir-hata-1111165573.html",
+   "https://anlatilaninotesi.com.tr/20261221/canli-yayinda-muhabirin-telefonu-calindi-hirsiz-kendini-cekti-1111165331.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2886,10 +2887,6 @@
   ]
  },
  "recent_titles": [
-  "idc bitdefenderı orta ölçekli işletmelerde güvenlik liderleri arasında gösterdi",
-  "hakkaride nefes kesen operasyon 406 kilo ele geçirildi",
-  "alperen şengünden 15 sayı luka doncic kobe bryantın rekorunu kırdı",
-  "nepalde ikinci kattan düşen çocuğu babası havada yakaladı",
   "abde bütçe krizi ukraynaya 45 milyar euroluk ek kredi kararı ocak ayına kaldı",
   "tüik verileri açıkladı konut satışları düştü iş yeri satışları arttı",
   "petrol ofisi ve medline sağlık grubundan istasyonlarda acil sağlık desteği için iş birliği",
@@ -4385,6 +4382,10 @@
   "bakan işıkhandan asgari ücret sürecine ilişkin açıklama",
   "kiralık bungalov ve araç kiralama tuzağına darbe 196 tutuklama",
   "bingölde ticari taksi ile otomobil çarpıştı 3 yaralı",
-  "gelinde iremin hançeri kıskandırma çabaları daha ne kadar dayanabilecek"
+  "gelinde iremin hançeri kıskandırma çabaları daha ne kadar dayanabilecek",
+  "ingiliz basını bonservisi duyurdu trabzonspor tottenham ile el sıkıştı",
+  "52 yaşındaki mel cnin gençlik sırrı ortaya çıktı kereviz sapı suyu değil",
+  "canlı yayında muhabirin telefonu çalındı hırsız kendini çekti",
+  "büyükelçi karlov rus dışişlerinde anıldı lavrov konuştu tüm yaşamını ülkesine hizmet etmeye adadı"
  ]
 }
