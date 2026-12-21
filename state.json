@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3686292-musavat-dervisoglundan-imamogluna-soguk-dus-savunulamaz-deyip-cagri-yapti",
    "https://spor.haber7.com/turkiye-kupasi/haber/3686293-kadikoyde-chobani-derbisi-bir-ilk-yasanacak",
    "https://www.haber7.com/guncel/haber/3686294-samsunun-degerli-alimlerinden-ali-duzenli-hocaefendi-vefat-etti",
    "https://www.haber7.com/guncel/haber/3686295-bakan-ersoy-duyurdu-555-yillik-hat-sanati-dijital-ortama-tasindi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3686738-basina-talih-kusu-kondu-cope-atmadi-500-milyon-tlnin-sahibi-oldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3686737-ziraat-turkiye-kupasinda-5-tur-maclarinin-hakemleri-aciklandi",
    "https://www.haber7.com/seyahat/haber/3686739-dunyada-sadece-elazigda-kahve-fincani-muzesini-15-milyon-kisi-ziyaret-etti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686740-ab-made-in-eu-kurallarinda-anlasamadi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686740-ab-made-in-eu-kurallarinda-anlasamadi",
+   "https://www.haber7.com/guncel/haber/3686743-esini-hamileyken-yalniz-birakti-yargitaydan-emsal-tazminat-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2257,7 +2257,6 @@
    "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/abd-basini-epstein-cezaevinden-ciktiktan-sonra-istismar-agini-yeniden-kurdu-1111013996.html",
    "https://anlatilaninotesi.com.tr/20261214/bakimevinde-kotu-muamele-ve-ihmal-iddialari-samsun-valiliginden-mufettis-duyurusu-1111013863.html",
    "https://anlatilaninotesi.com.tr/20261214/ingilterede-parlamento-raporu-ulke-1000-gun-sonra-bile-tam-olcekli-bir-savasa-hazir-olmayacak-1111014214.html",
    "https://anlatilaninotesi.com.tr/20261214/yenidogan-cetesi-sorusturmasiyla-gundem-olmustu-ozel-reyap-istanbul-hastanesi-satiliyor-istenen-1111014566.html",
@@ -2756,7 +2755,8 @@
    "https://anlatilaninotesi.com.tr/20261221/zam-oncesi-bankalarin-emekli-promosyonlari-belli-oldu-35-bin-tlye-ulasan-odemeler-1111161640.html",
    "https://anlatilaninotesi.com.tr/20261221/istanbulda-yalanci-bahar-bitiyor-mu-akom-iki-gune-dikkat-cekti-1111159134.html",
    "https://anlatilaninotesi.com.tr/20261221/israilde-protestolar-siddetleniyor-eisenkot-teslim-olmayacagiz-golan-ic-savasa-izin-vermeyecegiz-1111162357.html",
-   "https://anlatilaninotesi.com.tr/20261221/yapay-zeka-ajanlari-kendi-modellerini-egitip-kizimiz-dedi-sanal-dugun-yapti-1111163054.html"
+   "https://anlatilaninotesi.com.tr/20261221/yapay-zeka-ajanlari-kendi-modellerini-egitip-kizimiz-dedi-sanal-dugun-yapti-1111163054.html",
+   "https://anlatilaninotesi.com.tr/20261221/ab-ulkeleri-made-in-euda-yine-uzlasamadi-gorusmeler-yeni-yila-kaldi-1111163312.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2885,11 +2885,6 @@
   ]
  },
  "recent_titles": [
-  "eski sportif direktöründen mason greenwood için olay iddialar",
-  "görenler bu hareketi konuşuyor kul hakkına girerdim diyerek not bıraktı",
-  "öğretmen çiftin sahip çıktığı tilki yeniden doğal yaşamına bırakıldı",
-  "araştırma ortaya koydu dünya genelinde çoğu kişinin daha fazla tüketmesi gereken bir besin var",
-  "son dakika bm tesisini hedef almışlardı ak partiden israile sert tepki",
   "kripto devi harekete geçti banka kuruyor",
   "cezası 280 bin tl varsa hemen değiştirin son 15 gününüz kaldı",
   "abdde yeni silah taşıma düzenlemesi halka açık milli parklarda serbest",
@@ -4384,6 +4379,11 @@
   "ziraat türkiye kupasında 5 tur maçlarının hakemleri açıklandı",
   "dünyada sadece elazığda kahve fincanı müzesini 15 milyon kişi ziyaret etti",
   "yapay zeka ajanları kendi modellerini eğitip kızımız dedi sanal düğün yaptı",
-  "ab made in eu kurallarında anlaşamadı"
+  "ab made in eu kurallarında anlaşamadı",
+  "eşini hamileyken yalnız bıraktı yargıtaydan emsal tazminat kararı",
+  "dünya devinin ezeli rakibi saneye talip oldu galatasarayın kapısını çalacak",
+  "yapay zekada düğün şoku görev dışına çıkıp evlendiler openai faaliyetlerini durdurdu",
+  "ab ülkeleri made in euda yine uzlaşamadı görüşmeler yeni yıla kaldı",
+  "süper lig devlerinden filistin çağrısı herkes sussa biz susmayız filistin için galatadayız"
  ]
 }
