@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686219-engebeli-arazide-insanustu-caba-cenazeyi-10-kilometre-tasidilar",
    "https://ekonomi.haber7.com/ekonomi/haber/3686220-epdk-konutlarda-dogal-gazda-serbest-tuketici-limitinde-degisiklige-gitmedi",
    "https://www.haber7.com/guncel/haber/3686221-cezayirli-kaleciden-insanlik-dersi-yarali-rakibe-mudahalesi-gundem-oldu",
    "https://www.haber7.com/ulkede-bugun/haber/3686222-karsta-ikram-edilen-bir-durumle-basladi-iyilik-hareketine-donustu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686662-yargitaydan-emsal-karar-instagramdaki-mesajlasmalar-zina-sayildi",
    "https://www.haber7.com/3sayfa/haber/3686666-aksarayda-16-yasindaki-ayseyi-olduren-saldirgan-yakalandi",
    "https://www.haber7.com/guncel/haber/3686667-hrant-dink-sorusturmasi-yeniden-acildi-ikinci-tetikci-iddiasi",
-   "https://www.haber7.com/guncel/haber/3686668-kuresel-cephelerde-kazanimlar-ve-kayiplar"
+   "https://www.haber7.com/guncel/haber/3686668-kuresel-cephelerde-kazanimlar-ve-kayiplar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686670-serbest-piyasada-doviz-acilis-fiyatlari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2252,7 +2252,6 @@
    "https://www.mynet.com/magazin/burak-ozcivit-taskent-te-sahneye-donem-kostumu-ve-atla-girdi-para-icin-deger-mi-130100609397"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/erdoganin-miamide-ilk-gorusmesi-gozler-trumpa-cevrildi-1111009459.html",
    "https://anlatilaninotesi.com.tr/20261214/belcikada-sira-disi-yilbasi-onlemi-genclere-ev-hapsi-verildi-1111009666.html",
    "https://anlatilaninotesi.com.tr/20261214/lavrov-g20-zirvesi-icin-miamide-1111009882.html",
    "https://anlatilaninotesi.com.tr/20261214/rostec-genel-muduru-cemezov-su-57e-savas-ucaklarinin-yurt-disina-teslimatina-baslandi-1111010271.html",
@@ -2751,7 +2750,8 @@
    "https://anlatilaninotesi.com.tr/20261221/yapay-zeka-yuzunden-googleda-ikinci-istifa-cok-hizli-ilerliyor-1111157413.html",
    "https://anlatilaninotesi.com.tr/20261221/bakan-isikhandan-emekliye-refah-payi-aciklamasi-1111157786.html",
    "https://anlatilaninotesi.com.tr/20261221/rus-ordusu-zaporojyede-ukrayna-ordusunun-kullandigi-vantoviy-koprusunu-vurdu-1111157914.html",
-   "https://anlatilaninotesi.com.tr/20261221/ispanyada-4-bin-400-elektrikli-aracin-bulundugu-limanda-yangin-1111158010.html"
+   "https://anlatilaninotesi.com.tr/20261221/ispanyada-4-bin-400-elektrikli-aracin-bulundugu-limanda-yangin-1111158010.html",
+   "https://anlatilaninotesi.com.tr/20261221/21-aralik-ne-gunu-en-uzun-gece-bugun-mu-1111158194.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2880,10 +2880,6 @@
   ]
  },
  "recent_titles": [
-  "tcmbden yeni karar reeskont ve avans faiz oranları yeniden belirlendi",
-  "valilikler peş peşe duyurdu çok sayıda ilimizde eğitime bir gün ara verildi",
-  "kar eğitimi vurdu 6 ilde okullar tatil edildi",
-  "mhp istanbul il başkanı volkan yılmazdan idealist basın platformuna çarpıcı mesajlar istanbul sahipsiz değil kaderine terk edilemez",
   "merkez bankası reeskont ve avans faizlerini düşürdü",
   "birleşmiş milletlerden son dakika filistin kararı resmen kabul edildi 9 ülke reddetti",
   "almanyadan sürpriz suriye kararı yıllar sonra bir ilk anlaşma sağlandı",
@@ -4379,6 +4375,10 @@
   "terörsüz türkiye için atı arabanın önüne koşup çok çalışmaya devam",
   "yargıtaydan emsal karar instagramdaki mesajlaşmalar zina sayıldı",
   "aksarayda 16 yaşındaki ayşeyi öldüren saldırgan yakalandı",
-  "küresel cephelerde kazanımlar ve kayıplar"
+  "küresel cephelerde kazanımlar ve kayıplar",
+  "serbest piyasada döviz açılış fiyatları",
+  "karadenizde kargo gemilerini hedef alan iha saldırıları tansiyonu yükseltti",
+  "eksi 22 dereceye aldırmadılar at üstünde kıyasıya mücadele ettiler",
+  "21 aralık ne günü en uzun gece bugün mü"
  ]
 }
