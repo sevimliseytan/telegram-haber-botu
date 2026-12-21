@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3686448-galatasarayin-puan-kaybi-besiktas-ve-trabzonspora-moral-oldu",
    "https://www.haber7.com/seyahat/haber/3686451-dev-sarkitlar-nefes-kesti-erzincanin-doga-harikasi-soguga-teslim-oldu",
    "https://www.haber7.com/kitap/haber/3686452-sadabad-paktinin-bilinmeyenleri-124-arsiv-belgesiyle-gun-yuzune-cikti",
    "https://www.haber7.com/guncel/haber/3686453-biber-diye-tasiyordu-cuvaldakileri-goren-polisler-saskina-dondu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/saglik/haber/3686904-turk-mucidin-yeni-projesiyle-ekranlar-artik-gozunuze-uyum-saglayacak",
    "https://www.haber7.com/3sayfa/haber/3686905-ambarli-limaninda-55-milyon-liralik-kacak-sigara-ele-gecirildi",
    "https://www.haber7.com/3sayfa/haber/3686906-mardinde-metruk-binadaki-cadirda-sandalye-uzerinde-olu-bulundu",
-   "https://www.haber7.com/guncel/haber/3686894-konyada-alti-katli-bina-coktu-enkazdan-aci-haber-geldi-pes-pese-aciklamalar"
+   "https://www.haber7.com/guncel/haber/3686894-konyada-alti-katli-bina-coktu-enkazdan-aci-haber-geldi-pes-pese-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3686894-son-dakika-konyada-6-katli-bina-coktu-6-kisi-sag-kurtarildi-1-vatandas-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2893,12 +2893,20 @@
    "https://www.turkiyehaberajansi.com/tued-uludag-sordu-emekliler-bu-yasta-sokaga-mi-ciksin/132047/",
    "https://www.turkiyehaberajansi.com/izmir-tarimi-2026-da-1-milyar-destekle-buyudu/132046/",
    "https://www.turkiyehaberajansi.com/yurt-disi-uretici-fiyatlari-geriledi-enerji-fiyatlari-yillik-yukseliste/132045/",
-   "https://www.turkiyehaberajansi.com/erciyes-kayak-merkezi-nde-dag-kizagi-heyecani/132057/"
+   "https://www.turkiyehaberajansi.com/erciyes-kayak-merkezi-nde-dag-kizagi-heyecani/132057/",
+   "https://www.turkiyehaberajansi.com/duzce-de-otomobil-ile-minibus-carpisti-4-yarali/132055/",
+   "https://www.turkiyehaberajansi.com/62-belediyede-3-bin-noktada-otopark-devrimi/132053/",
+   "https://www.turkiyehaberajansi.com/akcakoca-da-bilisim-yoluyla-dolandiricilik-davasinda-13-yil-3-ay-hapis-cezasi/132051/",
+   "https://www.turkiyehaberajansi.com/faruk-kilic-tan-mill-dayanisma-kardeslik-ve-demokrasi-mesaji/132059/",
+   "https://www.turkiyehaberajansi.com/saadet-partisi-genclerinden-bursa-da-dert-carki/132058/",
+   "https://www.turkiyehaberajansi.com/van-in-muradiye-ilcesinde-5-4-buyuklugunde-deprem/132052/",
+   "https://www.turkiyehaberajansi.com/gurbulak-ta-zehir-ticaretine-gecit-yok/132050/",
+   "https://www.turkiyehaberajansi.com/kayseri-kocasinan-dan-yeni-bebeklere-hos-geldin-destegi/132054/",
+   "https://www.turkiyehaberajansi.com/marmara-ve-ege-icin-kuvvetli-ruzgar-uyarisi/132056/",
+   "https://www.turkiyehaberajansi.com/meb-in-yapay-zek-etik-sistemi-oecd-de-ornek-gosterildi/132060/"
   ]
  },
  "recent_titles": [
-  "hindistanda dağdan kopan dev kayalar araçları pert etti",
-  "amerikan basını yapay zekanın hatalı yüz eşleştirmesi masum insanları tutuklatıyor",
   "brezilyada dehşet anları beton bariyeri parçalayıp baraj gölüne uçtu",
   "türk hava kuvvetlerini geliştirmek için yeni adım f16 block70ler alınabilir",
   "mourinho istemiş ama alamamıştı trabzonsporun eski golcüsü galatasaray yolunda",
@@ -4396,6 +4404,8 @@
   "vanın muradiye ilçesinde 54 büyüklüğünde deprem",
   "gürbulakta zehir ticaretine geçit yok",
   "kayseri kocasinandan yeni bebeklere hoş geldin desteği",
-  "marmara ve ege için kuvvetli rüzgar uyarısı"
+  "marmara ve ege için kuvvetli rüzgar uyarısı",
+  "son dakika konyada 6 katlı bina çöktü 6 kişi sağ kurtarıldı 1 vatandaş öldü",
+  "mebin yapay zekâ etik sistemi oecdde örnek gösterildi"
  ]
 }
