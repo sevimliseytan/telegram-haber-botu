@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3686451-dev-sarkitlar-nefes-kesti-erzincanin-doga-harikasi-soguga-teslim-oldu",
    "https://www.haber7.com/kitap/haber/3686452-sadabad-paktinin-bilinmeyenleri-124-arsiv-belgesiyle-gun-yuzune-cikti",
    "https://www.haber7.com/guncel/haber/3686453-biber-diye-tasiyordu-cuvaldakileri-goren-polisler-saskina-dondu",
    "https://www.haber7.com/dunya/haber/3686455-suikast-girisiminin-ardindan-kolombiya-cumhurbaskani-kursun-gecirmez-camla-korunuyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3686905-ambarli-limaninda-55-milyon-liralik-kacak-sigara-ele-gecirildi",
    "https://www.haber7.com/3sayfa/haber/3686906-mardinde-metruk-binadaki-cadirda-sandalye-uzerinde-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3686894-konyada-alti-katli-bina-coktu-enkazdan-aci-haber-geldi-pes-pese-aciklamalar",
-   "https://www.haber7.com/guncel/haber/3686894-son-dakika-konyada-6-katli-bina-coktu-6-kisi-sag-kurtarildi-1-vatandas-oldu"
+   "https://www.haber7.com/guncel/haber/3686894-son-dakika-konyada-6-katli-bina-coktu-6-kisi-sag-kurtarildi-1-vatandas-oldu",
+   "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-6-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/meteoroloji-alarm-verdi-25-santimetre-kar-70-km-hizla-firtina-geliyor-1111034985.html",
    "https://anlatilaninotesi.com.tr/20261215/suudi-askeri-uzman-putinin-sarmat-aciklamasi-sonrasi-nato-zor-durumda-kaldi-1111035617.html",
    "https://anlatilaninotesi.com.tr/20261215/altin-fiyatlarinda-kritik-donemec-iki-senaryo-one-cikiyor-1111035736.html",
    "https://anlatilaninotesi.com.tr/20261215/kocaelide-7-yasindaki-cocugu-istismar-ettigi-iddia-edilen-sahis-cilveliydi-araniyordu-dedi-serbest-1111036339.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/andrey-karlovun-esi-marina-karlova-turk-halkinin-destegini-ve-vefasini-hic-unutmayacagim-1111178129.html",
    "https://anlatilaninotesi.com.tr/20261221/izlandada-gorulen-iki-kutup-ayisi-polis-tarafindan-olduruldu-1111178313.html",
    "https://anlatilaninotesi.com.tr/20261222/konyada-5-katli-bir-bina-coktu-1111178453.html",
-   "https://anlatilaninotesi.com.tr/20261222/umraniyede-4-katli-bina-tahliye-edildi-1111178878.html"
+   "https://anlatilaninotesi.com.tr/20261222/umraniyede-4-katli-bina-tahliye-edildi-1111178878.html",
+   "https://anlatilaninotesi.com.tr/20261222/saglik-bakanligina-8-bin-939-surekli-isci-alimi-yapilacak-basvuru-tarihi-bugun-basladi-1111179763.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2903,25 +2903,11 @@
    "https://www.turkiyehaberajansi.com/gurbulak-ta-zehir-ticaretine-gecit-yok/132050/",
    "https://www.turkiyehaberajansi.com/kayseri-kocasinan-dan-yeni-bebeklere-hos-geldin-destegi/132054/",
    "https://www.turkiyehaberajansi.com/marmara-ve-ege-icin-kuvvetli-ruzgar-uyarisi/132056/",
-   "https://www.turkiyehaberajansi.com/meb-in-yapay-zek-etik-sistemi-oecd-de-ornek-gosterildi/132060/"
+   "https://www.turkiyehaberajansi.com/meb-in-yapay-zek-etik-sistemi-oecd-de-ornek-gosterildi/132060/",
+   "https://www.turkiyehaberajansi.com/mugla-mentese-de-altyapi-ve-yollar-yenileniyor/132064/"
   ]
  },
  "recent_titles": [
-  "brezilyada dehşet anları beton bariyeri parçalayıp baraj gölüne uçtu",
-  "türk hava kuvvetlerini geliştirmek için yeni adım f16 block70ler alınabilir",
-  "mourinho istemiş ama alamamıştı trabzonsporun eski golcüsü galatasaray yolunda",
-  "yapay zekânın sahibi devletin kendisiyse kim müdahale edecek",
-  "serdal adalı devreye girdi kartaldan yeni quaresma için dev bütçe",
-  "75 ülkeden son dakika israil duyurusu suriye için harekete geçildi",
-  "abd ticaret bakanı duyurdu alice huang hakkında iddianame düzenlenecek",
-  "resmi gazetede yayımlandı aymden milyonları ilgilendiren hisseli arazi kararı",
-  "75 ülkeden son dakika israil ve suriye duyurusu resmen ilan ettiler",
-  "degtyarev rus sporcuları kabul etmeyen avrupa ülkeleri turnuva düzenleyemeyecek",
-  "genç futbolcular birbirine girdi gol sonrası saha savaş alanına döndü",
-  "kardeş aile sosyal konut projesinin temeli atıldı 167 yetim aileye yuva olacak",
-  "karabükte heyelan evin duvarını yıktı bütün emeğimi buraya döktüm feryadı",
-  "idman öncesi kuleye tırmandı kendini yakmakla tehdit etti",
-  "galatasaraylı futbolcuların kan tahlilleri yapıldı",
   "iki tayyip erdoğan var",
   "bardakçı numan bey türk devlet adamlarının yerine getirmeye çekindikleri bir işi yaptı",
   "belousov dhcnin tamamen kontrol altına alınması için ukrayna ordusunun aşılacak son savunma hattı kaldı",
@@ -4406,6 +4392,21 @@
   "kayseri kocasinandan yeni bebeklere hoş geldin desteği",
   "marmara ve ege için kuvvetli rüzgar uyarısı",
   "son dakika konyada 6 katlı bina çöktü 6 kişi sağ kurtarıldı 1 vatandaş öldü",
-  "mebin yapay zekâ etik sistemi oecdde örnek gösterildi"
+  "mebin yapay zekâ etik sistemi oecdde örnek gösterildi",
+  "konyada 6 katlı bina çöktü 6 kişi sağ kurtarıldı 1 kişi öldü gözaltına alınanlar var",
+  "sağlık bakanlığına 8 bin 939 sürekli işçi alımı yapılacak başvurular bugün başladı",
+  "muğla menteşede altyapı ve yollar yenileniyor",
+  "sonbaharda internette en çok aranan dizi ve filmler belli oldu",
+  "yenişehir tarihine tarihçilerle yön verilecek",
+  "kocaeli akçaray vatmanından yürekleri ısıtan hareket",
+  "bandırmanın ulaşım filosu güçleniyor",
+  "112 yıllık destan kağıtspor izcilerinin yüreğinde",
+  "denizli büyükşehir vatandaşın sesine kulak veriyor",
+  "eskişehirde minikler geri dönüşümü eğlenerek öğrendi",
+  "trabzonda dirençli şehirler için uluslararası buluşma",
+  "başkentli kadınlar belmekle üretiyor",
+  "iett filosuna 45 metrobüs ve 20 yeni otobüs dahil oldu",
+  "aile ve gençlik fonundan 9 bin 138 gence 1 milyar lirayı aşkın destek",
+  "alkolsüz içeceklere yeni düzenleme içerik aroma ve katkı maddelerine sınır geliyor"
  ]
 }
