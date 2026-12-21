@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/saglik/haber/3686336-turkiyede-her-gun-35-kisi-mide-kanseri-tanisi-aliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686337-imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti",
-   "https://www.haber7.com/otomobil/haber/3686339-euro-ncaptan-skoda-epiq-modeline-5-yildiz",
    "https://spor.haber7.com/birinci-lig/haber/3686338-1-ligde-nefes-kesen-mac-901de-gelen-gol-ucunculuge-tasidi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686340-sanayiciye-34-milyon-tllik-enerji-destegi-2027-basvuru-sartlari-belli-oldu",
    "https://www.haber7.com/guncel/haber/3686341-fabrikada-korkunc-olum-helezona-dustu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3686780-gurbulak-sinir-kapisinda-1-milyar-271-milyon-tllik-uyusturucu-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3686786-konya-buyuksehirden-unesco-kuresel-jeopark-agi-hedefine-onemli-adim",
    "https://ekonomi.haber7.com/ekonomi/haber/3686787-emeklilikte-80-bin-tllik-fark-31-aralik-uyarisi-basvuru-tarihine-dikkat",
-   "https://www.haber7.com/guncel/haber/3686790-besiktasli-kassoum-ouattara-hicbir-cocuk-bu-trajediyi-hak-etmiyor"
+   "https://www.haber7.com/guncel/haber/3686790-besiktasli-kassoum-ouattara-hicbir-cocuk-bu-trajediyi-hak-etmiyor",
+   "https://www.haber7.com/3sayfa/haber/3686793-muge-anlida-15-yillik-kayipta-sok-gelisme-studyodan-kelepceyle-cikarildi",
+   "https://www.haber7.com/dunya/haber/3686792-savas-gemisinde-guvenlik-acigi-iki-youtuber-gizlice-takip-cihazi-yerlestirdi",
+   "https://www.haber7.com/siyaset/haber/3686795-son-secim-anketi-sonuclari-yayinlandi-vatandastan-fon-sorusuna-dikkat-ceken-yanit"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/lale-belkis-aci-haberi-verdi-beyaz-kelebekler-in-solisti-ulku-ust-sarpkan-hayatini-kaybetti-130100609427"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/petrol-fiyatlarindaki-yukselis-faiz-artirimi-endiselerini-korukledi-altin-yuzde-1den-fazla-geriledi-1111018366.html",
    "https://anlatilaninotesi.com.tr/20261214/2027-hazine-yardimlari-belli-oldu-hangi-parti-ne-kadar-para-alacak-1111017939.html",
    "https://anlatilaninotesi.com.tr/20261214/bopun-kapsami-degisti-sirada-kafkasya-ve-hazar-var-1111018994.html",
    "https://anlatilaninotesi.com.tr/20261214/rusyadan-ateskes-aciklamasi-1111019720.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261221/van-depreminin-ardindan-prof-dr-hasan-sozbilir-aciklama-ercis-fayinda-biriken-strese-dikkat-cekti-1111167994.html",
    "https://anlatilaninotesi.com.tr/20261221/prof-dr-sambur-nato-yeni-savaslarin-pesinde-1111167097.html",
    "https://anlatilaninotesi.com.tr/20261221/tbmm-baskani-kurtulmustan-yeni-anayasa-mesaji-1982-anayasasinin-devam-etmesi-dusunulemez-1111168183.html",
-   "https://anlatilaninotesi.com.tr/20261221/trumptan-ara-secimlere-hile-iddiasi-postayla-oy-kullanma-sureci-kontrolden-cikti-1111168252.html"
+   "https://anlatilaninotesi.com.tr/20261221/trumptan-ara-secimlere-hile-iddiasi-postayla-oy-kullanma-sureci-kontrolden-cikti-1111168252.html",
+   "https://anlatilaninotesi.com.tr/20261221/cumhurbaskani-erdogan-son-iki-anayasamiz-dogrudan-darbe-urunudur-1111167920.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2889,8 +2889,6 @@
   ]
  },
  "recent_titles": [
-  "lukaşenkodan baltık ve kaliningrad uyarısı provokasyonları 1 yıl önceden bildirdik",
-  "türkiyede 2026da en çok sipariş verilen yemek belli oldu",
   "türk hava kuvvetleri romanya hava sahasındaki nato görevini sürdürüyor",
   "ajetten kktc uçuşlarında yüzde 25 indirim",
   "dink ailesinin avukatı anlattı hrant dink cinayetine ilişkin 2 yeni raporda neler var",
@@ -4388,6 +4386,8 @@
   "müge anlıda 15 yıllık kayıpta şok gelişme stüdyodan kelepçeyle çıkarıldı",
   "savaş gemisinde güvenlik açığı iki youtuber gizlice takip cihazı yerleştirdi",
   "trumptan ara seçimlere hile iddiası postayla oy kullanma süreci kontrolden çıktı",
-  "cumhurbaşkanı erdoğan son iki anayasamız doğrudan darbe ürünüdür"
+  "cumhurbaşkanı erdoğan son iki anayasamız doğrudan darbe ürünüdür",
+  "son seçim anketi sonuçları yayınlandı vatandaştan fon sorusuna dikkat çeken yanıt",
+  "turistik doğu ekspresi yeniden raylarda"
  ]
 }
