@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686308-istanbulda-13-ilcede-8-saatlik-kesinti-sokaklar-tek-tek-aciklandi",
    "https://www.haber7.com/dunya/haber/3686274-15-milyar-insan-kullaniyor-israil-acigini-bulup-wechate-sizdi",
    "https://www.haber7.com/guncel/haber/3686310-birgun-gazetesinin-algi-operasyonu-bosa-dustu-ret-oyu-ak-partiden-geldi",
    "https://www.haber7.com/dunya/haber/3686309-kktcde-milletvekilleri-yemin-ederek-goreve-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686755-buzlanan-yolda-direksiyon-hakimiyetini-kaybetti-cipin-takla-attigi-anlar-kamerada",
    "https://ekonomi.haber7.com/ekonomi/haber/3686756-sirketlere-23-milyar-tl-ceza-rekabet-kurumundan-yeni-yil-uyarisi",
    "https://www.haber7.com/dunya/haber/3686757-alman-basini-dunyayi-ayaga-kaldirdi-trumpin-ailesi-nazi-cikti",
-   "https://spor.haber7.com/besiktas/haber/3686758-rahmi-koctan-besiktasa-ziyaret-serdal-adali-bizzat-karsiladi"
+   "https://spor.haber7.com/besiktas/haber/3686758-rahmi-koctan-besiktasa-ziyaret-serdal-adali-bizzat-karsiladi",
+   "https://www.haber7.com/dunya/haber/3686759-fransa-ve-israilden-ortak-iran-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2254,10 +2254,10 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-de-timur-volkov-sevildi-simdi-de-altunay-volkov-geliyor-130100609409",
    "https://www.mynet.com/magazin/pazar-aksaminin-reyting-sonuclari-aciklandi-omur-usta-zirvede-daha-17-takipte-130100609412",
    "https://www.mynet.com/magazin/14-20-aralik-haftalik-reyting-sonuclari-yeni-dizi-tasacak-bu-deniz-i-tahtindan-etti-130100609415",
-   "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421"
+   "https://www.mynet.com/magazin/van-depremi-sorulunca-kaslarimi-konusalim-dedi-sener-usumezsoy-canli-yayindan-alindi-130100609421",
+   "https://www.mynet.com/magazin/daha-17-31-bolum-fragmani-yayinlandi-x-te-yorum-patlamasi-yasandi-senarist-diziyi-rezil-etti-130100609385"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261214/sayistaydan-ibb-tespiti-istanbuldaki-hafriyatin-yuzde-44u-kontrolsuz-dokuldu-1111015349.html",
    "https://anlatilaninotesi.com.tr/20261214/eisenkotun-secim-vaadiydi-7-ekim-icin-devlet-sorusturma-komisyonu-kuruldu-1111015535.html",
    "https://anlatilaninotesi.com.tr/20261214/kremlin-putin-bu-aksam-g20-zirvesine-hitap-edecek-1111015799.html",
    "https://anlatilaninotesi.com.tr/20261214/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-583-iha-dusuruldudusurdugu--1111016176.html",
@@ -2756,7 +2756,8 @@
    "https://anlatilaninotesi.com.tr/20261221/her-derde-deva-tanitimi-yasak-influencer-ve-yapay-zeka-icerikler-dahil-1111163566.html",
    "https://anlatilaninotesi.com.tr/20261221/turkiye-son-37-yilin-en-yagisli-ekim-ve-kasim-donemini-yasadi-1111159780.html",
    "https://anlatilaninotesi.com.tr/20261221/bakan-isikhandan-sendikalara-ziyaret-hak-is-ve-turk-is-ile-bir-araya-geldi-1111164434.html",
-   "https://anlatilaninotesi.com.tr/20261221/dso-avrupada-ilk-kez-mpox-virusu-tespit-edilmesi-uzerine-alarma-gecti-afrika-disinda-ilk-kez-1111163830.html"
+   "https://anlatilaninotesi.com.tr/20261221/dso-avrupada-ilk-kez-mpox-virusu-tespit-edilmesi-uzerine-alarma-gecti-afrika-disinda-ilk-kez-1111163830.html",
+   "https://anlatilaninotesi.com.tr/20261221/yasa-disi-bahis-tahir-ediz-kiray-adliyeye-sevk-edildi-1111164674.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2885,9 +2886,6 @@
   ]
  },
  "recent_titles": [
-  "halil ergün asgari ücret beklentisi soruldu elindeki telefonu gösterip cevap verdi",
-  "abdnin gizli iran aracısı dolandırıcı çıktı",
-  "beşiktaşın sır gibi sakladığı transferi belli oldu brezilyalı kanat geliyor",
   "bakan ersoydan moskovada türkiye ile rusya arasında 2027 için yeni uçuşlar masada",
   "cezası 280 bin tl varsa hemen değiştirin 15 gün içerisinde halledin",
   "süper ligde 16 hafta heyecanı işte maç programı",
@@ -4384,6 +4382,9 @@
   "alman basını dünyayı ayağa kaldırdı trumpın ailesi nazi çıktı",
   "rahmi koçtan beşiktaşa ziyaret serdal adalı bizzat karşıladı",
   "dsö avrupada ilk kez mpox virüsü tespit edilmesi üzerine alarma geçti afrika dışında ilk kez görüldü",
-  "yasa dışı bahis tahir ediz kıray adliyeye sevk edildi"
+  "yasa dışı bahis tahir ediz kıray adliyeye sevk edildi",
+  "fransa ve israilden ortak iran kararı",
+  "hesabı öderken sürpriz ücret dönemi bitiyor bakanlıktan kuver ve servis ücreti uyarısı",
+  "daha 17 31 bölüm fragmanı yayınlandı xte yorum patlaması yaşandı senarist diziyi rezil etti"
  ]
 }
