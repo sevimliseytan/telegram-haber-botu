@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686697-arac-alacaklar-dikkat-yargitaydan-emsal-karar-9-yillik-mucadeleden-sonuc-cikti",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3686699-arda-gulerden-cristiano-ronaldoyu-tahtindan-eden-rekor-dunya-onu-konusuyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3676193-temassiz-kart-kullanicilarina-uyari-hemen-aktif-edin-yapan-kurtuluyor",
    "https://www.haber7.com/seyahat/haber/3686701-canakkalede-muzisyen-heykeli-gizemi-2-bin-400-yillik-antik-kentte-calismalar-suruyor",
    "https://www.haber7.com/dunya/haber/3686702-hutbeyi-omzunda-silahla-verdi-saldirilara-haziriz",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3687155-sarikamista-mehmetcigin-kahramanlik-destani-112nci-yilinda",
    "https://ekonomi.haber7.com/ekonomi/haber/3687156-yeni-asgari-ucret-sonrasi-issizlik-maasi-kidem-tazminati-ne-kadar-oldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687157-basaksehir-yildizlariyla-guldu-bursaspor-kupaya-veda-etti",
-   "https://www.haber7.com/guncel/haber/3687158-aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti"
+   "https://www.haber7.com/guncel/haber/3687158-aym-baskani-kadir-ozkaya-gorevini-muhterem-inceye-devretti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687156-son-dakika-yeni-asgari-ucret-sonrasi-issizlik-maasi-kidem-tazminati-ne-kadar-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687159-gelecegin-meslekleri-degisiyor-iste-yildizi-parlayacaklar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/turkiyede-kis-etkisini-artiriyor-meteorolojiden-uc-kritik-uyari-sicakliklar-5-derece-dusecek-1111057318.html",
    "https://anlatilaninotesi.com.tr/20261216/yeni-zelandadan-siber-saldiri-uyarisi-uc-gunluk-stok-yapin-1111057948.html",
    "https://anlatilaninotesi.com.tr/20261216/polisler-ne-oldugunu-anlayinca-acil-durum-ilan-edildi-kiralik-kamyonette-15-ceset-28-kisiye-ait-1111058364.html",
    "https://anlatilaninotesi.com.tr/20261216/altin-icin-dev-bankadan-2027-tahmini-hangi-seviyeler-gorulecek-1111058546.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/cumhurbaskani-erdogan-cumhurbaskanligi-kultur-sanat-buyuk-odulleri-toreninde-konusuyor-1111202535.html",
    "https://anlatilaninotesi.com.tr/20261222/bakan-ciftciden-vandaki-depremlerin-ardindan-son-duruma-iliskin-aciklama-10-milyon-lira-acil-yardim-1111202729.html",
    "https://anlatilaninotesi.com.tr/20261222/2027-asgari-ucret-belli-oldu-iste-yeni-asgari-ucret-ve-zam-orani-1111203160.html",
-   "https://anlatilaninotesi.com.tr/20261222/putin-st-petersburgda-tokayev-ile-gorustu-1111203587.html"
+   "https://anlatilaninotesi.com.tr/20261222/putin-st-petersburgda-tokayev-ile-gorustu-1111203587.html",
+   "https://anlatilaninotesi.com.tr/20261222/gazze-seridinin-sakinleri-kiyafet-imal-etmek-icin-plastik-posetler-kullaniyor-1111202637.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyenin kredi notu için 2027 takvimi açıklandı fitch değerlendirme tarihini duyurdu",
-  "genel müdür abdulkadir çay omüde iletişim öğrencileriyle buluştu",
-  "tff başkan vekili hastaneye kaldırıldı",
-  "abde made in europe görüşmeleri askıya alındı üye ülkeler üçüncü kez uzlaşamadı",
-  "konferans liginde şampiyonluk hesabı trabzonsporun kupayı kazanma ihtimali açıklandı",
   "operatör devine 59 milyon dolarlık veri ihlali faturası",
   "temel kazısında sürpriz keşif kahramanmaraştaki inşaatta çalışmalar durduruldu",
   "kadın girişimcilerin türkiyeye açılan kapısı teknoloji yarışında kazanan belli oldu",
@@ -4420,6 +4415,11 @@
   "putin st petersburgda tokayev ile görüştü",
   "yeni asgari ücret sonrası işsizlik maaşı kıdem tazminatı ne kadar oldu",
   "başakşehir yıldızlarıyla güldü bursaspor kupaya veda etti",
-  "aym başkanı kadir özkaya görevini muhterem inceye devretti"
+  "aym başkanı kadir özkaya görevini muhterem inceye devretti",
+  "geleceğin meslekleri değişiyor işte yıldızı parlayacaklar",
+  "85 ülkeden rekor başvuru türkiye dünya ikincisi",
+  "desibelde ajans başkanlığı görevini gökay çako devralıyor",
+  "bakan kacır made in türkiyeyi kapsamayan made in europe eksik kalır",
+  "gazze şeridinin sakinleri kıyafet imal etmek için plastik poşetler kullanıyor"
  ]
 }
