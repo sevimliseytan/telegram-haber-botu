@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3686601-vlahovicten-cilgin-seri-25-yil-sonra-bir-ilki-basardi",
    "https://spor.haber7.com/super-lig/haber/3686603-volkan-demirel-aldigi-ilk-puani-degerlendirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686604-geceleri-soba-yakarak-nobet-tutuyorlar",
    "https://spor.haber7.com/besiktas/haber/3686605-vlahovicten-tarihi-ovgu-takim-arkadasini-messiye-benzetti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3687058-somer-sef-fabrika-kurdu-bursada-uretime-basladi",
    "https://www.haber7.com/guncel/haber/3687059-gaziantepte-is-merkezinde-yangin-1i-cocuk-3-kisinin-durumu-kritik",
    "https://www.haber7.com/guncel/haber/3686997-bakan-ciftci-aci-haberi-duyurdu-konyada-can-kaybi-2ye-yukseldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687060-milyonlarin-kredi-karti-limiti-degisiyor-sadece-9-gun-kaldi-iste-yapilmasi-gerekenler"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687060-milyonlarin-kredi-karti-limiti-degisiyor-sadece-9-gun-kaldi-iste-yapilmasi-gerekenler",
+   "https://www.haber7.com/guncel/haber/3687061-binanin-cokmesine-10-dakika-kala-yasananlar-ortaya-cikti-catirti-duyduk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tiktok-ta-gordugu-yabanci-doktora-asik-oldu-esini-birakip-muge-anli-ya-kostu-130100609475"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/uefa-duyurdu-futbolda-yeni-kural-basliyor-1111046901.html",
    "https://anlatilaninotesi.com.tr/20261215/turkiye-ve-misir-arasinda-savunma-is-birligi-adimi-1111047198.html",
    "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-kapsamli-esir-takasinin-ilk-asamasini-gerceklestirdi-1111047483.html",
    "https://anlatilaninotesi.com.tr/20261215/trump-rotasi-anlasmasi-icin-imzalar-atiliyor-trump-erdogan-cok-yardimci-oldu-1111047797.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/yapay-zekanin-krali-sam-altmanin-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ettigi-1111191185.html",
    "https://anlatilaninotesi.com.tr/20261222/irandan-iraktaki-saldiriya-tepki-vatandaslarimizi-korumak-icin-tum-araclari-kullanacagiz-1111191370.html",
    "https://anlatilaninotesi.com.tr/20261222/yeni-arastirma-yapay-zeka-kuresel-karbon-emisyonlarinda-carpici-bir-artisa-yol-acti-1111192469.html",
-   "https://anlatilaninotesi.com.tr/20261222/kushner-abdnin-ukraynaya-yonelik-guvenlik-garantilerinde-rusya-ile-anlasmalar-belirleyici-olacak-1111192777.html"
+   "https://anlatilaninotesi.com.tr/20261222/kushner-abdnin-ukraynaya-yonelik-guvenlik-garantilerinde-rusya-ile-anlasmalar-belirleyici-olacak-1111192777.html",
+   "https://anlatilaninotesi.com.tr/20261222/irandan-abdye-misilleme-kuveytteki-patriot-sistemi-hedef-alindi-1111192271.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "kiev yakınlarındaki patlamanın bilançosu 200 füze ve 585 ton patlayıcı kül oldu",
-  "bmde sessiz filistin oylaması 163 ülke evet dedi 9 ülke reddetti",
-  "kosgeb desteğiyle ürün çeşitliliğini artırdı ihracata hazırlanıyor",
   "türkiyenin ekim ayı uluslararası yatırım pozisyonu verileri açıklandı",
   "afad duyurdu kahramanmaraşta 39 büyüklüğünde deprem",
   "mhp milletvekili meclisten victor osimhene seslendi kütahyaya gel",
@@ -4420,6 +4417,9 @@
   "bakan çiftçi acı haberi duyurdu konyada can kaybı 2ye yükseldi",
   "milyonların kredi kartı limiti değişiyor sadece 9 gün kaldı işte yapılması gerekenler",
   "kushner abdnin ukraynaya yönelik güvenlik garantilerinde rusya ile anlaşmalar belirleyici olacak",
-  "irandan abdye misilleme kuveytteki patriot sistemi hedef alındı"
+  "irandan abdye misilleme kuveytteki patriot sistemi hedef alındı",
+  "binanın çökmesine 10 dakika kala yaşananlar ortaya çıktı çatırtı duyduk",
+  "sap fransız yapay zeka şirketi pigmenti satın almayı planlıyor",
+  "gaziantepte iş merkezinde yangın 1i çocuk 3 kişi hayatını kaybetti"
  ]
 }
