@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686466-kahramanmarasta-cikan-yanginda-anne-ve-2-kizi-yasamini-yitirdi",
-   "https://spor.haber7.com/galatasaray/haber/3686468-bulent-timurlenk-gsaraydan-gonderilmesi-gereken-isimleri-acikladi-cekirge-sicrayamadi",
    "https://www.haber7.com/guncel/haber/3686469-bakan-ciftciden-vandaki-depremle-ilgili-aciklama-205-artci-sarsinti-kaydedildi",
    "https://www.haber7.com/dunya/haber/3686470-vance-protestocularla-tartisti-oradan-bagiracaginiza-gelin-buradan-konusun",
    "https://www.haber7.com/dunya/haber/3686471-kuba-devlet-baskani-diaz-canel-burasi-isgalci-abd-icin-cehennem-olacak",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686921-altin-son-haftalarin-en-dusuk-seviyesinde-yatirimcilar-dikkat",
    "https://ekonomi.haber7.com/ekonomi/haber/3686920-dolar-ve-euro-kac-tl-oldu-iste-gunun-ilk-fiyatlari",
    "https://www.haber7.com/guncel/haber/3686923-yaziklar-olsun",
-   "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari1-isim-isim-liste"
+   "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari1-isim-isim-liste",
+   "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari-isim-isim-liste",
+   "https://www.haber7.com/guncel/haber/3686924-istanbul-merkezli-12-ilde-panel-operasyonu-20-gozalti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/avengers-doomsday-den-yeni-fragman-ve-afis-geldi-18-aralik-ta-vizyonda-130100607558",
    "https://www.mynet.com/magazin/cagatay-ulusoy-lu-esref-tek-ten-ilk-kareler-geldi-130100607555",
    "https://www.mynet.com/magazin/beste-kokdemir-japonya-tatilinde-hastanelik-oldu-saatlerce-beklettiler-130100607552",
    "https://www.mynet.com/magazin/jennifer-lawrence-en-kotu-opusme-sahnesini-acikladi-hepsi-harikaydi-130100607549",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/harry-potter-1-bolum-ne-zaman-saat-kacta-iste-merakla-beklenen-tarih-130100609433",
    "https://www.mynet.com/magazin/eski-sevgilisinin-cektigi-mustehcen-videolar-kopyalandi-sevval-sahin-e-sofor-santaj-yapti-130100609442",
    "https://www.mynet.com/magazin/kizilcik-serbeti-152-bolum-2-fragmani-izle-tecavuz-sahnesi-tepki-cekti-130100609451",
-   "https://www.mynet.com/magazin/serenay-sarikaya-nin-reklam-kazanci-dudak-ucuklatiyor-130100609454"
+   "https://www.mynet.com/magazin/serenay-sarikaya-nin-reklam-kazanci-dudak-ucuklatiyor-130100609454",
+   "https://www.mynet.com/magazin/hamal-ne-zaman-baslayacak-hamal-icin-karar-verildi-130100609457"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261215/usulsuz-islemler-sonucunda-bin-268-yabanci-uyruklunun-turk-vatandasligi-kazandigi-ortaya-cikti-1111038418.html",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "fico zelenskiy ab zirvesinde para istedi ancak atmosfer bu kez farklıydı",
-  "cumhurbaşkanı erdoğandan hazreti mevlananın 753 vuslat yıl dönümü mesajı",
-  "bakan memişoğlu açıkladı halkın yüzde 65i kilolu yüzde 33ü tütün bağımlısı",
-  "cevdet yılmazdan tbmmde emekli mesajı iyileştirmeleri yeterli bulmuyoruz",
-  "istanbulda aylık öğrenci abonmanlarına indirim her geçiş 1 lira oldu",
   "konya büyükşehir uluslararası öğrenen şehirler buluşmasına ev sahipliği yaptı",
   "mhpli yücel buluttan vahdettin tartışmalarına ders gibi sözler",
   "tiktok akımları okullara yayılırken uzmanlar uyardı bazı çocuklar zorla katılıyor",
@@ -4420,6 +4415,11 @@
   "imamoğlu soruşturması çok sayıda gözaltı kararı",
   "istifa çağrısı sonrası kritik toplantı tffde olağanüstü kurul toplantısından hangi karar çıkacak",
   "imamoğlu soruşturması çok sayıda gözaltı kararı1 isim isim liste",
-  "ibbye yönelik kripto para soruşturmasında ikinci dalga 26 şüpheli yakalandı"
+  "ibbye yönelik kripto para soruşturmasında ikinci dalga 26 şüpheli yakalandı",
+  "istanbul merkezli 12 ilde panel operasyonu 20 gözaltı",
+  "çifte standart içindeki ab üyeleri gümrük duvarları arkasında birbirine diş biliyor",
+  "konyada çöken binada yaşanan facia gün ağarınca görüntülendi",
+  "schengende yeni dönem pasaport kontrolleri dijitalleşiyor",
+  "hamal ne zaman başlayacak hamal için karar verildi"
  ]
 }
