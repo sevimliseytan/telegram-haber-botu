@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686470-vance-protestocularla-tartisti-oradan-bagiracaginiza-gelin-buradan-konusun",
-   "https://www.haber7.com/dunya/haber/3686471-kuba-devlet-baskani-diaz-canel-burasi-isgalci-abd-icin-cehennem-olacak",
-   "https://www.haber7.com/guncel/haber/3686420-bazi-belediyeler-vergi-yuzsuzleri-listesine-girdi",
-   "https://www.haber7.com/yasam/haber/3686463-sivasta-saskina-ceviren-anlar-ayi-3-metre-yukseklikteki-cite-tirmandi",
-   "https://www.haber7.com/sirnak/3686473-sirnakta-bahari-oldurulen-supheli-tutuklandi",
-   "https://www.haber7.com/dunya/haber/3686472-gazzede-insani-dram-devam-ediyor-saganak-yagis-cadirlari-sular-altinda-birakti",
    "https://www.haber7.com/guncel/haber/3686474-elazigda-kamyonet-agaca-carpip-yan-yatti-1-yarali",
    "https://spor.haber7.com/galatasaray/haber/3686475-nihat-kahveciden-galatasarayli-yildiz-icin-olay-cikis-verin-besiktasa",
    "https://ekonomi.haber7.com/ekonomi/haber/3686476-hava-yolu-sektorune-24-yilda-351-milyar-dolar-yatirim",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari1-isim-isim-liste",
    "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari-isim-isim-liste",
    "https://www.haber7.com/guncel/haber/3686924-istanbul-merkezli-12-ilde-panel-operasyonu-20-gozalti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686928-asgari-ucrette-kritik-hafta"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686928-asgari-ucrette-kritik-hafta",
+   "https://www.haber7.com/dunya/haber/3686925-cifte-standart-icindeki-ab-uyeleri-gumruk-duvarlari-arkasinda-birbirine-dis-biliyor",
+   "https://www.haber7.com/guncel/haber/3686926-konyada-coken-binada-yasanan-facia-gun-agarinca-goruntulendi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686927-schengende-yeni-donem-pasaport-kontrolleri-dijitallesiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686929-konut-ilaninda-haksiz-fiyat-artisina-150-bin-lira-ceza-bakanlik-devrede",
+   "https://www.haber7.com/guncel/haber/3686930-alihan-kuris-suc-orgutu-sorusturmasinda-38-gozalti-karari",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3686931-kanarya-turkiye-kupasinda-sahaya-cikiyor-fenerbahce-erzincanspor-muhtemel-11ler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "süper lig devinden bidon hamlesi",
-  "ibbden kentsel dönüşüm desteği konut ve iş yerleri için ödeme miktarı belli oldu",
   "ak partili canbeyden muhalefete g20 yanıtı g20de türkiye etkisini kabul edelim",
   "rusyadan israile suriyede istikrarı bozacak adımlardan kaçınma çağrısı",
   "milli yıldız beşiktaş için tüm teklifleri reddetti",
@@ -4420,6 +4418,8 @@
   "hamal ne zaman başlayacak hamal için karar verildi",
   "asgari ücrette kritik hafta",
   "konut ilanında haksız fiyat artışına 150 bin lira ceza bakanlık devrede",
-  "alihan kuriş suç örgütü soruşturmasında 38 gözaltı kararı"
+  "alihan kuriş suç örgütü soruşturmasında 38 gözaltı kararı",
+  "kanarya türkiye kupasında sahaya çıkıyor fenerbahçeerzincanspor muhtemel 11ler",
+  "konyada çöken binanın yıkılmadan önceki hali ortaya çıktı"
  ]
 }
