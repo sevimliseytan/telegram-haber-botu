@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/istanbul/3686531-istanbulda-komsu-dehseti-darbedildigini-iddia-eden-kadin-20-yildir-bu-cileyi-cekiyorum",
    "https://www.haber7.com/guncel/haber/3686530-baskan-altay-tarih-verdi-mevlevi-dergahi-2027de-kapilarini-aciyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3686532-yeni-asgari-ucret-icin-geri-sayim-milyonlarin-gozu-ucuncu-toplantida",
    "https://www.haber7.com/dunya/haber/3686533-ekvadorda-sel-felaketi-en-az-11-olu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3686985-iletisim-baskani-durandan-onemli-aciklamalar",
    "https://spor.haber7.com/super-lig/haber/3686987-buyuk-surpriz-super-lig-ekibinden-vincenzo-montellaya-dev-teklif",
    "https://www.haber7.com/guncel/haber/3686988-muradiyede-hasar-tespit-ekipleri-2-depreme-yakalandi-araclari-duvar-altinda-kaldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686989-ajetten-11-euroya-yurt-disi-bilet-kampanyasi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686989-ajetten-11-euroya-yurt-disi-bilet-kampanyasi",
+   "https://www.haber7.com/guncel/haber/3686985-iletisim-baskani-durandan-algoritma-fasizmi-ve-bilissel-harp-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-79-bolum-fragmani-izle-ates-ve-nare-sahnesi-heyecanlandirdi-130100609466"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/istanbulda-bir-ilcede-8-saat-su-kesintisi-yapilacak-1111041498.html",
    "https://anlatilaninotesi.com.tr/20261215/dev-yasa-disi-bahis-operasyonu-77-milyar-liralik-islem-hacmi-ortaya-cikti-bin-12-supheli-yakalandi-1111041613.html",
    "https://anlatilaninotesi.com.tr/20261215/g20-kuresel-guneyin-kurumsal-anlamdaki-ilk-kazanimi-ama-artik-kendi-kavramlari-var-1111042071.html",
    "https://anlatilaninotesi.com.tr/20261215/cinli-askeri-uzmandan-soygunun-girisimine-destek-brics-ve-sio-rezervleri-dis-yaptirimlara-karsi-1111042260.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/istanbulda-universite-girisindeki-ust-gecidin-merdivenleri-coktu--1111186187.html",
    "https://anlatilaninotesi.com.tr/20261222/konyada-coken-binanin-enkazinda-kalan-aile-depremzede-cikti-6-subat-depremlerinden-kurtulmuslar-1111186320.html",
    "https://anlatilaninotesi.com.tr/20261222/ilk-kez-aciklandi-tuikin-duyurdugu-turkiye-genclik-endeksine-gore-15-24-yas-grubu-nufusun-orani-1111185372.html",
-   "https://anlatilaninotesi.com.tr/20261222/imamoglu-davasinda-dikkat-ceken-mutalaa-89-saniklik-orgut-semasi-cikarildi-1111186851.html"
+   "https://anlatilaninotesi.com.tr/20261222/imamoglu-davasinda-dikkat-ceken-mutalaa-89-saniklik-orgut-semasi-cikarildi-1111186851.html",
+   "https://anlatilaninotesi.com.tr/20261222/abdden-kuba-yakinlarinda-askeri-tatbikat-karayiplerde-gerilim-tirmaniyor-1111187148.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "araştırma ortaya çıkardı çime 5 dakika dokununca vücutta neler oluyor",
-  "meclite kavga çıktı eski başbakan vekile tokat attı",
-  "galatasaray ve beşiktaş aynı ismin peşinde ilk temas kuruldu",
-  "japonyada faiz 31 yılın zirvesinde yeni artış sinyali",
   "piyasalar hareketli sürpriz sonrası altında art arda kayıplar petrol uçuşa geçti",
   "daha 17 30 bölüm 2 fragmanı izle senarist delirtti bizi",
   "hakan fidandan berlinde kritik diplomasi 8 ülkenin ana gündemi abd ve iran",
@@ -4420,6 +4416,10 @@
   "ajetten 11 euroya yurt dışı bilet kampanyası",
   "esenyurtta kayan kamyonu durdurmak isteyen şoför hayatını kaybetti",
   "ak parti sözcüsü çelikten çöken binayla ilgili başsağlığı mesajı",
-  "türkiyede bir ilk 1 uluslararası filistin filmleri festivali başladı"
+  "türkiyede bir ilk 1 uluslararası filistin filmleri festivali başladı",
+  "iletişim başkanı durandan algoritma faşizmi ve bilişsel harp uyarısı",
+  "kalbim sana emanette gerçeklerden kaçılmaz kazadan kurtulabilecek mi",
+  "zara hm defacto ve maviye üretim yapıyordu türkiyenin tekstil devi iflas etti",
+  "abdden küba yakınlarında askeri tatbikat karayiplerde gerilim tırmanıyor"
  ]
 }
