@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686474-elazigda-kamyonet-agaca-carpip-yan-yatti-1-yarali",
-   "https://spor.haber7.com/galatasaray/haber/3686475-nihat-kahveciden-galatasarayli-yildiz-icin-olay-cikis-verin-besiktasa",
    "https://ekonomi.haber7.com/ekonomi/haber/3686476-hava-yolu-sektorune-24-yilda-351-milyar-dolar-yatirim",
    "https://ekonomi.haber7.com/ekonomi/haber/3686477-iste-yillara-gore-turkiyenin-en-zengin-insani-10-kez-birinci-oldu",
    "https://www.haber7.com/dunya/haber/3686478-kanli-noel-katliaminin-63-yil-donumu-kibrista-rum-barbarligi",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686927-schengende-yeni-donem-pasaport-kontrolleri-dijitallesiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3686929-konut-ilaninda-haksiz-fiyat-artisina-150-bin-lira-ceza-bakanlik-devrede",
    "https://www.haber7.com/guncel/haber/3686930-alihan-kuris-suc-orgutu-sorusturmasinda-38-gozalti-karari",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3686931-kanarya-turkiye-kupasinda-sahaya-cikiyor-fenerbahce-erzincanspor-muhtemel-11ler"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3686931-kanarya-turkiye-kupasinda-sahaya-cikiyor-fenerbahce-erzincanspor-muhtemel-11ler",
+   "https://www.haber7.com/guncel/haber/3686932-konyadaki-binanin-cokmeden-onceki-hali-ortaya-cikti",
+   "https://www.haber7.com/yasam/haber/3686933-hemen-kontrol-edin-hesabinizdaki-parayi-ele-geciriyorlar-5ine-bakin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hamal-ne-zaman-baslayacak-hamal-icin-karar-verildi-130100609457"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/usulsuz-islemler-sonucunda-bin-268-yabanci-uyruklunun-turk-vatandasligi-kazandigi-ortaya-cikti-1111038418.html",
    "https://anlatilaninotesi.com.tr/20261215/diyarbakirda-yogun-sis-gorus-mesafesi-10-metreye-dustu-ucuslar-iptal-edildi-1111038618.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbulda-ozel-okulda-sahte-senet-iddiasi-175-veli-adina-1-milyar-lirayi-asan-borc-1111038757.html",
    "https://anlatilaninotesi.com.tr/20261215/arama-yonetmeliginde-degisiklik-yapildi-bilgisayar-aramalarinda-yeni-duzenleme-1111038935.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/konyada-10-kisi-de-enkazdan-sag-cikarildi-2-kisi-icin-calismalar-devam-ediyor-1111182447.html",
    "https://anlatilaninotesi.com.tr/20261222/rusya-silahli-kuvvetleri-zaporojyede-bir-kopruyu-daha-havaya-ucurdu-1111182606.html",
    "https://anlatilaninotesi.com.tr/20261222/istifa-cagrisi-sonrasi-kritik-toplanti-tffde-olaganustu-kurul-toplantisindan-hangi-karar-cikacak-1111182842.html",
-   "https://anlatilaninotesi.com.tr/20261222/ibbye-yonelik-kripto-para-sorusturmasinda-ikinci-dalga-26-supheli-yakalandi-1111183025.html"
+   "https://anlatilaninotesi.com.tr/20261222/ibbye-yonelik-kripto-para-sorusturmasinda-ikinci-dalga-26-supheli-yakalandi-1111183025.html",
+   "https://anlatilaninotesi.com.tr/20261222/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza-1111183223.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "ak partili canbeyden muhalefete g20 yanıtı g20de türkiye etkisini kabul edelim",
-  "rusyadan israile suriyede istikrarı bozacak adımlardan kaçınma çağrısı",
-  "milli yıldız beşiktaş için tüm teklifleri reddetti",
   "bakan kacır ciddede kaustu ziyaret etti iki ülke arasında teknoloji iş birliği",
   "kızılyıldıztrabzonspor ilk 11ler belli oldu",
   "aymden kripto piyasasında kritik karar spknın bazı yetkileri iptal edildi",
@@ -4420,6 +4417,9 @@
   "konut ilanında haksız fiyat artışına 150 bin lira ceza bakanlık devrede",
   "alihan kuriş suç örgütü soruşturmasında 38 gözaltı kararı",
   "kanarya türkiye kupasında sahaya çıkıyor fenerbahçeerzincanspor muhtemel 11ler",
-  "konyada çöken binanın yıkılmadan önceki hali ortaya çıktı"
+  "konyada çöken binanın yıkılmadan önceki hali ortaya çıktı",
+  "hemen kontrol edin hesabınızdaki parayı ele geçiriyorlar 5ine bakın",
+  "52 yıl önce terk edildiler 8 inek ve 1 boğa ıssız adanın kaderini değiştirdi",
+  "eminönüalibeyköy tramvay hattında teknik arıza"
  ]
 }
