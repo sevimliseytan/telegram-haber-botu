@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686560-asgari-ucret-icin-gozler-3-toplantida",
    "https://spor.haber7.com/trabzonspor/haber/3686518-transferde-eli-guclendi-112-milyon-euroluk-yildiz-trabzonspora-geliyor",
    "https://spor.haber7.com/fenerbahce/haber/3686561-fenerbahcede-semedonun-yerine-flas-isim-imam-olmak-isteyen-yildiz-gundemde",
    "https://www.haber7.com/siyaset/haber/3686562-yeni-partinin-kararina-kilicdaroglundan-tepki-bunu-yapmak-zorundasiniz",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/ikinci-lig/haber/3687017-lig-liderinden-mert-hakan-yandas-icin-transfer-aciklamasi",
    "https://www.haber7.com/guncel/haber/3687018-misirdan-turkiyeye-gelen-hastanin-7-saatlik-ameliyatla-omurgasi-duzeltildi",
    "https://www.haber7.com/siyaset/haber/3687019-onder-aksakaldan-made-in-europe-aciklamasi-hukumete-cagri",
-   "https://www.haber7.com/guncel/haber/3687022-14-yasindaki-mahmut-isildaki-olume-goturen-ihmaller-ortaya-cikti"
+   "https://www.haber7.com/guncel/haber/3687022-14-yasindaki-mahmut-isildaki-olume-goturen-ihmaller-ortaya-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687009-bakan-simsek-2027de-enflasyondaki-dususun-hiz-kazanmasini-bekliyoruz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kocasini-sokakta-sopayla-kovaladi-barismak-icin-hediye-aldi-130100609469"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/peskov-putinin-g20-liderler-zirvesinde-yaptigi-kapsayici-konusmasi-dunya-genelinde-analiz-ediliyor-1111043420.html",
    "https://anlatilaninotesi.com.tr/20261215/chp-kaynaklari-kemal-kilicdaroglu-yapilacak-kurultayda-aday-olacak-1111044034.html",
    "https://anlatilaninotesi.com.tr/20261215/hint-akademisyenden-soygunun-stratejik-rezerv-onerisine-destek-batinin-kosullu-yardimlarina-karsi-1111044577.html",
    "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/abd-kongresinden-dogu-akdeniz-tasarisina-onay-turkiye-listede-yok-gozler-trumpta-1111188278.html",
    "https://anlatilaninotesi.com.tr/20261222/turkiye-gumruk-birliginden-cikip-serbest-ticaret-anlasmalari-yapmali-1111188470.html",
    "https://anlatilaninotesi.com.tr/20261222/cem-kucuk-ve-tahir-sarikayaya-tahliye-1111188659.html",
-   "https://anlatilaninotesi.com.tr/20261222/okula-kesici-aletle-girmeye-calisan-ogrenci-son-anda-yakalandi--1111188901.html"
+   "https://anlatilaninotesi.com.tr/20261222/okula-kesici-aletle-girmeye-calisan-ogrenci-son-anda-yakalandi--1111188901.html",
+   "https://anlatilaninotesi.com.tr/20261222/aym-baskani-inceden-ilk-mesaj-bireysel-basvuru-sistemini-acik-isler-ve-erisilebilir-tutmak-1111189019.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "karsta dondurucu soğuk sıcak suyu havaya serpti saniyeler içinde buharlaştı",
-  "beyaz adam kabuğuna çekiliyor",
   "izmirde çoraplara gizlenmiş 2 bin 168 sentetik ecza ele geçirildi",
   "ticaret bakanlığından made in eu açıklaması düzenleme henüz yasalaşmadı",
   "yeni eurolar tanıtıldı 2030da dolaşıma girecek",
@@ -4420,6 +4418,8 @@
   "okula kesici aletle girmeye çalışan öğrenci son anda yakalandı",
   "14 yaşındaki mahmut işıldakı ölüme götüren ihmaller ortaya çıktı",
   "dünyanın en büyük üçüncü kütüphanesi ankarada ziyaretçi sayısı 11 milyonu aştı",
-  "en uzun gece karakoç şiirleriyle taçlandı"
+  "en uzun gece karakoç şiirleriyle taçlandı",
+  "bakan şimşek 2027de enflasyondaki düşüşün hız kazanmasını bekliyoruz",
+  "aym başkanı inceden ilk mesaj bireysel başvuru sistemini açık işler ve erişilebilir tutmak önceliklerimiz arasında"
  ]
 }
