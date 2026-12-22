@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3686633-kerem-akturkogluna-surpriz-talip",
-   "https://www.haber7.com/guncel/haber/3686634-van-depremi-sonrasi-usumezsoy-uyardi-6nin-uzerinde-deprem-uretebilir",
-   "https://www.haber7.com/guncel/haber/3686635-apartmanda-hayasizca-hareketlerde-bulunmustu-zanli-yakalandi",
-   "https://www.haber7.com/dunya/haber/3686636-eski-israilli-casus-pollarddan-kustah-cagri-turkiyeye-savas-acmaliyiz",
    "https://www.haber7.com/dunya/haber/3686637-abd-istihbarati-sirbistandaki-fabrikayi-rusya-patlatti",
    "https://www.haber7.com/dunya/haber/3686638-iissten-turkiye-vurgusu-krizleri-cozen-ulke",
    "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-emeklileri-heyecanlandiran-aciklama-yas-ve-prim-gunune-dikkat-cekti",
    "https://www.haber7.com/dunya/haber/3687105-avusturyada-akilalmaz-ceza-alarm-sesine-150-euro-fatura",
    "https://www.haber7.com/siyaset/haber/3687106-aralarinda-ozgur-ozel-de-var-4-vekilin-dokunulmazlik-dosyasi-komisyona-sevk-edildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687111-kanadada-tarihi-alarm-hukumet-halki-uyardi-72-saatlik-nakit-bulundurun"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687111-kanadada-tarihi-alarm-hukumet-halki-uyardi-72-saatlik-nakit-bulundurun",
+   "https://www.haber7.com/siyaset/haber/3687110-meclis-kulisinde-2-milletvekili-arasinda-yumruklu-kavga-polis-mudahale-etti",
+   "https://www.haber7.com/guncel/haber/3687109-izmirdeki-uyusturucu-operasyonunda-bin-17-hap-ele-gecirildi",
+   "https://www.haber7.com/3sayfa/haber/3687112-kacirdigi-kamyonetle-carptigi-kuryenin-olumune-neden-olmustu-cezasi-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687113-altinin-onsu-3-bin-600-dolarin-altina-geriledi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/suudi-uzman-soygunun-girisimi-brics-ve-sionun-kuresel-arenadaki-rolunu-guclendirecek-1111050364.html",
    "https://anlatilaninotesi.com.tr/20261215/fissiz-urun-iadesi-bicakli-kavgaya-donustu-kasiyer-hastaneye-kaldirildi-1111050758.html",
    "https://anlatilaninotesi.com.tr/20261215/erdogan-tum-ulkeleri-bolgede-barisin-tesisine-yonelik-katki-sunacak-calismalara-destek-saglamaya-1111050877.html",
    "https://anlatilaninotesi.com.tr/20261215/ticaret-bakanligindan-lisanli-depo-aciklamasi-tmo-dahil-herhangi-bir-mudinin-zarari-olmamistir--1111051037.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/andrey-stenin-uluslararasi-fotografcilik-yarismasi-moskovada-basladi-1111196061.html",
    "https://anlatilaninotesi.com.tr/20261222/yemende-catismalar-siddetleniyor-bmden-kitlik-uyarisi-1111191784.html",
    "https://anlatilaninotesi.com.tr/20261222/yeni-parti-genel-baskani-ozgur-ozel-ve-3-vekilin-dokunulmazlik-dosyalari-tbmmye-gonderildi-1111197451.html",
-   "https://anlatilaninotesi.com.tr/20261222/bati-basini-abdli-yetkililer-yaptirimlarin-basarisizligini-kabul-etti-1111197595.html"
+   "https://anlatilaninotesi.com.tr/20261222/bati-basini-abdli-yetkililer-yaptirimlarin-basarisizligini-kabul-etti-1111197595.html",
+   "https://anlatilaninotesi.com.tr/20261222/fahis-zamdan-haksiz-otopark-ucretine-tuketicinin-bilmesi-gerekenler-1111197888.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "yeni nesil suç örgütü operasyonu 16 gözaltı",
-  "yüksek tansiyona karşı yeni araştırma kaymak ağacı meyvesi 6 ayda her şeyi değiştirdi",
   "2027de kural tanımaz sürücülerin cebi yanacak",
   "gaziantepte seyir halindeki otomobil alevlere teslim oldu demir yığınına döndü",
   "ecb başkanlığına atanan hernandez de cos bis genel müdürlüğü görevinden ayrıldı",
@@ -4420,6 +4418,8 @@
   "meclis kulisinde 2 milletvekili arasında yumruklu kavga polis müdahale etti",
   "izmirdeki uyuşturucu operasyonunda bin 17 hap ele geçirildi",
   "kaçırdığı kamyonetle çarptığı kuryenin ölümüne neden olmuştu cezası belli oldu",
-  "batı basını abdli yetkililer yaptırımların başarısızlığını kabul etti"
+  "batı basını abdli yetkililer yaptırımların başarısızlığını kabul etti",
+  "altının onsu 3 bin 600 doların altına geriledi",
+  "fahiş zamdan haksız otopark ücretine tüketicinin bilmesi gerekenler"
  ]
 }
