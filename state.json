@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686462-malezyadan-beklenmedik-karar-guvenlik-tehditleri-nedeniyle-limit-getirildi",
    "https://www.haber7.com/yasam/haber/3686463-sivasta-saskina-ceviren-anlar-ayi-ayi-3-metre-yukseklikteki-cite-tirmandi",
    "https://www.haber7.com/guncel/haber/3686464-bu-goruntuler-film-sahnesi-degil-iki-madalyali-efsane-tugaydan",
    "https://www.haber7.com/dunya/haber/3686465-canli-yayinda-kapkac-muhabir-neye-ugradigini-sasirdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3686913-son-soz-trumpta-abd-senatosu-da-turkiyeyi-yok-sayan-dogu-akdeniz-tasarisini-kabul-etti",
    "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-9-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3686914-son-dakika-haberi-motorine-3-lira-15-kurusluk-zam",
-   "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-11-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var"
+   "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-11-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686918-elon-musk-abddeki-cocuklara-hisse-bagisladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-nin-reklam-kazanci-dudak-ucuklatiyor-130100609454"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/trafik-sigortasinda-indirim-firsati-surucu-takip-sistemi-varsa-yuzde-20-indirim-yapilacak-1111037950.html",
    "https://anlatilaninotesi.com.tr/20261215/bakan-gurlek-duyurdu-13-ilde-yasa-disi-cerrahi-mudahale-operasyonu-39-gozalti-1111038183.html",
    "https://anlatilaninotesi.com.tr/20261215/usulsuz-islemler-sonucunda-bin-268-yabanci-uyruklunun-turk-vatandasligi-kazandigi-ortaya-cikti-1111038418.html",
    "https://anlatilaninotesi.com.tr/20261215/diyarbakirda-yogun-sis-gorus-mesafesi-10-metreye-dustu-ucuslar-iptal-edildi-1111038618.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/alihan-kuris-sorusturmasinda-38-kisiye-gozalti-karari-1111181848.html",
    "https://anlatilaninotesi.com.tr/20261222/ingilterede-gida-alarmi-verildi-hukumet-olasi-krize-hazirlaniyor-karne-ile-alim-baslayabilir-1111182055.html",
    "https://anlatilaninotesi.com.tr/20261222/konyada-10-kisi-de-enkazdan-sag-cikarildi-2-kisi-icin-calismalar-devam-ediyor-1111182447.html",
-   "https://anlatilaninotesi.com.tr/20261222/rusya-silahli-kuvvetleri-zaporojyede-bir-kopruyu-daha-havaya-ucurdu-1111182606.html"
+   "https://anlatilaninotesi.com.tr/20261222/rusya-silahli-kuvvetleri-zaporojyede-bir-kopruyu-daha-havaya-ucurdu-1111182606.html",
+   "https://anlatilaninotesi.com.tr/20261222/istifa-cagrisi-sonrasi-kritik-toplanti-tffde-olaganustu-kurul-toplantisindan-hangi-karar-cikacak-1111182842.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,12 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "yıldız holding anadolunun nakış geleneğini bir ilmek bin zarafet ile geleceğe taşıyor",
-  "mhk başkanı taylor dev maçtaki kararları yorumladı",
-  "türk edebiyatının bilinen ilk şehrengizi rumkaleyi anlatıyor",
-  "başkan altay türkiyeye örnek olan çevreci aileyi taş binada ağırladı",
-  "tantavi kültür merkezinde hat şöleni telamizi konevi 6 sergisi ziyarete açıldı",
-  "ennesyrinin 23 dakikalık şovu galibiyeti getirdi",
   "iddeften arnavutlukta anlamlı organizasyon 140 çocuk sünnet edildi",
   "birleşmiş milletlerden son dakika israil kararı",
   "fico zelenskiy ab zirvesinde para istedi ancak atmosfer bu kez farklıydı",
@@ -4420,6 +4414,12 @@
   "ingilterede gıda alarmı verildi hükümet olası krize hazırlanıyor karne ile alım başlayabilir",
   "serenay sarıkayanın reklam kazancı dudak uçuklatıyor",
   "konyada 10 kişi de enkazdan sağ çıkarıldı 2 kişi için çalışmalar devam ediyor",
-  "rusya silahlı kuvvetleri zaporojyede bir köprüyü daha havaya uçurdu"
+  "rusya silahlı kuvvetleri zaporojyede bir köprüyü daha havaya uçurdu",
+  "elon musk abddeki çocuklara hisse bağışladı",
+  "altın son haftaların en düşük seviyesinde yatırımcılar dikkat",
+  "dolar ve euro kaç tl oldu işte günün ilk fiyatları",
+  "yazıklar olsun",
+  "imamoğlu soruşturması çok sayıda gözaltı kararı",
+  "istifa çağrısı sonrası kritik toplantı tffde olağanüstü kurul toplantısından hangi karar çıkacak"
  ]
 }
