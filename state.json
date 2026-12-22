@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3686709-ak-partili-yayman-ikinci-25-yil-icin-haziriz-turkiye-cagini-aciyoruz",
    "https://ekonomi.haber7.com/ekonomi/haber/3686710-kasim-kampanyalari-e-ticaret-lojistigine-ivme-kazandirdi",
    "https://www.haber7.com/dunya/haber/3686711-fransayla-kritik-gorusme-gazze-filistinin-ayrilmaz-parcasidir",
    "https://spor.haber7.com/basketbol/haber/3686712-alperen-sengunun-double-doublei-rocketsa-yetmedi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687166-tim-baskani-gultepe-avrupa-parlamentosunun-made-in-eu-kararini-degerlendirdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687165-gelecegin-meslekleri-degisiyor-iste-yildizi-parlayacaklar",
    "https://www.haber7.com/dunya/haber/3687167-siber-saldirilar-ve-sabotajlar-avrupada-hibrit-savas-mi-basladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687168-made-in-europe-tartismasinda-turkiyeden-karsi-hamle-mesaji-deik-baskani-acikladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687168-made-in-europe-tartismasinda-turkiyeden-karsi-hamle-mesaji-deik-baskani-acikladi",
+   "https://www.haber7.com/dunya/haber/3687169-italyadan-eurofighter-typhoon-aciklamasi-iddialari-yalanladilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/polisler-ne-oldugunu-anlayinca-acil-durum-ilan-edildi-kiralik-kamyonette-15-ceset-28-kisiye-ait-1111058364.html",
    "https://anlatilaninotesi.com.tr/20261216/altin-icin-dev-bankadan-2027-tahmini-hangi-seviyeler-gorulecek-1111058546.html",
    "https://anlatilaninotesi.com.tr/20261216/2022den-bu-yana-ilk-kez-g20-zirvesi-sonuc-bildirgesinde-ukraynaya-yer-verilmedi-1111058995.html",
    "https://anlatilaninotesi.com.tr/20261216/sigorta-ve-emeklilik-sirketlerine-bir-yil-daha-sure-verildi-1111058844.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/2027-asgari-ucret-belli-oldu-iste-yeni-asgari-ucret-ve-zam-orani-1111203160.html",
    "https://anlatilaninotesi.com.tr/20261222/putin-st-petersburgda-tokayev-ile-gorustu-1111203587.html",
    "https://anlatilaninotesi.com.tr/20261222/gazze-seridinin-sakinleri-kiyafet-imal-etmek-icin-plastik-posetler-kullaniyor-1111202637.html",
-   "https://anlatilaninotesi.com.tr/20261222/asgari-ucret-aciklandi-issizlik-maasi-kidem-tazminati-gss-primleri-yeniden-sekillendi-ne-kadar-oldu-1111203849.html"
+   "https://anlatilaninotesi.com.tr/20261222/asgari-ucret-aciklandi-issizlik-maasi-kidem-tazminati-gss-primleri-yeniden-sekillendi-ne-kadar-oldu-1111203849.html",
+   "https://anlatilaninotesi.com.tr/20261222/kallas-abnin-ukraynaya-toprak-tavizi-icin-baski-yapmayacaginin-garantisi-yok-1111204104.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "uefa açıkladı ilk kez verilecek ödülün adayları açıklandı",
-  "trt 1in yeni dizisi güneşli günlerin galası gerçekleşti",
-  "öğrenci dostu gaziantepte ulaşımda bir yıldır biniş ücreti 1 tlnin altında",
-  "cumhurbaşkanı erdoğan izmir koordinasyon toplantısına katıldı",
-  "putinden rus ekonomisi için yapay zeka talimatı küresel rekabetin tek yolu dedi",
   "japonyanın kuzeydeki adası hokkaidonun doğusunda 72 büyüklüğünde deprem",
   "bakan çiftçiden ahmet özer açıklaması her an için göreve iade edilebilir",
   "son dakika iki ülke 72 ile sallandı işte korkutan depreme dair ilk bilgiler",
@@ -4420,6 +4415,11 @@
   "türkiyeden yılbaşı için 15 milyon dolarlık çiçek ihracatı",
   "tim başkanı gültepe avrupa parlamentosunun made in eu kararını değerlendirdi",
   "siber saldırılar ve sabotajlar avrupada hibrit savaş mı başladı",
-  "made in europe tartışmasında türkiyeden karşı hamle mesajı deik başkanı açıkladı"
+  "made in europe tartışmasında türkiyeden karşı hamle mesajı deik başkanı açıkladı",
+  "italyadan eurofighter typhoon açıklaması iddiaları yalanladılar",
+  "fenerbahçenin yıldızı hastaneye götürüldü",
+  "ibb soruşturmasında sıcak gelişme muhtara 10 bin dolar rüşvet iddiası",
+  "trafo merkezinde şiddetli patlama geceyi gündüze çevirdi bölge karanlığa gömüldü",
+  "kallas abnin ukraynaya toprak tavizi için baskı yapmayacağının garantisi yok"
  ]
 }
