@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686524-eski-abd-kongre-uyesi-gaetz-israil-icin-savasmayi-birakmaliyiz",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3686523-fenerbahceye-rakip-olacak-umit-ozatin-emre-belozoglu-sozleri-gundem-oldu",
-   "https://www.haber7.com/guncel/haber/3686525-aydinda-arinin-soktugu-kisi-oldu",
-   "https://www.haber7.com/guncel/haber/3686526-eskisehirde-otomobil-ile-motosiklet-carpisti-1-yarali",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686527-guneydogunun-hububat-ihracati-yuzde-39-artti",
    "https://www.haber7.com/dunya/haber/3686528-son-dakika-2-aracta-patlama-iranda-kanli-suikast",
    "https://www.haber7.com/guncel/haber/3686529-gokyuzunun-milli-muhafizi-aksungur-goz-doldurdu",
    "https://www.haber7.com/istanbul/3686531-istanbulda-komsu-dehseti-darbedildigini-iddia-eden-kadin-20-yildir-bu-cileyi-cekiyorum",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3686980-ankarada-iki-cocugu-yaralayan-pitbullun-sahiplerine-hapis-cezasi",
    "https://www.haber7.com/medya/haber/3686981-resmi-gazetede-yayimlandi-gazetecilerin-calisma-kosullari-duzenlendi",
    "https://www.haber7.com/guncel/haber/3686979-istanbulda-tarihi-bulusma-sanat-dunyasindan-pes-pese-mesajlar",
-   "https://www.haber7.com/guncel/haber/3686982-eglence-merkezi-cikisi-vahset-once-dovduler-sonra-otomobille-ezerek-oldurduler"
+   "https://www.haber7.com/guncel/haber/3686982-eglence-merkezi-cikisi-vahset-once-dovduler-sonra-otomobille-ezerek-oldurduler",
+   "https://www.haber7.com/guncel/haber/3686983-tir-dorsesinde-yurt-disina-kacarken-yakalanan-arif-kocabiyik-icin-mahkeme-gunu-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3686984-ilk-kez-ortaya-cikti-gozlerinin-yarisi-kipkirmizi-gorenleri-sasirtiyor",
+   "https://www.haber7.com/guncel/haber/3686986-kahramanmarastaki-okul-saldirgani-hakkinda-flas-gelisme-discord-yazismalari-ortaya-cikti",
+   "https://www.haber7.com/guncel/haber/3686985-iletisim-baskani-durandan-onemli-aciklamalar",
+   "https://spor.haber7.com/super-lig/haber/3686987-buyuk-surpriz-super-lig-ekibinden-vincenzo-montellaya-dev-teklif"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-79-bolum-fragmani-izle-ates-ve-nare-sahnesi-heyecanlandirdi-130100609466"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/istanbul-valiliginden-firtina-uyarisi-ruzgarin-hizi-75-kilometreye-ulasacak-1111040983.html",
    "https://anlatilaninotesi.com.tr/20261215/ingiltere-ve-hindistan-arasinda-viski-krizi-modi-ve-burnham-masaya-yatirdi-1111041110.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbulda-bir-ilcede-8-saat-su-kesintisi-yapilacak-1111041498.html",
    "https://anlatilaninotesi.com.tr/20261215/dev-yasa-disi-bahis-operasyonu-77-milyar-liralik-islem-hacmi-ortaya-cikti-bin-12-supheli-yakalandi-1111041613.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/turkiyenin-koklu-tekstil-sirketi-iflas-etti-dunya-markalarina-uretim-yapiyordu--1111185183.html",
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
    "https://anlatilaninotesi.com.tr/20261222/istanbulda-universite-girisindeki-ust-gecidin-merdivenleri-coktu--1111186187.html",
-   "https://anlatilaninotesi.com.tr/20261222/konyada-coken-binanin-enkazinda-kalan-aile-depremzede-cikti-6-subat-depremlerinden-kurtulmuslar-1111186320.html"
+   "https://anlatilaninotesi.com.tr/20261222/konyada-coken-binanin-enkazinda-kalan-aile-depremzede-cikti-6-subat-depremlerinden-kurtulmuslar-1111186320.html",
+   "https://anlatilaninotesi.com.tr/20261222/ilk-kez-aciklandi-tuikin-duyurdugu-turkiye-genclik-endeksine-gore-15-24-yas-grubu-nufusun-orani-1111185372.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "ekrem imamoğluna yasak yolda siyasi hayatına mal olabilir",
-  "1974te cesedi bulundu 52 yıl sonra kimliği belirlendi",
   "trump hedef gösterdi abd askeri harekata hazırlanıyor savaş resti bedeli ağır olur",
   "türkiyede hava değişiyor sıcaklıklar 6 derece artacak",
   "altın 3 bin 700 dolarda zorlanıyor tekrar ne zaman yükselecek",
@@ -4420,6 +4418,8 @@
   "tır dorsesinde yurt dışına kaçarken yakalanan arif kocabıyık için mahkeme günü belli oldu",
   "ilk kez ortaya çıktı gözlerinin yarısı kıpkırmızı görenleri şaşırtıyor",
   "kahramanmaraştaki okul saldırganı hakkında flaş gelişme discord yazışmaları ortaya çıktı",
-  "iletişim başkanı durandan önemli açıklamalar"
+  "iletişim başkanı durandan önemli açıklamalar",
+  "büyük sürpriz süper lig ekibinden vincenzo montellaya dev teklif",
+  "ilk kez açıklandı tüikin duyurduğu türkiye gençlik endeksine göre 1524 yaş grubu nüfusun oranı düştü"
  ]
 }
