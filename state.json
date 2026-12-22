@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3686719-4-buyuklerden-gazze-etkinligine-destek",
-   "https://www.haber7.com/siyaset/haber/3686720-kilicdaroglu-ile-gorusen-ahmet-turkten-yeni-parti-cikisi",
    "https://www.haber7.com/antalya/3686707-kabus-10-yildir-devam-ediyor-gogsundeki-dinmeyen-agri-eve-hapsetti",
    "https://www.haber7.com/saglik/haber/3686721-ailedeki-olum-oykusunu-goz-ardi-etmeyin-iste-dikkat-ceken-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3686722-vergi-borclarinda-taksit-donemi-iste-borc-turune-gore-taksit-sayilari",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3687175-bakan-ciftci-devletimizin-tum-imkanlariyla-sahadayiz",
    "https://ekonomi.haber7.com/ekonomi/haber/3687176-asgari-ucreti-duyururken-canli-yayinda-acik-acik-uyardi-zammi-size-yapmiyoruz",
    "https://www.haber7.com/siyaset/haber/3687177-antalya-turizmde-12-ay-hedefiyle-yeni-doneme-hazirlaniyor",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687146-fenerbahceden-kupada-gol-sov-tarihi-farkla-tur-atladi"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687146-fenerbahceden-kupada-gol-sov-tarihi-farkla-tur-atladi",
+   "https://www.haber7.com/guncel/haber/3687178-deprem-haritasi-yenilendi-hangi-sehirler-one-cikiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687179-yeni-asgari-ucret-kac-dolar-oldu-dolar-bazinda-ne-kadarlik-artis-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/sigorta-ve-emeklilik-sirketlerine-bir-yil-daha-sure-verildi-1111058844.html",
    "https://anlatilaninotesi.com.tr/20261216/dunyanin-en-yasli-insani-116-yasindaki-naomi-whitehead-oldu-1111059285.html",
    "https://anlatilaninotesi.com.tr/20261216/abd-baskani-trump-zelenskiy-secim-duzenlemeli-1111059564.html",
    "https://anlatilaninotesi.com.tr/20261216/trabzonsporda-salahtan-kotu-haber-iki-kritik-maci-kaciracak-1111059757.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/asgari-ucret-aciklandi-issizlik-maasi-kidem-tazminati-gss-primleri-yeniden-sekillendi-ne-kadar-oldu-1111203849.html",
    "https://anlatilaninotesi.com.tr/20261222/kallas-abnin-ukraynaya-toprak-tavizi-icin-baski-yapmayacaginin-garantisi-yok-1111204104.html",
    "https://anlatilaninotesi.com.tr/20261222/zaharova-rusya-batinin-ulkemizi-stratejik-yenilgiye-ugratma-girisimlerine-karsi-koyuyor-1111204267.html",
-   "https://anlatilaninotesi.com.tr/20261222/maradonanin-olumune-iliskin-davada-karar-1111204384.html"
+   "https://anlatilaninotesi.com.tr/20261222/maradonanin-olumune-iliskin-davada-karar-1111204384.html",
+   "https://anlatilaninotesi.com.tr/20261222/fenerbahce-erzincansporu-farkli-gecti-1111204717.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "flyby yapay zekâ yatırımlarıyla fitness ve wellness yönetim yazılımlarının geleceğini şekillendiriyor",
-  "silahlı saldırıya müdahale ederken hayatını kaybeden uzman çavuş son yolculuğuna uğurlandı",
-  "edirne emniyet müdürü ayhan başarılı polisleri ödüllendirdi",
   "gündem olan ceza haberine valilikten jet cevap gerçek bambaşka çıktı",
   "başkan büyükkılıça engelsiz şehir kayseri teşekkürü",
   "çiftçi göç politikasındaki hedeflerimizden birisi de 1 milyon yabancı öğrenci",
@@ -4420,6 +4417,9 @@
   "asgari ücreti duyururken canlı yayında açık açık uyardı zammı size yapmıyoruz",
   "antalya turizmde 12 ay hedefiyle yeni döneme hazırlanıyor",
   "fenerbahçeden kupada gol şov tarihi farkla tur atladı",
-  "deprem haritası yenilendi hangi şehirler öne çıkıyor"
+  "deprem haritası yenilendi hangi şehirler öne çıkıyor",
+  "yeni asgari ücret kaç dolar oldu dolar bazında ne kadarlık artış oldu",
+  "fenerbahçe erzincansporu farklı geçti",
+  "bakan şimşekten emeklilere yeni düzenleme mesajı emeklilerimizin alım gücünü destekleyeceğiz"
  ]
 }
