@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3686685-whatsapp-kullanan-herkese-uyari-yapmayanin-caliniyor-hemen-uygulayin",
    "https://www.haber7.com/dunya/haber/3686686-devrim-muhafizlari-komutani-abdye-meydan-okurken-elektrikler-kesildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686687-made-in-europe-duzenlemesi-gumruk-birligine-aykiri",
    "https://ekonomi.haber7.com/ekonomi/haber/3686688-brent-petrolun-varili-8790-dolardan-islem-goruyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687144-saglikta-yeni-donem-basliyor-bakan-memisoglu-dunyaya-ihrac-edilecek-modeli-acikladi",
    "https://www.haber7.com/siyaset/haber/3687145-ak-partili-inandan-ozele-sert-yanit-iftira-atma-beni-git-izmirdeki-baskanlarina-sor",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687146-fenerbahce-erzincanspor-ilk-11ler-belli-oldu",
-   "https://www.haber7.com/dunya/haber/3687147-hollandada-belediye-otobusu-viyadukten-dustu"
+   "https://www.haber7.com/dunya/haber/3687147-hollandada-belediye-otobusu-viyadukten-dustu",
+   "https://www.haber7.com/siyaset/haber/3687148-son-dakika-erdogandan-son-dakika-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/g20-zirvesi-sona-erdi-trump-dunyanin-en-buyuk-ekonomilerini-bir-araya-getirdik-1111053815.html",
    "https://anlatilaninotesi.com.tr/20261216/irandan-abdnin-deniz-ablukasini-kirma-hamlesi-silahli-kuvvetlere-emir-verildi-1111055859.html",
    "https://anlatilaninotesi.com.tr/20261216/eisenkot-il-guvenlik-kabinesini-topladi-2-saat-brifing-verildi-1111055959.html",
    "https://anlatilaninotesi.com.tr/20261216/kanada-ve-brezilya-arasinda-ticaret-anlasmasi-muzakereleri-basladi-1111056998.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/cocuklar-icin-sosyal-medya-donemi-bitiyor-mu-bakan-goktas-yeni-sistemin-detaylarini-anlatti-1111201536.html",
    "https://anlatilaninotesi.com.tr/20261222/peskov-ukrayna-konusunda-yeni-uclu-gorusme-turunu-yilbasindan-sonra-bekliyoruz-1111201669.html",
    "https://anlatilaninotesi.com.tr/20261222/remzi-cayir-cok-konusulan-kurultay-goruntulerini-anlatti-haberim-yoktu-1111201830.html",
-   "https://anlatilaninotesi.com.tr/20261222/rus-uzman-zaporojyedeki-kopruye-saldiri-ukrayna-ordusunun-kritik-ikmal-hattini-kesti-1111202232.html"
+   "https://anlatilaninotesi.com.tr/20261222/rus-uzman-zaporojyedeki-kopruye-saldiri-ukrayna-ordusunun-kritik-ikmal-hattini-kesti-1111202232.html",
+   "https://anlatilaninotesi.com.tr/20261222/cumhurbaskani-erdogan-cumhurbaskanligi-kultur-sanat-buyuk-odulleri-toreninde-konusuyor-1111202535.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "bakan çiftçi daha eylemlerini gerçekleştiremeden onları paketledik",
-  "derya uluğ ile asil gökün balayı rotası belli oldu miamiden romantik kareler",
-  "gümüş fiyatları için kritik eşik yatırımcılar dikkat",
   "istanbul için kritik kuvvetli rüzgar uyarısı hızı 60 kilometreyi bulacak",
   "hürmüzde yeni aşama petrol fiyatları haftayı yüzde 5in üzerinde yükselişle kapatmaya hazırlanıyor",
   "bakan bolattan asgari ücret zammı öncesi kritik zirve",
@@ -4420,6 +4417,9 @@
   "ak partili inandan özele sert yanıt iftira atma beni git izmirdeki başkanlarına sor",
   "fenerbahçeerzincanspor ilk 11ler belli oldu",
   "hollandada belediye otobüsü viyadükten düştü",
-  "rus uzman zaporojyedeki köprüye saldırı ukrayna ordusunun kritik ikmal hattını kesti"
+  "rus uzman zaporojyedeki köprüye saldırı ukrayna ordusunun kritik ikmal hattını kesti",
+  "son dakika erdoğandan son dakika açıklamalar",
+  "pakistan son dakika duyurdu bölgede sıcak saatler 2 ülkeye askeri harekat başlatabiliriz",
+  "cumhurbaşkanı erdoğan cumhurbaşkanlığı kültürsanat büyük ödülleri töreninde konuşuyor"
  ]
 }
