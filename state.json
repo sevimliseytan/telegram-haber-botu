@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3686741-yapay-zekada-dugun-soku-gorev-disina-cikip-evlendiler-openai-faaliyetlerini-durdurdu",
    "https://www.haber7.com/guncel/haber/3686731-luks-avmde-vale-tezgahiyla-gasp-istanbulun-gobeginde-pos-cihazli-kurumsal-degnekci",
    "https://www.haber7.com/siyaset/haber/3686744-insanlik-ittifaki-yeniden-galatada-bir-araya-gelecek-bilal-erdogandan-onemli-cagri",
    "https://www.haber7.com/guncel/haber/3686745-sehit-annesi-icin-hasta-kaydina-yazdigi-not-gundem-olmustu-doktora-plaket-verildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/resmi-ilanlar/haber/3686784-istanbul-anadolu-4-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686779-istanbul-26-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686777-sanliurfa-16-asliye-hukuk-mahkemesi-hakimligi",
-   "https://spor.haber7.com/spor/haber/3687188-iki-takim-da-chobani-formasiyla-cikti-ulukayanin-o-anlari-gundem-oldu"
+   "https://spor.haber7.com/spor/haber/3687188-iki-takim-da-chobani-formasiyla-cikti-ulukayanin-o-anlari-gundem-oldu",
+   "https://www.haber7.com/guncel/haber/3687189-radyonun-100-yillik-mirasi-esenlerde-gelecege-tasiniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/asgari-ucrette-ucuncu-toplanti-tarihi-belli-oldu-1111061214.html",
    "https://anlatilaninotesi.com.tr/20261216/trump-venezuelanin-petrol-rezervlerini-abdnin-saydi-1111061251.html",
    "https://anlatilaninotesi.com.tr/20261216/toki-65-ilde-883-arsayi-satisa-cikariyor-yuzde-25-pesinat-48-ay-vade-imkani-1111061773.html",
    "https://anlatilaninotesi.com.tr/20261216/emekli-olmak-isteyenler-dikkat-bir-gun-yuzunden-80-bin-lira-daha-fazla-odemek-zorunda-1111061964.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/cumhurbaskani-erdogan-bir-kafede-vatandaslarla-sohbet-etti-1111205480.html",
    "https://anlatilaninotesi.com.tr/20261222/trump-rusya-ukrayna-gorusmeleri-benim-basarim-1111205780.html",
    "https://anlatilaninotesi.com.tr/20261222/akaryakit-tabelalari-yeniden-degisiyor-benzine-zam-bekleniyor-1111205888.html",
-   "https://anlatilaninotesi.com.tr/20261222/2027de-zamlaniyor-imei-kayit-ucreti-ne-kadar-olacak-1111206123.html"
+   "https://anlatilaninotesi.com.tr/20261222/2027de-zamlaniyor-imei-kayit-ucreti-ne-kadar-olacak-1111206123.html",
+   "https://anlatilaninotesi.com.tr/20261223/gazprom-abnin-fosil-yakitlardan-vazgecme-politikasi-dogal-gaz-fiyatlarini-artirdi-1111206375.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "dsöden gazze açıklaması yaklaşık 45 bin kişi kalıcı hasar riskiyle karşı karşıya",
-  "bodrumda su hattı arızası tonlarca su sokaklara aktı",
   "ikinci el araç alacaklara ekspertiz uyarısı",
   "gerasimov ukrayna ordusu sivilleri canlı kalkan olarak kullanmayı sürdürüyor",
   "gençleri bekleyen tehlike masaya yatırıldı çekmeköyden türkiyeye çağrı",
@@ -4420,6 +4418,8 @@
   "körfez 2 asliye hukuk mahkemesi",
   "şanlıurfa 16 asliye hukuk mahkemesi hakimliği",
   "iki takım da chobani formasıyla çıktı ulukayanın o anları gündem oldu",
-  "radyonun 100 yıllık mirası esenlerde geleceğe taşınıyor"
+  "radyonun 100 yıllık mirası esenlerde geleceğe taşınıyor",
+  "gazprom abnin fosil yakıtlardan vazgeçme politikası doğal gaz fiyatlarını artırdı",
+  "bbp genel başkanı destici asgari ücret en az yüzde 44 oranında artırılmalı"
  ]
 }
