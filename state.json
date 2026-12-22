@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686714-abden-made-in-eu-icin-yeni-toplanti-karari",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686715-turkiyenin-rekor-bugday-uretimi-kuresel-dengeleri-etkiledi",
-   "https://spor.haber7.com/futbol/haber/3686716-hakemler-sorusturmasinda-yeni-gelisme-6-supheli-adliyeye-sevk-edildi",
    "https://www.haber7.com/3sayfa/haber/3686717-amator-ligde-istenmeyen-manzara-kirmizi-kart-goren-futbolcu-hakeme-yumruk-atti",
    "https://www.haber7.com/dunya/haber/3686718-kanli-noelin-63uncu-yili",
    "https://www.haber7.com/guncel/haber/3686607-libya-uzerinden-lodos-geliyor-istanbullar-dikkat-meteoroloji-3-gun-icin-uyardi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/fenerbahce/haber/3687170-fenerbahcenin-yildizi-hastaneye-goturuldu",
    "https://www.haber7.com/guncel/haber/3687171-ibb-sorusturmasinda-sicak-gelisme-muhtara-10-bin-dolar-rusvet-iddiasi",
    "https://www.haber7.com/guncel/haber/3687172-trafo-merkezinde-siddetli-patlama-geceyi-gunduze-cevirdi-bolge-karanliga-gomuldu",
-   "https://www.haber7.com/guncel/haber/3687174-mustafa-ciftci-terorsuz-turkiye-toplantisi-icin-sanliurfaya-gidiyor"
+   "https://www.haber7.com/guncel/haber/3687174-mustafa-ciftci-terorsuz-turkiye-toplantisi-icin-sanliurfaya-gidiyor",
+   "https://www.haber7.com/guncel/haber/3687173-ak-partili-resul-kurttan-yeni-asgari-ucret-yorumu",
+   "https://spor.haber7.com/basketbol/haber/3687151-avrupadaki-turk-derbisi-fenerbahcenin",
+   "https://www.haber7.com/guncel/haber/3687175-bakan-ciftci-devletimizin-tum-imkanlariyla-sahadayiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/altin-icin-dev-bankadan-2027-tahmini-hangi-seviyeler-gorulecek-1111058546.html",
    "https://anlatilaninotesi.com.tr/20261216/2022den-bu-yana-ilk-kez-g20-zirvesi-sonuc-bildirgesinde-ukraynaya-yer-verilmedi-1111058995.html",
    "https://anlatilaninotesi.com.tr/20261216/sigorta-ve-emeklilik-sirketlerine-bir-yil-daha-sure-verildi-1111058844.html",
    "https://anlatilaninotesi.com.tr/20261216/dunyanin-en-yasli-insani-116-yasindaki-naomi-whitehead-oldu-1111059285.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/putin-st-petersburgda-tokayev-ile-gorustu-1111203587.html",
    "https://anlatilaninotesi.com.tr/20261222/gazze-seridinin-sakinleri-kiyafet-imal-etmek-icin-plastik-posetler-kullaniyor-1111202637.html",
    "https://anlatilaninotesi.com.tr/20261222/asgari-ucret-aciklandi-issizlik-maasi-kidem-tazminati-gss-primleri-yeniden-sekillendi-ne-kadar-oldu-1111203849.html",
-   "https://anlatilaninotesi.com.tr/20261222/kallas-abnin-ukraynaya-toprak-tavizi-icin-baski-yapmayacaginin-garantisi-yok-1111204104.html"
+   "https://anlatilaninotesi.com.tr/20261222/kallas-abnin-ukraynaya-toprak-tavizi-icin-baski-yapmayacaginin-garantisi-yok-1111204104.html",
+   "https://anlatilaninotesi.com.tr/20261222/zaharova-rusya-batinin-ulkemizi-stratejik-yenilgiye-ugratma-girisimlerine-karsi-koyuyor-1111204267.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,7 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "öğrencilere müjde ücretler artırılacak 2027de daha yüksek alacaklar",
   "ispanyol ekibi filistine desteğini yineledi",
   "esin tatardan mhp gaziantep il başkanlığına ziyaret",
   "yunan gazeteci türkiyenin stratejisi açısından elverişli bir ortam",
@@ -4420,6 +4419,7 @@
   "mustafa çiftçi terörsüz türkiye toplantısı için şanlıurfaya gidiyor",
   "ak partili resul kurttan yeni asgari ücret yorumu",
   "avrupadaki türk derbisi fenerbahçenin",
-  "bakan çiftçi devletimizin tüm imkanlarıyla sahadayız"
+  "bakan çiftçi devletimizin tüm imkanlarıyla sahadayız",
+  "maradonanın ölümüne ilişkin davada karar"
  ]
 }
