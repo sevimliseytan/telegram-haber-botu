@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3686613-afyonkarahisarda-korkunc-olay-ofkeli-kayinpeder-damadini-oldurdu",
    "https://www.haber7.com/guncel/haber/3686616-romanyada-iha-saldirisinda-kaybolan-ordulu-turk-kaptandan-aci-haber",
    "https://www.haber7.com/guncel/haber/3686615-sucla-mucadelede-dugmeye-basildi-bakan-ciftci-talimat-verdi-her-il-ve-ilcede-uygulanacak",
    "https://spor.haber7.com/besiktas/haber/3686614-italianodan-transfer-sozleri-onceligimiz-diyerek-mevki-acikladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/otomobil/haber/3687073-443-beygirlik-canavar-m340inin-halefi-yollara-cikiyor",
    "https://www.haber7.com/dunya/haber/3686996-basbakanlik-ofisi-duyurdu-irak-karasularinda-bir-petrol-tankeri-vuruldu",
    "https://www.haber7.com/guncel/haber/3687074-ibbdeki-veri-skandalinda-yeni-detaylar-11-milyon-vatandasin-bilgileri-satildi",
-   "https://www.haber7.com/siyaset/haber/3687075-chp-ve-yeni-parti-arasinda-cuval-krizi-25-milyonluk-imza-celiskisi"
+   "https://www.haber7.com/siyaset/haber/3687075-chp-ve-yeni-parti-arasinda-cuval-krizi-25-milyonluk-imza-celiskisi",
+   "https://www.haber7.com/dunya/haber/3687076-bolsonaroya-safak-baskini-brezilya-polisi-bazi-belgelere-el-koydu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/merve-dizdar-oglu-metin-i-paylasti-gururlu-bir-anne-130100609481"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-kapsamli-esir-takasinin-ilk-asamasini-gerceklestirdi-1111047483.html",
    "https://anlatilaninotesi.com.tr/20261215/trump-rotasi-anlasmasi-icin-imzalar-atiliyor-trump-erdogan-cok-yardimci-oldu-1111047797.html",
    "https://anlatilaninotesi.com.tr/20261215/galatasarayli-yildiz-futbolcu-victor-osimhen-son-noktayi-koydu-1111048005.html",
    "https://anlatilaninotesi.com.tr/20261215/son-dakika-haberleri-trumptan-erdogana-f-35leriniz-hazir-f-16lariniz-da-hazir-1111048535.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/yeni-arastirma-yapay-zeka-kuresel-karbon-emisyonlarinda-carpici-bir-artisa-yol-acti-1111192469.html",
    "https://anlatilaninotesi.com.tr/20261222/kushner-abdnin-ukraynaya-yonelik-guvenlik-garantilerinde-rusya-ile-anlasmalar-belirleyici-olacak-1111192777.html",
    "https://anlatilaninotesi.com.tr/20261222/irandan-abdye-misilleme-kuveytteki-patriot-sistemi-hedef-alindi-1111192271.html",
-   "https://anlatilaninotesi.com.tr/20261222/dmitriyev-ingiltere-zelenskiyin-yerine-gececek-birini-ariyor-1111193461.html"
+   "https://anlatilaninotesi.com.tr/20261222/dmitriyev-ingiltere-zelenskiyin-yerine-gececek-birini-ariyor-1111193461.html",
+   "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "su kaybında kritik hedef açıklandı belediyelere 2028 ve 2033 için yüzde 25 sınırı",
-  "japonyanın fujisi varsa türkiyenin de hasan dağı var",
   "karayiplerde sıcak saatler abd vurdu 3 kişi öldü",
   "ünlülerin zayıflama uzmanı özlem posbaşoğluna kara para aklama soruşturması",
   "ibana para transferi yaparken bunları yazan yandı pahalıya patlıyor",
@@ -4420,6 +4418,8 @@
   "başbakanlık ofisi duyurdu irak karasularında bir petrol tankeri vuruldu",
   "ibbdeki veri skandalında yeni detaylar 11 milyon vatandaşın bilgileri satıldı",
   "chp ve yeni parti arasında çuval krizi 25 milyonluk imza çelişkisi",
-  "merve dizdar oğlu metini paylaştı gururlu bir anne"
+  "merve dizdar oğlu metini paylaştı gururlu bir anne",
+  "bolsonaroya şafak baskını brezilya polisi bazı belgelere el koydu",
+  "hawaii ziyaretçileri cep telefonu uygulamaları üzerinden izlemek için yaklaşık 1 milyon dolar ödeyecek"
  ]
 }
