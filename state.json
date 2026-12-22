@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686565-malatyada-42-buyuklugunde-deprem",
    "https://www.haber7.com/guncel/haber/3686566-zincirleme-trafik-kazasi-iett-otobusu-dahil-4-arac-carpisti",
    "https://spor.haber7.com/besiktas/haber/3686567-italiano-istedi-besiktas-taraftari-yapti-rizespor-maci-kapali-gise",
    "https://www.haber7.com/ulkede-bugun/haber/3686568-umrede-hayatini-kaybeden-narkadinin-son-sozleri-duygulandirdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kultur/haber/3687020-en-uzun-gece-karakoc-siirleriyle-taclandi",
    "https://spor.haber7.com/trabzonspor/haber/3687023-trabzonspor-218-gun-sonra-ilki-yasadi",
    "https://www.haber7.com/medya/haber/3687024-bilmezler-ki-kalbimdesinde-dugunu-bozacak-plan-nasil-sonuclanacak",
-   "https://www.haber7.com/medya/haber/3687025-gelinde-irem-kurtulabilecek-mi-yere-dusup-fenalasiyor"
+   "https://www.haber7.com/medya/haber/3687025-gelinde-irem-kurtulabilecek-mi-yere-dusup-fenalasiyor",
+   "https://www.haber7.com/siyaset/haber/3687026-ceyhan-belediyesinde-secim-yeni-baskan-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/somer-sivrioglu-bursa-da-fabrika-kurdu-uretime-basladi-130100609472"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/hint-akademisyenden-soygunun-stratejik-rezerv-onerisine-destek-batinin-kosullu-yardimlarina-karsi-1111044577.html",
    "https://anlatilaninotesi.com.tr/20261215/dogal-gazda-kademeli-tarifeye-dikkat-faturaniz-yuzde-54-artabilir-1111044693.html",
    "https://anlatilaninotesi.com.tr/20261215/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111044906.html",
    "https://anlatilaninotesi.com.tr/20261215/yapay-zekanin-babasi-hintondan-uyari-bankacilik-sisteminin-guvenli-oldugunu-dusunmuyorum-1111045061.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/cem-kucuk-ve-tahir-sarikayaya-tahliye-1111188659.html",
    "https://anlatilaninotesi.com.tr/20261222/okula-kesici-aletle-girmeye-calisan-ogrenci-son-anda-yakalandi--1111188901.html",
    "https://anlatilaninotesi.com.tr/20261222/aym-baskani-inceden-ilk-mesaj-bireysel-basvuru-sistemini-acik-isler-ve-erisilebilir-tutmak-1111189019.html",
-   "https://anlatilaninotesi.com.tr/20261222/mahkeme-salonu-tanigin-evine-tasindi-hakim-dahil-herkes-tanik-evine-gitti-1111189349.html"
+   "https://anlatilaninotesi.com.tr/20261222/mahkeme-salonu-tanigin-evine-tasindi-hakim-dahil-herkes-tanik-evine-gitti-1111189349.html",
+   "https://anlatilaninotesi.com.tr/20261222/cinden-abdnin-cip-kisitlamalarina-tepki-karsi-tedbirler-alacagiz-1111189972.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaray alanyaspor maçında 2 yıldızından yoksun olacak",
-  "dolandırıcılardan şoke eden sanal kart tuzağı 160 bin lira borçlandırıldı",
-  "filistin kararına türkiye de destek verdi israil ve abd yalnız kaldı",
   "hakikate açılan kapı mevlânânın irfan dünyası",
   "kredi kartıyla ödemede yeni dönem 4 farklı seçenek sunulacak",
   "fenerbahçede yaprak dökümü tam 7 ismin bileti kesildi",
@@ -4420,6 +4417,9 @@
   "bilmezler ki kalbimdesinde düğünü bozacak plan nasıl sonuçlanacak",
   "somer sivrioğlu bursada fabrika kurdu üretime başladı",
   "mahkeme salonu tanığın evine taşındı hakim dahil herkes tanık evine gitti",
-  "gelinde irem kurtulabilecek mi yere düşüp fenalaşıyor"
+  "gelinde irem kurtulabilecek mi yere düşüp fenalaşıyor",
+  "ceyhan belediyesinde seçim yeni başkan belli oldu",
+  "en çok kazandıran sektör belli oldu paraya para demiyorlar",
+  "çinden abdnin çip kısıtlamalarına tepki karşı tedbirler alacağız"
  ]
 }
