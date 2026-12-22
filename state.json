@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686619-kirklarelinden-sinopa-700-kilometrelik-alani-kapsiyor-turkiyeden-karadeniz-hamlesi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686630-shakhtarda-arda-turan-iddiasi-yerine-gelecek-ismi-yazdilar",
    "https://www.haber7.com/guncel/haber/3686631-denizlide-kaza-2-kisi-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3686632-bakan-isikhandan-emekli-ayliklarina-refah-payi-aciklamasi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686952-borsa-gunun-ilk-yarisinda-geriledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687100-altinin-kilogram-fiyati-5-milyon-995-bin-liraya-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-milyonlarca-emekliyi-heyecanlandiran-aciklama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687104-gkrynin-dogal-gaz-kaybi-buyuyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687104-gkrynin-dogal-gaz-kaybi-buyuyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-emeklileri-heyecanlandiran-aciklama-yas-ve-prim-gunune-dikkat-cekti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/mustafa-hos-kasim-ayinda-yasamini-yitiren-175-iscinin-isimlerini-dakikalarca-tek-tek-saydi-1111049634.html",
    "https://anlatilaninotesi.com.tr/20261215/rojin-kabais-sorusturmasi-9-kisi-hakkinda-iddianame-hazirlandi-1111049994.html",
    "https://anlatilaninotesi.com.tr/20261215/suudi-uzman-soygunun-girisimi-brics-ve-sionun-kuresel-arenadaki-rolunu-guclendirecek-1111050364.html",
    "https://anlatilaninotesi.com.tr/20261215/fissiz-urun-iadesi-bicakli-kavgaya-donustu-kasiyer-hastaneye-kaldirildi-1111050758.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/meb-duyurdu-ulke-genelinde-yapilacak-ortak-yazili-sinav-tarihi-belli-oldu-1111196969.html",
    "https://anlatilaninotesi.com.tr/20261222/terminator-ve-aliens-film-yildizi-lance-henriksen-hayatini-kaybetti-1111197139.html",
    "https://anlatilaninotesi.com.tr/20261222/andrey-stenin-uluslararasi-fotografcilik-yarismasi-moskovada-basladi-1111196061.html",
-   "https://anlatilaninotesi.com.tr/20261222/yemende-catismalar-siddetleniyor-bmden-kitlik-uyarisi-1111191784.html"
+   "https://anlatilaninotesi.com.tr/20261222/yemende-catismalar-siddetleniyor-bmden-kitlik-uyarisi-1111191784.html",
+   "https://anlatilaninotesi.com.tr/20261222/yeni-parti-genel-baskani-ozgur-ozel-ve-3-vekilin-dokunulmazlik-dosyalari-tbmmye-gonderildi-1111197451.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "18 milyar liralık tasarruf sağlayacak 10 dakikalık yol 1 dakikaya düşecek",
-  "kalbim sana emanette rajanın soğuk tavırları zarar gören ayşeye ne olacak",
-  "golandan netanyahuya sert çıkış kan dökülürse ellerini temize çıkaramaz",
-  "ali koçun ödüllü yatı satışa çıkarıldı rakamı duyan inanamıyor",
   "erzurum ve karsta kar nedeniyle 37 yerleşim yerinin yolu ulaşıma kapandı",
   "mhkde başkanlık için adı geçiyordu eski süper lig hakemi de gözaltına alındı",
   "bilmezler ki kalbimdesinde atharva duygularını gizleyemiyor cheeniye yakalanıyor",
@@ -4420,6 +4416,10 @@
   "andrey stenin uluslararası fotoğrafçılık yarışması moskovada başladı",
   "bakan şimşekten milyonlarca emekliyi heyecanlandıran açıklama",
   "gkrynin doğal gaz kaybı büyüyor",
-  "yemende çatışmalar şiddetleniyor bmden kıtlık uyarısı"
+  "yemende çatışmalar şiddetleniyor bmden kıtlık uyarısı",
+  "bakan şimşekten emeklileri heyecanlandıran açıklama yaş ve prim gününe dikkat çekti",
+  "avusturyada akılalmaz ceza alarm sesine 150 euro fatura",
+  "aralarında özgür özel de var 4 vekilin dokunulmazlık dosyası komisyona sevk edildi",
+  "yeni parti genel başkanı özgür özel ve 3 vekilin dokunulmazlık dosyaları tbmmye gönderildi"
  ]
 }
