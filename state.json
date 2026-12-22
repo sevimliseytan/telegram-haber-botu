@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686629-avrupa-birliginden-son-dakika-made-in-eu-karari-resmen-duyurdular",
    "https://www.haber7.com/guncel/haber/3686619-kirklarelinden-sinopa-700-kilometrelik-alani-kapsiyor-turkiyeden-karadeniz-hamlesi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686630-shakhtarda-arda-turan-iddiasi-yerine-gelecek-ismi-yazdilar",
    "https://www.haber7.com/guncel/haber/3686631-denizlide-kaza-2-kisi-oldu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/turkiye-kupasi/haber/3687098-konyaspor-kupada-geriden-geriden-gelerek-turladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686952-borsa-gunun-ilk-yarisinda-geriledi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687100-altinin-kilogram-fiyati-5-milyon-995-bin-liraya-dustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-milyonlarca-emekliyi-heyecanlandiran-aciklama"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-milyonlarca-emekliyi-heyecanlandiran-aciklama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687104-gkrynin-dogal-gaz-kaybi-buyuyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/peskov-ukrayna-tahilinin-belarus-uzerinden-tasinmasi-gundemde-degil-1111049320.html",
    "https://anlatilaninotesi.com.tr/20261215/mustafa-hos-kasim-ayinda-yasamini-yitiren-175-iscinin-isimlerini-dakikalarca-tek-tek-saydi-1111049634.html",
    "https://anlatilaninotesi.com.tr/20261215/rojin-kabais-sorusturmasi-9-kisi-hakkinda-iddianame-hazirlandi-1111049994.html",
    "https://anlatilaninotesi.com.tr/20261215/suudi-uzman-soygunun-girisimi-brics-ve-sionun-kuresel-arenadaki-rolunu-guclendirecek-1111050364.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/guzellik-merkezinde-yangin-cikti-biri-bebek-uc-kisi-hayatini-kaybetti-1111196488.html",
    "https://anlatilaninotesi.com.tr/20261222/meb-duyurdu-ulke-genelinde-yapilacak-ortak-yazili-sinav-tarihi-belli-oldu-1111196969.html",
    "https://anlatilaninotesi.com.tr/20261222/terminator-ve-aliens-film-yildizi-lance-henriksen-hayatini-kaybetti-1111197139.html",
-   "https://anlatilaninotesi.com.tr/20261222/andrey-stenin-uluslararasi-fotografcilik-yarismasi-moskovada-basladi-1111196061.html"
+   "https://anlatilaninotesi.com.tr/20261222/andrey-stenin-uluslararasi-fotografcilik-yarismasi-moskovada-basladi-1111196061.html",
+   "https://anlatilaninotesi.com.tr/20261222/yemende-catismalar-siddetleniyor-bmden-kitlik-uyarisi-1111191784.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "medvedçuktan merze ağır suçlama nazizmin cömert yatırımcısı",
-  "50 yaşındaki kadın otelde ölü bulundu",
   "18 milyar liralık tasarruf sağlayacak 10 dakikalık yol 1 dakikaya düşecek",
   "kalbim sana emanette rajanın soğuk tavırları zarar gören ayşeye ne olacak",
   "golandan netanyahuya sert çıkış kan dökülürse ellerini temize çıkaramaz",
@@ -4420,6 +4418,8 @@
   "altının kilogram fiyatı 5 milyon 995 bin liraya düştü",
   "terminator ve aliens film yıldızı lance henriksen hayatını kaybetti",
   "andrey stenin uluslararası fotoğrafçılık yarışması moskovada başladı",
-  "bakan şimşekten milyonlarca emekliyi heyecanlandıran açıklama"
+  "bakan şimşekten milyonlarca emekliyi heyecanlandıran açıklama",
+  "gkrynin doğal gaz kaybı büyüyor",
+  "yemende çatışmalar şiddetleniyor bmden kıtlık uyarısı"
  ]
 }
