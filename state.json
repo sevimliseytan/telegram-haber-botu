@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686591-baskan-erdogandan-sehit-ailesine-bassagligi-mesaji",
    "https://www.haber7.com/dunya/haber/3686592-turk-savas-ucaklarini-hedef-alan-alcak-iddia-turkiyeden-aciklama-geldi",
    "https://www.haber7.com/otomobil/haber/3686593-71-adet-uretildi-fisi-cekildi-2-bin-107-beygirlik-otomobil-tarihe-karisti",
    "https://www.haber7.com/dunya/haber/3686592-turk-savas-ucaklarini-hedef-aldilar-alcak-saldiri-iftirasi-turkiyeden-aciklama-geldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687048-kocaelide-otomobil-ile-tir-kafa-kafaya-carpisti-1-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3687049-altinda-sert-dusus-sonrasi-yeni-tahminler-geldi-dev-bankalar-2027-hedeflerini-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687033-asgari-ucrette-3-toplanti-milyonlarin-gozu-bugun-saat-1630da",
-   "https://www.haber7.com/egitim/haber/3687050-yok-baskani-prof-dr-erol-ozvar-dijital-ve-yapay-zeka-programlari-724e-cikti"
+   "https://www.haber7.com/egitim/haber/3687050-yok-baskani-prof-dr-erol-ozvar-dijital-ve-yapay-zeka-programlari-724e-cikti",
+   "https://www.haber7.com/guncel/haber/3687051-basaksehirde-yola-dokulen-hidrolik-yagi-kazaya-neden-oldu-8-arac-hasar-gordu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tiktok-ta-gordugu-yabanci-doktora-asik-oldu-esini-birakip-muge-anli-ya-kostu-130100609475"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/rusya-ve-ukrayna-arasinda-en-kapsamli-esir-takasi-lantratova-ukraynali-mevkidasi-lubinets-ile-bir-1111046597.html",
    "https://anlatilaninotesi.com.tr/20261215/ingiltere-basbakanindan-yapay-zeka-uyarisi-tehlikeli-bir-olaya-belki-de-haftalar-kaldi-1111046726.html",
    "https://anlatilaninotesi.com.tr/20261215/uefa-duyurdu-futbolda-yeni-kural-basliyor-1111046901.html",
    "https://anlatilaninotesi.com.tr/20261215/turkiye-ve-misir-arasinda-savunma-is-birligi-adimi-1111047198.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/rusya-harekata-devam-ediyor-rus-birlikleri-iki-yerlesimi-daha-kontrol-altina-aldi-1111190146.html",
    "https://anlatilaninotesi.com.tr/20261222/tbmmde-2027-hizli-baslayacak-ak-parti-ocak-ayindan-dort-teklif-verecek-1111190297.html",
    "https://anlatilaninotesi.com.tr/20261222/yapay-zekanin-krali-sam-altmanin-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ettigi-1111191185.html",
-   "https://anlatilaninotesi.com.tr/20261222/irandan-iraktaki-saldiriya-tepki-vatandaslarimizi-korumak-icin-tum-araclari-kullanacagiz-1111191370.html"
+   "https://anlatilaninotesi.com.tr/20261222/irandan-iraktaki-saldiriya-tepki-vatandaslarimizi-korumak-icin-tum-araclari-kullanacagiz-1111191370.html",
+   "https://anlatilaninotesi.com.tr/20261222/yeni-arastirma-yapay-zeka-kuresel-karbon-emisyonlarinda-carpici-bir-artisa-yol-acti-1111192469.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "faturalarda devlet desteği devam ediyor 605 milyar liralık bütçenin ayrıntıları açıklandı",
-  "eskişehirde pes dedirten olay çarpıp kaçtı",
-  "ankarada made in eu toplantısı ab büyükelçileri de masada",
-  "gölede sıcaklık eksi 269 dereceyi gördü",
-  "galatasarayda transfer planı değişti hedefte eski trabzonsporlu var",
   "sucuk ve çayda boya kahvede ilaç tespit edildi bakanlık markaları tek tek duyurdu",
   "eskişehirde pes dedirten olay çarpıp kaçtı yaralı yaşam savaşı veriyor",
   "sabiha gökçen havalimanında geniş katılımlı acil durum tatbikatı düzenlendi",
@@ -4420,6 +4415,11 @@
   "kocaelide otomobil ile tır kafa kafaya çarpıştı 1 yaralı",
   "altında sert düşüş sonrası yeni tahminler geldi dev bankalar 2027 hedeflerini açıkladı",
   "tiktokta gördüğü yabancı doktora aşık oldu eşini bırakıp müge anlıya koştu",
-  "yök başkanı prof dr erol özvar dijital ve yapay zeka programları 724e çıktı"
+  "yök başkanı prof dr erol özvar dijital ve yapay zeka programları 724e çıktı",
+  "başakşehirde yola dökülen hidrolik yağı kazaya neden oldu 8 araç hasar gördü",
+  "tartıştığı kız kardeşinin aracını benzinle yakan abi herkesi korkuttu",
+  "iranda bir ayda üçüncü tatil kararı tüm kamu kuruluşları kapandı",
+  "10 dakikalık yol 1 dakikaya indi yıllık 18 milyar tl tasarruf eyfel kulesini solladı",
+  "dusan vlahovice premier ligden 2 teklif kararını verdi"
  ]
 }
