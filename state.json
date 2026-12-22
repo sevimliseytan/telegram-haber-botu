@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3686677-turkiye-onu-romantik-kiraci-olarak-tanimisti-simdi-bir-depoda-yasam-mucadelesi-veriyor",
    "https://www.haber7.com/siyaset/haber/3686676-kus-konusmayinca-proje-coktu-geriye-denize-donla-dalmasi-kaldi",
    "https://www.haber7.com/dunya/haber/3686675-futbol-oynayan-13-yasindaki-cocuga-yildirim-isabet-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3686678-serbest-bolgelerin-ihracati-yilin-11-ayinda-12-milyar-dolari-asti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3687136-abdde-araci-yanan-sahsin-alevlere-aldirmayarak-cantasini-aldigi-anlar-viral-oldu",
    "https://www.haber7.com/guncel/haber/3687137-konyada-coken-binayla-ilgili-skandal-detay",
    "https://spor.haber7.com/trabzonspor/haber/3687138-trabzonun-richarlison-transferinde-beklenmedik-rotar",
-   "https://www.haber7.com/guncel/haber/3687139-selcuksportsun-sahibi-selcuk-yilmaz-tutuklandi"
+   "https://www.haber7.com/guncel/haber/3687139-selcuksportsun-sahibi-selcuk-yilmaz-tutuklandi",
+   "https://www.haber7.com/guncel/haber/3687137-konyadaki-faciada-soke-eden-ayrinti-tam-bir-hafta-once"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/g20-zirvesi-sona-erdi-zirvenin-sonuc-bildirgesi-cikti-1111053815.html",
    "https://anlatilaninotesi.com.tr/20261216/bazi-akaryakit-urunlerinin-otv-tutari-yeniden-belirlendi-pompa-fiyatinda-artis-olmayacak-1111053917.html",
    "https://anlatilaninotesi.com.tr/20261216/kar-ve-buzlanma-egitimi-durdurdu-6-ilcede-okullar-tatil-1111054016.html",
    "https://anlatilaninotesi.com.tr/20261216/fenerbahce-tarfin-hapoel-tel-avivi-75-65-maglup-etti-1111054525.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/kanadadan-vatandaslarina-nakit-para-cagrisi-72-saatlik-ihtiyaclarinizi-karsilayacak-kadar-1111200349.html",
    "https://anlatilaninotesi.com.tr/20261222/emekli-zamminda-hesap-degisti-ne-kadar-ne-zaman-odenecek-1111200548.html",
    "https://anlatilaninotesi.com.tr/20261222/rus-gucleri-kremencugda-ukrayna-askeri-techizatinin-nakliyesi-icin-kullanilan-bir-kopruyu-vurdu-1111200721.html",
-   "https://anlatilaninotesi.com.tr/20261222/hatay-aciklarinda-kopekbaligi-goruldu-1111201236.html"
+   "https://anlatilaninotesi.com.tr/20261222/hatay-aciklarinda-kopekbaligi-goruldu-1111201236.html",
+   "https://anlatilaninotesi.com.tr/20261222/son-dakika-haberleri-belgrad-belediye-baskani-sapic-mal-varligini-gizledigi-suphesiyle-gozaltinda-1111201342.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "meslektaşlarına  polis intiharları önlenmelidir  diye çağrı da bulundu",
-  "tokatsivas kara yolunda çökme oluştu ulaşım tek şeritten sağlanıyor",
   "otoyolda ters yönde ilerleyen sürücüye 90 bin lira ceza ehliyetine el konuldu",
   "trumpşi görüşmesi sonrası aktarım karmaşası washingtondan tayvan açıklaması",
   "roketsandan siper açıklaması",
@@ -4420,6 +4418,8 @@
   "konyada çöken binayla ilgili skandal detay",
   "trabzonun richarlison transferinde beklenmedik rötar",
   "hatay açıklarında köpekbalığı görüldü",
-  "selçuksportsun sahibi selçuk yılmaz tutuklandı"
+  "selçuksportsun sahibi selçuk yılmaz tutuklandı",
+  "konyadaki faciada şoke eden ayrıntı tam bir hafta önce",
+  "belgrad belediye başkanı sapic mal varlığını gizlediği şüphesiyle gözaltında"
  ]
 }
