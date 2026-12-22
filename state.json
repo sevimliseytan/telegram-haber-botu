@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686504-yasa-disi-bahis-sebekesi-operasyonunda-38-tutuklama",
-   "https://www.haber7.com/guncel/haber/3686505-futbolcularin-bulundugu-otobus-kaza-yapti-cok-sayida-yarali-var",
-   "https://www.haber7.com/guncel/haber/3686483-s-400ler-hangi-ulkeye-devredilecek-ak-partili-sahin-acikladi",
-   "https://spor.haber7.com/super-lig/haber/3686506-super-ligde-gunun-acilis-maci-genclerbirligi-corum-fk",
-   "https://www.haber7.com/dunya/haber/3686507-israil-turkce-bilen-istihbarat-uzmanlari-ariyor",
-   "https://www.haber7.com/seyahat/haber/3686508-fatihin-mirasi-150-yil-sonra-edirne-siluetinde-cihannuma-kasri-yeniden-yukseliyor",
    "https://spor.haber7.com/super-lig/haber/3686510-montellaya-super-lig-ekibinden-cazip-teklif-yillik-5-milyon-euro",
    "https://www.haber7.com/3sayfa/haber/3686509-diyarbakirda-22-gun-once-evlenme-teklifi-ettigi-kadini-oldurdu",
    "https://www.haber7.com/dunya/haber/3686512-husiler-suudi-arabistanin-lpg-tesisini-vurdu",
@@ -1391,7 +1385,13 @@
    "https://spor.haber7.com/basketbol/haber/3686962-euroleaguede-turk-derbisi-besiktas-fenerbahce",
    "https://www.haber7.com/guncel/haber/3686963-baskin-yapilan-evden-2-top-mermisi-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3686946-para-transferi-yapacaklar-dikkat-iste-2027de-odenecek-yeni-ucretler",
-   "https://www.haber7.com/guncel/haber/3686930-alihan-kuris-orgutune-yeni-operasyon-cok-sayida-gozalti-karari"
+   "https://www.haber7.com/guncel/haber/3686930-alihan-kuris-orgutune-yeni-operasyon-cok-sayida-gozalti-karari",
+   "https://www.haber7.com/yasam/haber/3686965-herkes-sasirdi-insaatta-yeni-malzemenin-kaynagi-bakin-ne-cikti",
+   "https://www.haber7.com/medya/haber/3686964-evlilikte-bosanmaya-goturen-5-buyuk-sebep-ulkede-hayatta-ele-alinacak",
+   "https://www.haber7.com/siyaset/haber/3686967-imamoglunun-belcika-diplomasina-kilicdaroglundan-olay-cikis-bir-turlu-anlayamadim",
+   "https://www.haber7.com/dunya/haber/3686966-pakistan-ordusu-maden-saldirisini-hindistan-organize-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686968-turkiyenin-gelir-dagilimi-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3686970-kontrole-gittigi-hastanede-kalbi-durdu-olumun-esiginden-boyle-dondu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/berdan-mardini-davete-oglu-miran-ile-geldi-tipki-babasi-130100609463"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/malezyali-uzmandan-batinin-kuresel-tedarik-zinciri-kontrolune-tepki-brics-ve-kuresel-guney-bu-1111039236.html",
    "https://anlatilaninotesi.com.tr/20261215/motorlu-bisiklet-ve-elektrikli-bisiklet-trafik-sigortasi-primleri-belli-oldu-1111039393.html",
    "https://anlatilaninotesi.com.tr/20261215/benzin-ve-motorine-indirim-geliyor-akaryakit-fiyatlari-ne-kadar-olacak-1111039776.html",
    "https://anlatilaninotesi.com.tr/20261215/svr-munih-guvenlik-konferansi-yonetimi-rusyayi-cevreleme-konsepti-uzerinde-calisiyor-1111040088.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/yapay-zeka-yalnizligi-azaltiyor-mu-derinlestiriyor-mu-1111183352.html",
    "https://anlatilaninotesi.com.tr/20261222/altinin-dususu-surduruyor-gram-altin-6-bin-tl-altinda-1111183502.html",
    "https://anlatilaninotesi.com.tr/20261222/eisenkot-netanyahu-gorev-devrinde-irana-saldiri-planindan-soz-etmedi-1111184510.html",
-   "https://anlatilaninotesi.com.tr/20261222/sgk-basuzmani-isa-karakas-az-calisanla-cok-calisan-arasinda-fark-kalmadi-1111184894.html"
+   "https://anlatilaninotesi.com.tr/20261222/sgk-basuzmani-isa-karakas-az-calisanla-cok-calisan-arasinda-fark-kalmadi-1111184894.html",
+   "https://anlatilaninotesi.com.tr/20261222/bilim-insanlarindan-carpici-iddia-iki-kita-hala-birbirine-bagli-olabilir-1111184697.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "borcu olanlar dikkat kredi kartı faizlerine yeni düzenleme resmi gazetede yayımlandı",
-  "orhan gencebay sağlık durumunu açıkladı",
-  "taraftarlar filistin bayrağı açtı fenerbahçe israil takımını dağıttı",
   "arakçi abd yaptırımları artırdığı ölçüde müzakere şartlarımız da ağırlaşacak",
   "beyaz kelebeklerin kurucu üyelerinden ender akacan hayatını kaybetti",
   "şair bayram tokelden muharrem ertaşa ağıt abdal ustanın sazı",
@@ -4420,6 +4417,9 @@
   "alihan kuriş örgütüne yeni operasyon çok sayıda gözaltı kararı",
   "imamoğlunun belçika diplomasına kılıçdaroğlundan olay çıkış bir türlü anlayamadım",
   "pakistan ordusu maden saldırısını hindistan organize etti",
-  "türkiyenin gelir dağılımı belli oldu"
+  "türkiyenin gelir dağılımı belli oldu",
+  "kontrole gittiği hastanede kalbi durdu ölümün eşiğinden böyle döndü",
+  "ayrılık çanları çalıyor netanyahunun milletvekilleri eisenkot iktidarına yakınlaşıyor",
+  "bilim insanlarından çarpıcı iddia iki kıta hala birbirine bağlı olabilir"
  ]
 }
