@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686543-palandokende-kayakcinin-onune-tavsan-cikti",
-   "https://www.haber7.com/dunya/haber/3686544-suriye-ve-polonya-14-yil-sonra-anlasti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686546-fedin-faiz-beklentisi-emtia-piyasasini-vurdu-kazananlar-ve-kaybedenler-belli-oldu",
-   "https://spor.haber7.com/super-lig/haber/3686506-genclerbirligi-cagdas-atanla-ilk-galibiyetini-aldi-corum-yenilgide-seriye-bagladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686547-gercek-adayi-secmek-pinokyolari-ayiklamak",
    "https://www.haber7.com/dunya/haber/3686548-tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-vakasina-rastlandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686549-ankara-eskisehir-yht-hattina-ekolojik-kopru-kuruldu",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3686999-ito-baskani-avdagic-2027ye-iliskin-ongorulerini-paylasti",
    "https://www.haber7.com/siyaset/haber/3687000-kilicdaroglunun-nuri-aslana-nereye-giderse-gitsin-cikisinin-perde-arkasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687001-yurt-disi-kartli-harcamalarda-tarihi-degisim-turkiye-ilk-kez-2-milyar-dolar-acik-verdi",
-   "https://www.haber7.com/guncel/haber/3687002-vanda-pes-pese-depremler-sonrasi-korkutan-uyari-2011den-kalan-kirilmamis-faylar-var"
+   "https://www.haber7.com/guncel/haber/3687002-vanda-pes-pese-depremler-sonrasi-korkutan-uyari-2011den-kalan-kirilmamis-faylar-var",
+   "https://www.haber7.com/seyahat/haber/3687003-narman-peribacalarinda-ziyaretci-rekoru-500-bine-yaklasti",
+   "https://www.haber7.com/guncel/haber/3687004-sener-usumezsoydan-istanbul-depremi-aciklamasi-giyotin-altina-kafami-koyarim-olmayacak",
+   "https://www.haber7.com/guncel/haber/3687005-milyonlarin-gonlune-dokundu-doktor-alaaddin-kucuke-plaket",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3687006-manchester-citynin-gelecegi-ocak-ayinda-belli-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kocasini-sokakta-sopayla-kovaladi-barismak-icin-hediye-aldi-130100609469"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/cinli-askeri-uzmandan-soygunun-girisimine-destek-brics-ve-sio-rezervleri-dis-yaptirimlara-karsi-1111042260.html",
    "https://anlatilaninotesi.com.tr/20261215/su-seviyesi-yukseldi-omerli-barajinda-su-tahliyesi-yapildi-1111043104.html",
    "https://anlatilaninotesi.com.tr/20261215/irakli-siyasetci-soygunun-onerileri-bm-sistemindeki-krizin-dogrudan-yansimasi-1111043512.html",
    "https://anlatilaninotesi.com.tr/20261215/yapay-zeka-ajanlari-da-oyuna-daliyor-siber-saldiriyi-birakip-tetris-ve-pong-oynadilar-1111043818.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/imamoglu-davasinda-dikkat-ceken-mutalaa-89-saniklik-orgut-semasi-cikarildi-1111186851.html",
    "https://anlatilaninotesi.com.tr/20261222/abdden-kuba-yakinlarinda-askeri-tatbikat-karayiplerde-gerilim-tirmaniyor-1111187148.html",
    "https://anlatilaninotesi.com.tr/20261222/okul-saldirganinin-yazismalari-ortaya-cikti-isler-harika-gidiyor-antrenmanlar-da-tam-gaz-devam-1111187374.html",
-   "https://anlatilaninotesi.com.tr/20261222/istanbulda-suruculer-dikkat-o-3-karayolunda-sol-seritler-bir-ay-sureyle-kapatildi-1111187343.html"
+   "https://anlatilaninotesi.com.tr/20261222/istanbulda-suruculer-dikkat-o-3-karayolunda-sol-seritler-bir-ay-sureyle-kapatildi-1111187343.html",
+   "https://anlatilaninotesi.com.tr/20261222/abd-kongresinden-dogu-akdeniz-tasarisina-onay-turkiye-listede-yok-gozler-trumpta-1111188278.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "luganskın merkezinde yolcu minibüsüne saldırı 3 ölü 8 yaralı",
-  "resmi gazetede yayımlandı taksilerde yeni dönem yıllardır süren uygulama tarih oldu",
-  "gençlerin ve yaşlıların parti tercihi",
   "bankacılık ücretlerinde yeni düzenleme işte 2027nin eft fast ve havale ücretleri",
   "istanbulu dünyanın önde gelen tahkim merkezlerinden biri yapmak için ilk adım atıldı",
   "galatasaray victor osimhen için harekete geçiyor dava açılacak",
@@ -4420,6 +4417,9 @@
   "şener üşümezsoydan istanbul depremi açıklaması giyotin altına kafamı koyarım olmayacak",
   "milyonların gönlüne dokundu doktor alaaddin küçüke plaket",
   "istanbulda sürücüler dikkat o3 karayolunda sol şeritler bir ay süreyle kapatıldı",
-  "abd kongresinden doğu akdeniz tasarısına onay türkiye listede yok gözler trumpta"
+  "abd kongresinden doğu akdeniz tasarısına onay türkiye listede yok gözler trumpta",
+  "manchester citynin geleceği ocak ayında belli olacak",
+  "astor enerji hisselerinde sert düşüş 4 endeksten çıkarılma kararına şirketten itiraz",
+  "malatyada acı olay dördüncü kattan düşen akademisyen hayatını kaybetti"
  ]
 }
