@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3685961-suruculer-dikkat-e-devletten-girip-sorgulayin-yoksa-ret-yiyebilirsiniz",
-   "https://spor.haber7.com/galatasaray/haber/3686521-levent-tuzemenden-okan-buruka-deniz-gul-tepkisi",
-   "https://www.haber7.com/guncel/haber/3686522-canini-hice-sayan-gencin-metro-yolcugu-korkuttu",
    "https://www.haber7.com/dunya/haber/3686524-eski-abd-kongre-uyesi-gaetz-israil-icin-savasmayi-birakmaliyiz",
    "https://spor.haber7.com/turkiye-kupasi/haber/3686523-fenerbahceye-rakip-olacak-umit-ozatin-emre-belozoglu-sozleri-gundem-oldu",
    "https://www.haber7.com/guncel/haber/3686525-aydinda-arinin-soktugu-kisi-oldu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3686978-amasyada-21-yil-once-islenen-ferhat-derici-cinayetinde-4-tutuklama",
    "https://www.haber7.com/guncel/haber/3686979-galatada-tarihi-bulusma-sanat-dunyasindan-pes-pese-mesajlar",
    "https://www.haber7.com/guncel/haber/3686980-ankarada-iki-cocugu-yaralayan-pitbullun-sahiplerine-verilen-ceza-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3686980-ankarada-iki-cocugu-yaralayan-pitbullun-sahiplerine-hapis-cezasi"
+   "https://www.haber7.com/guncel/haber/3686980-ankarada-iki-cocugu-yaralayan-pitbullun-sahiplerine-hapis-cezasi",
+   "https://www.haber7.com/medya/haber/3686981-resmi-gazetede-yayimlandi-gazetecilerin-calisma-kosullari-duzenlendi",
+   "https://www.haber7.com/guncel/haber/3686979-istanbulda-tarihi-bulusma-sanat-dunyasindan-pes-pese-mesajlar",
+   "https://www.haber7.com/guncel/haber/3686982-eglence-merkezi-cikisi-vahset-once-dovduler-sonra-otomobille-ezerek-oldurduler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-79-bolum-fragmani-izle-ates-ve-nare-sahnesi-heyecanlandirdi-130100609466"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/bengisu-avci-iisa-dunya-kupasi-serisinden-madalyalarla-dondu-1111040654.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbul-valiliginden-firtina-uyarisi-ruzgarin-hizi-75-kilometreye-ulasacak-1111040983.html",
    "https://anlatilaninotesi.com.tr/20261215/ingiltere-ve-hindistan-arasinda-viski-krizi-modi-ve-burnham-masaya-yatirdi-1111041110.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbulda-bir-ilcede-8-saat-su-kesintisi-yapilacak-1111041498.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/bilim-insanlarindan-carpici-iddia-iki-kita-hala-birbirine-bagli-olabilir-1111184697.html",
    "https://anlatilaninotesi.com.tr/20261222/turkiyenin-koklu-tekstil-sirketi-iflas-etti-dunya-markalarina-uretim-yapiyordu--1111185183.html",
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
-   "https://anlatilaninotesi.com.tr/20261222/istanbulda-universite-girisindeki-ust-gecidin-merdivenleri-coktu--1111186187.html"
+   "https://anlatilaninotesi.com.tr/20261222/istanbulda-universite-girisindeki-ust-gecidin-merdivenleri-coktu--1111186187.html",
+   "https://anlatilaninotesi.com.tr/20261222/konyada-coken-binanin-enkazinda-kalan-aile-depremzede-cikti-6-subat-depremlerinden-kurtulmuslar-1111186320.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "sarıyer aslanı ile tanınmıştı muhtar şeyda üstten kötü haber",
-  "thomas reis hedefimize ulaştık",
-  "abd medyası dışişleri bakanlığı bazı sistemlerini kapattı",
-  "sürücü alkol testini reddetti ehliyetine 2077 yılında kavuşacak",
-  "trumptan seçim sürprizi birlikte girin bu ikiliyi kim yenebilir",
   "ekrem imamoğluna yasak yolda siyasi hayatına mal olabilir",
   "1974te cesedi bulundu 52 yıl sonra kimliği belirlendi",
   "trump hedef gösterdi abd askeri harekata hazırlanıyor savaş resti bedeli ağır olur",
@@ -4420,6 +4415,11 @@
   "resmî gazetede yayımlandı gazetecilerin çalışma koşulları düzenlendi",
   "ankarada iki çocuğu yaralayan pitbullun sahiplerine hapis cezası",
   "istanbulda üniversite girişindeki üst geçidin merdivenleri çöktü",
-  "konyada çöken binanın enkazında kalan aile depremzede çıktı 6 şubat depremlerinden kurtulmuşlar"
+  "konyada çöken binanın enkazında kalan aile depremzede çıktı 6 şubat depremlerinden kurtulmuşlar",
+  "eğlence merkezi çıkışı vahşet önce dövdüler sonra otomobille ezerek öldürdüler",
+  "tır dorsesinde yurt dışına kaçarken yakalanan arif kocabıyık için mahkeme günü belli oldu",
+  "ilk kez ortaya çıktı gözlerinin yarısı kıpkırmızı görenleri şaşırtıyor",
+  "kahramanmaraştaki okul saldırganı hakkında flaş gelişme discord yazışmaları ortaya çıktı",
+  "iletişim başkanı durandan önemli açıklamalar"
  ]
 }
