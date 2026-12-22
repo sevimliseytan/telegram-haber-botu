@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3686463-sivasta-saskina-ceviren-anlar-ayi-ayi-3-metre-yukseklikteki-cite-tirmandi",
-   "https://www.haber7.com/guncel/haber/3686464-bu-goruntuler-film-sahnesi-degil-iki-madalyali-efsane-tugaydan",
-   "https://www.haber7.com/dunya/haber/3686465-canli-yayinda-kapkac-muhabir-neye-ugradigini-sasirdi",
-   "https://www.haber7.com/yasam/haber/3686467-koklu-havayolu-sirketi-faaliyetine-son-veriyor-bir-donem-kapaniyor",
    "https://www.haber7.com/guncel/haber/3686466-kahramanmarasta-cikan-yanginda-anne-ve-2-kizi-yasamini-yitirdi",
    "https://spor.haber7.com/galatasaray/haber/3686468-bulent-timurlenk-gsaraydan-gonderilmesi-gereken-isimleri-acikladi-cekirge-sicrayamadi",
    "https://www.haber7.com/guncel/haber/3686469-bakan-ciftciden-vandaki-depremle-ilgili-aciklama-205-artci-sarsinti-kaydedildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-9-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3686914-son-dakika-haberi-motorine-3-lira-15-kurusluk-zam",
    "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-11-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686918-elon-musk-abddeki-cocuklara-hisse-bagisladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3686918-elon-musk-abddeki-cocuklara-hisse-bagisladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686921-altin-son-haftalarin-en-dusuk-seviyesinde-yatirimcilar-dikkat",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686920-dolar-ve-euro-kac-tl-oldu-iste-gunun-ilk-fiyatlari",
+   "https://www.haber7.com/guncel/haber/3686923-yaziklar-olsun",
+   "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari1-isim-isim-liste"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/serenay-sarikaya-nin-reklam-kazanci-dudak-ucuklatiyor-130100609454"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/bakan-gurlek-duyurdu-13-ilde-yasa-disi-cerrahi-mudahale-operasyonu-39-gozalti-1111038183.html",
    "https://anlatilaninotesi.com.tr/20261215/usulsuz-islemler-sonucunda-bin-268-yabanci-uyruklunun-turk-vatandasligi-kazandigi-ortaya-cikti-1111038418.html",
    "https://anlatilaninotesi.com.tr/20261215/diyarbakirda-yogun-sis-gorus-mesafesi-10-metreye-dustu-ucuslar-iptal-edildi-1111038618.html",
    "https://anlatilaninotesi.com.tr/20261215/istanbulda-ozel-okulda-sahte-senet-iddiasi-175-veli-adina-1-milyar-lirayi-asan-borc-1111038757.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/ingilterede-gida-alarmi-verildi-hukumet-olasi-krize-hazirlaniyor-karne-ile-alim-baslayabilir-1111182055.html",
    "https://anlatilaninotesi.com.tr/20261222/konyada-10-kisi-de-enkazdan-sag-cikarildi-2-kisi-icin-calismalar-devam-ediyor-1111182447.html",
    "https://anlatilaninotesi.com.tr/20261222/rusya-silahli-kuvvetleri-zaporojyede-bir-kopruyu-daha-havaya-ucurdu-1111182606.html",
-   "https://anlatilaninotesi.com.tr/20261222/istifa-cagrisi-sonrasi-kritik-toplanti-tffde-olaganustu-kurul-toplantisindan-hangi-karar-cikacak-1111182842.html"
+   "https://anlatilaninotesi.com.tr/20261222/istifa-cagrisi-sonrasi-kritik-toplanti-tffde-olaganustu-kurul-toplantisindan-hangi-karar-cikacak-1111182842.html",
+   "https://anlatilaninotesi.com.tr/20261222/ibbye-yonelik-kripto-para-sorusturmasinda-ikinci-dalga-26-supheli-yakalandi-1111183025.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "iddeften arnavutlukta anlamlı organizasyon 140 çocuk sünnet edildi",
-  "birleşmiş milletlerden son dakika israil kararı",
   "fico zelenskiy ab zirvesinde para istedi ancak atmosfer bu kez farklıydı",
   "cumhurbaşkanı erdoğandan hazreti mevlananın 753 vuslat yıl dönümü mesajı",
   "bakan memişoğlu açıkladı halkın yüzde 65i kilolu yüzde 33ü tütün bağımlısı",
@@ -4420,6 +4418,8 @@
   "dolar ve euro kaç tl oldu işte günün ilk fiyatları",
   "yazıklar olsun",
   "imamoğlu soruşturması çok sayıda gözaltı kararı",
-  "istifa çağrısı sonrası kritik toplantı tffde olağanüstü kurul toplantısından hangi karar çıkacak"
+  "istifa çağrısı sonrası kritik toplantı tffde olağanüstü kurul toplantısından hangi karar çıkacak",
+  "imamoğlu soruşturması çok sayıda gözaltı kararı1 isim isim liste",
+  "ibbye yönelik kripto para soruşturmasında ikinci dalga 26 şüpheli yakalandı"
  ]
 }
