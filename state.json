@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686615-sucla-mucadelede-dugmeye-basildi-bakan-ciftci-talimat-verdi-her-il-ve-ilcede-uygulanacak",
-   "https://spor.haber7.com/besiktas/haber/3686614-italianodan-transfer-sozleri-onceligimiz-diyerek-mevki-acikladi",
    "https://www.haber7.com/dunya/haber/3686617-abdde-65-yil-sonra-bir-ilk-trumpa-agir-darbe",
    "https://spor.haber7.com/super-lig/haber/3686618-milli-yildiz-tek-golle-takimina-zaferi-getirdi",
    "https://www.haber7.com/guncel/haber/3686619-turkiye-notam-yayimladi-iki-il-arasinda-700-kilometrelik-alani-kapsiyor-tam-160-bin-feet",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3687074-ibbdeki-veri-skandalinda-yeni-detaylar-11-milyon-vatandasin-bilgileri-satildi",
    "https://www.haber7.com/siyaset/haber/3687075-chp-ve-yeni-parti-arasinda-cuval-krizi-25-milyonluk-imza-celiskisi",
    "https://www.haber7.com/dunya/haber/3687076-bolsonaroya-safak-baskini-brezilya-polisi-bazi-belgelere-el-koydu",
-   "https://www.haber7.com/guncel/haber/3687078-marmara-bolgesi-icin-kuvvetli-yagis-uyarisi-meteoroloji-tarih-verdi"
+   "https://www.haber7.com/guncel/haber/3687078-marmara-bolgesi-icin-kuvvetli-yagis-uyarisi-meteoroloji-tarih-verdi",
+   "https://www.haber7.com/dunya/haber/3687077-abdden-dikkat-ceken-askeri-hazirlik-kara-ve-deniz-kuvvetleri-sahada",
+   "https://www.haber7.com/3sayfa/haber/3687079-gaziantepte-evinin-onunde-tirin-altinda-kalan-91-yasindaki-adam-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/asena-ozcetin-trafik-kazasinda-hayatini-kaybetti-130100607531",
    "https://www.mynet.com/magazin/cemre-baysel-iddiali-elbisesiyle-sere-serpe-uzandi-emirhan-sansli-130100607525",
    "https://www.mynet.com/magazin/uzak-sehir-in-basrolleri-new-york-ta-sinem-unsal-iddiali-tarzi-olay-oldu-130100607522",
    "https://www.mynet.com/magazin/derya-ulug-dan-geleneksel-kina-bindalli-giyip-eline-kina-yakti-130100607513",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/somer-sivrioglu-bursa-da-fabrika-kurdu-uretime-basladi-130100609472",
    "https://www.mynet.com/magazin/tiktok-ta-gordugu-yabanci-doktora-asik-oldu-esini-birakip-muge-anli-ya-kostu-130100609475",
    "https://www.mynet.com/magazin/sevdigim-sensin-final-mi-yapiyor-sevdigim-sensin-final-bolumu-ne-zaman-130100609478",
-   "https://www.mynet.com/magazin/merve-dizdar-oglu-metin-i-paylasti-gururlu-bir-anne-130100609481"
+   "https://www.mynet.com/magazin/merve-dizdar-oglu-metin-i-paylasti-gururlu-bir-anne-130100609481",
+   "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261215/trump-rotasi-anlasmasi-icin-imzalar-atiliyor-trump-erdogan-cok-yardimci-oldu-1111047797.html",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "ibana para transferi yaparken bunları yazan yandı pahalıya patlıyor",
-  "öğrencilere ücret müjdesi artacak deyip sevindiren haberi verdi",
   "korkunç kaza tıra arkadan çarpan otomobil sürücüsü öldü",
   "haaretz israil duvara çarptı kuralları ankara yazıyor",
   "anthropicten bilim insanlarına açık çağrı yapay zekanın bulduğu 270 keşfi araştırın",
@@ -4420,6 +4418,8 @@
   "bolsonaroya şafak baskını brezilya polisi bazı belgelere el koydu",
   "hawaii ziyaretçileri cep telefonu uygulamaları üzerinden izlemek için yaklaşık 1 milyon dolar ödeyecek",
   "marmara bölgesi için kuvvetli yağış uyarısı meteoroloji tarih verdi",
-  "abdden dikkat çeken askeri hazırlık kara ve deniz kuvvetleri sahada"
+  "abdden dikkat çeken askeri hazırlık kara ve deniz kuvvetleri sahada",
+  "gaziantepte evinin önünde tırın altında kalan 91 yaşındaki adam hayatını kaybetti",
+  "adana ayazı ne zaman başlayacak hangi gün adana ayazından ilk tanıtım"
  ]
 }
