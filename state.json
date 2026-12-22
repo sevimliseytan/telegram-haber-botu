@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3686039-bursa-cumhuriyet-bassavciligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3686036-aksaray-icra-dairesi-mudurlugu",
-   "https://www.haber7.com/resmi-ilanlar/haber/3686032-kayseri-6-aile-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3686031-aliaga-sulh-hukuk-mahkemesi",
    "https://spor.haber7.com/futbol/haber/3686623-son-5-mac-5-gol-talisca-takimini-sampiyon-yapti",
    "https://www.haber7.com/guncel/haber/3686624-bakan-fidan-bolgesel-ve-tematik-oturumlara-katildi",
    "https://www.haber7.com/guncel/haber/3686625-ak-partili-calkindan-tbmmde-terorsuz-turkiye-ve-birlik-cagrisi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687086-turkiyenin-ucus-agi-357-noktaya-cikti",
    "https://www.haber7.com/dunya/haber/3687088-abdnin-sicili-kabarik-hedefinde-olan-devlet-baskanlarini-ve-daha-once-kacirdiklari",
    "https://www.haber7.com/dunya/haber/3687089-rusya-mahkemesinden-googlea-76-milyon-rublelik-ceza",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687090-dolar-neden-yukseliyor-21-ayin-zirvesinde-jpmorgandan-yeni-yukselis-degerlendirmesi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687090-dolar-neden-yukseliyor-21-ayin-zirvesinde-jpmorgandan-yeni-yukselis-degerlendirmesi",
+   "https://www.haber7.com/dunya/haber/3687091-abdye-adil-rekabet-cagrisi-abden-cifte-standart-turkiye-sorusu-rahatsiz-etti",
+   "https://www.haber7.com/guncel/haber/3687092-son-dakika-istanbulda-2-lav-silahi-ve-cok-sayida-el-bombasi-ele-gecirildi",
+   "https://spor.haber7.com/galatasaray/haber/3687093-galatasarayin-kupada-rakibi-musspor",
+   "https://www.haber7.com/dunya/haber/3687094-telekulak-krizinde-yeni-perdemicotakis-koseye-sikisti-aralarinda-bes-bakan-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2921,7 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "bağcılarda oyuncak silahla marketi soyan hırsız kıskıvrak yakalandı",
   "togg almak isteyenlere müjde 670 bin tl veren aracı kapıyor",
   "elektrikli otomobil patladı 7 araç demir yığınına döndü 13 araç hasar aldı",
   "tansiyon dalgalanmalarına ilişkin yeni araştırma felç ve ölüm riskiyle bağlantılı",
@@ -4420,6 +4419,7 @@
   "dolar neden yükseliyor 21 ayın zirvesinde jpmorgandan yeni yükseliş değerlendirmesi",
   "abdye adil rekabet çağrısı abden çifte standart türkiye sorusu rahatsız etti",
   "son dakika istanbulda 2 lav silahı ve çok sayıda el bombası ele geçirildi",
-  "galatasarayın kupada rakibi muşspor"
+  "galatasarayın kupada rakibi muşspor",
+  "telekulak krizinde yeni perdemiçotakis köşeye sıkıştı aralarında beş bakan var"
  ]
 }
