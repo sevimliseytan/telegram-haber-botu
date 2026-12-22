@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686638-iissten-turkiye-vurgusu-krizleri-cozen-ulke",
-   "https://www.haber7.com/dunya/haber/3686639-sii-milisler-yillar-sonra-cekildi-geride-sadece-aci-biraktilar",
-   "https://www.haber7.com/dunya/haber/3686640-suriyede-turk-lirasi-donemi-bitiyor",
-   "https://www.haber7.com/guncel/haber/3686641-kis-sert-geciyor-64-il-sifirin-altinda-eksi-31i-gorduk",
    "https://www.haber7.com/dunya/haber/3686642-maduroya-oynadigi-bahisle-hayatini-karartti",
    "https://www.haber7.com/seyahat/haber/3686643-golyazida-kis-guzelligi-yukselen-sular-mahallenin-manzarasini-degistiriyor",
    "https://www.haber7.com/guncel/haber/3686653-goc-dogru-yonetildiginde-guce-donusur",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3687109-izmirdeki-uyusturucu-operasyonunda-bin-17-hap-ele-gecirildi",
    "https://www.haber7.com/3sayfa/haber/3687112-kacirdigi-kamyonetle-carptigi-kuryenin-olumune-neden-olmustu-cezasi-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687113-altinin-onsu-3-bin-600-dolarin-altina-geriledi",
-   "https://www.haber7.com/guncel/haber/3687114-orduda-feci-olum-tomruk-cektigi-sirada-kopan-celik-halat-carpti"
+   "https://www.haber7.com/guncel/haber/3687114-orduda-feci-olum-tomruk-cektigi-sirada-kopan-celik-halat-carpti",
+   "https://www.haber7.com/guncel/haber/3687115-cumhurbaskani-erdogan-eski-kktc-basbakani-unal-usteli-kabul-etti",
+   "https://www.haber7.com/siyaset/haber/3687085-erdogani-hedef-alan-ozele-ak-partiden-pes-pese-tepki-hicbir-hukmu-yok",
+   "https://www.haber7.com/guncel/haber/3687116-atasehirde-hurda-yuklu-kamyon-virajda-devrildi-kaza-kamerada",
+   "https://www.haber7.com/kultur/haber/3687117-cektikleri-belgesel-yuzunden-vatandasliktan-atilmayla-ediliyorlar-naza-ne-anlatiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/erdogan-tum-ulkeleri-bolgede-barisin-tesisine-yonelik-katki-sunacak-calismalara-destek-saglamaya-1111050877.html",
    "https://anlatilaninotesi.com.tr/20261215/ticaret-bakanligindan-lisanli-depo-aciklamasi-tmo-dahil-herhangi-bir-mudinin-zarari-olmamistir--1111051037.html",
    "https://anlatilaninotesi.com.tr/20261215/lavrov-g20nin-gorevi-enerji-bollugunun-onunu-acmak-1111051191.html",
    "https://anlatilaninotesi.com.tr/20261215/deniz-baykaldan-kemal-kilicdarogluna-26-milyar-tl-hediye-1111051346.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/yeni-parti-genel-baskani-ozgur-ozel-ve-3-vekilin-dokunulmazlik-dosyalari-tbmmye-gonderildi-1111197451.html",
    "https://anlatilaninotesi.com.tr/20261222/bati-basini-abdli-yetkililer-yaptirimlarin-basarisizligini-kabul-etti-1111197595.html",
    "https://anlatilaninotesi.com.tr/20261222/fahis-zamdan-haksiz-otopark-ucretine-tuketicinin-bilmesi-gerekenler-1111197888.html",
-   "https://anlatilaninotesi.com.tr/20261222/ceyhanda-yeni-baskan-belli-oldu-kadir-aydarin-yerine-sevil-aydar-yildiz-secildi-1111198236.html"
+   "https://anlatilaninotesi.com.tr/20261222/ceyhanda-yeni-baskan-belli-oldu-kadir-aydarin-yerine-sevil-aydar-yildiz-secildi-1111198236.html",
+   "https://anlatilaninotesi.com.tr/20261222/bati-medyasi-abd-kongresi-kieve-en-az-100-savas-ucagi-satilmasini-talep-ediyor-1111198378.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "cem yiğit üzümoğlu yeni rolü için 25 ayda 19 kilo verdi",
-  "bahçeliden cemevi hassasiyeti adının verilmesini istemedi gerekçesi dikkat çekti",
-  "mason greenwooddan emre belözoğluna söz",
-  "ünlü isimlere hizmet veriyordu güzellik merkezi sahibi özlem posbaşoğlu gözaltına alındı",
   "sabah gökyüzünde belirmişti gizemli cismin sırrı çözüldü",
   "ünlülerin zayıflama uzmanına operasyon 4 şüpheli gözaltına alındı masak inceleme yaptı",
   "borsa günün ilk yarısında pozitif seyretti",
@@ -4420,6 +4416,10 @@
   "cumhurbaşkanı erdoğan eski kktc başbakanı ünal üsteli kabul etti",
   "erdoğanı hedef alan özele ak partiden peş peşe tepki hiçbir hükmü yok",
   "ataşehirde hurda yüklü kamyon virajda devrildi kaza kamerada",
-  "ceyhanda yeni başkan belli oldu kadir aydarın yerine sevil aydar yıldız seçildi"
+  "ceyhanda yeni başkan belli oldu kadir aydarın yerine sevil aydar yıldız seçildi",
+  "çektikleri belgesel yüzünden vatandaşlıktan atılmayla ediliyorlar naza ne anlatıyor",
+  "anadolu efes tel avive karşı",
+  "batı medyası abd kongresi kieve en az 100 savaş uçağı satılmasını talep ediyor",
+  "makine bilinci mi yapay zeka ajanları filozoflara eposta ile iş başvurusu yapıyor"
  ]
 }
