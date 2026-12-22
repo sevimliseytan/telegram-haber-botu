@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3686042-silopi-3-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686040-kovancilar-sulh-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686039-bursa-cumhuriyet-bassavciligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686036-aksaray-icra-dairesi-mudurlugu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3687085-erdogani-hedef-alan-ozele-ak-partiden-sert-yanit-siyasi-acizlik",
    "https://www.haber7.com/guncel/haber/3687087-eisenkot-ve-trump-gorusmesinde-turkiye-detayi-israil-ne-talep-edecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3687086-turkiyenin-ucus-agi-357-noktaya-cikti",
-   "https://www.haber7.com/dunya/haber/3687088-abdnin-sicili-kabarik-hedefinde-olan-devlet-baskanlarini-ve-daha-once-kacirdiklari"
+   "https://www.haber7.com/dunya/haber/3687088-abdnin-sicili-kabarik-hedefinde-olan-devlet-baskanlarini-ve-daha-once-kacirdiklari",
+   "https://www.haber7.com/dunya/haber/3687089-rusya-mahkemesinden-googlea-76-milyon-rublelik-ceza"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/trump-rotasi-anlasmasi-icin-imzalar-atiliyor-trump-erdogan-cok-yardimci-oldu-1111047797.html",
    "https://anlatilaninotesi.com.tr/20261215/galatasarayli-yildiz-futbolcu-victor-osimhen-son-noktayi-koydu-1111048005.html",
    "https://anlatilaninotesi.com.tr/20261215/son-dakika-haberleri-trumptan-erdogana-f-35leriniz-hazir-f-16lariniz-da-hazir-1111048535.html",
    "https://anlatilaninotesi.com.tr/20261215/turk-futbolunda-yeni-rekor-arda-gulerin-piyasa-degeri-yukseldi-1111048720.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/kushner-abdnin-ukraynaya-yonelik-guvenlik-garantilerinde-rusya-ile-anlasmalar-belirleyici-olacak-1111192777.html",
    "https://anlatilaninotesi.com.tr/20261222/irandan-abdye-misilleme-kuveytteki-patriot-sistemi-hedef-alindi-1111192271.html",
    "https://anlatilaninotesi.com.tr/20261222/dmitriyev-ingiltere-zelenskiyin-yerine-gececek-birini-ariyor-1111193461.html",
-   "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html"
+   "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html",
+   "https://anlatilaninotesi.com.tr/20261222/hastanede-sirasini-beklerken-kalbi-durdu-koridordan-gecen-doktorun-mudahalesiyle-hayata-dondu-1111195752.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "galatasarayda kapanan defter tekrar açıldı fenerbahçenin eski yıldızını istiyorlar",
-  "greyder alevlere teslim oldu",
   "halıların arasından servet çıktı 23 milyon tllik altının sahibne teslim ettiler",
   "bakan ersoydan turizm 2027 hamlesi her şehrin kendi yol haritası olacak",
   "ingilterede durum kritik 1952den bu yana kasım ayında böylesi görülmedi",
@@ -4420,6 +4418,8 @@
   "erdoğanı hedef alan özele ak partiden sert yanıt siyasi acizlik",
   "eisenkot ve trump görüşmesinde türkiye detayı israil ne talep edecek",
   "türkiyenin uçuş ağı 357 noktaya çıktı",
-  "abdnin sicili kabarık hedefinde olan devlet başkanlarını ve daha önce kaçırdıkları"
+  "abdnin sicili kabarık hedefinde olan devlet başkanlarını ve daha önce kaçırdıkları",
+  "rusya mahkemesinden googlea 76 milyon rublelik ceza",
+  "hastanede sırasını beklerken kalbi durdu koridordan geçen doktorun müdahalesiyle hayata döndü"
  ]
 }
