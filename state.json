@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686528-son-dakika-2-aracta-patlama-iranda-kanli-suikast-olenlerin-kimligi-dikkat-cekti",
-   "https://www.haber7.com/yasam/haber/3686537-kizilaydan-duzenli-bagis-cagrisi-15-dakikanizi-ayirarak-3-kisiye-hayat-verin",
    "https://www.haber7.com/guncel/haber/3686538-20-kisiyle-taksi-duragini-bastilar-telsizi-alip-artik-burasi-bizim-dediler",
    "https://www.haber7.com/saglik/haber/3686539-alzheimer-parkinson-ve-felc-riski-yapay-zeka-ile-onceden-belirlenecek",
    "https://www.haber7.com/dunya/haber/3686540-rum-kesiminden-dogu-akdenizde-alcak-adim-plan-ortaya-cikti",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3686992-turkiyede-bir-ilk-1-uluslararasi-filistin-filmleri-festivali-basladi",
    "https://www.haber7.com/medya/haber/3686993-kalbim-sana-emanette-gerceklerden-kacilmaz-kazadan-kurtulabilecek-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686994-zara-hm-defacto-ve-maviye-uretim-yapiyordu-turkiyenin-tekstil-devi-iflas-etti",
-   "https://www.haber7.com/dunya/haber/3686995-netanyahunun-koltuk-oyunu-boyle-bozuldu-giderayak-savasa-surukleyecekti"
+   "https://www.haber7.com/dunya/haber/3686995-netanyahunun-koltuk-oyunu-boyle-bozuldu-giderayak-savasa-surukleyecekti",
+   "https://www.haber7.com/dunya/haber/3686996-basra-limaninda-bir-petrol-tankeri-vuruldu",
+   "https://www.haber7.com/guncel/haber/3686997-bakan-ciftciden-konyada-coken-binaya-iliskin-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/ilker-aksum-kazancinda-indirimi-kabul-etmiyor-0-01-bile-indirim-yok-130100607543",
    "https://www.mynet.com/magazin/yeralti-24-bolum-fragmani-seyirci-yine-begenmedi-130100607546",
    "https://www.mynet.com/magazin/bella-hadid-den-victoria-s-secret-itirafi-nefessiz-kaldim-130100607540",
    "https://www.mynet.com/magazin/kobra-murat-nisanda-1-tomar-dolari-cebinden-cikarip-sacti-130100607537",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/hamal-ne-zaman-baslayacak-hamal-icin-karar-verildi-130100609457",
    "https://www.mynet.com/magazin/ozlem-ozdil-sessiz-sedasiz-evlendi-dugunden-ilk-kareler-geldi-130100609460",
    "https://www.mynet.com/magazin/berdan-mardini-davete-oglu-miran-ile-geldi-tipki-babasi-130100609463",
-   "https://www.mynet.com/magazin/uzak-sehir-79-bolum-fragmani-izle-ates-ve-nare-sahnesi-heyecanlandirdi-130100609466"
+   "https://www.mynet.com/magazin/uzak-sehir-79-bolum-fragmani-izle-ates-ve-nare-sahnesi-heyecanlandirdi-130100609466",
+   "https://www.mynet.com/magazin/kocasini-sokakta-sopayla-kovaladi-barismak-icin-hediye-aldi-130100609469"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/dev-yasa-disi-bahis-operasyonu-77-milyar-liralik-islem-hacmi-ortaya-cikti-bin-12-supheli-yakalandi-1111041613.html",
    "https://anlatilaninotesi.com.tr/20261215/g20-kuresel-guneyin-kurumsal-anlamdaki-ilk-kazanimi-ama-artik-kendi-kavramlari-var-1111042071.html",
    "https://anlatilaninotesi.com.tr/20261215/cinli-askeri-uzmandan-soygunun-girisimine-destek-brics-ve-sio-rezervleri-dis-yaptirimlara-karsi-1111042260.html",
    "https://anlatilaninotesi.com.tr/20261215/su-seviyesi-yukseldi-omerli-barajinda-su-tahliyesi-yapildi-1111043104.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/konyada-coken-binanin-enkazinda-kalan-aile-depremzede-cikti-6-subat-depremlerinden-kurtulmuslar-1111186320.html",
    "https://anlatilaninotesi.com.tr/20261222/ilk-kez-aciklandi-tuikin-duyurdugu-turkiye-genclik-endeksine-gore-15-24-yas-grubu-nufusun-orani-1111185372.html",
    "https://anlatilaninotesi.com.tr/20261222/imamoglu-davasinda-dikkat-ceken-mutalaa-89-saniklik-orgut-semasi-cikarildi-1111186851.html",
-   "https://anlatilaninotesi.com.tr/20261222/abdden-kuba-yakinlarinda-askeri-tatbikat-karayiplerde-gerilim-tirmaniyor-1111187148.html"
+   "https://anlatilaninotesi.com.tr/20261222/abdden-kuba-yakinlarinda-askeri-tatbikat-karayiplerde-gerilim-tirmaniyor-1111187148.html",
+   "https://anlatilaninotesi.com.tr/20261222/okul-saldirganinin-yazismalari-ortaya-cikti-isler-harika-gidiyor-antrenmanlar-da-tam-gaz-devam-1111187374.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,12 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "hakan fidandan berlinde kritik diplomasi 8 ülkenin ana gündemi abd ve iran",
-  "japonyadan faiz lararı 31 yılın en yüksek seviyesine çıkardı",
-  "çağla tuğaltay cinayeti dosyasında yeni gelişme savcılara fetö incelemesi",
-  "bahis soruşturmasında yeni dalga tff yöneticisi gözaltına alındı",
-  "buse varol gelin evinden ayrılıyor yerine bakın kim geliyor",
-  "115 ışık yılı öteden gelen radyo sinyali bilim dünyasını heyecanlandırdı başka bir gezegenden mi gönderildi",
   "bahis soruşturması tff yöneticisi tahir ediz kıray gözaltında",
   "kübada sıra dışı olay insanların üstüne gökten patates püresi ve bildiri yağdı",
   "tom barrack iddiası komşuda paniğe neden oldu osmanlıya hayran bir isim",
@@ -4420,6 +4414,12 @@
   "zara hm defacto ve maviye üretim yapıyordu türkiyenin tekstil devi iflas etti",
   "abdden küba yakınlarında askeri tatbikat karayiplerde gerilim tırmanıyor",
   "netanyahunun koltuk oyunu böyle bozuldu giderayak savaşa sürükleyecekti",
-  "basra limanında bir petrol tankeri vuruldu"
+  "basra limanında bir petrol tankeri vuruldu",
+  "bakan çiftçiden konyada çöken binaya ilişkin açıklama",
+  "eisenkot netanyahunun maskesini düşürdü bana söylemedi",
+  "ito başkanı avdagiç 2027ye ilişkin öngörülerini paylaştı",
+  "kılıçdaroğlundan diyarbakırda nuri aslan çıkışı nereye giderse gitsin",
+  "kocasını sokakta sopayla kovaladı barışmak için hediye aldı",
+  "okul saldırganının yazışmaları ortaya çıktı işler harika gidiyor antrenmanlar da tam gaz devam ediyor"
  ]
 }
