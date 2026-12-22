@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3686603-volkan-demirel-aldigi-ilk-puani-degerlendirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686604-geceleri-soba-yakarak-nobet-tutuyorlar",
-   "https://spor.haber7.com/besiktas/haber/3686605-vlahovicten-tarihi-ovgu-takim-arkadasini-messiye-benzetti",
    "https://www.haber7.com/guncel/haber/3686607-istanbulda-saganak-alarmi-meteoroloji-3-gun-icin-uyardi",
    "https://www.haber7.com/guncel/haber/3686602-vandaki-depremde-korkan-kucuk-kizin-allaha-siginip-dua-ettigi-anlar-duygulandirdi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686606-premier-ligde-gol-duellosu-manchestera-son-darbeyi-arsenal-vurdu",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3687059-gaziantepte-is-merkezinde-yangin-1i-cocuk-3-kisinin-durumu-kritik",
    "https://www.haber7.com/guncel/haber/3686997-bakan-ciftci-aci-haberi-duyurdu-konyada-can-kaybi-2ye-yukseldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687060-milyonlarin-kredi-karti-limiti-degisiyor-sadece-9-gun-kaldi-iste-yapilmasi-gerekenler",
-   "https://www.haber7.com/guncel/haber/3687061-binanin-cokmesine-10-dakika-kala-yasananlar-ortaya-cikti-catirti-duyduk"
+   "https://www.haber7.com/guncel/haber/3687061-binanin-cokmesine-10-dakika-kala-yasananlar-ortaya-cikti-catirti-duyduk",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687064-sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor",
+   "https://www.haber7.com/guncel/haber/3687059-gaziantepte-is-merkezinde-yangin-1i-cocuk-3-kisi-hayatini-kaybetti",
+   "https://spor.haber7.com/futbol/haber/3687067-tffde-secim-tarihi-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/kobra-murat-nisanda-1-tomar-dolari-cebinden-cikarip-sacti-130100607537",
    "https://www.mynet.com/magazin/kim-milyoner-olmak-ister-de-cumhurbaskani-sorusu-1-milyon-tl-den-oldu-130100607534",
    "https://www.mynet.com/magazin/asena-ozcetin-trafik-kazasinda-hayatini-kaybetti-130100607531",
    "https://www.mynet.com/magazin/cemre-baysel-iddiali-elbisesiyle-sere-serpe-uzandi-emirhan-sansli-130100607525",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/uzak-sehir-79-bolum-fragmani-izle-ates-ve-nare-sahnesi-heyecanlandirdi-130100609466",
    "https://www.mynet.com/magazin/kocasini-sokakta-sopayla-kovaladi-barismak-icin-hediye-aldi-130100609469",
    "https://www.mynet.com/magazin/somer-sivrioglu-bursa-da-fabrika-kurdu-uretime-basladi-130100609472",
-   "https://www.mynet.com/magazin/tiktok-ta-gordugu-yabanci-doktora-asik-oldu-esini-birakip-muge-anli-ya-kostu-130100609475"
+   "https://www.mynet.com/magazin/tiktok-ta-gordugu-yabanci-doktora-asik-oldu-esini-birakip-muge-anli-ya-kostu-130100609475",
+   "https://www.mynet.com/magazin/sevdigim-sensin-final-mi-yapiyor-sevdigim-sensin-final-bolumu-ne-zaman-130100609478"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261215/turkiye-ve-misir-arasinda-savunma-is-birligi-adimi-1111047198.html",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyenin ekim ayı uluslararası yatırım pozisyonu verileri açıklandı",
-  "afad duyurdu kahramanmaraşta 39 büyüklüğünde deprem",
   "mhp milletvekili meclisten victor osimhene seslendi kütahyaya gel",
   "citye verilecek ceza haalandın takımını değiştirebilir dünya devi pusuda",
   "hindistanda kömür madeni faciasında can kaybı 42ye çıktı",
@@ -4420,6 +4418,8 @@
   "irandan abdye misilleme kuveytteki patriot sistemi hedef alındı",
   "binanın çökmesine 10 dakika kala yaşananlar ortaya çıktı çatırtı duyduk",
   "sap fransız yapay zeka şirketi pigmenti satın almayı planlıyor",
-  "gaziantepte iş merkezinde yangın 1i çocuk 3 kişi hayatını kaybetti"
+  "gaziantepte iş merkezinde yangın 1i çocuk 3 kişi hayatını kaybetti",
+  "tffde seçim tarihi açıklandı",
+  "sevdiğim sensin final mi yapıyor sevdiğim sensin final bölümü ne zaman"
  ]
 }
