@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686671-eksi-22-dereceye-aldirmadilar-at-ustunde-kiyasiya-mucadele-ettiler",
    "https://spor.haber7.com/besiktas/haber/3686673-ilker-yagcioglundan-vlahovice-ovgu-yagmuru-cuk-oturmus-bir-transfer",
    "https://ekonomi.haber7.com/ekonomi/haber/3686672-arac-sahiplerine-mtv-mujdesi-2027-zamminin-yuzde-21de-tutulmasi-bekleniyor",
    "https://www.haber7.com/siyaset/haber/3686674-chpde-79-belediye-baskani-ankaraya-cagrildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687120-ak-partinin-aci-kaybi-cumhurbaskani-erdoganin-kader-arkadaslarindan-sozen-vefat-etti",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687133-3-lig-ekibi-4-0dan-donuyordu-super-lig-ekibi-8-gollu-macta-tur-atladi",
    "https://www.haber7.com/siyaset/haber/3687134-ak-parti-genel-baskan-yardimcisi-ayan-fon-uzerine-gidilmiyoru-asla-kabul-etmiyorum",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687135-kuzey-makedonyaya-2-milyar-dolarlik-dev-yatirim-bakan-bolat-acikladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687135-kuzey-makedonyaya-2-milyar-dolarlik-dev-yatirim-bakan-bolat-acikladi",
+   "https://www.haber7.com/dunya/haber/3687136-abdde-araci-yanan-sahsin-alevlere-aldirmayarak-cantasini-aldigi-anlar-viral-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/bahceli-avrupa-birligi-simdi-de-turk-sanayisinin-onune-yeni-engeller-cikarmanin-arayisindadir-1111053457.html",
    "https://anlatilaninotesi.com.tr/20261216/g20-zirvesi-sona-erdi-zirvenin-sonuc-bildirgesi-cikti-1111053815.html",
    "https://anlatilaninotesi.com.tr/20261216/bazi-akaryakit-urunlerinin-otv-tutari-yeniden-belirlendi-pompa-fiyatinda-artis-olmayacak-1111053917.html",
    "https://anlatilaninotesi.com.tr/20261216/kar-ve-buzlanma-egitimi-durdurdu-6-ilcede-okullar-tatil-1111054016.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/pakistan-ve-ummandan-ortak-aciklama-iran-savasina-bariscil-cozum-vurgusu-1111199669.html",
    "https://anlatilaninotesi.com.tr/20261222/kanadadan-vatandaslarina-nakit-para-cagrisi-72-saatlik-ihtiyaclarinizi-karsilayacak-kadar-1111200349.html",
    "https://anlatilaninotesi.com.tr/20261222/emekli-zamminda-hesap-degisti-ne-kadar-ne-zaman-odenecek-1111200548.html",
-   "https://anlatilaninotesi.com.tr/20261222/rus-gucleri-kremencugda-ukrayna-askeri-techizatinin-nakliyesi-icin-kullanilan-bir-kopruyu-vurdu-1111200721.html"
+   "https://anlatilaninotesi.com.tr/20261222/rus-gucleri-kremencugda-ukrayna-askeri-techizatinin-nakliyesi-icin-kullanilan-bir-kopruyu-vurdu-1111200721.html",
+   "https://anlatilaninotesi.com.tr/20261222/hatay-aciklarinda-kopekbaligi-goruldu-1111201236.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "asgari ücret zammı öncesi kritik zirve",
-  "hürmüz riski ve iran ablukası navlunu şişiriyor goldmandan 2027 tahmini",
-  "şanlıurfada ters yönde ilerleyen sürücüye 90 bin tl ceza",
-  "dünyayı sarsan türk deha 300 akademisyen levent alpögeyi hedefe koydu hapse atın",
   "türkiye dijital telif yasasında harekete geçecek dev şirketler telif ödeyecek",
   "meslektaşlarına  polis intiharları önlenmelidir  diye çağrı da bulundu",
   "tokatsivas kara yolunda çökme oluştu ulaşım tek şeritten sağlanıyor",
@@ -4420,6 +4416,10 @@
   "kuzey makedonyaya 2 milyar dolarlık dev yatırım bakan bolat açıkladı",
   "kanadadan vatandaşlarına nakit para çağrısı 72 saatlik ihtiyaçlarınızı karşılayacak kadar bulundurun",
   "emekli zammında hesap değişti ne kadar ne zaman ödenecek",
-  "rus güçleri kremençugda ukrayna askeri teçhizatının nakliyesi için kullanılan bir köprüyü vurdu"
+  "rus güçleri kremençugda ukrayna askeri teçhizatının nakliyesi için kullanılan bir köprüyü vurdu",
+  "abdde aracı yanan şahsın alevlere aldırmayarak çantasını aldığı anlar viral oldu",
+  "konyada çöken binayla ilgili skandal detay",
+  "trabzonun richarlison transferinde beklenmedik rötar",
+  "hatay açıklarında köpekbalığı görüldü"
  ]
 }
