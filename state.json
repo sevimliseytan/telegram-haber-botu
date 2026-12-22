@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686624-bakan-fidan-bolgesel-ve-tematik-oturumlara-katildi",
    "https://www.haber7.com/guncel/haber/3686625-ak-partili-calkindan-tbmmde-terorsuz-turkiye-ve-birlik-cagrisi",
    "https://www.haber7.com/guncel/haber/3686626-2027-butcesi-meclisten-gecti-327-oyla-kabul-edildi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686627-milli-yildizin-kardesi-sahnede-1331-gunluk-galibiyet-hasretini-bitirdi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687092-son-dakika-istanbulda-2-lav-silahi-ve-cok-sayida-el-bombasi-ele-gecirildi",
    "https://spor.haber7.com/galatasaray/haber/3687093-galatasarayin-kupada-rakibi-musspor",
    "https://www.haber7.com/dunya/haber/3687094-telekulak-krizinde-yeni-perdemicotakis-koseye-sikisti-aralarinda-bes-bakan-var",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687033-son-dakika-asgari-ucrette-ucuncu-toplanti-basladi-milyonlarin-gozu-yeni-rakamda"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687033-son-dakika-asgari-ucrette-ucuncu-toplanti-basladi-milyonlarin-gozu-yeni-rakamda",
+   "https://www.haber7.com/guncel/haber/3687096-umraniye-belediyesinden-buyuklerin-hayatini-kolaylastiran-hizmet"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/son-dakika-haberleri-trumptan-erdogana-f-35leriniz-hazir-f-16lariniz-da-hazir-1111048535.html",
    "https://anlatilaninotesi.com.tr/20261215/turk-futbolunda-yeni-rekor-arda-gulerin-piyasa-degeri-yukseldi-1111048720.html",
    "https://anlatilaninotesi.com.tr/20261215/buyukelci-versinin-istanbuldaki-worldfood-fuarinda-rusya-standini-acti-1111049143.html",
    "https://anlatilaninotesi.com.tr/20261215/peskov-ukrayna-tahilinin-belarus-uzerinden-tasinmasi-gundemde-degil-1111049320.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/dmitriyev-ingiltere-zelenskiyin-yerine-gececek-birini-ariyor-1111193461.html",
    "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html",
    "https://anlatilaninotesi.com.tr/20261222/hastanede-sirasini-beklerken-kalbi-durdu-koridordan-gecen-doktorun-mudahalesiyle-hayata-dondu-1111195752.html",
-   "https://anlatilaninotesi.com.tr/20261222/guzellik-merkezinde-yangin-cikti-biri-bebek-uc-kisi-hayatini-kaybetti-1111196488.html"
+   "https://anlatilaninotesi.com.tr/20261222/guzellik-merkezinde-yangin-cikti-biri-bebek-uc-kisi-hayatini-kaybetti-1111196488.html",
+   "https://anlatilaninotesi.com.tr/20261222/meb-duyurdu-ulke-genelinde-yapilacak-ortak-yazili-sinav-tarihi-belli-oldu-1111196969.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "tansiyon dalgalanmalarına ilişkin yeni araştırma felç ve ölüm riskiyle bağlantılı",
-  "yunanistanda anket depremi yüzde 512 istifa dedi",
-  "öğrenci affıyla 443 bin 869 öğrenci yeniden üniversiteli oldu 98 yaşında hukuk fakültesine geri döndü",
-  "yılmaz özdilden muhalefete tepki türkiye f35 konuşuyor özel papağanla poz veriyor",
   "kasımpaşada fenerbahçe maçı öncesi üzücü haber annesini kaybetti",
   "asgari ücret zammına sayılı günler kaldı bütün ödemeler maaşla birlikte değişecek",
   "evlat vahşeti tartıştığı babasını öldürdü",
@@ -4420,6 +4416,10 @@
   "galatasarayın kupada rakibi muşspor",
   "telekulak krizinde yeni perdemiçotakis köşeye sıkıştı aralarında beş bakan var",
   "son dakika asgari ücrette üçüncü toplantı başladı milyonların gözü yeni rakamda",
-  "güzellik merkezinde yangın çıktı biri bebek üç kişi hayatını kaybetti"
+  "güzellik merkezinde yangın çıktı biri bebek üç kişi hayatını kaybetti",
+  "ümraniye belediyesinden büyüklerin hayatını kolaylaştıran hizmet",
+  "konyaspor kupada geriden geriden gelerek turladı",
+  "borsa günün ilk yarısında geriledi",
+  "meb duyurdu ülke genelinde yapılacak ortak yazılı sınav tarihi belli oldu"
  ]
 }
