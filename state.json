@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/antalya/3686499-serikte-dereye-dusen-murati-arama-calismalarinda-8inci-gun",
-   "https://www.haber7.com/teknoloji/haber/3686500-dunyanin-hafizasi-degisti-bir-zamanlar-boyle-gorunuyorlardi",
-   "https://spor.haber7.com/trabzonspor/haber/3686502-trabzonsporda-kocaelispor-maci-oncesi-salah-seferberligi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3685898-odeme-yapacaklar-dikkat-yeni-kural-geliyor-artik-zorunlu-oldu",
    "https://www.haber7.com/guncel/haber/3686503-yaya-gecidinde-motor-dehseti",
    "https://www.haber7.com/guncel/haber/3686504-yasa-disi-bahis-sebekesi-operasyonunda-38-tutuklama",
    "https://www.haber7.com/guncel/haber/3686505-futbolcularin-bulundugu-otobus-kaza-yapti-cok-sayida-yarali-var",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3686958-bangladeste-dukkana-dalan-otomobil-can-aldi-dehset-anlari-kamerada",
    "https://www.haber7.com/guncel/haber/3686957-orgut-semasi-cikarildi-13-isim-ekrem-imamogluna-dogrudan-bagli",
    "https://www.haber7.com/seyahat/haber/3686959-anadolunun-80-hazinesi-unesco-dunya-mirasi-listesine-girmeyi-bekliyor",
-   "https://www.haber7.com/yasam/haber/3686961-market-cekilisinde-togg-kazandi-arayanlarin-dolandirici-oldugunu-sandi"
+   "https://www.haber7.com/yasam/haber/3686961-market-cekilisinde-togg-kazandi-arayanlarin-dolandirici-oldugunu-sandi",
+   "https://www.haber7.com/dunya/haber/3686960-bmde-65-yil-sonra-gelen-kriz-genel-sekreter-secilemedi",
+   "https://spor.haber7.com/basketbol/haber/3686962-euroleaguede-turk-derbisi-besiktas-fenerbahce",
+   "https://www.haber7.com/guncel/haber/3686963-baskin-yapilan-evden-2-top-mermisi-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3686946-para-transferi-yapacaklar-dikkat-iste-2027de-odenecek-yeni-ucretler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/berdan-mardini-davete-oglu-miran-ile-geldi-tipki-babasi-130100609463"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261215/avrupada-muhimmat-yetersizligi-nedeniyle-askeri-tatbikatlar-iptal-edildi-1111039105.html",
    "https://anlatilaninotesi.com.tr/20261215/malezyali-uzmandan-batinin-kuresel-tedarik-zinciri-kontrolune-tepki-brics-ve-kuresel-guney-bu-1111039236.html",
    "https://anlatilaninotesi.com.tr/20261215/motorlu-bisiklet-ve-elektrikli-bisiklet-trafik-sigortasi-primleri-belli-oldu-1111039393.html",
    "https://anlatilaninotesi.com.tr/20261215/benzin-ve-motorine-indirim-geliyor-akaryakit-fiyatlari-ne-kadar-olacak-1111039776.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261222/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza-1111183223.html",
    "https://anlatilaninotesi.com.tr/20261222/yapay-zeka-yalnizligi-azaltiyor-mu-derinlestiriyor-mu-1111183352.html",
    "https://anlatilaninotesi.com.tr/20261222/altinin-dususu-surduruyor-gram-altin-6-bin-tl-altinda-1111183502.html",
-   "https://anlatilaninotesi.com.tr/20261222/eisenkot-netanyahu-gorev-devrinde-irana-saldiri-planindan-soz-etmedi-1111184510.html"
+   "https://anlatilaninotesi.com.tr/20261222/eisenkot-netanyahu-gorev-devrinde-irana-saldiri-planindan-soz-etmedi-1111184510.html",
+   "https://anlatilaninotesi.com.tr/20261222/sgk-basuzmani-isa-karakas-az-calisanla-cok-calisan-arasinda-fark-kalmadi-1111184894.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "istanbul bölge adliye mahkemesi 33 hukuk dairesi",
-  "sakarya 2 icra dairesi müdürlüğü",
-  "diyarbakır 4 sulh hukuk mahkemesi hakimliği",
-  "samsun 7 asliye hukuk mahkemesi",
   "kırıkkale 3 sulh hukuk mahkemesi",
   "afyonkarahisar 2 sulh hukuk mahkemesi",
   "adana yüreğirde motosiklet devrildi 19 yaşındaki 2 genç hayatını kaybetti",
@@ -4420,6 +4416,10 @@
   "berdan mardini davete oğlu miran ile geldi tıpkı babası",
   "eisenkot netanyahu görev devrinde irana saldırı planından söz etmedi",
   "market çekilişinde togg kazandı arayanların dolandırıcı olduğunu sandı",
-  "baskın yapılan evden 2 top mermisi çıktı"
+  "baskın yapılan evden 2 top mermisi çıktı",
+  "para transferi yapacaklar dikkat işte 2027de ödenecek yeni ücretler",
+  "herkes şaşırdı inşaatta yeni malzemenin kaynağı bakın ne çıktı",
+  "evlilikte boşanmaya götüren 5 büyük sebep ülkede hayatta ele alınacak",
+  "sgk başuzmanı isa karakaş az çalışanla çok çalışan arasında fark kalmadı"
  ]
 }
