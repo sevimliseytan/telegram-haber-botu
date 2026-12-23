@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686893-tuzlada-cocugunun-sac-tirasini-begenmeyen-baba-kuafor-calisanlarina-baltayla-saldirdi",
    "https://www.haber7.com/guncel/haber/3686894-son-dakika-konyada-alti-katli-bina-coktu-cok-sayida-ekip-sevk-edildi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686045-bagcilar-belediye-baskanligi",
    "https://www.haber7.com/guncel/haber/3686895-beton-agirliklar-dairelere-girdi-vincin-binanin-uzerine-devrildigi-anlar-kamerada",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687335-konyada-coken-binada-yurek-burkan-detay-evlerini-gormeye-gitmislerdi",
    "https://www.haber7.com/guncel/haber/3687337-konyada-coken-binada-olen-kadin-guclendirme-calismasi-yapilan-evine-bakmaya-gitmis",
    "https://www.haber7.com/guncel/haber/3687336-urkuten-aciklama-geldi-yogun-bakimlar-yuzde-100-dolu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687338-kamu-gorevlilerinin-borsa-islemlerine-kisitlama-teklif-meclise-sunulacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687338-kamu-gorevlilerinin-borsa-islemlerine-kisitlama-teklif-meclise-sunulacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687331-paribuya-siber-saldiri-ceo-dogruladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/oyuncu-ozgur-cevik-in-emekli-polis-memuru-annesi-son-yolculuguna-ugurlaniyor-130100609550"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-karadenizde-ukraynaya-askeri-yuk-tasiyan-gemi-vuruldu-1111074606.html",
    "https://anlatilaninotesi.com.tr/20261216/israil-ordusu-guney-suriyedeki-bir-bm-tesisine-ates-acti-israil-basinina-gore-can-kayiplari-var-1111074978.html",
    "https://anlatilaninotesi.com.tr/20261216/merkel-merzin-ukrayna-politikasini-basarisizlik-olarak-nitelendiriyor-1111075152.html",
    "https://anlatilaninotesi.com.tr/20261216/almanyanin-gaz-depolari-bosaliyor-2011den-bu-yana-en-dusuk-seviye-1111074786.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/eski-milli-futbolcu-caner-erkinin-aci-gunu-hep-seni-cok-seviyorum-sarisinim-diyerek-veda-etti--1111218045.html",
    "https://anlatilaninotesi.com.tr/20261223/oteki-ukrayna-lideri-medvedcuk-iskandinav-ulkeleri-ukrayna-icin-askeri-uzay-kuruyor-amac-abdye-1111218246.html",
    "https://anlatilaninotesi.com.tr/20261223/rusya-savunma-bakanligi-ukrayna-ordusu-son-bir-gunde-1030-asker-kaybetti-1111218392.html",
-   "https://anlatilaninotesi.com.tr/20261223/turkiyeden-kacirilan-yedi-iznik-cinisi-topraklarina-geri-donuyor-1111219048.html"
+   "https://anlatilaninotesi.com.tr/20261223/turkiyeden-kacirilan-yedi-iznik-cinisi-topraklarina-geri-donuyor-1111219048.html",
+   "https://anlatilaninotesi.com.tr/20261223/kenyada-ebola-salgini-sona-erdi-42-gundur-yeni-vaka-gorulmedi-1111219223.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2924,12 +2924,6 @@
   ]
  },
  "recent_titles": [
-  "abdli emekli albay macgregor israilin türkiyeye saldırması için aptal olması lazım",
-  "vanda sismik boşluk mercek altında yıkıcı deprem potansiyeline dikkat çekildi",
-  "bakan ersoy duyurdu 555 yıllık hat sanatı mirası dijital dünyada buluştu",
-  "bitcoin yatırımcısına kötü haber 200 bin dolarlık tahmin 100 bin dolara indirildi",
-  "kredi kartı borcu olan herkesi ilgilendiriyor yapılandırmada bu hatayı yapan yandı",
-  "6g masasında türk imzası turkcell 222 dokümanın üçte birinde lider oldu",
   "son dakika resmen açıklandı beşiktaş borca battı",
   "odun toplamak için gitti uçurumdan düşüp öldü",
   "cemre baysel peş peşe paylaştı doğal güzel",
@@ -4423,6 +4417,12 @@
   "61 sonrası ümit özattan nene göndermesi daha çok 12 yıl beklersiniz",
   "siirtte 8 araçlı zincirleme kazanın görüntüleri ortaya çıktı",
   "eisenkottan dikkat çeken iran çıkışı bunu yapmak mümkün değil",
-  "oyuncu özgür çevikin emekli polis memuru annesi son yolculuğuna uğurlanıyor"
+  "oyuncu özgür çevikin emekli polis memuru annesi son yolculuğuna uğurlanıyor",
+  "paribuya siber saldırı ceo doğruladı",
+  "kabus geri döndü tehlike büyüyor ürküten açıklama yoğun bakımlar yüzde 100 dolu",
+  "13 yaşındaki güneşten acı haber",
+  "fetöde kanlı bıçaklı kavga firar isimleri birbirine girdi hakaretler hava uçuştu",
+  "trabzonspordan geçen sezona benzer performans",
+  "kenyada ebola salgını sona erdi 42 gündür yeni vaka görülmedi"
  ]
 }
