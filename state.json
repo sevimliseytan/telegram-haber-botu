@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3686873-1-lig-ekibi-secim-cagrisi-yapmisti-tffden-olaganustu-toplanti-karari",
-   "https://spor.haber7.com/futbol/haber/3686873-tffde-kritik-gun-yarin-olaganustu-toplanti-karari-aciklandi",
-   "https://www.haber7.com/guncel/haber/3686859-dem-parti-imrali-heyeti-tbmm-baskani-kurtulmus-ve-ak-parti-grubuyla-gorustu",
-   "https://www.haber7.com/guncel/haber/3686874-sanliurfada-cok-sayida-uzun-namlulu-silah-ele-gecirildi",
    "https://www.haber7.com/dunya/haber/3686875-israil-hapishanelerinde-68-yasindaki-filistinli-esir-rizik-er-rucuba-iskence-edildi",
    "https://spor.haber7.com/besiktas/haber/3686876-filistine-destek-uefayi-cildirtti-besiktasa-skandal-ceza-iddiasi",
    "https://www.haber7.com/3sayfa/haber/3686877-sanliurfada-cok-sayida-uzun-namlulu-silah-ele-gecirildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3687312-marmarada-korku-dolu-anlar-seyir-halindeki-gemiden-denize-dustu",
    "https://www.haber7.com/siyaset/haber/3687313-cumhurbaskani-erdogandan-onemli-aciklamalar",
    "https://www.haber7.com/dunya/haber/3687314-eisenkot-turkiye-sorusuna-ilk-kez-yanit-verdi-cikarimiza-degil",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687315-cumhurbaskani-erdogan-asgari-ucret-milletimize-hayirli-olsun"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687315-cumhurbaskani-erdogan-asgari-ucret-milletimize-hayirli-olsun",
+   "https://spor.haber7.com/spor/haber/3687316-gunun-mac-takvimi-galatasaray-kupada-sahne-aliyor",
+   "https://www.haber7.com/guncel/haber/3687318-yeni-partinin-terorsuz-turkiye-kararina-vatandas-ne-diyor-carpici-anket",
+   "https://www.haber7.com/dunya/haber/3687317-israilin-yeni-kabusu-derinlerden-geldi-sessiz-suru",
+   "https://www.haber7.com/kultur/haber/3687319-tyb-istanbulda-gurbuz-azak-paneli-gerceklestirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/gunesli-gunler-2-bolum-fragmani-konu-klise-sikar-130100609544"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/umit-ozat-teknik-direktorluge-geri-dondu-takimi-ve-sozlesme-detaylari-belli-oldu-1111073425.html",
    "https://anlatilaninotesi.com.tr/20261216/ogretmenleri-tasiyan-minibus-sarampole-devrildi-cok-sayida-yarali-var-1111073968.html",
    "https://anlatilaninotesi.com.tr/20261216/altin-iki-haftanin-en-dusuk-seviyesine-indi-gram-altin-6-bin-liranin-altini-gordu-1111074258.html",
    "https://anlatilaninotesi.com.tr/20261216/balik-tavuk-kirmizi-et-hangisi-depresyon-riskini-azaltabilir-1111071516.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/bati-basini-uzayda-yeni-sputnik-ani-cin-yorungeden-fuze-firlatti-abd-geride-kaldi-1111215432.html",
    "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogan-butce-gorusmeleri-sorunsuz-gecti-1111215857.html",
    "https://anlatilaninotesi.com.tr/20261223/yapay-zeka-kiyameti-senaryosunda-turkiye-en-riskli-4-ulke-oldu-1111216443.html",
-   "https://anlatilaninotesi.com.tr/20261223/bakan-gurlekten-tayfun-kahraman-aciklamasi-ihlal-kararinin-geregi-yerine-getirilmis-oldu-1111217515.html"
+   "https://anlatilaninotesi.com.tr/20261223/bakan-gurlekten-tayfun-kahraman-aciklamasi-ihlal-kararinin-geregi-yerine-getirilmis-oldu-1111217515.html",
+   "https://anlatilaninotesi.com.tr/20261223/abd-panama-bayrakli-gemiyi-vurdu-goruntulerini-yayinladi-1111217679.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2924,8 +2924,6 @@
   ]
  },
  "recent_titles": [
-  "türk ve arap kültürleri istanbul üniversitesindeki festivalde bir araya geldi",
-  "googleda deprem üç yıllık yönetici aldatmacalarını gizliyor diyerek kaçtı",
   "son 24 saatte her şey değişti napolinin şampiyon stoperi adım adım beşiktaşa",
   "samsunun saklı cenneti beyaza büründü 1020 rakımda kartpostallık manzara",
   "taksilerde sistem değişiyor artık yolculardan alınmayacak tarih belli oldu",
@@ -4423,6 +4421,8 @@
   "günün maç takvimi galatasaray kupada sahne alıyor",
   "yeni partinin terörsüz türkiye kararına vatandaş ne diyor çarpıcı anket",
   "israilin yeni kâbusu derinlerden geldi sessiz sürü",
-  "bakan gürlekten tayfun kahraman açıklaması ihlal kararının gereği yerine getirilmiş oldu"
+  "bakan gürlekten tayfun kahraman açıklaması ihlal kararının gereği yerine getirilmiş oldu",
+  "tyb istanbulda gürbüz azak paneli gerçekleştirildi",
+  "abd panama bayraklı gemiyi vurdu görüntülerini yayınladı"
  ]
 }
