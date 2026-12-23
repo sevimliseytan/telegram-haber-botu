@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/saglik/haber/3686904-turk-mucidin-yeni-projesiyle-ekranlar-artik-gozunuze-uyum-saglayacak",
    "https://www.haber7.com/3sayfa/haber/3686905-ambarli-limaninda-55-milyon-liralik-kacak-sigara-ele-gecirildi",
    "https://www.haber7.com/3sayfa/haber/3686906-mardinde-metruk-binadaki-cadirda-sandalye-uzerinde-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3686894-konyada-alti-katli-bina-coktu-enkazdan-aci-haber-geldi-pes-pese-aciklamalar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687335-guclendirme-nedeniyle-15-aydir-evde-degillerdi-dondukleri-gun-enkaz-altinda-kaldilar",
    "https://ekonomi.haber7.com/ekonomi/haber/3687346-2027-yilinda-beste-ust-sinir-yukselecek-devlet-katkisi-ne-kadar-olacak",
    "https://spor.haber7.com/besiktas/haber/3687347-anis-hadj-moussada-firsat-besiktasin-ayagina-geldi",
-   "https://www.haber7.com/dunya/haber/3687348-israil-cumhurbaskani-herzogtan-hiristiyanlara-savas-mesaji"
+   "https://www.haber7.com/dunya/haber/3687348-israil-cumhurbaskani-herzogtan-hiristiyanlara-savas-mesaji",
+   "https://www.haber7.com/guncel/haber/3687349-rtuk-baskani-danis-gazzede-sehit-edilen-283-gazetecinin-tanikligi-unutulmayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/cagri-hakan-balta-formasini-cikarip-annesine-hediye-etti-sosyal-medya-onlari-konusuyor-130100609553"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/israil-ordusu-guney-suriyedeki-bir-bm-tesisine-ates-acti-israil-basinina-gore-can-kayiplari-var-1111074978.html",
    "https://anlatilaninotesi.com.tr/20261216/merkel-merzin-ukrayna-politikasini-basarisizlik-olarak-nitelendiriyor-1111075152.html",
    "https://anlatilaninotesi.com.tr/20261216/almanyanin-gaz-depolari-bosaliyor-2011den-bu-yana-en-dusuk-seviye-1111074786.html",
    "https://anlatilaninotesi.com.tr/20261216/icisleri-bakan-yardimcisi-yigitbasi-kadesten-yapilan-ihbara-ortalama-ulasma-suresi-6-7-dakika-1111075596.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/oteki-ukrayna-lideri-medvedcuk-iskandinav-ulkeleri-ukrayna-icin-askeri-uzay-kuruyor-amac-abdye-1111218246.html",
    "https://anlatilaninotesi.com.tr/20261223/rusya-savunma-bakanligi-ukrayna-ordusu-son-bir-gunde-1030-asker-kaybetti-1111218392.html",
    "https://anlatilaninotesi.com.tr/20261223/turkiyeden-kacirilan-yedi-iznik-cinisi-topraklarina-geri-donuyor-1111219048.html",
-   "https://anlatilaninotesi.com.tr/20261223/kenyada-ebola-salgini-sona-erdi-42-gundur-yeni-vaka-gorulmedi-1111219223.html"
+   "https://anlatilaninotesi.com.tr/20261223/kenyada-ebola-salgini-sona-erdi-42-gundur-yeni-vaka-gorulmedi-1111219223.html",
+   "https://anlatilaninotesi.com.tr/20261223/unlu-komedyen-sahan-gokbakar-25-ayda-17-kilo-verdi-nasil-zayifladigini-anlatti-1111219491.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2925,8 +2925,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaşta hedef büyüdü serdal adalı avrupa için tarih verdi",
-  "gazzede donduran kabus 1 aylık bebek can verdi",
   "150 yıllık anayasal birikim yeni anayasa çalışmalarına ışık tutacak",
   "roketsandan küresel gövde gösterisi 100den fazla ülkeye ihracat 3 bin tedarikçi",
   "serdal adalıdan rakiplere ve hakemlere dikkat çeken mesaj ligin tepesinde olabilirdik",
@@ -4424,6 +4422,8 @@
   "2027 yılında beste üst sınır yükselecek devlet katkısı ne kadar olacak",
   "anis hadj moussada fırsat beşiktaşın ayağına geldi",
   "israil cumhurbaşkanı herzogtan hıristiyanlara savaş mesajı",
-  "çağrı hakan balta formasını çıkarıp annesine hediye etti sosyal medya onları konuşuyor"
+  "çağrı hakan balta formasını çıkarıp annesine hediye etti sosyal medya onları konuşuyor",
+  "rtük başkanı daniş gazzede şehit edilen 283 gazetecinin tanıklığı unutulmayacak",
+  "ünlü komedyen şahan gökbakar 25 ayda 17 kilo verdi nasıl zayıfladığını anlattı"
  ]
 }
