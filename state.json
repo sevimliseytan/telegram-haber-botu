@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686806-konyada-dehset-7-yasindaki-cocuga-kopek-saldirdi-40-metre-surukledi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686810-palamut-bollugu-hamsiyi-vurdu-hamsi-sezonu-baslamadan-bitti",
-   "https://www.haber7.com/bursa/3686809-bursa-buyuksehir-asker-harcligi-ve-evlilik-destegi-odemelerini-yapti",
-   "https://www.haber7.com/guncel/haber/3686811-son-depremler-vanda-54-buyuklugunde-deprem-cevre-illerden-de-hissedildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686812-iea-baskani-biroldan-dunyaya-2027-uyarisi",
-   "https://www.haber7.com/ulkede-bugun/haber/3686814-sehit-askerin-dugunu-icin-tutulan-salonda-vefa-sofrasi-kuruldu",
-   "https://www.haber7.com/guncel/haber/3686813-tansu-cillerin-son-goruntusu-dikkat-cekti-erdoganla-boyle-selamlasti",
    "https://ekonomi.haber7.com/ekonomi/haber/3686815-rusyanin-altin-maden-rezervlerinin-bu-yil-5182-ton-arttigi-aciklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686815-altin-rezervinde-kuresel-yaris-kizisti-turkiye-aralik-ayi-tahminiyle-listeye-girdi",
    "https://spor.haber7.com/futbol/haber/3686816-ezeli-rakipler-filistin-icin-birlesiyor-dort-buyuklerin-yildizlari-ayni-takimda",
@@ -1391,7 +1384,14 @@
    "https://www.haber7.com/3sayfa/haber/3687250-kayseride-sah-damarina-baski-uygulanan-ogrenci-kismi-felc-gecirdi-iddiasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687251-2027-yili-cevre-cezalari-belli-oldu",
    "https://www.haber7.com/seyahat/haber/3687252-2-bin-yillik-roma-hamaminda-dijital-arkeoloji-donemi",
-   "https://spor.haber7.com/besiktas/haber/3687255-arda-turanin-vazgecemedigi-yildiz-besiktasin-radarinda-45-milyon-euro-detayi-sasirtti"
+   "https://spor.haber7.com/besiktas/haber/3687255-arda-turanin-vazgecemedigi-yildiz-besiktasin-radarinda-45-milyon-euro-detayi-sasirtti",
+   "https://www.haber7.com/dunya/haber/3687254-cinde-20-metreden-asagi-cakilan-elektrikli-otomobil-alev-aldi-surucu-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687253-merkez-bankasi-acikladi-vatandasin-enflasyon-beklentisi-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3687256-konyada-4-kisinin-hayatini-kaybettigi-kazada-aci-detay-yogun-bakimdaki-anneleri-icin",
+   "https://www.haber7.com/dunya/haber/3687257-turk-pilotlardan-ingiltere-semalarinda-tarihi-ucus",
+   "https://www.haber7.com/dunya/haber/3687259-kalp-masaji-yaparken-bayilan-doktor-ayildiktan-sonra-mudahaleye-devam-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687258-vpn-dahi-kurtarmayacak-sosyal-medyada-cocuklar-icin-geri-sayim",
+   "https://www.haber7.com/dunya/haber/3687260-ikinci-pandemi-yolda-mi-cinin-urumci-kentinde-mers-cov-vakalari-tespit-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/gulsen-sahneye-bu-kombinle-cikti-sosyal-medya-ikiye-bolundu-130100609511"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/turkiye-kubadan-elini-ayagini-cekti-surgun-iddialari-reddedilmeliydi-1111067746.html",
    "https://anlatilaninotesi.com.tr/20261216/siyasi-partilere-hazine-yardiminda-yuzde-44-artis-1111067980.html",
    "https://anlatilaninotesi.com.tr/20261216/arca-corum-fkda-burak-yilmaz-ile-yollar-ayrildi-1111068387.html",
    "https://anlatilaninotesi.com.tr/20261216/hrant-dink-cinayetiyle-ilgili-yeni-iddia-ogun-samast-cinayeti-tek-basina-islemedi-1111068780.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/cevre-cezalarinin-yeni-oranlari-belli-oldu-sokaga-cop-atana-egzoz-olcumu-olmayana-kotu-haber-1111210736.html",
    "https://anlatilaninotesi.com.tr/20261223/2027-yediemin-otopark-ucretleri-belli-oldu-odemeler-ne-kadar-oldu-1111211017.html",
    "https://anlatilaninotesi.com.tr/20261223/rus-ordusu-baskent-kievi-vurdu-1111211685.html",
-   "https://anlatilaninotesi.com.tr/20261223/turizm-ve-sinemaya-iliskin-duzenlemeler-komisyondan-gecti-harcirah-isletme-belgesi-ve-sinema-karari-1111211378.html"
+   "https://anlatilaninotesi.com.tr/20261223/turizm-ve-sinemaya-iliskin-duzenlemeler-komisyondan-gecti-harcirah-isletme-belgesi-ve-sinema-karari-1111211378.html",
+   "https://anlatilaninotesi.com.tr/20261223/gribal-vakalar-yogun-bakimlari-doldurdu-uzmanindan-ilk-48-saat-uyarisi-1111212538.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "uşak 1 sulh hukuk satış memurluğu",
-  "ağrı icra dairesi müdürlüğü",
-  "istanbul 16 asliye hukuk mahkemesi",
   "istanbul 11 tüketici mahkemesi hakimliği",
   "keşan aile mahkemesi hakimliği",
   "sakarya sulh hukuk mahkemesi",
@@ -4420,6 +4417,9 @@
   "konyada 4 kişinin hayatını kaybettiği kazada acı detay yoğun bakımdaki anneleri için",
   "türk pilotlardan ingiltere semalarında tarihi uçuş",
   "kalp masajı yaparken bayılan doktor ayıldıktan sonra müdahaleye devam etti",
-  "vpn dahi kurtarmayacak sosyal medyada çocuklar için geri sayım"
+  "vpn dahi kurtarmayacak sosyal medyada çocuklar için geri sayım",
+  "ikinci pandemi yolda mı çinin urumçi kentinde merscov vakaları tespit edildi",
+  "grip sandı ölümün kıyısından döndü 10 gün sonra gerçek ortaya çıktı",
+  "gribal vakalar yoğun bakımları doldurdu uzmanından ilk 48 saat uyarısı"
  ]
 }
