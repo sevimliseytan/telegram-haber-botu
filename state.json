@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686827-the-economist-yazdi-2026nin-en-iyi-performans-gosteren-ulkeleri-hangileri-oldu",
-   "https://www.haber7.com/guncel/haber/3686811-son-depremler-vanda-54-buyuklugunde-deprem-hasarin-bilancosu-aciklandi",
-   "https://www.haber7.com/guncel/haber/3686828-89-yil-hapis-cezasi-ile-aranan-sahis-gozcu-ile-yakalandi",
    "https://www.haber7.com/guncel/haber/3686829-sisli-belediyesi-duyurdu-3-zabita-aciga-alindi",
    "https://www.haber7.com/siyaset/haber/3686830-kabine-erdogan-baskanliginda-toplandi",
    "https://www.haber7.com/guncel/haber/3686831-numan-kurtulmustan-vahdettin-han-elestirilere-sert-cevap-milli-tarih-suurundan-yoksunlar",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3687265-arjantin-devlet-baskani-milei-meclis-balkonuna-cikip-aglama-taklidi-yapti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687267-440-bin-liraya-arsa-firsati-sgk-27-ilde-229-gayrimenkulu-satisa-cikariyor",
    "https://www.haber7.com/guncel/haber/3687239-imamoglunun-casusluk-davasi-basladi-merdan-yanardag-hakkinda-ev-hapsi-talebi",
-   "https://www.haber7.com/guncel/haber/3687269-ege-denizinde-deprem-izmirde-de-hissedildi"
+   "https://www.haber7.com/guncel/haber/3687269-ege-denizinde-deprem-izmirde-de-hissedildi",
+   "https://www.haber7.com/guncel/haber/3687268-kis-aylarinin-sessiz-tehlikesi-uyurken-hayattan-kopariyor",
+   "https://www.haber7.com/dunya/haber/3687270-israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi",
+   "https://www.haber7.com/guncel/haber/3687272-13-yil-onceki-cinayette-soke-eden-detay-5-parmak-izi-ele-verdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/eylul-tumbar-ile-enes-kocak-ayrildi-buyuk-ask-bitti-130100607486",
    "https://www.mynet.com/magazin/emre-kinay-ve-emine-un-un-kizi-duru-guzelligiyle-buyuledi-annesinin-kizi-130100607483",
    "https://www.mynet.com/magazin/derya-ulug-10-yillik-askiyla-evleniyor-kinayi-yakti-130100607480",
    "https://www.mynet.com/magazin/avatar-atakan-in-evinin-yakinlarinda-aslan-panigi-aramizda-150-200-metre-var-130100607474",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/julide-kural-isyan-etti-1-liralik-tazminat-istedi-130100609514",
    "https://www.mynet.com/magazin/kanye-west-ve-bianca-censori-nikah-tazeledi-seffaf-gelinlik-kombini-dikkat-cekti-130100609517",
    "https://www.mynet.com/magazin/deniz-baysal-zor-gunler-geciriyor-annesinin-tedavisi-icin-bagis-cagrisi-130100609520",
-   "https://www.mynet.com/magazin/gulsen-sahneye-bu-kombinle-cikti-sosyal-medya-ikiye-bolundu-130100609511"
+   "https://www.mynet.com/magazin/gulsen-sahneye-bu-kombinle-cikti-sosyal-medya-ikiye-bolundu-130100609511",
+   "https://www.mynet.com/magazin/sevdigim-sensin-final-fragmani-geldi-hik-ye-yarim-kaldi-130100609523"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261216/hrant-dink-cinayetiyle-ilgili-yeni-iddia-ogun-samast-cinayeti-tek-basina-islemedi-1111068780.html",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "camiyi korurken şehit olmuştu david alstonun hac yolculuğu ortaya çıktı",
-  "trump abd askerlerini güney koreden çekmekle tehdit etti",
-  "başbakan zeydiden net talimat silahlı gruplara yer yok",
-  "seccade yakma görüntüleri gündem olmuştu şüpheli gözaltında",
-  "abdde su borusunun patlaması sonucu dev obruk oluştu 4 bina tahliye edildi",
   "eski itc başkanı hasan turanın oğlu araçta ölü bulundu",
   "yunanistandan üç ülkeye küstah istek türkiyeye satmayın",
   "isveçte eksi 14 derecede gazze için yürüdüler",
@@ -4420,6 +4415,11 @@
   "ege denizinde deprem izmirde de hissedildi",
   "kış aylarının sessiz tehlikesi uyurken hayattan koparıyor",
   "israil başbakanı eisenkot suriye konusunda diyalog kurmayı kabul ettiklerini açıkladı",
-  "okul saldırısında kızını kaybeden gülden ağaoğlu yavrularımız için emsal bir karar istiyoruz"
+  "okul saldırısında kızını kaybeden gülden ağaoğlu yavrularımız için emsal bir karar istiyoruz",
+  "13 yıl önceki cinayette şoke eden detay 5 parmak izi ele verdi",
+  "bakırköydeki çifte cinayette 5 tutuklama",
+  "sarıçam ormanları arasında kristal kar keyfi kar kalınlığı 90 santimetreye ulaştı",
+  "güven endeksi inşaat ve hizmet sektöründe arttı perakende ticarette azaldı",
+  "sevdiğim sensin final fragmanı geldi hikâye yarım kaldı"
  ]
 }
