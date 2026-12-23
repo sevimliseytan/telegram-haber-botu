@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3686840-misir-firavunlarinin-kis-vurusu-dedigi-olay-gerceklesti-turistler-gormek-icin-akin-etti",
-   "https://www.haber7.com/otomobil/haber/3686841-ali-koctan-aciklama-30-40-seneyi-ilgilendiriyor-elimizden-geleni-yapmaliyiz",
-   "https://www.haber7.com/teknoloji/haber/3686842-selcuk-bayraktar-duyurdu-kizilelma-sayisi-5e-yukseliyor",
    "https://www.haber7.com/siyaset/haber/3686843-cumhurbaskani-erdogan-omer-halisdemirin-kizi-ve-damadini-kabul-etti",
    "https://www.haber7.com/bursa/3686846-bursada-kiz-meselesi-21-yasindaki-sedati-canindan-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3686845-yilbasinda-kaplica-tatili-yapmak-isteyenlere-uyari-yalova-termalde-yer-kalmadi",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/galatasaray/haber/3687275-endrick-transferinde-buyuk-yaris-galatasarayin-real-madride-teklifi-ortaya-cikti",
    "https://spor.haber7.com/basketbol/haber/3687276-nbade-quickleynin-40-sayisi-raptorsa-galibiyet-icin-yetmedi",
    "https://www.haber7.com/dunya/haber/3687277-avrupa-ulkesinde-kitlik-korkusu-karneyle-gida-dagitma-plani-yaptilar",
-   "https://www.haber7.com/dunya/haber/3687149-pakistanin-duyurusundan-sonra-bolgede-sicak-saatler"
+   "https://www.haber7.com/dunya/haber/3687149-pakistanin-duyurusundan-sonra-bolgede-sicak-saatler",
+   "https://www.haber7.com/dunya/haber/3687278-maden-saldirisi-sonrasi-tansiyon-yukseldi-pakistandan-yeni-hava-saldirisi",
+   "https://www.haber7.com/dunya/haber/3687279-komsudan-dis-mudahalelere-kirmizi-cizgi-topragimiz-hesaplasma-sahasi-olamayacak",
+   "https://spor.haber7.com/futbol/haber/3687280-konferans-ligi-yetmedi-uefadan-dorduncu-avrupa-kupasi-hamlesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sevdigim-sensin-final-fragmani-geldi-hik-ye-yarim-kaldi-130100609523"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/abdde-2028-anketi-demokrat-secmenin-cogunlugu-kamala-harrisin-yeniden-aday-olmasina-karsi-1111069154.html",
    "https://anlatilaninotesi.com.tr/20261216/iran-cumhurbaskani-pezeskiyan-abd-gorusmelere-hazir-1111069645.html",
    "https://anlatilaninotesi.com.tr/20261216/pentagon-guantanamo-korfezindeki-usse-yuzlerce-asker-konuslandirmayi-planliyor-1111068689.html",
    "https://anlatilaninotesi.com.tr/20261216/ingilterede-abd-askerlerine-yonelik-suclamalar-onlarca-dosya-amerikan-ordusuna-devredildi-1111066151.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/gribal-vakalar-yogun-bakimlari-doldurdu-uzmanindan-ilk-48-saat-uyarisi-1111212538.html",
    "https://anlatilaninotesi.com.tr/20261223/trumptan-cine-cip-ihracati-kisitlamalarina-supheci-yaklasim-abd-endustrisine-zarar-verebilir-1111212701.html",
    "https://anlatilaninotesi.com.tr/20261223/okul-saldirisinda-kizini-kaybeden-gulden-agaoglu-yavrularimiz-icin-emsal-bir-karar-istiyoruz-1111212914.html",
-   "https://anlatilaninotesi.com.tr/20261223/zaharova-batili-ulkeler-kaliningrad-senaryolariyla-kara-girdap-olusturuyor-halki-depresyona-sokuyor-1111213169.html"
+   "https://anlatilaninotesi.com.tr/20261223/zaharova-batili-ulkeler-kaliningrad-senaryolariyla-kara-girdap-olusturuyor-halki-depresyona-sokuyor-1111213169.html",
+   "https://anlatilaninotesi.com.tr/20261223/istanbula-balkan-sogugu-geliyor-akom-tarih-verdi-kar-yagacak-mi-1111213297.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "yeni harita yayımlandı meteorolojiden kuvvetli rüzgar ve sağanak uyarısı",
-  "çin yaogan sınıfı yer gözlem uydusunu fırlattı",
-  "israilin yıktığı tarihi kemaliye medresesinin duvarı eğitim çadırlarının üzerine çöktü",
   "anthropicin piyasa değeri 2 trilyon doları aştı",
   "eyds bugün yapılacak",
   "araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
@@ -4420,6 +4417,9 @@
   "maden saldırısı sonrası tansiyon yükseldi pakistandan yeni hava saldırısı",
   "pakistanın duyurusundan sonra bölgede sıcak saatler",
   "komşudan dış müdahalelere kırmızı çizgi toprağımız hesaplaşma sahası olamayacak",
-  "zaharova batılı ülkeler kaliningrad senaryolarıyla kara girdap oluşturuyor halkı depresyona sokuyor"
+  "zaharova batılı ülkeler kaliningrad senaryolarıyla kara girdap oluşturuyor halkı depresyona sokuyor",
+  "konferans ligi yetmedi uefadan dördüncü avrupa kupası hamlesi",
+  "istanbulda trafik polisinden hayat kurtaran müdahale",
+  "istanbula balkan soğuğu geliyor akom tarih verdi kar yağacak mı"
  ]
 }
