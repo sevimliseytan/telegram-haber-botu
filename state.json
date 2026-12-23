@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686839-bakan-gurlek-duyurdu-7-faili-mechul-cinayet-daha-aydinlatildi",
    "https://www.haber7.com/seyahat/haber/3686840-misir-firavunlarinin-kis-vurusu-dedigi-olay-gerceklesti-turistler-gormek-icin-akin-etti",
    "https://www.haber7.com/otomobil/haber/3686841-ali-koctan-aciklama-30-40-seneyi-ilgilendiriyor-elimizden-geleni-yapmaliyiz",
    "https://www.haber7.com/teknoloji/haber/3686842-selcuk-bayraktar-duyurdu-kizilelma-sayisi-5e-yukseliyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687273-guven-endeksi-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi",
    "https://spor.haber7.com/galatasaray/haber/3687275-endrick-transferinde-buyuk-yaris-galatasarayin-real-madride-teklifi-ortaya-cikti",
    "https://spor.haber7.com/basketbol/haber/3687276-nbade-quickleynin-40-sayisi-raptorsa-galibiyet-icin-yetmedi",
-   "https://www.haber7.com/dunya/haber/3687277-avrupa-ulkesinde-kitlik-korkusu-karneyle-gida-dagitma-plani-yaptilar"
+   "https://www.haber7.com/dunya/haber/3687277-avrupa-ulkesinde-kitlik-korkusu-karneyle-gida-dagitma-plani-yaptilar",
+   "https://www.haber7.com/dunya/haber/3687149-pakistanin-duyurusundan-sonra-bolgede-sicak-saatler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sevdigim-sensin-final-fragmani-geldi-hik-ye-yarim-kaldi-130100609523"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/hrant-dink-cinayetiyle-ilgili-yeni-iddia-ogun-samast-cinayeti-tek-basina-islemedi-1111068780.html",
    "https://anlatilaninotesi.com.tr/20261216/abdde-2028-anketi-demokrat-secmenin-cogunlugu-kamala-harrisin-yeniden-aday-olmasina-karsi-1111069154.html",
    "https://anlatilaninotesi.com.tr/20261216/iran-cumhurbaskani-pezeskiyan-abd-gorusmelere-hazir-1111069645.html",
    "https://anlatilaninotesi.com.tr/20261216/pentagon-guantanamo-korfezindeki-usse-yuzlerce-asker-konuslandirmayi-planliyor-1111068689.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/turizm-ve-sinemaya-iliskin-duzenlemeler-komisyondan-gecti-harcirah-isletme-belgesi-ve-sinema-karari-1111211378.html",
    "https://anlatilaninotesi.com.tr/20261223/gribal-vakalar-yogun-bakimlari-doldurdu-uzmanindan-ilk-48-saat-uyarisi-1111212538.html",
    "https://anlatilaninotesi.com.tr/20261223/trumptan-cine-cip-ihracati-kisitlamalarina-supheci-yaklasim-abd-endustrisine-zarar-verebilir-1111212701.html",
-   "https://anlatilaninotesi.com.tr/20261223/okul-saldirisinda-kizini-kaybeden-gulden-agaoglu-yavrularimiz-icin-emsal-bir-karar-istiyoruz-1111212914.html"
+   "https://anlatilaninotesi.com.tr/20261223/okul-saldirisinda-kizini-kaybeden-gulden-agaoglu-yavrularimiz-icin-emsal-bir-karar-istiyoruz-1111212914.html",
+   "https://anlatilaninotesi.com.tr/20261223/zaharova-batili-ulkeler-kaliningrad-senaryolariyla-kara-girdap-olusturuyor-halki-depresyona-sokuyor-1111213169.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,9 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda huzur uygulaması 1160 kişi yakalandı",
-  "made in eu abyi böldü türkiyeden karşılık uyarısı  19 aralık 2026 gazete manşetleri",
-  "apnin siyasi kararı abyi böldü kavga in europe  19 aralık 2026 gazete manşetleri",
   "yeni harita yayımlandı meteorolojiden kuvvetli rüzgar ve sağanak uyarısı",
   "çin yaogan sınıfı yer gözlem uydusunu fırlattı",
   "israilin yıktığı tarihi kemaliye medresesinin duvarı eğitim çadırlarının üzerine çöktü",
@@ -4420,6 +4417,9 @@
   "endrick transferinde büyük yarış galatasarayın real madride teklifi ortaya çıktı",
   "nbade quickleynin 40 sayısı raptorsa galibiyet için yetmedi",
   "avrupa ülkesinde kıtlık korkusu karneyle gıda dağıtma planı yaptılar",
-  "maden saldırısı sonrası tansiyon yükseldi pakistandan yeni hava saldırısı"
+  "maden saldırısı sonrası tansiyon yükseldi pakistandan yeni hava saldırısı",
+  "pakistanın duyurusundan sonra bölgede sıcak saatler",
+  "komşudan dış müdahalelere kırmızı çizgi toprağımız hesaplaşma sahası olamayacak",
+  "zaharova batılı ülkeler kaliningrad senaryolarıyla kara girdap oluşturuyor halkı depresyona sokuyor"
  ]
 }
