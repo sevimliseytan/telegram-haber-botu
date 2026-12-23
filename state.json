@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686992-turkiyede-bir-ilk-1-uluslararasi-filistin-filmleri-festivali-basladi",
    "https://www.haber7.com/medya/haber/3686993-kalbim-sana-emanette-gerceklerden-kacilmaz-kazadan-kurtulabilecek-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686994-zara-hm-defacto-ve-maviye-uretim-yapiyordu-turkiyenin-tekstil-devi-iflas-etti",
    "https://www.haber7.com/dunya/haber/3686995-netanyahunun-koltuk-oyunu-boyle-bozuldu-giderayak-savasa-surukleyecekti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687443-altin-fiyatlarinda-son-durum",
    "https://www.haber7.com/3sayfa/haber/3687444-istanbulda-korkunc-olay-2-kisi-olu-bulundu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3687445-arda-kenan-ruyasi-gercek-oluyor-dunya-devi-iki-milli-yildizin-pesinde",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687446-caykur-rizespor-fatih-karagumruk-karsisinda-son-16-biletini-4-golle-aldi"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687446-caykur-rizespor-fatih-karagumruk-karsisinda-son-16-biletini-4-golle-aldi",
+   "https://www.haber7.com/guncel/haber/3687447-tcdd-tasimaciliktan-vatandaslara-bilet-uyarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,8 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/tcmbden-yeni-karar-reeskont-ve-avans-faiz-oranlari-yeniden-belirlendi-1111080642.html",
-   "https://anlatilaninotesi.com.tr/20261217/kar-egitimi-vurdu-6-ilde-okullar-tatil-edildi-1111080830.html",
    "https://anlatilaninotesi.com.tr/20261217/146-bin-euroluk-karinca-949-karinca-yuvasiyla-havalimaninda-yakalandi-1111081529.html",
    "https://anlatilaninotesi.com.tr/20261217/israil-ve-abd-iran-baslikli-gorusme-yapacak-1111081695.html",
    "https://anlatilaninotesi.com.tr/20261217/pakistan-belucistanda-duzenlenen-saldirida-10-kisi-olduruldu-1111081816.html",
@@ -2759,7 +2757,9 @@
    "https://anlatilaninotesi.com.tr/20261223/jeoloji-muhendisi-uyardi-7den-buyuk-bir-deprem-yasayabiliriz-1111226644.html",
    "https://anlatilaninotesi.com.tr/20261223/vali-gul-duyurdu-istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-1111226805.html",
    "https://anlatilaninotesi.com.tr/20261223/rus-gucleri-kiev-ve-bolgesinde-ukrayna-silahli-kuvvetleri-tarafindan-kullanilan-kopruleri-vurdu-1111226981.html",
-   "https://anlatilaninotesi.com.tr/20261223/ispanyadan-eurovision-karari-israil-nedeniyle-boykot-surecek-1111223042.html"
+   "https://anlatilaninotesi.com.tr/20261223/ispanyadan-eurovision-karari-israil-nedeniyle-boykot-surecek-1111223042.html",
+   "https://anlatilaninotesi.com.tr/20261223/ispanyada-helikopter-kazasi-uc-kisi-hayatini-kaybetti-1111226105.html",
+   "https://anlatilaninotesi.com.tr/20261223/el-ninonun-2027de-kuresel-gida-fiyatlarini-artirmasi-bekleniyor-1111226431.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2928,8 +2928,6 @@
   ]
  },
  "recent_titles": [
-  "enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-  "alman siyasetçi frohnmaier merz ukraynada barışın önündeki en büyük engel",
   "ilhan paluttan galibiyet yorumu iyi değiliz",
   "el ninonun etkisiyle atmosferdeki karbondioksit artış hızı son 10 yılın ortalamasının iki katına çıktı",
   "abd kongre üyesi massie yeniden seçilmemem için israil lobisi 30 milyon dolar harcadı",
@@ -4427,6 +4425,8 @@
   "rus güçleri kiev ve bölgesinde ukrayna silahlı kuvvetleri tarafından kullanılan köprüleri vurdu",
   "canı sıkılan yeni anayasa yapamaztbmmnin anayasa yapma yetkisi yoktur",
   "ispanyadan eurovision kararı israil nedeniyle boykot sürecek",
-  "ispanyada helikopter kazası üç kişi hayatını kaybetti"
+  "ispanyada helikopter kazası üç kişi hayatını kaybetti",
+  "tcdd taşımacılıktan vatandaşlara bilet uyarısı",
+  "el ninonun 2027de küresel gıda fiyatlarını artırması bekleniyor"
  ]
 }
