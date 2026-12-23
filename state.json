@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-turk-ise-asgari-ucret-ziyareti-gozler-ucuncu-toplantida",
    "https://ekonomi.haber7.com/ekonomi/haber/3686760-hesabi-oderken-surpriz-ucret-donemi-bitiyor-bakanliktan-kuver-ve-servis-ucreti-uyarisi",
    "https://www.haber7.com/medya/haber/3686761-kalbim-sana-emanette-rajaya-anne-tokadi-hayata-donebilecek-mi",
    "https://www.haber7.com/medya/haber/3686762-bilmezler-ki-kalbimdesinde-cheeninin-oyunu-bozuluyor-askin-baslangici-olabilir-mi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3687199-belgrad-belediye-baskani-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3687200-belediye-baskani-ifsa-etti-yeni-partiye-gecin-baskisi",
    "https://www.haber7.com/dunya/haber/3687201-efsane-sanatci-clint-eastwood-hayatini-kaybetti",
-   "https://www.haber7.com/dunya/haber/3687202-palantirin-kurucu-ortagindan-itiraf-amacimiz-islamla-savasmakti"
+   "https://www.haber7.com/dunya/haber/3687202-palantirin-kurucu-ortagindan-itiraf-amacimiz-islamla-savasmakti",
+   "https://www.haber7.com/dunya/haber/3687203-abdden-yeni-lider-saddam-haftere-destek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,8 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/cihangir-de-1-5-porsiyon-manti-ve-kola-935-tl-cenk-eren-isyan-etti-130100607510",
-   "https://www.mynet.com/magazin/hamal-dizisi-ne-zaman-basliyor-konusu-ne-oyuncu-kadrosu-ve-yayin-tarihi-belli-oldu-130100607393",
    "https://www.mynet.com/magazin/sariyer-de-aslan-alarmi-yasemin-tatlises-yoldan-paylasti-korkuyorum-130100607501",
    "https://www.mynet.com/magazin/defne-samyeli-kizlari-derin-ile-deren-le-poz-verdi-sosyal-medya-onlari-konustu-130100607498",
    "https://www.mynet.com/magazin/esref-ruya-nin-irmak-i-ceren-benderlioglu-setlere-donuyor-yeni-adresi-belli-oldu-130100607495",
@@ -2257,7 +2255,9 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484",
    "https://www.mynet.com/magazin/guller-ve-gunahlar-da-beklenmedik-veda-oya-unustasi-projeden-ayriliyor-130100609493",
    "https://www.mynet.com/magazin/oyuncu-tolga-yuce-yenikoy-de-yol-ortasinda-baygin-halde-bulundu-ayilinca-muhabirlere-tepki-gosterdi-130100609496",
-   "https://www.mynet.com/magazin/buse-terim-hastanelik-oldu-vucudum-pes-etti-130100609499"
+   "https://www.mynet.com/magazin/buse-terim-hastanelik-oldu-vucudum-pes-etti-130100609499",
+   "https://www.mynet.com/magazin/hollywood-un-efsane-ismi-clint-eastwood-96-yasinda-hayatini-kaybetti-130100609508",
+   "https://www.mynet.com/magazin/susuz-yaz-4-bolume-o-sahne-damga-vurdu-mert-ramazan-demir-ve-lizge-comert-e-ovgu-yagdi-130100609505"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261216/kremlin-kushner-ve-witkoffun-moskovaya-gelmesini-simdilik-beklemiyoruz-1111065775.html",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "kasımpaşa  fenerbahçe ilk 11ler belli oldu",
-  "bakan gülerden s400 açıklaması elimizden çıkarmak istiyoruz",
   "10 ayda bin 949 işçi öldü savaşta mıyız",
   "husiler taizin güneyinde 19dan fazla köyü ele geçirdiklerini açıkladı",
   "cumhurbaşkanı erdoğan başkanlığında izmir koordinasyon toplantısı düzenlendi",
@@ -4420,6 +4418,8 @@
   "maradonanın ölüm davasında karar 6 kişiye hapis cezası",
   "oyuncu tolga yüce yeniköyde yol ortasında baygın halde bulundu ayılınca muhabirlere tepki gösterdi",
   "palantirin kurucu ortağından itiraf amacımız islamla savaşmaktı",
-  "buse terim hastanelik oldu vücudum pes etti"
+  "buse terim hastanelik oldu vücudum pes etti",
+  "abdden yeni lider saddam haftere destek",
+  "susuz yaz 4 bölüme o sahne damga vurdu mert ramazan demir ve lizge cömerte övgü yağdı"
  ]
 }
