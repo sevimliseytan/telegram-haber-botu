@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/birinci-lig/haber/3686885-1-ligde-unutulmaz-mac-tam-8-gol-atildi",
-   "https://www.haber7.com/dunya/haber/3686886-ulke-saskina-dondu-abdnin-yapamadigini-turkiye-basardi",
-   "https://spor.haber7.com/birinci-lig/haber/3686887-6-2lik-yenilgi-sonrasi-konustu-hayatimda-boyle-macim-olmadi",
    "https://spor.haber7.com/super-lig/haber/3686888-son-hafta-tum-hesaplar-degisti-super-lig-ve-1-ligde-puan-durumu",
    "https://www.haber7.com/dunya/haber/3686889-putin-son-dakika-duyurdu-rusyadan-tarihi-hamle-resmen-devreye-alindi",
    "https://www.haber7.com/guncel/haber/3686890-turkiyenin-en-uzun-gecesi-sinopta-yasaniyor",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687329-vodafone-yeni-marka-stratejisini-dunya-seninle-soylemiyle-zenginlestiriyor",
    "https://spor.haber7.com/galatasaray/haber/3687328-galatasarayda-flas-ayrilik-kulupten-resmi-aciklama-geldi",
    "https://www.haber7.com/medya/haber/3687330-bilmezler-ki-kalbimdesinde-atharva-evi-terk-ediyor-cheeniyle-kacacak-mi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687331-paribuya-siber-saldiri-ceodan-aciklama-geldi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687331-paribuya-siber-saldiri-ceodan-aciklama-geldi",
+   "https://www.haber7.com/guncel/haber/3687332-yukselen-turkiye-zirvelerinde-gundem-enerjide-tam-bagimsizlik",
+   "https://www.haber7.com/medya/haber/3687333-gelinde-cihan-hanceri-teselli-ediyor-ikiliyi-yeniden-yakinlastiracak-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-borsa-basvurusu-uygun-bulunmadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sahan-gokbakar-2-5-ayda-17-kilo-verdi-son-hali-gundem-oldu-130100609541"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/balikesirin-sindirgi-ilcesinde-4-buyuklugunde-deprem-1111074475.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-karadenizde-ukraynaya-askeri-yuk-tasiyan-gemi-vuruldu-1111074606.html",
    "https://anlatilaninotesi.com.tr/20261216/israil-ordusu-guney-suriyedeki-bir-bm-tesisine-ates-acti-israil-basinina-gore-can-kayiplari-var-1111074978.html",
    "https://anlatilaninotesi.com.tr/20261216/merkel-merzin-ukrayna-politikasini-basarisizlik-olarak-nitelendiriyor-1111075152.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/abd-panama-bayrakli-gemiyi-vurdu-goruntulerini-yayinladi-1111217679.html",
    "https://anlatilaninotesi.com.tr/20261223/eski-milli-futbolcu-caner-erkinin-aci-gunu-hep-seni-cok-seviyorum-sarisinim-diyerek-veda-etti--1111218045.html",
    "https://anlatilaninotesi.com.tr/20261223/oteki-ukrayna-lideri-medvedcuk-iskandinav-ulkeleri-ukrayna-icin-askeri-uzay-kuruyor-amac-abdye-1111218246.html",
-   "https://anlatilaninotesi.com.tr/20261223/rusya-savunma-bakanligi-ukrayna-ordusu-son-bir-gunde-1030-asker-kaybetti-1111218392.html"
+   "https://anlatilaninotesi.com.tr/20261223/rusya-savunma-bakanligi-ukrayna-ordusu-son-bir-gunde-1030-asker-kaybetti-1111218392.html",
+   "https://anlatilaninotesi.com.tr/20261223/turkiyeden-kacirilan-yedi-iznik-cinisi-topraklarina-geri-donuyor-1111219048.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2924,8 +2924,6 @@
   ]
  },
  "recent_titles": [
-  "ömer üründül emre belözoğlunun greenwood tercihine isyan etti nasıl oluyor da",
-  "kadir inanırın serveti merak ediliyor döviz hesapları ve 90 milyon tl detayı",
   "alman cumhurbaşkanlığına türk aday",
   "petrol taşıma maliyetleri 2027de ne olacak",
   "bakın gelin ne istedi mehir talebini duyan damat nikahı terk etti",
@@ -4423,6 +4421,8 @@
   "bilmezler ki kalbimdesinde atharva evi terk ediyor cheeniyle kaçacak mı",
   "paribuya siber saldırı ceodan açıklama geldi",
   "yükselen türkiye zirvelerinde gündem enerjide tam bağımsızlık",
-  "gelinde cihan hançeri teselli ediyor ikiliyi yeniden yakınlaştıracak mı"
+  "gelinde cihan hançeri teselli ediyor ikiliyi yeniden yakınlaştıracak mı",
+  "astor enerjinin borsa başvurusu uygun bulunmadı",
+  "türkiyeden kaçırılan yedi iznik çinisi topraklarına geri dönüyor"
  ]
 }
