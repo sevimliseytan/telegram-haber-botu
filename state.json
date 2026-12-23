@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686889-putin-son-dakika-duyurdu-rusyadan-tarihi-hamle-resmen-devreye-alindi",
-   "https://www.haber7.com/guncel/haber/3686890-turkiyenin-en-uzun-gecesi-sinopta-yasaniyor",
-   "https://www.haber7.com/3sayfa/haber/3686892-8-yasindaki-sumeyyenin-kahreden-olumu",
-   "https://spor.haber7.com/basketbol/haber/3686891-besiktasa-fenerbahce-derbisi-oncesi-3-mujde",
    "https://www.haber7.com/guncel/haber/3686893-tuzlada-cocugunun-sac-tirasini-begenmeyen-baba-kuafor-calisanlarina-baltayla-saldirdi",
    "https://www.haber7.com/guncel/haber/3686894-son-dakika-konyada-alti-katli-bina-coktu-cok-sayida-ekip-sevk-edildi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686045-bagcilar-belediye-baskanligi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3687332-yukselen-turkiye-zirvelerinde-gundem-enerjide-tam-bagimsizlik",
    "https://www.haber7.com/medya/haber/3687333-gelinde-cihan-hanceri-teselli-ediyor-ikiliyi-yeniden-yakinlastiracak-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-borsa-basvurusu-uygun-bulunmadi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-degerlendirme-basvurusu-uygun-bulunmadi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-degerlendirme-basvurusu-uygun-bulunmadi",
+   "https://www.haber7.com/guncel/haber/3687335-konyada-coken-binada-yurek-burkan-detay-evlerini-gormeye-gitmislerdi",
+   "https://www.haber7.com/guncel/haber/3687337-konyada-coken-binada-olen-kadin-guclendirme-calismasi-yapilan-evine-bakmaya-gitmis",
+   "https://www.haber7.com/guncel/haber/3687336-urkuten-aciklama-geldi-yogun-bakimlar-yuzde-100-dolu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687338-kamu-gorevlilerinin-borsa-islemlerine-kisitlama-teklif-meclise-sunulacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/cigdem-batur-un-sultanahmet-camii-ziyareti-gundemdeydi-yasar-ipek-sert-cikti-orasi-bir-ibadethane-130100607468",
    "https://www.mynet.com/magazin/emrah-altintoprak-in-yeni-adresi-belli-oldu-iddiali-diziye-girdi-130100607462",
    "https://www.mynet.com/magazin/demet-o-zdemir-in-roma-pozlari-olay-oldu-begeni-butonu-coktu-130100607459",
    "https://www.mynet.com/magazin/haysiyet-11-bolum-2-fragman-izle-final-dogru-karar-130100607453",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/22-aralik-reyting-sonuclari-aciklandi-susuz-yaz-12-99-reytingle-rekor-kirdi-130100609538",
    "https://www.mynet.com/magazin/gunesli-gunler-2-bolum-fragmani-konu-klise-sikar-130100609544",
    "https://www.mynet.com/magazin/avengers-doomsday-yildizi-anthony-mackie-den-tepki-ceken-sozler-oyuncular-artik-sadece-5-7-milyon-dolar-kazaniyor-130100609547",
-   "https://www.mynet.com/magazin/sahan-gokbakar-2-5-ayda-17-kilo-verdi-son-hali-gundem-oldu-130100609541"
+   "https://www.mynet.com/magazin/sahan-gokbakar-2-5-ayda-17-kilo-verdi-son-hali-gundem-oldu-130100609541",
+   "https://www.mynet.com/magazin/oyuncu-ozgur-cevik-in-emekli-polis-memuru-annesi-son-yolculuguna-ugurlaniyor-130100609550"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-karadenizde-ukraynaya-askeri-yuk-tasiyan-gemi-vuruldu-1111074606.html",
@@ -2924,11 +2924,6 @@
   ]
  },
  "recent_titles": [
-  "turistik doğu ekspresi seferleri başlıyor 20262027 kış sezonunun tarihi belli oldu",
-  "bakan çiftçi 2 bin 763 kontrol noktası kapatıldı",
-  "plastik poşet satış fiyatı 1 lira 30 kuruş olarak güncellendi",
-  "galatasarayda şok ayrılık işıl alben dönemi sona erdi",
-  "şehit öğretmenin doktor kardeşinden şehit annesine duygulandıran not",
   "abdli emekli albay macgregor israilin türkiyeye saldırması için aptal olması lazım",
   "vanda sismik boşluk mercek altında yıkıcı deprem potansiyeline dikkat çekildi",
   "bakan ersoy duyurdu 555 yıllık hat sanatı mirası dijital dünyada buluştu",
@@ -4423,6 +4418,11 @@
   "astor enerjinin değerlendirme başvurusu uygun bulunmadı",
   "konyada çöken binada yürek burkan detay evlerini görmeye gitmişlerdi",
   "konyada çöken binada ölen kadın güçlendirme çalışması yapılan evine bakmaya gitmiş",
-  "ürküten açıklama geldi yoğun bakımlar yüzde 100 dolu"
+  "ürküten açıklama geldi yoğun bakımlar yüzde 100 dolu",
+  "kamu görevlilerinin borsa işlemlerine kısıtlama teklif meclise sunulacak",
+  "61 sonrası ümit özattan nene göndermesi daha çok 12 yıl beklersiniz",
+  "siirtte 8 araçlı zincirleme kazanın görüntüleri ortaya çıktı",
+  "eisenkottan dikkat çeken iran çıkışı bunu yapmak mümkün değil",
+  "oyuncu özgür çevikin emekli polis memuru annesi son yolculuğuna uğurlanıyor"
  ]
 }
