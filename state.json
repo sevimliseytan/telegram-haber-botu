@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3686855-iki-boksorun-nakavt-oldugu-anlarda-hakem-sasti-kaldi",
-   "https://www.haber7.com/guncel/haber/3686856-ahmet-turk-kilicdarogluna-yaptigini-ozgur-ozele-yapmadi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3686857-1974ten-2026ya-52-yil-sonra-ayni-senaryo",
    "https://ekonomi.haber7.com/ekonomi/haber/3686858-volkswagende-ocak-ayinda-grev-yolu-acildi",
    "https://www.haber7.com/guncel/haber/3686859-dem-parti-imrali-heyeti-tbmm-baskani-kurtulmusla-gorustu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686857-1974ten-2026ya-52-yil-sonra-ayni-senaryo-iki-devin-biri-zirvede-biri-dipte",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3687288-kolombiyada-motosikletli-duvara-carpip-firladi-ayni-evde-ucuncu-kaza",
    "https://www.haber7.com/guncel/haber/3687287-turk-ve-kosovali-ogrenciler-mehmet-akif-ersoyun-kabrini-ziyaret-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687289-turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclendiriyor",
-   "https://www.haber7.com/guncel/haber/3687290-tek-tup-kanla-50den-fazla-kanser-turu-tespit-edilebilecek-iste-galleri-testinin-sirri"
+   "https://www.haber7.com/guncel/haber/3687290-tek-tup-kanla-50den-fazla-kanser-turu-tespit-edilebilecek-iste-galleri-testinin-sirri",
+   "https://www.haber7.com/saglik/haber/3687290-tek-tup-kanla-50den-fazla-kanser-turu-tespit-edilebilecek-iste-galleri-testinin-sirri",
+   "https://www.haber7.com/guncel/haber/3687291-imamoglu-suc-orgutunun-rusvet-agi-desifre-edildi-avm-icin-5-milyon-dolar-rusvet",
+   "https://www.haber7.com/guncel/haber/3687292-turk-diplomasi-tarihi-sergisi-ziyarete-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/22-aralik-reyting-sonuclari-aciklandi-susuz-yaz-12-99-reytingle-rekor-kirdi-130100609538"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/malatya-depreminin-ardindan-osman-bektastan-sismik-bosluk-uyarisi-7lik-deprem-uretebilir-1111070584.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-ve-ukrayna-en-kapsamli-esir-takasinin-ikinci-asamasini-tamamladi-1111070746.html",
    "https://anlatilaninotesi.com.tr/20261216/avrupada-dogal-gaz-faturalari-yukseliyor-2027de-yeni-rekor-bekleniyor-1111069400.html",
    "https://anlatilaninotesi.com.tr/20261216/anthropicin-kurucu-ortagindan-uyari-duzenlemeler-olmazsa-yapay-zekanin-kontrolu-kaybedilebilir-1111071085.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/julide-kuraldan-levent-inanira-1-liralik-tazminat-davasi-yasimi-yasayamiyorum--1111213521.html",
    "https://anlatilaninotesi.com.tr/20261223/konyadaki-coken-binada-can-kaybi-3e-yukseldi-1111213743.html",
    "https://anlatilaninotesi.com.tr/20261223/bati-turkiyeye-kara-merkezli-roller-biciyor-1111213866.html",
-   "https://anlatilaninotesi.com.tr/20261223/benzine-zam-geliyor-akaryakit-fiyatlari-yeniden-degisecek-1111214026.html"
+   "https://anlatilaninotesi.com.tr/20261223/benzine-zam-geliyor-akaryakit-fiyatlari-yeniden-degisecek-1111214026.html",
+   "https://anlatilaninotesi.com.tr/20261223/sgk-27-ilde-229-gayrimenkulu-satisa-cikardi-440-bin-liradan-basliyor-1111214352.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,11 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "motorine zam geliyor akaryakıt fiyatları değişecek",
-  "kuzey marmara tünelinde korkutan anlar tahliye anonsu verildi araçlarınızı terk edin",
-  "rams parkta iki yıldız yok galatasarayalanyaspor muhtemel 11ler",
-  "emekli maaş düzenlemesinde takvim netleşti",
-  "iş hayatından yuvaya aile kurmak ve çocuk büyütmek engelsiz bir toplum içiniii",
   "istanbulda yeni metro hattı bugün açılıyor 13 kilometrelik yol 21 dakika sürecek",
   "palandöken fark attı türkiyenin kayak merkezlerinde kar kalınlıkları açıklandı",
   "o ses türkiye yılbaşı özelin konukları belli oldu kanallardan izin çıkmadı",
@@ -4420,6 +4415,11 @@
   "türk ve kosovalı öğrenciler mehmet akif ersoyun kabrini ziyaret etti",
   "türkiye ile gürcistan ekonomik işbirliğini bölgesel fırsatlarla güçlendiriyor",
   "tek tüp kanla 50den fazla kanser türü tespit edilebilecek işte galleri testinin sırrı",
-  "imamoğlu suç örgütünün rüşvet ağı deşifre edildi avm için 5 milyon dolar rüşvet"
+  "imamoğlu suç örgütünün rüşvet ağı deşifre edildi avm için 5 milyon dolar rüşvet",
+  "türk diplomasi tarihi sergisi ziyarete açıldı",
+  "yunanistandan çınar camisi kumpası milli kimliğe baskı",
+  "gaziantepin kurtuluş coşkusuna kıraç ortak olacak",
+  "israilli uzmandan avrupaya türkiye uyarısı enerji hatlarında ankara oyun dışı kalamaz",
+  "sgk 27 ilde 229 gayrimenkulü satışa çıkardı 440 bin liradan başlıyor"
  ]
 }
