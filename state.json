@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3686866-trabzonspor-kocaelispor-canli",
-   "https://spor.haber7.com/galatasaray/haber/3686853-transferde-rovans-zamani-bu-kez-avrupa-ekibi-aslanin-kapisinda",
    "https://spor.haber7.com/super-lig/haber/3686867-4-buyukler-dususe-gecti-amedden-tarihi-yukselis-en-degerli-takimlar-aciklandi",
    "https://spor.haber7.com/futbol/haber/3686873-1-lig-ekibi-secim-cagrisi-yapmisti-tffden-olaganustu-toplanti-karari",
    "https://spor.haber7.com/futbol/haber/3686873-tffde-kritik-gun-yarin-olaganustu-toplanti-karari-aciklandi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3687309-16nci-yuzyilin-iznik-cinileri-ana-vatanina-donuyor",
    "https://www.haber7.com/dunya/haber/3687308-sirbistanda-ogrenci-listesinin-basbakan-adayi-belli-oldu",
    "https://www.haber7.com/guncel/haber/3687310-okul-servisindeki-kursun-can-aldi-8-yasindaki-sumeyranin-olumunde-2-tutuklama",
-   "https://www.haber7.com/guncel/haber/3687312-marmarada-korku-dolu-anlar-seyir-halindeki-gemiden-denize-dustu"
+   "https://www.haber7.com/guncel/haber/3687312-marmarada-korku-dolu-anlar-seyir-halindeki-gemiden-denize-dustu",
+   "https://www.haber7.com/siyaset/haber/3687313-cumhurbaskani-erdogandan-onemli-aciklamalar",
+   "https://www.haber7.com/dunya/haber/3687314-eisenkot-turkiye-sorusuna-ilk-kez-yanit-verdi-cikarimiza-degil"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/gunesli-gunler-2-bolum-fragmani-konu-klise-sikar-130100609544"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/cumhurbaskani-erdogan-made-in-eu-aciklamasi-girilen-bu-yanlis-yoldan-donulmeli-1111072662.html",
    "https://anlatilaninotesi.com.tr/20261216/sgk-uzmanindan-bir-gun-daha-cagrisi-98-bin-339-lira-fark-edecek-1111072944.html",
    "https://anlatilaninotesi.com.tr/20261216/turkiyeden-dunyaya-acilan-saglik-urunleri-neden-cikmiyor-1111073261.html",
    "https://anlatilaninotesi.com.tr/20261216/umit-ozat-teknik-direktorluge-geri-dondu-takimi-ve-sozlesme-detaylari-belli-oldu-1111073425.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/kiberberkut-temsilcisi-ukraynali-komutan-misir-ve-istanbuldaki-protestolarda-yer-aldi-1111214573.html",
    "https://anlatilaninotesi.com.tr/20261223/gurultu-yapan-komsuya-17-bin-700-lira-cop-atana-11-bin-lira-ceza-geliyor-1111214710.html",
    "https://anlatilaninotesi.com.tr/20261223/ayhan-bilgen-anayasa-bir-orgutun-ya-da-partinin-degil-butun-ulkenin-meselesidir-1111215149.html",
-   "https://anlatilaninotesi.com.tr/20261223/bati-basini-uzayda-yeni-sputnik-ani-cin-yorungeden-fuze-firlatti-abd-geride-kaldi-1111215432.html"
+   "https://anlatilaninotesi.com.tr/20261223/bati-basini-uzayda-yeni-sputnik-ani-cin-yorungeden-fuze-firlatti-abd-geride-kaldi-1111215432.html",
+   "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogan-butce-gorusmeleri-sorunsuz-gecti-1111215857.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2919,13 +2919,11 @@
    "https://www.turkiyehaberajansi.com/alkolsuz-iceceklere-yeni-duzenleme-icerik-aroma-ve-katki-maddelerine-sinir-geliyor/132063/",
    "https://www.turkiyehaberajansi.com/iett-filosuna-45-metrobus-ve-20-yeni-otobus-ekledi/132069/",
    "https://www.turkiyehaberajansi.com/asgari-ucret-belirlendi-sira-simdi-emeklillerde/132074/",
-   "https://www.turkiyehaberajansi.com/asgari-ucret-belirlendi-sira-simdi-emeklilerde/132074/"
+   "https://www.turkiyehaberajansi.com/asgari-ucret-belirlendi-sira-simdi-emeklilerde/132074/",
+   "https://www.turkiyehaberajansi.com/gencler-araclariyla-yolda-drift-yapti-gece-radar-yok-mu/132075/"
   ]
  },
  "recent_titles": [
-  "afyonun eşsiz değerleri harunla şen yollarda",
-  "engebeli arazide insanüstü çaba cenazeyi 10 kilometre taşıdılar",
-  "epdk konutlarda doğal gazda serbest tüketici limitinde değişikliğe gitmedi",
   "emekli zammında yeni formül takvim netleşti kademeli seyyanen zam öne çıktı",
   "cezayirli kaleciden insanlık dersi yaralı rakibe müdahalesi gündem oldu",
   "karsta ikram edilen bir dürümle başladı iyilik hareketine dönüştü",
@@ -4422,6 +4420,9 @@
   "sırbistanda öğrenci listesinin başbakan adayı belli oldu",
   "okul servisindeki kurşun can aldı 8 yaşındaki sümeyranın ölümünde 2 tutuklama",
   "batı basını uzayda yeni sputnik anı çin yörüngeden füze fırlattı abd geride kaldı",
-  "marmarada korku dolu anlar seyir halindeki gemiden denize düştü"
+  "marmarada korku dolu anlar seyir halindeki gemiden denize düştü",
+  "eisenkot türkiye sorusuna ilk kez yanıt verdi çıkarımıza değil",
+  "cumhurbaşkanı erdoğan bütçe görüşmeleri sorunsuz geçti",
+  "gençler araçlarıyla yolda drift yaptı gece radar yok mu"
  ]
 }
