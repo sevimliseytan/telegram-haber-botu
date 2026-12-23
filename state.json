@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3686987-buyuk-surpriz-super-lig-ekibinden-vincenzo-montellaya-dev-teklif",
-   "https://www.haber7.com/guncel/haber/3686988-muradiyede-hasar-tespit-ekipleri-2-depreme-yakalandi-araclari-duvar-altinda-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686989-ajetten-11-euroya-yurt-disi-bilet-kampanyasi",
    "https://www.haber7.com/guncel/haber/3686985-iletisim-baskani-durandan-algoritma-fasizmi-ve-bilissel-harp-uyarisi",
    "https://www.haber7.com/3sayfa/haber/3686990-esenyurtta-kayan-kamyonu-durdurmak-isteyen-sofor-hayatini-kaybetti",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/turkiye-kupasi/haber/3687438-nenad-bjelica-turu-gecmeyi-hak-ettik",
    "https://www.haber7.com/guncel/haber/3687437-din-isleri-yuksek-kuruluna-7-uzman-yardimcisi-alinacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3687439-borsa-gunu-yukselisle-tamamladi-iste-en-cok-kazandiran",
-   "https://spor.haber7.com/besiktas/haber/3687440-besiktas-kulubunun-yeni-kafesi-acildi"
+   "https://spor.haber7.com/besiktas/haber/3687440-besiktas-kulubunun-yeni-kafesi-acildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687441-kakinma-yolu-projesi-icin-ankarada-kritik-gorusme-tarih-verildi",
+   "https://www.haber7.com/guncel/haber/3687442-istanbulda-aksam-trafigi-otoyollarda-yogunluk-yasaniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/irakta-gerilim-tirmaniyor-9-zirhli-tumen-harekete-gecti-1111080069.html",
    "https://anlatilaninotesi.com.tr/20261217/kobahidze-gurcistan-vize-santaji-ve-yaptirim-uygulanmasi-tehditlerine-boyun-egmeyecek-1111080256.html",
    "https://anlatilaninotesi.com.tr/20261217/peskov-moskova-avrupa-baskentleriyle-iletisim-kanallarini-koruyor-1111080402.html",
    "https://anlatilaninotesi.com.tr/20261217/disisleri-bakanligindan-israile-tepki-israilin-uluslararasi-hukuku-ihlal-eden-uygulamalarinin-yeni-1111080510.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/osimhenin-tepki-gosterdigi-rams-parkin-zemini-yenileniyor-ozel-cimler-italyadan-getirildi-1111224610.html",
    "https://anlatilaninotesi.com.tr/20261223/dogal-gaz-faturasindaki-kademe-oyunu-1111224815.html",
    "https://anlatilaninotesi.com.tr/20261223/lavrov-dis-aktorler-basra-korfezi-bolgesinde-istikrari-koruyamayacak-1111225332.html",
-   "https://anlatilaninotesi.com.tr/20261223/paraguayda-iklim-felaketi-ilan-edildi-ordu-sahaya-iniyor-1111225881.html"
+   "https://anlatilaninotesi.com.tr/20261223/paraguayda-iklim-felaketi-ilan-edildi-ordu-sahaya-iniyor-1111225881.html",
+   "https://anlatilaninotesi.com.tr/20261223/jeoloji-muhendisi-uyardi-7den-buyuk-bir-deprem-yasayabiliriz-1111226644.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2927,9 +2927,6 @@
   ]
  },
  "recent_titles": [
-  "bakan baktan yeni dünya buluşmasında dev destek vurgusu",
-  "batı basını avrupa istihbaratı rusyayla gerilimin tırmanmasından endişeli",
-  "rihanna evine düzenlenen silahlı saldırıyı anlattı ruhum bedenimden çıktı",
   "sıfırda yıl sonu indirimleri ikinci elde pazarlık payını artırdı",
   "dolmabahçedeki izmir toplantısındaki fotoğrafın anlamı",
   "turkcell kendi yapay zekâ elçilerini yetiştiriyor",
@@ -4426,6 +4423,9 @@
   "nenad bjelica turu geçmeyi hak ettik",
   "din işleri yüksek kuruluna 7 uzman yardımcısı alınacak",
   "beşiktaş kulübünün yeni kafesi açıldı",
-  "kakınma yolu projesi için ankarada kritik görüşme tarih verildi"
+  "kakınma yolu projesi için ankarada kritik görüşme tarih verildi",
+  "istanbulda akşam trafiği otoyollarda yoğunluk yaşanıyor",
+  "altın fiyatlarında son durum",
+  "jeoloji mühendisi uyardı 7den büyük bir deprem yaşayabiliriz"
  ]
 }
