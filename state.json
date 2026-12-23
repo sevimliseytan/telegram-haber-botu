@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687013-israil-basini-isyanda-turk-sirketlere-kaptirdik",
    "https://www.haber7.com/guncel/haber/3687015-besiktasli-ouattaradan-filistin-mesaji-bu-siyaset-degil-insanlik-meselesi",
    "https://www.haber7.com/dunya/haber/3687014-abdden-avrupaya-sartli-taahhut-once-rusya-ile-anlasin-baris-sonra",
    "https://www.haber7.com/dunya/haber/3687016-cem-kucuk-ve-tahir-sarikaya-icin-tahliye-karari",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3687461-besiktasin-gizli-kahramani-salih-ozcan-italianonun-vazgecilmezi-oldu",
    "https://www.haber7.com/guncel/haber/3687462-fiyatlari-yukseltip-enflasyonu-artiracagim-diyen-fetocu-hakmar-tatbak-ortagina-aklama",
    "https://www.haber7.com/guncel/haber/3687463-vandaki-korkutan-depremin-yeni-goruntuleri-ortaya-cikti",
-   "https://www.haber7.com/guncel/haber/3687464-umraniyedeki-unlu-avmde-yangin-vatandaslar-tahliye-edildi"
+   "https://www.haber7.com/guncel/haber/3687464-umraniyedeki-unlu-avmde-yangin-vatandaslar-tahliye-edildi",
+   "https://www.haber7.com/saglik/haber/3687465-cogumuzun-bilmedigi-aci-gercek-kalbimiz-bizden-yasli-olabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/galatasarayin-eski-yildizi-mauro-icardi-mujdeli-haberi-duyurdu-seni-bekliyoruz-1111083723.html",
    "https://anlatilaninotesi.com.tr/20261217/nvidia-ceosu-huangdan-yeni-iliski-itirafi--baska-yabanci-uyruklu-kadinlarla-da-iliskim-vardi-1111083854.html",
    "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html",
    "https://anlatilaninotesi.com.tr/20261217/2027de-ihracati-yasaklanan-cicek-soganlari-belirlendi-1111085029.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/rus-uzman-ukrayna-ordusu-rus-birliklerin-saldirilari-karsisinda-giderek-daha-savunmasiz-hale-1111228363.html",
    "https://anlatilaninotesi.com.tr/20261223/arac-kontrolunde-35-cuval-saglik-kosullarina-uygun-olmayan-kaz-eti-ele-gecirildi-1111228789.html",
    "https://anlatilaninotesi.com.tr/20261223/peskov-ukrayna-ateskes-mutabakatini-ihlal-ederse-rusya-derhal-karsilik-verecek-1111228914.html",
-   "https://anlatilaninotesi.com.tr/20261223/demansla-mucadele-ediyordu-bruce-willisin-son-durumu-ortaya-cikti-1111229028.html"
+   "https://anlatilaninotesi.com.tr/20261223/demansla-mucadele-ediyordu-bruce-willisin-son-durumu-ortaya-cikti-1111229028.html",
+   "https://anlatilaninotesi.com.tr/20261223/rusya-ve-arap-ulkeleri-gazzede-ateskes-mutabakatlarinin-uygulanmasinda-kayda-deger-ilerleme-yok-1111229317.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2930,8 +2930,6 @@
   ]
  },
  "recent_titles": [
-  "haalandı durduramadılar hull city manchester deplasmanından çıkamadı",
-  "ekmeğin içinden poşet parçası çıktı",
   "büyükelçi verşinin karlov cinayeti davasını takip etmeyi sürdüreceğiz",
   "bilim insanları zaman algısını etkileyen beyin kimyasalını belirledi",
   "bakan fidan büyükelçiler konferansı genel değerlendirme toplantısına katıldı",
@@ -4429,6 +4427,8 @@
   "fiyatları yükseltip enflasyonu artıracağım diyen fetöcü hakmartatbak ortağına aklama",
   "demansla mücadele ediyordu bruce willisin son durumu ortaya çıktı",
   "vandaki korkutan depremin yeni görüntüleri ortaya çıktı",
-  "ümraniyedeki ünlü avmde yangın vatandaşlar tahliye edildi"
+  "ümraniyedeki ünlü avmde yangın vatandaşlar tahliye edildi",
+  "çoğumuzun bilmediği acı gerçek kalbimiz bizden yaşlı olabilir",
+  "rusya ve arap ülkeleri gazzede ateşkes mutabakatlarının uygulanmasında kayda değer ilerleme yok"
  ]
 }
