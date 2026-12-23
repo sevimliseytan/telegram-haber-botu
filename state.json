@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686911-turkiye-masada-libyada-tarihi-degisim-halife-hafter-gitti-saddam-hafter-geldi",
-   "https://www.haber7.com/guncel/haber/3686912-bakan-uraloglu-acikladi-3-sehre-mujde-iki-havalimani-daha-yapiliyor",
    "https://www.haber7.com/dunya/haber/3686913-son-soz-trumpta-abd-senatosu-da-turkiyeyi-yok-sayan-dogu-akdeniz-tasarisini-kabul-etti",
    "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-9-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3686914-son-dakika-haberi-motorine-3-lira-15-kurusluk-zam",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687356-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
    "https://spor.haber7.com/galatasaray/haber/3687358-efsane-futbolcu-victor-osimhenin-forma-giymek-istedigi-takimi-acikladi-onunla-konustum",
    "https://ekonomi.haber7.com/ekonomi/haber/3687357-65-yas-ayligi-ne-kadar-olacak-2027-ocak-zamli-yaslilik-maasi-hesaplama",
-   "https://www.haber7.com/saglik/haber/3687359-turkiye-sinirinda-salgin-alarmi-okullar-tatil-edildi-olu-sayisi-artiyor"
+   "https://www.haber7.com/saglik/haber/3687359-turkiye-sinirinda-salgin-alarmi-okullar-tatil-edildi-olu-sayisi-artiyor",
+   "https://www.haber7.com/guncel/haber/3687360-cumhurbaskani-erdogandan-son-dakika-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3687362-muhterem-inceden-ilk-mesaj-aym-hak-ve-ozgurluklerin-sinir-muhafizi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,8 +2260,6 @@
    "https://www.mynet.com/magazin/bruce-willis-in-son-saglik-durumu-paylasildi-artik-konusmakta-zorlaniyor-130100609556"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/lubnanli-uzman-lavrov-kuresel-enerji-guvenliginin-korunmasi-icin-onemli-bir-yaklasim-oneriyor-1111075788.html",
-   "https://anlatilaninotesi.com.tr/20261216/binlerce-ton-bugday-tepolardan-nasil-calindi-1111075926.html",
    "https://anlatilaninotesi.com.tr/20261216/papa-14-leo-ile-herzog-telefonda-gorustu-gundem-gazze-ve-bati-seria-1111076258.html",
    "https://anlatilaninotesi.com.tr/20261216/bakan-isikhan-acikladi-ocakta-kanunlarin-ongordugu-artislari-yansitacagi-1111076425.html",
    "https://anlatilaninotesi.com.tr/20261216/peskovdan-kievin-cevrim-ici-muzakere-onerisine-yanit-moskovada-yuz-yuze-gorusulebilir-1111076684.html",
@@ -2759,7 +2757,9 @@
    "https://anlatilaninotesi.com.tr/20261223/unlu-komedyen-sahan-gokbakar-25-ayda-17-kilo-verdi-nasil-zayifladigini-anlatti-1111219491.html",
    "https://anlatilaninotesi.com.tr/20261223/abdden-parmesan-hamlesi-italyadan-tepki-kimlik-hirsizligini-yasallastirma-girisimi-1111219967.html",
    "https://anlatilaninotesi.com.tr/20261223/misirli-vekil-ingiltere-ve-ukraynanin-2011de-protestocularin-oldurulmesinde-dahli-olup-olmadigi-1111220444.html",
-   "https://anlatilaninotesi.com.tr/20261223/meb-duyurdu-uzman-ogretmenlik-ve-basogretmenlik-basvurulari-ne-zaman-baslayacak-1111221062.html"
+   "https://anlatilaninotesi.com.tr/20261223/meb-duyurdu-uzman-ogretmenlik-ve-basogretmenlik-basvurulari-ne-zaman-baslayacak-1111221062.html",
+   "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogana-suriye-ziyareti-soruldu-en-kisa-surede-planliyoruz-1111220970.html",
+   "https://anlatilaninotesi.com.tr/20261223/meb-yonetmeligi-guncelledi-ozel-egitimde-ders-sureleri-degisti-1111220602.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2925,10 +2925,6 @@
   ]
  },
  "recent_titles": [
-  "inşaat sektöründe yeni dönem müteahhitlerin şartları yeniden belirlendi",
-  "deprem riski taşıyan kentte kritik araştırma fay hattı için hendekler açılacak",
-  "malatyada konteyner kenti yağmaladılar 6 kişi tutuklandı valilikten açıklama geldi",
-  "türkiye ve islam kalkınma bankası arasında yeşil sanayi iş birliği",
   "bahçeli açıkladı mhp kongresi 7 şubatta yapılacak",
   "beraberlik sonrası fbahçede kritik zirve aziz yıldırım emre belözoğlu ile görüşecek",
   "iş yerinde kreş yok diye istifa eden işçiye yargıtaydan kötü haber",
@@ -4424,6 +4420,10 @@
   "65 yaş aylığı ne kadar olacak 2027 ocak zamlı yaşlılık maaşı hesaplama",
   "türkiye sınırında salgın alarmı okullar tatil edildi ölü sayısı artıyor",
   "meb duyurdu uzman öğretmenlik ve başöğretmenlik başvuruları ne zaman başlayacak",
-  "cumhurbaşkanı erdoğana suriye ziyareti soruldu en kısa sürede planlıyoruz"
+  "cumhurbaşkanı erdoğana suriye ziyareti soruldu en kısa sürede planlıyoruz",
+  "muhterem inceden ilk mesaj aym hak ve özgürlüklerin sınır muhafızı",
+  "trump rotası türkiye için tarihi fırsat kaçırılırsa transit yola dönüşebilir",
+  "meb yönetmeliği güncelledi özel eğitimde ders süreleri değişti",
+  "imf ukraynanın borç yükü sürdürülemez"
  ]
 }
