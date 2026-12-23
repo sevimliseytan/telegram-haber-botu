@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-9-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686914-son-dakika-haberi-motorine-3-lira-15-kurusluk-zam",
    "https://www.haber7.com/guncel/haber/3686894-konyada-6-katli-bina-coktu-11-kisi-sag-kurtarildi-1-kisi-oldu-gozaltina-alinanlar-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3686918-elon-musk-abddeki-cocuklara-hisse-bagisladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686921-altin-son-haftalarin-en-dusuk-seviyesinde-yatirimcilar-dikkat",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/saglik/haber/3687359-turkiye-sinirinda-salgin-alarmi-okullar-tatil-edildi-olu-sayisi-artiyor",
    "https://www.haber7.com/guncel/haber/3687360-cumhurbaskani-erdogandan-son-dakika-aciklamalar",
    "https://www.haber7.com/guncel/haber/3687362-muhterem-inceden-ilk-mesaj-aym-hak-ve-ozgurluklerin-sinir-muhafizi",
-   "https://www.haber7.com/guncel/haber/3687362-gorevine-baslayan-aym-baskani-muhterem-inceden-ilk-mesaj"
+   "https://www.haber7.com/guncel/haber/3687362-gorevine-baslayan-aym-baskani-muhterem-inceden-ilk-mesaj",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687361-trump-rotasi-turkiye-icin-tarihi-firsat-kacirilirsa-transit-yola-donusebilir",
+   "https://www.haber7.com/teknoloji/haber/3687363-aselsandan-198-uyduluk-dev-hamle-gokbagi-ile-yorungede-kesintisiz-5g-donemi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/isin-karaca-75-kilo-verdi-gorenler-taniyamiyor-130100607447",
    "https://www.mynet.com/magazin/tem-otoyolu-nda-korkutan-anlar-unlu-spiker-merve-dinckol-4-aylik-kiziyla-trafik-kazasi-gecirdi-130100607441",
    "https://www.mynet.com/magazin/seyma-subasi-nin-menemenine-yorum-yagdi-gorenler-ayni-seyi-soyledi-130100607429",
    "https://www.mynet.com/magazin/nurgul-yesilcay-dan-sasirtan-3-kilo-itirafi-diyet-yapmadan-zayifladi-130100607426",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/oyuncu-ozgur-cevik-in-emekli-polis-memuru-annesi-son-yolculuguna-ugurlaniyor-130100609550",
    "https://www.mynet.com/magazin/cagri-hakan-balta-formasini-cikarip-annesine-hediye-etti-sosyal-medya-onlari-konusuyor-130100609553",
    "https://www.mynet.com/magazin/bruce-willis-in-son-saglik-durumu-paylasildi-artik-konusmakta-zorlaniyor-130100609556",
-   "https://www.mynet.com/magazin/anne-yarisi-14-bolum-1-fragman-izle-boyle-giderse-reytingler-duser-130100609559"
+   "https://www.mynet.com/magazin/anne-yarisi-14-bolum-1-fragman-izle-boyle-giderse-reytingler-duser-130100609559",
+   "https://www.mynet.com/magazin/esref-derin-e-masaj-yapti-sosyal-medya-yikildi-esref-tek-2-bolum-sahnesi-130100609532"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261216/bakan-isikhan-acikladi-ocakta-kanunlarin-ongordugu-artislari-yansitacagi-1111076425.html",
@@ -2926,8 +2926,6 @@
   ]
  },
  "recent_titles": [
-  "iş yerinde kreş yok diye istifa eden işçiye yargıtaydan kötü haber",
-  "beyin ölümü gerçekleşen hastanın organları umut oldu",
   "rus birlikleri zaporojye bölgesinde kuşatma altına alınan ukraynalı askerlerin çıkış yollarını kesti",
   "gazzede çocuk olmak bir tencere yemek için verilen yaşam mücadelesi",
   "denizli merkezli 12 ilde operasyon 33 şüpheli tutuklandı",
@@ -4425,6 +4423,8 @@
   "meb yönetmeliği güncelledi özel eğitimde ders süreleri değişti",
   "imf ukraynanın borç yükü sürdürülemez",
   "görevine başlayan aym başkanı muhterem inceden ilk mesaj",
-  "anne yarısı 14 bölüm 1 fragman izle böyle giderse reytingler düşer"
+  "anne yarısı 14 bölüm 1 fragman izle böyle giderse reytingler düşer",
+  "aselsandan 198 uyduluk dev hamle gökbaği ile yörüngede kesintisiz 5g dönemi",
+  "eşref derine masaj yaptı sosyal medya yıkıldı eşref tek 2 bölüm sahnesi"
  ]
 }
