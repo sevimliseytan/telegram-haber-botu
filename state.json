@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686928-asgari-ucrette-kritik-hafta",
-   "https://www.haber7.com/dunya/haber/3686925-cifte-standart-icindeki-ab-uyeleri-gumruk-duvarlari-arkasinda-birbirine-dis-biliyor",
    "https://www.haber7.com/guncel/haber/3686926-konyada-coken-binada-yasanan-facia-gun-agarinca-goruntulendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686927-schengende-yeni-donem-pasaport-kontrolleri-dijitallesiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3686929-konut-ilaninda-haksiz-fiyat-artisina-150-bin-lira-ceza-bakanlik-devrede",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687367-ogretmen-maaslari-ne-kadar-olacak-2027",
    "https://www.haber7.com/guncel/haber/3687368-disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi",
    "https://spor.haber7.com/fenerbahce/haber/3687369-fenerbahce-baskan-vekili-baris-gokturk-itibar-kaybi-yasadim",
-   "https://www.haber7.com/guncel/haber/3687370-bakan-ciftciden-kaymakamlara-talimat-iste-5-maddelik-yol-haritasi"
+   "https://www.haber7.com/guncel/haber/3687370-bakan-ciftciden-kaymakamlara-talimat-iste-5-maddelik-yol-haritasi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687284-asgari-ucret-zammi-sonrasi-marketlerde-fiyat-denetimi",
+   "https://www.haber7.com/dunya/haber/3687371-arjantinde-gece-kulubu-cikisinda-kan-donduran-tasli-saldiri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/a101-de-satilmasi-gundem-olmustu-hermes-yilbasi-partisini-falafelcide-yapti-130100609562"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/peskovdan-kievin-cevrim-ici-muzakere-onerisine-yanit-moskovada-yuz-yuze-gorusulebilir-1111076684.html",
    "https://anlatilaninotesi.com.tr/20261216/abdde-serbest-birakilan-gazeteci-akincenko-lavrovun-ucagiyla-moskovaya-dondu-1111077024.html",
    "https://anlatilaninotesi.com.tr/20261216/ibb-duyurdu-yeni-metro-hatti-yilbasina-kadar-ucretsiz-olacak-1111077143.html",
    "https://anlatilaninotesi.com.tr/20261216/kushner-ukraynada-karsilikli-fayda-saglayacak-uzlasi-icin-cozum-yollari-bulduk-1111078261.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogana-suriye-ziyareti-soruldu-en-kisa-surede-planliyoruz-1111220970.html",
    "https://anlatilaninotesi.com.tr/20261223/meb-yonetmeligi-guncelledi-ozel-egitimde-ders-sureleri-degisti-1111220602.html",
    "https://anlatilaninotesi.com.tr/20261223/imf-ukraynanin-borc-yuku-surdurulemez-1111221631.html",
-   "https://anlatilaninotesi.com.tr/20261223/pakistan-afganistana-hava-saldirisi-duzenledi-en-az-12-kisi-hayatini-kaybetti-1111220244.html"
+   "https://anlatilaninotesi.com.tr/20261223/pakistan-afganistana-hava-saldirisi-duzenledi-en-az-12-kisi-hayatini-kaybetti-1111220244.html",
+   "https://anlatilaninotesi.com.tr/20261223/otobuslerde-yilbasi-yogunlugu-biletlerin-yarisi-satildi-1111221768.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2926,9 +2926,6 @@
   ]
  },
  "recent_titles": [
-  "müsavat dervişoğlundan imamoğluna soğuk duş savunulamaz deyip çağrı yaptı",
-  "kadıköyde chobani derbisi bir ilk yaşanacak",
-  "samsunun değerli alimlerinden ali düzenli hocaefendi vefat etti",
   "bakan ersoy duyurdu 555 yıllık hat sanatı dijital ortama taşındı",
   "buğday hırsızlığıyla ilgili bakan yumaklıdan açıklama çiftçinin tek kuruş kaybı yok",
   "milyonluk hermès çanta satışa çıkmış tükenmişti a101in sahibinden ilk açıklama geldi",
@@ -4425,6 +4422,9 @@
   "dışişleri bakanı fidan eski kktc başbakanı üstel ile ankarada bir araya geldi",
   "fenerbahçe başkan vekili barış göktürk itibar kaybı yaşadım",
   "bakan çiftçiden kaymakamlara talimat işte 5 maddelik yol haritası",
-  "a101de satılması gündem olmuştu hermes yılbaşı partisini falafelcide yaptı"
+  "a101de satılması gündem olmuştu hermes yılbaşı partisini falafelcide yaptı",
+  "arjantinde gece kulübü çıkışında kan donduran taşlı saldırı",
+  "fenerbahçe başkan vekili barış göktürk pfdkya sevk sürecimde yalnız bırakıldım",
+  "otobüslerde yılbaşı yoğunluğu biletlerin yarısı satıldı"
  ]
 }
