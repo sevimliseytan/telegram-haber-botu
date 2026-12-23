@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687044-israilli-silah-ureticisinden-dikkat-ceken-ortaklik-guney-kibrisla-kirli-ittifak",
    "https://spor.haber7.com/galatasaray/haber/3687045-teklif-yapildi-galatasaray-real-madridin-yildizini-istiyor",
    "https://www.haber7.com/guncel/haber/3687037-tbmm-baskani-kurtulmus-bu-meclis-anayasa-yapamaz-fikri-demokrasiye-hakarettir",
    "https://www.haber7.com/guncel/haber/3687046-ahbap-sorusturmasinda-sona-gelindi-oguzhan-ugurun-dosyasinda-kritik-gelisme",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/resmi-ilanlar/haber/3686805-tekman-asliye-hukuk-mahkemesi-hakimligi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687487-hazine-ve-maliye-bakanliginda-ust-duzey-atamalar-kararlar-resmi-gazetede",
    "https://spor.haber7.com/basketbol/haber/3687488-anadolu-efes-israil-takimina-9-sayiyla-kaybetti",
-   "https://spor.haber7.com/basketbol/haber/3687488-anadolu-efes-9-sayiyla-kaybetti"
+   "https://spor.haber7.com/basketbol/haber/3687488-anadolu-efes-9-sayiyla-kaybetti",
+   "https://www.haber7.com/guncel/haber/3687489-kararlar-resmi-gazetede-saglik-hizmetlerinde-sure-uzatildi-dogum-yardimi-artirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/abde-butce-krizi-ukraynaya-45-milyar-euroluk-ek-kredi-karari-ocak-ayina-kaldi-1111088646.html",
    "https://anlatilaninotesi.com.tr/20261217/tuik-verileri-acikladi-konut-satislari-dustu-is-yeri-satislari-artti-1111086419.html",
    "https://anlatilaninotesi.com.tr/20261217/milyonlarca-kisiyi-ilgilendiriyor-gecerli-trafik-sigortasi-olmayan-araclarin-muayeneleri-1111089219.html",
    "https://anlatilaninotesi.com.tr/20261217/istanbullular-trafige-dikkat-avrupa-otoyolu-bayrampasa-mevkisinde-calisma-basliyor-1111089352.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/gurcistan-basbakani-kobahidze-abye-entegrasyon-vaadi-ukraynayi-yikima-surukledi-1111230994.html",
    "https://anlatilaninotesi.com.tr/20261223/salgin-kapida-komsu-ulkelerde-okullar-kapandi-13-kisi-oldu-1111231104.html",
    "https://anlatilaninotesi.com.tr/20261224/bm-tarihinde-bir-ilk-catherine-pollard-gecici-olarak-ilk-kadin-genel-sekreter-olacak-1111231488.html",
-   "https://anlatilaninotesi.com.tr/20261224/rusya-savunma-bakanligi-noel-ateskesi-yururluge-girdi-1111231659.html"
+   "https://anlatilaninotesi.com.tr/20261224/rusya-savunma-bakanligi-noel-ateskesi-yururluge-girdi-1111231659.html",
+   "https://anlatilaninotesi.com.tr/20261224/maduronun-oglundan-yeni-venezuela-yonetimine-tepki-her-seyi-biliyorlardi-1111231825.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2931,8 +2931,6 @@
   ]
  },
  "recent_titles": [
-  "ak partili kaynak bu memlekete bir insan nasıl bu kadar düşmanlık yapar",
-  "vandaki deprem sonrası şener üşümezsoydan ilk açıklama",
   "ak parti kaynaklarından pkkya gara resti blöf yapmıyoruz",
   "yeni partili ve chpli belediyeler vergi yüzsüzleri listesine girdiler",
   "sabihadan kalkan uçak erzurumda buz kesti",
@@ -4430,6 +4428,8 @@
   "anadolu efes israil takımına 9 sayıyla kaybetti",
   "rusya savunma bakanlığı noel ateşkesi yürürlüğe girdi",
   "anadolu efes 9 sayıyla kaybetti",
-  "7 esenler film festivalinin jüri başkanı serdar akar"
+  "7 esenler film festivalinin jüri başkanı serdar akar",
+  "kararlar resmi gazetede sağlık hizmetlerinde süre uzatıldı doğum yardımı artırıldı",
+  "maduronun oğlundan yeni venezuela yönetimine tepki her şeyi biliyorlardı"
  ]
 }
