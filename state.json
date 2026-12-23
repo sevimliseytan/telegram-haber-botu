@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3686888-son-hafta-tum-hesaplar-degisti-super-lig-ve-1-ligde-puan-durumu",
    "https://www.haber7.com/dunya/haber/3686889-putin-son-dakika-duyurdu-rusyadan-tarihi-hamle-resmen-devreye-alindi",
    "https://www.haber7.com/guncel/haber/3686890-turkiyenin-en-uzun-gecesi-sinopta-yasaniyor",
    "https://www.haber7.com/3sayfa/haber/3686892-8-yasindaki-sumeyyenin-kahreden-olumu",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687331-paribuya-siber-saldiri-ceodan-aciklama-geldi",
    "https://www.haber7.com/guncel/haber/3687332-yukselen-turkiye-zirvelerinde-gundem-enerjide-tam-bagimsizlik",
    "https://www.haber7.com/medya/haber/3687333-gelinde-cihan-hanceri-teselli-ediyor-ikiliyi-yeniden-yakinlastiracak-mi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-borsa-basvurusu-uygun-bulunmadi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-borsa-basvurusu-uygun-bulunmadi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-degerlendirme-basvurusu-uygun-bulunmadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2924,10 +2924,6 @@
   ]
  },
  "recent_titles": [
-  "alman cumhurbaşkanlığına türk aday",
-  "petrol taşıma maliyetleri 2027de ne olacak",
-  "bakın gelin ne istedi mehir talebini duyan damat nikahı terk etti",
-  "vatandaşlar g20 liderler zirvesindeki diplomatik kazanımlara cimer yoluyla teşekkür etti",
   "turistik doğu ekspresi seferleri başlıyor 20262027 kış sezonunun tarihi belli oldu",
   "bakan çiftçi 2 bin 763 kontrol noktası kapatıldı",
   "plastik poşet satış fiyatı 1 lira 30 kuruş olarak güncellendi",
@@ -4423,6 +4419,10 @@
   "yükselen türkiye zirvelerinde gündem enerjide tam bağımsızlık",
   "gelinde cihan hançeri teselli ediyor ikiliyi yeniden yakınlaştıracak mı",
   "astor enerjinin borsa başvurusu uygun bulunmadı",
-  "türkiyeden kaçırılan yedi iznik çinisi topraklarına geri dönüyor"
+  "türkiyeden kaçırılan yedi iznik çinisi topraklarına geri dönüyor",
+  "astor enerjinin değerlendirme başvurusu uygun bulunmadı",
+  "konyada çöken binada yürek burkan detay evlerini görmeye gitmişlerdi",
+  "konyada çöken binada ölen kadın güçlendirme çalışması yapılan evine bakmaya gitmiş",
+  "ürküten açıklama geldi yoğun bakımlar yüzde 100 dolu"
  ]
 }
