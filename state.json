@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3686762-bilmezler-ki-kalbimdesinde-cheeninin-oyunu-bozuluyor-askin-baslangici-olabilir-mi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-asgari-ucret-surecine-iliskin-aciklama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686763-vodafone-turkiyede-20-yili-geride-birakti-yatirimi-630-milyar-tlyi-asti",
    "https://ekonomi.haber7.com/ekonomi/haber/3686765-turkcellin-yazilim-gelistirme-gucune-yapay-zeka-destegi-saka",
    "https://www.haber7.com/sakarya/3686764-ciplak-elle-yilan-yakaliyordu-yurt-disinda-reddedilmeyecek-bir-teklif-aldi",
    "https://www.haber7.com/guncel/haber/3686766-kiralik-bungalov-ve-arac-kiralama-tuzagina-darbe-196-tutuklama",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3687202-palantirin-kurucu-ortagindan-itiraf-amacimiz-islamla-savasmakti",
    "https://www.haber7.com/dunya/haber/3687203-abdden-yeni-lider-saddam-haftere-destek",
    "https://www.haber7.com/guncel/haber/3687205-erdogandan-resat-sozen-icin-taziye-mesaji",
-   "https://www.haber7.com/seyahat/haber/3687213-kultepe-tabletleri-tarihe-isik-tuttu-4-bin-yil-once-kadinlar-ticarette-soz-sahibiydi"
+   "https://www.haber7.com/seyahat/haber/3687213-kultepe-tabletleri-tarihe-isik-tuttu-4-bin-yil-once-kadinlar-ticarette-soz-sahibiydi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687215-dolar-ve-euroda-gunun-ilk-rakamlari-iste-guncel-fiyatlar",
+   "https://www.haber7.com/guncel/haber/3687214-turkiyede-dogan-suriyelilere-vatandaslik-versek-ne-olur",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687217-ipard-iii-programi-kapsaminda-157-projeye-2-milyar-lira-hibe-verilecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/julide-kural-isyan-etti-1-liralik-tazminat-istedi-130100609514"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/gelir-idaresi-baskanligi-vergi-borclularini-acikladi-2-trilyon-275-milyar-lirayi-buldu--1111065974.html",
    "https://anlatilaninotesi.com.tr/20261216/saglik-bakanligi-38-bin-personel-alimi-yapacak-1111066299.html",
    "https://anlatilaninotesi.com.tr/20261216/malatyada-47-buyuklugunde-deprem-1111067445.html",
    "https://anlatilaninotesi.com.tr/20261216/turkiye-kubadan-elini-ayagini-cekti-surgun-iddialari-reddedilmeliydi-1111067746.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/75-yilin-en-guclu-el-ninosu-ocak-ayinda-zirve-yapacak-1111209833.html",
    "https://anlatilaninotesi.com.tr/20261223/maradonanin-olum-davasinda-karar-6-kisiye-hapis-cezasi-1111210146.html",
    "https://anlatilaninotesi.com.tr/20261223/askeri-mudahale-gundemde-abd-kuba-gerilimi-neden-tirmaniyor--1111210395.html",
-   "https://anlatilaninotesi.com.tr/20261223/cevre-cezalarinin-yeni-oranlari-belli-oldu-sokaga-cop-atana-egzoz-olcumu-olmayana-kotu-haber-1111210736.html"
+   "https://anlatilaninotesi.com.tr/20261223/cevre-cezalarinin-yeni-oranlari-belli-oldu-sokaga-cop-atana-egzoz-olcumu-olmayana-kotu-haber-1111210736.html",
+   "https://anlatilaninotesi.com.tr/20261223/2027-yediemin-otopark-ucretleri-belli-oldu-odemeler-ne-kadar-oldu-1111211017.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,10 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçeden forvet hamlesi 36 milyon euroluk arjantinli ile ilk temas kuruldu",
-  "kasımpaşa  fenerbahçe canli",
-  "amedgöztepe canli",
-  "türkiye dahil 8 ülkeden ortak bildiri israile ve husilere peş peşe uyarılar",
   "fenerbahçede greenwood şoku kritik maçta cezalı",
   "fenerbahçede greenwood şoku zorlu maçta cezalı duruma düştü",
   "acun ilıcalıya büyük şok hull cityye soruşturma başlatıldı",
@@ -4420,6 +4416,10 @@
   "çevre cezalarının yeni oranları belli oldu sokağa çöp atana egzoz ölçümü olmayana kötü haber",
   "kültepe tabletleri tarihe ışık tuttu 4 bin yıl önce kadınlar ticarette söz sahibiydi",
   "dolar ve euroda günün ilk rakamları işte güncel fiyatlar",
-  "türkiyede doğan suriyelilere vatandaşlık versek ne olur"
+  "türkiyede doğan suriyelilere vatandaşlık versek ne olur",
+  "ipardiii programı kapsamında 157 projeye 2 milyar lira hibe verilecek",
+  "araç sahipleri dikkat benzin fiyatlarına güncelleme bekleniyor",
+  "meteorolojiden peş peşe uyarılar sağanak fırtına ve don bekleniyor",
+  "2027 yediemin otopark ücretleri belli oldu ödemeler ne kadar oldu"
  ]
 }
