@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686851-kongre-savunma-butcesini-onaylamadi-trump-cildirdi-irana-umut-belgesi-verdiler",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686852-merkezi-yonetim-brut-borc-stoku-16-trilyon-651-milyar-lira-oldu",
-   "https://spor.haber7.com/galatasaray/haber/3686853-transferde-rovans-zamani-bu-kez-napoli-aslanin-kapisinda",
-   "https://www.haber7.com/guncel/haber/3686854-yilin-son-kabine-toplantisi-basladi",
    "https://spor.haber7.com/spor/haber/3686855-iki-boksorun-nakavt-oldugu-anlarda-hakem-sasti-kaldi",
    "https://www.haber7.com/guncel/haber/3686856-ahmet-turk-kilicdarogluna-yaptigini-ozgur-ozele-yapmadi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3686857-1974ten-2026ya-52-yil-sonra-ayni-senaryo",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/medya/haber/3687283-kanal-7ye-bir-baska-ihtimal-dizisi-geliyor-ekrana-damgasini-vuracak",
    "https://ekonomi.haber7.com/ekonomi/haber/3687284-asgari-ucret-artisi-sonrasi-marketlerde-fiyat-denetimi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687285-rusya-383-bin-isci-alacak-turkiye-de-listede-iste-aranan-meslekler-ve-sartlar",
-   "https://www.haber7.com/dunya/haber/3687286-emel-bebek-istanbulda-ameliyat-edildi"
+   "https://www.haber7.com/dunya/haber/3687286-emel-bebek-istanbulda-ameliyat-edildi",
+   "https://www.haber7.com/dunya/haber/3687288-kolombiyada-motosikletli-duvara-carpip-firladi-ayni-evde-ucuncu-kaza",
+   "https://www.haber7.com/guncel/haber/3687287-turk-ve-kosovali-ogrenciler-mehmet-akif-ersoyun-kabrini-ziyaret-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687289-turkiye-ile-gurcistan-ekonomik-isbirligini-bolgesel-firsatlarla-guclendiriyor",
+   "https://www.haber7.com/guncel/haber/3687290-tek-tup-kanla-50den-fazla-kanser-turu-tespit-edilebilecek-iste-galleri-testinin-sirri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "altın fiyatlarında kritik hafta gözler 23 aralık çarşamba gününde masada 3 senaryo var",
-  "duruşma 16 saat sürdü dorukhan büyükışık davasında 8 sanığa tahliye",
   "motorine zam geliyor akaryakıt fiyatları değişecek",
   "kuzey marmara tünelinde korkutan anlar tahliye anonsu verildi araçlarınızı terk edin",
   "rams parkta iki yıldız yok galatasarayalanyaspor muhtemel 11ler",
@@ -4420,6 +4418,8 @@
   "emel bebek istanbulda ameliyat edildi",
   "kolombiyada motosikletli duvara çarpıp fırladı aynı evde üçüncü kaza",
   "türk ve kosovalı öğrenciler mehmet akif ersoyun kabrini ziyaret etti",
-  "türkiye ile gürcistan ekonomik işbirliğini bölgesel fırsatlarla güçlendiriyor"
+  "türkiye ile gürcistan ekonomik işbirliğini bölgesel fırsatlarla güçlendiriyor",
+  "tek tüp kanla 50den fazla kanser türü tespit edilebilecek işte galleri testinin sırrı",
+  "imamoğlu suç örgütünün rüşvet ağı deşifre edildi avm için 5 milyon dolar rüşvet"
  ]
 }
