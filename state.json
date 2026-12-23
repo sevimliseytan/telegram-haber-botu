@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3686993-kalbim-sana-emanette-gerceklerden-kacilmaz-kazadan-kurtulabilecek-mi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686994-zara-hm-defacto-ve-maviye-uretim-yapiyordu-turkiyenin-tekstil-devi-iflas-etti",
    "https://www.haber7.com/dunya/haber/3686995-netanyahunun-koltuk-oyunu-boyle-bozuldu-giderayak-savasa-surukleyecekti",
    "https://www.haber7.com/dunya/haber/3686996-basra-limaninda-bir-petrol-tankeri-vuruldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/3sayfa/haber/3687444-istanbulda-korkunc-olay-2-kisi-olu-bulundu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3687445-arda-kenan-ruyasi-gercek-oluyor-dunya-devi-iki-milli-yildizin-pesinde",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687446-caykur-rizespor-fatih-karagumruk-karsisinda-son-16-biletini-4-golle-aldi",
-   "https://www.haber7.com/guncel/haber/3687447-tcdd-tasimaciliktan-vatandaslara-bilet-uyarisi"
+   "https://www.haber7.com/guncel/haber/3687447-tcdd-tasimaciliktan-vatandaslara-bilet-uyarisi",
+   "https://www.haber7.com/siyaset/haber/3687448-osmanli-turkiye-ayrimi-yapanlara-ders-turkiye-1923te-baslamadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,8 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/146-bin-euroluk-karinca-949-karinca-yuvasiyla-havalimaninda-yakalandi-1111081529.html",
-   "https://anlatilaninotesi.com.tr/20261217/israil-ve-abd-iran-baslikli-gorusme-yapacak-1111081695.html",
    "https://anlatilaninotesi.com.tr/20261217/pakistan-belucistanda-duzenlenen-saldirida-10-kisi-olduruldu-1111081816.html",
    "https://anlatilaninotesi.com.tr/20261217/meteorolojiden-pes-pese-uyari-termometreler-eksi-6yi-gorecek-1111081920.html",
    "https://anlatilaninotesi.com.tr/20261217/bmde-genel-sekreter-krizi-65-yil-sonra-bir-ilk-yasanabilir-1111082545.html",
@@ -2759,7 +2757,9 @@
    "https://anlatilaninotesi.com.tr/20261223/rus-gucleri-kiev-ve-bolgesinde-ukrayna-silahli-kuvvetleri-tarafindan-kullanilan-kopruleri-vurdu-1111226981.html",
    "https://anlatilaninotesi.com.tr/20261223/ispanyadan-eurovision-karari-israil-nedeniyle-boykot-surecek-1111223042.html",
    "https://anlatilaninotesi.com.tr/20261223/ispanyada-helikopter-kazasi-uc-kisi-hayatini-kaybetti-1111226105.html",
-   "https://anlatilaninotesi.com.tr/20261223/el-ninonun-2027de-kuresel-gida-fiyatlarini-artirmasi-bekleniyor-1111226431.html"
+   "https://anlatilaninotesi.com.tr/20261223/el-ninonun-2027de-kuresel-gida-fiyatlarini-artirmasi-bekleniyor-1111226431.html",
+   "https://anlatilaninotesi.com.tr/20261223/gorevden-uzaklastirilan-eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi-1111227293.html",
+   "https://anlatilaninotesi.com.tr/20261223/yarbay-ali-tatarin-olumune-neden-olan-fetocu-savcilar-hala-korunuyor-mu-1111227372.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2928,9 +2928,6 @@
   ]
  },
  "recent_titles": [
-  "ilhan paluttan galibiyet yorumu iyi değiliz",
-  "el ninonun etkisiyle atmosferdeki karbondioksit artış hızı son 10 yılın ortalamasının iki katına çıktı",
-  "abd kongre üyesi massie yeniden seçilmemem için israil lobisi 30 milyon dolar harcadı",
   "bölgede sıcak saatler savaş uçakları peş peşe havalandı ölü sayısı açıklandı",
   "elektronik yabancı dil sınavı sonuçları açıklandı",
   "rusya savunma bakanlığı rubikon birlikleri ukrayna ihalarını lazer sistemiyle düşürdü",
@@ -4427,6 +4424,9 @@
   "ispanyadan eurovision kararı israil nedeniyle boykot sürecek",
   "ispanyada helikopter kazası üç kişi hayatını kaybetti",
   "tcdd taşımacılıktan vatandaşlara bilet uyarısı",
-  "el ninonun 2027de küresel gıda fiyatlarını artırması bekleniyor"
+  "el ninonun 2027de küresel gıda fiyatlarını artırması bekleniyor",
+  "osmanlıtürkiye ayrımı yapanlara ders türkiye 1923te başlamadı",
+  "görevden uzaklaştırılan eyüpsultan belediye başkanı mithat bülent özmen tahliye edildi",
+  "yarbay ali tatarın ölümüne neden olan fetöcü savcılar hala korunuyor mu"
  ]
 }
