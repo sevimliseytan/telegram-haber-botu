@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3686926-konyada-coken-binada-yasanan-facia-gun-agarinca-goruntulendi",
    "https://ekonomi.haber7.com/ekonomi/haber/3686927-schengende-yeni-donem-pasaport-kontrolleri-dijitallesiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3686929-konut-ilaninda-haksiz-fiyat-artisina-150-bin-lira-ceza-bakanlik-devrede",
    "https://www.haber7.com/guncel/haber/3686930-alihan-kuris-suc-orgutu-sorusturmasinda-38-gozalti-karari",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/fenerbahce/haber/3687369-fenerbahce-baskan-vekili-baris-gokturk-itibar-kaybi-yasadim",
    "https://www.haber7.com/guncel/haber/3687370-bakan-ciftciden-kaymakamlara-talimat-iste-5-maddelik-yol-haritasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687284-asgari-ucret-zammi-sonrasi-marketlerde-fiyat-denetimi",
-   "https://www.haber7.com/dunya/haber/3687371-arjantinde-gece-kulubu-cikisinda-kan-donduran-tasli-saldiri"
+   "https://www.haber7.com/dunya/haber/3687371-arjantinde-gece-kulubu-cikisinda-kan-donduran-tasli-saldiri",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687372-ak-parti-de-emekli-ve-spk-duzenlemesi-imzaya-acildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/seyma-subasi-nin-menemenine-yorum-yagdi-gorenler-ayni-seyi-soyledi-130100607429",
    "https://www.mynet.com/magazin/nurgul-yesilcay-dan-sasirtan-3-kilo-itirafi-diyet-yapmadan-zayifladi-130100607426",
    "https://www.mynet.com/magazin/jennifer-lopez-formda-kalmasinin-sirrini-acikladi-vucudunu-degistiren-egzersizi-itiraf-etti-130100607423",
    "https://www.mynet.com/magazin/busra-develi-nereli-celal-sengor-o-fransiz-turk-degil-demis-gen-testi-yaptirdi-130100607420",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/bruce-willis-in-son-saglik-durumu-paylasildi-artik-konusmakta-zorlaniyor-130100609556",
    "https://www.mynet.com/magazin/anne-yarisi-14-bolum-1-fragman-izle-boyle-giderse-reytingler-duser-130100609559",
    "https://www.mynet.com/magazin/esref-derin-e-masaj-yapti-sosyal-medya-yikildi-esref-tek-2-bolum-sahnesi-130100609532",
-   "https://www.mynet.com/magazin/a101-de-satilmasi-gundem-olmustu-hermes-yilbasi-partisini-falafelcide-yapti-130100609562"
+   "https://www.mynet.com/magazin/a101-de-satilmasi-gundem-olmustu-hermes-yilbasi-partisini-falafelcide-yapti-130100609562",
+   "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261216/abdde-serbest-birakilan-gazeteci-akincenko-lavrovun-ucagiyla-moskovaya-dondu-1111077024.html",
@@ -2926,10 +2926,6 @@
   ]
  },
  "recent_titles": [
-  "bakan ersoy duyurdu 555 yıllık hat sanatı dijital ortama taşındı",
-  "buğday hırsızlığıyla ilgili bakan yumaklıdan açıklama çiftçinin tek kuruş kaybı yok",
-  "milyonluk hermès çanta satışa çıkmış tükenmişti a101in sahibinden ilk açıklama geldi",
-  "hatalı sollama yapan milli sporcunun kaza anı kamerada",
   "iyiliği şiar edindi çöpten topladığı ekmekleri hayvanlara ulaştırıyor",
   "doğukan güngör ev kazası geçirdi değneklerle yürüyebiliyor",
   "büyükelçi dr malek mousli türkiye ile arap ülkelerinin iş birliği artık bir zorunluluk",
@@ -4425,6 +4421,10 @@
   "a101de satılması gündem olmuştu hermes yılbaşı partisini falafelcide yaptı",
   "arjantinde gece kulübü çıkışında kan donduran taşlı saldırı",
   "fenerbahçe başkan vekili barış göktürk pfdkya sevk sürecimde yalnız bırakıldım",
-  "otobüslerde yılbaşı yoğunluğu biletlerin yarısı satıldı"
+  "otobüslerde yılbaşı yoğunluğu biletlerin yarısı satıldı",
+  "ak parti de emekli ve spk düzenlemesi imzaya açıldı",
+  "son dakika fenerbahçe başkan vekili barış göktürk istifa etti açıklamaları ses getirdi",
+  "gençlerbirliği kupada net skorla turladı",
+  "yapay zekayı aşk sandı müge anlı rabia çetini aynı yöntemle ikna etti"
  ]
 }
