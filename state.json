@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3686758-rahmi-koctan-besiktasa-ziyaret-serdal-adali-bizzat-karsiladi",
    "https://www.haber7.com/dunya/haber/3686759-fransa-ve-israilden-ortak-iran-karari",
    "https://ekonomi.haber7.com/ekonomi/haber/3686747-bakan-isikhandan-turk-ise-asgari-ucret-ziyareti-gozler-ucuncu-toplantida",
    "https://ekonomi.haber7.com/ekonomi/haber/3686760-hesabi-oderken-surpriz-ucret-donemi-bitiyor-bakanliktan-kuver-ve-servis-ucreti-uyarisi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3687198-trumptan-eisenkotun-yaninda-son-dakika-turkiye-aciklamasi-turkiye-cok-guclu-bir-ulke",
    "https://www.haber7.com/dunya/haber/3687198-trump-eisenkot-ile-gorustu-bomba-turkiye-israil-aciklamasi-turkiye-cok-guclu-bir-ulke",
    "https://www.haber7.com/dunya/haber/3687199-belgrad-belediye-baskani-gozaltina-alindi",
-   "https://www.haber7.com/guncel/haber/3687200-belediye-baskani-ifsa-etti-yeni-partiye-gecin-baskisi"
+   "https://www.haber7.com/guncel/haber/3687200-belediye-baskani-ifsa-etti-yeni-partiye-gecin-baskisi",
+   "https://www.haber7.com/dunya/haber/3687201-efsane-sanatci-clint-eastwood-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/adana-ayazi-ne-zaman-baslayacak-hangi-gun-adana-ayazi-ndan-ilk-tanitim-130100609484"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/rusya-savunma-bakanligi-ukrayna-ordusunun-418-ihasi-dusuruldu-1111065152.html",
    "https://anlatilaninotesi.com.tr/20261216/dogal-gazda-kademeli-tarife-sisteminde-en-cok-merak-edilen-10-soru-ve-10-yanit-1111063708.html",
    "https://anlatilaninotesi.com.tr/20261216/hollanda-basini-avrupali-istihbarat-servisleri-rusyaya-karsi-gizli-sabotaj-agi-kurdu-1111064315.html",
    "https://anlatilaninotesi.com.tr/20261216/rusya-ile-ukrayna-arasinda-simdiye-kadarki-en-kapsamli-savas-esiri-takasi-basladi-1111065633.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/adalet-bakanligi-belirledi-2027de-taniklik-ve-noter-ucretleri-degisiyor-1111207281.html",
    "https://anlatilaninotesi.com.tr/20261223/kripto-para-platformunda-guvenlik-alarmi-yatirma-ve-cekme-islemleri-durdu-sicak-cuzdanlarda-kisitli-1111207589.html",
    "https://anlatilaninotesi.com.tr/20261223/trump-eisenkot-ile-irani-gorustu-su-an-icin-acil-plan-yok-teslim-olmazlarsa-karar-vermek-zorunda-1111207923.html",
-   "https://anlatilaninotesi.com.tr/20261223/hollywood-efsanesi-clint-eastwood-96-yasinda-hayatini-kaybetti-1111208802.html"
+   "https://anlatilaninotesi.com.tr/20261223/hollywood-efsanesi-clint-eastwood-96-yasinda-hayatini-kaybetti-1111208802.html",
+   "https://anlatilaninotesi.com.tr/20261223/afad-duyurdu-izmir-dikilide-4-buyuklugunde-deprem-1111208979.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2921,8 +2921,6 @@
   ]
  },
  "recent_titles": [
-  "bakan kacırdan avrupaya made in eu mesajı",
-  "trabzonspordan sponsorluk kararı yollar ayrıldı",
   "trabzonspor ile papara yollarını ayırdı kapa bildirildi",
   "milli sporcudan dünya şampiyonasında altın madalya",
   "bakan gülerden s400 açıklaması",
@@ -4420,6 +4418,8 @@
   "trump eisenkot ile görüştü bomba türkiyeisrail açıklaması türkiye çok güçlü bir ülke",
   "belgrad belediye başkanı gözaltına alındı",
   "belediye başkanı ifşa etti yeni partiye geçin baskısı",
-  "hollywood efsanesi clint eastwood 96 yaşında hayatını kaybetti"
+  "hollywood efsanesi clint eastwood 96 yaşında hayatını kaybetti",
+  "efsane sanatçı clint eastwood hayatını kaybetti",
+  "afad duyurdu izmir dikilide 4 büyüklüğünde deprem"
  ]
 }
