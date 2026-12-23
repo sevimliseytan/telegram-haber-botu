@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687009-bakan-simsek-2026-yakin-tarihin-en-sikintili-yillarindan-biri-oldu",
    "https://spor.haber7.com/ikinci-lig/haber/3687017-lig-liderinden-mert-hakan-yandas-icin-transfer-aciklamasi",
    "https://www.haber7.com/guncel/haber/3687018-misirdan-turkiyeye-gelen-hastanin-7-saatlik-ameliyatla-omurgasi-duzeltildi",
    "https://www.haber7.com/siyaset/haber/3687019-onder-aksakaldan-made-in-europe-aciklamasi-hukumete-cagri",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/saglik/haber/3687465-cogumuzun-bilmedigi-aci-gercek-kalbimiz-bizden-yasli-olabilir",
    "https://spor.haber7.com/dunya-ligleri/haber/3687466-ronaldo-ve-merih-finalde-karsilasti-ronaldo-36-kupasini-kazandi",
    "https://www.haber7.com/siyaset/haber/3687468-chp-tek-tek-ifsa-etti-ekrem-imamoglunun-adayligi-da-sahte-cikti-soke-eden-imza-tutanagi",
-   "https://www.haber7.com/saglik/haber/3687467-anne-adaylarinda-sosyal-medya-bagimliligi-artti-kusursuz-gebelik-algisi-geldi"
+   "https://www.haber7.com/saglik/haber/3687467-anne-adaylarinda-sosyal-medya-bagimliligi-artti-kusursuz-gebelik-algisi-geldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687469-bakan-kacirdan-made-in-eu-kararina-tepki-elimiz-bos-degil"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/gozde-tatil-ulkesi-taylanda-giris-ucreti-geliyor-turk-turistleri-de-kapsiyor-1111084169.html",
    "https://anlatilaninotesi.com.tr/20261217/2027de-ihracati-yasaklanan-cicek-soganlari-belirlendi-1111085029.html",
    "https://anlatilaninotesi.com.tr/20261217/indirim-reklamlarina-denetim-47-milyon-tlyi-asan-ceza-kesildi-1111085162.html",
    "https://anlatilaninotesi.com.tr/20261217/bmde-rusyanin-sundugu-nazizmin-yuceltilmesiyle-mucadele-karar-tasarisi-kabul-edildi-1111085978.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/peskov-ukrayna-ateskes-mutabakatini-ihlal-ederse-rusya-derhal-karsilik-verecek-1111228914.html",
    "https://anlatilaninotesi.com.tr/20261223/demansla-mucadele-ediyordu-bruce-willisin-son-durumu-ortaya-cikti-1111229028.html",
    "https://anlatilaninotesi.com.tr/20261223/rusya-ve-arap-ulkeleri-gazzede-ateskes-mutabakatlarinin-uygulanmasinda-kayda-deger-ilerleme-yok-1111229317.html",
-   "https://anlatilaninotesi.com.tr/20261223/cristiano-ronaldo-durdurulamiyor-38-kupa-ve-992-gol-1111229627.html"
+   "https://anlatilaninotesi.com.tr/20261223/cristiano-ronaldo-durdurulamiyor-38-kupa-ve-992-gol-1111229627.html",
+   "https://anlatilaninotesi.com.tr/20261223/spacex-ukraynada-starlink-terminalleri-izinsiz-kullanildi-1111229788.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2930,7 +2930,6 @@
   ]
  },
  "recent_titles": [
-  "kürsüye diploma ekrem imamoğlu yazılı pankartla çıktı tansiyon yükseldi",
   "istanbulda geriden gelerek 3 puanı aldılar",
   "çinde 11 yıl sonra ilk mers vakaları görüldü 1 kişi hayatını kaybetti",
   "çinde 11 yıl sonra ilk kez görüldü",
@@ -4429,6 +4428,7 @@
   "ronaldo ve merih finalde karşılaştı ronaldo 36 kupasını kazandı",
   "chp tek tek ifşa etti ekrem imamoğlunun adaylığı da sahte çıktı şoke eden imza tutanağı",
   "anne adaylarında sosyal medya bağımlılığı arttı kusursuz gebelik algısı geldi",
-  "cristiano ronaldo durdurulamıyor 38 kupa ve 992 gol"
+  "cristiano ronaldo durdurulamıyor 38 kupa ve 992 gol",
+  "spacex ukraynada starlink terminalleri izinsiz kullanıldı"
  ]
 }
