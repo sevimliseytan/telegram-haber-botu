@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687021-dunyanin-en-buyuk-ucuncu-kutuphanesi-ankarada-ziyaretci-sayisi-11-milyonu-asti",
-   "https://www.haber7.com/kultur/haber/3687020-en-uzun-gece-karakoc-siirleriyle-taclandi",
    "https://spor.haber7.com/trabzonspor/haber/3687023-trabzonspor-218-gun-sonra-ilki-yasadi",
    "https://www.haber7.com/medya/haber/3687024-bilmezler-ki-kalbimdesinde-dugunu-bozacak-plan-nasil-sonuclanacak",
    "https://www.haber7.com/medya/haber/3687025-gelinde-irem-kurtulabilecek-mi-yere-dusup-fenalasiyor",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687471-made-in-eu-girisimi-233-milyar-euroluk-ticareti-yakabilir-turkiyeden-karsilik-sinyali",
    "https://www.haber7.com/guncel/haber/3687472-afaddan-van-depremi-aciklamasi",
    "https://spor.haber7.com/galatasaray/haber/3687451-tam-7-gol-atildi-galatasaray-kupada-farkli-turladi",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687473-5-gollu-macta-tur-bileti-alanyasporun"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687473-5-gollu-macta-tur-bileti-alanyasporun",
+   "https://spor.haber7.com/galatasaray/haber/3687474-galatasaray-sampiyonlar-liginde-son-16ya-yukseldi",
+   "https://www.haber7.com/dunya/haber/3687475-turkakimda-kritik-dava-sonuclandi-avrupa-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/kadir-inanirin-mirasini-kime-biraktigi-belli-oldu-1111085842.html",
    "https://anlatilaninotesi.com.tr/20261217/arastirma-ortaya-koydu-dunya-genelinde-cogu-kisinin-daha-fazla-tuketmesi-gereken-bir-besin-var-1111086167.html",
    "https://anlatilaninotesi.com.tr/20261217/kozinoglunun-olumune-iliskin-sorusturma-gozaltina-alinan-iki-oyuncu-adli-kontrolle-serbest-1111086884.html",
    "https://anlatilaninotesi.com.tr/20261217/aranan-hukumlu-eglence-merkezinde-canli-yayin-yaparken-yakalandi-o-anlari-kaydetti-1111087489.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/turk-dizileri-137-ulkede-izlniyor-sarkilari-56-ulknin-listesinde-dikkat-ceken-veriler-aciklandi-1111229914.html",
    "https://anlatilaninotesi.com.tr/20261223/nato-genel-sekreteri-rutteden-ukraynaya-destegi-artirma-cagrisi-1111230236.html",
    "https://anlatilaninotesi.com.tr/20261223/yeniden-refah-partisinde-istifa-konya-milletvekili-ali-yukselin-yeni-adresi-belli-oldu-1111230355.html",
-   "https://anlatilaninotesi.com.tr/20261223/zonguldakta-ruhsatsiz-isletilen-maden-ocaginda-yaralanma-olayina-iliskin-3-tutuklama-1111230472.html"
+   "https://anlatilaninotesi.com.tr/20261223/zonguldakta-ruhsatsiz-isletilen-maden-ocaginda-yaralanma-olayina-iliskin-3-tutuklama-1111230472.html",
+   "https://anlatilaninotesi.com.tr/20261223/galatasaray-mussporu-7-golle-gecerek-kupada-tur-atladi-1111230793.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2930,8 +2930,6 @@
   ]
  },
  "recent_titles": [
-  "arap koalisyonu ras isa limanını hedef aldı husilerden suudi arabistanın limanlarına saldırı tehdidi",
-  "bakanlıktan fotoğraf açıklaması alçakça bir çarpıtma ve açık algı operasyonu",
   "galatasarayın yıldızlarından beraberlik yorumları",
   "tarım işçilerini taşıyan minibüs devrildi 1 ölü 7 yaralı",
   "afad muğlada 4 büyüklüğünde deprem meydana geldiğini duyurdu",
@@ -4429,6 +4427,8 @@
   "yeniden refah partisinde istifa konya milletvekili ali yükselin yeni adresi belli oldu",
   "5 gollü maçta tur bileti alanyasporun",
   "galatasaray şampiyonlar liginde son 16ya yükseldi",
-  "zonguldakta ruhsatsız işletilen maden ocağında yaralanma olayına ilişkin 3 tutuklama"
+  "zonguldakta ruhsatsız işletilen maden ocağında yaralanma olayına ilişkin 3 tutuklama",
+  "türkakımda kritik dava sonuçlandı avrupa kaybetti",
+  "galatasaray muşsporu 7 golle geçerek kupada tur atladı"
  ]
 }
