@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3686931-kanarya-turkiye-kupasinda-sahaya-cikiyor-fenerbahce-erzincanspor-muhtemel-11ler",
-   "https://www.haber7.com/guncel/haber/3686932-konyadaki-binanin-cokmeden-onceki-hali-ortaya-cikti",
-   "https://www.haber7.com/yasam/haber/3686933-hemen-kontrol-edin-hesabinizdaki-parayi-ele-geciriyorlar-5ine-bakin",
    "https://www.haber7.com/dunya/haber/3686934-52-yil-once-terk-edildiler-8-inek-ve-1-boga-issiz-adanin-kaderini-degistirdi",
    "https://www.haber7.com/guncel/haber/3686935-konyada-coken-binanin-enkazinda-kalan-ailenin-depremzede-oldugu-ortaya-cikti",
    "https://www.haber7.com/siyaset/haber/3686936-izmirde-parti-degisikligi-sahaya-yansidi-sehirde-buyuk-hareketlilik",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687372-ak-parti-de-emekli-ve-spk-duzenlemesi-imzaya-acildi",
    "https://spor.haber7.com/fenerbahce/haber/3687369-son-dakika-fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-aciklamalari-ses-getirdi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687373-genclerbirligi-kupada-net-skorla-turladi",
-   "https://www.haber7.com/yasam/haber/2988984-seyh-edebali-aslinda-kimdir-vefatinin-700uncu-yilinda-rahmetle-aniliyor"
+   "https://www.haber7.com/yasam/haber/2988984-seyh-edebali-aslinda-kimdir-vefatinin-700uncu-yilinda-rahmetle-aniliyor",
+   "https://spor.haber7.com/fenerbahce/haber/3687369-fenerbahce-baskan-vekili-baris-gokturk-itibar-kaybi-yasadim-dedi-ve-istifa-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3685608-cezasi-280-bin-tl-varsa-hemen-degistirin-sadece-9-gununuz-kaldi",
+   "https://www.haber7.com/3sayfa/haber/3687374-karsta-korkunc-saldiri-evinin-onunde-vurularak-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yapay-zekayi-ask-sandi-muge-anli-rabia-cetin-i-ayni-yontemle-ikna-etti-130100609565"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261216/abdde-serbest-birakilan-gazeteci-akincenko-lavrovun-ucagiyla-moskovaya-dondu-1111077024.html",
    "https://anlatilaninotesi.com.tr/20261216/ibb-duyurdu-yeni-metro-hatti-yilbasina-kadar-ucretsiz-olacak-1111077143.html",
    "https://anlatilaninotesi.com.tr/20261216/kushner-ukraynada-karsilikli-fayda-saglayacak-uzlasi-icin-cozum-yollari-bulduk-1111078261.html",
    "https://anlatilaninotesi.com.tr/20261216/2026-fifa-kitalararasi-kupanin-sahibi-psg-oldu-1111078579.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261223/meb-yonetmeligi-guncelledi-ozel-egitimde-ders-sureleri-degisti-1111220602.html",
    "https://anlatilaninotesi.com.tr/20261223/imf-ukraynanin-borc-yuku-surdurulemez-1111221631.html",
    "https://anlatilaninotesi.com.tr/20261223/pakistan-afganistana-hava-saldirisi-duzenledi-en-az-12-kisi-hayatini-kaybetti-1111220244.html",
-   "https://anlatilaninotesi.com.tr/20261223/otobuslerde-yilbasi-yogunlugu-biletlerin-yarisi-satildi-1111221768.html"
+   "https://anlatilaninotesi.com.tr/20261223/otobuslerde-yilbasi-yogunlugu-biletlerin-yarisi-satildi-1111221768.html",
+   "https://anlatilaninotesi.com.tr/20261223/fenerbahce-baskan-vekili-baris-gokturk-istifa-etti-1111222093.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2926,9 +2926,6 @@
   ]
  },
  "recent_titles": [
-  "büyükelçi dr malek mousli türkiye ile arap ülkelerinin iş birliği artık bir zorunluluk",
-  "23 yıldır aranan cinayet ve yağma zanlısı yakalandı",
-  "milyonlarca vatandaşı ilgilendiriyor bakanlık uyardı tarihleri kontrol edin",
   "jandarmadan 70 ilde yasa dışı bahis ve kumar operasyonu bin 196 gözaltı",
   "arda turana ukraynada şok men edildi",
   "halıdaki gizli serveti buldu 330 gram altını bulan çalışan ödüllendirildi",
@@ -4425,6 +4422,9 @@
   "gençlerbirliği kupada net skorla turladı",
   "yapay zekayı aşk sandı müge anlı rabia çetini aynı yöntemle ikna etti",
   "şeyh edebali aslında kimdir vefatının 700üncü yılında rahmetle anılıyor",
-  "cezası 280 bin tl varsa hemen değiştirin sadece 9 gününüz kaldı"
+  "cezası 280 bin tl varsa hemen değiştirin sadece 9 gününüz kaldı",
+  "karsta korkunç saldırı evinin önünde vurularak öldü",
+  "kübaya askeri müdahale sinyali",
+  "fenerbahçe başkan vekili barış göktürk istifa etti"
  ]
 }
