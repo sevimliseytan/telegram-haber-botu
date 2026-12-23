@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3686921-altin-son-haftalarin-en-dusuk-seviyesinde-yatirimcilar-dikkat",
    "https://ekonomi.haber7.com/ekonomi/haber/3686920-dolar-ve-euro-kac-tl-oldu-iste-gunun-ilk-fiyatlari",
    "https://www.haber7.com/guncel/haber/3686923-yaziklar-olsun",
    "https://www.haber7.com/guncel/haber/3686922-imamoglu-sorusturmasi-cok-sayida-gozalti-karari1-isim-isim-liste",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687361-trump-rotasi-turkiye-icin-tarihi-firsat-kacirilirsa-transit-yola-donusebilir",
    "https://www.haber7.com/teknoloji/haber/3687363-aselsandan-198-uyduluk-dev-hamle-gokbagi-ile-yorungede-kesintisiz-5g-donemi",
    "https://www.haber7.com/dunya/haber/3687354-abdden-avrupa-ulkesine-f-35-uyarisi-alacaksaniz-alin-atesle-oynuorsunuz",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687364-japonyanin-rekor-butce-planinda-artan-vergi-gelirleri-yeni-borclanmayi-sinirlayacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687364-japonyanin-rekor-butce-planinda-artan-vergi-gelirleri-yeni-borclanmayi-sinirlayacak",
+   "https://www.haber7.com/guncel/haber/3687360-cumhurbaskani-erdogan-turkiyeyi-catismalarin-tarafi-haline-getirmelerine-firsat-vermedik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/tem-otoyolu-nda-korkutan-anlar-unlu-spiker-merve-dinckol-4-aylik-kiziyla-trafik-kazasi-gecirdi-130100607441",
    "https://www.mynet.com/magazin/seyma-subasi-nin-menemenine-yorum-yagdi-gorenler-ayni-seyi-soyledi-130100607429",
    "https://www.mynet.com/magazin/nurgul-yesilcay-dan-sasirtan-3-kilo-itirafi-diyet-yapmadan-zayifladi-130100607426",
    "https://www.mynet.com/magazin/jennifer-lopez-formda-kalmasinin-sirrini-acikladi-vucudunu-degistiren-egzersizi-itiraf-etti-130100607423",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/cagri-hakan-balta-formasini-cikarip-annesine-hediye-etti-sosyal-medya-onlari-konusuyor-130100609553",
    "https://www.mynet.com/magazin/bruce-willis-in-son-saglik-durumu-paylasildi-artik-konusmakta-zorlaniyor-130100609556",
    "https://www.mynet.com/magazin/anne-yarisi-14-bolum-1-fragman-izle-boyle-giderse-reytingler-duser-130100609559",
-   "https://www.mynet.com/magazin/esref-derin-e-masaj-yapti-sosyal-medya-yikildi-esref-tek-2-bolum-sahnesi-130100609532"
+   "https://www.mynet.com/magazin/esref-derin-e-masaj-yapti-sosyal-medya-yikildi-esref-tek-2-bolum-sahnesi-130100609532",
+   "https://www.mynet.com/magazin/a101-de-satilmasi-gundem-olmustu-hermes-yilbasi-partisini-falafelcide-yapti-130100609562"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261216/peskovdan-kievin-cevrim-ici-muzakere-onerisine-yanit-moskovada-yuz-yuze-gorusulebilir-1111076684.html",
@@ -2926,11 +2926,6 @@
   ]
  },
  "recent_titles": [
-  "posta ağlarının küresel eticarette güçlendirilmesi için astana mutabakatına imza atıldı",
-  "tezgahlarda balık bolluğu yaşanıyor 24 bin ton istavrit ve çinekop avlandı",
-  "37 yaşında bir kupa daha thomas müller kariyerinin 36 şampiyonluğunu kazandı",
-  "akasya durağının dileki pelin sönmez son haliyle gündemde yıllar yaramış",
-  "yıkanmaya gönderilen halıdan 330 gram altın çıktı bulan çalışan ödüllendirildi",
   "müsavat dervişoğlundan imamoğluna soğuk duş savunulamaz deyip çağrı yaptı",
   "kadıköyde chobani derbisi bir ilk yaşanacak",
   "samsunun değerli alimlerinden ali düzenli hocaefendi vefat etti",
@@ -4425,6 +4420,11 @@
   "japonyanın rekor bütçe planında artan vergi gelirleri yeni borçlanmayı sınırlayacak",
   "ispanya 2027 eurovisiona katılmayacak",
   "öğretmen maaşları ne kadar olacak 2027",
-  "pakistan afganistana hava saldırısı düzenledi en az 12 kişi hayatını kaybetti"
+  "pakistan afganistana hava saldırısı düzenledi en az 12 kişi hayatını kaybetti",
+  "cumhurbaşkanı erdoğan türkiyeyi çatışmaların tarafı haline getirmelerine fırsat vermedik",
+  "dışişleri bakanı fidan eski kktc başbakanı üstel ile ankarada bir araya geldi",
+  "fenerbahçe başkan vekili barış göktürk itibar kaybı yaşadım",
+  "bakan çiftçiden kaymakamlara talimat işte 5 maddelik yol haritası",
+  "a101de satılması gündem olmuştu hermes yılbaşı partisini falafelcide yaptı"
  ]
 }
