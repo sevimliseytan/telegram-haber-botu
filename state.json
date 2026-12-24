@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687125-canakkalenin-29-adrese-uyusturucu-operasyonu",
-   "https://spor.haber7.com/super-lig/haber/3687127-amedin-yildizi-rekor-kirdi",
-   "https://www.haber7.com/medya/haber/3687128-trt-dinle-2-milyon-indirmeyi-asti",
-   "https://www.haber7.com/dunya/haber/3687129-israil-ve-avrupa-ulkesi-anlasti-kritik-bir-donum-noktasi-deyip-duyurdular",
    "https://www.haber7.com/guncel/haber/3687120-ak-partinin-aci-kaybi-cumhurbaskani-erdoganin-kader-arkadasi-resat-sozen-vefat-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3686952-borsa-gunu-dususle-tamamladi",
    "https://spor.haber7.com/super-lig/haber/3687131-super-ligden-6-takim-pfdkya-sevk-edildi",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687568-asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek",
    "https://www.haber7.com/yasam/haber/3687569-bir-garip-ilan-her-seyiyle-muhayyer-dedigi-katirin-fiyati-sasirtti",
    "https://www.haber7.com/dunya/haber/3687570-abdde-insaat-halindeki-depo-coktu-3-isci-hayatini-kaybetti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687571-finansla-gelecek-projesi-her-1-tllik-yatirimla-512-tl-sosyal-deger-kazandirdi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687571-finansla-gelecek-projesi-her-1-tllik-yatirimla-512-tl-sosyal-deger-kazandirdi",
+   "https://www.haber7.com/medya/haber/3687572-sevilen-dizi-final-yapti-hikayesi-sona-erdi-artik-goremeyeceksiniz",
+   "https://www.haber7.com/guncel/haber/3687573-sofralara-dana-diye-gelen-urun-manda-eti-cikti",
+   "https://www.haber7.com/seyahat/haber/3687574-samsunun-batik-minaresi-gece-isiklandirmasiyla-goz-kamastiriyor",
+   "https://www.haber7.com/dunya/haber/3687575-guney-afrikada-buyuk-yangin-onlarca-ev-kule-dondu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/abbey-clancy-den-gta-6-tepkisi-oyunu-oynamak-icin-izin-alan-calisanlarini-kovmakla-tehdit-etti-130100607387",
    "https://www.mynet.com/magazin/miley-cyrus-ve-maxx-morando-sessiz-sedasiz-evlendi-130100607384",
    "https://www.mynet.com/magazin/baskalarinin-hayati-8-bolumde-neslihan-erim-ve-sema-yi-yatakta-basti-130100607378",
    "https://www.mynet.com/magazin/necati-sasmaz-ve-ali-koc-yan-yana-sosyal-medyada-yorum-yagdi-130100607369",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/sevdan-bir-ates-te-beklenmedik-degisiklik-yeni-senaristler-belli-oldu-130100609604",
    "https://www.mynet.com/magazin/sifanur-gul-un-davet-tarzi-begenilmedi-evdeki-perdeyi-ustune-dolamis-130100609610",
    "https://www.mynet.com/magazin/yalcin-ozden-den-uzen-haber-ailesi-dua-istedi-130100609613",
-   "https://www.mynet.com/magazin/nesrin-cavadzade-den-beklenmedik-hamle-nikah-fotograflarini-kaldirdi-130100609616"
+   "https://www.mynet.com/magazin/nesrin-cavadzade-den-beklenmedik-hamle-nikah-fotograflarini-kaldirdi-130100609616",
+   "https://www.mynet.com/magazin/mesam-40-inci-yil-kutlamalarinin-finalini-izmir-de-yapti-130100609625"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/aym-karar-verdi-hisseli-tapularda-yeni-donem--1111093033.html",
@@ -2934,8 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "israil türkçe bilen istihbarat uzmanları arıyor",
-  "polis kızı şarkıcı ebru yaşarın acı günü",
   "fatihin mirası 150 yıl sonra edirne silüetinde cihannüma kasrı yeniden yükseliyor",
   "montellaya süper lig ekibinden cazip teklif yıllık 5 milyon euro",
   "diyarbakırda 22 gün önce evlenme teklifi ettiği kadını öldürdü",
@@ -4433,6 +4431,8 @@
   "sevilen dizi final yaptı hikayesi sona erdi artık göremeyeceksiniz",
   "sofralara dana diye gelen ürün manda eti çıktı",
   "samsunun batık minaresi gece ışıklandırmasıyla göz kamaştırıyor",
-  "prof dr esin davutoğlu şenol grip sezonu erken başladı insanlar çok daha fazla etkileniyor"
+  "prof dr esin davutoğlu şenol grip sezonu erken başladı insanlar çok daha fazla etkileniyor",
+  "güney afrikada büyük yangın onlarca ev küle döndü",
+  "mesam 40ıncı yıl kutlamalarının finalini izmirde yaptı"
  ]
 }
