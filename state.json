@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687284-asgari-ucret-artisi-sonrasi-marketlerde-fiyat-denetimi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687285-rusya-383-bin-isci-alacak-turkiye-de-listede-iste-aranan-meslekler-ve-sartlar",
    "https://www.haber7.com/dunya/haber/3687286-emel-bebek-istanbulda-ameliyat-edildi",
    "https://www.haber7.com/dunya/haber/3687288-kolombiyada-motosikletli-duvara-carpip-firladi-ayni-evde-ucuncu-kaza",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687741-bakan-kacirdan-otomotiv-sanayisi-icin-yeni-mesaj-hedef-2-milyon-arac",
    "https://www.haber7.com/guncel/haber/3687743-saglik-bakani-kemal-memisoglu-sbu-gulhane-kulliyesi-akademik-yil-acilis-torenine-katildi",
    "https://www.haber7.com/guncel/haber/3687744-ticaret-bakanligindan-made-in-eu-aciklamasi-ortak-calismalarimizi-surduruyoruz",
-   "https://www.haber7.com/dunya/haber/3687745-azerbaycandan-son-dakika-ermenistan-aciklamasi-herkes-tarafindan-bilinmeli"
+   "https://www.haber7.com/dunya/haber/3687745-azerbaycandan-son-dakika-ermenistan-aciklamasi-herkes-tarafindan-bilinmeli",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687742-baskan-erdogandan-tarihi-paylasim-iste-kaan-1-savas-ucaginin-ilk-ucusu-yer-gok-inledi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/burnham-muhalefet-lideri-badenochu-rusya-ile-gerilimi-tirmandirmak-istemekle-sucladi-1111106545.html",
    "https://anlatilaninotesi.com.tr/20261217/iran-hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi-1111106698.html",
    "https://anlatilaninotesi.com.tr/20261217/trumpin-veto-karari-gecersiz-kilindi-epstein-tasarisi-abd-senatosunda-kabul-edilerek-yasalasti-1111106835.html",
    "https://anlatilaninotesi.com.tr/20261217/mecliste-kabul-edildi-izmirde-riskli-yapilar-icin-kira-ve-tasinma-destegi-karari-1111106977.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/isim-benzerligi-nedeniyle-bulgaristanda-tutuklandi-3-ay-sonra-turkiyeye-getirildi--1111249011.html",
    "https://anlatilaninotesi.com.tr/20261224/el-ninonun-alti-yillik-maliyeti-176-trilyon-dolara-ulasabilir-1111248795.html",
    "https://anlatilaninotesi.com.tr/20261224/petrol-trumpin-iran-aciklamasiyla-gerilerken-brent-yili-yuzde-48-yukselisle-kapatmaya-hazirlaniyor-1111249576.html",
-   "https://anlatilaninotesi.com.tr/20261224/cumhurbaskani-erdogan-aym-baskani-inceyi-kabul-etti-1111250105.html"
+   "https://anlatilaninotesi.com.tr/20261224/cumhurbaskani-erdogan-aym-baskani-inceyi-kabul-etti-1111250105.html",
+   "https://anlatilaninotesi.com.tr/20261224/urdunlu-uzman-imf-ukrayna-uzerinden-rusyayi-yipratmayi-amaclayan-batinin-siyasi-araclarindan-biri-1111250354.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2939,8 +2939,6 @@
   ]
  },
  "recent_titles": [
-  "adanada çay tartışması kanlı bitti şüpheli 21 gün sonra teslim oldu",
-  "şanlıurfada çaresiz bırakan olay önce tavukları şimdi de keçileri çalındı",
   "tüketici güven endeksi aralıkta aylık bazda yüzde 14 azalarak 856 oldu",
   "tüik açıkladı tüketici güveni aralık ayında geriledi",
   "araç alıp satacaklar dikkat yargıtaydan emsal karar geldi 9 yıllık mücadelenin sonu",
@@ -4438,6 +4436,8 @@
   "sağlık bakanı kemal memişoğlu sbü gülhane külliyesi akademik yıl açılış törenine katıldı",
   "ticaret bakanlığından made in eu açıklaması ortak çalışmalarımızı sürdürüyoruz",
   "cumhurbaşkanı erdoğan aym başkanı inceyi kabul etti",
-  "azerbaycandan son dakika ermenistan açıklaması herkes tarafından bilinmeli"
+  "azerbaycandan son dakika ermenistan açıklaması herkes tarafından bilinmeli",
+  "başkan erdoğandan tarihi paylaşım işte kaan 1 savaş uçağının ilk uçuşu yer gök inledi",
+  "ürdünlü uzman imf ukrayna üzerinden rusyayı yıpratmayı amaçlayan batının siyasi araçlarından biri"
  ]
 }
