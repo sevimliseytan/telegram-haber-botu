@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687146-fenerbahce-erzincanspor-ilk-11ler-belli-oldu",
-   "https://www.haber7.com/dunya/haber/3687147-hollandada-belediye-otobusu-viyadukten-dustu",
-   "https://www.haber7.com/siyaset/haber/3687148-son-dakika-erdogandan-son-dakika-aciklamalar",
    "https://www.haber7.com/dunya/haber/3687149-pakistan-son-dakika-duyurdu-bolgede-sicak-saatler-2-ulkeye-askeri-harekat-baslatabiliriz",
    "https://spor.haber7.com/basketbol/haber/3687151-besiktas-fenerbahce-canli",
    "https://www.haber7.com/kultur/haber/3687117-cektikleri-belgesel-yuzunden-vatandasliktan-atilmayla-tehdit-ediliyorlar",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3687588-gocuk-altinda-kalan-isci-kurtarildi",
    "https://www.haber7.com/guncel/haber/3687589-mhpden-sazdan-soze-degerler-kitabi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687590-makine-ve-techizata-yapilan-yatirim-harcamalari-35-trilyon-lirayi-gecti",
-   "https://www.haber7.com/guncel/haber/3687592-coken-binadan-sag-cikarilan-genc-yasananlari-anlatti-kardesim-citirti-seslerini-duymus"
+   "https://www.haber7.com/guncel/haber/3687592-coken-binadan-sag-cikarilan-genc-yasananlari-anlatti-kardesim-citirti-seslerini-duymus",
+   "https://spor.haber7.com/ikinci-lig/haber/3687591-bursaspordan-tffye-buyuk-tepki",
+   "https://www.haber7.com/yasam/haber/3687593-60-yildir-yoktu-ilk-kez-ortaya-cikti-gorenlerin-agzini-acik-biraktirdi",
+   "https://www.haber7.com/dunya/haber/3687594-yalan-video-17-milyon-izlenme-ve-olum-tehditleri-musluman-cocuklari-okulda-avlayin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/murat-basoglu-gozaltina-alindi-yunanistan-da-yaptigi-is-ortaya-cikti-130100607579",
    "https://www.mynet.com/magazin/feyza-civelek-ten-yeralti-dizisi-sorusuna-yanit-surpriz-olsun-130100607582",
    "https://www.mynet.com/magazin/masterchef-guzide-mertcan-dan-yeni-proje-roman-yazdi-130100607588",
    "https://www.mynet.com/magazin/ufuk-beydemir-baba-oldu-kizina-bakin-hangi-ismi-verdi-130100607594",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/mesam-40-inci-yil-kutlamalarinin-finalini-izmir-de-yapti-130100609625",
    "https://www.mynet.com/magazin/peker-acikalin-tuzlu-kahve-nin-teklifini-senaryo-nedeniyle-reddetti-130100609619",
    "https://www.mynet.com/magazin/23-aralik-reyting-sonuclari-aciklandi-zirve-yeralti-dizisinin-130100609622",
-   "https://www.mynet.com/magazin/sevdigim-sensin-30-bolum-2-fragman-bu-cifte-yazik-ettiniz-130100609628"
+   "https://www.mynet.com/magazin/sevdigim-sensin-30-bolum-2-fragman-bu-cifte-yazik-ettiniz-130100609628",
+   "https://www.mynet.com/magazin/hande-ercel-in-cilt-bakimi-ve-guzellik-rutini-bol-su-gunes-kremi-ve-minimum-makyaj-130100609631"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/g3-g7-ve-g20-nedir-kuresel-gucun-masalarinda-kimler-var-1111088793.html",
    "https://anlatilaninotesi.com.tr/20261217/nepalden-israilin-bm-tesisi-saldirisina-iliskin-cagri-sorumlular-hesap-vermeli-1111093377.html",
    "https://anlatilaninotesi.com.tr/20261217/dunyaca-unlu-milyonluk-canta-zincir-markette-satisa-cikti-stoklar-aninda-tukendi-sosyal-medya-1111094028.html",
    "https://anlatilaninotesi.com.tr/20261217/abdde-65-yillik-gelenek-sona-erebilir-115-trilyon-dolarlik-savunma-tasarisi-reddedildi-1111094155.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/elektrik-sayaclarinda-muayene-ve-degisim-zorunlulugu-son-tarih-31-aralik-2027-1111235854.html",
    "https://anlatilaninotesi.com.tr/20261224/prof-dr-esin-davutoglu-senol-grip-sezonu-erken-basladi-insanlar-cok-daha-fazla-etkileniyor-1111235971.html",
    "https://anlatilaninotesi.com.tr/20261224/imar-yonetmeliginde-yeni-donem-cam-balkon-ve-teraslara-yeni-sartlar-getirildi-1111236247.html",
-   "https://anlatilaninotesi.com.tr/20261224/sokak-lambasindan-kacak-elektrik-kullanildigi-ortaya-cikti-priz-takip-elektrikli-bisikletleri-sarj-1111236164.html"
+   "https://anlatilaninotesi.com.tr/20261224/sokak-lambasindan-kacak-elektrik-kullanildigi-ortaya-cikti-priz-takip-elektrikli-bisikletleri-sarj-1111236164.html",
+   "https://anlatilaninotesi.com.tr/20261224/trump-rusya-ile-ukrayna-arasindaki-noel-ateskesi-barisa-atilan-bir-adim-1111236885.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,11 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "istanbulda komşu dehşeti darbedildiğini iddia eden kadın 20 yıldır bu çileyi çekiyorum",
-  "başkan altay tarih verdi mevlevi dergâhı 2027de kapılarını açıyor",
-  "yeni asgari ücret için geri sayım milyonların gözü üçüncü toplantıda",
-  "ekvadorda sel felaketi en az 11 ölü",
-  "kim kardashianın çalışanlarına dağıttığı yılbaşı hediyeleri gündemde rolex hermes çanta ve botoks",
   "galatasaray muşspor maçının hazırlıklarına başladı",
   "fenerbahçede abdullah kiğılı için mevlit okutuldu",
   "tzobdan çiftçi borçlarının faizsiz en az 1 yıl ertelenmesi talebi",
@@ -4433,6 +4428,11 @@
   "makine ve teçhizata yapılan yatırım harcamaları 35 trilyon lirayı geçti",
   "çöken binadan sağ çıkarılan genç yaşananları anlattı kardeşim çıtırtı seslerini duymuş",
   "bursaspordan tffye büyük tepki",
-  "60 yıldır yoktu ilk kez ortaya çıktı görenlerin ağzını açık bıraktırdı"
+  "60 yıldır yoktu ilk kez ortaya çıktı görenlerin ağzını açık bıraktırdı",
+  "yalan video 17 milyon izlenme ve ölüm tehditleri müslüman çocukları okulda avlayın",
+  "figenin öldürülmesine ilişkin davada yeni gelişme",
+  "aksarayda acı olay pencereden düştüğü iddia edilen özge hayatını kaybetti",
+  "hande erçelin cilt bakımı ve güzellik rutini bol su güneş kremi ve minimum makyaj",
+  "trump rusya ile ukrayna arasındaki noel ateşkesi barışa atılan bir adım"
  ]
 }
