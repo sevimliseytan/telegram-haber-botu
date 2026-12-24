@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687053-iranda-bir-ayda-ucuncu-tatil-karari-tum-kamu-kuruluslari-kapandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687052-10-dakikalik-yol-1-dakikaya-indi-yillik-18-milyar-tl-tasarruf-eyfel-kulesini-solladi",
    "https://spor.haber7.com/besiktas/haber/3687055-dusan-vlahovice-premier-ligden-2-teklif-kararini-verdi",
    "https://www.haber7.com/dunya/haber/3687056-2026da-dunya-besik-gibi-sallandi-pasifik-ates-cemberinde-15-dev-deprem",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687496-8-yillik-korkunc-bilanco-gidada-etiket-oyunu-vatandasi-bezdirdi",
    "https://www.haber7.com/guncel/haber/3687497-hastanelerde-yogunluk-uclu-virus-salgini-acilleri-kitledi",
    "https://www.haber7.com/seyahat/haber/3687498-tokatin-lezzet-mirasi-kusaktan-kusaga-yasatiliyor",
-   "https://www.haber7.com/guncel/haber/3687497-uclu-virus-acillerimizi-kilitledi-dunya-da-kiriliyor-abdde-binlerce-olu-var"
+   "https://www.haber7.com/guncel/haber/3687497-uclu-virus-acillerimizi-kilitledi-dunya-da-kiriliyor-abdde-binlerce-olu-var",
+   "https://www.haber7.com/seyahat/haber/3687499-palandokende-kayak-keyfi-gunes-battiktan-sonra-da-suruyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sevdigim-sensin-neden-final-yapiyor-aytac-sasmaz-dan-aciklama-130100609577"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/israil-isgal-altindaki-bati-seriada-3-binin-uzerinde-konut-yerlesim-planinin-ilerletilmesini-1111090873.html",
    "https://anlatilaninotesi.com.tr/20261217/tff-duyurdu-haftanin-hakemleri-belli-oldu-1111091063.html",
    "https://anlatilaninotesi.com.tr/20261217/hulya-avsarin-kizi-zehra-cilingiroglunun-ehliyetine-el-konuldu-1111091534.html",
    "https://anlatilaninotesi.com.tr/20261217/g20-trumpin-cenaze-toreniydi-turkiye-trump-yoluna-son-anda-dahil-edildi-1111091677.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/pakistan-afganistana-hava-saldirisi-duzenledi-en-az-12-kisi-hayatini-kaybetti-1111220244.html",
    "https://anlatilaninotesi.com.tr/20261224/mgmden-3-il-icin-saat-1800e-kadar-kuvvetli-saganak-uyarisi-1111232708.html",
    "https://anlatilaninotesi.com.tr/20261224/benzine-beklenenden-daha-buyuk-zam-geldi-50-litrelik-depo-kac-liraya-doluyor-1111233001.html",
-   "https://anlatilaninotesi.com.tr/20261224/resmi-gazetede-yayinlandi-ikinci-cocuk-icin-dogum-yardimina-iki-asamali-zam-geldi-1111233532.html"
+   "https://anlatilaninotesi.com.tr/20261224/resmi-gazetede-yayinlandi-ikinci-cocuk-icin-dogum-yardimina-iki-asamali-zam-geldi-1111233532.html",
+   "https://anlatilaninotesi.com.tr/20261224/bag-kur-ve-gss-borcu-olanlar-2027de-nerede-tedavi-olabilecek-1111233999.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,8 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "türkiye neye hazırlanıyor",
-  "ekinsu cülcüloğlu londrada kapıdan döndü benim kim olduğumu biliyor musun",
   "fethiyenin adını veren kahraman neden şamda yatıyor",
   "turistik değil kaliteli şehirler",
   "türkiyede hava ikiye bölündü iki kent arasında 26 derece fark rüzgarın hızı saatte 60 kmyi bulacak",
@@ -4433,6 +4431,8 @@
   "tokatın lezzet mirası kuşaktan kuşağa yaşatılıyor",
   "üçlü virüs acillerimizi kilitledi dünya da kırılıyor abdde binlerce ölü var",
   "sevdiğim sensin neden final yapıyor aytaç şaşmazdan açıklama",
-  "resmi gazetede yayınlandı ikinci çocuk için doğum yardımına iki aşamalı zam geldi"
+  "resmi gazetede yayınlandı ikinci çocuk için doğum yardımına iki aşamalı zam geldi",
+  "palandökende kayak keyfi güneş battıktan sonra da sürüyor",
+  "bağkur ve gss borcu olanlar 2027de nerede tedavi olabilecek"
  ]
 }
