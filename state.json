@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687165-gelecegin-meslekleri-degisiyor-iste-yildizi-parlayacaklar",
    "https://www.haber7.com/dunya/haber/3687167-siber-saldirilar-ve-sabotajlar-avrupada-hibrit-savas-mi-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687168-made-in-europe-tartismasinda-turkiyeden-karsi-hamle-mesaji-deik-baskani-acikladi",
    "https://www.haber7.com/dunya/haber/3687169-italyadan-eurofighter-typhoon-aciklamasi-iddialari-yalanladilar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/medya/haber/3687610-bilmezler-ki-kalbimdesinde-atharva-kaza-geciriyor-kurtulabilecek-mi",
    "https://spor.haber7.com/super-lig/haber/3687611-super-lig-ekibi-trabzonsporun-golcusu-umut-nayiri-kadrosuna-katiyor-resmi-aciklama",
    "https://www.haber7.com/medya/haber/3687613-gelinde-gozaltina-alinan-deryanin-itirafi-hancere-ne-soyleyecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687614-altin-yatirimcisina-kritik-uyari-6-bin-tlnin-altina-gerileyebilir"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687614-altin-yatirimcisina-kritik-uyari-6-bin-tlnin-altina-gerileyebilir",
+   "https://spor.haber7.com/galatasaray/haber/3687615-rafael-leaodan-gelecegi-hakkinda-aciklama"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/ufuk-beydemir-baba-oldu-kizina-bakin-hangi-ismi-verdi-130100607594",
    "https://www.mynet.com/magazin/hulya-avsar-in-kizi-zehra-cilingiroglu-gelin-oluyor-isteme-hazirliklari-basladi-130100607600",
    "https://www.mynet.com/magazin/susuz-yaz-icin-geri-sayim-basladi-1-aralik-ta-ekranda-130100607603",
    "https://www.mynet.com/magazin/sukru-ozyildiz-ramazan-ayi-icin-cekilen-yahya-efendi-kalbin-aynasi-ile-anlasti-130100607606",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/sevdigim-sensin-30-bolum-2-fragman-bu-cifte-yazik-ettiniz-130100609628",
    "https://www.mynet.com/magazin/hande-ercel-in-cilt-bakimi-ve-guzellik-rutini-bol-su-gunes-kremi-ve-minimum-makyaj-130100609631",
    "https://www.mynet.com/magazin/istanbul-dan-kosova-ya-mehmet-akif-in-izinde-130100609634",
-   "https://www.mynet.com/magazin/demet-akalin-evinin-kapilarini-sefo-ya-acti-4-katli-luks-evini-gorenler-hayran-kaldi-130100609637"
+   "https://www.mynet.com/magazin/demet-akalin-evinin-kapilarini-sefo-ya-acti-4-katli-luks-evini-gorenler-hayran-kaldi-130100609637",
+   "https://www.mynet.com/magazin/esra-erol-da-sasirtan-olay-olmayan-kizin-tedavisi-icin-500-bin-tl-harcadi-fotograflar-yapay-zeka-cikti-130100609640"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-tuttu-1111096144.html",
@@ -2934,9 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "tünel sayesinde boğaz hattındaki trafik yoğunluğu azalacak",
-  "asgari ücret için gözler 3 toplantıda",
-  "fenerbahçede semedonun yerine flaş isim imam olmak isteyen yıldız gündemde",
   "yeni partinin kararına kılıçdaroğlundan tepki bunu yapmak zorundasınız",
   "ak partili gökçekten sert çıkış asla bu milletin bütçesini yapamayacaksınız",
   "asgari ücrette üçüncü toplantı öncesi masada neler var",
@@ -4433,6 +4430,9 @@
   "asgari ücret zammı sonrası istanbulda fahiş fiyat denetimi bir günde 12 milyon liralık işlem",
   "süper lig ekibi trabzonsporun golcüsü umut nayiri kadrosuna katıyor resmi açıklama",
   "gelinde gözaltına alınan deryanın itirafı hançere ne söyleyecek",
-  "altın yatırımcısına kritik uyarı 6 bin tlnin altına gerileyebilir"
+  "altın yatırımcısına kritik uyarı 6 bin tlnin altına gerileyebilir",
+  "rafael leaodan geleceği hakkında açıklama",
+  "ihanetin faturası ağır oldu boşanma davasında dudak uçuklatan rakam",
+  "esra erolda şaşırtan olay olmayan kızın tedavisi için 500 bin tl harcadı fotoğraflar yapay zeka çıktı"
  ]
 }
