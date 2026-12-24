@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687279-komsudan-dis-mudahalelere-kirmizi-cizgi-topragimiz-hesaplasma-sahasi-olamayacak",
    "https://spor.haber7.com/futbol/haber/3687280-konferans-ligi-yetmedi-uefadan-dorduncu-avrupa-kupasi-hamlesi",
    "https://www.haber7.com/3sayfa/haber/3687281-istanbulda-trafik-polisinden-hayat-kurtaran-mudahale",
    "https://www.haber7.com/guncel/haber/3687282-konyada-bina-cokmesi-bilancosu-agirlasti-bakan-memisoglu-can-kaybini-3-olarak-acikladi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3687736-baskan-istifa-etmisti-super-lig-ekibi-secime-gidiyor-iste-tarih",
    "https://spor.haber7.com/besiktas/haber/3687737-besiktas-eskisehirspor-ilk-11ler-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687738-borsa-manipulasyonunu-ihbar-edene-para-odulu-gundemde",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687739-super-lig-ekipleri-kupada-karsilasti-galibiyet-97-dakikada-geldi"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687739-super-lig-ekipleri-kupada-karsilasti-galibiyet-97-dakikada-geldi",
+   "https://www.haber7.com/guncel/haber/3687740-fatma-sahinden-25-aralik-mesaji-gaziantepin-kahramanlik-destani-unutulmadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/ibbden-kentsel-donusum-destegi-konut-ve-is-yerleri-icin-odeme-miktari-belli-oldu-1111106252.html",
    "https://anlatilaninotesi.com.tr/20261217/rusyadan-israile-suriyede-istikrari-bozacak-adimlardan-kacinma-cagrisi-1111106392.html",
    "https://anlatilaninotesi.com.tr/20261217/burnham-muhalefet-lideri-badenochu-rusya-ile-gerilimi-tirmandirmak-istemekle-sucladi-1111106545.html",
    "https://anlatilaninotesi.com.tr/20261217/iran-hurmuz-bogazinda-mayina-carpan-bir-gemi-alev-aldi-1111106698.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/ak-partili-kulunk-turkiye-ve-rusyayi-hedef-alan-ayni-akildir-1111248050.html",
    "https://anlatilaninotesi.com.tr/20261224/samda-seyir-halindeki-aracta-patlama-2-olu-6-yarali-1111248678.html",
    "https://anlatilaninotesi.com.tr/20261224/isim-benzerligi-nedeniyle-bulgaristanda-tutuklandi-3-ay-sonra-turkiyeye-getirildi--1111249011.html",
-   "https://anlatilaninotesi.com.tr/20261224/el-ninonun-alti-yillik-maliyeti-176-trilyon-dolara-ulasabilir-1111248795.html"
+   "https://anlatilaninotesi.com.tr/20261224/el-ninonun-alti-yillik-maliyeti-176-trilyon-dolara-ulasabilir-1111248795.html",
+   "https://anlatilaninotesi.com.tr/20261224/petrol-trumpin-iran-aciklamasiyla-gerilerken-brent-yili-yuzde-48-yukselisle-kapatmaya-hazirlaniyor-1111249576.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2939,9 +2939,6 @@
   ]
  },
  "recent_titles": [
-  "taşacak bu denizde timur volkov sevildi şimdi de altunay volkov geliyor",
-  "pazar akşamının reyting sonuçları açıklandı ömür usta zirvede daha 17 takipte",
-  "otomotiv sektörü made in euya itiraz etti gümrük birliğine aykırı avrupalı üreticileride vurur",
   "brent petrolün varili 8790 dolardan işlem görüyor",
   "yolcu otobüsü devrildi yaralılar var",
   "reel kesim güven endeksi aralıkta 975 oldu",
@@ -4438,6 +4435,9 @@
   "başkan istifa etmişti süper lig ekibi seçime gidiyor işte tarih",
   "beşiktaş  eskişehirspor ilk 11ler belli oldu",
   "borsa manipülasyonunu ihbar edene para ödülü gündemde",
-  "süper lig ekipleri kupada karşılaştı galibiyet 97 dakikada geldi"
+  "süper lig ekipleri kupada karşılaştı galibiyet 97 dakikada geldi",
+  "fatma şahinden 25 aralık mesajı gaziantepin kahramanlık destanı unutulmadı",
+  "bakan kacırdan otomotiv sanayisi için yeni mesaj hedef 2 milyon araç",
+  "petrol trumpın iran açıklamasıyla gerilerken brent yılı yüzde 48 yükselişle kapatmaya hazırlanıyor"
  ]
 }
