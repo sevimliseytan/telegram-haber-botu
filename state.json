@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-borsa-basvurusu-uygun-bulunmadi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687334-astor-enerjinin-degerlendirme-basvurusu-uygun-bulunmadi",
    "https://www.haber7.com/guncel/haber/3687335-konyada-coken-binada-yurek-burkan-detay-evlerini-gormeye-gitmislerdi",
    "https://www.haber7.com/guncel/haber/3687337-konyada-coken-binada-olen-kadin-guclendirme-calismasi-yapilan-evine-bakmaya-gitmis",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687772-17-yasindaki-motosiklet-surucusunun-feci-olumu",
    "https://www.haber7.com/guncel/haber/3687773-resmi-gazetede-yayimlandi-121-ilceye-kaymakam-atamasi",
    "https://www.haber7.com/guncel/haber/3687773-resmi-gazetede-yayimlandi-cok-sayida-ilceye-kaymakam-atamasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687774-2027-asgari-ucret-karari-resmi-gazetede-yayimlandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687774-2027-asgari-ucret-karari-resmi-gazetede-yayimlandi",
+   "https://www.haber7.com/guncel/haber/3687775-suv-tipi-arac-bariyerlere-saplandi-surucu-yara-almadan-kurtuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/yeralti-24-bolum-2-fragman-geldi-iste-simdi-izlenir-130100607636",
    "https://www.mynet.com/magazin/hayden-panettiere-nin-mirasi-ortaya-cikti-6-milyon-dolari-asiyor-130100607639",
    "https://www.mynet.com/magazin/gozaltindaki-burcu-ozberk-ozcan-deniz-deniz-cakir-boyle-goruntulendi-130100607642",
    "https://www.mynet.com/magazin/tartisma-yaratan-goruntu-mahsun-kirmizigul-galatasaray-macina-boyle-geldi-bu-cakarli-arac-kimin-130100607645",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/hamal-dizisi-ne-zaman-baslayacak-hamal-in-yayin-gunu-belli-oldu-130100609658",
    "https://www.mynet.com/magazin/yol-ortasinda-baygin-halde-bulunmustu-tolga-yuce-o-geceyi-anlatti-annem-kalp-krizi-gecirdi-130100609661",
    "https://www.mynet.com/magazin/adana-ayazi-yla-ekrana-donuyor-ebru-sahin-in-son-pozlari-begenildi-130100609664",
-   "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667"
+   "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667",
+   "https://www.mynet.com/magazin/devrim-ozkan-torreira-ile-ayrilik-nedenini-ilk-kez-acikladi-130100609670"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261218/banka-mevduatlarinda-sigorta-limiti-yukseliyor-16-milyon-tl-olacak-1111109633.html",
@@ -2939,8 +2939,6 @@
   ]
  },
  "recent_titles": [
-  "dünyada sadece elazığda kahve fincanı müzesini 15 milyon kişi ziyaret etti",
-  "yapay zeka ajanları kendi modellerini eğitip kızımız dedi sanal düğün yaptı",
   "ab made in eu kurallarında anlaşamadı",
   "eşini hamileyken yalnız bıraktı yargıtaydan emsal tazminat kararı",
   "dünya devinin ezeli rakibi saneye talip oldu galatasarayın kapısını çalacak",
@@ -4438,6 +4436,8 @@
   "resmi gazetede yayımlandı 121 ilçeye kaymakam ataması",
   "piyasaya sürülmeye hazır 16 bin sahte temizlik ve kişisel bakım ürünü ele geçirildi",
   "afad yönetiminde değişiklik 3 üst düzey isim görevden alındı",
-  "2027 asgari ücret kararı resmi gazetede yayımlandı"
+  "2027 asgari ücret kararı resmi gazetede yayımlandı",
+  "suv tipi araç bariyerlere saplandı sürücü yara almadan kurtuldu",
+  "devrim özkan galatasaraylı futbolcu torreira ile ayrılık nedenini ilk kez açıkladı"
  ]
 }
