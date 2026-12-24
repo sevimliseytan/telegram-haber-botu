@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3686996-basbakanlik-ofisi-duyurdu-irak-karasularinda-bir-petrol-tankeri-vuruldu",
-   "https://www.haber7.com/guncel/haber/3687074-ibbdeki-veri-skandalinda-yeni-detaylar-11-milyon-vatandasin-bilgileri-satildi",
-   "https://www.haber7.com/siyaset/haber/3687075-chp-ve-yeni-parti-arasinda-cuval-krizi-25-milyonluk-imza-celiskisi",
-   "https://www.haber7.com/dunya/haber/3687076-bolsonaroya-safak-baskini-brezilya-polisi-bazi-belgelere-el-koydu",
-   "https://www.haber7.com/guncel/haber/3687078-marmara-bolgesi-icin-kuvvetli-yagis-uyarisi-meteoroloji-tarih-verdi",
    "https://www.haber7.com/dunya/haber/3687077-abdden-dikkat-ceken-askeri-hazirlik-kara-ve-deniz-kuvvetleri-sahada",
    "https://www.haber7.com/3sayfa/haber/3687079-gaziantepte-evinin-onunde-tirin-altinda-kalan-91-yasindaki-adam-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687080-tayfun-blok-3-yil-sonu-envanterde-roketsan-genel-muduru-ikinci-resmen-duyurdu",
@@ -1391,7 +1386,12 @@
    "https://spor.haber7.com/turkiye-kupasi/haber/3687520-firtina-turkiye-kupasinda-sahnede-trabzonspor-sebatspor-muhtemel-11ler",
    "https://www.haber7.com/siyaset/haber/3687522-padisah-hikayesi-uzerinden-imamoglu-mesaji-ihanet-aliskanlik-yapar",
    "https://www.haber7.com/dunya/haber/3687521-savasa-noel-arasi-ateskes-basladi",
-   "https://www.haber7.com/dunya/haber/3687524-abdli-vekilden-filistin-tasarisi-kongreye-devlet-olarak-taninma-cagrisi"
+   "https://www.haber7.com/dunya/haber/3687524-abdli-vekilden-filistin-tasarisi-kongreye-devlet-olarak-taninma-cagrisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687523-su-elektrik-ve-dogal-gaz-sayaclarinda-yeni-tarife",
+   "https://www.haber7.com/guncel/haber/3687525-kumar-bagimliliginin-ilk-adimi-cep-telefonlarindaki-basit-oyunlar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687527-goldman-sachstan-2027-icin-kritik-uyari-abd-bankalarini-iki-buyuk-gelisme-bekliyor",
+   "https://www.haber7.com/siyaset/haber/3687526-535-milyar-lira-buhar-oldu-paranin-nereye-harcandigi-ortaya-cikti",
+   "https://www.haber7.com/guncel/haber/3687528-vanda-yolcu-otobusu-sarampole-yuvarlandi-yaralilar-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sevdan-bir-ates-te-beklenmedik-degisiklik-yeni-senaristler-belli-oldu-130100609604"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/prof-dr-orhan-sen-en-cok-merak-edilen-soruyu-yanitladi-yilbasinda-istanbula-kar-yagacak-mi--1111092409.html",
    "https://anlatilaninotesi.com.tr/20261217/kremlinden-kaliningrad-etrafindaki-gerilime-tepki-guvenlik-onlemleri-almamizi-gerektiriyor-1111092552.html",
    "https://anlatilaninotesi.com.tr/20261217/filipinlerde-devlet-baskan-yardimcisi-sara-duterte-azil-davasinda-suclu-bulundu-1111092710.html",
    "https://anlatilaninotesi.com.tr/20261217/aym-karar-verdi-hisseli-tapularda-yeni-donem--1111093033.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/td-securities-uc-kosul-siraladi-ons-altin-5-bin-dolari-asar-mi--1111234695.html",
    "https://anlatilaninotesi.com.tr/20261224/canakkale-bogazinda-tekne-suruklendi-2-kisi-kurtarildi-1111235132.html",
    "https://anlatilaninotesi.com.tr/20261224/fedin-ocakta-faiz-artirma-ihtimali-neden-yuzde-85e-cikti-1111235248.html",
-   "https://anlatilaninotesi.com.tr/20261224/saglik-vadisinin-yeri-belli-oldu-resmi-gazetede-yayimlandi-kizilcahamamda-kurulacak-1111235490.html"
+   "https://anlatilaninotesi.com.tr/20261224/saglik-vadisinin-yeri-belli-oldu-resmi-gazetede-yayimlandi-kizilcahamamda-kurulacak-1111235490.html",
+   "https://anlatilaninotesi.com.tr/20261224/taksilere-yeni-imkan-kdvde-hasilat-esasli-vergilendirme-usulu-geliyor-1111235705.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,9 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "turistik doğu ekspresinin 33 saatlik yolculuğu yarın başlıyor",
-  "bakan çiftçiden vandaki depremle ilgili açıklama 205 artçı sarsıntı kaydedildi",
-  "erzuruma inen yolcu uçağının kapısı eksi 21 derecede dondu yolcular mahsur kaldı",
   "vance protestocularla tartıştı oradan bağıracağınıza gelin buradan konuşun",
   "küba devlet başkanı diazcanel burası işgalci abd için cehennem olacak",
   "bazı belediyeler vergi yüzsüzleri listesine girdi",
@@ -4433,6 +4430,9 @@
   "su elektrik ve doğal gaz sayaçlarında yeni tarife",
   "kumar bağımlılığının ilk adımı cep telefonlarındaki basit oyunlar",
   "goldman sachstan 2027 için kritik uyarı abd bankalarını iki büyük gelişme bekliyor",
-  "535 milyar lira buhar oldu paranın nereye harcandığı ortaya çıktı"
+  "535 milyar lira buhar oldu paranın nereye harcandığı ortaya çıktı",
+  "vanda yolcu otobüsü şarampole yuvarlandı yaralılar var",
+  "4 kpss 60 ve 70 puanla personel alımı 3 kurum ilan yayımladı",
+  "taksilere yeni imkan kdvde hasılat esaslı vergilendirme usulü geliyor"
  ]
 }
