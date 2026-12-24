@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687088-abdnin-sicili-kabarik-hedefinde-olan-devlet-baskanlarini-ve-daha-once-kacirdiklari",
-   "https://www.haber7.com/dunya/haber/3687089-rusya-mahkemesinden-googlea-76-milyon-rublelik-ceza",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687090-dolar-neden-yukseliyor-21-ayin-zirvesinde-jpmorgandan-yeni-yukselis-degerlendirmesi",
-   "https://www.haber7.com/dunya/haber/3687091-abdye-adil-rekabet-cagrisi-abden-cifte-standart-turkiye-sorusu-rahatsiz-etti",
-   "https://www.haber7.com/guncel/haber/3687092-son-dakika-istanbulda-2-lav-silahi-ve-cok-sayida-el-bombasi-ele-gecirildi",
    "https://spor.haber7.com/galatasaray/haber/3687093-galatasarayin-kupada-rakibi-musspor",
    "https://www.haber7.com/dunya/haber/3687094-telekulak-krizinde-yeni-perdemicotakis-koseye-sikisti-aralarinda-bes-bakan-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3687033-son-dakika-asgari-ucrette-ucuncu-toplanti-basladi-milyonlarin-gozu-yeni-rakamda",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687535-yurt-disinda-okuyan-turk-ogrencilerin-sayisi-9-yilda-71-artti",
    "https://www.haber7.com/guncel/haber/3687529-kpss-60-ve-70-puanla-personel-alimi-3-kurum-ilan-yayimladi",
    "https://www.haber7.com/siyaset/haber/3687533-yeniden-refahta-deprem-konya-milletvekili-ali-yuksel-istifa-etti-rotasi-belli-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687540-moskovada-kis-festivali-10-ocaka-kadar-surecek"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687540-moskovada-kis-festivali-10-ocaka-kadar-surecek",
+   "https://www.haber7.com/guncel/haber/3687536-yapay-zeka-ajanlarinda-yeni-donem-insan-benzeri-davranislar-bilinc-anlamina-gelmiyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687537-bitcoinde-sert-yukselis-sonrasi-geri-cekilme-12-milyar-dolarlik-kritik-esik-yaklasiyor",
+   "https://www.haber7.com/teknoloji/haber/3687538-kaan-ve-anka-masada-turkiye-ile-isbirligi-yapmak-istiyorlar",
+   "https://www.haber7.com/yasam/haber/3687539-imamla-tanisti-6-daire-ve-2-dukkanini-bagisladi-onun-sayesinde-kuran-kursu-aciliyor",
+   "https://www.haber7.com/guncel/haber/3687541-ingiliz-profesorun-itirafi-gundem-oldu-turkiyenin-basarisi-kizilelmadan-bile-buyuk"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sifanur-gul-un-davet-tarzi-begenilmedi-evdeki-perdeyi-ustune-dolamis-130100609610"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/kremlinden-kaliningrad-etrafindaki-gerilime-tepki-guvenlik-onlemleri-almamizi-gerektiriyor-1111092552.html",
    "https://anlatilaninotesi.com.tr/20261217/filipinlerde-devlet-baskan-yardimcisi-sara-duterte-azil-davasinda-suclu-bulundu-1111092710.html",
    "https://anlatilaninotesi.com.tr/20261217/aym-karar-verdi-hisseli-tapularda-yeni-donem--1111093033.html",
    "https://anlatilaninotesi.com.tr/20261217/turkiye-abd-hattinda-f-35-hareketliligi-trumpin-aciklamalari-ne-anlama-geliyor--1111069816.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/canakkale-bogazinda-tekne-suruklendi-2-kisi-kurtarildi-1111235132.html",
    "https://anlatilaninotesi.com.tr/20261224/fedin-ocakta-faiz-artirma-ihtimali-neden-yuzde-85e-cikti-1111235248.html",
    "https://anlatilaninotesi.com.tr/20261224/saglik-vadisinin-yeri-belli-oldu-resmi-gazetede-yayimlandi-kizilcahamamda-kurulacak-1111235490.html",
-   "https://anlatilaninotesi.com.tr/20261224/taksilere-yeni-imkan-kdvde-hasilat-esasli-vergilendirme-usulu-geliyor-1111235705.html"
+   "https://anlatilaninotesi.com.tr/20261224/taksilere-yeni-imkan-kdvde-hasilat-esasli-vergilendirme-usulu-geliyor-1111235705.html",
+   "https://anlatilaninotesi.com.tr/20261224/elektrik-sayaclarinda-muayene-ve-degisim-zorunlulugu-son-tarih-31-aralik-2027-1111235854.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,9 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "ağrıda ağaçlar bile buz tuttu kent eksi 19 dereceyi gördü",
-  "asiyede konakta sular durulmuyor duyduklarından sonra ne yapacak",
-  "rıdvan dilmenden galatasaray için bomba iddia okan hoca ile kopmuş artık",
   "başkent kulisinde mehmet şahinden önemli açıklamalar",
   "türkiyeden dünyada bir ilk hibrit itkili füze sistemi f1in uçuşlu testleri sürüyor",
   "ardahanda ısıran soğuk termometreler eksi 31 dereceyi gördü",
@@ -4433,6 +4430,9 @@
   "bitcoinde sert yükseliş sonrası geri çekilme 12 milyar dolarlık kritik eşik yaklaşıyor",
   "kaan ve anka masada türkiye ile işbirliği yapmak istiyorlar",
   "moskovada kış festivali 10 ocaka kadar sürecek",
-  "imamla tanıştı 6 daire ve 2 dükkanını bağışladı onun sayesinde kuran kursu açılıyor"
+  "imamla tanıştı 6 daire ve 2 dükkanını bağışladı onun sayesinde kuran kursu açılıyor",
+  "ingiliz profesörün itirafı gündem oldu türkiyenin başarısı kızılelmadan bile büyük",
+  "borsa güne yükselişle başladı",
+  "elektrik sayaçlarında muayene ve değişim zorunluluğu son tarih 31 aralık 2027"
  ]
 }
