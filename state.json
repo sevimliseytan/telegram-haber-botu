@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3687131-super-ligden-6-takim-pfdkya-sevk-edildi",
-   "https://www.haber7.com/dunya/haber/3687130-abd-savunma-bakani-hegseth-ifadeye-cagrildi",
-   "https://www.haber7.com/guncel/haber/3687132-timbir-genel-baskani-suleyman-basadan-dijital-demokrasi-icin-6-maddelik-oneri",
-   "https://www.haber7.com/guncel/haber/3687120-ak-partinin-aci-kaybi-cumhurbaskani-erdoganin-kader-arkadaslarindan-sozen-vefat-etti",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687133-3-lig-ekibi-4-0dan-donuyordu-super-lig-ekibi-8-gollu-macta-tur-atladi",
    "https://www.haber7.com/siyaset/haber/3687134-ak-parti-genel-baskan-yardimcisi-ayan-fon-uzerine-gidilmiyoru-asla-kabul-etmiyorum",
    "https://ekonomi.haber7.com/ekonomi/haber/3687135-kuzey-makedonyaya-2-milyar-dolarlik-dev-yatirim-bakan-bolat-acikladi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/seyahat/haber/3687574-samsunun-batik-minaresi-gece-isiklandirmasiyla-goz-kamastiriyor",
    "https://www.haber7.com/dunya/haber/3687575-guney-afrikada-buyuk-yangin-onlarca-ev-kule-dondu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687576-konutlarda-tadilat-kurallari-degisti-cam-balkon-ve-pergola-yaptiracaklar-dikkat",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687548-yukselen-turkiye-zirveleri-basladi-zekeriya-karamandan-canli-yayinda-onemli-aciklamalar"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687548-yukselen-turkiye-zirveleri-basladi-zekeriya-karamandan-canli-yayinda-onemli-aciklamalar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687546-26-yillik-ingiliz-ortakligi-sona-eriyor-koc-holding-hisselerin-tamamini-aliyor",
+   "https://www.haber7.com/otomobil/haber/3687565-bakan-ilk-arabasini-alacaklara-mujdeyi-verdi-detaylari-simdiden-aciklamayalim",
+   "https://spor.haber7.com/basketbol/haber/3687577-alperen-sengun-double-double-yapti-houston-adem-bonali-76ersi-farkli-gecti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687578-turkiyedeki-isletmelerin-yuzde-997si-kobi-ekonomideki-paylari-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/baskalarinin-hayati-8-bolumde-neslihan-erim-ve-sema-yi-yatakta-basti-130100607378",
    "https://www.mynet.com/magazin/necati-sasmaz-ve-ali-koc-yan-yana-sosyal-medyada-yorum-yagdi-130100607369",
    "https://www.mynet.com/magazin/murat-basoglu-gozaltina-alindi-yunanistan-da-yaptigi-is-ortaya-cikti-130100607579",
    "https://www.mynet.com/magazin/feyza-civelek-ten-yeralti-dizisi-sorusuna-yanit-surpriz-olsun-130100607582",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/yalcin-ozden-den-uzen-haber-ailesi-dua-istedi-130100609613",
    "https://www.mynet.com/magazin/nesrin-cavadzade-den-beklenmedik-hamle-nikah-fotograflarini-kaldirdi-130100609616",
    "https://www.mynet.com/magazin/mesam-40-inci-yil-kutlamalarinin-finalini-izmir-de-yapti-130100609625",
-   "https://www.mynet.com/magazin/peker-acikalin-tuzlu-kahve-nin-teklifini-senaryo-nedeniyle-reddetti-130100609619"
+   "https://www.mynet.com/magazin/peker-acikalin-tuzlu-kahve-nin-teklifini-senaryo-nedeniyle-reddetti-130100609619",
+   "https://www.mynet.com/magazin/23-aralik-reyting-sonuclari-aciklandi-zirve-yeralti-dizisinin-130100609622"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/turkiye-abd-hattinda-f-35-hareketliligi-trumpin-aciklamalari-ne-anlama-geliyor--1111069816.html",
@@ -2934,7 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "güneydoğu anadolunun hububat ihracatı 33 milyar dolara ulaştı",
   "muhalefeti karıştıracak itiraflar aydınların aydınlatamadığı halkı soytarılar aldatır",
   "16 bursa uluslararası fotoğraf festivali kapılarını açtı",
   "transferde eli güçlendi 112 milyon euroluk yıldız trabzonspora",
@@ -4433,6 +4432,7 @@
   "yükselen türkiye zirveleri başladı zekeriya karamandan canlı yayında önemli açıklamalar",
   "bakan ilk arabasını alacaklara müjdeyi verdi detayları şimdiden açıklamayalım",
   "türkiyedeki işletmelerin yüzde 997si kobi ekonomideki payları belli oldu",
-  "peker açıkalın tuzlu kahvenin teklifini senaryo nedeniyle reddetti"
+  "peker açıkalın tuzlu kahvenin teklifini senaryo nedeniyle reddetti",
+  "23 aralık reyting sonuçları açıklandı zirve yeraltı dizisinin"
  ]
 }
