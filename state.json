@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687061-binanin-cokmesine-10-dakika-kala-yasananlar-ortaya-cikti-catirti-duyduk",
    "https://ekonomi.haber7.com/ekonomi/haber/3687064-sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor",
    "https://www.haber7.com/guncel/haber/3687059-gaziantepte-is-merkezinde-yangin-1i-cocuk-3-kisi-hayatini-kaybetti",
    "https://spor.haber7.com/futbol/haber/3687067-tffde-secim-tarihi-aciklandi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687512-altin-fiyatlarinda-fed-beklentisi-tahminler-degisti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687513-dolar-ve-euro-kac-tl-oldu-iste-gunun-ilk-fiyatlari",
    "https://ekonomi.haber7.com/ekonomi/haber/3687514-taksi-isletmecilerine-kdvde-hasilat-esasli-vergilendirme-imkani",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687514-taksi-isletmecilerine-yeni-vergi-donemi-duzenleme-1-ocak-2027de-basliyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687514-taksi-isletmecilerine-yeni-vergi-donemi-duzenleme-1-ocak-2027de-basliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687517-memurlarin-zam-ve-tazminat-karari-2027de-de-uygulanacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/esref-ruya-neden-bitti-busra-develi-den-fatih-altayli-ya-net-yanit-130100607405",
    "https://www.mynet.com/magazin/sydney-sweeney-den-yilbasi-oncesi-olay-yaratan-pozlar-130100607399",
    "https://www.mynet.com/magazin/sibel-turnagol-masterchef-te-ortaya-cikti-yillara-meydan-okuyor-130100607396",
    "https://www.mynet.com/magazin/tugba-ozay-zeytin-hasadinda-isyan-etti-parfume-40-50-bin-lira-verirken-130100607390",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/manifest-in-o-ses-turkiye-yilbasi-icin-15-milyon-tl-istedi-mi-130100609586",
    "https://www.mynet.com/magazin/onur-buldu-dan-asgari-ucret-cikisi-evde-uc-dort-kisi-calismasi-lazim-130100609592",
    "https://www.mynet.com/magazin/busra-develi-nin-kovid-19-salgini-korkusu-bir-salgini-daha-kaldiramam-130100609595",
-   "https://www.mynet.com/magazin/aybuke-yilmaz-gunesin-dogdugu-yer-de-derya-dengeleri-degistirecek-130100609601"
+   "https://www.mynet.com/magazin/aybuke-yilmaz-gunesin-dogdugu-yer-de-derya-dengeleri-degistirecek-130100609601",
+   "https://www.mynet.com/magazin/sevdan-bir-ates-te-beklenmedik-degisiklik-yeni-senaristler-belli-oldu-130100609604"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/prof-dr-orhan-sen-en-cok-merak-edilen-soruyu-yanitladi-yilbasinda-istanbula-kar-yagacak-mi--1111092409.html",
@@ -2934,13 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "buz kütleleri nehri tıkadı mezarlığı su bastı",
-  "yapay zeka devinden itiraf gibi açıklama kontrol edemiyoruz",
-  "beşiktaş ve fenerbahçe için ingiltereden mateo kovacic savaşı",
-  "malezyadan beklenmedik karar güvenlik tehditleri nedeniyle limit getirildi",
-  "sivasta şaşkına çeviren anlar ayı ayı 3 metre yükseklikteki çite tırmandı",
-  "bu görüntüler film sahnesi değil iki madalyalı efsane tugaydan",
-  "canlı yayında kapkaç muhabir neye uğradığını şaşırdı",
   "zincir mağazalarda yeni dönem bez çanta ve file ücretsiz mi olacak",
   "köklü havayolu şirketi faaliyetine son veriyor bir dönem kapanıyor",
   "kahramanmaraşta çıkan yangında anne ve 2 kızı yaşamını yitirdi",
@@ -4433,6 +4426,13 @@
   "sağlık vadisinin yeri belli oldu resmi gazetede yayımlandı kızılcahamamda kurulacak",
   "taksi işletmecilerine yeni vergi dönemi düzenleme 1 ocak 2027de başlıyor",
   "abdde suriye çağrısı acele etmeliyiz",
-  "meteoroloji saat verdi 1800de başlıyor 18 ilde kar alarmı"
+  "meteoroloji saat verdi 1800de başlıyor 18 ilde kar alarmı",
+  "memurların zam ve tazminat kararı 2027de de uygulanacak",
+  "gümüş yatırımcısına faiz şoku 2027de iki faiz artırımı daha bekleniyor",
+  "2027 polis ve hemşire maaşı ne kadar olacak işte polis ve hemşire tahmini maaşları",
+  "fırtına türkiye kupasında sahnede trabzonsporsebatspor muhtemel 11ler",
+  "padişah hikayesi üzerinden imamoğlu mesajı ihanet alışkanlık yapar",
+  "savaşa noel arası ateşkes başladı",
+  "sevdan bir ateşte beklenmedik değişiklik yeni senaristler belli oldu"
  ]
 }
