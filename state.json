@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3686820-bursa-gayrimenkul-satis-icra-dairesi-mudurlugu",
-   "https://www.haber7.com/resmi-ilanlar/haber/3686819-osmangazi-belediye-baskanligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686789-hendek-1-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686788-istanbul-anadolu-15-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686785-korfez-2-asliye-hukuk-mahkemesi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3687641-romanya-yeniden-ankaranin-kapisini-caldi-ikincisini-de-istiyorlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3687642-suruculer-icin-geri-sayim-basladi-16-malzemelik-zorunlu-liste-aciklandi",
    "https://spor.haber7.com/fenerbahce/haber/3687643-italyan-devleri-fenerbahcenin-yildizi-icin-kapisiyorlar",
-   "https://spor.haber7.com/galatasaray/haber/3687644-galatasarayda-beklenmedik-ayrilik-yonetim-kurulu-uyesi-istifa-etti"
+   "https://spor.haber7.com/galatasaray/haber/3687644-galatasarayda-beklenmedik-ayrilik-yonetim-kurulu-uyesi-istifa-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687645-motokuryelerin-paket-basi-ucretlerine-zam-istanbulda-yeni-tarifeler-aciklandi",
+   "https://www.haber7.com/guncel/haber/3687646-ucak-yolculugu-yapacaklar-dikkat-resmen-yasaklandi-1-ocakta-yururluge-girecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/sukru-ozyildiz-ramazan-ayi-icin-cekilen-yahya-efendi-kalbin-aynasi-ile-anlasti-130100607606",
    "https://www.mynet.com/magazin/dizisi-erken-final-yapmisti-ayca-bingol-ekrana-donuyor-130100607612",
    "https://www.mynet.com/magazin/kim-kardashian-in-kizi-north-west-yogun-makyaji-ve-gotik-tarziyla-goruntulendi-130100607618",
    "https://www.mynet.com/magazin/fon-sorusturmasinda-adi-gecti-fatih-erkoc-tan-aciklama-geldi-130100607624",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/demet-akalin-evinin-kapilarini-sefo-ya-acti-4-katli-luks-evini-gorenler-hayran-kaldi-130100609637",
    "https://www.mynet.com/magazin/esra-erol-da-sasirtan-olay-olmayan-kizin-tedavisi-icin-500-bin-tl-harcadi-fotograflar-yapay-zeka-cikti-130100609640",
    "https://www.mynet.com/magazin/karakuyu-2-bolum-tanitimi-yayinlandi-seyirci-fragmani-sevdi-130100609643",
-   "https://www.mynet.com/magazin/uzak-sehir-in-nare-si-sahra-sas-davet-tarziyla-jennifer-lopez-e-benzetildi-130100609646"
+   "https://www.mynet.com/magazin/uzak-sehir-in-nare-si-sahra-sas-davet-tarziyla-jennifer-lopez-e-benzetildi-130100609646",
+   "https://www.mynet.com/magazin/su-burcu-yazgi-coskun-beklenen-mehdi-de-feyruz-dan-arapca-sarki-soyledi-ve-arap-basininin-gundemine-girdi-130100609649"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/kosova-meclisinde-iktidar-ve-muhalefet-milletvekilleri-arasinda-arbede-cikti-1111098065.html",
    "https://anlatilaninotesi.com.tr/20261217/anne-babalar-dikkat-cocuklarin-fotograflarini-sosyal-medyada-paylasmanin-riskleri-neler--1111075343.html",
    "https://anlatilaninotesi.com.tr/20261217/dunyanin-en-iyi-100-peyniri-aciklandi-turkiyeden-sadece-bir-peynir-listeye-girebildi-1111098582.html",
    "https://anlatilaninotesi.com.tr/20261217/putin-dunyadaki-catisma-potansiyeli-artiyor-1111098990.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/kremlin-rusya-ukrayna-ile-ateskes-anlasmalarina-son-derece-sorumlu-yaklasiyor-1111240611.html",
    "https://anlatilaninotesi.com.tr/20261224/cumhurbaskani-erdogan-aliyev-ile-telefonda-gorustu-1111240735.html",
    "https://anlatilaninotesi.com.tr/20261224/yeni-parti-genel-baskani-ozelden-cumhurbaskani-adayi-aciklamasi-yeni-aday-gerekirse-elbette-1111240443.html",
-   "https://anlatilaninotesi.com.tr/20261224/arastirma-ortaya-koydu-oturma-sekliniz-demans-riskini-azaltabilir-1111241068.html"
+   "https://anlatilaninotesi.com.tr/20261224/arastirma-ortaya-koydu-oturma-sekliniz-demans-riskini-azaltabilir-1111241068.html",
+   "https://anlatilaninotesi.com.tr/20261224/bakan-bayraktar-akkuyu-ngsden-ilk-elektrik-2027de-1111241609.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2935,12 +2935,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaşçaykur rizespor canli",
-  "gaziantepte 11 yaşındaki çocuk 130 metrelik kuyuya düştü kurtarma çalışmaları başladı",
-  "başkan erdoğandan şehit ailesine başsağlığı mesajı",
-  "türk savaş uçaklarını hedef alan alçak iddia türkiyeden açıklama geldi",
-  "71 adet üretildi fişi çekildi 2 bin 107 beygirlik otomobil tarihe karıştı",
-  "türk savaş uçaklarını hedef aldılar alçak saldırı iftirası türkiyeden açıklama geldi",
   "deprem sonrası ilçe genelinde eğitime 2 gün ara verildi",
   "kıbrıs müzakerelerinde kritik gelişme rum tarafı tarih verdi",
   "peş peşe depremler sonrası muradiyede eğitime 2 gün ara verildi",
@@ -4434,6 +4428,12 @@
   "italyan devleri fenerbahçenin yıldızı için kapışıyorlar",
   "içişleri bakanı mustafa çiftçiye dilekçe bombardımanı",
   "galatasarayda beklenmedik ayrılık yönetim kurulu üyesi istifa etti",
-  "motokuryelerin paket başı ücretlerine zam istanbulda yeni tarifeler açıklandı"
+  "motokuryelerin paket başı ücretlerine zam istanbulda yeni tarifeler açıklandı",
+  "uçak yolculuğu yapacaklar dikkat resmen yasaklandı 1 ocakta yürürlüğe girecek",
+  "milgem fırkateynlerinin beyni havelsana emanet",
+  "su burcu yazgı coşkun beklenen mehdide feyruzdan arapça şarkı söyledi ve arap basınının gündemine girdi",
+  "bakan bayraktar akkuyu ngsden ilk elektrik 2027de",
+  "pakistanda cenaze törenine bombalı saldırı en az 27 kişi hayatını kaybetti 37 yaralı",
+  "robotik cerrahide yeni dönem ameliyatlara uzaktan müdahale mümkün"
  ]
 }
