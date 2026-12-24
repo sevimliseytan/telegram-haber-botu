@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687226-2027-yili-noterlik-ucret-tarifesi-belirlendi",
-   "https://www.haber7.com/guncel/haber/3687227-ak-partiden-bassagligi-aciklamasi-davamizin-emektarlarindandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687228-2027-yili-taniklik-ucret-tarifesi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3687231-naza",
-   "https://www.haber7.com/guncel/haber/3687230-avrupa-artik-hasta-adam",
-   "https://www.haber7.com/guncel/haber/3687229-iletisim-adabi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687232-2027-gss-primi-ne-kadar-oldu-iste-1-ocaktan-itibaren-odenecek-yeni-tutar",
    "https://www.haber7.com/guncel/haber/3687233-hirsizlarin-hedefi-elektrik-kablolari-oldu-binlerce-hane-karanlikta-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687235-spkden-2-sirketin-bedelli-sermaye-artirimina-onay",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/dunya/haber/3687678-hollandadan-dikkat-ceken-karar-metanin-akilli-gozlugune-yasak",
    "https://www.haber7.com/teknoloji/haber/3687684-son-dakika-kaanda-heyecanlandiran-gelisme-ankaradan-haber-geldi",
    "https://www.haber7.com/guncel/haber/3687687-antalyada-derede-12-gundur-aranan-murat-cakardan-aci-haber",
-   "https://www.haber7.com/teknoloji/haber/3687684-kaan-uctu-tusastan-olay-gonder-geldi-kalorifer-petegi-vilada-sopasi-diyenlere-gelsin"
+   "https://www.haber7.com/teknoloji/haber/3687684-kaan-uctu-tusastan-olay-gonder-geldi-kalorifer-petegi-vilada-sopasi-diyenlere-gelsin",
+   "https://www.haber7.com/teknoloji/haber/3687684-kaan-uctu-tusastan-olay-gonderme-geldi-kalorifer-petegi-vilada-sopasi-diyenlere-gelsin",
+   "https://www.haber7.com/guncel/haber/3687686-gribe-karsi-kalkan-gibi-koruyor-birbirinden-lezzetli-kis-cayi-tarifleri",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687688-kentsel-donusum-kaynagi-bu-yil-yaklasik-8-katina-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687689-arac-kiralayacaklar-dikkat-yeni-donem-1-ocakta-basliyor",
+   "https://spor.haber7.com/super-lig/haber/3687691-fenerbahce-detayi-dikkat-cekti-super-ligin-en-yasli-ve-en-genc-takimlari-belli-oldu",
+   "https://www.haber7.com/dunya/haber/3687692-komsuda-salgin-alarmi-hastaneler-doldu-tasti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yol-ortasinda-baygin-halde-bulunmustu-tolga-yuce-o-geceyi-anlatti-annem-kalp-krizi-gecirdi-130100609661"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/yapay-zeknin-sahibi-devletin-kendisiyse-kim-mudahale-edecek-1111102446.html",
    "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-abd-ticaret-bakani-duyurdu-alice-huang-hakkinda-iddianame-duzenlenecek-1111102866.html",
    "https://anlatilaninotesi.com.tr/20261217/degtyarev-rus-sporculari-kabul-etmeyen-avrupa-ulkeleri-turnuva-duzenleyemeyecek-1111103047.html",
    "https://anlatilaninotesi.com.tr/20261217/iki-tayyip-erdogan-var-1111103194.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/otel-insaatindaki-iskele-coktu-2-isci-hayatini-kaybetti-1111245171.html",
    "https://anlatilaninotesi.com.tr/20261224/fransa-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi-1111245372.html",
    "https://anlatilaninotesi.com.tr/20261224/dis-politika-uzmani-tuba-cebi-ukraynali-isimlerin-bati-adina-bolgesel-faaliyetleri-egemenlik-1111245523.html",
-   "https://anlatilaninotesi.com.tr/20261224/ingiliz-istihbarati-ukraynali-komutani-nasil-kullandi-1111245655.html"
+   "https://anlatilaninotesi.com.tr/20261224/ingiliz-istihbarati-ukraynali-komutani-nasil-kullandi-1111245655.html",
+   "https://anlatilaninotesi.com.tr/20261224/11-gundur-araniyordu-kucuk-cocuktan-kotu-haber-geldi--1111245866.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2936,9 +2936,6 @@
   ]
  },
  "recent_titles": [
-  "kerem aktürkoğluna sürpriz talip",
-  "van depremi sonrası üşümezsoy uyardı 6nın üzerinde deprem üretebilir",
-  "apartmanda hayasızca hareketlerde bulunmuştu zanlı yakalandı",
   "eski israilli casus pollarddan küstah çağrı türkiyeye savaş açmalıyız",
   "abd istihbaratı sırbistandaki fabrikayı rusya patlattı",
   "iissten türkiye vurgusu krizleri çözen ülke",
@@ -4435,6 +4432,9 @@
   "kaan uçtu tusaştan olay gönder geldi kalorifer peteği vilada sopası diyenlere gelsin",
   "araç kiralayacaklar dikkat yeni dönem 1 ocakta başlıyor",
   "fenerbahçe detayı dikkat çekti süper ligin en yaşlı ve en genç takımları belli oldu",
-  "yol ortasında baygın halde bulunmuştu tolga yüce o geceyi anlattı  annem kalp krizi geçirdi"
+  "yol ortasında baygın halde bulunmuştu tolga yüce o geceyi anlattı  annem kalp krizi geçirdi",
+  "komşuda salgın alarmı hastaneler doldu taştı",
+  "malatyada fuhuş operasyonu gözaltılar var",
+  "11 gündür aranıyordu küçük çocuktan kötü haber geldi"
  ]
 }
