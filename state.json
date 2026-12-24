@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687273-guven-endeksi-insaat-ve-hizmet-sektorunde-artti-perakende-ticarette-azaldi",
    "https://spor.haber7.com/galatasaray/haber/3687275-endrick-transferinde-buyuk-yaris-galatasarayin-real-madride-teklifi-ortaya-cikti",
    "https://spor.haber7.com/basketbol/haber/3687276-nbade-quickleynin-40-sayisi-raptorsa-galibiyet-icin-yetmedi",
    "https://www.haber7.com/dunya/haber/3687277-avrupa-ulkesinde-kitlik-korkusu-karneyle-gida-dagitma-plani-yaptilar",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687731-turkiyenin-kredi-notu-icin-geri-sayim-moodys-takvimi-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687733-tusiad-baskani-direnden-turkiyenin-made-in-eu-kapsamina-alinmasi-cagrisi",
    "https://www.haber7.com/guncel/haber/3687734-turkiyenin-ilk-ve-en-buyuk-bilim-merkezi-simdiye-kadar-5-milyon-kisiyi-agirladi",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687715-trabzonspor-sebat-genclik-spor-canli"
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687715-trabzonspor-sebat-genclik-spor-canli",
+   "https://www.haber7.com/dunya/haber/3687735-kibrista-sicak-saatler-ingiliz-askeri-ussunde-hava-saldirisi-alarmi-acil-durum-mesaji"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/fico-zelenskiy-ab-zirvesinde-para-istedi-ancak-atmosfer-bu-kez-farkliydi-1111105944.html",
    "https://anlatilaninotesi.com.tr/20261217/bakan-memisoglu-acikladi-halkin-yuzde-65i-kilolu-yuzde-33u-tutun-bagimlisi-1111106066.html",
    "https://anlatilaninotesi.com.tr/20261217/ibbden-kentsel-donusum-destegi-konut-ve-is-yerleri-icin-odeme-miktari-belli-oldu-1111106252.html",
    "https://anlatilaninotesi.com.tr/20261217/rusyadan-israile-suriyede-istikrari-bozacak-adimlardan-kacinma-cagrisi-1111106392.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/son-15-yilda-70-hekim-oldu-saglik-bakanligi-neden-sessiz-1111247433.html",
    "https://anlatilaninotesi.com.tr/20261224/putin-ukrayna-yonetiminin-mesruiyeti-konusu-rusya-icin-onemli-1111247812.html",
    "https://anlatilaninotesi.com.tr/20261224/ak-partili-kulunk-turkiye-ve-rusyayi-hedef-alan-ayni-akildir-1111248050.html",
-   "https://anlatilaninotesi.com.tr/20261224/samda-seyir-halindeki-aracta-patlama-2-olu-6-yarali-1111248678.html"
+   "https://anlatilaninotesi.com.tr/20261224/samda-seyir-halindeki-aracta-patlama-2-olu-6-yarali-1111248678.html",
+   "https://anlatilaninotesi.com.tr/20261224/isim-benzerligi-nedeniyle-bulgaristanda-tutuklandi-3-ay-sonra-turkiyeye-getirildi--1111249011.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2939,9 +2939,6 @@
   ]
  },
  "recent_titles": [
-  "tmsf güçbirliği tekstil makineleri ticari ve iktisadi bütünlüğünü satışa çıkardı",
-  "abdye yeni 11 eylül uyarısı tarih verip açıkladı vatandaşlar paralarına erişemeyecek",
-  "izmirde 197 bin hayvana sağlık hizmeti sağlandı",
   "bitcoin milyarderi kendine ülke kuruyor tepkiler büyük",
   "whatsapp kullanan herkese uyarı yapmayanın çalınıyor hemen uygulayın",
   "devrim muhafızları komutanı abdye meydan okurken elektrikler kesildi",
@@ -4438,6 +4435,9 @@
   "son 15 yılda 70 hekim öldü sağlık bakanlığı neden sessiz",
   "putin ukrayna yönetiminin meşruiyeti konusu rusya için önemli",
   "ak partili külünk türkiye ve rusyayı hedef alan aynı akıldır",
-  "şamda seyir halindeki araçta patlama 2 ölü 6 yaralı"
+  "şamda seyir halindeki araçta patlama 2 ölü 6 yaralı",
+  "kıbrısta sıcak saatler ingiliz askeri üssünde hava saldırısı alarmı acil durum mesajı",
+  "isim benzerliği nedeniyle bulgaristanda tutuklandı 3 ay sonra türkiyeye getirildi",
+  "el ninonun altı yıllık maliyeti 176 trilyon dolara ulaşabilir"
  ]
 }
