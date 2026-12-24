@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687199-belgrad-belediye-baskani-gozaltina-alindi",
-   "https://www.haber7.com/guncel/haber/3687200-belediye-baskani-ifsa-etti-yeni-partiye-gecin-baskisi",
-   "https://www.haber7.com/dunya/haber/3687201-efsane-sanatci-clint-eastwood-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3687202-palantirin-kurucu-ortagindan-itiraf-amacimiz-islamla-savasmakti",
    "https://www.haber7.com/dunya/haber/3687203-abdden-yeni-lider-saddam-haftere-destek",
    "https://www.haber7.com/guncel/haber/3687205-erdogandan-resat-sozen-icin-taziye-mesaji",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/trabzonspor/haber/3687654-trabzonspor-richarlison-transferini-duyurdu-iste-maliyeti-ve-maasi",
    "https://www.haber7.com/guncel/haber/3687640-turkiyede-salgin-var-mi-bakanliktan-aciklama-geldi-4-gune-dikkat",
    "https://ekonomi.haber7.com/ekonomi/haber/3687661-bankacilik-sektorunun-mevduati-artti",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3687662-anlasma-saglandi-kevin-de-bruynenin-yeni-takimi-belli-oldu"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3687662-anlasma-saglandi-kevin-de-bruynenin-yeni-takimi-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687663-trabzonda-yerli-hamsi-tezgahlarda-boy-gostermeye-basladi",
+   "https://www.haber7.com/guncel/haber/3687664-11-kisi-can-vermisti-kuzey-marmara-otoyolundaki-kazaya-iliskin-davada-karar-aciklandi",
+   "https://www.haber7.com/guncel/haber/3687665-kirmizi-bultenle-aranan-3-isim-antalyada-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tolgahan-sayisman-rabia-soyturk-ve-pelin-akil-li-baskasinin-sarkisi-7-ocak-ta-yayinlanacak-130100609655"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/istanbulda-en-pahali-mezar-yeri-428-bin-97-lira-oldu-1111101189.html",
    "https://anlatilaninotesi.com.tr/20261217/iran-savasi-kuresel-enerji-piyasalarini-etkiledi-komur-tuketiminde-yeni-rekor-bekleniyor-1111098744.html",
    "https://anlatilaninotesi.com.tr/20261217/italyada-sosyal-medyaya-yas-siniri-13-yasindan-kucuklere-yasak-getirildi-1111100307.html",
    "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/saglik-bakanligindan-salgin-aciklamasi-solunum-yolu-enfeksiyonlari-neden-artti-1111244014.html",
    "https://anlatilaninotesi.com.tr/20261224/suudi-arabistanda-erken-uyari-sistemi-alarm-verdi-husiler-aramco-tesisini-hedef-aldik-1111244375.html",
    "https://anlatilaninotesi.com.tr/20261224/vatan-partisi-genel-sekreteri-bursali-ukrayna-bati-emperyalizminin-ve-natonun-uzun-yillardir-1111243263.html",
-   "https://anlatilaninotesi.com.tr/20261224/washington-abnin-rus-lngsine-getirdigi-yasaktan-sonra-avrupaya-45-milyar-dolarlik-satis-yapmayi-1111244582.html"
+   "https://anlatilaninotesi.com.tr/20261224/washington-abnin-rus-lngsine-getirdigi-yasaktan-sonra-avrupaya-45-milyar-dolarlik-satis-yapmayi-1111244582.html",
+   "https://anlatilaninotesi.com.tr/20261224/kubada-abd-saldirisi-endisesi-savastan-kacinmanin-her-yolunu-ariyoruz-1111244706.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2936,8 +2936,6 @@
   ]
  },
  "recent_titles": [
-  "italianodan transfer sözleri önceliğimiz diyerek mevki açıkladı",
-  "abdde 65 yıl sonra bir ilk trumpa ağır darbe",
   "milli yıldız tek golle takımına zaferi getirdi",
   "türkiye notam yayımladı iki il arasında 700 kilometrelik alanı kapsıyor tam 160 bin feet",
   "bursaspordan tffye seçim çağrısı ertuğrul doğana seslendiler",
@@ -4435,6 +4433,8 @@
   "anlaşma sağlandı kevin de bruynenin yeni takımı belli oldu",
   "trabzonda yerli hamsi tezgahlarda boy göstermeye başladı",
   "11 kişi can vermişti kuzey marmara otoyolundaki kazaya ilişkin davada karar açıklandı",
-  "asgari ücretle yaşamak değil hayatta kalmaya çalışmak"
+  "asgari ücretle yaşamak değil hayatta kalmaya çalışmak",
+  "kırmızı bültenle aranan 3 isim antalyada yakalandı",
+  "kübada abd saldırısı endişesi iki taraf da hazırlık yapıyor"
  ]
 }
