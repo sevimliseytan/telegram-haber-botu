@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3687126-muhurlu-apartmanda-olum-korkusuyla-yasiyorlar-duvarlari-yarilan-evden-ses-geliyor",
    "https://www.haber7.com/guncel/haber/3687125-canakkalenin-29-adrese-uyusturucu-operasyonu",
    "https://spor.haber7.com/super-lig/haber/3687127-amedin-yildizi-rekor-kirdi",
    "https://www.haber7.com/medya/haber/3687128-trt-dinle-2-milyon-indirmeyi-asti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/otomobil/haber/3687565-bakan-ilk-arabasini-alacaklara-mujdeyi-verdi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687568-asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek",
    "https://www.haber7.com/yasam/haber/3687569-bir-garip-ilan-her-seyiyle-muhayyer-dedigi-katirin-fiyati-sasirtti",
-   "https://www.haber7.com/dunya/haber/3687570-abdde-insaat-halindeki-depo-coktu-3-isci-hayatini-kaybetti"
+   "https://www.haber7.com/dunya/haber/3687570-abdde-insaat-halindeki-depo-coktu-3-isci-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687571-finansla-gelecek-projesi-her-1-tllik-yatirimla-512-tl-sosyal-deger-kazandirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/nesrin-cavadzade-den-beklenmedik-hamle-nikah-fotograflarini-kaldirdi-130100609616"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/filipinlerde-devlet-baskan-yardimcisi-sara-duterte-azil-davasinda-suclu-bulundu-1111092710.html",
    "https://anlatilaninotesi.com.tr/20261217/aym-karar-verdi-hisseli-tapularda-yeni-donem--1111093033.html",
    "https://anlatilaninotesi.com.tr/20261217/turkiye-abd-hattinda-f-35-hareketliligi-trumpin-aciklamalari-ne-anlama-geliyor--1111069816.html",
    "https://anlatilaninotesi.com.tr/20261217/g3-g7-ve-g20-nedir-kuresel-gucun-masalarinda-kimler-var-1111088793.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/fedin-ocakta-faiz-artirma-ihtimali-neden-yuzde-85e-cikti-1111235248.html",
    "https://anlatilaninotesi.com.tr/20261224/saglik-vadisinin-yeri-belli-oldu-resmi-gazetede-yayimlandi-kizilcahamamda-kurulacak-1111235490.html",
    "https://anlatilaninotesi.com.tr/20261224/taksilere-yeni-imkan-kdvde-hasilat-esasli-vergilendirme-usulu-geliyor-1111235705.html",
-   "https://anlatilaninotesi.com.tr/20261224/elektrik-sayaclarinda-muayene-ve-degisim-zorunlulugu-son-tarih-31-aralik-2027-1111235854.html"
+   "https://anlatilaninotesi.com.tr/20261224/elektrik-sayaclarinda-muayene-ve-degisim-zorunlulugu-son-tarih-31-aralik-2027-1111235854.html",
+   "https://anlatilaninotesi.com.tr/20261224/prof-dr-esin-davutoglu-senol-grip-sezonu-erken-basladi-insanlar-cok-daha-fazla-etkileniyor-1111235971.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,11 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "yaya geçidinde motor dehşeti",
-  "yasa dışı bahis şebekesi operasyonunda 38 tutuklama",
-  "futbolcuların bulunduğu otobüs kaza yaptı çok sayıda yaralı var",
-  "s400ler hangi ülkeye devredilecek ak partili şahin açıkladı",
-  "süper ligde günün açılış maçı gençlerbirliği  çorum fk",
   "israil türkçe bilen istihbarat uzmanları arıyor",
   "polis kızı şarkıcı ebru yaşarın acı günü",
   "fatihin mirası 150 yıl sonra edirne silüetinde cihannüma kasrı yeniden yükseliyor",
@@ -4433,6 +4428,11 @@
   "nesrin cavadzadeden beklenmedik hamle nikah fotoğraflarını kaldırdı",
   "asgari ücretteki artış birçok ödeme kalemini değiştirecek",
   "bir garip ilan her şeyiyle muhayyer dediği katırın fiyatı şaşırttı",
-  "abdde inşaat halindeki depo çöktü 3 işçi hayatını kaybetti"
+  "abdde inşaat halindeki depo çöktü 3 işçi hayatını kaybetti",
+  "finansla gelecek projesi her 1 tllik yatırımla 512 tl sosyal değer kazandırdı",
+  "sevilen dizi final yaptı hikayesi sona erdi artık göremeyeceksiniz",
+  "sofralara dana diye gelen ürün manda eti çıktı",
+  "samsunun batık minaresi gece ışıklandırmasıyla göz kamaştırıyor",
+  "prof dr esin davutoğlu şenol grip sezonu erken başladı insanlar çok daha fazla etkileniyor"
  ]
 }
