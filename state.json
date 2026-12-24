@@ -892,14 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687064-sap-fransiz-yapay-zeka-sirketi-pigmenti-satin-almayi-planliyor",
-   "https://www.haber7.com/guncel/haber/3687059-gaziantepte-is-merkezinde-yangin-1i-cocuk-3-kisi-hayatini-kaybetti",
-   "https://spor.haber7.com/futbol/haber/3687067-tffde-secim-tarihi-aciklandi",
-   "https://spor.haber7.com/futbol/haber/3687067-tffde-secim-tarihi-aciklandi-ibrahim-haciosmanoglundan-bomba-iddia",
-   "https://www.haber7.com/dunya/haber/3687072-endonezyada-su-dolu-cukura-dusen-cocuk-icin-saniyelerle-yaris",
-   "https://www.haber7.com/guncel/haber/3687071-yasa-disi-organ-ve-doku-ticareti-operasyonu-8-supheli-yakalandi",
-   "https://www.haber7.com/yasam/haber/3686984-ilk-kez-ortaya-cikti-gozlerinin-yarisi-kipkirmizi-gorenleri-soke-etti",
-   "https://www.haber7.com/otomobil/haber/3687073-443-beygirlik-canavar-m340inin-halefi-yollara-cikiyor",
    "https://www.haber7.com/dunya/haber/3686996-basbakanlik-ofisi-duyurdu-irak-karasularinda-bir-petrol-tankeri-vuruldu",
    "https://www.haber7.com/guncel/haber/3687074-ibbdeki-veri-skandalinda-yeni-detaylar-11-milyon-vatandasin-bilgileri-satildi",
    "https://www.haber7.com/siyaset/haber/3687075-chp-ve-yeni-parti-arasinda-cuval-krizi-25-milyonluk-imza-celiskisi",
@@ -1391,7 +1383,15 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687513-dolar-ve-euro-kac-tl-oldu-iste-gunun-ilk-fiyatlari",
    "https://ekonomi.haber7.com/ekonomi/haber/3687514-taksi-isletmecilerine-kdvde-hasilat-esasli-vergilendirme-imkani",
    "https://ekonomi.haber7.com/ekonomi/haber/3687514-taksi-isletmecilerine-yeni-vergi-donemi-duzenleme-1-ocak-2027de-basliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687517-memurlarin-zam-ve-tazminat-karari-2027de-de-uygulanacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687517-memurlarin-zam-ve-tazminat-karari-2027de-de-uygulanacak",
+   "https://www.haber7.com/dunya/haber/3687515-abdde-suriye-cagrisi-acele-etmeliyiz",
+   "https://www.haber7.com/guncel/haber/3687516-meteoroloji-saat-verdi-1800de-basliyor-18-ilde-kar-alarmi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687518-gumus-yatirimcisina-faiz-soku-2027de-iki-faiz-artirimi-daha-bekleniyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687519-2027-polis-ve-hemsire-maasi-ne-kadar-olacak-iste-polis-ve-hemsire-tahmini-maaslari",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687520-firtina-turkiye-kupasinda-sahnede-trabzonspor-sebatspor-muhtemel-11ler",
+   "https://www.haber7.com/siyaset/haber/3687522-padisah-hikayesi-uzerinden-imamoglu-mesaji-ihanet-aliskanlik-yapar",
+   "https://www.haber7.com/dunya/haber/3687521-savasa-noel-arasi-ateskes-basladi",
+   "https://www.haber7.com/dunya/haber/3687524-abdli-vekilden-filistin-tasarisi-kongreye-devlet-olarak-taninma-cagrisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2934,11 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "zincir mağazalarda yeni dönem bez çanta ve file ücretsiz mi olacak",
-  "köklü havayolu şirketi faaliyetine son veriyor bir dönem kapanıyor",
-  "kahramanmaraşta çıkan yangında anne ve 2 kızı yaşamını yitirdi",
-  "bülent timurlenk gsaraydan gönderilmesi gereken isimleri açıkladı çekirge sıçrayamadı",
-  "öykü karayel modada kafe açmış fatih altaylıdan senin neyine sorusu",
   "turistik doğu ekspresinin 33 saatlik yolculuğu yarın başlıyor",
   "bakan çiftçiden vandaki depremle ilgili açıklama 205 artçı sarsıntı kaydedildi",
   "erzuruma inen yolcu uçağının kapısı eksi 21 derecede dondu yolcular mahsur kaldı",
@@ -4433,6 +4428,11 @@
   "fırtına türkiye kupasında sahnede trabzonsporsebatspor muhtemel 11ler",
   "padişah hikayesi üzerinden imamoğlu mesajı ihanet alışkanlık yapar",
   "savaşa noel arası ateşkes başladı",
-  "sevdan bir ateşte beklenmedik değişiklik yeni senaristler belli oldu"
+  "sevdan bir ateşte beklenmedik değişiklik yeni senaristler belli oldu",
+  "abdli vekilden filistin tasarısı kongreye devlet olarak tanınma çağrısı",
+  "su elektrik ve doğal gaz sayaçlarında yeni tarife",
+  "kumar bağımlılığının ilk adımı cep telefonlarındaki basit oyunlar",
+  "goldman sachstan 2027 için kritik uyarı abd bankalarını iki büyük gelişme bekliyor",
+  "535 milyar lira buhar oldu paranın nereye harcandığı ortaya çıktı"
  ]
 }
