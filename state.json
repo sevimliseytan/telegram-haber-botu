@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687239-imamoglunun-casusluk-davasi-basladi-merdan-yanardag-hakkinda-ev-hapsi-talebi",
-   "https://www.haber7.com/guncel/haber/3687269-ege-denizinde-deprem-izmirde-de-hissedildi",
-   "https://www.haber7.com/guncel/haber/3687268-kis-aylarinin-sessiz-tehlikesi-uyurken-hayattan-kopariyor",
-   "https://www.haber7.com/dunya/haber/3687270-israil-basbakani-eisenkot-suriye-konusunda-diyalog-kurmayi-kabul-ettiklerini-acikladi",
    "https://www.haber7.com/guncel/haber/3687272-13-yil-onceki-cinayette-soke-eden-detay-5-parmak-izi-ele-verdi",
    "https://www.haber7.com/dunya/haber/3687270-eisenkottan-trumpa-suriye-sozu-diyalog-var-muhatap-yok",
    "https://www.haber7.com/guncel/haber/3687271-bakirkoydeki-cifte-cinayette-5-tutuklama",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3687725-gaziantepli-mobil-saglik-tiri-hizmete-basladi",
    "https://www.haber7.com/kultur/haber/3687724-istanbuldan-kosovaya-mehmet-akifin-izinde",
    "https://www.haber7.com/guncel/haber/3687726-konya-buyuksehir-belediyesi-saglikli-birey-ve-guclu-aile-icin-calisiyor",
-   "https://ekonomi.haber7.com/is-dunyasi/haber/3687728-trendyol-besinci-yapay-zeka-zirvesinde-teknoloji-dunyasini-bulusturuyor"
+   "https://ekonomi.haber7.com/is-dunyasi/haber/3687728-trendyol-besinci-yapay-zeka-zirvesinde-teknoloji-dunyasini-bulusturuyor",
+   "https://spor.haber7.com/spor/haber/3687727-gaziantepte-5inci-gazi-oyunlarinin-acilis-toreni-duzenlendi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687729-halkbank-genel-muduru-ozdil-dezenflasyon-surecinde-hizlanma-bekliyor",
+   "https://www.haber7.com/kultur/haber/3687730-sehrin-hafizasini-yansitan-nehir-soylesileri-kitaplari-tanitildi",
+   "https://spor.haber7.com/spor/haber/3687732-konyali-gurescilerden-1i-altin-toplam-4-madalya"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleir-abd-temsilciler-meclisi-trumpin-epstein-vetosunu-415e-karsi-5-oyla-reddetti-1111104092.html",
    "https://anlatilaninotesi.com.tr/20261217/son-dakika-haberleri-ingilterede-700-yillik-lordlar-kamarasi-kaldiriliyor-yerine-secilmis-senato-gelecek-1111104370.html",
    "https://anlatilaninotesi.com.tr/20261217/bakan-tekinden-ogretmen-atamasi-aciklamasi-1111104675.html",
    "https://anlatilaninotesi.com.tr/20261217/belcikada-istifa-eden-basbakan-de-wever-erken-secime-kapiyi-araladi-1111105031.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/rus-disisleri-ukrayna-ordusu-ateskesten-once-yeni-saldiri-girisimlerinde-bulundu-1111245988.html",
    "https://anlatilaninotesi.com.tr/20261224/trabzonspor-richarlison-transferini-resmen-duyurdu-sozlesme-detaylari-belli-oldu-1111246317.html",
    "https://anlatilaninotesi.com.tr/20261224/sevgililikten-dolandiriciliga-duygusal-bag-kurup-milyonlarca-lira-aliyorlar-1111246448.html",
-   "https://anlatilaninotesi.com.tr/20261224/kaanin-p1-prototipi-ilk-ucusunu-basariyla-tamamladi-1111246657.html"
+   "https://anlatilaninotesi.com.tr/20261224/kaanin-p1-prototipi-ilk-ucusunu-basariyla-tamamladi-1111246657.html",
+   "https://anlatilaninotesi.com.tr/20261224/kripto-takas-agi-butter-networke-saldiri-kayip-32-milyon-dolara-yaklasti-1111247236.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2938,9 +2938,6 @@
   ]
  },
  "recent_titles": [
-  "eksi 22 dereceye aldırmadılar at üstünde kıyasıya mücadele ettiler",
-  "21 aralık ne günü en uzun gece bugün mü",
-  "ilker yağcıoğlundan vlahovice övgü yağmuru cuk oturmuş bir transfer",
   "araç sahiplerine mtv müjdesi 2027 zammının yüzde 21de tutulması bekleniyor",
   "chpde 79 belediye başkanı ankaraya çağrıldı",
   "türkiye onu romantik kiracı olarak tanımıştı şimdi bir depoda yaşam mücadelesi veriyor",
@@ -4437,6 +4434,9 @@
   "trendyol beşinci yapay zeka zirvesinde teknoloji dünyasını buluşturuyor",
   "gaziantepte 5inci gazi oyunlarının açılış töreni düzenlendi",
   "halkbank genel müdürü özdil dezenflasyon sürecinde hızlanma bekliyor",
-  "şehrin hafızasını yansıtan nehir söyleşileri kitapları tanıtıldı"
+  "şehrin hafızasını yansıtan nehir söyleşileri kitapları tanıtıldı",
+  "konyalı güreşçilerden 1i altın toplam 4 madalya",
+  "türkiyenin kredi notu için geri sayım moodys takvimi belli oldu",
+  "kripto takas ağı butter networke saldırı kayıp 32 milyon dolara yaklaştı"
  ]
 }
