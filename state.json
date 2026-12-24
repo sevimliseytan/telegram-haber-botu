@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687205-erdogandan-resat-sozen-icin-taziye-mesaji",
-   "https://www.haber7.com/seyahat/haber/3687213-kultepe-tabletleri-tarihe-isik-tuttu-4-bin-yil-once-kadinlar-ticarette-soz-sahibiydi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687215-dolar-ve-euroda-gunun-ilk-rakamlari-iste-guncel-fiyatlar",
-   "https://www.haber7.com/guncel/haber/3687214-turkiyede-dogan-suriyelilere-vatandaslik-versek-ne-olur",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687217-ipard-iii-programi-kapsaminda-157-projeye-2-milyar-lira-hibe-verilecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687219-meteorolojiden-pes-pese-uyarilar-saganak-firtina-ve-don-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687220-gram-altin-6000-tlnin-altinda-fiyatlara-baski-suruyor",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3687664-11-kisi-can-vermisti-kuzey-marmara-otoyolundaki-kazaya-iliskin-davada-karar-aciklandi",
    "https://www.haber7.com/guncel/haber/3687665-kirmizi-bultenle-aranan-3-isim-antalyada-yakalandi",
    "https://www.haber7.com/3sayfa/haber/3687666-bakicilik-yaptigi-evde-olu-bulundu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687667-tanapta-1811-kilometrelik-dijital-donusum-dogal-gaz-hatti-724-takip-ediliyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687667-tanapta-1811-kilometrelik-dijital-donusum-dogal-gaz-hatti-724-takip-ediliyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687668-dreame-robot-supurge-iflas-mi-ediyor-iste-teknoloji-devinde-yasananlar",
+   "https://www.haber7.com/3sayfa/haber/3687670-samsunda-bir-evden-3-kilo-80-gram-metamfetamin-cikti",
+   "https://www.haber7.com/dunya/haber/3687669-45-araca-carpan-otobus-soforu-polis-tarafindan-vuruldu",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687671-volkan-demirel-bu-belirsizlik-ortadan-kalkmali",
+   "https://www.haber7.com/3sayfa/haber/3687672-gulhani-sokak-ortasinda-katletmisti-cezasi-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/fon-sorusturmasinda-adi-gecti-fatih-erkoc-tan-aciklama-geldi-130100607624",
    "https://www.mynet.com/magazin/final-karari-alinan-haysiyet-in-yayin-gunu-degisti-130100607627",
    "https://www.mynet.com/magazin/dani-dyer-babasi-danny-dyer-in-mustehcen-sahneleri-sorulunca-utandi-130100607630",
    "https://www.mynet.com/magazin/sevdigim-sensin-25-bolum-fragmani-dicle-hayatini-degistirecek-kararin-esiginde-130100607633",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-nare-si-sahra-sas-davet-tarziyla-jennifer-lopez-e-benzetildi-130100609646",
    "https://www.mynet.com/magazin/su-burcu-yazgi-coskun-beklenen-mehdi-de-feyruz-dan-arapca-sarki-soyledi-ve-arap-basininin-gundemine-girdi-130100609649",
    "https://www.mynet.com/magazin/tamer-karadagli-nin-kizi-zeyno-kendine-hayran-birakti-hem-cok-guzel-hem-cok-yetenekli-130100609652",
-   "https://www.mynet.com/magazin/tolgahan-sayisman-rabia-soyturk-ve-pelin-akil-li-baskasinin-sarkisi-7-ocak-ta-yayinlanacak-130100609655"
+   "https://www.mynet.com/magazin/tolgahan-sayisman-rabia-soyturk-ve-pelin-akil-li-baskasinin-sarkisi-7-ocak-ta-yayinlanacak-130100609655",
+   "https://www.mynet.com/magazin/hamal-dizisi-ne-zaman-baslayacak-hamal-in-yayin-gunu-belli-oldu-130100609658"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html",
@@ -2936,9 +2936,6 @@
   ]
  },
  "recent_titles": [
-  "kozluk 1 asliye hukuk mahkemesi",
-  "odunpazarı belediye bşk",
-  "silopi 3 asliye hukuk mahkemesi hakimliği",
   "kovancılar sulh hukuk mahkemesi",
   "kayseri 6 aile mahkemesi",
   "ertuğrul doğan dünya yıldızını açıkladı beğendiğimiz bir oyuncu",
@@ -4435,6 +4432,9 @@
   "dreame robot süpürge iflas mı ediyor işte teknoloji devinde yaşananlar",
   "samsunda bir evden 3 kilo 80 gram metamfetamin çıktı",
   "45 araca çarpan otobüs şoförü polis tarafından vuruldu",
-  "volkan demirel bu belirsizlik ortadan kalkmalı"
+  "volkan demirel bu belirsizlik ortadan kalkmalı",
+  "gülhanı sokak ortasında katletmişti cezası belli oldu",
+  "engelli işçiyi vince asan 3 sanık ile ilgili karar",
+  "hamal dizisi ne zaman başlayacak hamalın yayın günü belli oldu"
  ]
 }
