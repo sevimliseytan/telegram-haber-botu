@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687098-konyaspor-kupada-geriden-geriden-gelerek-turladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3686952-borsa-gunun-ilk-yarisinda-geriledi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687100-altinin-kilogram-fiyati-5-milyon-995-bin-liraya-dustu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-milyonlarca-emekliyi-heyecanlandiran-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3687104-gkrynin-dogal-gaz-kaybi-buyuyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687103-bakan-simsekten-emeklileri-heyecanlandiran-aciklama-yas-ve-prim-gunune-dikkat-cekti",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687542-borsa-gune-yukselisle-basladi",
    "https://www.haber7.com/guncel/haber/3687544-vanda-buzlanan-yolda-yolcu-otobusu-devrildi-12-yarali",
    "https://www.haber7.com/guncel/haber/3687543-basaksehirde-metro-otoparkinda-drift-atan-surucuye-140-bin-tl-ceza",
-   "https://www.haber7.com/dunya/haber/3687545-trumptan-irana-yolun-sonuna-geldiler-cikisi-umarim-uslu-durur-yoksa"
+   "https://www.haber7.com/dunya/haber/3687545-trumptan-irana-yolun-sonuna-geldiler-cikisi-umarim-uslu-durur-yoksa",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687546-26-yillik-ortaklik-sona-eriyor-koc-holding-hisselerin-tamamini-aliyor",
+   "https://www.haber7.com/guncel/haber/3687547-sibirya-soguklari-araclari-da-vurdu-otomobiller-battaniyeye-kilime-ve-haliya-sarildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687549-tiktokun-turkiye-ekonomisine-katkisi-aciklandi-25-milyar-dolar-33-bin-kisilik-istihdam"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/sibel-turnagol-masterchef-te-ortaya-cikti-yillara-meydan-okuyor-130100607396",
    "https://www.mynet.com/magazin/tugba-ozay-zeytin-hasadinda-isyan-etti-parfume-40-50-bin-lira-verirken-130100607390",
    "https://www.mynet.com/magazin/abbey-clancy-den-gta-6-tepkisi-oyunu-oynamak-icin-izin-alan-calisanlarini-kovmakla-tehdit-etti-130100607387",
    "https://www.mynet.com/magazin/miley-cyrus-ve-maxx-morando-sessiz-sedasiz-evlendi-130100607384",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/busra-develi-nin-kovid-19-salgini-korkusu-bir-salgini-daha-kaldiramam-130100609595",
    "https://www.mynet.com/magazin/aybuke-yilmaz-gunesin-dogdugu-yer-de-derya-dengeleri-degistirecek-130100609601",
    "https://www.mynet.com/magazin/sevdan-bir-ates-te-beklenmedik-degisiklik-yeni-senaristler-belli-oldu-130100609604",
-   "https://www.mynet.com/magazin/sifanur-gul-un-davet-tarzi-begenilmedi-evdeki-perdeyi-ustune-dolamis-130100609610"
+   "https://www.mynet.com/magazin/sifanur-gul-un-davet-tarzi-begenilmedi-evdeki-perdeyi-ustune-dolamis-130100609610",
+   "https://www.mynet.com/magazin/yalcin-ozden-den-uzen-haber-ailesi-dua-istedi-130100609613"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/filipinlerde-devlet-baskan-yardimcisi-sara-duterte-azil-davasinda-suclu-bulundu-1111092710.html",
@@ -2934,10 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "4 ülke tarafından aranan 5 kişi istanbulda yakalandı",
-  "cooper flagg 48 sayı ile şov yaptı mavericks bullsu farklı geçti",
-  "kanadanın ardından malezyada da siber saldırı bankalar işlemlere sınır getirdi",
-  "tümbifed 7 akademi bilim ve kültür ödülleri sahiplerini buldu işte ödül alan isimler",
   "avrasya tünelinden ülke ekonomisine 10 yılda 31 milyar dolarlık katkı",
   "pariste kırmızı alarm fransada yine karıştı",
   "rubio moskova ve kiev barışa henüz hazır değil",
@@ -4433,6 +4429,10 @@
   "başakşehirde metro otoparkında drift atan sürücüye 140 bin tl ceza",
   "trumptan irana yolun sonuna geldiler çıkışı umarım uslu durur yoksa",
   "26 yıllık ortaklık sona eriyor koç holding hisselerin tamamını alıyor",
-  "sibirya soğukları araçları da vurdu otomobiller battaniyeye kilime ve halıya sarıldı"
+  "sibirya soğukları araçları da vurdu otomobiller battaniyeye kilime ve halıya sarıldı",
+  "kahve parasına aldı 790 bin tlnin sahibi oldu turnayı gözünden vurdu",
+  "macronla ankarada koşmuştu hamza gedikoğluna yeni görev",
+  "97 günlük bekleyiş sona erdi 23 yaşındaki ayşeden acı haber",
+  "yalçın özdenden üzen haber ailesi dua istedi"
  ]
 }
