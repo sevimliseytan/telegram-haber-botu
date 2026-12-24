@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687160-85-ulkeden-rekor-basvuru-turkiye-dunya-ikincisi",
    "https://www.haber7.com/guncel/haber/3687162-desibelde-ajans-baskanligi-gorevini-gokay-cako-devraliyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687161-bakan-kacir-made-in-turkiyeyi-kapsamayan-made-in-europe-eksik-kalir",
    "https://ekonomi.haber7.com/ekonomi/haber/3687163-tobb-baskani-hisarciklioglundan-von-der-leyene-made-in-eu-tepkisi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/fenerbahce/haber/3687606-fenerbahceden-turk-futbolu-icin-reform-cagrisi-madde-madde-duyurdular",
    "https://www.haber7.com/otomobil/haber/3687607-japon-marka-fark-atti-en-sorunsuz-otomobil-yuzde-100-puanla-belli-oldu",
    "https://www.haber7.com/guncel/haber/3687592-coken-binadan-kurtarilan-genc-yasananlari-anlatti-kardesim-citirti-seslerini-duymus",
-   "https://www.haber7.com/guncel/haber/3687608-bakan-alparslan-bayraktar-trump-ile-ne-konustu-yukselen-turkiye-zirvelerinde-acikladi"
+   "https://www.haber7.com/guncel/haber/3687608-bakan-alparslan-bayraktar-trump-ile-ne-konustu-yukselen-turkiye-zirvelerinde-acikladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687609-turkiyenin-toprak-altindaki-altin-miktari-aciklandi-devasa-boyutta"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/demet-akalin-evinin-kapilarini-sefo-ya-acti-4-katli-luks-evini-gorenler-hayran-kaldi-130100609637"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/binlerce-aday-bekliyordu-milli-egitim-akademisinde-hazirlik-egitimine-alinacak-ogretmen-adaylari-1111095690.html",
    "https://anlatilaninotesi.com.tr/20261217/trump-si-gorusmesinin-perde-arkasi-abd-ve-cin-rekabeti-nasil-sekillenecek-turkiyeyi-neler-bekliyor-1111090607.html",
    "https://anlatilaninotesi.com.tr/20261217/ingiltere-merkez-bankasi-politika-faizini-yuzde-4te-sabit-tuttu-1111096144.html",
    "https://anlatilaninotesi.com.tr/20261217/dogalgazda-gizli-ikinci-kademe-limiti-asmadan-fazla-fatura-odeyebilirsiniz-1111096751.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/cia-direktoru-ratcliffeten-trumpin-ekibindeki-isme-tehdit-iddiasi-seni-mahvederim-1111238398.html",
    "https://anlatilaninotesi.com.tr/20261224/iran-hurmuzde-3-tanker-mayina-carpti-abdye-ait-mq-9-dusuruldu-1111238820.html",
    "https://anlatilaninotesi.com.tr/20261224/prof-dr-orhan-sen-geldi-diyerek-uyardi-zemheri-soguklari-basladi-tam-40-gun-surecek-1111239149.html",
-   "https://anlatilaninotesi.com.tr/20261224/arjantin-devlet-baskani-milei-filistinlileri-savunmaktan-daha-sacma-bir-sey-yok-1111239343.html"
+   "https://anlatilaninotesi.com.tr/20261224/arjantin-devlet-baskani-milei-filistinlileri-savunmaktan-daha-sacma-bir-sey-yok-1111239343.html",
+   "https://anlatilaninotesi.com.tr/20261224/bir-salginla-karsi-karsiyayiz-diyerek-uyardi-her-hasta-15-kisiye-bulastiriyor-1111239623.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,9 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "süper ligde günün ikinci maçı samsunsporgaziantep fk",
-  "fatihte 2 bin 500 çocuğun bisiklet hayali gerçek oldu",
-  "tzob genel başkanı bayraktardan çiftçi borçları için çağrı faizsiz olarak en az 1 yıl ertelenmeli",
   "istanbulda 700 yıllık mirasa sahip vakıf açıldı",
   "antalyada acı olay yaralı diye geldikleri hastanede evlatlarının öldüğünü öğrendiler",
   "bakan memişoğlu duyurdu yerli kalp akciğer makinesi seri üretime hazır",
@@ -4433,6 +4430,9 @@
   "japon marka fark attı en sorunsuz otomobil yüzde 100 puanla belli oldu",
   "prof dr orhan şen geldi diyerek uyardı zemheri soğukları başladı tam 40 gün sürecek",
   "arjantin devlet başkanı milei filistinlileri savunmaktan daha saçma bir şey yok",
-  "bakan alparslan bayraktar trump ile ne konuştu yükselen türkiye zirvelerinde açıkladı"
+  "bakan alparslan bayraktar trump ile ne konuştu yükselen türkiye zirvelerinde açıkladı",
+  "türkiyenin toprak altındaki altın miktarı açıklandı devasa boyutta",
+  "bilmezler ki kalbimdesinde atharva kaza geçiriyor kurtulabilecek mi",
+  "bir salgınla karşı karşıyayız diyerek uyardı her hasta 15 kişiye bulaştırıyor"
  ]
 }
