@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3686844-eyupsultan-tapu-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3686836-bergama-icra-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3686834-artvin-aile-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3686824-denizli-3-sulh-hukuk-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687636-kredi-karti-sahipleri-dikkat-son-haftaya-girildi-hepsi-silinecek",
    "https://www.haber7.com/3sayfa/haber/3687638-uskudarda-feci-olum-somine-iscilerin-ustune-dustu",
    "https://www.haber7.com/guncel/haber/3687637-diyarbakirda-kreste-skandal-goruntuler-miniklere-siddet-kamerada",
-   "https://spor.haber7.com/galatasaray/haber/3687639-ortada-teklif-bile-yok-bundesliganin-yildizi-galatasaray-icin-ortaligi-ayaga-kaldirdi"
+   "https://spor.haber7.com/galatasaray/haber/3687639-ortada-teklif-bile-yok-bundesliganin-yildizi-galatasaray-icin-ortaligi-ayaga-kaldirdi",
+   "https://www.haber7.com/guncel/haber/3687640-salgin-turkiyeye-de-yayiliyor-uzmanlardan-uyari-ustune-uyari-ilk-4-gune-dikkat"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/susuz-yaz-icin-geri-sayim-basladi-1-aralik-ta-ekranda-130100607603",
    "https://www.mynet.com/magazin/sukru-ozyildiz-ramazan-ayi-icin-cekilen-yahya-efendi-kalbin-aynasi-ile-anlasti-130100607606",
    "https://www.mynet.com/magazin/dizisi-erken-final-yapmisti-ayca-bingol-ekrana-donuyor-130100607612",
    "https://www.mynet.com/magazin/kim-kardashian-in-kizi-north-west-yogun-makyaji-ve-gotik-tarziyla-goruntulendi-130100607618",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/istanbul-dan-kosova-ya-mehmet-akif-in-izinde-130100609634",
    "https://www.mynet.com/magazin/demet-akalin-evinin-kapilarini-sefo-ya-acti-4-katli-luks-evini-gorenler-hayran-kaldi-130100609637",
    "https://www.mynet.com/magazin/esra-erol-da-sasirtan-olay-olmayan-kizin-tedavisi-icin-500-bin-tl-harcadi-fotograflar-yapay-zeka-cikti-130100609640",
-   "https://www.mynet.com/magazin/karakuyu-2-bolum-tanitimi-yayinlandi-seyirci-fragmani-sevdi-130100609643"
+   "https://www.mynet.com/magazin/karakuyu-2-bolum-tanitimi-yayinlandi-seyirci-fragmani-sevdi-130100609643",
+   "https://www.mynet.com/magazin/uzak-sehir-in-nare-si-sahra-sas-davet-tarziyla-jennifer-lopez-e-benzetildi-130100609646"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261217/istanbulda-mezar-ucretlerine-yuzde-100e-varan-zam-teklifi-bos-mezar-yeri-670-bin-tlye-cikiyor-1111097917.html",
@@ -2934,8 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "basın ilan kurumu yönetmeliğine değişiklik gazetecilerin çalışma şartları değişti",
-  "yılın son seçim anketi sonuçları açıklandı işte partilerin oy oranları zirvede fark var",
   "tekirdağda takla atan araç restoranın bahçesine girdi o anlar kamerada",
   "japonyadaki deprem erzincanda kaydedildi",
   "şişlide gecekondu yangını mahalleli sokağa döküldü",
@@ -4433,6 +4431,8 @@
   "kredi kartı sahipleri dikkat son haftaya girildi hepsi silinecek",
   "üsküdarda feci ölüm şömine işçilerin üstüne düştü",
   "diyarbakırda kreşte skandal görüntüler miniklere şiddet kamerada",
-  "ortada teklif bile yok bundesliganın yıldızı galatasaray için ortalığı ayağa kaldırdı"
+  "ortada teklif bile yok bundesliganın yıldızı galatasaray için ortalığı ayağa kaldırdı",
+  "salgın türkiyeye de yayılıyor uzmanlardan uyarı üstüne uyarı ilk 4 güne dikkat",
+  "uzak şehirin naresi sahra şaş davet tarzıyla jennifer lopeze benzetildi"
  ]
 }
