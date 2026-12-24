@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687150-amed-ikinci-yari-acildi-kupada-son-16ya-kaldi",
    "https://www.haber7.com/guncel/haber/3687152-kelepceli-gence-polis-merkezinde-kanli-saldiri-dehset-anlari-kamerada",
    "https://www.haber7.com/siyaset/haber/3687148-cumhurbaskanligi-kultur-sanat-buyuk-odulleri-aciklandi-erdogandan-turk-sinemasi-mesaji",
    "https://www.haber7.com/3sayfa/haber/3687153-son-dakika-konyadan-kahreden-haber-4-kisi-hayatini-kaybetti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3687594-yalan-video-17-milyon-izlenme-ve-olum-tehditleri-musluman-cocuklari-okulda-avlayin",
    "https://www.haber7.com/guncel/haber/3687595-figenin-oldurulmesine-iliskin-davada-yeni-gelisme",
    "https://www.haber7.com/guncel/haber/3687596-aksarayda-aci-olay-pencereden-dustugu-iddia-edilen-ozge-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3687597-turkiyeden-abd-ve-abye-kritik-mesajlar-s-400-surecinde-yeni-gelisme-surec-basladi"
+   "https://www.haber7.com/guncel/haber/3687597-turkiyeden-abd-ve-abye-kritik-mesajlar-s-400-surecinde-yeni-gelisme-surec-basladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687598-bakan-bayraktar-tarihi-plani-duyurdu-60-milyar-dolar-turkiyede-kalacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hande-ercel-in-cilt-bakimi-ve-guzellik-rutini-bol-su-gunes-kremi-ve-minimum-makyaj-130100609631"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/nepalden-israilin-bm-tesisi-saldirisina-iliskin-cagri-sorumlular-hesap-vermeli-1111093377.html",
    "https://anlatilaninotesi.com.tr/20261217/dunyaca-unlu-milyonluk-canta-zincir-markette-satisa-cikti-stoklar-aninda-tukendi-sosyal-medya-1111094028.html",
    "https://anlatilaninotesi.com.tr/20261217/abdde-65-yillik-gelenek-sona-erebilir-115-trilyon-dolarlik-savunma-tasarisi-reddedildi-1111094155.html",
    "https://anlatilaninotesi.com.tr/20261217/lavrov-ukrayna-krizi-ateskesle-degil-temel-nedenler-ortadan-kaldirilarak-cozumlenmeli-1111094522.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/prof-dr-esin-davutoglu-senol-grip-sezonu-erken-basladi-insanlar-cok-daha-fazla-etkileniyor-1111235971.html",
    "https://anlatilaninotesi.com.tr/20261224/imar-yonetmeliginde-yeni-donem-cam-balkon-ve-teraslara-yeni-sartlar-getirildi-1111236247.html",
    "https://anlatilaninotesi.com.tr/20261224/sokak-lambasindan-kacak-elektrik-kullanildigi-ortaya-cikti-priz-takip-elektrikli-bisikletleri-sarj-1111236164.html",
-   "https://anlatilaninotesi.com.tr/20261224/trump-rusya-ile-ukrayna-arasindaki-noel-ateskesi-barisa-atilan-bir-adim-1111236885.html"
+   "https://anlatilaninotesi.com.tr/20261224/trump-rusya-ile-ukrayna-arasindaki-noel-ateskesi-barisa-atilan-bir-adim-1111236885.html",
+   "https://anlatilaninotesi.com.tr/20261224/rusya-savunma-bakanligi-ukrayna-gece-yarisindan-bu-yana-ateskesi-346-kez-ihlal-etti-1111237003.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2934,8 +2934,6 @@
   ]
  },
  "recent_titles": [
-  "fenerbahçede abdullah kiğılı için mevlit okutuldu",
-  "tzobdan çiftçi borçlarının faizsiz en az 1 yıl ertelenmesi talebi",
   "kızılaydan düzenli bağış çağrısı 15 dakikanızı ayırarak 3 kişiye hayat verin",
   "son dakika 2 araçta patlama iranda kanlı suikast ölenlerin kimliği dikkat çekti",
   "20 kişiyle taksi durağını bastılar telsizi alıp artık burası bizim dediler",
@@ -4433,6 +4431,8 @@
   "aksarayda acı olay pencereden düştüğü iddia edilen özge hayatını kaybetti",
   "hande erçelin cilt bakımı ve güzellik rutini bol su güneş kremi ve minimum makyaj",
   "trump rusya ile ukrayna arasındaki noel ateşkesi barışa atılan bir adım",
-  "türkiyeden abd ve abye kritik mesajlar s400 sürecinde yeni gelişme süreç başladı"
+  "türkiyeden abd ve abye kritik mesajlar s400 sürecinde yeni gelişme süreç başladı",
+  "bakan bayraktar tarihi planı duyurdu 60 milyar dolar türkiyede kalacak",
+  "rusya savunma bakanlığı ukrayna gece yarısından bu yana ateşkesi 346 kez ihlal etti"
  ]
 }
