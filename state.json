@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3687307-gormeden-tamir-ediyor-24-yildir-arizalari-sesinden-buluyor",
-   "https://www.haber7.com/guncel/haber/3687309-16nci-yuzyilin-iznik-cinileri-ana-vatanina-donuyor",
    "https://www.haber7.com/dunya/haber/3687308-sirbistanda-ogrenci-listesinin-basbakan-adayi-belli-oldu",
    "https://www.haber7.com/guncel/haber/3687310-okul-servisindeki-kursun-can-aldi-8-yasindaki-sumeyranin-olumunde-2-tutuklama",
    "https://www.haber7.com/guncel/haber/3687312-marmarada-korku-dolu-anlar-seyir-halindeki-gemiden-denize-dustu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3687760-mustehcen-goruntulerini-paylasan-supheli-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3687762-msb-paylasti-kaan-1in-tarihi-ucusundan-yeni-goruntuler",
    "https://ekonomi.haber7.com/ekonomi/haber/3687758-kredi-karti-limitlerine-yeni-duzenleme-bddk-duyurdu",
-   "https://www.haber7.com/guncel/haber/3687764-m-cicegi-alarmi-virusun-guclu-turu-yayiliyor-300den-fazla-vaka-goruldu"
+   "https://www.haber7.com/guncel/haber/3687764-m-cicegi-alarmi-virusun-guclu-turu-yayiliyor-300den-fazla-vaka-goruldu",
+   "https://spor.haber7.com/turkiye-kupasi/haber/3687763-turkiye-kupasinda-son-16ya-kalan-takimlar-belli-oldu",
+   "https://spor.haber7.com/besiktas/haber/3687765-italianodan-5-0-sonrasi-transfer-mujdesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/bddkdan-kredi-kartlari-ve-ihtiyac-kredilerine-yonelik-yeniden-yapilandirma-1111108301.html",
    "https://anlatilaninotesi.com.tr/20261218/trabzonspor-kizilyildiza-deplasmanda-2-1-maglup-oldu-1111108659.html",
    "https://anlatilaninotesi.com.tr/20261218/merkez-bankasindan-kredi-karti-faizleri-ile-eft-ve-havale-ucretlerinde-yeni-duzenleme-1111108763.html",
    "https://anlatilaninotesi.com.tr/20261218/alman-siyasetci-wagenknecht-merz-ukraynaya-askeri-destegi-gerekcelendirmek-icin-almanlari-1111109399.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/kredi-karti-limitlerinde-yeni-donem-mevcut-uygulama-sona-erdi-dogrulama-sistemi-kurulacak-1111251490.html",
    "https://anlatilaninotesi.com.tr/20261224/bakan-bayraktar-trumpla-g20de-yaptigi-gorusmenin-detaylarini-anlatti-1111251645.html",
    "https://anlatilaninotesi.com.tr/20261224/besiktas-eskisehirsporu-5-0-maglup-ederek-tur-atladi-1111252130.html",
-   "https://anlatilaninotesi.com.tr/20261224/galatasaraydan-osimhen-ve-rafael-leao-aciklamasi-1111252286.html"
+   "https://anlatilaninotesi.com.tr/20261224/galatasaraydan-osimhen-ve-rafael-leao-aciklamasi-1111252286.html",
+   "https://anlatilaninotesi.com.tr/20261224/musktan-starlink-tartismasinda-sert-cikis-sivil-sistemler-saldiri-icin-tasarlanmadi-1111252457.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2939,8 +2939,6 @@
   ]
  },
  "recent_titles": [
-  "kanlı noelin 63üncü yılı",
-  "libya üzerinden lodos geliyor istanbullar dikkat meteoroloji 3 gün için uyardı",
   "4 büyüklerden gazze etkinliğine destek",
   "istanbulda 9 saatlik su kesintisi iski etkilenecek mahalleleri açıkladı",
   "kanser tedavisinde yeni dönem türkiyenin ilk proton tedavi cihazı 2027de hizmete girecek",
@@ -4438,6 +4436,8 @@
   "kredi kartı limitlerine yeni düzenleme bddk duyurdu",
   "galatasaraydan osimhen ve rafael leao açıklaması",
   "m çiçeği alarmı virüsün güçlü türü yayılıyor 300den fazla vaka görüldü",
-  "türkiye kupasında son 16ya kalan takımlar belli oldu"
+  "türkiye kupasında son 16ya kalan takımlar belli oldu",
+  "italianodan 50 sonrası transfer müjdesi",
+  "musktan starlink tartışmasında sert çıkış sivil sistemler saldırı için tasarlanmadı"
  ]
 }
