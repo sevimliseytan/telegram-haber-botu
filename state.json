@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687218-arac-sahipleri-dikkat-benzin-fiyatlarina-guncelleme-bekleniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687219-meteorolojiden-pes-pese-uyarilar-saganak-firtina-ve-don-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687220-gram-altin-6000-tlnin-altinda-fiyatlara-baski-suruyor",
    "https://www.haber7.com/ekonomi/haber/3687219-meteorolojiden-pes-pese-uyarilar-saganak-firtina-ve-don-bekleniyor",
    "https://www.haber7.com/dunya/haber/3687221-85-yasinda-musluman-bir-alim-daha-zindana-atildi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/3sayfa/haber/3687670-samsunda-bir-evden-3-kilo-80-gram-metamfetamin-cikti",
    "https://www.haber7.com/dunya/haber/3687669-45-araca-carpan-otobus-soforu-polis-tarafindan-vuruldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687671-volkan-demirel-bu-belirsizlik-ortadan-kalkmali",
-   "https://www.haber7.com/3sayfa/haber/3687672-gulhani-sokak-ortasinda-katletmisti-cezasi-belli-oldu"
+   "https://www.haber7.com/3sayfa/haber/3687672-gulhani-sokak-ortasinda-katletmisti-cezasi-belli-oldu",
+   "https://www.haber7.com/yasam/haber/3687673-engelli-isciyi-vince-asan-3-sanik-ile-ilgili-karar",
+   "https://www.haber7.com/dunya/haber/3687674-seulun-askeri-sirlari-ele-gecirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hamal-dizisi-ne-zaman-baslayacak-hamal-in-yayin-gunu-belli-oldu-130100609658"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261217/kirmizi-bultenle-araniyordu-kerem-akarsu-italyadan-turkiyeye-iade-ediliyor-1111101594.html",
    "https://anlatilaninotesi.com.tr/20261217/putin-rusyanin-nato-ulkelerine-saldiracagi-iddialari-sacma-1111102147.html",
    "https://anlatilaninotesi.com.tr/20261217/amerikan-basini-yapay-zekanin-hatali-yuz-eslestirmesi-masum-insanlari-tutuklatiyor-1111102326.html",
    "https://anlatilaninotesi.com.tr/20261217/yapay-zeknin-sahibi-devletin-kendisiyse-kim-mudahale-edecek-1111102446.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261224/washington-abnin-rus-lngsine-getirdigi-yasaktan-sonra-avrupaya-45-milyar-dolarlik-satis-yapmayi-1111244582.html",
    "https://anlatilaninotesi.com.tr/20261224/kubada-abd-saldirisi-endisesi-savastan-kacinmanin-her-yolunu-ariyoruz-1111244706.html",
    "https://anlatilaninotesi.com.tr/20261224/milli-yuzucu-bengisu-avci-bir-insan-neden-kopek-baliklarinin-arasinda-48-kilometre-yuzer-diyordum-1111206094.html",
-   "https://anlatilaninotesi.com.tr/20261224/otel-insaatindaki-iskele-coktu-2-isci-hayatini-kaybetti-1111245171.html"
+   "https://anlatilaninotesi.com.tr/20261224/otel-insaatindaki-iskele-coktu-2-isci-hayatini-kaybetti-1111245171.html",
+   "https://anlatilaninotesi.com.tr/20261224/fransa-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi-1111245372.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2936,8 +2936,6 @@
   ]
  },
  "recent_titles": [
-  "kovancılar sulh hukuk mahkemesi",
-  "kayseri 6 aile mahkemesi",
   "ertuğrul doğan dünya yıldızını açıkladı beğendiğimiz bir oyuncu",
   "son 5 maç 5 gol talisca takımını şampiyon yaptı",
   "bakan fidan bölgesel ve tematik oturumlara katıldı",
@@ -4435,6 +4433,8 @@
   "volkan demirel bu belirsizlik ortadan kalkmalı",
   "gülhanı sokak ortasında katletmişti cezası belli oldu",
   "engelli işçiyi vince asan 3 sanık ile ilgili karar",
-  "hamal dizisi ne zaman başlayacak hamalın yayın günü belli oldu"
+  "hamal dizisi ne zaman başlayacak hamalın yayın günü belli oldu",
+  "seulun askeri sırları ele geçirildi",
+  "fransa içişleri bakanlığının bilişim sistemi siber saldırıya uğradı"
  ]
 }
