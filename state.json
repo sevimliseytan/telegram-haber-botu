@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687394-uluslararasi-konparlamento26-programi-sona-erdi",
    "https://www.haber7.com/dunya/haber/3687393-ispanyada-helikopter-kazasi-3-can-kaybi",
    "https://www.haber7.com/guncel/haber/3687395-bir-sehir-nasil-gazi-oldu-fatma-sahin-o-destani-anlatti",
    "https://www.haber7.com/guncel/haber/3687396-kontrolden-cikan-otomobil-takla-atti-1-kisi-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687844-ispartada-kamyonet-ile-otomobil-carpisti-yaralilar-var",
    "https://www.haber7.com/guncel/haber/3687845-uzun-sure-bacak-bacak-uzerine-atmanin-bedeli-agir-olabilir-uzman-isimden-uyari",
    "https://spor.haber7.com/spor/haber/3687846-mac-sirasinda-yildirim-dustu-olenler-arasinda-futbolcular-da-var",
-   "https://www.haber7.com/guncel/haber/3687847-sinopta-kacak-kazi-operasyonu-7-supheli-yakalandi"
+   "https://www.haber7.com/guncel/haber/3687847-sinopta-kacak-kazi-operasyonu-7-supheli-yakalandi",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3687848-fenerbahcenin-eski-yildizi-serie-a-ekibinin-basina-geciyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/defile-performansi-tartisma-yaratti-sutyeninden-sut-fiskirdi-130100609700"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-tespit-edildi-1111113800.html",
    "https://anlatilaninotesi.com.tr/20261218/devrim-muhafizlari-komutani-belki-de-hurmuz-bogazindaki-mayin-sayisi-bogazdaki-balik-sayisina-1111114568.html",
    "https://anlatilaninotesi.com.tr/20261218/turkiye-hayvancilikta-ithalata-bagimli-hale-geldi-1111114715.html",
    "https://anlatilaninotesi.com.tr/20261218/istanbulda-sahte-polisler-16-yasindaki-cocugu-kacirmaya-calisti-supheliler-yakalandi--1111115115.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/ikinci-el-otomobil-satisinda-sartlar-degisti-6-ay-6-bin-kilometre-sarti-kalkiyor-1111256674.html",
    "https://anlatilaninotesi.com.tr/20261225/trump-gelismis-yapay-zeka-ciplerinin-ihracatini-kisitlayan-tasariyi-imzalayacak-1111257343.html",
    "https://anlatilaninotesi.com.tr/20261225/moskovada-ust-duzey-askere-yonelik-bombali-saldiri-girisimi-onlendi-1111257509.html",
-   "https://anlatilaninotesi.com.tr/20261225/calisma-bakani-acikladi-sgknin-geri-odeme-listesine-66-ilac-daha-eklendi-1111257648.html"
+   "https://anlatilaninotesi.com.tr/20261225/calisma-bakani-acikladi-sgknin-geri-odeme-listesine-66-ilac-daha-eklendi-1111257648.html",
+   "https://anlatilaninotesi.com.tr/20261225/konyada-6-katli-binanin-cokmesine-iliskin-sorusturma-6-supheli-adliyede-1111257806.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2940,9 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "konyada dehşet 7 yaşındaki çocuğa köpek saldırdı 40 metre sürükledi",
-  "basın ve siyaset dünyasının acı kaybı gazeteci ve siyasetçi ufuk karcı son yolculuğuna uğurlandı",
-  "palamut bolluğu hamsiyi vurdu hamsi sezonu başlamadan bitti",
   "bursa büyükşehir asker harçlığı ve evlilik desteği ödemelerini yaptı",
   "son depremler vanda hissedilen deprem meydana geldi",
   "istanbulda bazı reklam panolarında yetkisiz içerikler yayımlandı ibb soruşturma başlattı",
@@ -4439,6 +4436,9 @@
   "uzun süre bacak bacak üzerine atmanın bedeli ağır olabilir uzman isimden uyarı",
   "maç sırasında yıldırım düştü ölenler arasında futbolcular da var",
   "defile performansı tartışma yarattı sütyeninden süt fışkırdı",
-  "sinopta kaçak kazı operasyonu 7 şüpheli yakalandı"
+  "sinopta kaçak kazı operasyonu 7 şüpheli yakalandı",
+  "fenerbahçenin eski yıldızı serie a ekibinin başına geçiyor",
+  "trumptan peş peşe çıkışlar küba iran venezuela ve daha fazlası",
+  "konyada 6 katlı binanın çökmesine ilişkin soruşturma 6 şüpheli adliyede"
  ]
 }
