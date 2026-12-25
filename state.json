@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687496-8-yillik-korkunc-bilanco-gidada-etiket-oyunu-vatandasi-bezdirdi",
    "https://www.haber7.com/guncel/haber/3687497-hastanelerde-yogunluk-uclu-virus-salgini-acilleri-kitledi",
    "https://www.haber7.com/seyahat/haber/3687498-tokatin-lezzet-mirasi-kusaktan-kusaga-yasatiliyor",
    "https://www.haber7.com/guncel/haber/3687497-uclu-virus-acillerimizi-kilitledi-dunya-da-kiriliyor-abdde-binlerce-olu-var",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687951-gece-yarisi-pompali-tufekle-sov-yapti-polis-ekipleri-yakaladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687950-altinin-kilogram-fiyati-6-milyon-50-bin-liraya-dustu",
    "https://spor.haber7.com/futbol/haber/3687952-kulup-tesekkur-etti-binali-yildirim-fenerbahce-macinda-destek-vermis",
-   "https://www.haber7.com/dunya/haber/3687953-sudanda-378-binden-fazla-kisi-yerinden-edildi"
+   "https://www.haber7.com/dunya/haber/3687953-sudanda-378-binden-fazla-kisi-yerinden-edildi",
+   "https://www.haber7.com/dunya/haber/3687955-biskekte-bir-evde-22-bebek-bulundu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,8 +2260,6 @@
    "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/kirmizi-bultenle-araniyordu-fatih-uzunyayla-turkiyeye-getirildi-1111122572.html",
-   "https://anlatilaninotesi.com.tr/20261218/fransa-menzili-artirilmis-yeni-nesil-scalp-seyir-fuzesi-gelistirecek-1111122703.html",
    "https://anlatilaninotesi.com.tr/20261218/istanbul-icin-kritik-kuvvetli-ruzgar-uyarisi-hizi-60-kilometreyi-bulacak-1111122850.html",
    "https://anlatilaninotesi.com.tr/20261218/hurmuzde-yeni-asama-petrol-fiyatlari-haftayi-yuzde-5in-uzerinde-yukselisle-kapatmaya-hazirlaniyor-1111122969.html",
    "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html",
@@ -2759,7 +2757,9 @@
    "https://anlatilaninotesi.com.tr/20261225/ziraat-turkiye-kupasinda-son-16-kuralari-cekildi-1111265743.html",
    "https://anlatilaninotesi.com.tr/20261225/zelenskiynin-eski-sozcusu-mendel-ukrayna-yonetimi-ve-elitleri-yolsuzluga-batmis-durumda-1111267066.html",
    "https://anlatilaninotesi.com.tr/20261225/prof-dr-gokce-dogu-akdenizde-turkiye-dislaniyor-abd-israil-yunanistan-gkry-is-birligi-var-1111267251.html",
-   "https://anlatilaninotesi.com.tr/20261225/son-dakika-haberleri-irandan-abdye-yapay-zeka-uyarisi-tesislerine-veda-etmek-zorunda-kalacak-1111267432.html"
+   "https://anlatilaninotesi.com.tr/20261225/son-dakika-haberleri-irandan-abdye-yapay-zeka-uyarisi-tesislerine-veda-etmek-zorunda-kalacak-1111267432.html",
+   "https://anlatilaninotesi.com.tr/20261225/novak-rus-ekonomisi-saglam-temeller-uzerinde-duruyor-1111267595.html",
+   "https://anlatilaninotesi.com.tr/20261225/ani-goz-kararmasinin-altinda-hangi-nedenler-yatiyor-1111267701.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2941,10 +2941,6 @@
   ]
  },
  "recent_titles": [
-  "serbest bölgelerin ihracatı 12 milyar doları aştı 11 ayda yüzde 69 artış",
-  "tüketici güveni aralıkta yüzde 14 geriledi",
-  "tüed uludağ sordu emekliler bu yaşta sokağa mı çıksın",
-  "izmir tarımı 2026da 1 milyar destekle büyüdü",
   "yurt dışı üretici fiyatları geriledi enerji fiyatları yıllık yükselişte",
   "erciyes kayak merkezinde dağ kızağı heyecanı",
   "düzcede otomobil ile minibüs çarpıştı 4 yaralı",
@@ -4440,6 +4436,10 @@
   "prof dr gökçe doğu akdenizde türkiye dışlanıyor abdisrailyunanistangkry iş birliği var",
   "kulüp teşekkür etti binali yıldırım fenerbahçe maçında destek vermiş",
   "sudanda 378 binden fazla kişi yerinden edildi",
-  "novak rus ekonomisi sağlam temeller üzerinde duruyor"
+  "novak rus ekonomisi sağlam temeller üzerinde duruyor",
+  "bişkekte bir evde 22 bebek bulundu",
+  "büyük talihsizlik motosikletliye iki araç 1 saniye arayla çarptı 4 yaralı",
+  "yarım asırlık otomotiv şirketi konkordato sürecine girdi",
+  "ani göz kararmasının altında hangi nedenler yatıyor"
  ]
 }
