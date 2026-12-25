@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/saglik/haber/3687467-anne-adaylarinda-sosyal-medya-bagimliligi-artti-kusursuz-gebelik-algisi-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687469-bakan-kacirdan-made-in-eu-kararina-tepki-elimiz-bos-degil",
    "https://ekonomi.haber7.com/ekonomi/haber/3687470-bakan-ersoydan-ikinci-rusya-cikarmasi-turkiye-ve-rusya-arasinda-yeni-ucus-hatlari-masada",
    "https://ekonomi.haber7.com/ekonomi/haber/3687471-made-in-eu-girisimi-233-milyar-euroluk-ticareti-yakabilir-turkiyeden-karsilik-sinyali",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687912-istanbulda-fahis-fiyat-denetimleri-devam-ediyor",
    "https://www.haber7.com/dunya/haber/3687914-irandan-cine-abd-cagrisi",
    "https://www.haber7.com/teknoloji/haber/3687915-turkiyenin-insansi-robotu-icin-tarih-verildi-h01-sahneye-cikiyor",
-   "https://spor.haber7.com/galatasaray/haber/3687917-ilkay-gundogan-icin-transfer-iddiasi-ayni-ligden-2-talibi-cikti"
+   "https://spor.haber7.com/galatasaray/haber/3687917-ilkay-gundogan-icin-transfer-iddiasi-ayni-ligden-2-talibi-cikti",
+   "https://www.haber7.com/dunya/haber/3687918-dunyanin-konustugu-fotograf-dogrulandi-kudus-valiliginden-sert-aciklama-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-miras-kavgasi-buyuyor-iptal-davasi-acildi-130100609718"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/peruda-toprak-kaymasi-en-az-19-kisi-hayatini-kaybetti-1111119137.html",
    "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-abnin-dondurulmus-varliklara-el-koymasini-hirsizlik-olarak-taniyacagiz-1111119997.html",
    "https://anlatilaninotesi.com.tr/20261218/sarja-baglanan-elektrikli-otomobil-alev-aldi-otoparkta-13-arac-hasar-gordu-1111120786.html",
    "https://anlatilaninotesi.com.tr/20261218/kremlin-kirim-koprusu-yalnizca-sivil-amaclarla-kullaniliyor-1111121152.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/ekrem-imamoglunun-sahte-diploma-davasi-ertelendi-1111262648.html",
    "https://anlatilaninotesi.com.tr/20261225/elon-musktan-ukraynaya-sert-starlink-suclamasi-1111262802.html",
    "https://anlatilaninotesi.com.tr/20261225/saraybosnada-restoran-yangini-2si-turk-vatandasi-3-olu-kundaklama-suphesi-1111263093.html",
-   "https://anlatilaninotesi.com.tr/20261225/istanbullular-dikkat-mahmutbey-istikameti-5-saat-kapatilacak-1111263600.html"
+   "https://anlatilaninotesi.com.tr/20261225/istanbullular-dikkat-mahmutbey-istikameti-5-saat-kapatilacak-1111263600.html",
+   "https://anlatilaninotesi.com.tr/20261225/abdnin-kudusteki-yeni-buyukelciligi-icin-ayrilan-arazide-filistinli-ailelerin-mulkiyet-itirazi-1111263925.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2941,9 +2941,6 @@
   ]
  },
  "recent_titles": [
-  "filistine destek uefayı çıldırttı beşiktaşa skandal ceza iddiası",
-  "ibbye yönelik yolsuzluk davasında mütalaa açıklandı",
-  "fırtına 905te yıkıldı trabzonspora evinde kocaelispor darbesi",
   "ibb davası 1234 sayfalık mütaala mahkemeye sunuldu",
   "hakemler dosyası soruşturmasında 4 şüpheli tutuklama talebiyle sevk edildi",
   "karadenizdeki notamın ardından roketsandan dikkat çeken paylaşım",
@@ -4440,6 +4437,9 @@
   "irandan çine abd çağrısı",
   "türkiyenin insansı robotu için tarih verildi h01 sahneye çıkıyor",
   "ilkay gündoğan için transfer iddiası aynı ligden 2 talibi çıktı",
-  "kadir inanırın miras kavgası büyüyor iptal davası açıldı"
+  "kadir inanırın miras kavgası büyüyor iptal davası açıldı",
+  "dünyanın konuştuğu fotoğraf doğrulandı kudüs valiliğinden sert açıklama geldi",
+  "46 ilde dev sahte içki operasyonu 350 milyon tl değerinde 279 bin litre ele geçirildi",
+  "abdnin kudüsteki yeni büyükelçiliği için ayrılan arazide filistinli ailelerin mülkiyet itirazı"
  ]
 }
