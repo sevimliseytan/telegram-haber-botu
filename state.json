@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687360-cumhurbaskani-erdogan-turkiyeyi-catismalarin-tarafi-haline-getirmelerine-firsat-vermedik",
-   "https://www.haber7.com/dunya/haber/3687365-ispanya-2027-eurovisiona-katilmayacak",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687367-ogretmen-maaslari-ne-kadar-olacak-2027",
-   "https://www.haber7.com/guncel/haber/3687368-disisleri-bakani-fidan-eski-kktc-basbakani-ustel-ile-ankarada-bir-araya-geldi",
-   "https://spor.haber7.com/fenerbahce/haber/3687369-fenerbahce-baskan-vekili-baris-gokturk-itibar-kaybi-yasadim",
    "https://www.haber7.com/guncel/haber/3687370-bakan-ciftciden-kaymakamlara-talimat-iste-5-maddelik-yol-haritasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687284-asgari-ucret-zammi-sonrasi-marketlerde-fiyat-denetimi",
    "https://www.haber7.com/dunya/haber/3687371-arjantinde-gece-kulubu-cikisinda-kan-donduran-tasli-saldiri",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3687813-izmirde-kacak-kazi-operasyonu-7-kisi-sucustu-yakalandi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687812-turkiye-kupasinda-kura-heyecani-iste-seri-basi-olan-ve-olmayan-takimlar",
    "https://www.haber7.com/teknoloji/haber/3687538-kaan-ve-anka-masada-turkiye-ile-is-birligi-yapmak-istiyorlar",
-   "https://www.haber7.com/dunya/haber/3687814-el-atina-binen-cabuk-iner"
+   "https://www.haber7.com/dunya/haber/3687814-el-atina-binen-cabuk-iner",
+   "https://www.haber7.com/siyaset/haber/3687817-memleket-parti-coplugune-dondu-diyerek-cagri-yapti-mutlaka-birlesmeliler",
+   "https://www.haber7.com/seyahat/haber/3687815-konyanin-volkanik-olusumlari-sisle-kaplandi-karapinar-jeoparkinda-seyirlik-manzaralar",
+   "https://www.haber7.com/dini-bilgiler/haber/3687819-cuma-hutbesi-tam-metni-25-aralik-2026-yilbasi-kutlamalari-piyango-ve-sans-oyunlari-uyarisi",
+   "https://www.haber7.com/guncel/haber/3687820-bilal-erdogan-putin-ile-gorustu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687822-hakli-olmak-mi-hakli-kalmak-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/mukemmel-anneler-den-ilk-tanitim-geldi-butun-divalar-toplanmis-130100609694"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html",
    "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html",
    "https://anlatilaninotesi.com.tr/20261218/ticaret-bakanligindan-made-in-eu-aciklamasi-duzenleme-henuz-yasalasmadi-1111113610.html",
    "https://anlatilaninotesi.com.tr/20261218/tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-tespit-edildi-1111113800.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/yuzyilin-bosanmasinda-son-perde-706-milyon-dolar-kime-gitti-1111256184.html",
    "https://anlatilaninotesi.com.tr/20261225/abdulkadir-selvi-imamoglunun-hirsi-yuzunden-103-yillik-chp-bolundu-yeni-partinin-de-varlik-nedeni-1111256446.html",
    "https://anlatilaninotesi.com.tr/20261225/altin-ters-kose-yapti-6-bin-liranin-uzerine-tutundu-1111256931.html",
-   "https://anlatilaninotesi.com.tr/20261225/ikinci-el-otomobil-satisinda-sartlar-degisti-6-ay-6-bin-kilometre-sarti-kalkiyor-1111256674.html"
+   "https://anlatilaninotesi.com.tr/20261225/ikinci-el-otomobil-satisinda-sartlar-degisti-6-ay-6-bin-kilometre-sarti-kalkiyor-1111256674.html",
+   "https://anlatilaninotesi.com.tr/20261225/trump-gelismis-yapay-zeka-ciplerinin-ihracatini-kisitlayan-tasariyi-imzalayacak-1111257343.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2940,10 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "israil fasa ilk büyükelçisini atadı",
-  "gürbulak sınır kapısında 1 milyar 271 milyon tl2lik uyuşturucu ele geçirildi",
-  "250 kiloya dayanmıştı afyonkarahisarda mucize",
-  "tbmm başkanı kurtulmuş anayasa ve parlamentonun 150 yılında konuşuyor",
   "cumhurbaşkanı erdoğandan önemli açıklamalar",
   "beyaz kelebeklerin solistiydi şarkıcı ülkü üst sarpkan yaşamını yitirdi",
   "tbmm başkanı kurtulmuş 15 temmuz darbeci anayasa fikrini çöp tenekesine attı",
@@ -4439,6 +4435,10 @@
   "konyanın volkanik oluşumları sisle kaplandı karapınar jeoparkında seyirlik manzaralar",
   "cuma hutbesi tam metni 25 aralık 2026 yılbaşı kutlamaları piyango ve şans oyunları uyarısı",
   "bilal erdoğan putin ile görüştü",
-  "ikinci el otomobil satışında şartlar değişti 6 ay 6 bin kilometre şartı kalkıyor"
+  "ikinci el otomobil satışında şartlar değişti 6 ay 6 bin kilometre şartı kalkıyor",
+  "haklı olmak mı haklı kalmak mı",
+  "trabzonda kavşakta feci kaza kamerada 4 kişi yaralandı",
+  "kupa maçında şov yaptı okan buruk takımdan ayrılmasına onay vermedi",
+  "trump gelişmiş yapay zeka çiplerinin ihracatını kısıtlayan tasarıyı imzalayacak"
  ]
 }
