@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687367-ogretmen-maaslari-ne-kadar-olacak-iste-tahmini-zam-tablosu",
    "https://www.haber7.com/guncel/haber/3687421-dunyanin-en-eski-sehirleri-belli-oldu-turkiyeden-iki-kent-listeye-girdi",
    "https://www.haber7.com/3sayfa/haber/3687420-takla-atan-otomobilin-surucusu-oldu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3687422-futbolda-dibi-goren-manchester-united-borsada-yuzleri-gulduruyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/siyaset/haber/3687865-ak-parti-istanbul-il-baskani-abdullah-ozdemirden-kilicdarogluna-yanit-kabul-etmiyoruz",
    "https://ekonomi.haber7.com/ekonomi/haber/3687867-altinda-2027nin-sifresi-cozuldu-ikinci-yariya-dikkat",
    "https://www.haber7.com/guncel/haber/3687869-8-ilde-mali-suclara-yonelik-operasyonlar-55-tutuklama",
-   "https://www.haber7.com/dunya/haber/3687868-kazakistandan-ankaraya-yeni-atama"
+   "https://www.haber7.com/dunya/haber/3687868-kazakistandan-ankaraya-yeni-atama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687870-borsa-istanbulda-2027-icin-dikkat-ceken-tahmin-mart-ayina-isaret-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/mustehcenlikten-gozaltina-alinmisti-fenomen-zelal-in-aylik-kazanci-ortaya-cikti-130100609706"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/kadir-inanirin-geride-biraktigi-serveti-ortaya-cikti-hastaligi-sirasinda-satilmis-1111115397.html",
    "https://anlatilaninotesi.com.tr/20261218/emekli-duzenlemesinin-meclise-gelecegi-tarih-belli-oldu-1111115744.html",
    "https://anlatilaninotesi.com.tr/20261218/kiev-yakinlarindaki-patlamanin-bilancosu-200-fuze-ve-585-ton-patlayici-kul-oldu-1111115849.html",
    "https://anlatilaninotesi.com.tr/20261218/afad-duyurdu-kahramanmarasta-39-buyuklugunde-deprem-1111116046.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/zorunlu-tedavi-duzenlemesi-geliyor-tum-turkiyede-uygulanacak-riza-aranmayacak-1111257989.html",
    "https://anlatilaninotesi.com.tr/20261225/turkiye-kupasinda-65-yil-sonra-bir-ilk-alt-liglerden-hicbir-takim-son-16ya-kalamadi-1111258141.html",
    "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html",
-   "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html"
+   "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html",
+   "https://anlatilaninotesi.com.tr/20261225/dem-parti-grup-baskanvekili-temelli-ocalanin-siyasi-statusu-net-artik-hukuki-statuye-ihtiyac-var-1111258833.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2940,9 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "kabine erdoğan başkanlığında toplandı",
-  "ordu emniyet müdürü acara  başarı belgesi  verildi",
-  "numan kurtulmuştan vahdettin han eleştirilere sert cevap milli tarih şuurundan yoksunlar",
   "iran abdye ait iha düşürdüğünü duyurdu",
   "kilo artışına neden olabilen az bilinen alışkanlıklar yemek yerken bu hatalara dikkat",
   "istanbulda su birikintisinde akıma kapılan mahmutun ölümüne ilişkin iddianame",
@@ -4439,6 +4436,9 @@
   "ak parti istanbul il başkanı abdullah özdemirden kılıçdaroğluna yanıt kabul etmiyoruz",
   "altında 2027nin şifresi çözüldü ikinci yarıya dikkat",
   "8 ilde mali suçlara yönelik operasyonlar 55 tutuklama",
-  "kazakistandan ankaraya yeni atama"
+  "kazakistandan ankaraya yeni atama",
+  "borsa istanbulda 2027 için dikkat çeken tahmin mart ayına işaret etti",
+  "alexander nübel fire vermedi",
+  "dem parti grup başkanvekili temelli öcalanın siyasi statüsü net artık hukuki statüye ihtiyaç var"
  ]
 }
