@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687519-2027-polis-ve-hemsire-maasi-ne-kadar-olacak-iste-polis-ve-hemsire-tahmini-maaslari",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687520-firtina-turkiye-kupasinda-sahnede-trabzonspor-sebatspor-muhtemel-11ler",
    "https://www.haber7.com/siyaset/haber/3687522-padisah-hikayesi-uzerinden-imamoglu-mesaji-ihanet-aliskanlik-yapar",
    "https://www.haber7.com/dunya/haber/3687521-savasa-noel-arasi-ateskes-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687968-kuzey-ege-icin-firtina-uyarisi",
    "https://www.haber7.com/kultur/haber/3687969-selcuklu-ve-ilhanli-donemlerine-ait-18-tarihi-eser-irana-teslim-edilecek",
    "https://www.haber7.com/guncel/haber/3687970-tusastan-kaan-1-paylasimi-turk-muhendisliginin-gucu-kanatlarinda",
-   "https://www.haber7.com/3sayfa/haber/3687971-mahrem-imamlarla-irtibati-tespit-edilen-feto-sanigina-hapis-cezasi"
+   "https://www.haber7.com/3sayfa/haber/3687971-mahrem-imamlarla-irtibati-tespit-edilen-feto-sanigina-hapis-cezasi",
+   "https://spor.haber7.com/fenerbahce/haber/3687972-vedat-muriqi-kebapciya-ortak-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-abde-made-in-europe-gorusmeleri-askiya-alindi-uye-ulkeler-ucuncu-kez-uzlasamadi-1111124449.html",
    "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-japonyanin-kuzeydeki-adasi-hokkaidonun-dogusunda-72-buyuklugunde-deprem-1111124868.html",
    "https://anlatilaninotesi.com.tr/20261218/bakan-ciftciden-ahmet-ozer-aciklamasi-her-an-icin-goreve-iade-edilebilir-1111124965.html",
    "https://anlatilaninotesi.com.tr/20261218/ciftci-goc-politikasindaki-hedeflerimizden-birisi-de-1-milyon-yabanci-ogrenci-1111125169.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/mansur-yavas-ak-partiye-katilacagi-iddialarini-yanitladi-1111268091.html",
    "https://anlatilaninotesi.com.tr/20261225/2027-asgari-ucretinin-ardindan-hangi-odemeler-degisti-calisanlari-neler-bekliyor-1111268215.html",
    "https://anlatilaninotesi.com.tr/20261225/rtib-baskani-acay-turkiye-ile-rusya-arasinda-dostluk-ve-is-birligi-koprusu-olmayi-surdurecegiz-1111268743.html",
-   "https://anlatilaninotesi.com.tr/20261225/kulupler-birligi-baskani-dogandan-haciosmanogluna-yanit-destek-olan-bir-baskan-yok-1111268913.html"
+   "https://anlatilaninotesi.com.tr/20261225/kulupler-birligi-baskani-dogandan-haciosmanogluna-yanit-destek-olan-bir-baskan-yok-1111268913.html",
+   "https://anlatilaninotesi.com.tr/20261225/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasayi-imzalayacak-pekinden-misilleme-uyarisi-1111269074.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "denizli büyükşehir vatandaşın sesine kulak veriyor",
-  "eskişehirde minikler geri dönüşümü eğlenerek öğrendi",
-  "trabzonda dirençli şehirler için uluslararası buluşma",
   "başkentli kadınlar belmekle üretiyor",
   "iett filosuna 45 metrobüs ve 20 yeni otobüs dahil oldu",
   "aile ve gençlik fonundan 9 bin 138 gence 1 milyar lirayı aşkın destek",
@@ -4441,6 +4438,9 @@
   "tusaştan kaan1 paylaşımı türk mühendisliğinin gücü kanatlarında",
   "rtib başkanı acay türkiye ile rusya arasında dostluk ve iş birliği köprüsü olmayı sürdüreceğiz",
   "kulüpler birliği başkanı doğandan hacıosmanoğluna yanıt destek olan bir başkan yok",
-  "mahrem imamlarla irtibatı tespit edilen fetö sanığına hapis cezası"
+  "mahrem imamlarla irtibatı tespit edilen fetö sanığına hapis cezası",
+  "vedat muriqi kebapçıya ortak oldu",
+  "aracıyla çarptığı 2 kadından birini bıçaklayarak öldürdü",
+  "trump çinin yapay zeka çiplerine erişimini kısıtlayan yasayı imzalayacak pekinden misilleme uyarısı"
  ]
 }
