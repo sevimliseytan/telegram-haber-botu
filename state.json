@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687421-dunyanin-en-eski-sehirleri-belli-oldu-turkiyeden-iki-kent-listeye-girdi",
-   "https://www.haber7.com/3sayfa/haber/3687420-takla-atan-otomobilin-surucusu-oldu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3687422-futbolda-dibi-goren-manchester-united-borsada-yuzleri-gulduruyor",
    "https://www.haber7.com/guncel/haber/3687424-hatayda-korkutan-orman-yangini",
    "https://www.haber7.com/medya/haber/3687425-2027-karma-fotograf-sergisi-karsilasma-sanatseverlerle-bulusuyor",
    "https://www.haber7.com/dunya/haber/3687427-fransiz-bakan-barrottan-gazze-sinirinda-abluka-kalkti-sovu",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687867-altinda-2027nin-sifresi-cozuldu-ikinci-yariya-dikkat",
    "https://www.haber7.com/guncel/haber/3687869-8-ilde-mali-suclara-yonelik-operasyonlar-55-tutuklama",
    "https://www.haber7.com/dunya/haber/3687868-kazakistandan-ankaraya-yeni-atama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687870-borsa-istanbulda-2027-icin-dikkat-ceken-tahmin-mart-ayina-isaret-etti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687870-borsa-istanbulda-2027-icin-dikkat-ceken-tahmin-mart-ayina-isaret-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687367-ogretmen-maaslari-ne-kadar-olacak-iste-tahmini-zam-tablosu",
+   "https://spor.haber7.com/besiktas/haber/3687871-alexander-nubel-fire-vermedi",
+   "https://www.haber7.com/guncel/haber/3687872-yargitaydan-modifiye-arac-karari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/mustehcenlikten-gozaltina-alinmisti-fenomen-zelal-in-aylik-kazanci-ortaya-cikti-130100609706"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/emekli-duzenlemesinin-meclise-gelecegi-tarih-belli-oldu-1111115744.html",
    "https://anlatilaninotesi.com.tr/20261218/kiev-yakinlarindaki-patlamanin-bilancosu-200-fuze-ve-585-ton-patlayici-kul-oldu-1111115849.html",
    "https://anlatilaninotesi.com.tr/20261218/afad-duyurdu-kahramanmarasta-39-buyuklugunde-deprem-1111116046.html",
    "https://anlatilaninotesi.com.tr/20261218/hindistanda-komur-madeni-faciasinda-can-kaybi-42ye-cikti-1111116227.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/turkiye-kupasinda-65-yil-sonra-bir-ilk-alt-liglerden-hicbir-takim-son-16ya-kalamadi-1111258141.html",
    "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html",
    "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html",
-   "https://anlatilaninotesi.com.tr/20261225/dem-parti-grup-baskanvekili-temelli-ocalanin-siyasi-statusu-net-artik-hukuki-statuye-ihtiyac-var-1111258833.html"
+   "https://anlatilaninotesi.com.tr/20261225/dem-parti-grup-baskanvekili-temelli-ocalanin-siyasi-statusu-net-artik-hukuki-statuye-ihtiyac-var-1111258833.html",
+   "https://anlatilaninotesi.com.tr/20261225/trump-ukraynaya-nato-uzerinden-patriot-fuzeleri-gonderecegiz-1111259048.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2936,15 +2936,11 @@
    "https://www.turkiyehaberajansi.com/polislerin-yipranma-payi-emeklilik-yasini-nasil-etkiler/132087/",
    "https://www.turkiyehaberajansi.com/emekli-maasina-yasa-gore-ekstra-zam-vermek-gercekten-adalet-midir/132092/",
    "https://www.turkiyehaberajansi.com/edirne-kesan-a-40-milyon-euroluk-dev-enerji-yatirimi-depolamali-res-geliyor/132088/",
-   "https://www.turkiyehaberajansi.com/esenler-kaymakami-suleyman-ozcakici-basinla-bulustu-projeler-sorunlar-ve-cozumler-konusuldu/132089/"
+   "https://www.turkiyehaberajansi.com/esenler-kaymakami-suleyman-ozcakici-basinla-bulustu-projeler-sorunlar-ve-cozumler-konusuldu/132089/",
+   "https://www.turkiyehaberajansi.com/icisleri-bakani-ciftci-ye-sordu-polis-neden-intihar-eder/132093/"
   ]
  },
  "recent_titles": [
-  "iran abdye ait iha düşürdüğünü duyurdu",
-  "kilo artışına neden olabilen az bilinen alışkanlıklar yemek yerken bu hatalara dikkat",
-  "istanbulda su birikintisinde akıma kapılan mahmutun ölümüne ilişkin iddianame",
-  "malatyada aç kalan kurt sürüsü yerleşim alanına indi",
-  "toplam sanayi üretici fiyat endeksi kasımda aylık yüzde 07 yıllık yüzde 2903 arttı",
   "bakan gürlek duyurdu 7 faili meçhul cinayet daha aydınlatıldı",
   "mısır firavunlarının kış vuruşu dediği olay gerçekleşti turistler görmek için akın etti",
   "49 yıl sonra gizemli sinyale sebep bulundu wow sinyali",
@@ -4439,6 +4435,11 @@
   "kazakistandan ankaraya yeni atama",
   "borsa istanbulda 2027 için dikkat çeken tahmin mart ayına işaret etti",
   "alexander nübel fire vermedi",
-  "dem parti grup başkanvekili temelli öcalanın siyasi statüsü net artık hukuki statüye ihtiyaç var"
+  "dem parti grup başkanvekili temelli öcalanın siyasi statüsü net artık hukuki statüye ihtiyaç var",
+  "yargıtaydan modifiye araç kararı",
+  "tel avivde kavga büyüyor netanyahudan yeni yönetime iran ve kuzey kore benzetmesi",
+  "kaanın ilk uçuşunun ardından o video yeniden gündem oldu",
+  "trump ukraynaya nato üzerinden patriot füzeleri göndereceğiz",
+  "içişleri bakanı çiftçiye sordu   polis neden intihar eder"
  ]
 }
