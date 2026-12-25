@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687463-vandaki-korkutan-depremin-yeni-goruntuleri-ortaya-cikti",
-   "https://www.haber7.com/guncel/haber/3687464-umraniyedeki-unlu-avmde-yangin-vatandaslar-tahliye-edildi",
-   "https://www.haber7.com/saglik/haber/3687465-cogumuzun-bilmedigi-aci-gercek-kalbimiz-bizden-yasli-olabilir",
    "https://spor.haber7.com/dunya-ligleri/haber/3687466-ronaldo-ve-merih-finalde-karsilasti-ronaldo-36-kupasini-kazandi",
    "https://www.haber7.com/siyaset/haber/3687468-chp-tek-tek-ifsa-etti-ekrem-imamoglunun-adayligi-da-sahte-cikti-soke-eden-imza-tutanagi",
    "https://www.haber7.com/saglik/haber/3687467-anne-adaylarinda-sosyal-medya-bagimliligi-artti-kusursuz-gebelik-algisi-geldi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3687908-istanbullular-dikkat-mahmutbey-istikameti-trafige-kapatilacak",
    "https://spor.haber7.com/galatasaray/haber/3687909-fabrizio-romano-acikladi-victor-osimhen-galatasaraydan-ayrilacak-mi",
    "https://www.haber7.com/siyaset/haber/3687910-suriyedeki-saldiri-sonrasi-turkiyeden-aciklama",
-   "https://www.haber7.com/guncel/haber/3687893-130-kilometre-hizla-gelen-feci-son-once-sol-sonra-sag-bariyere-carpti-arac-sert-oldu"
+   "https://www.haber7.com/guncel/haber/3687893-130-kilometre-hizla-gelen-feci-son-once-sol-sonra-sag-bariyere-carpti-arac-sert-oldu",
+   "https://www.haber7.com/medya/haber/3687911-tasacak-bu-denize-surpriz-transfer",
+   "https://www.haber7.com/guncel/haber/3687912-istanbulda-fahis-fiyat-denetimleri-devam-ediyor",
+   "https://www.haber7.com/dunya/haber/3687914-irandan-cine-abd-cagrisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/unlulere-uyusturucu-operasyonu-ozcan-deniz-burcu-ozberk-murat-basoglu-ve-deniz-cakir-da-dahil-9-kisiye-adli-kontrol-talebi-130100607666",
    "https://www.mynet.com/magazin/prens-william-ve-kate-middleton-in-evine-hirsiz-girdi-130100607669",
    "https://www.mynet.com/magazin/derya-ulug-ve-asil-gok-evlendi-gelinligin-belden-asagisi-begenilmedi-130100607681",
    "https://www.mynet.com/magazin/ozgu-kaya-dan-derya-ulug-un-dugunu-icin-iddiali-secim-130100607684",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/defile-performansi-tartisma-yaratti-sutyeninden-sut-fiskirdi-130100609700",
    "https://www.mynet.com/magazin/mustehcenlikten-gozaltina-alinmisti-fenomen-zelal-in-aylik-kazanci-ortaya-cikti-130100609706",
    "https://www.mynet.com/magazin/bihter-ve-hurrem-sultan-olabilirmis-unlu-oyuncu-yillar-sonra-itiraf-etti-130100609709",
-   "https://www.mynet.com/magazin/mehmet-aslantug-ve-arzum-onan-ogullari-can-icin-bir-araya-geldiler-130100609715"
+   "https://www.mynet.com/magazin/mehmet-aslantug-ve-arzum-onan-ogullari-can-icin-bir-araya-geldiler-130100609715",
+   "https://www.mynet.com/magazin/kadir-inanir-in-miras-kavgasi-buyuyor-iptal-davasi-acildi-130100609718"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261218/peruda-toprak-kaymasi-en-az-19-kisi-hayatini-kaybetti-1111119137.html",
@@ -2941,10 +2941,6 @@
   ]
  },
  "recent_titles": [
-  "şanlıurfada çok sayıda uzun namlulu silah ele geçirildi",
-  "israil hapishanelerinde 68 yaşındaki filistinli esir rızık errucuba işkence edildi",
-  "21 aralık en uzun gece sinopta yaşanacak",
-  "polonya kaliningradla sınır bölgesinde 700 kilometrelik bir tahkimat hattı oluşturuyor",
   "filistine destek uefayı çıldırttı beşiktaşa skandal ceza iddiası",
   "ibbye yönelik yolsuzluk davasında mütalaa açıklandı",
   "fırtına 905te yıkıldı trabzonspora evinde kocaelispor darbesi",
@@ -4440,6 +4436,10 @@
   "suriyedeki saldırı sonrası türkiyeden açıklama",
   "130 kilometre hızla gelen feci son önce sol sonra sağ bariyere çarptı araç sert oldu",
   "taşacak bu denize sürpriz transfer",
-  "istanbulda fahiş fiyat denetimleri devam ediyor"
+  "istanbulda fahiş fiyat denetimleri devam ediyor",
+  "irandan çine abd çağrısı",
+  "türkiyenin insansı robotu için tarih verildi h01 sahneye çıkıyor",
+  "ilkay gündoğan için transfer iddiası aynı ligden 2 talibi çıktı",
+  "kadir inanırın miras kavgası büyüyor iptal davası açıldı"
  ]
 }
