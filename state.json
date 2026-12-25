@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687597-turkiyeden-abd-ve-abye-kritik-mesajlar-s-400-surecinde-yeni-gelisme-surec-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687598-bakan-bayraktar-tarihi-plani-duyurdu-60-milyar-dolar-turkiyede-kalacak",
    "https://www.haber7.com/seyahat/haber/3687599-bir-yazitlar-muzesitarihi-caminin-taslarina-islenen-asirlik-kitabeler-tarihe-isik-tutuyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687583-yukselen-turkiye-zirveleri-bakan-bayraktar-osmangazi-petrol-kulesinde-ilk-gazi-yakacagiz",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3688038-yildiz-oyuncu-galatasaray-formasini-giydi-sosyal-medyayi-salladi",
    "https://www.haber7.com/guncel/haber/3688039-resmi-gazetede-yayimlandi-11-kurulus-ve-9-kisinin-mal-varliklari-donduruldu",
    "https://spor.haber7.com/trabzonspor/haber/3688040-super-ligin-2-devi-istedi-firtina-isi-bitirdi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688041-milli-muharip-ucak-kaana-tubitak-imzasi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688041-milli-muharip-ucak-kaana-tubitak-imzasi",
+   "https://www.haber7.com/guncel/haber/3688042-kaanin-bas-test-pilotu-gokhan-bayramoglunun-gokyuzune-uzanan-hikayesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ceza-nin-tugva-ziyareti-gundem-olmustu-ibrahim-besinci-teklif-kendisinden-geldi-130100609727"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/almanyada-istihbarat-servislerine-genis-yetki-veren-yasa-onaylandi-1111129341.html",
    "https://anlatilaninotesi.com.tr/20261218/galatasaray-duyurdu-kupa-macinin-yeri-degisti-1111129539.html",
    "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-guvenlik-konularini-yapici-yaklasim-sergileyen-tum-taraflarla-gorusmeye-hazir-1111129854.html",
    "https://anlatilaninotesi.com.tr/20261218/fenerbahce-kasimpasa-deplasmaninda-puan-kaybetti-1111130204.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/filipinlerde-el-nino-etkisi-buyuyor-24-ilde-12-milyon-kisi-etkilendi-1111273120.html",
    "https://anlatilaninotesi.com.tr/20261225/kremlin-putin-trumpin-noelini-kutladi-1111273335.html",
    "https://anlatilaninotesi.com.tr/20261225/kadir-inanirin-tum-mirasini-biraktigi-vasiyete-itiraz-edildi-1111273732.html",
-   "https://anlatilaninotesi.com.tr/20261225/ukraynali-siyaset-bilimci-soskin-kiev-kriz-yonetimi-konusunda-basarisiz-1111273918.html"
+   "https://anlatilaninotesi.com.tr/20261225/ukraynali-siyaset-bilimci-soskin-kiev-kriz-yonetimi-konusunda-basarisiz-1111273918.html",
+   "https://anlatilaninotesi.com.tr/20261226/sivil-havacilik-genel-mudurlugunde-gorev-degisimi-yeni-genel-mudur-cengiz-pasaoglu-oldu-1111274189.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "amasyada 21 yıl önce işlenen ferhat derici cinayetinde 4 tutuklama",
-  "galatada tarihi buluşma sanat dünyasından peş peşe mesajlar",
   "uzak şehir 79 bölüm fragmanı izle ateş ve nare sahnesi heyecanlandırdı",
   "moskovada terör saldırısı son anda önlendi vince yerleştirilen bomba patlamadan etkisiz hale getirildi",
   "ankarada iki çocuğu yaralayan pitbullun sahiplerine verilen ceza belli oldu",
@@ -4441,6 +4439,8 @@
   "yıldız oyuncu galatasaray formasını giydi sosyal medyayı salladı",
   "resmi gazetede yayımlandı 11 kuruluş ve 9 kişinin mal varlıkları donduruldu",
   "süper ligin 2 devi istedi fırtına işi bitirdi",
-  "milli muharip uçak kaana tübitak imzası"
+  "milli muharip uçak kaana tübitak imzası",
+  "kaanın baş test pilotu gökhan bayramoğlunun gökyüzüne uzanan hikayesi",
+  "sivil havacılık genel müdürlüğünde görev değişimi yeni genel müdür cengiz paşaoğlu oldu"
  ]
 }
