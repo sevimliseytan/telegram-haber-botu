@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687432-netanyahunun-koltugu-gitti-davalari-gundemde-iste-onundeki-hukuki-surec",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687361-trump-rotasi-turkiye-icin-tarihi-firsat",
-   "https://spor.haber7.com/diger-branslar/haber/3687433-efsane-guresci-riza-kayaalp-oncelikli-hedefini-acikladi",
-   "https://www.haber7.com/guncel/haber/3687423-deniz-fenerinden-gazzeye-dev-yardim-50-bin-aileye-ulasacak",
-   "https://spor.haber7.com/futbol/haber/3687434-caner-erkinin-annesi-son-yolculuguna-ugurlandi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687435-turkiye-kupasinda-cilgin-mac-tur-bileti-6-golle-geldi",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687436-mahmut-hosgiz-sivasspor-eski-gunlerine-geri-donecek",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687438-nenad-bjelica-turu-gecmeyi-hak-ettik",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3687874-kaanin-ilk-ucusunun-ardindan-o-video-yeniden-gundem-oldu",
    "https://www.haber7.com/guncel/haber/3687875-bursada-kacak-sigara-operasyonunda-5-tutuklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3687876-gozler-fitch-ve-moodyse-cevrildi-2027de-bizi-neler-bekliyor",
-   "https://www.haber7.com/guncel/haber/3687820-bilal-erdogandan-putinle-surpriz-gorusme-ziyaretin-ayrintilari-belli-oldu"
+   "https://www.haber7.com/guncel/haber/3687820-bilal-erdogandan-putinle-surpriz-gorusme-ziyaretin-ayrintilari-belli-oldu",
+   "https://www.haber7.com/seyahat/haber/3687877-tuyleri-taraniyor-manikur-yapiliyor-van-kedileri-yeni-yila-hazirlaniyor",
+   "https://www.haber7.com/guncel/haber/3687878-3-kisinin-yaralandigi-kaldirimda-yine-cokme-yanindaki-bina-bosaltildi",
+   "https://spor.haber7.com/diger-branslar/haber/3687880-mete-gazozdan-oyun-dunyasina-okculuk-sovu-hedefleri-bir-bir-vurdu",
+   "https://www.haber7.com/medya/haber/3687879-bilmezler-ki-kalbimdesinde-imlie-her-seyi-duydu-mu-bas-basa-goruyor",
+   "https://www.haber7.com/guncel/haber/3687881-diyarbakirdaki-bakimevinde-cocuklara-siddet-2-gozalti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/bihter-ve-hurrem-sultan-olabilirmis-unlu-oyuncu-yillar-sonra-itiraf-etti-130100609709"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/afad-duyurdu-kahramanmarasta-39-buyuklugunde-deprem-1111116046.html",
    "https://anlatilaninotesi.com.tr/20261218/hindistanda-komur-madeni-faciasinda-can-kaybi-42ye-cikti-1111116227.html",
    "https://anlatilaninotesi.com.tr/20261218/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu-1111116643.html",
    "https://anlatilaninotesi.com.tr/20261218/tansiyon-dalgalanmalarina-iliskin-yeni-arastirma-felc-ve-olum-riskiyle-baglantili-1111101730.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html",
    "https://anlatilaninotesi.com.tr/20261225/dem-parti-grup-baskanvekili-temelli-ocalanin-siyasi-statusu-net-artik-hukuki-statuye-ihtiyac-var-1111258833.html",
    "https://anlatilaninotesi.com.tr/20261225/trump-ukraynaya-nato-uzerinden-patriot-fuzeleri-gonderecegiz-1111259048.html",
-   "https://anlatilaninotesi.com.tr/20261225/rusya-ukrayna-ordusu-son-24-saatte-ateskesi-3-bin-210-kez-ihlal-etti-1111259463.html"
+   "https://anlatilaninotesi.com.tr/20261225/rusya-ukrayna-ordusu-son-24-saatte-ateskesi-3-bin-210-kez-ihlal-etti-1111259463.html",
+   "https://anlatilaninotesi.com.tr/20261225/gozler-mebe-cevrildi-yari-yil-tatili-ertelenecek-mi-somestr-tatili-uzatilacak-mi-1111259677.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2941,9 +2941,6 @@
   ]
  },
  "recent_titles": [
-  "çelik kanatlı muhafız gökyüzünde destan yazıyor",
-  "evde eşiyle birlikte gördüğü kişiyi bıçaklayarak öldürdü",
-  "netanyahu eisenkot ve liberman irana saldırı emrimi iptal etti yashar nefes alır gibi yalan söylüyor",
   "kongre savunma bütçesini onaylamadı trump çıldırdı irana umut belgesi verdiler",
   "merkezi yönetim brüt borç stoku 16 trilyon 651 milyar lira oldu",
   "ucm için felaketlerle dolu bir yıl 2026nın sonuçları kurumun klinik ölümünü doğruladı",
@@ -4440,6 +4437,9 @@
   "bilal erdoğandan putinle sürpriz görüşme ziyaretin ayrıntıları belli oldu",
   "3 kişinin yaralandığı kaldırımda yine çökme yanındaki bina boşaltıldı",
   "mete gazozdan oyun dünyasına okçuluk şovu hedefleri bir bir vurdu",
-  "bilmezler ki kalbimdesinde imlie her şeyi duydu mu baş başa görüyor"
+  "bilmezler ki kalbimdesinde imlie her şeyi duydu mu baş başa görüyor",
+  "diyarbakırdaki bakımevinde çocuklara şiddet 2 gözaltı",
+  "gelinde derya tutuklanıyor sıla denizin kararına ne tepki verecek",
+  "gözler mebe çevrildi yarı yıl tatili ertelenecek mi sömestr tatili uzatılacak mı"
  ]
 }
