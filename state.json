@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3687450-vincenzo-italianodan-taraftara-sampiyonluk-yaniti-insallah",
-   "https://spor.haber7.com/galatasaray/haber/3687451-galatasaray-mus-spor-ilk-11ler-belli-oldu",
-   "https://spor.haber7.com/fenerbahce/haber/3687452-kerem-akturkoglu-gonulleri-fethetti-misirda-filistinli-cocuklarla-bir-araya-geldi",
-   "https://www.haber7.com/guncel/haber/3687453-siyasi-casusluk-davasinda-son-dakika-karari-merdan-yanardag-tahliye-edildi",
    "https://spor.haber7.com/besiktas/haber/3687454-besiktasta-eskisehirspor-mesaisi-tamamlandi",
    "https://www.haber7.com/siyaset/haber/3687453-ekrem-imamoglunun-ifadesi-ortaya-cikti-siyasi-casusluk-davasinda-son-dakika-karari",
    "https://www.haber7.com/guncel/haber/3687455-edirnede-isci-servisi-devrildi-14-yarali",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/futbol/haber/3687894-pfdkden-4-kulube-para-cezasi-galatasaray-ve-besiktas-taraftarlarina-bloke",
    "https://www.haber7.com/guncel/haber/3687893-kuzey-marmara-otoyolunda-kaza-bariyerlere-carpan-arac-pert-oldu",
    "https://www.haber7.com/yasam/haber/3687860-kredi-karti-olanlar-dikkat-yapmayan-masrafli-cikiyor-1-ocaka-kadar-halledin",
-   "https://www.haber7.com/seyahat/haber/3687895-karla-kapli-manzaralar-esliginde-nostaljik-yolculuk-van-golu-ekspresi"
+   "https://www.haber7.com/seyahat/haber/3687895-karla-kapli-manzaralar-esliginde-nostaljik-yolculuk-van-golu-ekspresi",
+   "https://www.haber7.com/seyahat/haber/3687896-erciyeste-sezon-hizli-basladi-15-gunde-270-bin-ziyaretci-agirladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687897-karadenizde-guvenlik-riski-ihracat-rotasini-degistirdi",
+   "https://spor.haber7.com/super-lig/haber/3687898-taylor-tartismali-pozisyonlari-tek-tek-yorumladi-galatasarayin-yedigi-gol-ofsayt-mi",
+   "https://www.haber7.com/dunya/haber/3687899-guney-korede-korkutan-iddia-yuzbinlerce-kisinin-verisi-sizdirilmis-olabilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/bihter-ve-hurrem-sultan-olabilirmis-unlu-oyuncu-yillar-sonra-itiraf-etti-130100609709"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/unlu-isimlere-hizmet-veriyordu-guzellik-merkezi-sahibi-ozlem-posbasoglu-gozaltina-alindi--1111118974.html",
    "https://anlatilaninotesi.com.tr/20261218/unlu-oyuncu-cem-yigit-uzumoglu-yeni-rolu-icin-25-ayda-19-kilo-verdi-sirrini-paylasti-1111119309.html",
    "https://anlatilaninotesi.com.tr/20261218/epstein-dosyalarinda-trumpin-vetosu-asildi-simdi-ne-olacak-1111119415.html",
    "https://anlatilaninotesi.com.tr/20261218/hizbullah-taktik-degisikligine-gidiyor-ulkede-ic-savas-riski-var-1111119578.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/arakci-kuzey-guney-koridorunun-gelistirilmesi-icin-calisma-grubu-kurulacak-1111260350.html",
    "https://anlatilaninotesi.com.tr/20261225/kremlin-ukraynanin-ihlallerine-ragmen-rusya-ateskese-uymayi-surduruyor-1111260548.html",
    "https://anlatilaninotesi.com.tr/20261225/yaprak-dokumu-ve-calikusu-icin-70-yillik-sure-bitiyor-1-ocakta-kamu-mali-olacaklar-1111260649.html",
-   "https://anlatilaninotesi.com.tr/20261225/abdde-kis-firtinasi-ulasimi-vurdu-7-bin-600den-fazla-ucus-ertelendi-700den-fazlasi-iptal-edildi-1111260920.html"
+   "https://anlatilaninotesi.com.tr/20261225/abdde-kis-firtinasi-ulasimi-vurdu-7-bin-600den-fazla-ucus-ertelendi-700den-fazlasi-iptal-edildi-1111260920.html",
+   "https://anlatilaninotesi.com.tr/20261225/bilal-erdogan-putin-ile-gorustu-1111261281.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
