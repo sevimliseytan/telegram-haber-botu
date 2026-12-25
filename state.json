@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687362-gorevine-baslayan-aym-baskani-muhterem-inceden-ilk-mesaj",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687361-trump-rotasi-turkiye-icin-tarihi-firsat-kacirilirsa-transit-yola-donusebilir",
    "https://www.haber7.com/teknoloji/haber/3687363-aselsandan-198-uyduluk-dev-hamle-gokbagi-ile-yorungede-kesintisiz-5g-donemi",
    "https://www.haber7.com/dunya/haber/3687354-abdden-avrupa-ulkesine-f-35-uyarisi-alacaksaniz-alin-atesle-oynuorsunuz",
    "https://ekonomi.haber7.com/ekonomi/haber/3687364-japonyanin-rekor-butce-planinda-artan-vergi-gelirleri-yeni-borclanmayi-sinirlayacak",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3687799-uluslararasi-basinda-kaan-ruzgari-dunya-basini-mansetten-verdi",
    "https://www.haber7.com/yasam/haber/3687808-30-yillik-mercedes-rekor-fiyata-satildi-duyanlar-kulaklarina-inanamadi",
    "https://www.haber7.com/guncel/haber/3687809-sivasta-hes-kanalina-dusen-traktorun-surucusunden-aci-haber",
-   "https://www.haber7.com/guncel/haber/3687810-turkiye-toplumu-kronik-mutsuzluk-tehlikesi-ile-karsi-karsiya"
+   "https://www.haber7.com/guncel/haber/3687810-turkiye-toplumu-kronik-mutsuzluk-tehlikesi-ile-karsi-karsiya",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687811-gelecegin-meslekleri-gelecegi-olmayan-meslekler",
+   "https://www.haber7.com/guncel/haber/3687813-izmirde-kacak-kazi-operasyonu-7-kisi-sucustu-yakalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/mukemmel-anneler-den-ilk-tanitim-geldi-butun-divalar-toplanmis-130100609694"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/luganskin-merkezinde-yolcu-minibusune-saldiri-3-olu-8-yarali-1111112938.html",
    "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html",
    "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html",
    "https://anlatilaninotesi.com.tr/20261218/abd-medyasi-rubio-zelenskiynin-telefonlarina-cikmiyor-1111113489.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/kanadada-havalimaninda-iki-dev-ucak-carpisti-1111255785.html",
    "https://anlatilaninotesi.com.tr/20261225/alisveriste-sorun-yasayanlar-dikkat-1-ocakta-sinir-degisiyor-1111255975.html",
    "https://anlatilaninotesi.com.tr/20261225/yuzyilin-bosanmasinda-son-perde-706-milyon-dolar-kime-gitti-1111256184.html",
-   "https://anlatilaninotesi.com.tr/20261225/abdulkadir-selvi-imamoglunun-hirsi-yuzunden-103-yillik-chp-bolundu-yeni-partinin-de-varlik-nedeni-1111256446.html"
+   "https://anlatilaninotesi.com.tr/20261225/abdulkadir-selvi-imamoglunun-hirsi-yuzunden-103-yillik-chp-bolundu-yeni-partinin-de-varlik-nedeni-1111256446.html",
+   "https://anlatilaninotesi.com.tr/20261225/altin-ters-kose-yapti-6-bin-liranin-uzerine-tutundu-1111256931.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2940,9 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "sırbistanda eski başbakan vucevic gözaltına alındı",
-  "2026da türkiyeyi yasa boğan kayıplar aramızdan ayrılan ünlü isimler",
-  "emekli zammında kritik viraj 603010 modelinde gözler meclis takviminde",
   "lale belkıs acı haberi verdi beyaz kelebeklerin solisti ülkü üst sarpkan hayatını kaybetti",
   "40 yıllık arazi anlaşmazlığı sona erdi iki dava sonuçlandı",
   "türk şiirinin dünyaya açılan sesi osman öztürk",
@@ -4439,6 +4436,9 @@
   "sivasta hes kanalına düşen traktörün sürücüsünden acı haber",
   "mükemmel annelerden ilk tanıtım geldi bütün divalar toplanmış",
   "türkiye toplumu kronik mutsuzluk tehlikesi ile karşı karşıya",
-  "geleceğin meslekleri geleceği olmayan meslekler"
+  "geleceğin meslekleri geleceği olmayan meslekler",
+  "izmirde kaçak kazı operasyonu 7 kişi suçüstü yakalandı",
+  "türkiye kupasında kura heyecanı işte seri başı olan ve olmayan takımlar",
+  "altın ters köşe yaptı 6 bin liranın üzerine tutundu"
  ]
 }
