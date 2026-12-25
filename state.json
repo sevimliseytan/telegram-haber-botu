@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687489-kararlar-resmi-gazetede-saglik-hizmetlerinde-sure-uzatildi-dogum-yardimi-artirildi",
-   "https://www.haber7.com/dunya/haber/3687490-cinde-yapay-zeka-kullanici-sayisi-711-milyona-ulasti",
-   "https://www.haber7.com/guncel/haber/3687491-alkolmetreyi-uflememek-icin-her-seyi-yapti",
-   "https://www.haber7.com/dunya/haber/3687492-avrupa-ulkesinde-dikkat-ceken-cagri-depolari-doldurun-nakit-bulundurun",
    "https://spor.haber7.com/super-lig/haber/3687493-mithat-paladan-transfer-iddialarina-yanit",
    "https://www.haber7.com/dunya/haber/3687494-abdden-orta-doguda-saldiri-alarmi-vatandaslarina-cagri",
    "https://www.haber7.com/dunya/haber/3687495-durzi-liderden-suriyede-bagimsiz-devlet-kurma-girisimi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/galatasaray/haber/3687945-dursun-ozbekten-rakiplere-olay-sozler-galatasaray-rahatsiz-ediyor",
    "https://www.haber7.com/dunya/haber/3687946-israil-basininin-turkiyenin-artan-askeri-ve-jeopolitik-gucu-nedeniyle-yakinlasma-cabalari",
    "https://www.haber7.com/dunya/haber/3687947-alman-basinindan-kizilelma-itirafi",
-   "https://www.haber7.com/dunya/haber/3687947-alman-kizilelmayi-konusuyor-goklerdeki-turk-gucu-avrupayi-hayran-birakti"
+   "https://www.haber7.com/dunya/haber/3687947-alman-kizilelmayi-konusuyor-goklerdeki-turk-gucu-avrupayi-hayran-birakti",
+   "https://www.haber7.com/dunya/haber/3687947-almanya-kizilelmayi-konusuyor-goklerdeki-turk-gucu-avrupayi-hayran-birakti",
+   "https://spor.haber7.com/futbol/haber/3687948-ertugrul-dogandan-haciosmanogluna-gonderme-yuzde-90-oran-yok",
+   "https://spor.haber7.com/trabzonspor/haber/3687949-trabzonspordan-ertugrul-doganin-ismini-kullananlar-hakkinda-suc-duyurusu",
+   "https://www.haber7.com/guncel/haber/3687951-gece-yarisi-pompali-tufekle-sov-yapti-polis-ekipleri-yakaladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/otoyolda-ters-yonde-ilerleyen-surucuye-90-bin-lira-ceza-ehliyetine-el-konuldu-1111121643.html",
    "https://anlatilaninotesi.com.tr/20261218/trump-si-gorusmesi-sonrasi-aktarim-karmasasi-washingtondan-tayvan-aciklamasi-1111122206.html",
    "https://anlatilaninotesi.com.tr/20261218/kirmizi-bultenle-araniyordu-fatih-uzunyayla-turkiyeye-getirildi-1111122572.html",
    "https://anlatilaninotesi.com.tr/20261218/fransa-menzili-artirilmis-yeni-nesil-scalp-seyir-fuzesi-gelistirecek-1111122703.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/cinden-abdye-kuba-cagrisi-guc-kullanma-tehditlerine-derhal-son-verin-1111265338.html",
    "https://anlatilaninotesi.com.tr/20261225/putin-hukumetin-2026daki-en-buyuk-basarisi-ekonomik-istikrari-saglamak-oldu-1111265608.html",
    "https://anlatilaninotesi.com.tr/20261225/ziraat-turkiye-kupasinda-son-16-kuralari-cekildi-1111265743.html",
-   "https://anlatilaninotesi.com.tr/20261225/zelenskiynin-eski-sozcusu-mendel-ukrayna-yonetimi-ve-elitleri-yolsuzluga-batmis-durumda-1111267066.html"
+   "https://anlatilaninotesi.com.tr/20261225/zelenskiynin-eski-sozcusu-mendel-ukrayna-yonetimi-ve-elitleri-yolsuzluga-batmis-durumda-1111267066.html",
+   "https://anlatilaninotesi.com.tr/20261225/prof-dr-gokce-dogu-akdenizde-turkiye-dislaniyor-abd-israil-yunanistan-gkry-is-birligi-var-1111267251.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2941,8 +2941,6 @@
   ]
  },
  "recent_titles": [
-  "aral şimşir yanıtını ben de bilmiyorum",
-  "türk mucidin yeni projesiyle ekranlar artık gözünüze uyum sağlayacak",
   "ambarlı limanında 55 milyon liralık kaçak sigara ele geçirildi",
   "mardinde metruk binadaki çadırda sandalye üzerinde ölü bulundu",
   "konyada altı katlı bina çöktü enkazdan acı haber geldi peş peşe açıklamalar",
@@ -4440,6 +4438,8 @@
   "alman basınından kizilelma itirafı",
   "alman kizilelmayı konuşuyor göklerdeki türk gücü avrupayı hayran bıraktı",
   "ertuğrul doğandan hacıosmanoğluna gönderme yüzde 90 oran yok",
-  "trabzonspordan ertuğrul doğanın ismini kullananlar hakkında suç duyurusu"
+  "trabzonspordan ertuğrul doğanın ismini kullananlar hakkında suç duyurusu",
+  "gece yarısı pompalı tüfekle şov yaptı polis ekipleri yakaladı",
+  "prof dr gökçe doğu akdenizde türkiye dışlanıyor abdisrailyunanistangkry iş birliği var"
  ]
 }
