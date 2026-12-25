@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3687538-kaan-ve-anka-masada-turkiye-ile-isbirligi-yapmak-istiyorlar",
    "https://www.haber7.com/yasam/haber/3687539-imamla-tanisti-6-daire-ve-2-dukkanini-bagisladi-onun-sayesinde-kuran-kursu-aciliyor",
    "https://www.haber7.com/guncel/haber/3687541-ingiliz-profesorun-itirafi-gundem-oldu-turkiyenin-basarisi-kizilelmadan-bile-buyuk",
    "https://ekonomi.haber7.com/ekonomi/haber/3687542-borsa-gune-yukselisle-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3687987-istanbulda-operasyon-cok-sayida-kisi-tutuklandi",
    "https://www.haber7.com/guncel/haber/3687988-galata-koprusundeki-tarihi-bulusma-icin-hazirlanan-sarki-yayimlandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687989-kaanin-p1-prototipinde-10-tonluk-gizli-guc-doc-dr-murat-aslan-anlatti",
-   "https://www.haber7.com/guncel/haber/3687990-kadir-inanirin-vasiyetinde-kritik-gelisme-basvuru-yapildi-iste-tum-mal-varligi"
+   "https://www.haber7.com/guncel/haber/3687990-kadir-inanirin-vasiyetinde-kritik-gelisme-basvuru-yapildi-iste-tum-mal-varligi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687991-ford-otosanda-gorev-degisimi-ust-duzey-atamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ceza-nin-tugva-ziyareti-gundem-olmustu-ibrahim-besinci-teklif-kendisinden-geldi-130100609727"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/nesli-tukenme-altindaki-karakulagi-avladi-11-milyon-lira-ceza-kesildi--1111126243.html",
    "https://anlatilaninotesi.com.tr/20261218/fransada-protesto-hazirligi-70-bin-polis-ve-jandarma-gorevlendirilecek-1111123577.html",
    "https://anlatilaninotesi.com.tr/20261218/dsoden-gazze-aciklamasi-yaklasik-45-bin-kisi-kalici-hasar-riskiyle-karsi-karsiya-1111125386.html",
    "https://anlatilaninotesi.com.tr/20261218/gerasimov-ukrayna-ordusu-sivilleri-canli-kalkan-olarak-kullanmayi-surduruyor-1111126931.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/yapay-zekayla-neler-yapabilirsiniz-1111269850.html",
    "https://anlatilaninotesi.com.tr/20261225/frenleri-dort-kez-kilitlenen-otomobil-icin-actigi-davayi-dokuz-yil-sonra-kazandi-1111270160.html",
    "https://anlatilaninotesi.com.tr/20261225/piyasalarda-haftalik-tablo-en-cok-kazandiran-belli-oldu-1111270441.html",
-   "https://anlatilaninotesi.com.tr/20261225/hapiste-unutulan-baskan-sukru-genc-1111270583.html"
+   "https://anlatilaninotesi.com.tr/20261225/hapiste-unutulan-baskan-sukru-genc-1111270583.html",
+   "https://anlatilaninotesi.com.tr/20261225/2027de-konut-piyasasini-neler-bekliyor--1111259180.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "elon musk abddeki çocuklara hisse bağışladı",
-  "altın son haftaların en düşük seviyesinde yatırımcılar dikkat",
-  "dolar ve euro kaç tl oldu işte günün ilk fiyatları",
   "yazıklar olsun",
   "imamoğlu soruşturması çok sayıda gözaltı kararı",
   "istifa çağrısı sonrası kritik toplantı tffde olağanüstü kurul toplantısından hangi karar çıkacak",
@@ -4441,6 +4438,9 @@
   "piyasalarda haftalık tablo en çok kazandıran belli oldu",
   "hapiste unutulan başkan şükrü genç",
   "kaanın p1 prototipinde 10 tonluk gizli güç doç dr murat aslan anlattı",
-  "kadir inanırın vasiyetinde kritik gelişme başvuru yapıldı işte tüm mal varlığı"
+  "kadir inanırın vasiyetinde kritik gelişme başvuru yapıldı işte tüm mal varlığı",
+  "ford otosanda görev değişimi üst düzey atamalar",
+  "meril demiral süper lig dönecek mi çocukken hayalini kurardım diyerek cevap verdi",
+  "2027de konut piyasasını neler bekliyor"
  ]
 }
