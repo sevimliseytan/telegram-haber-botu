@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687501-sednayanin-iskenceci-generali-icin-idam-karari",
    "https://www.haber7.com/guncel/haber/3687502-erdogan-imzaladi-saglik-vadisinin-yeri-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687509-arac-sahipleri-dikkat-benzine-zam-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687510-istanbul-valisi-davut-gul-duyurdu-yuzde-30-indirim-olacak",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687956-yarim-asirlik-otomotiv-sirketi-konkordato-surecine-girdi-uretiminin-yuzde-80ini-ihrac-ediyor",
    "https://www.haber7.com/dunya/haber/3687957-sinir-disi-ucuslara-destek-pentagon-gocmen-tasiyacak",
    "https://www.haber7.com/dunya/haber/3687958-iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti",
-   "https://www.haber7.com/guncel/haber/3687959-sivasta-otomobil-bariyerlere-carpti-1-agir-yarali"
+   "https://www.haber7.com/guncel/haber/3687959-sivasta-otomobil-bariyerlere-carpti-1-agir-yarali",
+   "https://spor.haber7.com/trabzonspor/haber/3687960-trabzonsporun-210-yabancisi-richarlison"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/istanbul-icin-kritik-kuvvetli-ruzgar-uyarisi-hizi-60-kilometreyi-bulacak-1111122850.html",
    "https://anlatilaninotesi.com.tr/20261218/hurmuzde-yeni-asama-petrol-fiyatlari-haftayi-yuzde-5in-uzerinde-yukselisle-kapatmaya-hazirlaniyor-1111122969.html",
    "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html",
    "https://anlatilaninotesi.com.tr/20261218/kuresel-goc-haritasi-nasil-degisiyor-turkiye-bu-tablonun-neresinde-1111123793.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/prof-dr-gokce-dogu-akdenizde-turkiye-dislaniyor-abd-israil-yunanistan-gkry-is-birligi-var-1111267251.html",
    "https://anlatilaninotesi.com.tr/20261225/son-dakika-haberleri-irandan-abdye-yapay-zeka-uyarisi-tesislerine-veda-etmek-zorunda-kalacak-1111267432.html",
    "https://anlatilaninotesi.com.tr/20261225/novak-rus-ekonomisi-saglam-temeller-uzerinde-duruyor-1111267595.html",
-   "https://anlatilaninotesi.com.tr/20261225/ani-goz-kararmasinin-altinda-hangi-nedenler-yatiyor-1111267701.html"
+   "https://anlatilaninotesi.com.tr/20261225/ani-goz-kararmasinin-altinda-hangi-nedenler-yatiyor-1111267701.html",
+   "https://anlatilaninotesi.com.tr/20261225/mansur-yavas-ak-partiye-katilacagi-iddialarini-yanitladi-1111268091.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "faruk kılıçtan millî dayanışma kardeşlik ve demokrasi mesajı",
-  "saadet partisi gençlerinden bursada dert çarkı",
-  "vanın muradiye ilçesinde 54 büyüklüğünde deprem",
-  "gürbulakta zehir ticaretine geçit yok",
   "kayseri kocasinandan yeni bebeklere hoş geldin desteği",
   "marmara ve ege için kuvvetli rüzgar uyarısı",
   "son dakika konyada 6 katlı bina çöktü 6 kişi sağ kurtarıldı 1 vatandaş öldü",
@@ -4441,6 +4437,10 @@
   "sınır dışı uçuşlara destek pentagon göçmen taşıyacak",
   "iran avustralya deniz kuvvetlerini terör örgütü ilan etti",
   "sivasta otomobil bariyerlere çarptı 1 ağır yaralı",
-  "ak parti heyetinden gazeteci ekonomist ahmet kaplana nezaket ziyareti"
+  "ak parti heyetinden gazeteci ekonomist ahmet kaplana nezaket ziyareti",
+  "trabzonsporun 210 yabancısı richarlison",
+  "televizyon izleme süreleri son 4 yılın zirvesinde işte türkiyenin izleme alışkanlıkları",
+  "ezber bozan liste işte nüfusları birçok ili geride bırakan ilçeler",
+  "mansur yavaş ak partiye katılacağı iddialarını yanıtladı"
  ]
 }
