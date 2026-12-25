@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687514-taksi-isletmecilerine-yeni-vergi-donemi-duzenleme-1-ocak-2027de-basliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687517-memurlarin-zam-ve-tazminat-karari-2027de-de-uygulanacak",
-   "https://www.haber7.com/dunya/haber/3687515-abdde-suriye-cagrisi-acele-etmeliyiz",
    "https://www.haber7.com/guncel/haber/3687516-meteoroloji-saat-verdi-1800de-basliyor-18-ilde-kar-alarmi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687518-gumus-yatirimcisina-faiz-soku-2027de-iki-faiz-artirimi-daha-bekleniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3687519-2027-polis-ve-hemsire-maasi-ne-kadar-olacak-iste-polis-ve-hemsire-tahmini-maaslari",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/3sayfa/haber/3687963-ankarada-kacak-sigara-operasyonu-4-gozalti",
    "https://www.haber7.com/guncel/haber/3687964-abdnin-gozu-turk-tersanelerinde-hangi-gemileri-isteyecek",
    "https://www.haber7.com/guncel/haber/3687965-50-yasindaki-agabeyini-uyurken-oldurdu",
-   "https://www.haber7.com/dunya/haber/3687966-17-dakika-sonra-hayata-dondu"
+   "https://www.haber7.com/dunya/haber/3687966-17-dakika-sonra-hayata-dondu",
+   "https://www.haber7.com/guncel/haber/3687967-bursada-tarihi-handa-yangin",
+   "https://www.haber7.com/guncel/haber/3687968-kuzey-ege-icin-firtina-uyarisi",
+   "https://www.haber7.com/kultur/haber/3687969-selcuklu-ve-ilhanli-donemlerine-ait-18-tarihi-eser-irana-teslim-edilecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/rus-uzman-ukraynanin-lojistik-cokusu-rusyanin-ilerleyisini-15-kat-hizlandirdi-1111123449.html",
    "https://anlatilaninotesi.com.tr/20261218/kuresel-goc-haritasi-nasil-degisiyor-turkiye-bu-tablonun-neresinde-1111123793.html",
    "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-abde-made-in-europe-gorusmeleri-askiya-alindi-uye-ulkeler-ucuncu-kez-uzlasamadi-1111124449.html",
    "https://anlatilaninotesi.com.tr/20261218/son-dakika-haberleri-japonyanin-kuzeydeki-adasi-hokkaidonun-dogusunda-72-buyuklugunde-deprem-1111124868.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/novak-rus-ekonomisi-saglam-temeller-uzerinde-duruyor-1111267595.html",
    "https://anlatilaninotesi.com.tr/20261225/ani-goz-kararmasinin-altinda-hangi-nedenler-yatiyor-1111267701.html",
    "https://anlatilaninotesi.com.tr/20261225/mansur-yavas-ak-partiye-katilacagi-iddialarini-yanitladi-1111268091.html",
-   "https://anlatilaninotesi.com.tr/20261225/2027-asgari-ucretinin-ardindan-hangi-odemeler-degisti-calisanlari-neler-bekliyor-1111268215.html"
+   "https://anlatilaninotesi.com.tr/20261225/2027-asgari-ucretinin-ardindan-hangi-odemeler-degisti-calisanlari-neler-bekliyor-1111268215.html",
+   "https://anlatilaninotesi.com.tr/20261225/rtib-baskani-acay-turkiye-ile-rusya-arasinda-dostluk-ve-is-birligi-koprusu-olmayi-surdurecegiz-1111268743.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "sonbaharda internette en çok aranan dizi ve filmler belli oldu",
-  "yenişehir tarihine tarihçilerle yön verilecek",
-  "kocaeli akçaray vatmanından yürekleri ısıtan hareket",
-  "bandırmanın ulaşım filosu güçleniyor",
   "112 yıllık destan kağıtspor izcilerinin yüreğinde",
   "denizli büyükşehir vatandaşın sesine kulak veriyor",
   "eskişehirde minikler geri dönüşümü eğlenerek öğrendi",
@@ -4441,6 +4437,10 @@
   "50 yaşındaki ağabeyini uyurken öldürdü",
   "17 dakika sonra hayata döndü",
   "bursada tarihi handa yangın",
-  "kuzey ege için fırtına uyarısı"
+  "kuzey ege için fırtına uyarısı",
+  "selçuklu ve ilhanlı dönemlerine ait 18 tarihi eser irana teslim edilecek",
+  "tusaştan kaan1 paylaşımı türk mühendisliğinin gücü kanatlarında",
+  "rtib başkanı acay türkiye ile rusya arasında dostluk ve iş birliği köprüsü olmayı sürdüreceğiz",
+  "kulüpler birliği başkanı doğandan hacıosmanoğluna yanıt destek olan bir başkan yok"
  ]
 }
