@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687571-finansla-gelecek-projesi-her-1-tllik-yatirimla-512-tl-sosyal-deger-kazandirdi",
    "https://www.haber7.com/medya/haber/3687572-sevilen-dizi-final-yapti-hikayesi-sona-erdi-artik-goremeyeceksiniz",
    "https://www.haber7.com/guncel/haber/3687573-sofralara-dana-diye-gelen-urun-manda-eti-cikti",
    "https://www.haber7.com/seyahat/haber/3687574-samsunun-batik-minaresi-gece-isiklandirmasiyla-goz-kamastiriyor",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3688019-osimhen-gidecek-mi-dursun-ozbek-son-noktayi-koydu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3688020-manchester-uniteddan-onay-cikti-yildiz-oyuncu-takimdan-ayriliyor",
    "https://spor.haber7.com/birinci-lig/haber/3688022-muglaspordan-sirketlesme-modeli-ile-ilgili-aciklama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688021-findik-piyasasinda-durgunluk-sezon-180-lira-bandinda-bitebilir"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688021-findik-piyasasinda-durgunluk-sezon-180-lira-bandinda-bitebilir",
+   "https://spor.haber7.com/galatasaray/haber/3688019-dursun-ozbeki-cildirtan-osimhen-sorusu-canli-yayinda-tepki-gosterdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ceza-nin-tugva-ziyareti-gundem-olmustu-ibrahim-besinci-teklif-kendisinden-geldi-130100609727"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/10-ayda-bin-949-isci-oldu-savasta-miyiz-1111127996.html",
    "https://anlatilaninotesi.com.tr/20261218/husiler-taizin-guneyinde-19dan-fazla-koyu-ele-gecirdiklerini-acikladi-1111128128.html",
    "https://anlatilaninotesi.com.tr/20261218/cumhurbaskani-erdogan-baskanliginda-izmir-koordinasyon-toplantisi-duzenlendi-1111128452.html",
    "https://anlatilaninotesi.com.tr/20261218/chp-genel-baskan-yardimcisi-kusoglu-chp-cebini-doldurma-zihniyetinden-arindi-1111128574.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/son-dakika-haberleri-kuveyt-iha-saldirilari-irak-topraklarindan-duzenlendi-1111271543.html",
    "https://anlatilaninotesi.com.tr/20261225/dr-hazar-vural-trump-yolu-guney-kafkasyaya-abd-hanceri-1111271711.html",
    "https://anlatilaninotesi.com.tr/20261225/zaharova-kiev-rejimi-batili-destekcilerine-santaj-yapmaya-basladi-1111271940.html",
-   "https://anlatilaninotesi.com.tr/20261225/izmir-buyuksehir-belediye-baskani-tugaydan-yeni-partililere-cevap-kurtuldugum-icin-seviniyorum-1111272057.html"
+   "https://anlatilaninotesi.com.tr/20261225/izmir-buyuksehir-belediye-baskani-tugaydan-yeni-partililere-cevap-kurtuldugum-icin-seviniyorum-1111272057.html",
+   "https://anlatilaninotesi.com.tr/20261225/ryabkov-abd-stratejik-silahlar-konusunda-hareket-serbestisini-korumaya-calisiyor-1111272247.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "doğu türkistan heyetinden ankaraya destek çağrısı",
-  "borsa güne düşüşle başladı",
-  "refahın başkentinde yağ kuyruğu dönemi mi",
   "son 10 gün yurt dışı telefonlarda takvim sıfırlanıyor hepsi sinyal alacak",
   "galatasarayın yedekleri hayal kırıklığı yaşatıyor",
   "istanbulda üst geçit çöktü çok sayda ekip bölgede",
@@ -4441,6 +4438,9 @@
   "osimhen gidecek mi dursun özbek son noktayı koydu",
   "manchester uniteddan onay çıktı yıldız oyuncu takımdan ayrılıyor",
   "muğlaspordan şirketleşme modeli ile ilgili açıklama",
-  "fındık piyasasında durgunluk sezon 180 lira bandında bitebilir"
+  "fındık piyasasında durgunluk sezon 180 lira bandında bitebilir",
+  "dursun özbeki çıldırtan osimhen sorusu canlı yayında tepki gösterdi",
+  "abdye savaş resti hazırız deyip ilan ettiler trumpı çıldırtacak duyuru",
+  "ryabkov abd stratejik silahlar konusunda hareket serbestisini korumaya çalışıyor"
  ]
 }
