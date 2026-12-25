@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687390-okula-kesici-aletlerle-girmeye-calisan-ogrenci-tutuklandi",
-   "https://spor.haber7.com/spor/haber/3687391-japonyada-bir-futbolcu-tactan-gol-atti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687392-2027-yilinda-kalem-kalem-uygulanacak-noter-ucretleri",
    "https://www.haber7.com/guncel/haber/3687394-uluslararasi-konparlamento26-programi-sona-erdi",
    "https://www.haber7.com/dunya/haber/3687393-ispanyada-helikopter-kazasi-3-can-kaybi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/siyaset/haber/3687841-muharrem-inceden-cezaevi-ziyareti",
    "https://www.haber7.com/teknoloji/haber/3687843-gok-vatanda-tarihi-anlar-kaan-1den-yeni-goruntuler-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687842-bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi",
-   "https://www.haber7.com/guncel/haber/3687844-ispartada-kamyonet-ile-otomobil-carpisti-yaralilar-var"
+   "https://www.haber7.com/guncel/haber/3687844-ispartada-kamyonet-ile-otomobil-carpisti-yaralilar-var",
+   "https://www.haber7.com/guncel/haber/3687845-uzun-sure-bacak-bacak-uzerine-atmanin-bedeli-agir-olabilir-uzman-isimden-uyari",
+   "https://spor.haber7.com/spor/haber/3687846-mac-sirasinda-yildirim-dustu-olenler-arasinda-futbolcular-da-var"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/tuzlu-kahve-deki-opucuk-sahnesi-gundem-oldu-bu-sahneleri-cogaltin-130100607654",
    "https://www.mynet.com/magazin/maneviyata-yonelmisti-yasar-alptekin-ticarete-atildi-130100607657",
    "https://www.mynet.com/magazin/derya-ulug-10-yillik-askiyla-evleniyor-dugun-oncesi-ilk-goruntuler-geldi-130100607660",
    "https://www.mynet.com/magazin/unlulere-yonelik-uyusturucu-sorusturmasinda-ceylan-kaya-tutuklama-talebiyle-hakimlige-sevk-edildi-130100607663",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/hazal-subasi-setlere-donuyor-sana-dogru-dizisiyle-anlasti-130100609688",
    "https://www.mynet.com/magazin/timur-volkov-un-kizi-geliyor-tuvana-turkay-tasacak-bu-deniz-e-girdi-130100609691",
    "https://www.mynet.com/magazin/mukemmel-anneler-den-ilk-tanitim-geldi-butun-divalar-toplanmis-130100609694",
-   "https://www.mynet.com/magazin/elif-ece-uzun-sehri-terk-edip-koye-yerlesti-2-katli-dag-evi-gundem-oldu-130100609697"
+   "https://www.mynet.com/magazin/elif-ece-uzun-sehri-terk-edip-koye-yerlesti-2-katli-dag-evi-gundem-oldu-130100609697",
+   "https://www.mynet.com/magazin/defile-performansi-tartisma-yaratti-sutyeninden-sut-fiskirdi-130100609700"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261218/tayvanda-23-yil-sonra-ilk-yerel-kaynakli-zika-virusu-tespit-edildi-1111113800.html",
@@ -2940,8 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "ingiltere 700 yıllık lordlar kamarasının geleceğini tartışıyor",
-  "harry potter 1 bölüm ne zaman saat kaçta işte merakla beklenen tarih",
   "abd basını trump yönetimi gazze barış kurulu için hillary clintonla temas kurmayı düşünüyor",
   "konyada dehşet 7 yaşındaki çocuğa köpek saldırdı 40 metre sürükledi",
   "basın ve siyaset dünyasının acı kaybı gazeteci ve siyasetçi ufuk karcı son yolculuğuna uğurlandı",
@@ -4439,6 +4437,8 @@
   "bakan işıkhan duyurdu 66 ilaç daha sgk kapsamına alındı",
   "çalışma bakanı açıkladı sgknın geri ödeme listesine 66 ilaç daha eklendi",
   "ispartada kamyonet ile otomobil çarpıştı yaralılar var",
-  "uzun süre bacak bacak üzerine atmanın bedeli ağır olabilir uzman isimden uyarı"
+  "uzun süre bacak bacak üzerine atmanın bedeli ağır olabilir uzman isimden uyarı",
+  "maç sırasında yıldırım düştü ölenler arasında futbolcular da var",
+  "defile performansı tartışma yarattı sütyeninden süt fışkırdı"
  ]
 }
