@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687354-abdden-avrupa-ulkesine-f-35-uyarisi-alacaksaniz-alin-atesle-oyniyorsunuz",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687356-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
-   "https://spor.haber7.com/galatasaray/haber/3687358-efsane-futbolcu-victor-osimhenin-forma-giymek-istedigi-takimi-acikladi-onunla-konustum",
    "https://ekonomi.haber7.com/ekonomi/haber/3687357-65-yas-ayligi-ne-kadar-olacak-2027-ocak-zamli-yaslilik-maasi-hesaplama",
    "https://www.haber7.com/saglik/haber/3687359-turkiye-sinirinda-salgin-alarmi-okullar-tatil-edildi-olu-sayisi-artiyor",
    "https://www.haber7.com/guncel/haber/3687360-cumhurbaskani-erdogandan-son-dakika-aciklamalar",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3687797-meksikada-havai-fisek-faciasi-hareket-halindeyken-alev-topuna-dondu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687800-sirketlerin-yabanci-para-mevduati-yil-sonu-artti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687802-abdden-irana-228-milyon-dolar-tazminat-karar-verildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687804-2027de-tuketiciyi-magdur-etmenin-faturasi-agir-olacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3687804-2027de-tuketiciyi-magdur-etmenin-faturasi-agir-olacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687803-enerji-hedeflerinde-turkiyenin-buyuk-yuruyusu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687805-dolar-ve-euroda-son-durum-iste-gunun-ilk-fiyatlari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687806-enerjide-acele-kamulastirma-resmi-gazetede-yayimlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/hayden-panettiere-nin-mirasi-ortaya-cikti-6-milyon-dolari-asiyor-130100607639",
    "https://www.mynet.com/magazin/gozaltindaki-burcu-ozberk-ozcan-deniz-deniz-cakir-boyle-goruntulendi-130100607642",
    "https://www.mynet.com/magazin/tartisma-yaratan-goruntu-mahsun-kirmizigul-galatasaray-macina-boyle-geldi-bu-cakarli-arac-kimin-130100607645",
    "https://www.mynet.com/magazin/hande-ercel-yeni-yasini-kutladi-hem-pastasi-hem-elbisesi-begenildi-130100607648",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/yol-ortasinda-baygin-halde-bulunmustu-tolga-yuce-o-geceyi-anlatti-annem-kalp-krizi-gecirdi-130100609661",
    "https://www.mynet.com/magazin/adana-ayazi-yla-ekrana-donuyor-ebru-sahin-in-son-pozlari-begenildi-130100609664",
    "https://www.mynet.com/magazin/kadir-ezildi-gribe-yakalandi-karisim-tarifi-verdi-130100609667",
-   "https://www.mynet.com/magazin/devrim-ozkan-torreira-ile-ayrilik-nedenini-ilk-kez-acikladi-130100609670"
+   "https://www.mynet.com/magazin/devrim-ozkan-torreira-ile-ayrilik-nedenini-ilk-kez-acikladi-130100609670",
+   "https://www.mynet.com/magazin/sevval-sahin-e-230-bin-liralik-santaj-eski-sevgilisinin-soforu-hakkinda-istenen-ceza-belli-oldu-130100609679"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/kubada-sira-disi-olay-insanlarin-ustune-gokten-patates-puresi-ve-bildiri-yagdi-1111112530.html",
    "https://anlatilaninotesi.com.tr/20261218/luganskin-merkezinde-yolcu-minibusune-saldiri-3-olu-8-yarali-1111112938.html",
    "https://anlatilaninotesi.com.tr/20261218/sunucu-okan-karacan-gozaltina-alindi-1111113059.html",
    "https://anlatilaninotesi.com.tr/20261218/14-ilde-yasa-disi-bahis-operasyonu-27-tutuklama-var-1111113332.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/meteorolojiden-12-ile-sari-kod-saganak-ve-firtina-alarmi-1111255045.html",
    "https://anlatilaninotesi.com.tr/20261225/kanadada-havalimaninda-iki-dev-ucak-carpisti-1111255785.html",
    "https://anlatilaninotesi.com.tr/20261225/alisveriste-sorun-yasayanlar-dikkat-1-ocakta-sinir-degisiyor-1111255975.html",
-   "https://anlatilaninotesi.com.tr/20261225/yuzyilin-bosanmasinda-son-perde-706-milyon-dolar-kime-gitti-1111256184.html"
+   "https://anlatilaninotesi.com.tr/20261225/yuzyilin-bosanmasinda-son-perde-706-milyon-dolar-kime-gitti-1111256184.html",
+   "https://anlatilaninotesi.com.tr/20261225/abdulkadir-selvi-imamoglunun-hirsi-yuzunden-103-yillik-chp-bolundu-yeni-partinin-de-varlik-nedeni-1111256446.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2940,11 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "pentagon kontrollü f35ler türkiyeye uygun değil bu tarihi bir hata",
-  "bakan işıkhandan asgari ücret sürecine ilişkin açıklama",
-  "kiralık bungalov ve araç kiralama tuzağına darbe 196 tutuklama",
-  "bingölde ticari taksi ile otomobil çarpıştı 3 yaralı",
-  "gelinde iremin hançeri kıskandırma çabaları daha ne kadar dayanabilecek",
   "ingiliz basını bonservisi duyurdu trabzonspor tottenham ile el sıkıştı",
   "52 yaşındaki mel cnin gençlik sırrı ortaya çıktı kereviz sapı suyu değil",
   "canlı yayında muhabirin telefonu çalındı hırsız kendini çekti",
@@ -4439,6 +4434,11 @@
   "şirketlerin yabancı para mevduatı yıl sonu arttı",
   "abdden irana 228 milyon dolar tazminat karar verildi",
   "2027de tüketiciyi mağdur etmenin faturası ağır olacak",
-  "enerji hedeflerinde türkiyenin büyük yürüyüşü"
+  "enerji hedeflerinde türkiyenin büyük yürüyüşü",
+  "enerjide acele kamulaştırma resmi gazetede yayımlandı",
+  "şevval şahine 230 bin liralık şantaj eski sevgilisinin şoförü hakkında istenen ceza belli oldu",
+  "hazal subaşı setlere dönüyor sana doğru dizisiyle anlaştı",
+  "timur volkovun kızı geliyor tuvana türkay taşacak bu denize girdi",
+  "abdulkadir selvi imamoğlunun hırsı yüzünden 103 yıllık chp bölündü yeni partinin de varlık nedeni imamoğlu"
  ]
 }
