@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3687405-fransiz-futbol-efsanesi-patrick-vieira-galatasaray-besiktas-ve-fenerbahceden-daha-buyuk",
-   "https://www.haber7.com/guncel/haber/3687409-8-yasindaki-sumeyyenin-acili-babasi-olay-gununu-anlatti-baba-beni-bugun-gonderme",
-   "https://www.haber7.com/guncel/haber/3687410-edirnede-3-apartman-tahliye-edildi",
-   "https://www.haber7.com/guncel/haber/3687413-kazakistanda-karsidan-karsiya-gecen-onlarca-koyuna-kamyon-carpti",
    "https://www.haber7.com/guncel/haber/3687412-kirikkalede-teror-operasyonu-yabanci-uyruklu-3-supheli-yakalandi",
    "https://www.haber7.com/dunya/haber/3687414-von-der-leyen-ab-medyasinda-videosuyla-alay-konusu-oldu",
    "https://www.haber7.com/dunya/haber/3687416-irak-2-petrol-tankeri-basra-limani-aciklarinda-saldiriya-ugradi",
@@ -1391,7 +1387,11 @@
    "https://spor.haber7.com/galatasaray/haber/3687855-rafael-leao-ve-babasinin-arasina-para-girdi-pes-pese-aciklamalar",
    "https://ekonomi.haber7.com/ekonomi/haber/3687857-kripto-dunyasi-bu-teklifi-konusuyor-paribu-hackerlarla-masaya-oturuyor-iadeye-odul-var",
    "https://ekonomi.haber7.com/ekonomi/haber/3687858-toki-bu-yil-200-bin-konutu-teslim-etti",
-   "https://www.haber7.com/yasam/haber/3687860-kredi-karti-olanlar-dikkat-1-ocaka-kadar-bakin-ek-masraf-cikariyor"
+   "https://www.haber7.com/yasam/haber/3687860-kredi-karti-olanlar-dikkat-1-ocaka-kadar-bakin-ek-masraf-cikariyor",
+   "https://www.haber7.com/guncel/haber/3687859-12-gun-sonra-cansiz-bedeni-bulunmustu-muratin-babasindan-yurek-burkan-aciklama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687861-turkcellin-yeni-isveren-markasi-seninle-burasi-turkcell",
+   "https://spor.haber7.com/galatasaray/haber/3687862-ocak-ayi-galatasarayi-yoracak",
+   "https://www.haber7.com/dunya/haber/3687863-irakta-curf-el-sahr-bilmecesi-bagdat-yalanladi-barrack-kaos-istiyorlar-dedi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/mustehcenlikten-gozaltina-alinmisti-fenomen-zelal-in-aylik-kazanci-ortaya-cikti-130100609706"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/istanbulda-sahte-polisler-16-yasindaki-cocugu-kacirmaya-calisti-supheliler-yakalandi--1111115115.html",
    "https://anlatilaninotesi.com.tr/20261218/hakemler-sorusturmasinda-iki-eski-futbolcu-gozaltina-alindi-1111115263.html",
    "https://anlatilaninotesi.com.tr/20261218/kadir-inanirin-geride-biraktigi-serveti-ortaya-cikti-hastaligi-sirasinda-satilmis-1111115397.html",
    "https://anlatilaninotesi.com.tr/20261218/emekli-duzenlemesinin-meclise-gelecegi-tarih-belli-oldu-1111115744.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/calisma-bakani-acikladi-sgknin-geri-odeme-listesine-66-ilac-daha-eklendi-1111257648.html",
    "https://anlatilaninotesi.com.tr/20261225/konyada-6-katli-binanin-cokmesine-iliskin-sorusturma-6-supheli-adliyede-1111257806.html",
    "https://anlatilaninotesi.com.tr/20261225/zorunlu-tedavi-duzenlemesi-geliyor-tum-turkiyede-uygulanacak-riza-aranmayacak-1111257989.html",
-   "https://anlatilaninotesi.com.tr/20261225/turkiye-kupasinda-65-yil-sonra-bir-ilk-alt-liglerden-hicbir-takim-son-16ya-kalamadi-1111258141.html"
+   "https://anlatilaninotesi.com.tr/20261225/turkiye-kupasinda-65-yil-sonra-bir-ilk-alt-liglerden-hicbir-takim-son-16ya-kalamadi-1111258141.html",
+   "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2940,9 +2940,6 @@
   ]
  },
  "recent_titles": [
-  "abdden çine çip ambargosu genişliyor nvidiayı da etkileyecek yasa gündemde",
-  "erzincandaki sazlıkta buz kırıldı offroad aracı suya gömüldü",
-  "jd vance turning point etkinliğinde asla vance diyerek yuhalandı 2028 adaylık ihtimali geriledi",
   "orduda mahallede bitkin halde buldu kendisi bile inanamadı",
   "iran ordusu abdye ait mqm170 tipi dron düşürüldü",
   "the economist yazdı 2026nın en iyi performans gösteren ülkeleri hangileri oldu",
@@ -4439,6 +4436,9 @@
   "müstehcenlikten gözaltına alınmıştı fenomen zelalin aylık kazancı ortaya çıktı",
   "kredi kartı olanlar dikkat 1 ocaka kadar bakın ek masraf çıkarıyor",
   "turkcellin yeni işveren markası seninle burası turkcell",
-  "ocak ayı galatasarayı yoracak"
+  "ocak ayı galatasarayı yoracak",
+  "irakta curf elsahr bilmecesi bağdat yalanladı barrack kaos istiyorlar dedi",
+  "eruhsat ve iskan dönemi başlıyor onay süreci 1 güne düşecek",
+  "meteoroloji uzmanı gün verdi soğuk hava ve kar yağışı kapıda"
  ]
 }
