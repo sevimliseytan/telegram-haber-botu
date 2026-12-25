@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687584-abdde-akil-almaz-kaza-yoldan-cikan-kamyonet-duvari-yikip-ofise-daldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687583-yukselen-turkiye-zirveleri-bakan-bayraktar-turkiyenin-enerjide-2040-vizyonu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687586-gida-denetimlerinde-237-milyar-liralik-ceza-511-isletme-hakkinda-suc-duyurusu",
    "https://www.haber7.com/dunya/haber/3687585-bir-garip-kaza-uzayli-ararken-45-araci-bicti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/besiktas/haber/3688032-trossard-calismalara-eski-yuvasinda-basladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688033-turkiyenin-borcu-aciklandi-imfye-en-cok-borcu-olan-ulkeler-belli-oldu",
    "https://www.haber7.com/dunya/haber/3688034-son-dakika-abd-ussu-vuruldu-irak-hizbullahindan-misilleme-saldirisi",
-   "https://www.haber7.com/guncel/haber/3688035-optimar-arastirmadan-parti-parti-son-anket-zirvede-fark-aciliyor"
+   "https://www.haber7.com/guncel/haber/3688035-optimar-arastirmadan-parti-parti-son-anket-zirvede-fark-aciliyor",
+   "https://spor.haber7.com/futbol/haber/3688036-jhon-durandan-surpriz-hamle-kulube-ortak-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ceza-nin-tugva-ziyareti-gundem-olmustu-ibrahim-besinci-teklif-kendisinden-geldi-130100609727"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/medvedev-avrupalilar-rusyayi-stratejik-yenilgiye-ugratamayacak-1111129224.html",
    "https://anlatilaninotesi.com.tr/20261218/almanyada-istihbarat-servislerine-genis-yetki-veren-yasa-onaylandi-1111129341.html",
    "https://anlatilaninotesi.com.tr/20261218/galatasaray-duyurdu-kupa-macinin-yeri-degisti-1111129539.html",
    "https://anlatilaninotesi.com.tr/20261218/zaharova-rusya-guvenlik-konularini-yapici-yaklasim-sergileyen-tum-taraflarla-gorusmeye-hazir-1111129854.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/rusyanin-ankara-buyukelcisi-versinin-mersinde-ataturk-evi-muzesini-ziyaret-etti-1111272975.html",
    "https://anlatilaninotesi.com.tr/20261225/filipinlerde-el-nino-etkisi-buyuyor-24-ilde-12-milyon-kisi-etkilendi-1111273120.html",
    "https://anlatilaninotesi.com.tr/20261225/kremlin-putin-trumpin-noelini-kutladi-1111273335.html",
-   "https://anlatilaninotesi.com.tr/20261225/kadir-inanirin-tum-mirasini-biraktigi-vasiyete-itiraz-edildi-1111273732.html"
+   "https://anlatilaninotesi.com.tr/20261225/kadir-inanirin-tum-mirasini-biraktigi-vasiyete-itiraz-edildi-1111273732.html",
+   "https://anlatilaninotesi.com.tr/20261225/ukraynali-siyaset-bilimci-soskin-kiev-kriz-yonetimi-konusunda-basarisiz-1111273918.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "pakistan ordusu maden saldırısını hindistan organize etti",
-  "türkiyenin gelir dağılımı belli oldu",
   "kontrole gittiği hastanede kalbi durdu ölümün eşiğinden böyle döndü",
   "ayrılık çanları çalıyor netanyahunun milletvekilleri eisenkot iktidarına yakınlaşıyor",
   "bilim insanlarından çarpıcı iddia iki kıta hala birbirine bağlı olabilir",
@@ -4441,6 +4439,8 @@
   "türkiyenin borcu açıklandı imfye en çok borcu olan ülkeler belli oldu",
   "son dakika abd üssü vuruldu irak hizbullahından misilleme saldırısı",
   "optimar araştırmadan parti parti son anket zirvede fark açılıyor",
-  "kadir inanırın tüm mirasını bıraktığı vasiyete itiraz edildi"
+  "kadir inanırın tüm mirasını bıraktığı vasiyete itiraz edildi",
+  "jhon durandan sürpriz hamle kulübe ortak oldu",
+  "ukraynalı siyaset bilimci soskin kiev kriz yönetimi konusunda başarısız"
  ]
 }
