@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687528-vanda-yolcu-otobusu-sarampole-yuvarlandi-yaralilar-var",
-   "https://www.haber7.com/guncel/haber/3687529-4-kpss-60-ve-70-puanla-personel-alimi-3-kurum-ilan-yayimladi",
-   "https://www.haber7.com/guncel/haber/3687531-bakan-ciftciden-kaymakamlara-altin-ogutler",
    "https://www.haber7.com/yasam/haber/3687530-220-milyon-yillik-magaradan-cikanlar-soke-etti-herkes-bunu-konusuyor",
    "https://www.haber7.com/siyaset/haber/3687533-konya-milletvekili-yuksel-yeniden-refah-partisinden-istifa-etti-rotasi-belli-oldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687532-kara-kartal-son-16-bileti-icin-sahneye-cikiyor-besiktas-eskisehirspor-muhtemel-11ler",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3687976-bakan-guler-izmirden-uyardi-ulkemizin-guvenligini-yakindan-ilgilendiriyor",
    "https://spor.haber7.com/galatasaray/haber/3687977-galatasaray-4-gunde-2-kez-ayni-takimla-mac-yapacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3687978-bakan-acikladi-hesaplara-aktariliyor",
-   "https://www.haber7.com/dunya/haber/3687979-trump-amerika-icin-inanilmaz-bir-yil-olacak"
+   "https://www.haber7.com/dunya/haber/3687979-trump-amerika-icin-inanilmaz-bir-yil-olacak",
+   "https://spor.haber7.com/besiktas/haber/3687980-vlahovic-de-devrede-italianonun-eski-kaptani-besiktasa-geliyor",
+   "https://www.haber7.com/siyaset/haber/3687981-chpde-yagma-ve-talan-soku-yeni-partiye-gectiler-ilce-binasini-sokup-goturduler",
+   "https://spor.haber7.com/galatasaray/haber/3687982-galatasarayda-ilk-ayrilik-basaksehire-gidiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/derya-ulug-ve-asil-gok-evlendi-gelinligin-belden-asagisi-begenilmedi-130100607681",
    "https://www.mynet.com/magazin/ozgu-kaya-dan-derya-ulug-un-dugunu-icin-iddiali-secim-130100607684",
    "https://www.mynet.com/magazin/yeralti-dizisinde-pasa-ve-cigdem-in-opusme-sahnesi-tepki-cekti-130100607690",
    "https://www.mynet.com/magazin/ozlem-yildiz-dugune-oglu-demir-ile-geldi-son-hali-gundem-oldu-130100607693",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/bihter-ve-hurrem-sultan-olabilirmis-unlu-oyuncu-yillar-sonra-itiraf-etti-130100609709",
    "https://www.mynet.com/magazin/mehmet-aslantug-ve-arzum-onan-ogullari-can-icin-bir-araya-geldiler-130100609715",
    "https://www.mynet.com/magazin/kadir-inanir-in-miras-kavgasi-buyuyor-iptal-davasi-acildi-130100609718",
-   "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721"
+   "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721",
+   "https://www.mynet.com/magazin/ceza-nin-tugva-ziyareti-gundem-olmustu-ibrahim-besinci-teklif-kendisinden-geldi-130100609727"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/bakan-ciftciden-ahmet-ozer-aciklamasi-her-an-icin-goreve-iade-edilebilir-1111124965.html",
    "https://anlatilaninotesi.com.tr/20261218/ciftci-goc-politikasindaki-hedeflerimizden-birisi-de-1-milyon-yabanci-ogrenci-1111125169.html",
    "https://anlatilaninotesi.com.tr/20261218/abnin-sanayi-duzenlemesi-turkiyeyi-otomotivde-kapsam-disinda-birakabilir-1111125616.html",
    "https://anlatilaninotesi.com.tr/20261218/zaharova-baricteki-patlamada-rusyanin-rolu-oldugu-yonundeki-iddialar-igrenc-1111125790.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/rtib-baskani-acay-turkiye-ile-rusya-arasinda-dostluk-ve-is-birligi-koprusu-olmayi-surdurecegiz-1111268743.html",
    "https://anlatilaninotesi.com.tr/20261225/kulupler-birligi-baskani-dogandan-haciosmanogluna-yanit-destek-olan-bir-baskan-yok-1111268913.html",
    "https://anlatilaninotesi.com.tr/20261225/trump-cinin-yapay-zeka-ciplerine-erisimini-kisitlayan-yasayi-imzalayacak-pekinden-misilleme-uyarisi-1111269074.html",
-   "https://anlatilaninotesi.com.tr/20261225/ibbye-yonelik-kripto-para-sorusturmasi-19-supheli-hakkinda-tutuklama-talebi-1111269458.html"
+   "https://anlatilaninotesi.com.tr/20261225/ibbye-yonelik-kripto-para-sorusturmasi-19-supheli-hakkinda-tutuklama-talebi-1111269458.html",
+   "https://anlatilaninotesi.com.tr/20261225/kubadan-abdye-burada-kimse-teslim-olmayi-dusunmuyor-1111269606.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "bakan uraloğlu açıkladı 3 şehre müjde iki havalimanı daha yapılıyor",
-  "meteoroloji bölge bölge uyardı rüzgarın hızı 70 kmyi bulacak",
-  "eski sevgilisinin çektiği müstehcen videolar kopyalandı şevval şahine şoför şantaj yaptı",
   "grönland başbakanı nielsen maduronun kaçırılmasının ardından benim de abd tarafından kaçırılacağımdan korktum",
   "son söz trumpta abd senatosu da türkiyeyi yok sayan doğu akdeniz tasarısını kabul etti",
   "kızılcık şerbeti 152 bölüm 2 fragmanı izle tecavüz sahnesi tepki çekti",
@@ -4441,6 +4438,9 @@
   "bakan açıkladı hesaplara aktarılıyor",
   "trump amerika için inanılmaz bir yıl olacak",
   "vlahovic de devrede italianonun eski kaptanı beşiktaşa geliyor",
-  "chpde yağma ve talan şoku yeni partiye geçtiler ilçe binasını söküp götürdüler"
+  "chpde yağma ve talan şoku yeni partiye geçtiler ilçe binasını söküp götürdüler",
+  "galatasarayda ilk ayrılık başakşehire gidiyor",
+  "cezanın tügva ziyareti gündem olmuştu ibrahim beşinci teklif kendisinden geldi",
+  "kübadan abdye burada kimse teslim olmayı düşünmüyor"
  ]
 }
