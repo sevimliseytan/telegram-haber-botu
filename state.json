@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3687425-2027-karma-fotograf-sergisi-karsilasma-sanatseverlerle-bulusuyor",
-   "https://www.haber7.com/dunya/haber/3687427-fransiz-bakan-barrottan-gazze-sinirinda-abluka-kalkti-sovu",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687428-trabzonsporda-sebatspor-maci-hazirliklari-tamamlandi",
-   "https://www.haber7.com/dunya/haber/3687429-fransada-hastaneler-alarm-veriyor",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687430-besiktas-ile-eskisehirspor-10-sezon-sonra-rakip-olacaklar",
    "https://www.haber7.com/guncel/haber/3687431-bir-omur-rahle-i-tedriste-yasatilan-ilim-gelenegi-muhammed-emin-sarac",
    "https://www.haber7.com/guncel/haber/3687432-netanyahunun-koltugu-gitti-davalari-gundemde-iste-onundeki-hukuki-surec",
    "https://ekonomi.haber7.com/ekonomi/haber/3687361-trump-rotasi-turkiye-icin-tarihi-firsat",
@@ -1391,7 +1386,12 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3687367-ogretmen-maaslari-ne-kadar-olacak-iste-tahmini-zam-tablosu",
    "https://spor.haber7.com/besiktas/haber/3687871-alexander-nubel-fire-vermedi",
    "https://www.haber7.com/guncel/haber/3687872-yargitaydan-modifiye-arac-karari",
-   "https://www.haber7.com/guncel/haber/3687872-yargitaydan-modifiye-arac-karari-bam-kararini-bozdu"
+   "https://www.haber7.com/guncel/haber/3687872-yargitaydan-modifiye-arac-karari-bam-kararini-bozdu",
+   "https://www.haber7.com/guncel/haber/3687837-basaksehirde-trafikte-yol-ortasinda-kavga",
+   "https://www.haber7.com/dunya/haber/3687873-tel-avivde-kavga-buyuyor-netanyahudan-yeni-yonetime-iran-ve-kuzey-kore-benzetmesi",
+   "https://www.haber7.com/guncel/haber/3687874-kaanin-ilk-ucusunun-ardindan-o-video-yeniden-gundem-oldu",
+   "https://www.haber7.com/guncel/haber/3687875-bursada-kacak-sigara-operasyonunda-5-tutuklama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3687876-gozler-fitch-ve-moodyse-cevrildi-2027de-bizi-neler-bekliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/derya-ulug-10-yillik-askiyla-evleniyor-dugun-oncesi-ilk-goruntuler-geldi-130100607660",
    "https://www.mynet.com/magazin/unlulere-yonelik-uyusturucu-sorusturmasinda-ceylan-kaya-tutuklama-talebiyle-hakimlige-sevk-edildi-130100607663",
    "https://www.mynet.com/magazin/unlulere-uyusturucu-operasyonu-ozcan-deniz-burcu-ozberk-murat-basoglu-ve-deniz-cakir-da-dahil-9-kisiye-adli-kontrol-talebi-130100607666",
    "https://www.mynet.com/magazin/prens-william-ve-kate-middleton-in-evine-hirsiz-girdi-130100607669",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/mukemmel-anneler-den-ilk-tanitim-geldi-butun-divalar-toplanmis-130100609694",
    "https://www.mynet.com/magazin/elif-ece-uzun-sehri-terk-edip-koye-yerlesti-2-katli-dag-evi-gundem-oldu-130100609697",
    "https://www.mynet.com/magazin/defile-performansi-tartisma-yaratti-sutyeninden-sut-fiskirdi-130100609700",
-   "https://www.mynet.com/magazin/mustehcenlikten-gozaltina-alinmisti-fenomen-zelal-in-aylik-kazanci-ortaya-cikti-130100609706"
+   "https://www.mynet.com/magazin/mustehcenlikten-gozaltina-alinmisti-fenomen-zelal-in-aylik-kazanci-ortaya-cikti-130100609706",
+   "https://www.mynet.com/magazin/bihter-ve-hurrem-sultan-olabilirmis-unlu-oyuncu-yillar-sonra-itiraf-etti-130100609709"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/kiev-yakinlarindaki-patlamanin-bilancosu-200-fuze-ve-585-ton-patlayici-kul-oldu-1111115849.html",
    "https://anlatilaninotesi.com.tr/20261218/afad-duyurdu-kahramanmarasta-39-buyuklugunde-deprem-1111116046.html",
    "https://anlatilaninotesi.com.tr/20261218/hindistanda-komur-madeni-faciasinda-can-kaybi-42ye-cikti-1111116227.html",
    "https://anlatilaninotesi.com.tr/20261218/ceyrek-asirdir-gorusemeyen-100-ve-88-yasindaki-kardesler-ambulans-destegiyle-kavustu-1111116643.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html",
    "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html",
    "https://anlatilaninotesi.com.tr/20261225/dem-parti-grup-baskanvekili-temelli-ocalanin-siyasi-statusu-net-artik-hukuki-statuye-ihtiyac-var-1111258833.html",
-   "https://anlatilaninotesi.com.tr/20261225/trump-ukraynaya-nato-uzerinden-patriot-fuzeleri-gonderecegiz-1111259048.html"
+   "https://anlatilaninotesi.com.tr/20261225/trump-ukraynaya-nato-uzerinden-patriot-fuzeleri-gonderecegiz-1111259048.html",
+   "https://anlatilaninotesi.com.tr/20261225/rusya-ukrayna-ordusu-son-24-saatte-ateskesi-3-bin-210-kez-ihlal-etti-1111259463.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2941,10 +2941,6 @@
   ]
  },
  "recent_titles": [
-  "49 yıl sonra gizemli sinyale sebep bulundu wow sinyali",
-  "ali koçtan açıklama 3040 seneyi ilgilendiriyor elimizden geleni yapmalıyız",
-  "selçuk bayraktar duyurdu kızılelma sayısı 5e yükseliyor",
-  "adalet bakanı gürlek açıkladı 7 faili meçhul dosyası yeniden ele alındı",
   "cumhurbaşkanı erdoğan ömer halisdemirin kızı ve damadını kabul etti",
   "bursada kız meselesi 21 yaşındaki sedatı canından etti",
   "yılbaşında kaplıca tatili yapmak isteyenlere uyarı yalova termalde yer kalmadı",
@@ -4440,6 +4436,10 @@
   "trump ukraynaya nato üzerinden patriot füzeleri göndereceğiz",
   "içişleri bakanı çiftçiye sordu   polis neden intihar eder",
   "yargıtaydan modifiye araç kararı bam kararını bozdu",
-  "bursada kaçak sigara operasyonunda 5 tutuklama"
+  "bursada kaçak sigara operasyonunda 5 tutuklama",
+  "gözler fitch ve moodyse çevrildi 2027de bizi neler bekliyor",
+  "tüyleri taranıyor manikür yapılıyor van kedileri yeni yıla hazırlanıyor",
+  "bihter ve hürrem sultan olabilirmiş ünlü oyuncu yıllar sonra itiraf etti",
+  "rusya ukrayna ordusu son 24 saatte ateşkesi 3 bin 210 kez ihlal etti"
  ]
 }
