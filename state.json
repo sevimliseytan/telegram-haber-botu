@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687668-dreame-robot-supurge-iflas-mi-ediyor-iste-teknoloji-devinde-yasananlar",
-   "https://www.haber7.com/3sayfa/haber/3687670-samsunda-bir-evden-3-kilo-80-gram-metamfetamin-cikti",
    "https://www.haber7.com/dunya/haber/3687669-45-araca-carpan-otobus-soforu-polis-tarafindan-vuruldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687671-volkan-demirel-bu-belirsizlik-ortadan-kalkmali",
    "https://www.haber7.com/3sayfa/haber/3687672-gulhani-sokak-ortasinda-katletmisti-cezasi-belli-oldu",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688125-tugiaddan-abye-made-with-europe-cagrisi",
    "https://www.haber7.com/guncel/haber/3688101-bartindaki-maden-faciasindan-aci-haber-can-kaybi-5e-yukseldi",
    "https://www.haber7.com/otomobil/haber/3688088-acele-edin-2-milyon-tlnin-altinda-modeller-geliyor-kapis-kapis-gidiyor",
-   "https://spor.haber7.com/besiktas/haber/3688127-besiktas-ve-3-kulup-pfdkya-sevk-edildi"
+   "https://spor.haber7.com/besiktas/haber/3688127-besiktas-ve-3-kulup-pfdkya-sevk-edildi",
+   "https://www.haber7.com/yasam/haber/3688126-yanlis-bebek-teslimine-is-yogunlugu-mazereti-mahkemeden-karar-cikti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688129-turkiyenin-milli-hizli-treninde-kritik-asama-aselsan-yapay-zekayla-donatti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yardim-cagrisinda-bulunmustu-deniz-baysal-in-annesi-canan-ive-hayatini-kaybetti-130100609760"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/meteoroloji-ve-akomdan-istanbul-icin-yeni-uyari-sali-gunune-dikkat-1111133400.html",
    "https://anlatilaninotesi.com.tr/20261219/rus-ordusundan-gece-bombardimani-ukraynadaki-enerji-tesisleri-vuruldu-1111133658.html",
    "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html",
    "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/rusya-disisleri-almanyanin-ukraynaya-istihbarat-saglamasina-karsilik-verilecek-1111276904.html",
    "https://anlatilaninotesi.com.tr/20261226/rekabet-kurumu-27-restoran-hakkinda-sorusturma-baslatti-1111277034.html",
    "https://anlatilaninotesi.com.tr/20261226/ulastirma-ve-altyapi-bakani-uraloglu-milli-hizli-tren-tum-testleri-tamamladi-1111277238.html",
-   "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi-ateskes-suresince-ukrayna-5-bin-924-ihlalde-bulundu-1111277452.html"
+   "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi-ateskes-suresince-ukrayna-5-bin-924-ihlalde-bulundu-1111277452.html",
+   "https://anlatilaninotesi.com.tr/20261226/akom-son-noktayi-koydu-yilbasinda-istanbulda-kar-yagacak-mi-1111277567.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "irandan iraktaki saldırıya tepki vatandaşlarımızı korumak için tüm araçları kullanacağız",
-  "çöken binaya komşu olan vatandaşlar o anları anlattı deprem oluyor zannettik",
   "kocaelide otomobil ile tır kafa kafaya çarpıştı 1 yaralı",
   "altında sert düşüş sonrası yeni tahminler geldi dev bankalar 2027 hedeflerini açıkladı",
   "tiktokta gördüğü yabancı doktora aşık oldu eşini bırakıp müge anlıya koştu",
@@ -4441,6 +4439,8 @@
   "beşiktaş ve 3 kulüp pfdkya sevk edildi",
   "yanlış bebek teslimine iş yoğunluğu mazereti mahkemeden karar çıktı",
   "gümüşhanede seyirlik manzara 700 yıllık kov kalesi beyaza büründü",
-  "rusya savunma bakanlığı ateşkes süresince ukrayna 5 bin 924 ihlalde bulundu"
+  "rusya savunma bakanlığı ateşkes süresince ukrayna 5 bin 924 ihlalde bulundu",
+  "türkiyenin milli hızlı treninde kritik aşama aselsan yapay zekayla donattı",
+  "akom son noktayı koydu yılbaşında istanbulda kar yağacak mı"
  ]
 }
