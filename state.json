@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687633-orta-doguda-2026-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti",
    "https://www.haber7.com/medya/haber/3687283-kanal-7ye-bir-baska-ihtimal-dizisi-geliyor-seyirciyi-ekrana-kilitleyecek",
    "https://www.haber7.com/guncel/haber/3687634-pazardan-mandalina-aldi-yapraklarinin-arasindan-bukalemun-yavrusu-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687635-asgari-ucret-sonrasi-marketlere-siki-denetim-118-firmada-12-milyon-liralik-ceza",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3688084-hatayda-500-bin-tllik-vurgun-polisin-21-saatlik-kamera-incelemesiyle-yakalandi",
    "https://www.haber7.com/guncel/haber/3688083-resmi-gazetede-yayimlandi-kritik-ziyaret-oncesi-buyuk-mujde",
    "https://spor.haber7.com/besiktas/haber/3688085-besiktas-savunmaya-brezilyadan-takviye-yapiyor-maliyeti-cazip",
-   "https://www.haber7.com/guncel/haber/3688086-18-yasindaki-siladan-aci-haber"
+   "https://www.haber7.com/guncel/haber/3688086-18-yasindaki-siladan-aci-haber",
+   "https://www.haber7.com/dunya/haber/3688087-akilli-gozluklere-ingilterede-tepki"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/rafet-el-roman-26-yas-kucuk-sevgilisine-askini-haykirdi-130100607702",
    "https://www.mynet.com/magazin/uyusturucu-operasyonunda-ceylan-kaya-tutuklandi-iste-serbest-kalan-isimler-130100607705",
    "https://www.mynet.com/magazin/ozcan-deniz-in-ifadesi-ortaya-cikti-7-8-tane-gayrimenkul-ve-130100607708",
    "https://www.mynet.com/magazin/burcu-ozberk-in-ifadesi-ortaya-cikti-aylik-gelirini-acikladi-130100607711",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/gelin-adayi-hanife-gurdal-zor-gunler-geciriyor-acil-ameliyata-alindi-130100609733",
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyetine-12-mirascidan-dava-aralarinda-soner-arica-da-var-130100609739",
    "https://www.mynet.com/magazin/kizilcik-serbeti-153-bolum-fragmani-izle-izlerken-sinir-krizi-gecirdim-130100609742",
-   "https://www.mynet.com/magazin/kylie-jenner-in-eski-aracindan-kocaelispor-cikti-telefon-listesindeki-isim-gundem-oldu-130100609745"
+   "https://www.mynet.com/magazin/kylie-jenner-in-eski-aracindan-kocaelispor-cikti-telefon-listesindeki-isim-gundem-oldu-130100609745",
+   "https://www.mynet.com/magazin/canli-yayinda-fantezilerini-anlatti-muge-anli-ne-diyecegini-bilemedi-yayinda-cikmadi-dimi-130100609751"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261219/acun-ilicalinin-hull-citysine-kredi-sorusturmasi-1111131215.html",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "israil basını isyanda türk şirketlere kaptırdık",
-  "beşiktaşlı ouattaradan filistin mesajı bu siyaset değil insanlık meselesi",
-  "abdden avrupaya şartlı taahhüt önce rusya ile anlaşın barış sonra",
   "cem küçük ve tahir sarıkaya tahliye edildi",
   "lig liderinden mert hakan yandaş için transfer açıklaması",
   "cem küçük ve tahir sarıkaya için tahliye kararı",
@@ -4441,6 +4438,9 @@
   "resmi gazetede yayımlandı kritik ziyaret öncesi büyük müjde",
   "beşiktaş savunmaya brezilyadan takviye yapıyor maliyeti cazip",
   "abd savaş gemisi küba açıklarında görüntülendi",
-  "18 yaşındaki sıladan acı haber"
+  "18 yaşındaki sıladan acı haber",
+  "akıllı gözlüklere ingilterede tepki",
+  "elinizi çabuk tutun 2 milyon tlnin altında araba modelleri geliyor",
+  "canlı yayında fantezilerini anlattı müge anlı ne diyeceğini bilemedi  yayında çıkmadı dimi"
  ]
 }
