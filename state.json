@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687729-halkbank-genel-muduru-ozdil-dezenflasyon-surecinde-hizlanma-bekliyor",
-   "https://www.haber7.com/kultur/haber/3687730-sehrin-hafizasini-yansitan-nehir-soylesileri-kitaplari-tanitildi",
    "https://spor.haber7.com/spor/haber/3687732-konyali-gurescilerden-1i-altin-toplam-4-madalya",
    "https://ekonomi.haber7.com/ekonomi/haber/3687731-turkiyenin-kredi-notu-icin-geri-sayim-moodys-takvimi-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687733-tusiad-baskani-direnden-turkiyenin-made-in-eu-kapsamina-alinmasi-cagrisi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3688163-izmitte-komsusu-icin-yapti-dunya-liderlerinin-sofrasinda-yer-aldi",
    "https://www.haber7.com/guncel/haber/3688083-baskan-erdogan-tarihi-diyerek-duyurdu-yarisi-bizden-kampanyasi-izmirde-de-basliyor",
    "https://www.haber7.com/guncel/haber/3688169-milli-sairin-mirasi-bilim-ve-sanat-odulleriyle-yasatiliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688170-eminevimin-kurucusu-emin-ustun-vefatinin-7-yilinda-anildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688170-eminevimin-kurucusu-emin-ustun-vefatinin-7-yilinda-anildi",
+   "https://www.haber7.com/medya/haber/3688171-konyanin-essiz-degerleri-harunla-sen-yollarda",
+   "https://www.haber7.com/dunya/haber/3688159-isgalin-bahanesi-hazir-ilk-bayrak-dikildi-israilin-yeni-hedefi-artik-misir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-miras-kavgasi-buyuyor-levent-inanir-dan-julide-kural-a-sert-sozler-130100609769"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html",
    "https://anlatilaninotesi.com.tr/20261219/suikasta-ugrayan-rus-buyukelci-karlov-anildi-1111137311.html",
    "https://anlatilaninotesi.com.tr/20261219/abdde-saglik-sistemi-tartismalarina-yol-acan-luigi-mangione-davasinda-karar--1111137832.html",
    "https://anlatilaninotesi.com.tr/20261219/saturnun-uydusu-titanda-yasamin-olusumuna-isik-tutabilecek-molekul-tespit-edildi-1111138113.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-izmiri-aklimizdan-da-kalbimizde-de-cikarmadik-1111280038.html",
    "https://anlatilaninotesi.com.tr/20261226/guney-kore-nukleer-enerjili-denizalti-insa-surecini-baslatti-1111280574.html",
    "https://anlatilaninotesi.com.tr/20261226/ask-icin-masanin-altina-giriyor-para-icin-kapidan-tarcin-ufluyorlar-iste-birbirinden-ilginc-yilbasi-1111193231.html",
-   "https://anlatilaninotesi.com.tr/20261226/ulyanov-macronun-nukleer-plani-fransanin-avrupadaki-konumunu-guclendirme-cabasi-1111281189.html"
+   "https://anlatilaninotesi.com.tr/20261226/ulyanov-macronun-nukleer-plani-fransanin-avrupadaki-konumunu-guclendirme-cabasi-1111281189.html",
+   "https://anlatilaninotesi.com.tr/20261226/erol-buyukburcun-mirasiyla-ilgili-son-noktayi-mahkeme-koydu-kizlari-davalik-olmustu-1111282783.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "aralarında özgür özel de var 4 vekilin dokunulmazlık dosyası komisyona sevk edildi",
-  "yeni parti genel başkanı özgür özel ve 3 vekilin dokunulmazlık dosyaları tbmmye gönderildi",
-  "kanadada tarihi alarm hükümet halkı uyardı 72 saatlik nakit bulundurun",
-  "meclis kulisinde 2 milletvekili arasında yumruklu kavga polis müdahale etti",
   "izmirdeki uyuşturucu operasyonunda bin 17 hap ele geçirildi",
   "kaçırdığı kamyonetle çarptığı kuryenin ölümüne neden olmuştu cezası belli oldu",
   "batı basını abdli yetkililer yaptırımların başarısızlığını kabul etti",
@@ -4441,6 +4437,10 @@
   "milli şairin mirası bilim ve sanat ödülleriyle yaşatılıyor",
   "eminevimin kurucusu emin üstün vefatının 7 yılında anıldı",
   "konyanın eşsiz değerleri harunla şen yollarda",
-  "kadir inanırın miras kavgası büyüyor levent inanırdan jülide kurala sert sözler"
+  "kadir inanırın miras kavgası büyüyor levent inanırdan jülide kurala sert sözler",
+  "işgalin bahanesi hazır ilk bayrak dikildi israilin yeni hedefi artık mısır",
+  "konya bilim merkezi 667 bin bilim meraklısını ağırladı",
+  "fiyatları makbuzla şişirdiler fetönün ekonomik tetikçisi hakmarın sahiplerine dava",
+  "erol büyükburçun mirasıyla ilgili son noktayı mahkeme koydu kızları davalık olmuştu"
  ]
 }
