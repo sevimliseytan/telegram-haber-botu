@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3687649-ozgur-ozelden-canli-yayinda-ataturk-gafi-soke-olan-reji-uyardi-yine-de-duzeltmedi",
    "https://www.haber7.com/dunya/haber/3687633-liderler-degisti-silahlar-susmadi-iste-orta-dogunun-2026-bilancosu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687653-merkez-bankasi-rezervleri-1433-milyar-dolar-oldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687655-gaziantep-fkden-turkiye-kupasinda-govde-gosterisi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3688108-leaodan-transfer-aciklamasi-asla-demedi-kapiyi-iki-ulkeye-acik-birakti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688109-kentsel-donusume-1-milyon-750-bin-tl-destek-verilecek-sartlar-belli-oldu",
    "https://www.haber7.com/dunya/haber/3688110-15-nisan-2027-yeni-israil-hukumetinden-gazze-icin-son-tarih",
-   "https://www.haber7.com/guncel/haber/3688111-icisleri-bakanligi-duyurdu-sergey-magin-antalyada-yakalandi"
+   "https://www.haber7.com/guncel/haber/3688111-icisleri-bakanligi-duyurdu-sergey-magin-antalyada-yakalandi",
+   "https://www.haber7.com/guncel/haber/3688112-afyonkarahisarda-kamyonlar-carpisti-1-olu-1-yarali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/icardi-bebek-mujdesi-vermisti-wanda-nara-yuzuk-takti-130100609754"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/abdde-su-borusunun-patlamasi-sonucu-dev-obruk-olustu-4-bina-tahliye-edildi-1111132718.html",
    "https://anlatilaninotesi.com.tr/20261219/motorine-zam-geliyor-akaryakit-fiyatlari-degisecek-1111132861.html",
    "https://anlatilaninotesi.com.tr/20261219/2-istanbulda-yeni-metro-hatti-bugun-aciliyor-13-kilometrelik-yol-21-dakika-surecek-1111133029.html",
    "https://anlatilaninotesi.com.tr/20261219/afad-duyurdu-mugla-aciklarinda-4-buyuklugunde-deprem-1111133282.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi--kievdeki-darnitskaya-termik-santrali-vuruldu-1111276312.html",
    "https://anlatilaninotesi.com.tr/20261226/uzayda-bir-ilk-64-isik-yili-uzaktaki-gezegenden-dogrudan-radyo-sinyali-alindi-1111276464.html",
    "https://anlatilaninotesi.com.tr/20261226/prof-dr-arel-gereli-sputnik-turkiye-akademide-anlatti-masa-basinda-calisanlar-neden-sakatlaniyor-1111261403.html",
-   "https://anlatilaninotesi.com.tr/20261226/arakci-ateskes-konsunda-abdden-ciddi-bir-girisim-gorulmedi-1111276688.html"
+   "https://anlatilaninotesi.com.tr/20261226/arakci-ateskes-konsunda-abdden-ciddi-bir-girisim-gorulmedi-1111276688.html",
+   "https://anlatilaninotesi.com.tr/20261226/rusya-disisleri-almanyanin-ukraynaya-istihbarat-saglamasina-karsilik-verilecek-1111276904.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyeden husilere sert tepki derhal son verin",
-  "sam altman ne biliyor abdde kıyamet sığınağı iddiası",
   "iranda enerji krizi derinleşiyor devlet daireleri bu ay üçüncü kez kapatıldı",
   "kremlin kırım köprüsüne yönelik saldırılara rağmen rusyanın ateşkes konusundaki tutumu değişmedi",
   "başına talih kuşu kondu çöpe atmadı 500 milyon tlyi cebe indirdi",
@@ -4441,6 +4439,8 @@
   "15 nisan 2027 yeni israil hükümetinden gazze için son tarih",
   "prof dr arel gereli sputnik türkiye akademide anlattı masa başında çalışanlar neden sakatlanıyor",
   "içişleri bakanlığı duyurdu sergey magin antalyada yakalandı",
-  "arakçi ateşkes konsunda abdden ciddi bir girişim görülmedi"
+  "arakçi ateşkes konsunda abdden ciddi bir girişim görülmedi",
+  "afyonkarahisarda kamyonlar çarpıştı 1 ölü 1 yaralı",
+  "rusya dışişleri almanyanın ukraynaya istihbarat sağlamasına karşılık verilecek"
  ]
 }
