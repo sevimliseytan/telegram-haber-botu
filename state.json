@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3687108-nevsehir-icra-mudurlugu",
-   "https://www.haber7.com/resmi-ilanlar/haber/3687107-dortyol-1-sulh-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3687102-konya-25-asliye-ceza-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3687101-bigadic-1-asliye-hukuk-mahkemesi",
    "https://spor.haber7.com/besiktas/haber/3687768-gecenin-kahramani-rashica-durumum-kolay-degil",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3688215-dunyayi-geziyorum-isvicrede",
    "https://spor.haber7.com/spor/haber/3688216-konya-buyuksehirden-31-ilcedeki-273-amator-spor-kulubune-2026da-171-milyon-tl-destek",
    "https://www.haber7.com/yerel-secim/haber/3688217-gaziantepte-firsatcilik-denetimi-36-bin-521-liralik-asgari-ucret-sonrasi-ekipler-sahada",
-   "https://www.haber7.com/yerel-secim/haber/3688217-gaziantep-buyuksehirden-fahis-fiyat-hamlesi-asgari-ucret-zammi-firsatciligina-engel"
+   "https://www.haber7.com/yerel-secim/haber/3688217-gaziantep-buyuksehirden-fahis-fiyat-hamlesi-asgari-ucret-zammi-firsatciligina-engel",
+   "https://www.haber7.com/guncel/haber/3688218-hayat-kurtaran-adim-konyadan-ilk-yardim-seferberligi",
+   "https://www.haber7.com/guncel/haber/3688219-iscilerin-kaldigi-konteyner-alevlere-teslim-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2942,7 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "kelepçeli gence polis merkezinde kanlı saldırı dehşet anları kamerada",
   "son dakika konyadan kahreden haber 4 kişi hayatını kaybetti",
   "cumhurbaşkanlığı kültürsanat büyük ödülleri açıklandı erdoğandan türk sineması mesajı",
   "maradonanın ölümüyle ilgili davada karar çıktı cinayet",
@@ -4441,6 +4440,7 @@
   "gaziantepte fırsatçılık denetimi 36 bin 521 liralık asgari ücret sonrası ekipler sahada",
   "cumhurbaşkanı erdoğan 2027 çok daha iyi olacak",
   "gaziantep büyükşehirden fahiş fiyat hamlesi asgari ücret zammı fırsatçılığına engel",
-  "hayat kurtaran adım konyadan ilk yardım seferberliği"
+  "hayat kurtaran adım konyadan ilk yardım seferberliği",
+  "işçilerin kaldığı konteyner alevlere teslim oldu"
  ]
 }
