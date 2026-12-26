@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687688-kentsel-donusum-kaynagi-bu-yil-yaklasik-8-katina-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687689-arac-kiralayacaklar-dikkat-yeni-donem-1-ocakta-basliyor",
-   "https://spor.haber7.com/super-lig/haber/3687691-fenerbahce-detayi-dikkat-cekti-super-ligin-en-yasli-ve-en-genc-takimlari-belli-oldu",
    "https://www.haber7.com/dunya/haber/3687692-komsuda-salgin-alarmi-hastaneler-doldu-tasti",
    "https://www.haber7.com/guncel/haber/3687693-malatyada-fuhus-operasyonu-gozaltilar-var",
    "https://www.haber7.com/guncel/haber/3687695-yalovada-199-metrelik-dev-gemi-kiyiya-vurmaktan-son-anda-kurtuldu",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/besiktas/haber/3688137-besiktas-transfer-rekorunu-kirabilir-iste-serdal-adalinin-en-cok-istedigi-yildiz",
    "https://www.haber7.com/guncel/haber/3688138-postaci-guvercin-degil-uyusturucu-kuryesi-sirtindan-bonzai-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688139-turkiyede-enerji-depolama-yatirimlarinda-2027-hedefi-buyudu",
-   "https://www.haber7.com/dunya/haber/3688140-cadda-askerlere-kanli-pusu-56-olu-145-yarali"
+   "https://www.haber7.com/dunya/haber/3688140-cadda-askerlere-kanli-pusu-56-olu-145-yarali",
+   "https://www.haber7.com/guncel/haber/3688141-kaan-p1in-kokpitinde-havelsan-imzasi-iste-o-anlar",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688143-tapulu-arazisi-agaclandirilanlara-takas-imkani-resmi-gazetede-yayimlandi",
+   "https://www.haber7.com/guncel/haber/3688142-sanliurfa-eski-belediye-baskani-ugur-esat-akgol-izmirde-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/baran-bolukbasi-kararini-verdi-ekrana-donuyor-130100609763"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/erzurum-eksi-23-derecede-buz-kesti-araclar-calismadi-1111135589.html",
    "https://anlatilaninotesi.com.tr/20261219/dmitriyev-ingiliz-seckinleri-ukraynaya-zelenskiynin-yerine-birini-gondermek-icin-acele-ediyor-1111135747.html",
    "https://anlatilaninotesi.com.tr/20261219/taksi-minibus-ve-otobuslerde-kamera-zorunlulugu-ertelendi-iste-yeni-muayene-takvimi-1111135891.html",
    "https://anlatilaninotesi.com.tr/20261219/bahceli-acikladi-mhpde-kurultay-tarihi-belli-oldu-1111136179.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/unlu-oyuncu-deniz-baysalin-aci-gunu-1111278164.html",
    "https://anlatilaninotesi.com.tr/20261226/bilirkisi-ucretleri-belli-oldu-en-dusuk-ve-en-yuksek-ucret-ne-kadar-oldu-1111278284.html",
    "https://anlatilaninotesi.com.tr/20261226/lebron-ve-oglu-bronny-james-tarihe-gecti-ilk-kez-rakip-oldular-1111278627.html",
-   "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi-soyuz-21b-roketi-askeri-uyduyu-yorungeye-basariyla-yerlestirildi-1111278790.html"
+   "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi-soyuz-21b-roketi-askeri-uyduyu-yorungeye-basariyla-yerlestirildi-1111278790.html",
+   "https://anlatilaninotesi.com.tr/20261226/ankaralilar-dikkat-yarin-bazi-yollar-trafige-kapatilacak-1111278903.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,7 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "sevdiğim sensin final mi yapıyor sevdiğim sensin final bölümü ne zaman",
   "dmitriyev ingiltere zelenskiyin yerine geçecek birini arıyor",
   "tffde seçim tarihi açıklandı ibrahim hacıosmanoğlundan bomba iddia",
   "endonezyada su dolu çukura düşen çocuk için saniyelerle yarış",
@@ -4441,6 +4440,7 @@
   "kaan p1in kokpitinde havelsan imzası işte o anlar",
   "tapulu arazisi ağaçlandırılanlara takas imkanı resmi gazetede yayımlandı",
   "şanlıurfa eski belediye başkanı izmirde hayatını kaybetti",
-  "rusya savunma bakanlığı soyuz21b roketi askeri uyduyu yörüngeye başarıyla yerleştirildi"
+  "rusya savunma bakanlığı soyuz21b roketi askeri uyduyu yörüngeye başarıyla yerleştirildi",
+  "ankaralılar dikkat yarın bazı yollar trafiğe kapatılacak"
  ]
 }
