@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687609-turkiyenin-toprak-altindaki-altin-miktari-aciklandi-devasa-boyutta",
    "https://ekonomi.haber7.com/ekonomi/haber/3687548-yukselen-turkiye-zirveleri-basladi-karamandan-genclere-enerji-bagimsizlik-meselesidir",
    "https://www.haber7.com/medya/haber/3687610-bilmezler-ki-kalbimdesinde-atharva-kaza-geciriyor-kurtulabilecek-mi",
    "https://spor.haber7.com/super-lig/haber/3687611-super-lig-ekibi-trabzonsporun-golcusu-umut-nayiri-kadrosuna-katiyor-resmi-aciklama",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688052-asgari-ucret-aciklandi-marketler-cildirdi-maasa-zam-gelmeden-etiketler-firladi",
    "https://www.haber7.com/dunya/haber/3688053-hazimsizligin-boylesi-guney-kibrista-turkce-selam-krizi",
    "https://www.haber7.com/guncel/haber/3688054-holding-patronu-orgut-lideri-cikti-vatandasliklari-iptal-ediliyor",
-   "https://www.haber7.com/dunya/haber/3688055-noel-ateskesi-bitti-rusya-1-saat-sonra-fuze-yagdirdi"
+   "https://www.haber7.com/dunya/haber/3688055-noel-ateskesi-bitti-rusya-1-saat-sonra-fuze-yagdirdi",
+   "https://www.haber7.com/dunya/haber/3688056-israil-yanlisi-arjantin-lideri-mileinin-filistine-akilalmaz-iftira"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/yeralti-dizisinde-pasa-ve-cigdem-in-opusme-sahnesi-tepki-cekti-130100607690",
    "https://www.mynet.com/magazin/ozlem-yildiz-dugune-oglu-demir-ile-geldi-son-hali-gundem-oldu-130100607693",
    "https://www.mynet.com/magazin/emily-ratajkowski-megan-fox-un-izinden-gitti-milyonlar-kazanabilir-130100607696",
    "https://www.mynet.com/magazin/rafet-el-roman-26-yas-kucuk-sevgilisine-askini-haykirdi-130100607702",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-miras-kavgasi-buyuyor-iptal-davasi-acildi-130100609718",
    "https://www.mynet.com/magazin/beklenen-mehdi-rolu-icin-45-gunde-15-kilo-verdi-saclarini-kazitti-130100609721",
    "https://www.mynet.com/magazin/ceza-nin-tugva-ziyareti-gundem-olmustu-ibrahim-besinci-teklif-kendisinden-geldi-130100609727",
-   "https://www.mynet.com/magazin/gelin-adayi-hanife-gurdal-zor-gunler-geciriyor-acil-ameliyata-alindi-130100609733"
+   "https://www.mynet.com/magazin/gelin-adayi-hanife-gurdal-zor-gunler-geciriyor-acil-ameliyata-alindi-130100609733",
+   "https://www.mynet.com/magazin/kadir-inanir-in-vasiyetine-12-mirascidan-dava-aralarinda-soner-arica-da-var-130100609739"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261218/galatasarayda-ayrilik-hazirligi-leroy-sane-menajer-ariyor-1111130473.html",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "türkiyede bir ilk 1 uluslararası filistin filmleri festivali başladı",
-  "iletişim başkanı durandan algoritma faşizmi ve bilişsel harp uyarısı",
   "kalbim sana emanette gerçeklerden kaçılmaz kazadan kurtulabilecek mi",
   "zara hm defacto ve maviye üretim yapıyordu türkiyenin tekstil devi iflas etti",
   "abdden küba yakınlarında askeri tatbikat karayiplerde gerilim tırmanıyor",
@@ -4441,6 +4439,8 @@
   "hazımsızlığın böylesi güney kıbrısta türkçe selam krizi",
   "holding patronu örgüt lideri çıktı vatandaşlıkları iptal ediliyor",
   "gelin adayı hanife gürdal zor günler geçiriyor acil ameliyata alındı",
-  "noel ateşkesi bitti rusya 1 saat sonra füze yağdırdı"
+  "noel ateşkesi bitti rusya 1 saat sonra füze yağdırdı",
+  "israil yanlısı arjantin lideri mileinin filistine akılalmaz iftira",
+  "kadir inanırın vasiyetine 12 mirasçıdan dava aralarında soner arıca da var"
  ]
 }
