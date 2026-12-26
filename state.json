@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3687672-gulhani-sokak-ortasinda-katletmisti-cezasi-belli-oldu",
    "https://www.haber7.com/yasam/haber/3687673-engelli-isciyi-vince-asan-3-sanik-ile-ilgili-karar",
    "https://www.haber7.com/dunya/haber/3687674-seulun-askeri-sirlari-ele-gecirildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687675-avrupada-dogalgaz-fiyatlari-4-ayin-dibini-gordu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/yasam/haber/3688126-yanlis-bebek-teslimine-is-yogunlugu-mazereti-mahkemeden-karar-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688129-turkiyenin-milli-hizli-treninde-kritik-asama-aselsan-yapay-zekayla-donatti",
    "https://www.haber7.com/seyahat/haber/3688128-gumushanede-seyirlik-manzara-700-yillik-kov-kalesi-beyaza-burundu",
-   "https://www.haber7.com/ulkede-bugun/haber/3688130-vasisi-muhtar-oldu-evsiz-kalan-engelli-vatandas-dayali-dizili-evine-kavustu"
+   "https://www.haber7.com/ulkede-bugun/haber/3688130-vasisi-muhtar-oldu-evsiz-kalan-engelli-vatandas-dayali-dizili-evine-kavustu",
+   "https://www.haber7.com/eskisehir/3688130-evsiz-kalmisti-vasisi-muhtar-oldu-dayali-dizili-evine-kavustu-tapusu-da-adina"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yardim-cagrisinda-bulunmustu-deniz-baysal-in-annesi-canan-ive-hayatini-kaybetti-130100609760"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/rus-ordusundan-gece-bombardimani-ukraynadaki-enerji-tesisleri-vuruldu-1111133658.html",
    "https://anlatilaninotesi.com.tr/20261219/emekli-zamminda-yeni-formul-takvim-netlesti-kademeli-seyyanen-zam-one-cikti-1111133793.html",
    "https://anlatilaninotesi.com.tr/20261219/yargitaydan-kres-nedeniyle-istifa-eden-isciye-iliskin-karar-kidem-tazminatinda-talep-sarti-1111134085.html",
    "https://anlatilaninotesi.com.tr/20261219/petrol-tasima-maliyetleri-2027de-ne-olacak-1111117409.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/rekabet-kurumu-27-restoran-hakkinda-sorusturma-baslatti-1111277034.html",
    "https://anlatilaninotesi.com.tr/20261226/ulastirma-ve-altyapi-bakani-uraloglu-milli-hizli-tren-tum-testleri-tamamladi-1111277238.html",
    "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi-ateskes-suresince-ukrayna-5-bin-924-ihlalde-bulundu-1111277452.html",
-   "https://anlatilaninotesi.com.tr/20261226/akom-son-noktayi-koydu-yilbasinda-istanbulda-kar-yagacak-mi-1111277567.html"
+   "https://anlatilaninotesi.com.tr/20261226/akom-son-noktayi-koydu-yilbasinda-istanbulda-kar-yagacak-mi-1111277567.html",
+   "https://anlatilaninotesi.com.tr/20261226/1-ocak-gunu-siparis-verecekler-dikkat-motokuryeler-calismayabilir-1111277725.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "altında sert düşüş sonrası yeni tahminler geldi dev bankalar 2027 hedeflerini açıkladı",
-  "tiktokta gördüğü yabancı doktora aşık oldu eşini bırakıp müge anlıya koştu",
-  "yök başkanı prof dr erol özvar dijital ve yapay zeka programları 724e çıktı",
-  "başakşehirde yola dökülen hidrolik yağı kazaya neden oldu 8 araç hasar gördü",
   "tartıştığı kız kardeşinin aracını benzinle yakan abi herkesi korkuttu",
   "iranda bir ayda üçüncü tatil kararı tüm kamu kuruluşları kapandı",
   "10 dakikalık yol 1 dakikaya indi yıllık 18 milyar tl tasarruf eyfel kulesini solladı",
@@ -4441,6 +4437,10 @@
   "rusya savunma bakanlığı ateşkes süresince ukrayna 5 bin 924 ihlalde bulundu",
   "türkiyenin milli hızlı treninde kritik aşama aselsan yapay zekayla donattı",
   "akom son noktayı koydu yılbaşında istanbulda kar yağacak mı",
-  "vasisi muhtar oldu evsiz kalan engelli vatandaş dayalı dizili evine kavuştu"
+  "vasisi muhtar oldu evsiz kalan engelli vatandaş dayalı dizili evine kavuştu",
+  "evsiz kalmıştı vasisi muhtar oldu dayalı dizili evine kavuştu tapusu da adına",
+  "mardinde 144 bin 386 hap ele geçirildi samanların arasına gizlemişler",
+  "deik küresel enerji dönüşümünde türkiyenin rolüne odaklandı",
+  "1 ocak günü sipariş verecekler dikkat motokuryeler çalışmayabilir"
  ]
 }
