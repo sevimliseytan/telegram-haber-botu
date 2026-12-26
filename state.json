@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687747-bakan-simsekten-son-dakika-emekli-maasi-aciklamasi-imkanlari-seferber-edecegiz",
-   "https://spor.haber7.com/galatasaray/haber/3687756-victor-osimhen-gelismesi-galatasaraydan-resmi-aciklama",
    "https://www.haber7.com/guncel/haber/3687755-okuldaki-atolyeyi-temizliyorlardi-12-ogrenci-hastaneye-kaldirildi",
    "https://www.haber7.com/dunya/haber/3687757-sinirda-hareketlilik-turkiyenin-yani-basinda-kanli-saldiri",
    "https://ekonomi.haber7.com/ekonomi/haber/3687758-bddkdan-kredi-karti-limitleri-icin-yeni-karar",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/otomobil/haber/3688104-2-otomobil-birden-tarih-oluyor-bir-donem-bitiyor-resmen-kaldiriliyor",
    "https://www.haber7.com/guncel/haber/3688194-eski-takasbank-genel-muduru-yunus-arinci-tahliye-edildi",
    "https://www.haber7.com/yasam/haber/3688152-ask-siirlerini-duvarlara-yazan-sair-kiracinin-son-hali-yurekleri-burktu",
-   "https://www.haber7.com/siyaset/haber/3688186-mahkemedeki-sozleri-soruldu-kilicdaroglundan-ekrem-imamogluna-cevap"
+   "https://www.haber7.com/siyaset/haber/3688186-mahkemedeki-sozleri-soruldu-kilicdaroglundan-ekrem-imamogluna-cevap",
+   "https://spor.haber7.com/galatasaray/haber/3688195-fenerbahcenin-milli-futbolcusu-adim-adim-galatasaraya-haber-bekliyor",
+   "https://www.haber7.com/ulkede-bugun/haber/3688196-ekmek-parasi-icin-geldigi-sehirde-yuzde-100-engelli-kaldi-ihmal-iddiasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/susuz-yaz-5-bolum-fragmani-izle-soluksuz-izliyorum-130100609775"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/italya-aciklarinda-gocmen-botu-kayaliklara-carpti-olu-sayisi-19a-yukseldi-1111139459.html",
    "https://anlatilaninotesi.com.tr/20261219/bati-basini-zalujniy-ilk-firsatta-zelenskiye-meydan-okumaya-hazirlaniyor-1111139671.html",
    "https://anlatilaninotesi.com.tr/20261219/nato-yetkilisinden-buyuk-sirketlere-savasa-hazirlanin-cagrisi-1111139849.html",
    "https://anlatilaninotesi.com.tr/20261219/buyukelci-versinin-karlov-cinayeti-davasini-takip-etmeyi-surdurecegiz-1111139985.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/rusya-disisleri-moskova-bdtiran-formatinin-olusturulmasi-fikrini-degerlendiriyor-1111286025.html",
    "https://anlatilaninotesi.com.tr/20261226/yunan-savunma-bakani-dendias-turkiyeye-uzattigimiz-dostluk-elinin-2027de-sicak-bir-karsilik-1111286155.html",
    "https://anlatilaninotesi.com.tr/20261226/aralik-ayinda-artan-yorgunlugun-nedenleri-aciklandi-gun-isigi-ve-birikmis-stres-etkili-1111286294.html",
-   "https://anlatilaninotesi.com.tr/20261226/irandan-iraka-abd-mesaji-onlara-guvenmek-kritik-anlarda-yikilan-kagittan-bir-duvara-yaslanmak-gibi-1111286825.html"
+   "https://anlatilaninotesi.com.tr/20261226/irandan-iraka-abd-mesaji-onlara-guvenmek-kritik-anlarda-yikilan-kagittan-bir-duvara-yaslanmak-gibi-1111286825.html",
+   "https://anlatilaninotesi.com.tr/20261226/ukrayna-basini-yaklasik-400-bin-kisi-seferberlikten-muafiyet-hakkini-kaybedebilir-1111287267.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "ak parti genel başkan yardımcısı ayan fon üzerine gidilmiyoru asla kabul etmiyorum",
-  "kuzey makedonyaya 2 milyar dolarlık dev yatırım bakan bolat açıkladı",
-  "kanadadan vatandaşlarına nakit para çağrısı 72 saatlik ihtiyaçlarınızı karşılayacak kadar bulundurun",
   "emekli zammında hesap değişti ne kadar ne zaman ödenecek",
   "rus güçleri kremençugda ukrayna askeri teçhizatının nakliyesi için kullanılan bir köprüyü vurdu",
   "abdde aracı yanan şahsın alevlere aldırmayarak çantasını aldığı anlar viral oldu",
@@ -4441,6 +4438,9 @@
   "eski takasbank genel müdürü yunus arıncı tahliye edildi",
   "irandan iraka abd mesajı onlara güvenmek kritik anlarda yıkılan kağıttan bir duvara yaslanmak gibi",
   "mahkemedeki sözleri soruldu kılıçdaroğlundan ekrem imamoğluna cevap",
-  "fenerbahçenin milli futbolcusu adım adım galatasaraya haber bekliyor"
+  "fenerbahçenin milli futbolcusu adım adım galatasaraya haber bekliyor",
+  "ekmek parası için geldiği şehirde yüzde 100 engelli kaldı ihmal iddiası",
+  "madde bağımlılığında yeni dönem çevresine zarar verenler rızasız tedavi edilecek",
+  "ukrayna basını yaklaşık 400 bin kişi seferberlikten muafiyet hakkını kaybedebilir"
  ]
 }
