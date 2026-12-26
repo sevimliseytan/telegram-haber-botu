@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687653-merkez-bankasi-rezervleri-1433-milyar-dolar-oldu",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687655-gaziantep-fkden-turkiye-kupasinda-govde-gosterisi",
    "https://spor.haber7.com/trabzonspor/haber/3687654-son-dakika-trabzonspor-richarlison-bombasini-patlatti-iste-maliyeti-ve-maasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687656-yerli-mango-icin-katma-degerli-ihracat-firsati",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3688110-15-nisan-2027-yeni-israil-hukumetinden-gazze-icin-son-tarih",
    "https://www.haber7.com/guncel/haber/3688111-icisleri-bakanligi-duyurdu-sergey-magin-antalyada-yakalandi",
    "https://www.haber7.com/guncel/haber/3688112-afyonkarahisarda-kamyonlar-carpisti-1-olu-1-yarali",
-   "https://www.haber7.com/guncel/haber/3688113-27-dev-restoran-ve-kahve-zincirine-sorusturma-burger-king-dominos-starbucks"
+   "https://www.haber7.com/guncel/haber/3688113-27-dev-restoran-ve-kahve-zincirine-sorusturma-burger-king-dominos-starbucks",
+   "https://www.haber7.com/otomobil/haber/3688104-2-efsane-otomobil-tarih-oluyor-2027de-sona-eriyor-artik-uretilmeyecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/ozcan-deniz-in-ifadesi-ortaya-cikti-7-8-tane-gayrimenkul-ve-130100607708",
    "https://www.mynet.com/magazin/burcu-ozberk-in-ifadesi-ortaya-cikti-aylik-gelirini-acikladi-130100607711",
    "https://www.mynet.com/magazin/deniz-cakir-in-ifadesi-ortaya-cikti-aylik-gelirini-acikladi-130100607714",
    "https://www.mynet.com/magazin/nihat-dogan-ile-umit-ozat-birbirine-girdi-tiktok-ta-3-kurus-icin-130100607717",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-153-bolum-fragmani-izle-izlerken-sinir-krizi-gecirdim-130100609742",
    "https://www.mynet.com/magazin/kylie-jenner-in-eski-aracindan-kocaelispor-cikti-telefon-listesindeki-isim-gundem-oldu-130100609745",
    "https://www.mynet.com/magazin/canli-yayinda-fantezilerini-anlatti-muge-anli-ne-diyecegini-bilemedi-yayinda-cikmadi-dimi-130100609751",
-   "https://www.mynet.com/magazin/icardi-bebek-mujdesi-vermisti-wanda-nara-yuzuk-takti-130100609754"
+   "https://www.mynet.com/magazin/icardi-bebek-mujdesi-vermisti-wanda-nara-yuzuk-takti-130100609754",
+   "https://www.mynet.com/magazin/aylardir-fizik-tedavi-goruyordu-ibrahim-tatlises-in-son-hali-ortaya-cikti-130100609757"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261219/2-istanbulda-yeni-metro-hatti-bugun-aciliyor-13-kilometrelik-yol-21-dakika-surecek-1111133029.html",
@@ -2942,11 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "başına talih kuşu kondu çöpe atmadı 500 milyon tlyi cebe indirdi",
-  "son dakika asgari ücrette 3 toplantı bugün 1630da yapılacak",
-  "asgari ücrette 3üncü toplantının saati belli oldu",
-  "rusya harekatı devam ediyor rus birlikleri iki yerleşimi daha kontrol altına aldı",
-  "vincenzo italiano gönülleri fethetti",
   "hristodulidisin askeri şovu rumları bile güldürdü maverick kostümlü küçük mareşal",
   "iletişim başkanı duran sarıkamış şehitlerini andı",
   "atmden eft ve fast işlemi yapacaklar dikkat işte 2027 ücretleri",
@@ -4441,6 +4436,11 @@
   "afyonkarahisarda kamyonlar çarpıştı 1 ölü 1 yaralı",
   "rusya dışişleri almanyanın ukraynaya istihbarat sağlamasına karşılık verilecek",
   "27 dev restoran ve kahve zincirine soruşturma burger king dominos starbucks",
-  "rekabet kurumu 27 restoran hakkında soruşturma başlattı"
+  "rekabet kurumu 27 restoran hakkında soruşturma başlattı",
+  "2 efsane otomobil tarih oluyor 2027de sona eriyor artık üretilmeyecek",
+  "gkrydeki ingiliz üssünde binlerce dönüm türk arazisinin tapusu ortaya çıktı",
+  "türkiyenin en eskilerinden biri 100 yıllık arşivi bırakacak adam bulamıyor",
+  "hürmüz boğazında 4 petrol tankeri deniz mayınlarına çarptı",
+  "aylardır fizik tedavi görüyordu ibrahim tatlısesin son hali ortaya çıktı"
  ]
 }
