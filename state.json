@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687626-bakan-ersoy-akifi-anlamak-bir-milletin-hangi-degerlerle-ayakta-kaldigini-anlamaktir",
-   "https://www.haber7.com/guncel/haber/3687625-baskan-erdogan-aliyevle-gorustu",
-   "https://spor.haber7.com/spor/haber/3687627-ronaldo-super-kupa-sonrasi-merih-demirali-teselli-etti",
-   "https://www.haber7.com/3sayfa/haber/3687628-tokatta-79-kacak-gocmen-yakalandi",
-   "https://www.haber7.com/guncel/haber/3687625-baskan-erdogan-aliyevle-gorustu-liderlerden-mesaj-tripp-girisimi-yeni-bir-boyut-kazandi",
    "https://spor.haber7.com/besiktas/haber/3687629-dort-buyukler-pesindeydi-arda-okan-kurtulanin-tercihi-belli-oldu",
    "https://www.haber7.com/egitim/haber/3687630-mebden-dinleme-ve-konusma-sinavlari-icin-yeni-kilavuz",
    "https://www.haber7.com/3sayfa/haber/3687632-izmirde-cop-kamyonunun-carptigi-kadin-hayatini-kaybetti",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3688072-konak-meydaninda-tarihi-gun-cumhurbaskani-erdogan-izmirde-mujdeleri-siralayacak",
    "https://www.haber7.com/yasam/haber/3688076-suruculer-dikkat-10-gun-kurali-geliyor-zorunlu-oldu-2-yil-icinde",
    "https://spor.haber7.com/fenerbahce/haber/3688077-henuz-22-yasinda-benficanin-38-milyon-euroluk-yildizi-fenerbahceye-onerildi",
-   "https://www.haber7.com/guncel/haber/3688078-maziden-atiye-koklerden-goklere"
+   "https://www.haber7.com/guncel/haber/3688078-maziden-atiye-koklerden-goklere",
+   "https://www.haber7.com/ulkede-bugun/haber/3688079-kar-kalinliginin-yarim-metreyi-buldugu-bolgede-500-kisiye-saglik-hizmeti-veriyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688080-avrupaya-made-in-turkiye-resti-turkiyesiz-rekabet-mumkun-degil",
+   "https://www.haber7.com/guncel/haber/3688082-kurtaricidaki-otomobil-yola-dustu-fark-etmeyen-surucu-yoluna-devam-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688081-cinden-abdye-yasa-misillemesi-ticaret-savaslari-hiz-kazandi",
+   "https://www.haber7.com/guncel/haber/3688083-izmire-mujde-resmi-gazetede-yayimlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2942,7 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "bakan şimşekten önemli açıklamalar",
   "ortaokul lise ve üniversitelilere büyük fırsat spk ödüllü yarışma düzenliyor",
   "ketebe dünyaca ünlü filozof byungchul hanı istanbulda okurlarıyla buluşturdu",
   "gündem olan 63 milyonluk doblo pahalıya patladı 3 milyon ceza kesildi",
@@ -4441,6 +4440,7 @@
   "kar kalınlığının yarım metreyi bulduğu bölgede 500 kişiye sağlık hizmeti veriyor",
   "avrupaya made in türkiye resti türkiyesiz rekabet mümkün değil",
   "kurtarıcıdaki otomobil yola düştü fark etmeyen sürücü yoluna devam etti",
-  "çinden abdye yasa misillemesi ticaret savaşları hız kazandı"
+  "çinden abdye yasa misillemesi ticaret savaşları hız kazandı",
+  "izmire müjde resmi gazetede yayımlandı"
  ]
 }
