@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/birinci-lig/haber/3687707-1-lig-ekibi-kayserisporda-sok-gelisme-istifa-etti",
    "https://www.haber7.com/3sayfa/haber/3687708-yakit-deposunda-462-litre-sivi-metamfetamin-ele-gecirildi-4-gozalti",
    "https://www.haber7.com/dunya/haber/3687709-abd-secmeninden-yapay-zekaya-ret",
    "https://www.haber7.com/siyaset/haber/3687711-ak-partiden-kilicdarogluna-sert-tepki-iftiralar-kabul-edilemez",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3688154-kadin-basketbolunda-dev-derbi-kupa-sahibini-bulacak",
    "https://www.haber7.com/dunya/haber/3688155-arap-medyasinda-kaan-ruzgari-biz-kriz-uretirken-turkiye-gelecegi-insa-ediyor",
    "https://www.haber7.com/teknoloji/haber/3688156-bill-gatesten-dunyaya-uyari-insanligin-karsilastigi-en-tehlikeli-teknoloji",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688157-dhmi-turkiye-genelinde-82-personel-alimi-yapacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688157-dhmi-turkiye-genelinde-82-personel-alimi-yapacak",
+   "https://www.haber7.com/siyaset/haber/3688158-skandalda-yeni-detay-paralari-kulce-altina-cevirip-zirhli-araclarla-tasimislar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/baran-bolukbasi-kararini-verdi-ekrana-donuyor-130100609763"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/rus-birlikleri-zaporojye-bolgesinde-kusatma-altina-alinan-ukraynali-askerlerin-cikis-yollarini-1111136607.html",
    "https://anlatilaninotesi.com.tr/20261219/yikanmaya-gonderilen-halidan-330-gram-altin-cikti-bulan-calisan-odullendirildi-1111136913.html",
    "https://anlatilaninotesi.com.tr/20261219/arda-turana-hakeme-yonelik-sozleri-nedeniyle-men-ve-para-cezasi-1111137057.html",
    "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/ankaralilar-dikkat-yarin-bazi-yollar-trafige-kapatilacak-1111278903.html",
    "https://anlatilaninotesi.com.tr/20261226/tapu-sahibi-binlerce-kisiyi-ilgilendiriyor-orman-arazileriyle-ilgili-yeni-duzenleme--1111279685.html",
    "https://anlatilaninotesi.com.tr/20261226/ryabkov-avrupadaki-savas-yanlilari-ukrayna-muzakerelerini-cikmaza-suruklemeye-calisiyor-1111279917.html",
-   "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-izmiri-aklimizdan-da-kalbimizde-de-cikarmadik-1111280038.html"
+   "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-izmiri-aklimizdan-da-kalbimizde-de-cikarmadik-1111280038.html",
+   "https://anlatilaninotesi.com.tr/20261226/guney-kore-nukleer-enerjili-denizalti-insa-surecini-baslatti-1111280574.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "meb 2inci ortak yazılı sınav tarihlerini açıkladı",
-  "erdoğanı hedef alan özele ak partiden sert yanıt siyasi acizlik",
-  "eisenkot ve trump görüşmesinde türkiye detayı israil ne talep edecek",
   "türkiyenin uçuş ağı 357 noktaya çıktı",
   "abdnin sicili kabarık hedefinde olan devlet başkanlarını ve daha önce kaçırdıkları",
   "rusya mahkemesinden googlea 76 milyon rublelik ceza",
@@ -4441,6 +4438,9 @@
   "arap medyasında kaan rüzgarı biz kriz üretirken türkiye geleceği inşa ediyor",
   "cumhurbaşkanı erdoğan izmiri aklımızdan da kalbimizde de çıkarmadık",
   "bill gatesten dünyaya uyarı insanlığın karşılaştığı en tehlikeli teknoloji",
-  "dhmi türkiye genelinde 82 personel alımı yapacak"
+  "dhmi türkiye genelinde 82 personel alımı yapacak",
+  "skandalda yeni detay paraları külçe altına çevirip zırhlı araçlarla taşımışlar",
+  "işgalin bahanesini buldular israil gözünü mısıra dikti",
+  "güney kore nükleer enerjili denizaltı inşa sürecini başlattı"
  ]
 }
