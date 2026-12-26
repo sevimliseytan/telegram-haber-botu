@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687713-7-e-ticaret-zirvesi-istanbulda-sektoru-bir-araya-getirdi",
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687715-trabzonspor-sebat-genclik-spor-ilk-11ler-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3687714-yerli-mango-icin-katma-degerli-ihracat-firsati",
    "https://spor.haber7.com/trabzonspor/haber/3687716-trabzonsporda-surpriz-ayrilik-suudi-arabistana-gidiyor",
    "https://spor.haber7.com/fenerbahce/haber/3687717-ayrilik-resmilesti-fenerbahce-istifayi-kapa-bildirdi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3688160-s-400lerin-sevkiyat-sureci-basladi-iste-gidecegi-ulke",
    "https://www.haber7.com/yasam/haber/3686738-basina-talih-kusu-kondu-500-milyon-tlyi-cebe-indirdi-cope-atmayip",
    "https://www.haber7.com/guncel/haber/3688161-karlov-suikastinin-gerekceli-kararinda-feto-bulgusu-mite-yonelik-hain-plan-dosyada",
-   "https://www.haber7.com/guncel/haber/3688162-galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi"
+   "https://www.haber7.com/guncel/haber/3688162-galata-koprusundeki-yuruyus-icin-hazirlanan-gazzede-bir-cicek-sarkisi-yayimlandi",
+   "https://www.haber7.com/guncel/haber/3688072-konak-meydaninda-tarihi-gun-cumhurbaskani-erdogandan-izmire-mujdeler",
+   "https://www.haber7.com/guncel/haber/3688163-seker-hastasi-dostu-icin-uretti-dunya-liderlerinin-sofrasina-kadar-uzandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/baran-bolukbasi-kararini-verdi-ekrana-donuyor-130100609763"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/yikanmaya-gonderilen-halidan-330-gram-altin-cikti-bulan-calisan-odullendirildi-1111136913.html",
    "https://anlatilaninotesi.com.tr/20261219/arda-turana-hakeme-yonelik-sozleri-nedeniyle-men-ve-para-cezasi-1111137057.html",
    "https://anlatilaninotesi.com.tr/20261219/istanbulda-tem-otoyolunun-edirne-yonu-gece-trafige-kapatilacak-1111137182.html",
    "https://anlatilaninotesi.com.tr/20261219/suikasta-ugrayan-rus-buyukelci-karlov-anildi-1111137311.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/tapu-sahibi-binlerce-kisiyi-ilgilendiriyor-orman-arazileriyle-ilgili-yeni-duzenleme--1111279685.html",
    "https://anlatilaninotesi.com.tr/20261226/ryabkov-avrupadaki-savas-yanlilari-ukrayna-muzakerelerini-cikmaza-suruklemeye-calisiyor-1111279917.html",
    "https://anlatilaninotesi.com.tr/20261226/cumhurbaskani-erdogan-izmiri-aklimizdan-da-kalbimizde-de-cikarmadik-1111280038.html",
-   "https://anlatilaninotesi.com.tr/20261226/guney-kore-nukleer-enerjili-denizalti-insa-surecini-baslatti-1111280574.html"
+   "https://anlatilaninotesi.com.tr/20261226/guney-kore-nukleer-enerjili-denizalti-insa-surecini-baslatti-1111280574.html",
+   "https://anlatilaninotesi.com.tr/20261226/ask-icin-masanin-altina-giriyor-para-icin-kapidan-tarcin-ufluyorlar-iste-birbirinden-ilginc-yilbasi-1111193231.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,7 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "abdye adil rekabet çağrısı abden çifte standart türkiye sorusu rahatsız etti",
   "son dakika istanbulda 2 lav silahı ve çok sayıda el bombası ele geçirildi",
   "galatasarayın kupada rakibi muşspor",
   "telekulak krizinde yeni perdemiçotakis köşeye sıkıştı aralarında beş bakan var",
@@ -4441,6 +4440,7 @@
   "başına talih kuşu kondu 500 milyon tlyi cebe indirdi çöpe atmayıp",
   "karlov suikastının gerekçeli kararında fetö bulgusu mite yönelik hain plan dosyada",
   "galata köprüsündeki yürüyüş için hazırlanan gazzede bir çiçek şarkısı yayımlandı",
-  "şeker hastası dostu için üretti dünya liderlerinin sofrasına kadar uzandı"
+  "şeker hastası dostu için üretti dünya liderlerinin sofrasına kadar uzandı",
+  "aşk için masanın altına giriyor para için kapıdan tarçın üflüyorlar işte birbirinden ilginç yılbaşı ritüelleri"
  ]
 }
