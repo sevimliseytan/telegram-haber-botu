@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/egitim/haber/3687630-mebden-dinleme-ve-konusma-sinavlari-icin-yeni-kilavuz",
    "https://www.haber7.com/3sayfa/haber/3687632-izmirde-cop-kamyonunun-carptigi-kadin-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3687631-evinde-bazaya-sikismis-cesedi-bulunmustu-gercek-ortaya-cikti",
    "https://www.haber7.com/dunya/haber/3687633-orta-doguda-2026-savas-diplomatik-kirilmalar-ve-derinlesen-insani-krizlerle-gecti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3688082-kurtaricidaki-otomobil-yola-dustu-fark-etmeyen-surucu-yoluna-devam-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688081-cinden-abdye-yasa-misillemesi-ticaret-savaslari-hiz-kazandi",
    "https://www.haber7.com/guncel/haber/3688083-izmire-mujde-resmi-gazetede-yayimlandi",
-   "https://www.haber7.com/guncel/haber/3688084-hatayda-500-bin-tllik-vurgun-polisin-21-saatlik-kamera-incelemesiyle-yakalandi"
+   "https://www.haber7.com/guncel/haber/3688084-hatayda-500-bin-tllik-vurgun-polisin-21-saatlik-kamera-incelemesiyle-yakalandi",
+   "https://www.haber7.com/guncel/haber/3688083-resmi-gazetede-yayimlandi-kritik-ziyaret-oncesi-buyuk-mujde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kylie-jenner-in-eski-aracindan-kocaelispor-cikti-telefon-listesindeki-isim-gundem-oldu-130100609745"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/fransiz-sunucu-zelenskiynin-paris-ziyaretlerini-bankaya-gitmeye-benzetti-1111131107.html",
    "https://anlatilaninotesi.com.tr/20261219/acun-ilicalinin-hull-citysine-kredi-sorusturmasi-1111131215.html",
    "https://anlatilaninotesi.com.tr/20261219/ticaret-bakani-bolat-avrupada-250-bin-istihdamin-kaybolacagini-kendilerine-anlattik-1111131554.html",
    "https://anlatilaninotesi.com.tr/20261219/trump-abd-askerlerini-guney-koreden-cekmekle-tehdit-etti-1111132067.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/endonezyada-55-buyuklugunde-deprem-meydana-geldi-1111274891.html",
    "https://anlatilaninotesi.com.tr/20261226/izmirde-kentsel-donusum-hibe-kredi-ve-tahliye-desteginin-ayrintilari-belli-oldu-1111275030.html",
    "https://anlatilaninotesi.com.tr/20261226/meteoroloji-duyurdu-2-il-icin-kuvvetli-yagis-bircok-bolge-icin-saganak-uyarisi-1111275411.html",
-   "https://anlatilaninotesi.com.tr/20261226/sosyal-medyada-en-cok-tartisilanlar-brain-stacking-nedir-beyin-gucunu-artiriyor-mu-nasil-1111264359.html"
+   "https://anlatilaninotesi.com.tr/20261226/sosyal-medyada-en-cok-tartisilanlar-brain-stacking-nedir-beyin-gucunu-artiriyor-mu-nasil-1111264359.html",
+   "https://anlatilaninotesi.com.tr/20261226/abd-savas-gemisi-kuba-aciklarinda-goruntulendi-1111276005.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "ketebe dünyaca ünlü filozof byungchul hanı istanbulda okurlarıyla buluşturdu",
-  "gündem olan 63 milyonluk doblo pahalıya patladı 3 milyon ceza kesildi",
-  "türkiye gümrük birliğinden çıkıp serbest ticaret anlaşmaları yapmalı",
   "şener üşümezsoydan istanbul depremi açıklaması giyotine gitmeye hazırım",
   "israil basını isyanda türk şirketlere kaptırdık",
   "beşiktaşlı ouattaradan filistin mesajı bu siyaset değil insanlık meselesi",
@@ -4441,6 +4438,9 @@
   "kurtarıcıdaki otomobil yola düştü fark etmeyen sürücü yoluna devam etti",
   "çinden abdye yasa misillemesi ticaret savaşları hız kazandı",
   "izmire müjde resmi gazetede yayımlandı",
-  "hatayda 500 bin tllik vurgun polisin 21 saatlik kamera incelemesiyle yakalandı"
+  "hatayda 500 bin tllik vurgun polisin 21 saatlik kamera incelemesiyle yakalandı",
+  "resmi gazetede yayımlandı kritik ziyaret öncesi büyük müjde",
+  "beşiktaş savunmaya brezilyadan takviye yapıyor maliyeti cazip",
+  "abd savaş gemisi küba açıklarında görüntülendi"
  ]
 }
