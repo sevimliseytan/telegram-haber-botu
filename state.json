@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687640-salgin-turkiyeye-de-yayiliyor-uzmanlardan-uyari-ustune-uyari-ilk-4-gune-dikkat",
-   "https://www.haber7.com/dunya/haber/3687641-romanya-yeniden-ankaranin-kapisini-caldi-ikincisini-de-istiyorlar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687642-suruculer-icin-geri-sayim-basladi-16-malzemelik-zorunlu-liste-aciklandi",
    "https://spor.haber7.com/fenerbahce/haber/3687643-italyan-devleri-fenerbahcenin-yildizi-icin-kapisiyorlar",
    "https://spor.haber7.com/galatasaray/haber/3687644-galatasarayda-beklenmedik-ayrilik-yonetim-kurulu-uyesi-istifa-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3687645-motokuryelerin-paket-basi-ucretlerine-zam-istanbulda-yeni-tarifeler-aciklandi",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688094-altin-fiyatlari-kritik-seviyede-iste-guncel-rakamlar",
    "https://www.haber7.com/dunya/haber/3688095-tehditler-sonrasi-sicak-gelisme-korkulan-oldu-savas-gemisi-yola-cikti",
    "https://www.haber7.com/guncel/haber/3688097-avrupada-yasayan-musluman-nufusu-aciklandi-hangi-ulke-kac-milyon-kardesimiz-var",
-   "https://www.haber7.com/guncel/haber/3688099-nesilden-nesile-aktarilan-80-yillik-meslek-basarilarinin-sirri-dort-kelimede-sakli"
+   "https://www.haber7.com/guncel/haber/3688099-nesilden-nesile-aktarilan-80-yillik-meslek-basarilarinin-sirri-dort-kelimede-sakli",
+   "https://www.haber7.com/medya/haber/3688098-kanal-7ye-gozlerinle-basladi-dizisi-geliyor-ekrana-damga-vuracak",
+   "https://spor.haber7.com/galatasaray/haber/3688100-galatasarayda-iki-oyuncuyla-yollar-ayriliyor-sozlesme-feshini-kabul-etti",
+   "https://www.haber7.com/guncel/haber/3688101-bartindaki-maden-faciasinda-aci-haber-1-kisi-daha-yasamini-yitirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/canli-yayinda-fantezilerini-anlatti-muge-anli-ne-diyecegini-bilemedi-yayinda-cikmadi-dimi-130100609751"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/acun-ilicalinin-hull-citysine-kredi-sorusturmasi-1111131215.html",
    "https://anlatilaninotesi.com.tr/20261219/ticaret-bakani-bolat-avrupada-250-bin-istihdamin-kaybolacagini-kendilerine-anlattik-1111131554.html",
    "https://anlatilaninotesi.com.tr/20261219/trump-abd-askerlerini-guney-koreden-cekmekle-tehdit-etti-1111132067.html",
    "https://anlatilaninotesi.com.tr/20261219/seccade-yakma-goruntuleri-gundem-olmustu-supheli-gozaltinda-1111132422.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/izmirde-kentsel-donusum-hibe-kredi-ve-tahliye-desteginin-ayrintilari-belli-oldu-1111275030.html",
    "https://anlatilaninotesi.com.tr/20261226/meteoroloji-duyurdu-2-il-icin-kuvvetli-yagis-bircok-bolge-icin-saganak-uyarisi-1111275411.html",
    "https://anlatilaninotesi.com.tr/20261226/sosyal-medyada-en-cok-tartisilanlar-brain-stacking-nedir-beyin-gucunu-artiriyor-mu-nasil-1111264359.html",
-   "https://anlatilaninotesi.com.tr/20261226/abd-savas-gemisi-kuba-aciklarinda-goruntulendi-1111276005.html"
+   "https://anlatilaninotesi.com.tr/20261226/abd-savas-gemisi-kuba-aciklarinda-goruntulendi-1111276005.html",
+   "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi--kievdeki-darnitskaya-termik-santrali-vuruldu-1111276312.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "dünyanın en büyük üçüncü kütüphanesi ankarada ziyaretçi sayısı 11 milyonu aştı",
-  "en uzun gece karakoç şiirleriyle taçlandı",
   "bakan şimşek 2027de enflasyondaki düşüşün hız kazanmasını bekliyoruz",
   "aym başkanı inceden ilk mesaj bireysel başvuru sistemini açık işler ve erişilebilir tutmak önceliklerimiz arasında",
   "trabzonspor 218 gün sonra ilki yaşadı",
@@ -4441,6 +4439,8 @@
   "avrupada yaşayan müslüman nüfusu açıklandı hangi ülke kaç milyon kardeşimiz var",
   "nesilden nesile aktarılan 80 yıllık meslek başarılarının sırrı dört kelimede saklı",
   "kanal 7ye gözlerinle başladı dizisi geliyor ekrana damga vuracak",
-  "galatasarayda iki oyuncuyla yollar ayrılıyor sözleşme feshini kabul etti"
+  "galatasarayda iki oyuncuyla yollar ayrılıyor sözleşme feshini kabul etti",
+  "bartındaki maden faciasında acı haber 1 kişi daha yaşamını yitirdi",
+  "rusya savunma bakanlığı kievdeki darnitskaya termik santrali vuruldu"
  ]
 }
