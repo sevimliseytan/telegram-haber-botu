@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/turkiye-kupasi/haber/3687763-turkiye-kupasinda-son-16ya-kalan-takimlar-belli-oldu",
    "https://spor.haber7.com/besiktas/haber/3687765-italianodan-5-0-sonrasi-transfer-mujdesi",
    "https://www.haber7.com/dunya/haber/3687766-trump-resmen-ilan-etti-abd-bir-ulkeye-daha-saldirabilir-tarih-verildi",
    "https://spor.haber7.com/besiktas/haber/3687750-besiktastan-anlamli-pankart-1-ocakta-filistin-icin-galatadayiz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/kitap/haber/3688203-ekranlara-teslim-edilen-cocuklara-dikkat-meryem-hilyeden-dijital-cagda-anneligim",
    "https://www.haber7.com/guncel/haber/3688204-bakan-gurlek-hakim-ve-savci-atamalarinda-hedef-sure-ve-mesleki-basari-temel-kriter",
    "https://www.haber7.com/kitap/haber/3688205-kadir-altindan-192-sayfalik-yeni-siir-kitabi-hikmetuz-zeheb-okurla-bulustu",
-   "https://www.haber7.com/dunya/haber/3688206-baskent-riyada-fuze-saldirisi-olu-ve-cok-sayida-yarali-var"
+   "https://www.haber7.com/dunya/haber/3688206-baskent-riyada-fuze-saldirisi-olu-ve-cok-sayida-yarali-var",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688207-erdogandan-izmirde-onemli-aciklamalar-ihracatta-288-milyar-dolarla-rekor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/susuz-yaz-5-bolum-fragmani-izle-soluksuz-izliyorum-130100609775"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261219/nato-yetkilisinden-buyuk-sirketlere-savasa-hazirlanin-cagrisi-1111139849.html",
    "https://anlatilaninotesi.com.tr/20261219/buyukelci-versinin-karlov-cinayeti-davasini-takip-etmeyi-surdurecegiz-1111139985.html",
    "https://anlatilaninotesi.com.tr/20261219/bilim-insanlari-zaman-algisini-etkileyen-beyin-kimyasalini-belirledi-1111140138.html",
    "https://anlatilaninotesi.com.tr/20261219/cinde-11-yil-sonra-ilk-mers-vakalari-goruldu-1-kisi-hayatini-kaybetti-1111140347.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/aralik-ayinda-artan-yorgunlugun-nedenleri-aciklandi-gun-isigi-ve-birikmis-stres-etkili-1111286294.html",
    "https://anlatilaninotesi.com.tr/20261226/irandan-iraka-abd-mesaji-onlara-guvenmek-kritik-anlarda-yikilan-kagittan-bir-duvara-yaslanmak-gibi-1111286825.html",
    "https://anlatilaninotesi.com.tr/20261226/ukrayna-basini-yaklasik-400-bin-kisi-seferberlikten-muafiyet-hakkini-kaybedebilir-1111287267.html",
-   "https://anlatilaninotesi.com.tr/20261226/mitten-yasa-disi-odeme-hizmeti-sunan-internet-sitelerine-operasyon-dolandiricilik-gelirlerini-1111287841.html"
+   "https://anlatilaninotesi.com.tr/20261226/mitten-yasa-disi-odeme-hizmeti-sunan-internet-sitelerine-operasyon-dolandiricilik-gelirlerini-1111287841.html",
+   "https://anlatilaninotesi.com.tr/20261226/rusya-savunma-bakanligi-ukraynada-savunma-sanayisi-tesisi-ve-trafo-merkezi-vuruldu-1111288066.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,11 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "remzi çayır çok konuşulan kurultay görüntülerini anlattı haberim yoktu",
-  "kurtulmuş azerbaycanın ankara büyükelçisi slanovu kabul etti",
-  "türkiye ile balkanlar arasında yeni ticaret hamlesi kobiler için yeni fırsatlar masada",
-  "tbmm başkanı kurtulmuş sarıkamış şehitlerini andı",
-  "selçuksportsun sahibi selçuk yılmaz için istenen ceza belli oldu",
   "sağlıkta yeni dönem başlıyor bakan memişoğlu dünyaya ihraç edilecek modeli açıkladı",
   "ak partili inandan özele sert yanıt iftira atma beni git izmirdeki başkanlarına sor",
   "fenerbahçeerzincanspor ilk 11ler belli oldu",
@@ -4441,6 +4436,11 @@
   "kadir altından 192 sayfalık yeni şiir kitabı hikmetüz zeheb okurla buluştu",
   "başkent riyada füze saldırısı ölü ve çok sayıda yaralı var",
   "cumhurbaşkanı erdoğan izmir iş dünyası toplantısında konuşuyor",
-  "mitten yasa dışı ödeme hizmeti sunan internet sitelerine operasyon dolandırıcılık gelirlerini aktarıyorlardı"
+  "mitten yasa dışı ödeme hizmeti sunan internet sitelerine operasyon dolandırıcılık gelirlerini aktarıyorlardı",
+  "erdoğandan izmirde önemli açıklamalar ihracatta 288 milyar dolarla rekor",
+  "karabükte köpek sürüsünden kaçan karaca sığındığı camide telef oldu",
+  "gazzeye ve mazlumlara ağıt yaşamın kıyısında raflardaki yerini aldı",
+  "polonya savaş uçakları rus uçağını önledi",
+  "rusya savunma bakanlığı ukraynada savunma sanayisi tesisi ve trafo merkezi vuruldu"
  ]
 }
