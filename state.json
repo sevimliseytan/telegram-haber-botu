@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687645-motokuryelerin-paket-basi-ucretlerine-zam-istanbulda-yeni-tarifeler-aciklandi",
    "https://www.haber7.com/guncel/haber/3687646-ucak-yolculugu-yapacaklar-dikkat-resmen-yasaklandi-1-ocakta-yururluge-girecek",
    "https://www.haber7.com/guncel/haber/3687647-milgem-firkateynlerinin-beyni-havelsana-emanet",
    "https://spor.haber7.com/diger-branslar/haber/3687648-25-yillik-kariyerini-birakti-rallide-tarih-yazdi-ust-uste-iki-kez-sampiyon-oldu",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3688100-galatasarayda-iki-oyuncuyla-yollar-ayriliyor-sozlesme-feshini-kabul-etti",
    "https://www.haber7.com/guncel/haber/3688101-bartindaki-maden-faciasinda-aci-haber-1-kisi-daha-yasamini-yitirdi",
    "https://www.haber7.com/3sayfa/haber/3688102-bartinda-maden-ocagindaki-parlamada-olu-sayisi-5e-yukseldi",
-   "https://www.haber7.com/seyahat/haber/3688103-adananin-binlerce-yillik-tarihi-yeniden-gun-yuzune-cikiyor"
+   "https://www.haber7.com/seyahat/haber/3688103-adananin-binlerce-yillik-tarihi-yeniden-gun-yuzune-cikiyor",
+   "https://spor.haber7.com/basketbol/haber/3688105-76ers-deplasmanda-lakersi-devirdi-adem-bonadan-4-sayi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/uyusturucu-operasyonunda-ceylan-kaya-tutuklandi-iste-serbest-kalan-isimler-130100607705",
    "https://www.mynet.com/magazin/ozcan-deniz-in-ifadesi-ortaya-cikti-7-8-tane-gayrimenkul-ve-130100607708",
    "https://www.mynet.com/magazin/burcu-ozberk-in-ifadesi-ortaya-cikti-aylik-gelirini-acikladi-130100607711",
    "https://www.mynet.com/magazin/deniz-cakir-in-ifadesi-ortaya-cikti-aylik-gelirini-acikladi-130100607714",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/kadir-inanir-in-vasiyetine-12-mirascidan-dava-aralarinda-soner-arica-da-var-130100609739",
    "https://www.mynet.com/magazin/kizilcik-serbeti-153-bolum-fragmani-izle-izlerken-sinir-krizi-gecirdim-130100609742",
    "https://www.mynet.com/magazin/kylie-jenner-in-eski-aracindan-kocaelispor-cikti-telefon-listesindeki-isim-gundem-oldu-130100609745",
-   "https://www.mynet.com/magazin/canli-yayinda-fantezilerini-anlatti-muge-anli-ne-diyecegini-bilemedi-yayinda-cikmadi-dimi-130100609751"
+   "https://www.mynet.com/magazin/canli-yayinda-fantezilerini-anlatti-muge-anli-ne-diyecegini-bilemedi-yayinda-cikmadi-dimi-130100609751",
+   "https://www.mynet.com/magazin/icardi-bebek-mujdesi-vermisti-wanda-nara-yuzuk-takti-130100609754"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261219/trump-abd-askerlerini-guney-koreden-cekmekle-tehdit-etti-1111132067.html",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "bilmezler ki kalbimdesinde düğünü bozacak plan nasıl sonuçlanacak",
-  "somer sivrioğlu bursada fabrika kurdu üretime başladı",
   "mahkeme salonu tanığın evine taşındı hakim dahil herkes tanık evine gitti",
   "gelinde irem kurtulabilecek mi yere düşüp fenalaşıyor",
   "ceyhan belediyesinde seçim yeni başkan belli oldu",
@@ -4441,6 +4439,8 @@
   "rusya savunma bakanlığı kievdeki darnitskaya termik santrali vuruldu",
   "bartında maden ocağındaki parlamada ölü sayısı 5e yükseldi",
   "adananın binlerce yıllık tarihi yeniden gün yüzüne çıkıyor",
-  "uzayda bir ilk 64 ışık yılı uzaktaki gezegenden doğrudan radyo sinyali alındı"
+  "uzayda bir ilk 64 ışık yılı uzaktaki gezegenden doğrudan radyo sinyali alındı",
+  "76ers deplasmanda lakersı devirdi adem bonadan 4 sayı",
+  "icardi bebek müjdesi vermişti wanda nara yüzük taktı"
  ]
 }
