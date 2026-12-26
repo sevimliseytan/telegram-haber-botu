@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/avrupa-ligleri/haber/3687617-acun-ilicalidan-jakirovice-ovgu-yagmuru",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687618-borsa-istanbulda-2027-beklentisi-guclu-toparlanma-sinyali",
    "https://www.haber7.com/guncel/haber/3687619-ameliyat-sonrasi-olum-profesore-hapis-talebi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687542-borsa-gunun-ilk-yarisinda-yukseldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687620-abdde-kripto-para-duzenlemeleri-icin-siyasi-belirsizlik-artiyor",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688061-hal-yasasi-geliyor-firsatcilara-agir-cezalar-yolda",
    "https://ekonomi.haber7.com/ekonomi/haber/3688063-dev-markadan-skandal-aciklama-tuketiciyi-kandirdik",
    "https://www.haber7.com/3sayfa/haber/3688068-misafirlige-gittigi-evde-oldurulmustu-silahli-fotograf-ortaya-cikti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688069-bankacilik-dunyasinda-48-milyar-dolarlik-hisse-takasi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688069-bankacilik-dunyasinda-48-milyar-dolarlik-hisse-takasi",
+   "https://www.haber7.com/kocaeli/3688068-misafirlige-gittigi-evde-oldurulmustu-silahli-fotograf-ortaya-cikti",
+   "https://www.haber7.com/guncel/haber/3688072-konak-meydaninda-tarihi-gun-cumhurbaskani-erdogan-izmire-mujdeleri-siralayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kylie-jenner-in-eski-aracindan-kocaelispor-cikti-telefon-listesindeki-isim-gundem-oldu-130100609745"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261218/bakan-gurlekten-13-yargi-paketi-aciklamasi-1111130834.html",
    "https://anlatilaninotesi.com.tr/20261218/fransiz-sunucu-zelenskiynin-paris-ziyaretlerini-bankaya-gitmeye-benzetti-1111131107.html",
    "https://anlatilaninotesi.com.tr/20261219/acun-ilicalinin-hull-citysine-kredi-sorusturmasi-1111131215.html",
    "https://anlatilaninotesi.com.tr/20261219/ticaret-bakani-bolat-avrupada-250-bin-istihdamin-kaybolacagini-kendilerine-anlattik-1111131554.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261226/ayaklarda-uyusma-ve-his-kaybina-dikkat-erken-olum-riskiyle-baglantili-olabilir-1111274659.html",
    "https://anlatilaninotesi.com.tr/20261226/endonezyada-55-buyuklugunde-deprem-meydana-geldi-1111274891.html",
    "https://anlatilaninotesi.com.tr/20261226/izmirde-kentsel-donusum-hibe-kredi-ve-tahliye-desteginin-ayrintilari-belli-oldu-1111275030.html",
-   "https://anlatilaninotesi.com.tr/20261226/meteoroloji-duyurdu-2-il-icin-kuvvetli-yagis-bircok-bolge-icin-saganak-uyarisi-1111275411.html"
+   "https://anlatilaninotesi.com.tr/20261226/meteoroloji-duyurdu-2-il-icin-kuvvetli-yagis-bircok-bolge-icin-saganak-uyarisi-1111275411.html",
+   "https://anlatilaninotesi.com.tr/20261226/sosyal-medyada-en-cok-tartisilanlar-brain-stacking-nedir-beyin-gucunu-artiriyor-mu-nasil-1111264359.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "okul saldırganının yazışmaları ortaya çıktı işler harika gidiyor antrenmanlar da tam gaz devam ediyor",
-  "kılıçdaroğlunun nuri aslana nereye giderse gitsin çıkışının perde arkası",
-  "yurt dışı kartlı harcamalarda tarihi değişim türkiye ilk kez 2 milyar dolar açık verdi",
-  "vanda peş peşe depremler sonrası korkutan uyarı 2011den kalan kırılmamış faylar var",
   "narman peribacalarında ziyaretçi rekoru 500 bine yaklaştı",
   "şener üşümezsoydan istanbul depremi açıklaması giyotin altına kafamı koyarım olmayacak",
   "milyonların gönlüne dokundu doktor alaaddin küçüke plaket",
@@ -4441,6 +4437,10 @@
   "dev markadan skandal açıklama tüketiciyi kandırdık",
   "misafirliğe gittiği evde öldürülmüştü silahlı fotoğraf ortaya çıktı",
   "bankacılık dünyasında 48 milyar dolarlık hisse takası",
-  "meteoroloji duyurdu 2 il için kuvvetli yağış birçok bölge için sağanak uyarısı"
+  "meteoroloji duyurdu 2 il için kuvvetli yağış birçok bölge için sağanak uyarısı",
+  "konak meydanında tarihi gün cumhurbaşkanı erdoğan izmire müjdeleri sıralayacak",
+  "kalkınmanın ve refahın anahtarı enerjide yüzyılın yeni hikayesi",
+  "netanyahunın bir yılı var",
+  "sosyal medyada en çok tartışılanlar brain stacking nedir beyin gücünü artırıyor mu nasıl uygulanıyor"
  ]
 }
