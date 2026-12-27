@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3687897-karadenizde-guvenlik-riski-ihracat-rotasini-degistirdi",
-   "https://spor.haber7.com/super-lig/haber/3687898-taylor-tartismali-pozisyonlari-tek-tek-yorumladi-galatasarayin-yedigi-gol-ofsayt-mi",
-   "https://www.haber7.com/dunya/haber/3687899-guney-korede-korkutan-iddia-yuzbinlerce-kisinin-verisi-sizdirilmis-olabilir",
-   "https://www.haber7.com/guncel/haber/3687900-istanbullular-dikkat-kara-yolu-5-saatligine-trafige-kapatilacak",
    "https://www.haber7.com/guncel/haber/3687824-ibb-yolsuzluk-sorusturmasinda-gozaltina-alinan-26-supheli-adliyeye-sevk-edildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687901-22-aralikta-maasa-23-aralikta-etikete-bu-zammin-ne-izahi-ne-mizahi-var",
    "https://www.haber7.com/guncel/haber/3687902-24-milyon-liralik-daireye-2-milyar-lira-teklif-verdi-100-milyon-lira-ceza-odeyebilir",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3688349-son-dakika-bakan-yumakli-duyurdu-bir-ilce-afet-bolgesi-ilan-edildi",
    "https://www.haber7.com/diyarbakir/3688350-diyarbakirda-ilce-merkezine-kadar-indiler-avlayana-yandi-940-bin-lira-cezasi-var",
    "https://spor.haber7.com/trabzonspor/haber/3688351-okan-buruk-cok-istemisti-trabzonspor-dunya-yildizinin-pesine-dustu-onana-devrede",
-   "https://www.haber7.com/guncel/haber/3688352-tuzlada-su-borusu-patladi-yollar-gole-dondu-araclar-guclukle-ilerledi"
+   "https://www.haber7.com/guncel/haber/3688352-tuzlada-su-borusu-patladi-yollar-gole-dondu-araclar-guclukle-ilerledi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688354-5-milyon-kisiyi-ilgilendiren-gelisme-tapu-engeli-kaldirildi",
+   "https://www.haber7.com/seyahat/haber/3688353-hafta-sonu-uludaga-akin-ettiler-pistler-ziyaretcilerle-doldu-tasti",
+   "https://spor.haber7.com/galatasaray/haber/3688355-galatasaray-icin-ses-getiren-dusan-vlahovic-iddiasi",
+   "https://www.haber7.com/dunya/haber/3688356-noel-faciasi-39-kisi-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/7-unlu-isim-5-yil-boyunca-adli-tip-kurumuna-gidecek-130100607753",
    "https://www.mynet.com/magazin/almanya-da-tedavi-goruyordu-killa-hakan-dan-yeni-haber-130100607756",
    "https://www.mynet.com/magazin/emin-gunenc-haysiyet-in-finaline-uzuldu-reytingleri-iyiydi-130100607765",
    "https://www.mynet.com/magazin/unlulere-uyusturucu-sorusturmasi-3-kisiye-tutuklama-talebi-130100607771",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/deniz-baysal-annesini-kaybetti-tek-gorevim-onu-rahat-ettirmek-demisti-130100609808",
    "https://www.mynet.com/magazin/dua-lipa-nin-sabah-aliskanligi-yogun-programinda-enerjisini-boyle-koruyor-130100609811",
    "https://www.mynet.com/magazin/kizilcik-serbeti-nden-sezonun-en-yuksek-reytingi-ali-murat-in-nursema-ya-kurdugu-tuzak-konusuldu-130100609817",
-   "https://www.mynet.com/magazin/harry-potter-3-bolum-yayin-tarihi-belli-oldu-10-gunluk-ara-sonrasi-4-ocak-2027-de-130100609820"
+   "https://www.mynet.com/magazin/harry-potter-3-bolum-yayin-tarihi-belli-oldu-10-gunluk-ara-sonrasi-4-ocak-2027-de-130100609820",
+   "https://www.mynet.com/magazin/cem-yigit-uzumoglu-300-euro-ile-bir-aylik-avrupa-seyahati-yapti-sokakta-kaldim-130100609826"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261220/rusya-harkov-bolgesinin-berejniy-yerlesiminde-kontrolu-sagladi-1111148199.html",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "arjantin devlet başkanı milei meclis balkonuna çıkıp ağlama taklidi yaptı",
-  "440 bin liraya arsa fırsatı sgk 27 ilde 229 gayrimenkulü satışa çıkarıyor",
   "imamoğlunun casusluk davası başladı merdan yanardağ hakkında ev hapsi talebi",
   "ege denizinde deprem izmirde de hissedildi",
   "kış aylarının sessiz tehlikesi uyurken hayattan koparıyor",
@@ -4441,6 +4439,8 @@
   "tuzlada su borusu patladı yollar göle döndü araçlar güçlükle ilerledi",
   "5 milyon kişiyi ilgilendiren gelişme tapu engeli kaldırıldı",
   "hafta sonu uludağa akın ettiler pistler ziyaretçilerle doldu taştı",
-  "galatasaray için ses getiren dusan vlahovic iddiası"
+  "galatasaray için ses getiren dusan vlahovic iddiası",
+  "noel faciası 39 kişi hayatını kaybetti",
+  "cem yiğit üzümoğlu 300 euro ile bir aylık avrupa seyahati yaptı sokakta kaldım"
  ]
 }
