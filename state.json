@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687881-diyarbakirdaki-bakimevinde-cocuklara-siddet-2-gozalti",
-   "https://www.haber7.com/medya/haber/3687882-gelinde-derya-tutuklaniyor-sila-denizin-kararina-ne-tepki-verecek",
-   "https://spor.haber7.com/trabzonspor/haber/3687883-richarlison-transferi-sonrasi-ertugrul-dogan-bombayi-patlatti",
    "https://www.haber7.com/guncel/haber/3687884-3-otomobil-ve-1-tirin-karistigi-kazada-1-kisi-hayatini-kaybetti-3-kisi-yaralandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687885-akkuyu-ngsnin-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi",
    "https://spor.haber7.com/besiktas/haber/3687886-besiktasa-21-milyon-euro-kazandirmisti-yeniden-super-lige-yesil-isik-yakti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/ulkede-bugun/haber/3688331-aileleri-araciligiyla-tanisan-iki-kadin-mantar-uretim-tesisi-kurdu",
    "https://www.haber7.com/guncel/haber/3688333-beyoglunda-iscinin-hayatini-kaybettigi-insaatin-muteahhidi-tutuklandi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3688334-kenan-yildiz-turk-futbolunda-rekorlari-paramparca-edecek-dunya-devi-ilk-teklifini-yapti",
-   "https://spor.haber7.com/galatasaray/haber/3688335-galatasarayda-2027nin-ilk-imzasi-ic-transferde-atiliyor-okan-buruk-cok-sevinecek"
+   "https://spor.haber7.com/galatasaray/haber/3688335-galatasarayda-2027nin-ilk-imzasi-ic-transferde-atiliyor-okan-buruk-cok-sevinecek",
+   "https://www.haber7.com/guncel/haber/3688337-gece-yarisi-denizde-can-pazari-teknedeki-2-kisi-kurtarildi",
+   "https://www.haber7.com/saglik/haber/3688336-grip-bu-yil-erken-vurdu-super-k-yeni-bir-virus-mu-asilar-etkili-mi",
+   "https://www.haber7.com/guncel/haber/3688338-11-ton-kacak-akaryakit-ele-gecirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-3-bolum-yayin-tarihi-belli-oldu-10-gunluk-ara-sonrasi-4-ocak-2027-de-130100609820"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/hindistanda-sosyal-medyada-13-yas-altina-ebeveyn-onayi-onerisi-1111146935.html",
    "https://anlatilaninotesi.com.tr/20261220/suudi-arabistanin-enerji-altyapisi-hedefte-ciddedeki-gaz-tesisi-vuruldu-1111147332.html",
    "https://anlatilaninotesi.com.tr/20261220/amerikan-ruyasi-bitiyor-72-yil-sonra-bir-ilk-abdden-goc-edenlerin-sayisi-ulkeye-gelen-gocu-gecti-1111147747.html",
    "https://anlatilaninotesi.com.tr/20261220/rusya-harkov-bolgesinin-berejniy-yerlesiminde-kontrolu-sagladi-1111148199.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/epdk-acikladi-2027-icin-elektrikte-serbest-tuketici-limiti-belli-oldu-1111292398.html",
    "https://anlatilaninotesi.com.tr/20261227/pasta-icinde-gram-altin-kampanyasini-duydu-pastaneye-dedektorle-gitti-1111292758.html",
    "https://anlatilaninotesi.com.tr/20261227/israilden-beyrutun-guneyine-hava-saldirisi-hizbullah-genelkurmay-baskaninin-olduruldugu-iddia-1111290348.html",
-   "https://anlatilaninotesi.com.tr/20261227/tahminler-aciklandi-yilbasinda-hava-nasil-olacak-kar-var-mi-1111293189.html"
+   "https://anlatilaninotesi.com.tr/20261227/tahminler-aciklandi-yilbasinda-hava-nasil-olacak-kar-var-mi-1111293189.html",
+   "https://anlatilaninotesi.com.tr/20261227/taykonot-cu-yangcu-cinin-uzayda-en-uzun-kalma-rekorunu-kirdi-1111293775.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "turizm ve sinemaya ilişkin düzenlemeler komisyondan geçti harcırah işletme belgesi ve sinema kararı",
-  "bakanlıktan sıkı denetim güvensiz ürünlere 30 milyon tl ceza yağdı",
-  "fransız bakan oturuşuyla tepki çekti lübnanlı mevkidaşına saygısız tavır",
   "kayseride şah damarına baskı uygulanan öğrenci kısmi felç geçirdi iddiası",
   "2027 yılı çevre cezaları belli oldu",
   "arda turanın vazgeçemediği yıldız beşiktaşın radarında 45 milyon euro detayı şaşırttı",
@@ -4441,6 +4438,9 @@
   "galatasarayda 2027nin ilk imzası iç transferde atılıyor okan buruk çok sevinecek",
   "gece yarısı denizde can pazarı teknedeki 2 kişi kurtarıldı",
   "grip bu yıl erken vurdu süper k yeni bir virüs mü aşılar etkili mi",
-  "harry potter 3 bölüm yayın tarihi belli oldu 10 günlük ara sonrası 4 ocak 2027de"
+  "harry potter 3 bölüm yayın tarihi belli oldu 10 günlük ara sonrası 4 ocak 2027de",
+  "11 ton kaçak akaryakıt ele geçirildi",
+  "taykonot cu yangcu çinin uzayda en uzun kalma rekorunu kırdı",
+  "rus ordusundan gece saldırıları zaporojyede yüksek kapasiteli trafo üretimi yapan tesis vuruldu"
  ]
 }
