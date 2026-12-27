@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687844-ispartada-kamyonet-ile-otomobil-carpisti-yaralilar-var",
-   "https://www.haber7.com/guncel/haber/3687845-uzun-sure-bacak-bacak-uzerine-atmanin-bedeli-agir-olabilir-uzman-isimden-uyari",
-   "https://spor.haber7.com/spor/haber/3687846-mac-sirasinda-yildirim-dustu-olenler-arasinda-futbolcular-da-var",
-   "https://www.haber7.com/guncel/haber/3687847-sinopta-kacak-kazi-operasyonu-7-supheli-yakalandi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3687848-fenerbahcenin-eski-yildizi-serie-a-ekibinin-basina-geciyor",
    "https://www.haber7.com/dunya/haber/3687849-trump-uslu-durmazlarsa-diyerek-uyardi-baslik-baslik-ulkeleri-siraladi",
    "https://www.haber7.com/dunya/haber/3687850-kinsasada-sel-felaketi-115-olu",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3688294-sabaha-karsi-israil-fuzesiyle-olduruldu",
    "https://www.haber7.com/seyahat/haber/3688295-sivasta-coskulu-acilis-yildiz-daginda-sezon-turk-bayraklari-ve-mesalelerle-basladi",
    "https://www.haber7.com/siyaset/haber/3688297-devlet-bahceliden-dunyaya-mesaj-turk-barisi-dunyaya-umut-verecek",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688300-elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688300-elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi",
+   "https://www.haber7.com/dunya/haber/3688298-direnis-fikri-kaybeder-mi",
+   "https://www.haber7.com/ulkede-bugun/haber/3688299-calisanima-konduramam-dedi-600-bin-tllik-vurgun-guvenlik-kamerasina-yansidi",
+   "https://www.haber7.com/guncel/haber/3688301-eski-calisandan-fabrikaya-silahli-saldiri-1-olu-1-yarali",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688302-elektrik-faturalarinda-yeni-duzenleme-devlet-destegi-devam-edecek-1-ocakta-basliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/deniz-baysal-annesini-kaybetti-tek-gorevim-onu-rahat-ettirmek-demisti-130100609808"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/zincir-magazalarda-yeni-donem-bez-canta-ve-file-ucretsiz-mi-olacak-1111145439.html",
    "https://anlatilaninotesi.com.tr/20261220/turistik-dogu-ekspresinin-33-saatlik-yolculugu-yarin-basliyor-1111145728.html",
    "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
    "https://anlatilaninotesi.com.tr/20261220/kanadanin-ardindan-malezyada-da-siber-saldiri-bankalar-islemlere-sinir-getirdi-1111146695.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/ataturkun-tarihi-emri-ankara-sokaklarinda-yasiyor-ordular-ilk-hedefiniz-akdenizdir-ileri-1111183949.html",
    "https://anlatilaninotesi.com.tr/20261227/pendikte-5-katli-binada-patlama-1i-agir-4-kisi-yaralandi-1111291047.html",
    "https://anlatilaninotesi.com.tr/20261227/abdde-iki-partiden-trumpa-kuba-uyarisi-kuba-lideri-diaz-canelden-yeni-aciklama--1111291434.html",
-   "https://anlatilaninotesi.com.tr/20261227/imalathaneler-basildi-81-ilde-kacak-ve-sahte-icki-operasyonu-1111291656.html"
+   "https://anlatilaninotesi.com.tr/20261227/imalathaneler-basildi-81-ilde-kacak-ve-sahte-icki-operasyonu-1111291656.html",
+   "https://anlatilaninotesi.com.tr/20261227/netanyahunun-cagrisiyla-yine-sokaga-ciktilar-israilde-protestolar-ve-siddet-artiyor-tehlikeli-1111292182.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "abdden yeni lider saddam haftere destek",
-  "susuz yaz 4 bölüme o sahne damga vurdu mert ramazan demir ve lizge cömerte övgü yağdı",
   "jülide kural isyan etti 1 liralık tazminat istedi",
   "askeri müdahale gündemde abdküba gerilimi neden tırmanıyor",
   "erdoğandan reşat sözen için taziye mesajı",
@@ -4441,6 +4439,8 @@
   "elektrikten akaryakıta epdk belirledi yeni yılda uygulanacak bedeller açıklandı",
   "çalışanıma konduramam dedi 600 bin tllik vurgun güvenlik kamerasına yansıdı",
   "eski çalışandan fabrikaya silahlı saldırı 1 ölü 1 yaralı",
-  "imalathaneler basıldı 81 ilde kaçak ve sahte içki operasyonu"
+  "imalathaneler basıldı 81 ilde kaçak ve sahte içki operasyonu",
+  "elektrik faturalarında yeni düzenleme devlet desteği devam edecek 1 ocakta başlıyor",
+  "netanyahunun çağrısıyla yine sokağa çıktılar israilde protestolar ve şiddet artıyor tehlikeli kışkırtma"
  ]
 }
