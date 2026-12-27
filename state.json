@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687925-alkollu-ehliyetsiz-surucunun-carptigi-simgeden-3-gun-sonra-aci-haber",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3687931-arda-guler-aralik-ayinin-en-iyi-11inde-3-istatistikte-zirvede",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687932-japonyada-kabine-940-milyar-dolarlik-rekor-butceyi-onayladi",
    "https://www.haber7.com/guncel/haber/3687933-yilbasi-oncesi-harekete-gecildi-4-kisi-yakalandi",
    "https://spor.haber7.com/birinci-lig/haber/3687934-bursasporun-gol-makinesi-tarih-yazdi-22-golle-rekor-kirdi",
    "https://www.haber7.com/guncel/haber/3687935-catalcada-vicdanlari-sizlatan-olay-ati-iple-araca-baglayip-yolda-kosturdu",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688381-samsun-carsamba-havalimaninda-yeni-donem-ucuslarda-kritik-sistem-yenilendi",
    "https://www.haber7.com/guncel/haber/3688380-konyadaki-bina-faciasinin-nedeni-ortaya-cikti-bilirkisi-raporunda-skandal-detay",
    "https://spor.haber7.com/futbol/haber/3688382-super-ligde-de-forma-giymisti-godfrey-bitok-stephen-26-yasinda-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3688286-11-eve-60-bin-tllik-su-faturasi-fatihin-hesabini-bana-kesmisler"
+   "https://www.haber7.com/guncel/haber/3688286-11-eve-60-bin-tllik-su-faturasi-fatihin-hesabini-bana-kesmisler",
+   "https://spor.haber7.com/galatasaray/haber/3688383-italyanlar-galatasarayin-yildizi-icin-kesenin-agzini-aciyor-iste-teklif-edilecek-para",
+   "https://www.haber7.com/guncel/haber/3688384-yesilay-tehlikenin-boyutunu-acikladi-toplumsal-seferberlik-cagrisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688385-en-fazla-savas-ucagi-olan-ulkeler-aciklandi-turkiyede-kac-tane-var-liste-guncellendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kerem-alisik-ve-sibel-turnagol-ogullarinin-nisaninda-bulustu-130100609829"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/vandaki-deprem-sonrasi-234-artci-son-duruma-iliskin-afaddan-bilgilendirme-geldi-1111150344.html",
    "https://anlatilaninotesi.com.tr/20261220/yapay-zeka-caginda-ilk-isini-arayan-gencler-neden-zorlaniyor-1111150518.html",
    "https://anlatilaninotesi.com.tr/20261220/basin-ilan-kurumu-yonetmeligine-degisiklik-gazetecilerin-calisma-sartlari-degisti-1111151108.html",
    "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/yilbasi-menusunde-neler-olmali-sevdiklerinizle-paylasacaginiz-yilbasi-sofrasi-icin-12-pratik-tarif-1111284230.html",
    "https://anlatilaninotesi.com.tr/20261227/kongoda-ebola-bilancosu-agirlasiyor-vaka-sayisi-14-bini-asti-can-kaybi-7-bin-66ya-yukseldi-1111295621.html",
    "https://anlatilaninotesi.com.tr/20261227/turkiyenin-2026-arkeoloji-bilancosu-11-bin-300-eser-gun-yuzune-cikarildi-1111295857.html",
-   "https://anlatilaninotesi.com.tr/20261227/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-1111296161.html"
+   "https://anlatilaninotesi.com.tr/20261227/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-1111296161.html",
+   "https://anlatilaninotesi.com.tr/20261227/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-devletimiz-butun-kurumlariyla-muradiyededir-1111296319.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,7 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "israilli uzmandan avrupaya türkiye uyarısı enerji hatlarında ankara oyun dışı kalamaz",
   "sgk 27 ilde 229 gayrimenkulü satışa çıkardı 440 bin liradan başlıyor",
   "arda gülere 250 milyon euroluk çılgın teklif iddiası neymarın rekoru tarih olabilir",
   "sevginin bir medeniyet tasavvuruna dönüştüğü kitap raşit küçükte aşk ve sevgi",
@@ -4441,6 +4440,7 @@
   "yeşilay tehlikenin boyutunu açıkladı toplumsal seferberlik çağrısı",
   "kerem alışık ve sibel turnagöl oğullarının nişanında buluştu",
   "iran devrim muhafızları hürmüz boğazında iki petrol tankeri mayına çarparak patladı",
-  "vanın muradiye ilçesi afet bölgesi ilan edildi devletimiz bütün kurumlarıyla muradiyededir"
+  "vanın muradiye ilçesi afet bölgesi ilan edildi devletimiz bütün kurumlarıyla muradiyededir",
+  "en fazla savaş uçağı olan ülkeler açıklandı türkiyede kaç tane var liste güncellendi"
  ]
 }
