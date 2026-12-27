@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3687958-iran-avustralya-deniz-kuvvetlerini-teror-orgutu-ilan-etti",
-   "https://www.haber7.com/guncel/haber/3687959-sivasta-otomobil-bariyerlere-carpti-1-agir-yarali",
    "https://spor.haber7.com/trabzonspor/haber/3687960-trabzonsporun-210-yabancisi-richarlison",
    "https://www.haber7.com/medya/haber/3687961-televizyon-izleme-sureleri-son-4-yilin-zirvesinde-iste-turkiyenin-izleme-aliskanliklari",
    "https://www.haber7.com/guncel/haber/3687962-ezber-bozan-liste-iste-nufuslari-bircok-ili-geride-birakan-ilceler",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3688408-yogun-kar-yagisi-burdur-antalya-kara-yolu-ulasima-kapandi",
    "https://www.haber7.com/dunya/haber/3688407-hristodulidisten-bmye-alcak-mektup-turk-askerini-hedef-aldi",
    "https://spor.haber7.com/besiktas/haber/3688409-orkun-kokcu-her-2-macta-1-kez-sari-kart-gordu",
-   "https://www.haber7.com/otomobil/haber/3688410-herkesin-bekledigi-otomobil-togg-t6x-ne-zaman-cikacak-ne-kadar-olacak"
+   "https://www.haber7.com/otomobil/haber/3688410-herkesin-bekledigi-otomobil-togg-t6x-ne-zaman-cikacak-ne-kadar-olacak",
+   "https://spor.haber7.com/spor/haber/3688411-nba-yildizi-tacko-fall-mekkede-dev-basketbolcu-umre-ibadetini-yerine-getirdi",
+   "https://www.haber7.com/guncel/haber/3688412-mehmet-akif-ersoyun-eylem-ahlaki-gunumuz-gencligine-isik-tutuyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/daha-17-27-bolum-2-fragmani-izle-iste-bu-cok-iyi-oldu-130100607777",
    "https://www.mynet.com/magazin/adli-kontrolle-serbest-kaldi-ozcan-deniz-den-ilk-aciklama-geldi-130100607783",
    "https://www.mynet.com/magazin/halk-tv-operasyonunda-yeni-dalga-ece-uner-deniz-bayramoglu-ve-kursat-oguz-icin-gozalti-karari-130100607789",
    "https://www.mynet.com/magazin/canli-yayina-baglandi-blok3-sandilar-gercek-baska-cikti-130100607795",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/cem-yigit-uzumoglu-300-euro-ile-bir-aylik-avrupa-seyahati-yapti-sokakta-kaldim-130100609826",
    "https://www.mynet.com/magazin/kerem-alisik-ve-sibel-turnagol-ogullarinin-nisaninda-bulustu-130100609829",
    "https://www.mynet.com/magazin/buse-terim-okul-elestirilerine-yanit-verdi-erzurum-da-tatilde-degiller-130100609832",
-   "https://www.mynet.com/magazin/omur-usta-14-bolumde-neler-olacak-fragman-yayinda-mete-vuruldu-130100609838"
+   "https://www.mynet.com/magazin/omur-usta-14-bolumde-neler-olacak-fragman-yayinda-mete-vuruldu-130100609838",
+   "https://www.mynet.com/magazin/deniz-baysal-i-annesinin-cenazesi-tasacak-bu-deniz-ekibi-yalniz-birakmadi-130100609844"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261220/gaziantepte-11-yasindaki-cocuk-130-metrelik-kuyuya-dustu-kurtarma-calismalari-basladi-1111152121.html",
@@ -2943,9 +2943,6 @@
   ]
  },
  "recent_titles": [
-  "76 yılın en şiddetlisi olacak ocakta zirve yapacak 2027yi kavuracak",
-  "hindistanda okul servisi iki kamyon arasında ezildi 3 ölü 17 yaralı",
-  "avengers doomsday yıldızı anthony mackieden tepki çeken sözler oyuncular artık sadece 57 milyon dolar kazanıyor",
   "aziz yıldırım tüm fenerbahçe camiasını 1 ocakta galata köprüsüne çağırdı",
   "taraftarlar geliş tarihini bekliyordu richarlison transferinde yeni gelişme",
   "eski milli futbolcu caner erkinin acı günü hep seni çok seviyorum sarışınım diyerek veda etti",
@@ -4442,6 +4439,9 @@
   "orkun kökçü her 2 maçta 1 kez sarı kart gördü",
   "sırbistan erken cumhurbaşkanı seçimi için sandık başında vucicin partisi boykot ediyor",
   "herkesin beklediği otomobil togg t6x ne zaman çıkacak ne kadar olacak",
-  "nba yıldızı tacko fall mekkede dev basketbolcu umre ibadetini yerine getirdi"
+  "nba yıldızı tacko fall mekkede dev basketbolcu umre ibadetini yerine getirdi",
+  "mehmet akif ersoyun eylem ahlakı günümüz gençliğine ışık tutuyor",
+  "mesut özilden mohamed salah yalanlaması açıklama yaptı",
+  "deniz baysalı annesinin cenazesi taşacak bu deniz ekibi yalnız bırakmadı"
  ]
 }
