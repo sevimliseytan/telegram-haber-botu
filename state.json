@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687893-130-kilometre-hizla-gelen-feci-son-once-sol-sonra-sag-bariyere-carpti-arac-pert-oldu",
    "https://www.haber7.com/3sayfa/haber/3687963-ankarada-kacak-sigara-operasyonu-4-gozalti",
    "https://www.haber7.com/guncel/haber/3687964-abdnin-gozu-turk-tersanelerinde-hangi-gemileri-isteyecek",
    "https://www.haber7.com/guncel/haber/3687965-50-yasindaki-agabeyini-uyurken-oldurdu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3688412-mehmet-akif-ersoyun-eylem-ahlaki-gunumuz-gencligine-isik-tutuyor",
    "https://spor.haber7.com/futbol/haber/3688174-mesut-ozilden-mohamed-salah-yalanlamasi-aciklama-yapti",
    "https://www.haber7.com/kultur/haber/3688413-fazil-say-ve-howard-griffiths-17-yil-sonra-istanbul-senfonisi-icin-bulustu",
-   "https://www.haber7.com/siyaset/haber/3688414-yeni-partide-miting-husrani-ozgur-ozel-umdugunu-bulamadi-bos-meydana-konustu"
+   "https://www.haber7.com/siyaset/haber/3688414-yeni-partide-miting-husrani-ozgur-ozel-umdugunu-bulamadi-bos-meydana-konustu",
+   "https://www.haber7.com/guncel/haber/3688415-80-yasinda-7-kitap-yazdi-siirleriyle-genclere-sesleniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/deniz-baysal-i-annesinin-cenazesi-tasacak-bu-deniz-ekibi-yalniz-birakmadi-130100609844"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/gaziantepte-11-yasindaki-cocuk-130-metrelik-kuyuya-dustu-kurtarma-calismalari-basladi-1111152121.html",
    "https://anlatilaninotesi.com.tr/20261220/deprem-sonrasi-ilce-genelinde-egitime-2-gun-ara-verildi-1111152461.html",
    "https://anlatilaninotesi.com.tr/20261220/abd-karayiplerde-bir-tekneyi-daha-vurdu-4-kisi-hayatini-kaybetti-1111153057.html",
    "https://anlatilaninotesi.com.tr/20261220/ak-parti-grup-baskanvekili-zenginden-fon-cikisi-bu-listeler-aciklansin-1111153327.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-devletimiz-butun-kurumlariyla-muradiyededir-1111296319.html",
    "https://anlatilaninotesi.com.tr/20261227/putin-ukraynada-barisin-bir-an-once-tesis-edilmesini-umarim-1111296954.html",
    "https://anlatilaninotesi.com.tr/20261227/antalya-saganak-altinda-araclar-yolda-mahsur-kaldi-seralari-su-basti-1111297633.html",
-   "https://anlatilaninotesi.com.tr/20261227/sirbistan-erken-cumhurbaskani-secimi-icin-sandik-basinda-vucicin-partisi-boykot-ediyor-1111298476.html"
+   "https://anlatilaninotesi.com.tr/20261227/sirbistan-erken-cumhurbaskani-secimi-icin-sandik-basinda-vucicin-partisi-boykot-ediyor-1111298476.html",
+   "https://anlatilaninotesi.com.tr/20261227/stockholmde-silahli-saldiri-2-olu-2-gozalti-1111298824.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2943,9 +2943,6 @@
   ]
  },
  "recent_titles": [
-  "eski milli futbolcu caner erkinin acı günü hep seni çok seviyorum sarışınım diyerek veda etti",
-  "öteki ukrayna lideri medvedçuk iskandinav ülkeleri ukrayna için askeri uzay kuruyor amaç abdye bağımlılığı bitirmek",
-  "erdoğandan imamoğlunun diplomasına tepki çapsızın biri de ayakçılığını yapmış",
   "kalbim sana emanette raja için zorlu karar bebeği mi ayşeyi mi seçecek",
   "bilal erdoğandan kültürel miras vurgusu gönül ister ki 81 ilimizde birer vakıf olsun",
   "kendi silahı ile kendisini vurdu abd üssünü vuran iran ihalarından nvidia çipi çıktı",
@@ -4442,6 +4439,9 @@
   "mesut özilden mohamed salah yalanlaması açıklama yaptı",
   "deniz baysalı annesinin cenazesi taşacak bu deniz ekibi yalnız bırakmadı",
   "fazıl say ve howard griffiths 17 yıl sonra istanbul senfonisi için buluştu",
-  "yeni partide miting hüsranı özgür özel umduğunu bulamadı boş meydana konuştu"
+  "yeni partide miting hüsranı özgür özel umduğunu bulamadı boş meydana konuştu",
+  "80 yaşında 7 kitap yazdı şiirleriyle gençlere sesleniyor",
+  "manisada kahreden kaza anne öldü eşi ve bebeği yaralandı",
+  "stockholmde silahlı saldırı 2 ölü 2 gözaltı"
  ]
 }
