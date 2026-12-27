@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687859-12-gun-sonra-cansiz-bedeni-bulunmustu-muratin-babasindan-yurek-burkan-aciklama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687861-turkcellin-yeni-isveren-markasi-seninle-burasi-turkcell",
-   "https://spor.haber7.com/galatasaray/haber/3687862-ocak-ayi-galatasarayi-yoracak",
-   "https://www.haber7.com/dunya/haber/3687863-irakta-curf-el-sahr-bilmecesi-bagdat-yalanladi-barrack-kaos-istiyorlar-dedi",
    "https://www.haber7.com/dunya/haber/3687864-almanyada-tartismali-atama-siddet-hukumlusu-bakanlikta-ise-alindi",
    "https://www.haber7.com/guncel/haber/3687866-konyada-coken-binada-3-kisi-olmustu-skandal-ifade-cokecegini-biliyorduk",
    "https://www.haber7.com/siyaset/haber/3687865-ak-parti-istanbul-il-baskani-abdullah-ozdemirden-kilicdarogluna-yanit-kabul-etmiyoruz",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688309-altin-fiyatlarinda-haftanin-son-tablosu-gram-ceyrek-ve-ons-altin-ne-kadar-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3688311-fenerbahcenin-yeni-golcusu-brezilyadan-20-milyon-euro-gozden-cikarildi",
    "https://www.haber7.com/guncel/haber/3688310-turkiyeden-paraguaya-bassagligi-mesaji",
-   "https://www.haber7.com/dunya/haber/3688312-turkiyeye-karsi-tek-kozumuz-elimizden-gidiyor-israili-panikleten-itiraf"
+   "https://www.haber7.com/dunya/haber/3688312-turkiyeye-karsi-tek-kozumuz-elimizden-gidiyor-israili-panikleten-itiraf",
+   "https://spor.haber7.com/basketbol/haber/3688313-turkiye-kupasi-bu-aksam-sahibini-bulacak-galatasaray-fenerbahce",
+   "https://www.haber7.com/guncel/haber/3688314-ankarada-korkunc-kaza-2-olu-1-yarali",
+   "https://www.haber7.com/guncel/haber/3688315-yilbasi-gecesi-hava-durumu-nasil-olacak-kar-yagacak-iller-belli-oldu",
+   "https://www.haber7.com/dunya/haber/3688316-kubadan-abdye-savas-mesaji-biz-haziriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/deniz-baysal-annesini-kaybetti-tek-gorevim-onu-rahat-ettirmek-demisti-130100609808"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/erzuruma-inen-yolcu-ucaginin-kapisi-eksi-21-derecede-dondu-yolcular-mahsur-kaldi-1111146498.html",
    "https://anlatilaninotesi.com.tr/20261220/kanadanin-ardindan-malezyada-da-siber-saldiri-bankalar-islemlere-sinir-getirdi-1111146695.html",
    "https://anlatilaninotesi.com.tr/20261220/rubio-moskova-ve-kiev-barisa-henuz-hazir-degil-1111147169.html",
    "https://anlatilaninotesi.com.tr/20261220/hindistanda-sosyal-medyada-13-yas-altina-ebeveyn-onayi-onerisi-1111146935.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/abdde-iki-partiden-trumpa-kuba-uyarisi-kuba-lideri-diaz-canelden-yeni-aciklama--1111291434.html",
    "https://anlatilaninotesi.com.tr/20261227/imalathaneler-basildi-81-ilde-kacak-ve-sahte-icki-operasyonu-1111291656.html",
    "https://anlatilaninotesi.com.tr/20261227/netanyahunun-cagrisiyla-yine-sokaga-ciktilar-israilde-protestolar-ve-siddet-artiyor-tehlikeli-1111292182.html",
-   "https://anlatilaninotesi.com.tr/20261227/epdk-acikladi-2027-icin-elektrikte-serbest-tuketici-limiti-belli-oldu-1111292398.html"
+   "https://anlatilaninotesi.com.tr/20261227/epdk-acikladi-2027-icin-elektrikte-serbest-tuketici-limiti-belli-oldu-1111292398.html",
+   "https://anlatilaninotesi.com.tr/20261227/pasta-icinde-gram-altin-kampanyasini-duydu-pastaneye-dedektorle-gitti-1111292758.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "kanye west ve bianca censori nikah tazeledi şeffaf gelinlik kombini dikkat çekti",
-  "deniz baysal zor günler geçiriyor annesinin tedavisi için bağış çağrısı",
   "yaptırmayı unutmayın cezası 22 bin 954 tl milyonları ilgilendiriyor",
   "hangi araç sahibi ne kadar ödeyecek 2027 yediemin otopark ücretleri belli oldu",
   "2027 yılı noterlik ücret tarifesi belirlendi",
@@ -4441,6 +4439,8 @@
   "türkiyeye karşı tek kozumuz elimizden gidiyor israili panikleten itiraf",
   "türkiye kupası bu akşam sahibini bulacak galatasarayfenerbahçe",
   "ankarada korkunç kaza 2 ölü 1 yaralı",
-  "yılbaşı gecesi hava durumu nasıl olacak kar yağacak iller belli oldu"
+  "yılbaşı gecesi hava durumu nasıl olacak kar yağacak iller belli oldu",
+  "kübadan abdye savaş mesajı biz hazırız",
+  "pasta içinde gram altın kampanyasını duydu pastaneye dedektörle gitti"
  ]
 }
