@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687939-kayseride-yurekler-agza-geldi-4-katli-binanin-dis-cephesi-boyle-dokuldu",
-   "https://www.haber7.com/guncel/haber/3687940-son-dakika-burhanettin-durandan-son-dakika-aciklamalar",
    "https://www.haber7.com/guncel/haber/3687941-istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi",
    "https://www.haber7.com/guncel/haber/3687936-diyarbakirdaki-ozel-kres-skandalinda-yeni-gelisme-2-ogretmen-tutuklandi",
    "https://www.haber7.com/guncel/haber/3687940-burhanettin-duran-s-400-ve-f-35-onemli-bir-asamada",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688387-balik-tezgahlarinda-fiyatlar-degisti-hamsi-200-tl-istavrit-100-tlden-satiliyor",
    "https://spor.haber7.com/diger-branslar/haber/3688388-uluslararasi-konya-yari-maratonunun-kayitlari-basladi",
    "https://www.haber7.com/dunya/haber/3688389-demir-kopru-coktu-20-kisi-nehre-dustu",
-   "https://www.haber7.com/3sayfa/haber/3688390-kocasini-kizgin-yag-dokerek-olduren-saniga-16-yil-8-ay-hapis"
+   "https://www.haber7.com/3sayfa/haber/3688390-kocasini-kizgin-yag-dokerek-olduren-saniga-16-yil-8-ay-hapis",
+   "https://www.haber7.com/istanbul/3688390-kocasini-kizgin-yag-dokerek-olduren-saniga-16-yil-8-ay-hapis",
+   "https://www.haber7.com/dunya/haber/3688391-80-yil-sonra-eve-donus-zidanku-ipek-el-yazmalarinin-son-cildi-cinde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/emin-gunenc-haysiyet-in-finaline-uzuldu-reytingleri-iyiydi-130100607765",
    "https://www.mynet.com/magazin/unlulere-uyusturucu-sorusturmasi-3-kisiye-tutuklama-talebi-130100607771",
    "https://www.mynet.com/magazin/daha-17-27-bolum-2-fragmani-izle-iste-bu-cok-iyi-oldu-130100607777",
    "https://www.mynet.com/magazin/adli-kontrolle-serbest-kaldi-ozcan-deniz-den-ilk-aciklama-geldi-130100607783",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/kizilcik-serbeti-nden-sezonun-en-yuksek-reytingi-ali-murat-in-nursema-ya-kurdugu-tuzak-konusuldu-130100609817",
    "https://www.mynet.com/magazin/harry-potter-3-bolum-yayin-tarihi-belli-oldu-10-gunluk-ara-sonrasi-4-ocak-2027-de-130100609820",
    "https://www.mynet.com/magazin/cem-yigit-uzumoglu-300-euro-ile-bir-aylik-avrupa-seyahati-yapti-sokakta-kaldim-130100609826",
-   "https://www.mynet.com/magazin/kerem-alisik-ve-sibel-turnagol-ogullarinin-nisaninda-bulustu-130100609829"
+   "https://www.mynet.com/magazin/kerem-alisik-ve-sibel-turnagol-ogullarinin-nisaninda-bulustu-130100609829",
+   "https://www.mynet.com/magazin/buse-terim-okul-elestirilerine-yanit-verdi-erzurum-da-tatilde-degiller-130100609832"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261220/yapay-zeka-caginda-ilk-isini-arayan-gencler-neden-zorlaniyor-1111150518.html",
@@ -2943,7 +2943,6 @@
   ]
  },
  "recent_titles": [
-  "asgari ücret belirlendi sıra şimdi emeklilerde",
   "5g abone sayısı türkiyenin nüfusunun yarısını aştı",
   "kiberberkut temsilcisi ukraynalı komutan mısır ve istanbuldaki protestolarda yer aldı",
   "abdde dehşet anları polise beni burun diye bağırdı 6 kurşun yedi",
@@ -4442,6 +4441,7 @@
   "binlerce sürücü aynı soruyu soruyor  ehliyet affı nerede",
   "demir köprü çöktü 20 kişi nehre düştü",
   "kocasını kızgın yağ dökerek öldüren sanığa 16 yıl 8 ay hapis",
-  "80 yıl sonra eve dönüş zidanku ipek el yazmalarının son cildi çinde"
+  "80 yıl sonra eve dönüş zidanku ipek el yazmalarının son cildi çinde",
+  "buse terim okul eleştirilerine yanıt verdi erzurumda tatilde değiller"
  ]
 }
