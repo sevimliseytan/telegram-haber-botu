@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3687879-bilmezler-ki-kalbimdesinde-imlie-her-seyi-duydu-mu-bas-basa-goruyor",
    "https://www.haber7.com/guncel/haber/3687881-diyarbakirdaki-bakimevinde-cocuklara-siddet-2-gozalti",
    "https://www.haber7.com/medya/haber/3687882-gelinde-derya-tutuklaniyor-sila-denizin-kararina-ne-tepki-verecek",
    "https://spor.haber7.com/trabzonspor/haber/3687883-richarlison-transferi-sonrasi-ertugrul-dogan-bombayi-patlatti",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688332-yatirimcinin-2026-karnesi-aciklandi-altin-dolar-borsa-ve-mevduat-yarisinda-kim-kazandi",
    "https://www.haber7.com/ulkede-bugun/haber/3688331-aileleri-araciligiyla-tanisan-iki-kadin-mantar-uretim-tesisi-kurdu",
    "https://www.haber7.com/guncel/haber/3688333-beyoglunda-iscinin-hayatini-kaybettigi-insaatin-muteahhidi-tutuklandi",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3688334-kenan-yildiz-turk-futbolunda-rekorlari-paramparca-edecek-dunya-devi-ilk-teklifini-yapti"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3688334-kenan-yildiz-turk-futbolunda-rekorlari-paramparca-edecek-dunya-devi-ilk-teklifini-yapti",
+   "https://spor.haber7.com/galatasaray/haber/3688335-galatasarayda-2027nin-ilk-imzasi-ic-transferde-atiliyor-okan-buruk-cok-sevinecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/guller-ve-gunahlar-43-bolum-2-fragman-seyirci-sitem-etti-130100607750",
    "https://www.mynet.com/magazin/7-unlu-isim-5-yil-boyunca-adli-tip-kurumuna-gidecek-130100607753",
    "https://www.mynet.com/magazin/almanya-da-tedavi-goruyordu-killa-hakan-dan-yeni-haber-130100607756",
    "https://www.mynet.com/magazin/emin-gunenc-haysiyet-in-finaline-uzuldu-reytingleri-iyiydi-130100607765",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/ozgur-cevik-kaderin-cilvesi-dizisinde-neslihan-atagul-partneri-130100609805",
    "https://www.mynet.com/magazin/deniz-baysal-annesini-kaybetti-tek-gorevim-onu-rahat-ettirmek-demisti-130100609808",
    "https://www.mynet.com/magazin/dua-lipa-nin-sabah-aliskanligi-yogun-programinda-enerjisini-boyle-koruyor-130100609811",
-   "https://www.mynet.com/magazin/kizilcik-serbeti-nden-sezonun-en-yuksek-reytingi-ali-murat-in-nursema-ya-kurdugu-tuzak-konusuldu-130100609817"
+   "https://www.mynet.com/magazin/kizilcik-serbeti-nden-sezonun-en-yuksek-reytingi-ali-murat-in-nursema-ya-kurdugu-tuzak-konusuldu-130100609817",
+   "https://www.mynet.com/magazin/harry-potter-3-bolum-yayin-tarihi-belli-oldu-10-gunluk-ara-sonrasi-4-ocak-2027-de-130100609820"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261220/hindistanda-sosyal-medyada-13-yas-altina-ebeveyn-onayi-onerisi-1111146935.html",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "irandan abdye irak resti savaşı yeniden başlatacaklar",
-  "yeni asgari ücretin işverene maliyeti belli oldu işte detaylar",
-  "erdoğanın yol arkadaşı reşat sözen aslında kimdir neden hayatını kaybetti",
-  "gülşen sahneye bu kombinle çıktı sosyal medya ikiye bölündü",
   "turizm ve sinemaya ilişkin düzenlemeler komisyondan geçti harcırah işletme belgesi ve sinema kararı",
   "bakanlıktan sıkı denetim güvensiz ürünlere 30 milyon tl ceza yağdı",
   "fransız bakan oturuşuyla tepki çekti lübnanlı mevkidaşına saygısız tavır",
@@ -4441,6 +4437,10 @@
   "kızılcık şerbetinden sezonun en yüksek reytingi ali muratın nursemaya kurduğu tuzak konuşuldu",
   "beyoğlunda işçinin hayatını kaybettiği inşaatın müteahhidi tutuklandı",
   "kenan yıldız türk futbolunda rekorları paramparça edecek dünya devi ilk teklifini yaptı",
-  "tahminler açıklandı yılbaşında hava nasıl olacak kar var mı"
+  "tahminler açıklandı yılbaşında hava nasıl olacak kar var mı",
+  "galatasarayda 2027nin ilk imzası iç transferde atılıyor okan buruk çok sevinecek",
+  "gece yarısı denizde can pazarı teknedeki 2 kişi kurtarıldı",
+  "grip bu yıl erken vurdu süper k yeni bir virüs mü aşılar etkili mi",
+  "harry potter 3 bölüm yayın tarihi belli oldu 10 günlük ara sonrası 4 ocak 2027de"
  ]
 }
