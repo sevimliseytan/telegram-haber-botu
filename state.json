@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3687905-23-milyon-euroyu-gozden-cikardilar-manchester-united-fenerbahcenin-kapisini-calacak",
    "https://www.haber7.com/guncel/haber/3687907-yaya-gecidinde-motosiklet-carpmisti-simgeden-3-gun-sonra-aci-haber",
    "https://spor.haber7.com/ikinci-lig/haber/3687906-aytac-kara-istanbulspordan-ayrildi",
    "https://www.haber7.com/guncel/haber/3687908-istanbullular-dikkat-mahmutbey-istikameti-trafige-kapatilacak",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688358-apartman-ve-sitelerde-aidat-sistemi-degisiyor-mu-fazla-odemeler-icin-dikkat-ceken-oneri",
    "https://www.haber7.com/ulkede-bugun/haber/3688359-isil-defnenin-basarisi-gogus-kabartti-bilim-olimpiyatlarinda-fende-dunya-birincisi-oldu",
    "https://spor.haber7.com/voleybol/haber/3688360-2026da-dunyanin-en-iyi-kadin-voleybolcusu-melissa-vargas-ikinci-de-turkiyeden",
-   "https://www.haber7.com/siyaset/haber/3688361-mustafa-desticiden-cine-sert-tepki"
+   "https://www.haber7.com/siyaset/haber/3688361-mustafa-desticiden-cine-sert-tepki",
+   "https://www.haber7.com/dunya/haber/3688362-milli-sair-mehmet-akif-ersoy-mezari-basinda-anildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/cem-yigit-uzumoglu-300-euro-ile-bir-aylik-avrupa-seyahati-yapti-sokakta-kaldim-130100609826"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/dereye-dusmustu-antalyada-10-yasindaki-murat-cakar-icin-27-kilometrelik-hat-taraniyor-1111148478.html",
    "https://anlatilaninotesi.com.tr/20261220/kemal-kilicdaroglu-amedspor-bizim-ikinci-takimimiz-1111148656.html",
    "https://anlatilaninotesi.com.tr/20261220/tzob-genel-baskani-bayraktardan-ciftci-borclari-icin-cagri-faizsiz-olarak-en-az-1-yil-ertelenmeli-1111148916.html",
    "https://anlatilaninotesi.com.tr/20261220/asgari-ucrette-ucuncu-toplanti-oncesi-masada-neler-var-1111149074.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/taykonot-cu-yangcu-cinin-uzayda-en-uzun-kalma-rekorunu-kirdi-1111293775.html",
    "https://anlatilaninotesi.com.tr/20261227/rus-ordusundan-gece-saldirilari-zaporojyede-yuksek-kapasiteli-trafo-uretimi-yapan-tesis-vuruldu-1111294019.html",
    "https://anlatilaninotesi.com.tr/20261227/bahceli-2027-baris-yili-olsun-ilk-adima-talibiz-1111294263.html",
-   "https://anlatilaninotesi.com.tr/20261227/ataturkun-ankaraya-gelisinin-107-yili-ataturk-garnizon-kosusu-duzenlendi-1111294616.html"
+   "https://anlatilaninotesi.com.tr/20261227/ataturkun-ankaraya-gelisinin-107-yili-ataturk-garnizon-kosusu-duzenlendi-1111294616.html",
+   "https://anlatilaninotesi.com.tr/20261227/acun-ilicalidan-100-milyon-euroluk-transfer-aciklamasi-pesindeyim-1111294835.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,10 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "bakırköydeki çifte cinayette 5 tutuklama",
-  "sarıçam ormanları arasında kristal kar keyfi kar kalınlığı 90 santimetreye ulaştı",
-  "güven endeksi inşaat ve hizmet sektöründe arttı perakende ticarette azaldı",
-  "sevdiğim sensin final fragmanı geldi hikâye yarım kaldı",
   "eisenkottan trumpa suriye sözü diyalog var muhatap yok",
   "endrick transferinde büyük yarış galatasarayın real madride teklifi ortaya çıktı",
   "nbade quickleynin 40 sayısı raptorsa galibiyet için yetmedi",
@@ -4441,6 +4437,10 @@
   "atatürkün ankaraya gelişinin 107 yılı atatürk garnizon koşusu düzenlendi",
   "işıl defnenin başarısı göğüs kabarttı bilim olimpiyatlarında fende dünya birincisi oldu",
   "2026da dünyanın en iyi kadın voleybolcusu melissa vargas ikinci de türkiyeden",
-  "mustafa desticiden çine sert tepki"
+  "mustafa desticiden çine sert tepki",
+  "milli şair mehmet akif ersoy mezarı başında anıldı",
+  "türkiyenin lojistik haritası değişiyor 2027de üç yeni güzergah öne çıkacak",
+  "galatasaraya 30 milyon euroluk teklif karar verildi",
+  "acun ilıcalıdan 100 milyon euroluk transfer açıklaması peşindeyim"
  ]
 }
