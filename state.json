@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3687948-ertugrul-dogandan-haciosmanogluna-gonderme-yuzde-90-oran-yok",
-   "https://spor.haber7.com/trabzonspor/haber/3687949-trabzonspordan-ertugrul-doganin-ismini-kullananlar-hakkinda-suc-duyurusu",
-   "https://www.haber7.com/guncel/haber/3687951-gece-yarisi-pompali-tufekle-sov-yapti-polis-ekipleri-yakaladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3687950-altinin-kilogram-fiyati-6-milyon-50-bin-liraya-dustu",
    "https://spor.haber7.com/futbol/haber/3687952-kulup-tesekkur-etti-binali-yildirim-fenerbahce-macinda-destek-vermis",
    "https://www.haber7.com/dunya/haber/3687953-sudanda-378-binden-fazla-kisi-yerinden-edildi",
    "https://www.haber7.com/dunya/haber/3687955-biskekte-bir-evde-22-bebek-bulundu",
@@ -1391,7 +1387,11 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688397-spot-piyasada-dogal-gaz-fiyatlari",
    "https://www.haber7.com/yasam/haber/3688399-ingiliz-sarah-longbottom-turkceyi-fethiyedeki-koroda-turkulerle-ogreniyor",
    "https://www.haber7.com/dunya/haber/3688392-irak-ordusu-20-yildir-giremedigi-koylere-girdi-yankisi-irandan-geldi",
-   "https://spor.haber7.com/fenerbahce/haber/3688400-fenerbahcenin-en-hircin-futbolcusu-belli-oldu"
+   "https://spor.haber7.com/fenerbahce/haber/3688400-fenerbahcenin-en-hircin-futbolcusu-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3688401-kagithanede-33-gun-arayla-2-saldiri-girisimi-onlendi",
+   "https://www.haber7.com/guncel/haber/3688402-izinsiz-kazida-patlama-1i-agir-3-yarali",
+   "https://spor.haber7.com/spor/haber/3688403-kalecinin-buyuk-hatasi-pahaliya-patladi",
+   "https://www.haber7.com/dunya/haber/3688404-boyle-doktor-mu-olur-gazzede-yeteri-kadar-bebek-oldurulmedi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/unlulere-uyusturucu-sorusturmasi-3-kisiye-tutuklama-talebi-130100607771",
    "https://www.mynet.com/magazin/daha-17-27-bolum-2-fragmani-izle-iste-bu-cok-iyi-oldu-130100607777",
    "https://www.mynet.com/magazin/adli-kontrolle-serbest-kaldi-ozcan-deniz-den-ilk-aciklama-geldi-130100607783",
    "https://www.mynet.com/magazin/halk-tv-operasyonunda-yeni-dalga-ece-uner-deniz-bayramoglu-ve-kursat-oguz-icin-gozalti-karari-130100607789",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/harry-potter-3-bolum-yayin-tarihi-belli-oldu-10-gunluk-ara-sonrasi-4-ocak-2027-de-130100609820",
    "https://www.mynet.com/magazin/cem-yigit-uzumoglu-300-euro-ile-bir-aylik-avrupa-seyahati-yapti-sokakta-kaldim-130100609826",
    "https://www.mynet.com/magazin/kerem-alisik-ve-sibel-turnagol-ogullarinin-nisaninda-bulustu-130100609829",
-   "https://www.mynet.com/magazin/buse-terim-okul-elestirilerine-yanit-verdi-erzurum-da-tatilde-degiller-130100609832"
+   "https://www.mynet.com/magazin/buse-terim-okul-elestirilerine-yanit-verdi-erzurum-da-tatilde-degiller-130100609832",
+   "https://www.mynet.com/magazin/omur-usta-14-bolumde-neler-olacak-fragman-yayinda-mete-vuruldu-130100609838"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html",
@@ -2943,10 +2943,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğan bütçe görüşmeleri sorunsuz geçti",
-  "gençler araçlarıyla yolda drift yaptı gece radar yok mu",
-  "yapay zeka kıyameti senaryosunda türkiye en riskli 4 ülke oldu",
-  "cumhurbaşkanı erdoğan asgari ücret milletimize hayırlı olsun",
   "günün maç takvimi galatasaray kupada sahne alıyor",
   "yeni partinin terörsüz türkiye kararına vatandaş ne diyor çarpıcı anket",
   "israilin yeni kâbusu derinlerden geldi sessiz sürü",
@@ -4442,6 +4438,10 @@
   "fenerbahçenin en hırçın futbolcusu belli oldu",
   "kağıthanede 33 gün arayla 2 saldırı girişimi önlendi",
   "izinsiz kazıda patlama 1 ağır 3 yaralı",
-  "kalecinin büyük hatası pahalıya patladı"
+  "kalecinin büyük hatası pahalıya patladı",
+  "böyle doktor mu olur gazzede yeteri kadar bebek öldürülmedi",
+  "sırbistan cumhurbaşkanını seçiyor",
+  "izmirde kayıp aşçı 2 gündür kayıp olarak aranıyor",
+  "ömür usta 14 bölümde neler olacak fragman yayında mete vuruldu"
  ]
 }
