@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687925-alkollu-ehliyetsiz-surucunun-carpitigi-simgeden-3-gun-sonra-aci-haber",
    "https://spor.haber7.com/turkiye-kupasi/haber/3687812-turkiye-kupasinda-kura-heyecani-son-16-turu-eslesmeleri-belli-oluyor",
    "https://www.haber7.com/siyaset/haber/3687910-suriyedeki-bombali-saldiri-sonrasi-turkiyeden-pes-pese-aciklamalar",
    "https://www.haber7.com/siyaset/haber/3687910-son-dakika-suriyedeki-bombali-saldiri-sonrasi-turkiyeden-pes-pese-aciklamalar",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3688374-kazimcan-karatasa-super-ligden-3-talip",
    "https://ekonomi.haber7.com/ekonomi/haber/3688375-1-ocakta-baslayacak-evde-elektrikli-aracini-sarj-edecekler-yandi",
    "https://www.haber7.com/dunya/haber/3688376-iran-duyurdu-hurmuzde-2-petrol-tankerinde-patlama",
-   "https://www.haber7.com/siyaset/haber/3688377-yeni-partili-yoneticilere-sert-uyari-10-bin-kisiyle-gelir-o-makamlardan-indiririm"
+   "https://www.haber7.com/siyaset/haber/3688377-yeni-partili-yoneticilere-sert-uyari-10-bin-kisiyle-gelir-o-makamlardan-indiririm",
+   "https://www.haber7.com/kultur/haber/3688378-turkiyede-tarih-yeniden-yaziliyor-32-bin-eser-gun-yuzune-cikarildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/cem-yigit-uzumoglu-300-euro-ile-bir-aylik-avrupa-seyahati-yapti-sokakta-kaldim-130100609826"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/malatyada-42-buyuklugunde-deprem-1111149453.html",
    "https://anlatilaninotesi.com.tr/20261220/medvedev-zelenskiyin-yerine-zalujniyin-gecmesi-halinde-yesil-palyaconun-reenkarnasyonu-gerceklesir-1111149979.html",
    "https://anlatilaninotesi.com.tr/20261220/turkiyenin-estetik-haritasi-degisti-en-cok-tercih-edilen-ameliyat-belli-oldu-1111150095.html",
    "https://anlatilaninotesi.com.tr/20261220/vandaki-deprem-sonrasi-234-artci-son-duruma-iliskin-afaddan-bilgilendirme-geldi-1111150344.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/acun-ilicalidan-100-milyon-euroluk-transfer-aciklamasi-pesindeyim-1111294835.html",
    "https://anlatilaninotesi.com.tr/20261227/rus-ordusu-ilerleyisini-hizlandirdi-donbass-ve-zaporojyede-toplam-uc-yerlesim-rus-askerlerin-1111294736.html",
    "https://anlatilaninotesi.com.tr/20261227/lubnan-cumhurbaskani-avndan-israile-tepki-tehlikeli-bir-tirmanis-1111295390.html",
-   "https://anlatilaninotesi.com.tr/20261227/yilbasi-menusunde-neler-olmali-sevdiklerinizle-paylasacaginiz-yilbasi-sofrasi-icin-12-pratik-tarif-1111284230.html"
+   "https://anlatilaninotesi.com.tr/20261227/yilbasi-menusunde-neler-olmali-sevdiklerinizle-paylasacaginiz-yilbasi-sofrasi-icin-12-pratik-tarif-1111284230.html",
+   "https://anlatilaninotesi.com.tr/20261227/kongoda-ebola-bilancosu-agirlasiyor-vaka-sayisi-14-bini-asti-can-kaybi-7-bin-66ya-yukseldi-1111295621.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2942,9 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "konyadaki çöken binada can kaybı 3e yükseldi",
-  "rusya 383 bin işçi alacak türkiye de listede işte aranan meslekler ve şartlar",
-  "batı türkiyeye kara merkezli roller biçiyor",
   "benzine zam geliyor akaryakıt fiyatları yeniden değişecek",
   "emel bebek istanbulda ameliyat edildi",
   "kolombiyada motosikletli duvara çarpıp fırladı aynı evde üçüncü kaza",
@@ -4441,6 +4438,9 @@
   "kazımcan karataşa süper ligden 3 talip",
   "1 ocakta başlayacak evde elektrikli aracını şarj edecekler yandı",
   "iran duyurdu hürmüzde 2 petrol tankerinde patlama",
-  "yeni partili yöneticilere sert uyarı 10 bin kişiyle gelir o makamlardan indiririm"
+  "yeni partili yöneticilere sert uyarı 10 bin kişiyle gelir o makamlardan indiririm",
+  "türkiyede tarih yeniden yazılıyor 32 bin eser gün yüzüne çıkarıldı",
+  "bakan kurum ürettiğimiz toplam konut sayısını 1 milyon 770 bine çıkardık",
+  "kongoda ebola bilançosu ağırlaşıyor vaka sayısı 14 bini aştı can kaybı 7 bin 66ya yükseldi"
  ]
 }
