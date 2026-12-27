@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688024-4-kisilik-aile-sobadan-sizan-gazdan-oldu",
    "https://www.haber7.com/guncel/haber/3688024-mersinde-soba-faciasi-ayni-aileden-4-kisi-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688025-bolattan-made-in-eu-mesaji-ab-ile-ticaret-ortakligimizi-korumak-icin-gerekeni-yapacagiz",
    "https://www.haber7.com/guncel/haber/3688026-s-400lerin-endonezyaya-sevkiyati-basladi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/basketbol/haber/3688456-galatasaray-fenerbahce-derbisinde-olaylar-buyudu-maca-ara-verildi",
    "https://www.haber7.com/guncel/haber/3688471-yalovada-esrarengiz-iha-alarmi-cok-sayida-ekip-sevk-edildi-bombayla-patlatildi",
    "https://spor.haber7.com/spor/haber/3688472-bir-donem-turkiyede-oynamisti-takim-kaptanina-yaptigi-hareket-dunyada-gundem-oldu",
-   "https://www.haber7.com/dunya/haber/3688473-turkiye-sinirindaki-salgin-buyuyor-can-kayiplari-artti-8-yildir-boylesi-yasanmadi"
+   "https://www.haber7.com/dunya/haber/3688473-turkiye-sinirindaki-salgin-buyuyor-can-kayiplari-artti-8-yildir-boylesi-yasanmadi",
+   "https://www.haber7.com/dunya/haber/3688474-sudan-etiyopyayi-saldirgan-devlet-ilan-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/daha-17-31-bolum-ozeti-leyla-dan-aras-a-kiskanclik-uyarisi-130100609847"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/2027-asgari-ucretinde-kritik-hafta-gozler-ucuncu-toplantida-1111156043.html",
    "https://anlatilaninotesi.com.tr/20261221/tbmmde-konaklama-platformlarina-izin-sarti-gorusulecek-1111156249.html",
    "https://anlatilaninotesi.com.tr/20261221/yilin-son-kabine-toplantisi-bugun-17-milyon-emeklinin-gozu-bestepede-gundemde-neler-olacak-1111156430.html",
    "https://anlatilaninotesi.com.tr/20261221/israilde-netanyahu-yanlisi-gosterilerde-43-polis-yaralandi-1111156633.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/fenerbahce-mert-hakan-yandas-ile-yollarini-ayirdi-1111300428.html",
    "https://anlatilaninotesi.com.tr/20261227/nepalde-helikopter-kazasi-dort-kisi-hayatini-kaybetti-1111298999.html",
    "https://anlatilaninotesi.com.tr/20261227/kamerunda-konser-oncesi-izdiham-en-az-dokuz-kisi-hayatini-kaybetti-1111301134.html",
-   "https://anlatilaninotesi.com.tr/20261227/husiler-elektrik-tesisini-hedef-aldi-suudi-arabistan-onculugundeki-koalisyondan-misilleme-mesaji-1111301295.html"
+   "https://anlatilaninotesi.com.tr/20261227/husiler-elektrik-tesisini-hedef-aldi-suudi-arabistan-onculugundeki-koalisyondan-misilleme-mesaji-1111301295.html",
+   "https://anlatilaninotesi.com.tr/20261227/irakta-guvenlik-gucleri-ulke-genelinde-konuslandirildi-ketaib-hizbullah-ile-gerilim-artiyor-1111301596.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2946,8 +2946,6 @@
   ]
  },
  "recent_titles": [
-  "yapay zekayı aşk sandı müge anlı rabia çetini aynı yöntemle ikna etti",
-  "şeyh edebali aslında kimdir vefatının 700üncü yılında rahmetle anılıyor",
   "cezası 280 bin tl varsa hemen değiştirin sadece 9 gününüz kaldı",
   "karsta korkunç saldırı evinin önünde vurularak öldü",
   "kübaya askeri müdahale sinyali",
@@ -4445,6 +4443,8 @@
   "yalovada esrarengiz iha alarmı çok sayıda ekip sevk edildi bombayla patlatıldı",
   "galatasarayfenerbahçe derbisinde olaylar büyüdü maça ara verildi",
   "bir dönem türkiyede oynamıştı takım kaptanına yaptığı hareket dünyada gündem oldu",
-  "türkiye sınırındaki salgın büyüyor can kayıpları arttı 8 yıldır böylesi yaşanmadı"
+  "türkiye sınırındaki salgın büyüyor can kayıpları arttı 8 yıldır böylesi yaşanmadı",
+  "sudan etiyopyayı saldırgan devlet ilan etti",
+  "irakta güvenlik güçleri ülke genelinde konuşlandırıldı ketaib hizbullah ile gerilim artıyor"
  ]
 }
