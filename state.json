@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3687841-muharrem-inceden-cezaevi-ziyareti",
    "https://www.haber7.com/teknoloji/haber/3687843-gok-vatanda-tarihi-anlar-kaan-1den-yeni-goruntuler-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3687842-bakan-isikhan-duyurdu-66-ilac-daha-sgk-kapsamina-alindi",
    "https://www.haber7.com/guncel/haber/3687844-ispartada-kamyonet-ile-otomobil-carpisti-yaralilar-var",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3688283-garada-hareketlilik-pkk-kandile-cekilmeye-basladi",
    "https://www.haber7.com/guncel/haber/3688292-istiklal-sairi",
    "https://www.haber7.com/guncel/haber/3688293-anadolunun-ortasinda-beyaz-saray-11-buyuklugunde-depreme-dayanikli",
-   "https://www.haber7.com/dunya/haber/3688294-sabaha-karsi-israil-fuzesiyle-olduruldu"
+   "https://www.haber7.com/dunya/haber/3688294-sabaha-karsi-israil-fuzesiyle-olduruldu",
+   "https://www.haber7.com/seyahat/haber/3688295-sivasta-coskulu-acilis-yildiz-daginda-sezon-turk-bayraklari-ve-mesalelerle-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/survivor-2027-ne-zaman-baslayacak-buyuk-odul-belli-oldu-130100607744",
    "https://www.mynet.com/magazin/mustafa-keser-in-aci-gunu-48-yillik-esi-nilufer-keser-hayatini-kaybetti-130100607747",
    "https://www.mynet.com/magazin/dogukan-gungor-un-o-itirafi-akla-sude-zulal-guler-i-getirdi-130100607699",
    "https://www.mynet.com/magazin/guller-ve-gunahlar-43-bolum-2-fragman-seyirci-sitem-etti-130100607750",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/alti-ustu-istanbul-27-bolum-faragmani-reytingler-uzak-sehir-i-gecer-130100609790",
    "https://www.mynet.com/magazin/cemre-baysel-ve-emirhan-topcu-ayrildi-oldu-bitti-yaniti-130100609793",
    "https://www.mynet.com/magazin/asgari-ucret-36-bin-521-tl-oldu-sevket-coruh-tan-insanlar-buna-alisti-yorumu-130100609799",
-   "https://www.mynet.com/magazin/ozgur-cevik-kaderin-cilvesi-dizisinde-neslihan-atagul-partneri-130100609805"
+   "https://www.mynet.com/magazin/ozgur-cevik-kaderin-cilvesi-dizisinde-neslihan-atagul-partneri-130100609805",
+   "https://www.mynet.com/magazin/deniz-baysal-annesini-kaybetti-tek-gorevim-onu-rahat-ettirmek-demisti-130100609808"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261220/kanadada-yasanan-siber-saldirinin-ardindan-rekor-veri-sizintisi-350-bin-kisinin-bilgileri-risk-1111144900.html",
@@ -2942,8 +2942,6 @@
   ]
  },
  "recent_titles": [
-  "efsane sanatçı clint eastwood hayatını kaybetti",
-  "afad duyurdu izmir dikilide 4 büyüklüğünde deprem",
   "meteoroloji iki kritik uyarı yayımladı rüzgarın hızı 60 kilometreyi bulacak",
   "75 yılın en güçlü el ninosu ocak ayında zirve yapacak",
   "güller ve günahlarda beklenmedik veda oya unustası projeden ayrılıyor",
@@ -4441,6 +4439,8 @@
   "özgür çevik kaderin cilvesi dizisinde neslihan atagül partneri",
   "atatürkün tarihi emri ankara sokaklarında yaşıyor ordular ilk hedefiniz akdenizdir ileri",
   "pendikte 5 katlı binada patlama 1i ağır 4 kişi yaralandı",
-  "sabaha karşı israil füzesiyle öldürüldü"
+  "sabaha karşı israil füzesiyle öldürüldü",
+  "sivasta coşkulu açılış yıldız dağında sezon türk bayrakları ve meşalelerle başladı",
+  "deniz baysal annesini kaybetti tek görevim onu rahat ettirmek demişti"
  ]
 }
