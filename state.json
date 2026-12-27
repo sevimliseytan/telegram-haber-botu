@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3687941-istanbul-bogazinda-gemi-trafigi-cift-yonlu-askiya-alindi",
    "https://www.haber7.com/guncel/haber/3687936-diyarbakirdaki-ozel-kres-skandalinda-yeni-gelisme-2-ogretmen-tutuklandi",
    "https://www.haber7.com/guncel/haber/3687940-burhanettin-duran-s-400-ve-f-35-onemli-bir-asamada",
    "https://spor.haber7.com/besiktas/haber/3687943-besiktasta-ugur-foradan-transfer-mujdesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3688389-demir-kopru-coktu-20-kisi-nehre-dustu",
    "https://www.haber7.com/3sayfa/haber/3688390-kocasini-kizgin-yag-dokerek-olduren-saniga-16-yil-8-ay-hapis",
    "https://www.haber7.com/istanbul/3688390-kocasini-kizgin-yag-dokerek-olduren-saniga-16-yil-8-ay-hapis",
-   "https://www.haber7.com/dunya/haber/3688391-80-yil-sonra-eve-donus-zidanku-ipek-el-yazmalarinin-son-cildi-cinde"
+   "https://www.haber7.com/dunya/haber/3688391-80-yil-sonra-eve-donus-zidanku-ipek-el-yazmalarinin-son-cildi-cinde",
+   "https://www.haber7.com/siyaset/haber/3688377-yeni-partiye-agir-suclama-gorulmemis-uyari-10-bin-kisiyle-gelir-makamlardan-indiririm"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/buse-terim-okul-elestirilerine-yanit-verdi-erzurum-da-tatilde-degiller-130100609832"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261220/yapay-zeka-caginda-ilk-isini-arayan-gencler-neden-zorlaniyor-1111150518.html",
    "https://anlatilaninotesi.com.tr/20261220/basin-ilan-kurumu-yonetmeligine-degisiklik-gazetecilerin-calisma-sartlari-degisti-1111151108.html",
    "https://anlatilaninotesi.com.tr/20261220/dmm-turk-f-16lari-somali-federal-guclerini-yanlislikla-bombaladi-iddialari-tamamen-asilsizdir-1111151437.html",
    "https://anlatilaninotesi.com.tr/20261220/gaziantepte-11-yasindaki-cocuk-130-metrelik-kuyuya-dustu-kurtarma-calismalari-basladi-1111152121.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261227/kongoda-ebola-bilancosu-agirlasiyor-vaka-sayisi-14-bini-asti-can-kaybi-7-bin-66ya-yukseldi-1111295621.html",
    "https://anlatilaninotesi.com.tr/20261227/turkiyenin-2026-arkeoloji-bilancosu-11-bin-300-eser-gun-yuzune-cikarildi-1111295857.html",
    "https://anlatilaninotesi.com.tr/20261227/iran-devrim-muhafizlari-hurmuz-bogazinda-iki-petrol-tankeri-mayina-carparak-patladi-1111296161.html",
-   "https://anlatilaninotesi.com.tr/20261227/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-devletimiz-butun-kurumlariyla-muradiyededir-1111296319.html"
+   "https://anlatilaninotesi.com.tr/20261227/vanin-muradiye-ilcesi-afet-bolgesi-ilan-edildi-devletimiz-butun-kurumlariyla-muradiyededir-1111296319.html",
+   "https://anlatilaninotesi.com.tr/20261227/putin-ukraynada-barisin-bir-an-once-tesis-edilmesini-umarim-1111296954.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2943,9 +2943,6 @@
   ]
  },
  "recent_titles": [
-  "5g abone sayısı türkiyenin nüfusunun yarısını aştı",
-  "kiberberkut temsilcisi ukraynalı komutan mısır ve istanbuldaki protestolarda yer aldı",
-  "abdde dehşet anları polise beni burun diye bağırdı 6 kurşun yedi",
   "benzinlikte şok tabancalı müdahale alevler içinde kalan adam kameraya yansıdı",
   "ak partide made in eu mesaisi bakan bolat sunum yapacak",
   "ak parti istanbuldan belediyelerde yapay zeka ve dijital dönüşüm zirvesi",
@@ -4442,6 +4439,9 @@
   "demir köprü çöktü 20 kişi nehre düştü",
   "kocasını kızgın yağ dökerek öldüren sanığa 16 yıl 8 ay hapis",
   "80 yıl sonra eve dönüş zidanku ipek el yazmalarının son cildi çinde",
-  "buse terim okul eleştirilerine yanıt verdi erzurumda tatilde değiller"
+  "buse terim okul eleştirilerine yanıt verdi erzurumda tatilde değiller",
+  "yeni partiye ağır suçlama görülmemiş uyarı 10 bin kişiyle gelir makamlardan indiririm",
+  "irak ordusu 20 yıldır giremediği köylere girdi",
+  "putin ukraynada barışın bir an önce tesis edilmesini umarım"
  ]
 }
