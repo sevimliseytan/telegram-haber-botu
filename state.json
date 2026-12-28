@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688292-istiklal-sairi",
-   "https://www.haber7.com/guncel/haber/3688293-anadolunun-ortasinda-beyaz-saray-11-buyuklugunde-depreme-dayanikli",
-   "https://www.haber7.com/dunya/haber/3688294-sabaha-karsi-israil-fuzesiyle-olduruldu",
    "https://www.haber7.com/seyahat/haber/3688295-sivasta-coskulu-acilis-yildiz-daginda-sezon-turk-bayraklari-ve-mesalelerle-basladi",
    "https://www.haber7.com/siyaset/haber/3688297-devlet-bahceliden-dunyaya-mesaj-turk-barisi-dunyaya-umut-verecek",
    "https://ekonomi.haber7.com/ekonomi/haber/3688300-elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3688745-terme-belediyesinden-pkk-iddialarina-sert-cevap",
    "https://www.haber7.com/guncel/haber/3688746-ogrenemez-dediler-kuran-i-kerim-okuyarak-on-yargilari-yikti",
    "https://spor.haber7.com/ikinci-lig/haber/3688747-1-lig-ekibinin-yeni-teknik-direktoru-aciklandi",
-   "https://www.haber7.com/guncel/haber/3688748-bakan-ciftciden-vatandaslara-uyari-kimlik-ve-ehliyetleri-kontrol-edin"
+   "https://www.haber7.com/guncel/haber/3688748-bakan-ciftciden-vatandaslara-uyari-kimlik-ve-ehliyetleri-kontrol-edin",
+   "https://www.haber7.com/guncel/haber/3688749-hakkari-ve-yuksekovada-okullara-kar-tatili",
+   "https://spor.haber7.com/trabzonspor/haber/3688750-trabzonsporda-ayrilik-sosyal-medyadan-veda-etti",
+   "https://www.haber7.com/dunya/haber/3688751-davostan-cumhurbaskani-erdogana-davet"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiri-alican-parlak-unlu-sanatciyi-sucladi-130100609931"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/iyi-partili-erhan-usta-fon-vurgunundaki-tezgahi-ilk-kez-anlatti-katilimevimin-ici-bosaltildi-50-1111174387.html",
    "https://anlatilaninotesi.com.tr/20261221/ispanyada-trafik-genel-mudurlugune-siber-saldiri-bazi-hizmetler-kisitlanacak-1111174636.html",
    "https://anlatilaninotesi.com.tr/20261221/gronland-basbakani-maduro-gibi-abd-baskiniyla-yakalanmaktan-korktum-1111175009.html",
    "https://anlatilaninotesi.com.tr/20261221/rus-diplomat-batili-ulkelerin-ukrayna-konusundaki-soylemi-degisiyor-1111175649.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/ac-ogrencilerin-parasi-da-fonda-batirildi-ac-gozlu-hirsizlar-1111324368.html",
    "https://anlatilaninotesi.com.tr/20261228/disisleri-bakanligi-kubadaki-gelismeleri-yakindan-takip-ediyoruz-1111325202.html",
    "https://anlatilaninotesi.com.tr/20261228/12-ilde-kisisel-veri-operasyonu-19-supheli-tutuklandi-1111325366.html",
-   "https://anlatilaninotesi.com.tr/20261228/bakanlar-bir-araya-geldi-turkiyenin-vize-politikasi-degerlendirildi-1111325996.html"
+   "https://anlatilaninotesi.com.tr/20261228/bakanlar-bir-araya-geldi-turkiyenin-vize-politikasi-degerlendirildi-1111325996.html",
+   "https://anlatilaninotesi.com.tr/20261228/prof-dr-uzgel-abd-venezuelada-yaptigini-birebir-tekrar-edemedi-kuba-baska-bir-hikaye-1111323014.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2952,8 +2952,6 @@
   ]
  },
  "recent_titles": [
-  "25 yıllık kariyerini bıraktı rallide tarih yazdı üst üste iki kez şampiyon oldu",
-  "yolculuk yapacaklar dikkat resmen yasaklandı artık uçaklara alınmayacak",
   "özgür özelden canlı yayında atatürk gafı rejinin uyarısına rağmen sözlerini düzeltmedi",
   "istanbul boğazında korkutan manzara dört semtin kıyısında ortaya çıktı",
   "zengezur koridoru avrasyada dengeleri nasıl değiştirecek",
@@ -4451,6 +4449,8 @@
   "1 lig ekibinin yeni teknik direktörü açıklandı",
   "bakan çiftçiden vatandaşlara uyarı kimlik ve ehliyetleri kontrol edin",
   "hakkari ve yüksekovada okullara kar tatili",
-  "trabzonsporda ayrılık sosyal medyadan veda etti"
+  "trabzonsporda ayrılık sosyal medyadan veda etti",
+  "davostan cumhurbaşkanı erdoğana davet",
+  "prof dr uzgel abd venezuelada yaptığını birebir tekrar edemedi küba başka bir hikaye"
  ]
 }
