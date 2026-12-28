@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688164-milli-sairin-hic-bilinmeyen-hatiralari-gun-yuzune-cikti",
-   "https://www.haber7.com/guncel/haber/3688083-son-dakika-baskan-erdogan-tarihi-diyerek-duyurdu-izmirde-de-basliyor",
-   "https://www.haber7.com/dunya/haber/3688165-aselsanin-sama-gonderecegi-sistem-israili-endiselendirdi-hava-ustunlugumuz-tehlikede",
-   "https://www.haber7.com/saglik/haber/3688166-akilli-saatler-kalp-ritmindeki-tehlikeyi-onceden-gosterebiliyor-uzman-isim-anlatti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688041-kaanin-arkasindaki-milli-guc-kritik-sistemlerde-tubitak-imzasi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688167-made-in-eu-icin-4-bakanlik-devrede-vekiller-fabrikalara-gidecek",
    "https://spor.haber7.com/voleybol/haber/3688168-2026da-dunyanin-en-iyi-ikinci-oyuncusu-turkiyeden",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3688622-imamoglunun-savunmasinda-atif-yaptigi-gazeteci-konustu-diploma-cambazinin-ucuz-yalani",
    "https://spor.haber7.com/spor/haber/3688623-galatasaray-fenerbahce-kadin-basketbol-finali-ne-zaman-hangi-kanalda-ve-saat-kacta",
    "https://www.haber7.com/guncel/haber/3688625-kolunu-kaybetmesi-meslek-sevgisine-engel-olmadi",
-   "https://www.haber7.com/dunya/haber/3688624-son-dakika-kktcde-hava-sahasi-ihlali-turk-f-16lari-aninda-havalandi"
+   "https://www.haber7.com/dunya/haber/3688624-son-dakika-kktcde-hava-sahasi-ihlali-turk-f-16lari-aninda-havalandi",
+   "https://www.haber7.com/teknoloji/haber/3688626-ikinci-yilini-doldurdu-turksat-6a-dunyanin-cevresinde-732-tur-atti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688627-akkuyu-nukleer-guc-santrali-ne-zaman-aciliyor-ilk-elektrik-tarihi-belli-oldu",
+   "https://spor.haber7.com/ikinci-lig/haber/3688628-cenk-tosuna-buyuk-sok",
+   "https://www.haber7.com/egitim/haber/3688629-mebin-5-calismasi-dunyaya-ornek-gosterildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/3-ocak-ta-teskilat-var-mi-trt-karar-degistirdi-yilbasi-tatilinde-yeni-bolum-yayinlanacak-130100609904"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/canli-yayinda-muhabirin-telefonu-calindi-hirsiz-kendini-cekti-1111165331.html",
    "https://anlatilaninotesi.com.tr/20261221/buyukelci-karlov-rus-disislerinde-anildi-lavrov-konustu-tum-yasamini-ulkesine-hizmet-etmeye-adadi-1111166272.html",
    "https://anlatilaninotesi.com.tr/20261221/40-yillik-arazi-anlasmazligi-sona-erdi-iki-dava-sonuclandi-1111166648.html",
    "https://anlatilaninotesi.com.tr/20261221/dsoden-kongoda-ateskes-cagrisi-catismalar-ebola-salginini-korukluyor-1111166426.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/istanbulda-yagislar-yuz-guldurdu-barajlara-dusen-yagis-son-10-yilin-en-yuksek-seviyesine-ulasti-1111312114.html",
    "https://anlatilaninotesi.com.tr/20261228/rusya-savunma-bakanligi-donetskte-2-yerlesim-birimi-kontrol-altina-alindi-1111312984.html",
    "https://anlatilaninotesi.com.tr/20261228/abd-kuba-gerilimi-devrimden-havana-saldirisina-67-yilin-kriz-tarihi-1111313213.html",
-   "https://anlatilaninotesi.com.tr/20261228/akkuyu-ngsnin-birinci-guc-unitesinde-fiziksel-baslatma-asamasi-basladi-1111313859.html"
+   "https://anlatilaninotesi.com.tr/20261228/akkuyu-ngsnin-birinci-guc-unitesinde-fiziksel-baslatma-asamasi-basladi-1111313859.html",
+   "https://anlatilaninotesi.com.tr/20261228/turkiyede-bircok-projeye-imza-atmisti-insaat-sirketi-konkordato-ilan-etti-1111314057.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2951,10 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "abdde suriye çağrısı acele etmeliyiz",
-  "meteoroloji saat verdi 1800de başlıyor 18 ilde kar alarmı",
-  "memurların zam ve tazminat kararı 2027de de uygulanacak",
-  "gümüş yatırımcısına faiz şoku 2027de iki faiz artırımı daha bekleniyor",
   "2027 polis ve hemşire maaşı ne kadar olacak işte polis ve hemşire tahmini maaşları",
   "fırtına türkiye kupasında sahnede trabzonsporsebatspor muhtemel 11ler",
   "padişah hikayesi üzerinden imamoğlu mesajı ihanet alışkanlık yapar",
@@ -4450,6 +4446,10 @@
   "ikinci yılını doldurdu türksat 6a dünyanın çevresinde 732 tur attı",
   "akkuyu nükleer güç santrali ne zaman açılıyor ilk elektrik tarihi belli oldu",
   "cenk tosuna büyük şok",
-  "akkuyu ngsnin birinci güç ünitesinde fiziksel başlatma aşaması başladı"
+  "akkuyu ngsnin birinci güç ünitesinde fiziksel başlatma aşaması başladı",
+  "mebin 5 çalışması dünyaya örnek gösterildi",
+  "kerem aktürkoğlu için fenerbahçeye 15 milyon euroluk teklif",
+  "dünya basınında yeni türkiye şoku türklerle savaşı kaybediyoruz",
+  "türkiyede birçok projeye imza atmıştı inşaat şirketi konkordato ilan etti"
  ]
 }
