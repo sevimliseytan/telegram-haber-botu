@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3688130-vasisi-muhtar-oldu-evsiz-kalan-engelli-vatandas-dayali-dizili-evine-kavustu",
-   "https://www.haber7.com/eskisehir/3688130-evsiz-kalmisti-vasisi-muhtar-oldu-dayali-dizili-evine-kavustu-tapusu-da-adina",
    "https://www.haber7.com/eskisehir/3688130-evsiz-kalmisti-vasisi-muhtar-oldu-dayali-dizili-evine-kavustu",
    "https://www.haber7.com/3sayfa/haber/3688131-mardinde-144-bin-386-hap-ele-gecirildi-samanlarin-arasina-gizlemisler",
    "https://ekonomi.haber7.com/ekonomi/haber/3688132-deik-kuresel-enerji-donusumunde-turkiyenin-rolune-odaklandi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/besiktas/haber/3688582-milot-rashicaya-super-ligden-talip-cikti",
    "https://www.haber7.com/guncel/haber/3688583-bakanlik-duyurdu-helikopter-destekli-operasyon",
    "https://spor.haber7.com/besiktas/haber/3688584-premier-ligin-70-milyon-euroluk-yildizina-kartal-kancasi-transfer-formulu-hazir",
-   "https://www.haber7.com/guncel/haber/3688581-prof-dr-medaim-yanik-vefat-etti-baskan-erdogandan-taziye-mesaji"
+   "https://www.haber7.com/guncel/haber/3688581-prof-dr-medaim-yanik-vefat-etti-baskan-erdogandan-taziye-mesaji",
+   "https://www.haber7.com/guncel/haber/3688561-israilin-suikast-girisimine-turkiye-kalkani-ankara-tum-karanlik-hesaplari-bozdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688586-ekonomi-yonetimi-kulliyede-toplandi-kuresel-ticaret-ve-sanayi-politikalari-masada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/derya-ulug-un-ozel-tasarim-gelinligi-hic-begenilmemisti-fiyati-dudak-ucuklatti-130100607825",
    "https://www.mynet.com/magazin/unlulere-uyusturucu-sorusturmasi-3-ismin-testi-pozitif-cikti-130100607828",
    "https://www.mynet.com/magazin/unlulere-yonelik-uyusturucu-sorusturmasi-deniz-cakir-ozcan-deniz-ve-burcu-ozberk-in-uyusturucu-testleri-negatif-cikti-130100607831",
    "https://www.mynet.com/magazin/tasacak-bu-deniz-in-eleni-si-ava-yaman-in-son-pozlarina-yorum-yagdi-bir-baska-guzel-130100607843",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/testo-taylan-salgina-yakalandi-11-bin-679-tl-hastane-ucreti-odedi-bu-fiyat-normal-mi-130100609886",
    "https://www.mynet.com/magazin/kizilcik-serbeti-1-ocak-ta-yok-yeni-bolum-8-ocak-a-ertelendi-130100609889",
    "https://www.mynet.com/magazin/21-27-aralik-2026-haftasi-reyting-lideri-susuz-yaz-tasacak-bu-deniz-ve-yeralti-geride-kaldi-130100609895",
-   "https://www.mynet.com/magazin/27-aralik-2026-reyting-sonuclari-omur-usta-zirvede-130100609898"
+   "https://www.mynet.com/magazin/27-aralik-2026-reyting-sonuclari-omur-usta-zirvede-130100609898",
+   "https://www.mynet.com/magazin/yeralti-29-bolum-tanitimi-yayinlandi-sultan-in-ceylan-a-tokati-defalarca-kez-paylasildi-130100609880"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/yapay-zeka-ajanlari-kendi-modellerini-egitip-kizimiz-dedi-sanal-dugun-yapti-1111163054.html",
    "https://anlatilaninotesi.com.tr/20261221/ab-ulkeleri-made-in-euda-yine-uzlasamadi-gorusmeler-yeni-yila-kaldi-1111163312.html",
    "https://anlatilaninotesi.com.tr/20261221/super-lig-devlerinden-filistin-cagrisi-herkes-sussa-biz-susmayiz-filistin-icin-galatadayiz-1111163388.html",
    "https://anlatilaninotesi.com.tr/20261221/her-derde-deva-tanitimi-yasak-influencer-ve-yapay-zeka-icerikler-dahil-1111163566.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/kubadan-abdye-kirli-siyaset-suclamasi-askeri-mudahale-tehdidine-tepki-1111307805.html",
    "https://anlatilaninotesi.com.tr/20261228/trump-abd-ordusu-kubaya-saldiri-duzenledi-1111308008.html",
    "https://anlatilaninotesi.com.tr/20261228/aralikta-ekonomik-guven-geriledi-1111308348.html",
-   "https://anlatilaninotesi.com.tr/20261228/spk-acikladi-tasfiye-edilen-fonlarda-yeni-odeme-rakami-ve-takvimi-belli-oldu-1111309316.html"
+   "https://anlatilaninotesi.com.tr/20261228/spk-acikladi-tasfiye-edilen-fonlarda-yeni-odeme-rakami-ve-takvimi-belli-oldu-1111309316.html",
+   "https://anlatilaninotesi.com.tr/20261228/testo-taylan-salgina-yakalandi-11-bin-679-liralik-hastane-faturasina-isyan-etti--1111309836.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2951,9 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "mustafakemalpaşa 3 asliye hukuk mahkemesi hakimliği",
-  "iğdır sulh hukuk mahkemesi",
-  "eskişehir valiliği yatırım izleme ve koordinasyon başkanlığı",
   "otobüs firmalarında yılbaşı yoğunluğu",
   "ankara batı 5 asliye ceza mahkemesi",
   "tekman asliye hukuk mahkemesi hakimliği",
@@ -4450,6 +4447,9 @@
   "milot rashicaya süper ligden talip çıktı",
   "bakanlık duyurdu helikopter destekli operasyon",
   "premier ligin 70 milyon euroluk yıldızına kartal kancası transfer formülü hazır",
-  "spk açıkladı tasfiye edilen fonlarda yeni ödeme rakamı ve takvimi belli oldu"
+  "spk açıkladı tasfiye edilen fonlarda yeni ödeme rakamı ve takvimi belli oldu",
+  "ekonomi yönetimi külliyede toplandı küresel ticaret ve sanayi politikaları masada",
+  "yeraltı 29 bölüm tanıtımı yayınlandı sultanın ceylana tokatı defalarca kez paylaşıldı",
+  "testo taylan salgına yakalandı 11 bin 679 liralık hastane faturasına isyan etti"
  ]
 }
