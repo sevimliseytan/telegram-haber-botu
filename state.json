@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/kocaeli/3688068-misafirlige-gittigi-evde-oldurulmustu-silahli-fotograf-ortaya-cikti",
-   "https://www.haber7.com/guncel/haber/3688072-konak-meydaninda-tarihi-gun-cumhurbaskani-erdogan-izmire-mujdeleri-siralayacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3688073-kalkinmanin-ve-refahin-anahtari-enerjide-yuzyilin-yeni-hikayesi",
    "https://www.haber7.com/dunya/haber/3688074-netanyahunin-bir-yili-var",
    "https://www.haber7.com/dunya/haber/3688075-milyonlarca-takipcisi-olan-fenomen-olduruldu-cansiz-bedeni-sokakta-bulundu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3688513-iran-talimat-verdi-sehir-kusatildi-yeni-bir-gazze-yasaniyor",
    "https://www.haber7.com/siyaset/haber/3688514-1-milyar-tl-buhar-oldu-chpde-luks-makam-araci-kavgasi",
    "https://www.haber7.com/dunya/haber/3688517-trumpin-gizli-yazisi-ortaya-cikti-bunu-imzalarsam-3-dunya-savasi-cikar",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688526-altinda-yon-yeniden-asagi-dondu-2026-13-yilin-en-kotusu-olacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688526-altinda-yon-yeniden-asagi-dondu-2026-13-yilin-en-kotusu-olacak",
+   "https://www.haber7.com/guncel/haber/3688527-son-dakika-van-besik-gibi-sallandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688528-asgari-ucret-artti-peki-ya-digerleri-isveren-calisanlara-zam-yapmak-zorunda-mi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/ufuk-beydemir-den-yogun-bakim-paylasimi-kizi-ruby-ile-ilk-kare-130100607810",
    "https://www.mynet.com/magazin/demet-ozdemir-in-dugun-tarzi-cok-begenildi-arkasini-donunce-mest-etti-130100607813",
    "https://www.mynet.com/magazin/mesam-40-inci-yil-donumunu-kutladi-35-odul-sahiplerini-buldu-130100607816",
    "https://www.mynet.com/magazin/ahmet-kaya-nin-ailesi-dava-acmisti-iki-gozum-ahmet-filmi-icin-mahkemeden-karar-cikti-130100607822",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/masterchef-2026-ikinci-yari-finalisti-belli-oldu-armagan-kirant-adini-yari-finale-yazdirdi-130100609850",
    "https://www.mynet.com/magazin/hulya-avsar-oktay-kaynarca-ile-ask-iddiasini-yalanladi-hosuma-da-gitmedi-degil-130100609862",
    "https://www.mynet.com/magazin/atilla-tas-kizi-sezen-tas-ile-son-konusmasini-anlatti-keske-o-telefonu-hic-kapatmasaydim-130100609865",
-   "https://www.mynet.com/magazin/yeni-kanli-nigar-belli-oldu-hulya-avsar-yerine-ebru-cundubeyoglu-130100609874"
+   "https://www.mynet.com/magazin/yeni-kanli-nigar-belli-oldu-hulya-avsar-yerine-ebru-cundubeyoglu-130100609874",
+   "https://www.mynet.com/magazin/salma-hayek-formunu-nasil-koruyor-kemik-suyu-ve-sabah-yuz-yikamama-aliskanligi-130100609883"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261221/gayrettepe-yangininda-kardesini-kaybeden-fatma-getizmen-davanin-basindan-beri-olasi-kast-istiyoruz-1111160737.html",
@@ -2951,8 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "jeoloji mühendisi uyardı 7den büyük bir deprem yaşayabiliriz",
-  "istanbulda korkunç olay 2 kişi ölü bulundu",
   "vali gül duyurdu istanbulda ramazana özel indirim kampanyaları düzenlenecek",
   "arda  kenan rüyası gerçek oluyor dünya devi iki milli yıldızın peşinde",
   "çaykur rizespor fatih karagümrük karşısında son 16 biletini 4 golle aldı",
@@ -4450,6 +4448,8 @@
   "ukraynanın rostovnadonuya düzenlediği saldırıda 6 kişi yaralandı",
   "bir kez daha sallandı vanın muradiye ilçesinde deprem oldu",
   "altında yön yeniden aşağı döndü 2026 13 yılın en kötüsü olacak",
-  "son dakika van beşik gibi sallandı"
+  "son dakika van beşik gibi sallandı",
+  "asgari ücret arttı peki ya diğerleri işveren çalışanlara zam yapmak zorunda mı",
+  "salma hayek formunu nasıl koruyor kemik suyu ve sabah yüz yıkamama alışkanlığı"
  ]
 }
