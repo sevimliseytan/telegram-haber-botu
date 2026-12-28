@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688300-elektrikten-akaryakita-epdk-belirledi-yeni-yilda-uygulanacak-bedeller-aciklandi",
    "https://www.haber7.com/dunya/haber/3688298-direnis-fikri-kaybeder-mi",
    "https://www.haber7.com/ulkede-bugun/haber/3688299-calisanima-konduramam-dedi-600-bin-tllik-vurgun-guvenlik-kamerasina-yansidi",
    "https://www.haber7.com/guncel/haber/3688301-eski-calisandan-fabrikaya-silahli-saldiri-1-olu-1-yarali",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/trabzonspor/haber/3688750-trabzonsporda-ayrilik-sosyal-medyadan-veda-etti",
    "https://www.haber7.com/dunya/haber/3688751-davostan-cumhurbaskani-erdogana-davet",
    "https://ekonomi.haber7.com/ekonomi/haber/3688752-imfnin-giremedigi-13-ulke-aciklandi-avrupa-ve-afrikadan-ulkeler-sasirtti",
-   "https://www.haber7.com/dunya/haber/3688753-kubadan-sert-aciklama-hicbir-zaman-vazgecmeyecegiz"
+   "https://www.haber7.com/dunya/haber/3688753-kubadan-sert-aciklama-hicbir-zaman-vazgecmeyecegiz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688754-bir-bankanin-ismi-degisti-resmen-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiri-alican-parlak-unlu-sanatciyi-sucladi-130100609931"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/fatihte-su-birikintisinde-elektrik-akimina-kapilarak-hayatini-kaybetmisti-8-sanigin-hapsi-istendi-1111175805.html",
    "https://anlatilaninotesi.com.tr/20261221/tffden-olaganustu-toplanti-karari-1111175928.html",
    "https://anlatilaninotesi.com.tr/20261221/ak-parti-grubu-ve-dem-parti-heyeti-mecliste-bir-araya-geldi-1111176059.html",
    "https://anlatilaninotesi.com.tr/20261221/21-aralik-en-uzun-gece-sinopta-yasanacak-1111176536.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/prof-dr-uzgel-abd-venezuelada-yaptigini-birebir-tekrar-edemedi-kuba-baska-bir-hikaye-1111323014.html",
    "https://anlatilaninotesi.com.tr/20261228/disisleri-bakani-fidan-suudi-arabistan-disisleri-bakani-faysal-bin-ferhanla-gorustu-1111326480.html",
    "https://anlatilaninotesi.com.tr/20261228/bakan-ciftciden-kimlik-kartlarinin-gecerlilik-suresine-iliskin-uyari-mesai-saatleri-1-saat-uzatildi-1111326583.html",
-   "https://anlatilaninotesi.com.tr/20261228/kubaya-saldiri-fede-elestiri-petrol-altin-ve-dolar-icin-kritik-senaryolar--1111327227.html"
+   "https://anlatilaninotesi.com.tr/20261228/kubaya-saldiri-fede-elestiri-petrol-altin-ve-dolar-icin-kritik-senaryolar--1111327227.html",
+   "https://anlatilaninotesi.com.tr/20261228/hakkaride-yildirim-panigi-evde-yangin-cikti-1111327785.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2952,8 +2952,6 @@
   ]
  },
  "recent_titles": [
-  "özgür özelden canlı yayında atatürk gafı şoke olan reji uyardı yine de düzeltmedi",
-  "merkez bankası rezervleri 1433 milyar dolar oldu",
   "gaziantep fkden türkiye kupasında gövde gösterisi",
   "son dakika trabzonspor richarlison bombasını patlattı işte maliyeti ve maaşı",
   "yerli mango için katma değerli ihracat fırsatı",
@@ -4451,6 +4449,8 @@
   "dışişleri bakanı fidan suudi arabistan dışişleri bakanı faysal bin ferhanla görüştü",
   "bakan çiftçiden kimlik kartlarının geçerlilik süresine ilişkin uyarı mesai saatleri 1 saat uzatıldı",
   "kübadan sert açıklama hiçbir zaman vazgeçmeyeceğiz",
-  "kübaya saldırı fede eleştiri petrol altın ve dolar için kritik senaryolar"
+  "kübaya saldırı fede eleştiri petrol altın ve dolar için kritik senaryolar",
+  "bir bankanın ismi değişti resmen açıklandı",
+  "hakkaride yıldırım paniği evde yangın çıktı"
  ]
 }
