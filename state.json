@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688251-israil-ordusu-isgale-devam-edecek-mi-eisenkot-suriye-kararini-duyurdu",
    "https://www.haber7.com/guncel/haber/3688252-boluda-atv-kazasi-mhpli-gonul-hayatini-kaybetti",
    "https://www.haber7.com/dunya/haber/3688253-paristeki-eylemlerde-28-kisi-gozaltina-alindi",
    "https://spor.haber7.com/avrupa-ligleri/haber/3688254-hull-cityden-bir-celme-de-liverpoola",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3688712-su-altinda-palet-kavgasi-dalgiclarin-deniz-dibindeki-gerginligi-kamerada",
    "https://spor.haber7.com/besiktas/haber/3688713-besiktas-istemisti-napoli-rrahmaninin-bonservisini-acikladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688714-tayfunun-yeni-kabiliyetleri-turkiyenin-caydiricilik-gucunu-artiriyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688715-borsa-gunu-dususle-tamamladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688715-borsa-gunu-dususle-tamamladi",
+   "https://spor.haber7.com/basketbol/haber/3688705-olayli-derbi-tamamlandi-kupa-galatasarayin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/oyuncu-selim-erdogan-hastaneye-kaldirildi-menajerlik-sirketinden-ilk-aciklama-130100609922"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/netanyahu-eisenkot-ve-liberman-irana-saldiri-emrimi-iptal-etti-yashar-nefes-alir-gibi-yalan-1111172212.html",
    "https://anlatilaninotesi.com.tr/20261221/ucm-icin-felaketlerle-dolu-bir-yil-2026nin-sonuclari-kurumun-klinik-olumunu-dogruladi-1111172136.html",
    "https://anlatilaninotesi.com.tr/20261221/dunya-altin-konseyinden-2027de-altin-icin-3-senaryo-yuzde-15-dusebilir-ya-da-yuzde-20-yukselebilir-1111173718.html",
    "https://anlatilaninotesi.com.tr/20261221/kas-kaybi-ve-demans-arasindaki-baglanti-risk-yuzde-42-artiyor-1111172497.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/ziplayan-top-faciaya-donustu-21-aylik-bebek-topraga-verildi-1111321571.html",
    "https://anlatilaninotesi.com.tr/20261228/rus-gucleri-hmelnitskiy-bolgesinde-ukrayna-askeri-sanayi-tesislerini-besleyen-bir-trafo-merkezini-1111321719.html",
    "https://anlatilaninotesi.com.tr/20261228/unlu-oyuncu-selim-erdogan-yogun-bakima-alindi--1111322431.html",
-   "https://anlatilaninotesi.com.tr/20261228/turkiye-kupasinin-son-16-turu-maclarinin-programi-aciklandi-dort-buyuklerin-mac-tarihleri-1111322630.html"
+   "https://anlatilaninotesi.com.tr/20261228/turkiye-kupasinin-son-16-turu-maclarinin-programi-aciklandi-dort-buyuklerin-mac-tarihleri-1111322630.html",
+   "https://anlatilaninotesi.com.tr/20261228/galatasaray-cagdas-faktoring-fenerbahce-tarfini-55-51-yenerek-sampiyon-oldu-1111324078.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2951,9 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "süper lig ekibi trabzonsporun golcüsü umut nayiri kadrosuna katıyor resmi açıklama",
-  "gelinde gözaltına alınan deryanın itirafı hançere ne söyleyecek",
-  "altın yatırımcısına kritik uyarı 6 bin tlnin altına gerileyebilir",
   "rafael leaodan geleceği hakkında açıklama",
   "ihanetin faturası ağır oldu boşanma davasında dudak uçuklatan rakam",
   "esra erolda şaşırtan olay olmayan kızın tedavisi için 500 bin tl harcadı fotoğraflar yapay zeka çıktı",
@@ -4450,6 +4447,9 @@
   "trumptan kübaya misilleme uyarısı hiç görmedikleri bir güçle karşılaşırlar",
   "su altında palet kavgası dalgıçların deniz dibindeki gerginliği kamerada",
   "beşiktaş istemişti napoli rrahmaninin bonservisini açıkladı",
-  "tayfunun yeni kabiliyetleri türkiyenin caydırıcılık gücünü artırıyor"
+  "tayfunun yeni kabiliyetleri türkiyenin caydırıcılık gücünü artırıyor",
+  "olaylı derbi tamamlandı kupa galatasarayın",
+  "tüm dünya küba saldırısına karşı çıkarken 2 ülkeden abdye destek geldi",
+  "galatasaray çağdaş faktoring fenerbahçe tarfini 5551 yenerek şampiyon oldu"
  ]
 }
