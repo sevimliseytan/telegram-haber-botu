@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3688100-galatasarayda-iki-oyuncuyla-yollar-ayriliyor-sozlesme-feshini-kabul-etti",
-   "https://www.haber7.com/guncel/haber/3688101-bartindaki-maden-faciasinda-aci-haber-1-kisi-daha-yasamini-yitirdi",
    "https://www.haber7.com/3sayfa/haber/3688102-bartinda-maden-ocagindaki-parlamada-olu-sayisi-5e-yukseldi",
    "https://www.haber7.com/seyahat/haber/3688103-adananin-binlerce-yillik-tarihi-yeniden-gun-yuzune-cikiyor",
    "https://spor.haber7.com/basketbol/haber/3688105-76ers-deplasmanda-lakersi-devirdi-adem-bonadan-4-sayi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/galatasaray/haber/3688548-galatasaray-yapacagi-transferle-fenerbahcenin-kasasini-dolduracak",
    "https://spor.haber7.com/galatasaray/haber/3688550-yonetim-maestro-icin-dugmeye-basti-galatasaraydan-torreira-karari",
    "https://www.haber7.com/guncel/haber/3688551-karla-kaplanan-bolgede-surpriz-goruntu-bozkurtlar-doktorun-objektifine-yansidi",
-   "https://www.haber7.com/guncel/haber/3688552-onumuzdeki-secim-vallahi-turkiye-tarihinin-en-onemli-secimidir"
+   "https://www.haber7.com/guncel/haber/3688552-onumuzdeki-secim-vallahi-turkiye-tarihinin-en-onemli-secimidir",
+   "https://www.haber7.com/dunya/haber/3688553-kis-dalgasi-dunyayi-vurdu",
+   "https://www.haber7.com/guncel/haber/3688554-meteorolojiden-yeni-yil-tahmini-milyonlari-ilgilendiren-hava-durumu-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/mesam-40-inci-yil-donumunu-kutladi-35-odul-sahiplerini-buldu-130100607816",
    "https://www.mynet.com/magazin/ahmet-kaya-nin-ailesi-dava-acmisti-iki-gozum-ahmet-filmi-icin-mahkemeden-karar-cikti-130100607822",
    "https://www.mynet.com/magazin/cocuktan-al-haberi-nin-kutu-bebek-ebrar-i-sete-cikmaktan-vazgecmisti-now-tv-ile-anlasti-130100607819",
    "https://www.mynet.com/magazin/derya-ulug-un-ozel-tasarim-gelinligi-hic-begenilmemisti-fiyati-dudak-ucuklatti-130100607825",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/atilla-tas-kizi-sezen-tas-ile-son-konusmasini-anlatti-keske-o-telefonu-hic-kapatmasaydim-130100609865",
    "https://www.mynet.com/magazin/yeni-kanli-nigar-belli-oldu-hulya-avsar-yerine-ebru-cundubeyoglu-130100609874",
    "https://www.mynet.com/magazin/salma-hayek-formunu-nasil-koruyor-kemik-suyu-ve-sabah-yuz-yikamama-aliskanligi-130100609883",
-   "https://www.mynet.com/magazin/testo-taylan-salgina-yakalandi-11-bin-679-tl-hastane-ucreti-odedi-bu-fiyat-normal-mi-130100609886"
+   "https://www.mynet.com/magazin/testo-taylan-salgina-yakalandi-11-bin-679-tl-hastane-ucreti-odedi-bu-fiyat-normal-mi-130100609886",
+   "https://www.mynet.com/magazin/kizilcik-serbeti-1-ocak-ta-yok-yeni-bolum-8-ocak-a-ertelendi-130100609889"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261221/zam-oncesi-bankalarin-emekli-promosyonlari-belli-oldu-35-bin-tlye-ulasan-odemeler-1111161640.html",
@@ -2951,9 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaraymuşspor maçında anlamlı pankart",
-  "galatasaraymuşspor maçında anlamlı pankart 1 ocakta filistin için galatadayız",
-  "yunanistanda israil bağlantılı dinleme skandalı miçotakisin yeğenine gözaltı kararı",
   "eyüpsultanda korkutan kaza araçta sıkışan sürücüyü itfaiye kurtardı o anlar kamerada",
   "beşiktaşın gizli kahramanı salih özcan italianonun vazgeçilmezi oldu",
   "fiyatları yükseltip enflasyonu artıracağım diyen fetöcü hakmartatbak ortağına aklama",
@@ -4450,6 +4447,9 @@
   "yönetim maestro için düğmeye bastı galatasaraydan torreira kararı",
   "karla kaplanan bölgede sürpriz görüntü bozkurtlar doktorun objektifine yansıdı",
   "önümüzdeki seçim vallahi türkiye tarihinin en önemli seçimidir",
-  "kış dalgası dünyayı vurdu"
+  "kış dalgası dünyayı vurdu",
+  "meteorolojiden yeni yıl tahmini milyonları ilgilendiren hava durumu açıklandı",
+  "trafikte kavga eden 2 sürücüye 560 bin tl ceza",
+  "kızılcık şerbeti 1 ocakta yok yeni bölüm 8 ocaka ertelendi"
  ]
 }
