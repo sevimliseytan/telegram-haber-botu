@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/basketbol/haber/3688313-turkiye-kupasi-bu-aksam-sahibini-bulacak-galatasaray-fenerbahce",
    "https://www.haber7.com/guncel/haber/3688314-ankarada-korkunc-kaza-2-olu-1-yarali",
    "https://www.haber7.com/guncel/haber/3688315-yilbasi-gecesi-hava-durumu-nasil-olacak-kar-yagacak-iller-belli-oldu",
    "https://www.haber7.com/dunya/haber/3688316-kubadan-abdye-savas-mesaji-biz-haziriz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/resmi-ilanlar/haber/3687920-ankara-4-sulh-hukuk-mahkemesi",
    "https://spor.haber7.com/galatasaray/haber/3688759-dursun-ozbek-en-iyisini-yapacagiz",
    "https://www.haber7.com/dunya/haber/3688760-trumptan-macrona-sert-tepki-fransiz-devrimiyle-ilgilen",
-   "https://www.haber7.com/guncel/haber/3688761-ebebek-kurucusu-erdogmustan-tepki-cuma-saati-magaza-acilmadigi-icin-tutanak-tutuldu"
+   "https://www.haber7.com/guncel/haber/3688761-ebebek-kurucusu-erdogmustan-tepki-cuma-saati-magaza-acilmadigi-icin-tutanak-tutuldu",
+   "https://www.haber7.com/siyaset/haber/3688762-ak-partide-12-gorevlendirme-hayati-yazicinin-tum-ekibi-degisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiri-alican-parlak-unlu-sanatciyi-sucladi-130100609931"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/21-aralik-en-uzun-gece-sinopta-yasanacak-1111176536.html",
    "https://anlatilaninotesi.com.tr/20261221/polonya-kaliningradla-sinir-bolgesinde-700-kilometrelik-bir-tahkimat-hatti-olusturuyor-1111176668.html",
    "https://anlatilaninotesi.com.tr/20261221/ibb-davasi-1234-sayfalik-mutaala-mahkemeye-sunuldu-1111176902.html",
    "https://anlatilaninotesi.com.tr/20261221/trabzonspor-kocaelispora-905de-yenildi-1111177110.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/kubaya-saldiri-fede-elestiri-petrol-altin-ve-dolar-icin-kritik-senaryolar--1111327227.html",
    "https://anlatilaninotesi.com.tr/20261228/hakkaride-yildirim-panigi-evde-yangin-cikti-1111327785.html",
    "https://anlatilaninotesi.com.tr/20261228/kirsehirde-otomobil-tirla-carpisti-4-kisi-oldu-1111328178.html",
-   "https://anlatilaninotesi.com.tr/20261229/yunanistanda-salgin-onlemi-hastanelerde-maske-zorunlu-hale-geldi-1111328348.html"
+   "https://anlatilaninotesi.com.tr/20261229/yunanistanda-salgin-onlemi-hastanelerde-maske-zorunlu-hale-geldi-1111328348.html",
+   "https://anlatilaninotesi.com.tr/20261229/doguda-kar-yagisi-egitimi-durdurdu-hakkaride-okullar-tatil-edildi-1111328647.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2952,8 +2952,6 @@
   ]
  },
  "recent_titles": [
-  "bankacılık sektörünün mevduatı arttı",
-  "tolgahan sayışman rabia soytürk ve pelin akilli başkasının şarkısı 7 ocakta yayınlanacak",
   "anlaşma sağlandı kevin de bruynenin yeni takımı belli oldu",
   "trabzonda yerli hamsi tezgahlarda boy göstermeye başladı",
   "11 kişi can vermişti kuzey marmara otoyolundaki kazaya ilişkin davada karar açıklandı",
@@ -4451,6 +4449,8 @@
   "yunanistanda salgın önlemi hastanelerde maske zorunlu hale geldi",
   "dursun özbek en iyisini yapacağız",
   "trumptan macrona sert tepki fransız devrimiyle ilgilen",
-  "ebebek kurucusu erdoğmuştan tepki cuma saati mağaza açılmadığı için tutanak tutuldu"
+  "ebebek kurucusu erdoğmuştan tepki cuma saati mağaza açılmadığı için tutanak tutuldu",
+  "ak partide 12 görevlendirme hayati yazıcının tüm ekibi değişti",
+  "doğuda kar yağışı eğitimi durdurdu hakkaride okullar tatil edildi"
  ]
 }
