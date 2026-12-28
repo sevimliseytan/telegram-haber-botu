@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3688174-mohamed-salahin-noel-paylasimina-mesut-ozilden-tepki",
-   "https://www.haber7.com/teknoloji/haber/3688175-7-kesin-yasagi-duyurdular-insanlari-yok-etmeyeceksin-yeni-kural-eklediler-ama",
    "https://www.haber7.com/otomobil/haber/3688088-acele-edin-2-milyon-tlnin-altinda-araba-modelleri-geliyor-dev-firsat",
    "https://spor.haber7.com/super-lig/haber/3688176-super-ligde-16-haftanin-en-istikrarli-14-futbolcusu-belli-oldu",
    "https://www.haber7.com/guncel/haber/3688177-akincidan-sahin-som-b1-fuzesi-ile-tam-isabet",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3688637-sapanca-golunde-sevindiren-gelisme-sadece-20-santimetre-kaldi",
    "https://www.haber7.com/kultur/haber/3688639-turkiyenin-milli-kultur-ve-sanat-politikalari-yeniden-sekilleniyor",
    "https://spor.haber7.com/galatasaray/haber/3688638-galatasaraydan-surpriz-atak-trabzonsporun-yildiziyla-temas-kuruldu",
-   "https://www.haber7.com/dunya/haber/3688640-israilli-yarbaydan-4-yasindaki-filistinlileri-oldurme-emri"
+   "https://www.haber7.com/dunya/haber/3688640-israilli-yarbaydan-4-yasindaki-filistinlileri-oldurme-emri",
+   "https://spor.haber7.com/fenerbahce/haber/3688641-fenerbahce-acikladi-4-futbolcu-kamp-kadrosuna-dahil-edilmedi",
+   "https://www.haber7.com/guncel/haber/3688642-muglada-deprem-meydana-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/tasacak-bu-deniz-in-eleni-si-ava-yaman-in-son-pozlarina-yorum-yagdi-bir-baska-guzel-130100607843",
    "https://www.mynet.com/magazin/berkay-sahin-kizi-mihre-nin-yuzunu-ilk-kez-gosterdi-masallah-demeden-gecmeyin-130100607846",
    "https://www.mynet.com/magazin/biri-isirmaya-calisti-biri-yumruk-atti-canli-yayindaki-o-anlar-gundem-oldu-130100607849",
    "https://www.mynet.com/magazin/mfo-nun-fuat-i-fuat-guner-davete-sevgilisiyle-geldi-yas-farki-dikkat-cekti-130100607855",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/27-aralik-2026-reyting-sonuclari-omur-usta-zirvede-130100609898",
    "https://www.mynet.com/magazin/yeralti-29-bolum-tanitimi-yayinlandi-sultan-in-ceylan-a-tokati-defalarca-kez-paylasildi-130100609880",
    "https://www.mynet.com/magazin/demet-ozdemir-guzellik-rutininde-bol-su-ve-turk-kahvesi-maskesini-eksik-etmiyor-130100609901",
-   "https://www.mynet.com/magazin/3-ocak-ta-teskilat-var-mi-trt-karar-degistirdi-yilbasi-tatilinde-yeni-bolum-yayinlanacak-130100609904"
+   "https://www.mynet.com/magazin/3-ocak-ta-teskilat-var-mi-trt-karar-degistirdi-yilbasi-tatilinde-yeni-bolum-yayinlanacak-130100609904",
+   "https://www.mynet.com/magazin/deniz-baysal-annesine-bu-sozlerle-veda-etti-sen-en-zorlu-savasi-kazandin-130100609910"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261221/dsoden-kongoda-ateskes-cagrisi-catismalar-ebola-salginini-korukluyor-1111166426.html",
@@ -2951,8 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "konya milletvekili yüksel yeniden refah partisinden istifa etti rotası belli oldu",
-  "kara kartal son 16 bileti için sahneye çıkıyor beşiktaşeskişehirspor muhtemel 11ler",
   "yurt dışında okuyan türk öğrencilerin sayısı 9 yılda 71 arttı",
   "yapay zeka ajanlarında yeni dönem insan benzeri davranışlar bilinç anlamına gelmiyor",
   "şifanur gülün davet tarzı beğenilmedi evdeki perdeyi üstüne dolamış",
@@ -4450,6 +4448,8 @@
   "galatasaraydan sürpriz atak trabzonsporun yıldızıyla temas kuruldu",
   "israilli yarbaydan 4 yaşındaki filistinlileri öldürme emri",
   "fenerbahçe açıkladı 4 futbolcu kamp kadrosuna dahil edilmedi",
-  "egedeki depremler daha büyük bir depremi tetikler mi prof dr hasan sözbilirden muğla açıklaması"
+  "egedeki depremler daha büyük bir depremi tetikler mi prof dr hasan sözbilirden muğla açıklaması",
+  "muğlada deprem meydana geldi",
+  "deniz baysal annesine bu sözlerle veda etti sen en zorlu savaşı kazandın"
  ]
 }
