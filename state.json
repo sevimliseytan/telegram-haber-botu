@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688163-seker-hastasi-dostu-icin-uretti-dunya-liderlerinin-sofrasina-kadar-uzandi",
    "https://www.haber7.com/guncel/haber/3688164-milli-sairin-hic-bilinmeyen-hatiralari-gun-yuzune-cikti",
    "https://www.haber7.com/guncel/haber/3688083-son-dakika-baskan-erdogan-tarihi-diyerek-duyurdu-izmirde-de-basliyor",
    "https://www.haber7.com/dunya/haber/3688165-aselsanin-sama-gonderecegi-sistem-israili-endiselendirdi-hava-ustunlugumuz-tehlikede",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3688621-rusyadan-son-dakika-turkiye-aciklamasi-tarih-verdiler",
    "https://www.haber7.com/guncel/haber/3688622-imamoglunun-savunmasinda-atif-yaptigi-gazeteci-konustu-diploma-cambazinin-ucuz-yalani",
    "https://spor.haber7.com/spor/haber/3688623-galatasaray-fenerbahce-kadin-basketbol-finali-ne-zaman-hangi-kanalda-ve-saat-kacta",
-   "https://www.haber7.com/guncel/haber/3688625-kolunu-kaybetmesi-meslek-sevgisine-engel-olmadi"
+   "https://www.haber7.com/guncel/haber/3688625-kolunu-kaybetmesi-meslek-sevgisine-engel-olmadi",
+   "https://www.haber7.com/dunya/haber/3688624-son-dakika-kktcde-hava-sahasi-ihlali-turk-f-16lari-aninda-havalandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/3-ocak-ta-teskilat-var-mi-trt-karar-degistirdi-yilbasi-tatilinde-yeni-bolum-yayinlanacak-130100609904"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/pentagon-kontrollu-f-35ler-turkiyeye-uygun-degil-bu-tarihi-bir-hata-1111165573.html",
    "https://anlatilaninotesi.com.tr/20261221/canli-yayinda-muhabirin-telefonu-calindi-hirsiz-kendini-cekti-1111165331.html",
    "https://anlatilaninotesi.com.tr/20261221/buyukelci-karlov-rus-disislerinde-anildi-lavrov-konustu-tum-yasamini-ulkesine-hizmet-etmeye-adadi-1111166272.html",
    "https://anlatilaninotesi.com.tr/20261221/40-yillik-arazi-anlasmazligi-sona-erdi-iki-dava-sonuclandi-1111166648.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/kubali-buyukelciden-trumpin-saldiri-aciklamasina-sert-tepki-suc-ve-yasa-disi-1111311643.html",
    "https://anlatilaninotesi.com.tr/20261228/istanbulda-yagislar-yuz-guldurdu-barajlara-dusen-yagis-son-10-yilin-en-yuksek-seviyesine-ulasti-1111312114.html",
    "https://anlatilaninotesi.com.tr/20261228/rusya-savunma-bakanligi-donetskte-2-yerlesim-birimi-kontrol-altina-alindi-1111312984.html",
-   "https://anlatilaninotesi.com.tr/20261228/abd-kuba-gerilimi-devrimden-havana-saldirisina-67-yilin-kriz-tarihi-1111313213.html"
+   "https://anlatilaninotesi.com.tr/20261228/abd-kuba-gerilimi-devrimden-havana-saldirisina-67-yilin-kriz-tarihi-1111313213.html",
+   "https://anlatilaninotesi.com.tr/20261228/akkuyu-ngsnin-birinci-guc-unitesinde-fiziksel-baslatma-asamasi-basladi-1111313859.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2951,11 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "aybüke yılmaz güneşin doğduğu yerde derya dengeleri değiştirecek",
-  "altın fiyatlarında fed beklentisi tahminler değişti",
-  "taksi işletmecilerine kdvde hasılat esaslı vergilendirme imkanı",
-  "sağlık vadisinin yeri belli oldu resmi gazetede yayımlandı kızılcahamamda kurulacak",
-  "taksi işletmecilerine yeni vergi dönemi düzenleme 1 ocak 2027de başlıyor",
   "abdde suriye çağrısı acele etmeliyiz",
   "meteoroloji saat verdi 1800de başlıyor 18 ilde kar alarmı",
   "memurların zam ve tazminat kararı 2027de de uygulanacak",
@@ -4450,6 +4445,11 @@
   "imamoğlunun savunmasında atıf yaptığı gazeteci konuştu diploma cambazının ucuz yalanı",
   "galatasaray  fenerbahçe kadın basketbol finali ne zaman hangi kanalda ve saat kaçta",
   "kolunu kaybetmesi meslek sevgisine engel olmadı",
-  "bmden helikopterli ihlal kktcdeki türk f16ları havalandı"
+  "bmden helikopterli ihlal kktcdeki türk f16ları havalandı",
+  "son dakika kktcde hava sahası ihlali türk f16ları anında havalandı",
+  "ikinci yılını doldurdu türksat 6a dünyanın çevresinde 732 tur attı",
+  "akkuyu nükleer güç santrali ne zaman açılıyor ilk elektrik tarihi belli oldu",
+  "cenk tosuna büyük şok",
+  "akkuyu ngsnin birinci güç ünitesinde fiziksel başlatma aşaması başladı"
  ]
 }
