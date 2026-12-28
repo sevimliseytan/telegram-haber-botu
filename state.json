@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688185-eisenkot-ile-ilgili-carpici-iran-degerlendirmesi",
-   "https://www.haber7.com/siyaset/haber/3688186-kilicdaroglundan-ekrem-imamogluna-cevap",
-   "https://www.haber7.com/yasam/haber/3688076-suruculer-dikkat-10-gun-kurali-zorunlu-oldu-vakit-kaybetmeden-yapin",
    "https://www.haber7.com/medya/haber/3688188-dunyayi-geziyorum-programi-bu-hafta-isvicrede",
    "https://www.haber7.com/dunya/haber/3688187-arap-birligi-ve-iitden-arjantin-devlet-baskani-mileiye-sozlerini-geri-alma-cagrisi",
    "https://spor.haber7.com/fenerbahce/haber/3688189-lukaku-icin-ilk-transfer-hamlesi-geldi-ayrilik-kapida",
@@ -1391,7 +1388,10 @@
    "https://spor.haber7.com/basketbol/haber/3688647-besiktastan-sakatlik-aciklamasi-bag-yaralanmasi-tespit-edildi",
    "https://spor.haber7.com/trabzonspor/haber/3688648-trabzonsporda-ilk-yariya-salah-damgasi-super-lig-ekibinden-fazla-gol-atti",
    "https://www.haber7.com/guncel/haber/3688649-son-dakika-afad-datca-aciklarinda-48-buyuklugunde-deprem",
-   "https://www.haber7.com/guncel/haber/3688642-son-dakika-datca-pes-pese-2-deprem-42-ve-48-ile-sallandi"
+   "https://www.haber7.com/guncel/haber/3688642-son-dakika-datca-pes-pese-2-deprem-42-ve-48-ile-sallandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688651-ekonomi-koordinasyon-kurulundan-kritik-ab-mesaji-turkiyenin-atacagi-adimlar-aciklandi",
+   "https://www.haber7.com/dunya/haber/3688652-putinin-tatil-rotalari-gezileri-bile-ifsa-oldu-fitness-uygulamasi-basini-yakti",
+   "https://spor.haber7.com/spor/haber/3688653-sahinbeyden-pendik-karsisinda-net-galibiyet"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/daha-17-yeni-bolum-ne-zaman-3-ocak-ta-yok-130100609913"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/tbmm-baskani-kurtulmustan-yeni-anayasa-mesaji-1982-anayasasinin-devam-etmesi-dusunulemez-1111168183.html",
    "https://anlatilaninotesi.com.tr/20261221/trumptan-ara-secimlere-hile-iddiasi-postayla-oy-kullanma-sureci-kontrolden-cikti-1111168252.html",
    "https://anlatilaninotesi.com.tr/20261221/cumhurbaskani-erdogan-son-iki-anayasamiz-dogrudan-darbe-urunudur-1111167920.html",
    "https://anlatilaninotesi.com.tr/20261221/cinde-11-yil-sonra-ilk-mers-vakalari-bir-kisi-hayatini-kaybetti-1111168605.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/pendik-anadolu-lisesi-muduru-ismail-bayramin-olumu-santaj-sorusturmasinda-2-tutuklama-1111315232.html",
    "https://anlatilaninotesi.com.tr/20261228/avrupa-cagi-kacirdi-halklar-kartlarini-cikartiyor-1111315632.html",
    "https://anlatilaninotesi.com.tr/20261228/kuba-disisleri-bakanligi-abdnin-saldirisi-uluslararasi-baris-ve-guvenlik-ilkelerine-yonelik-1111315870.html",
-   "https://anlatilaninotesi.com.tr/20261228/yilin-son-ekk-toplantisi-sona-erdi-surdurulebilir-buyume-ve-refah-artisini-saglamayi-hedefliyoruz-1111315796.html"
+   "https://anlatilaninotesi.com.tr/20261228/yilin-son-ekk-toplantisi-sona-erdi-surdurulebilir-buyume-ve-refah-artisini-saglamayi-hedefliyoruz-1111315796.html",
+   "https://anlatilaninotesi.com.tr/20261228/cin-disisleri-bakanligi-abdnin-kubaya-duzenledigi-saldiriyi-kinadi-1111316303.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2951,9 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "4 aylık eşini teklifini reddedince vurdu",
-  "bakan uraloğlu duyurdu irak ile kalkınma yolu mutabakat zaptı imzalandı",
-  "şanlıurfada 88 düzensiz göçmen yakalandı",
   "arda turana büyük talip türk futbol tarihine geçecek",
   "bilecikte kaygan zemin kazaya neden oldu bir kişi yaralandı",
   "iskenderunda korkutan yangın 6 vatandaş kurtarıldı",
@@ -4450,6 +4447,9 @@
   "yılın son ekk toplantısı sona erdi sürdürülebilir büyüme ve refah artışını sağlamayı hedefliyoruz",
   "son dakika datça peş peşe 2 deprem 42 ve 48 ile sallandı",
   "ekonomi koordinasyon kurulundan kritik ab mesajı türkiyenin atacağı adımlar açıklandı",
-  "putinin tatil rotaları gezileri bile ifşa oldu fitness uygulaması başını yaktı"
+  "putinin tatil rotaları gezileri bile ifşa oldu fitness uygulaması başını yaktı",
+  "şahinbeyden pendik karşısında net galibiyet",
+  "bahçelinin danışmanından mansur yavaşa adaylık çıkışı kendisi de biliyor",
+  "çin dışişleri bakanlığı abdnin kübaya düzenlediği saldırıyı kınadı"
  ]
 }
