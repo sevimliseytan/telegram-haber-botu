@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/medya/haber/3688171-konyanin-essiz-degerleri-harunla-sen-yollarda",
-   "https://www.haber7.com/dunya/haber/3688159-isgalin-bahanesi-hazir-ilk-bayrak-dikildi-israilin-yeni-hedefi-artik-misir",
-   "https://www.haber7.com/konya/3688172-konya-bilim-merkezi-667-bin-bilim-meraklisini-agirladi",
-   "https://www.haber7.com/guncel/haber/3688173-fiyatlari-makbuzla-sisirdiler-fetonun-ekonomik-tetikcisi-hakmarin-sahiplerine-dava",
    "https://spor.haber7.com/futbol/haber/3688174-mohamed-salahin-noel-paylasimina-mesut-ozilden-tepki",
    "https://www.haber7.com/teknoloji/haber/3688175-7-kesin-yasagi-duyurdular-insanlari-yok-etmeyeceksin-yeni-kural-eklediler-ama",
    "https://www.haber7.com/otomobil/haber/3688088-acele-edin-2-milyon-tlnin-altinda-araba-modelleri-geliyor-dev-firsat",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/3sayfa/haber/3688632-manisada-46-yil-hapisle-aranan-hukumlu-yakalandi",
    "https://www.haber7.com/guncel/haber/3688635-erdogandan-son-dakika-aciklamalar",
    "https://www.haber7.com/guncel/haber/3688636-mihribanin-katilinin-cezasi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3688635-cumhurbaskani-erdogan-saglikta-dunyadan-fersah-fersah-ilerideyiz"
+   "https://www.haber7.com/guncel/haber/3688635-cumhurbaskani-erdogan-saglikta-dunyadan-fersah-fersah-ilerideyiz",
+   "https://www.haber7.com/guncel/haber/3688637-sapanca-golunde-sevindiren-gelisme-sadece-20-santimetre-kaldi",
+   "https://www.haber7.com/kultur/haber/3688639-turkiyenin-milli-kultur-ve-sanat-politikalari-yeniden-sekilleniyor",
+   "https://spor.haber7.com/galatasaray/haber/3688638-galatasaraydan-surpriz-atak-trabzonsporun-yildiziyla-temas-kuruldu",
+   "https://www.haber7.com/dunya/haber/3688640-israilli-yarbaydan-4-yasindaki-filistinlileri-oldurme-emri"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/3-ocak-ta-teskilat-var-mi-trt-karar-degistirdi-yilbasi-tatilinde-yeni-bolum-yayinlanacak-130100609904"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261221/40-yillik-arazi-anlasmazligi-sona-erdi-iki-dava-sonuclandi-1111166648.html",
    "https://anlatilaninotesi.com.tr/20261221/dsoden-kongoda-ateskes-cagrisi-catismalar-ebola-salginini-korukluyor-1111166426.html",
    "https://anlatilaninotesi.com.tr/20261221/yerel-yonetimlerden-trumpa-dava-ontario-golunun-isim-degisikligine-itiraz-1111164838.html",
    "https://anlatilaninotesi.com.tr/20261221/beyaz-kelebeklerin-solistiydi-sarkici-ulku-ust-sarpkan-yasamini-yitirdi-1111167772.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261228/abd-kuba-gerilimi-devrimden-havana-saldirisina-67-yilin-kriz-tarihi-1111313213.html",
    "https://anlatilaninotesi.com.tr/20261228/akkuyu-ngsnin-birinci-guc-unitesinde-fiziksel-baslatma-asamasi-basladi-1111313859.html",
    "https://anlatilaninotesi.com.tr/20261228/turkiyede-bircok-projeye-imza-atmisti-insaat-sirketi-konkordato-ilan-etti-1111314057.html",
-   "https://anlatilaninotesi.com.tr/20261228/rusya-disisleri-bakanligi-abdnin-kubaya-yonelik-saldirilarini-kinadi-1111314205.html"
+   "https://anlatilaninotesi.com.tr/20261228/rusya-disisleri-bakanligi-abdnin-kubaya-yonelik-saldirilarini-kinadi-1111314205.html",
+   "https://anlatilaninotesi.com.tr/20261228/egedeki-depremler-daha-buyuk-bir-depremi-tetikler-mi-prof-dr-hasan-sozbilirden-mugla-aciklamasi-1111314353.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2951,9 +2951,6 @@
   ]
  },
  "recent_titles": [
-  "taksilere yeni imkan kdvde hasılat esaslı vergilendirme usulü geliyor",
-  "bakan çiftçiden kaymakamlara altın öğütler",
-  "220 milyon yıllık mağaradan çıkanlar şoke etti herkes bunu konuşuyor",
   "konya milletvekili yüksel yeniden refah partisinden istifa etti rotası belli oldu",
   "kara kartal son 16 bileti için sahneye çıkıyor beşiktaşeskişehirspor muhtemel 11ler",
   "yurt dışında okuyan türk öğrencilerin sayısı 9 yılda 71 arttı",
@@ -4450,6 +4447,9 @@
   "cumhurbaşkanı erdoğan sağlıkta dünyadan fersah fersah ilerideyiz",
   "sapanca gölünde sevindiren gelişme sadece 20 santimetre kaldı",
   "türkiyenin milli kültür ve sanat politikaları yeniden şekilleniyor",
-  "galatasaraydan sürpriz atak trabzonsporun yıldızıyla temas kuruldu"
+  "galatasaraydan sürpriz atak trabzonsporun yıldızıyla temas kuruldu",
+  "israilli yarbaydan 4 yaşındaki filistinlileri öldürme emri",
+  "fenerbahçe açıkladı 4 futbolcu kamp kadrosuna dahil edilmedi",
+  "egedeki depremler daha büyük bir depremi tetikler mi prof dr hasan sözbilirden muğla açıklaması"
  ]
 }
