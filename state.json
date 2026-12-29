@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3688174-mesut-ozilden-mohamed-salah-yalanlamasi-aciklama-yapti",
-   "https://www.haber7.com/kultur/haber/3688413-fazil-say-ve-howard-griffiths-17-yil-sonra-istanbul-senfonisi-icin-bulustu",
    "https://www.haber7.com/siyaset/haber/3688414-yeni-partide-miting-husrani-ozgur-ozel-umdugunu-bulamadi-bos-meydana-konustu",
    "https://www.haber7.com/guncel/haber/3688415-80-yasinda-7-kitap-yazdi-siirleriyle-genclere-sesleniyor",
    "https://www.haber7.com/guncel/haber/3688416-manisada-kahreden-kaza-anne-oldu-esi-ve-bebegi-yaralandi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/ulkede-bugun/haber/3688866-sinavlardan-kaldi-ama-vazgecmedi-duzcede-61-yasinda-ehliyet-aldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688868-borsa-sirketlerinin-yuzde-75i-yatirimcisina-kaybettirdi",
    "https://www.haber7.com/guncel/haber/3688869-cok-sayida-kadin-ifade-verdi-murat-ongun-hakkinda-fuhus-iddianamesi",
-   "https://spor.haber7.com/trabzonspor/haber/3688870-gedson-fernandes-yesil-isigi-yakti-adim-adim-super-lig-devine"
+   "https://spor.haber7.com/trabzonspor/haber/3688870-gedson-fernandes-yesil-isigi-yakti-adim-adim-super-lig-devine",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688871-milyonlari-ilgilendiren-degisim-yuzde-30-zam-geliyor",
+   "https://www.haber7.com/dunya/haber/3688872-yunanistani-karistiran-uniforma-askerimiz-turk-kumasi-giyecek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/sana-deger-programi-bitti-mi-sessiz-sedasiz-final-yapildi-130100607927",
    "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933",
    "https://www.mynet.com/magazin/besiktas-taraftarina-siddet-sonrasi-ebru-polat-batum-daki-konserini-iptal-etti-130100607939",
    "https://www.mynet.com/magazin/rumer-willis-ten-demansla-mucadele-eden-babasi-bruce-willis-le-duygulandiran-paylasim-130100607942",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/susuz-yaz-5-bolum-3-tanitim-izle-aglamaktan-icim-disima-cikti-130100609994",
    "https://www.mynet.com/magazin/survivor-2027-ne-zaman-baslayacak-ertelendi-mi-survivor-2027-kadrosu-belli-oldu-mu-130100609997",
    "https://www.mynet.com/magazin/survivor-2027-ertelendi-ilk-bolum-1-ocak-yerine-2-ocak-ta-ekranda-20-kisilik-kadro-belli-oldu-130100609997",
-   "https://www.mynet.com/magazin/yilbasi-haftasinda-karakuyu-yayinlanacak-mi-31-aralik-icin-karar-verildi-130100610000"
+   "https://www.mynet.com/magazin/yilbasi-haftasinda-karakuyu-yayinlanacak-mi-31-aralik-icin-karar-verildi-130100610000",
+   "https://www.mynet.com/magazin/dusup-basini-carpmisti-cicek-taksi-nin-abuzer-i-selim-erdogan-yogun-bakima-kaldirildi-130100610003"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
@@ -2954,10 +2954,6 @@
   ]
  },
  "recent_titles": [
-  "yüksekova 3 asliye hukuk mahkemesi",
-  "kırklareli 1 ağır ceza mahkemesi",
-  "nevşehir icra müdürlüğü",
-  "dörtyol 1 sulh hukuk mahkemesi hakimliği",
   "konya 25 asliye ceza mahkemesi",
   "gecenin kahramanı rashica durumum kolay değil",
   "kağıttan uçaklara 2030da uçar hazımsızlıklarına tokat gibi cevap",
@@ -4453,6 +4449,10 @@
   "borsa şirketlerinin yüzde 75i yatırımcısına kaybettirdi",
   "çok sayıda kadın ifade verdi murat ongun hakkında fuhuş suçlaması",
   "gedson fernandes yeşil ışığı yaktı adım adım süper lig devine",
-  "milyonları ilgilendiren değişim yüzde 30 zam geliyor"
+  "milyonları ilgilendiren değişim yüzde 30 zam geliyor",
+  "yunanistanı karıştıran üniforma askerimiz türk kumaşı giyecek",
+  "karnında şişlikle yaşıyordu gerçek ameliyatta ortaya çıktı",
+  "trafikte görenler ne olduğunu şaşırdı sürücüye pahalıya patladı para cezası uygulandı",
+  "düşüp başını çarpmıştı çiçek taksinin abuzeri selim erdoğan yoğun bakıma kaldırıldı"
  ]
 }
