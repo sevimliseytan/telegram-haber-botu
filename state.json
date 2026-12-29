@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688509-ege-denizi-besik-gibi-sallaniyor-48-ve-5-buyuklugunde-pes-pese-depremler",
-   "https://www.haber7.com/dunya/haber/3688510-trump-faize-savas-acti-fedi-abdnin-en-buyuk-dusmani-ilan-etti",
-   "https://www.haber7.com/dunya/haber/3688511-almanyada-turklerin-tartismasi-kanli-bitti",
-   "https://www.haber7.com/guncel/haber/3688512-fon-sorusturmasinda-flas-gelisme-3-isim-tahliye-edildi",
    "https://www.haber7.com/dunya/haber/3688513-iran-talimat-verdi-sehir-kusatildi-yeni-bir-gazze-yasaniyor",
    "https://www.haber7.com/siyaset/haber/3688514-1-milyar-tl-buhar-oldu-chpde-luks-makam-araci-kavgasi",
    "https://www.haber7.com/dunya/haber/3688517-trumpin-gizli-yazisi-ortaya-cikti-bunu-imzalarsam-3-dunya-savasi-cikar",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/kitap/haber/3688976-ceyrek-asrin-siyasi-ve-tarihi-panoramasi-medyada-ceyrek-asir",
    "https://www.haber7.com/dunya/haber/3688978-azerbaycanda-2027-islam-medeniyeti-yili-ilan-edildi",
    "https://www.haber7.com/guncel/haber/3688980-izmirdeki-yeni-nesil-koruluk-duragina-tasli-saldiri-zanli-tutuklandi",
-   "https://spor.haber7.com/futbol/haber/3688982-genclerbirligi-arda-guleri-tebrik-etti"
+   "https://spor.haber7.com/futbol/haber/3688982-genclerbirligi-arda-guleri-tebrik-etti",
+   "https://www.haber7.com/dunya/haber/3688983-son-dakika-trump-gelismeyi-duyurdu-ukrayna-rusya-arasinda-esir-takasi",
+   "https://www.haber7.com/guncel/haber/3688984-batmanda-sosyal-medyada-silah-teshiri-yapan-7-supheli-yakalandi",
+   "https://www.haber7.com/3sayfa/haber/3688986-igdirda-285-altin-sikke-ele-gecirildi-2-gozalti",
+   "https://www.haber7.com/dunya/haber/3688985-iki-komsu-ulke-arasinda-gerilim-buyuyor-bilanco-agirlasiyor-savas-ilan-ettiler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html",
    "https://anlatilaninotesi.com.tr/20261222/hastanede-sirasini-beklerken-kalbi-durdu-koridordan-gecen-doktorun-mudahalesiyle-hayata-dondu-1111195752.html",
    "https://anlatilaninotesi.com.tr/20261222/guzellik-merkezinde-yangin-cikti-biri-bebek-uc-kisi-hayatini-kaybetti-1111196488.html",
    "https://anlatilaninotesi.com.tr/20261222/meb-duyurdu-ulke-genelinde-yapilacak-ortak-yazili-sinav-tarihi-belli-oldu-1111196969.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/ispanya-krali-felipe-basbakan-adayi-olarak-feijooyu-gosterdi-1111344975.html",
    "https://anlatilaninotesi.com.tr/20261229/konyada-6-katli-binanin-cokmesi-3-supheli-daha-gozaltina-alindi-1111345190.html",
    "https://anlatilaninotesi.com.tr/20261229/arif-kocabiyik-serbest-birakildi-1111345690.html",
-   "https://anlatilaninotesi.com.tr/20261229/mahmutbey-bahcesehir-esenyurt-metro-hatti-calismalarinda-onemli-bir-esik-asildi-ne-zaman-acilacagi-1111345798.html"
+   "https://anlatilaninotesi.com.tr/20261229/mahmutbey-bahcesehir-esenyurt-metro-hatti-calismalarinda-onemli-bir-esik-asildi-ne-zaman-acilacagi-1111345798.html",
+   "https://anlatilaninotesi.com.tr/20261229/israil-basini-netanyahu-basbakanlik-konutu-olarak-kullanilan-daireden-cikmiyor-1111345956.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2956,8 +2956,6 @@
   ]
  },
  "recent_titles": [
-  "tüyleri taranıyor manikür yapılıyor van kedileri yeni yıla hazırlanıyor",
-  "bihter ve hürrem sultan olabilirmiş ünlü oyuncu yıllar sonra itiraf etti",
   "rusya ukrayna ordusu son 24 saatte ateşkesi 3 bin 210 kez ihlal etti",
   "bilal erdoğandan putinle sürpriz görüşme ziyaretin ayrıntıları belli oldu",
   "3 kişinin yaralandığı kaldırımda yine çökme yanındaki bina boşaltıldı",
@@ -4455,6 +4453,8 @@
   "son dakika trump gelişmeyi duyurdu ukraynarusya arasında esir takası",
   "batmanda sosyal medyada silah teşhiri yapan 7 şüpheli yakalandı",
   "iğdırda 285 altın sikke ele geçirildi 2 gözaltı",
-  "iki komşu ülke arasında gerilim büyüyor bilanço ağırlaşıyor savaş ilan ettiler"
+  "iki komşu ülke arasında gerilim büyüyor bilanço ağırlaşıyor savaş ilan ettiler",
+  "israil basını netanyahu başbakanlık konutu olarak kullanılan daireden çıkmıyor",
+  "abdnin kübaya saldırmasının asıl nedeni"
  ]
 }
