@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3688399-ingiliz-sarah-longbottom-turkceyi-fethiyedeki-koroda-turkulerle-ogreniyor",
-   "https://www.haber7.com/dunya/haber/3688392-irak-ordusu-20-yildir-giremedigi-koylere-girdi-yankisi-irandan-geldi",
    "https://spor.haber7.com/fenerbahce/haber/3688400-fenerbahcenin-en-hircin-futbolcusu-belli-oldu",
    "https://www.haber7.com/guncel/haber/3688401-kagithanede-33-gun-arayla-2-saldiri-girisimi-onlendi",
    "https://www.haber7.com/guncel/haber/3688402-izinsiz-kazida-patlama-1i-agir-3-yarali",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688855-memur-ve-emeklinin-gozu-4-ocakta-zam-orani-belli-olacak",
    "https://www.haber7.com/guncel/haber/3688854-mardinde-goz-gozu-gormedi-gorus-mesafesi-10-metreye-dustu",
    "https://www.haber7.com/guncel/haber/3688856-kara-yolunda-feci-kaza-ayni-aileden-4-kisi-oldu",
-   "https://www.haber7.com/siyaset/haber/3688853-secimleri-bilen-sirket-son-anket-sonuclarini-yayimladi-partilerin-oy-oranlari-degisti-mi"
+   "https://www.haber7.com/siyaset/haber/3688853-secimleri-bilen-sirket-son-anket-sonuclarini-yayimladi-partilerin-oy-oranlari-degisti-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688857-bakan-kurum-2026-bilancosunu-acikladi-sifir-atikta-90-milyon-tonluk-tarihi-basari",
+   "https://www.haber7.com/guncel/haber/3688858-gozaltina-alinan-11i-beyin-cerrahi-21-kisi-adliyeye-sevk-edildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/mine-tugay-48-yasinda-nasil-bu-kadar-fit-pozlarina-begeni-yagdi-130100607921",
    "https://www.mynet.com/magazin/masterchef-beyza-isleri-buyuttu-konya-dan-sonra-ankara-130100607924",
    "https://www.mynet.com/magazin/sana-deger-programi-bitti-mi-sessiz-sedasiz-final-yapildi-130100607927",
    "https://www.mynet.com/magazin/alperen-duymaz-yeni-dizisiyle-ekranlara-donuyor-sana-dogru-da-omer-karakterine-hayat-verecek-130100607933",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/aslihan-malbora-aileye-girdi-cagatay-ulusoy-u-yalniz-birakmadi-130100609982",
    "https://www.mynet.com/magazin/kylie-jenner-gune-saat-06-00-da-basliyor-kolajenli-kahve-pilates-ve-esnek-beslenme-rutini-130100609985",
    "https://www.mynet.com/magazin/susuz-yaz-5-bolum-3-tanitim-izle-aglamaktan-icim-disima-cikti-130100609994",
-   "https://www.mynet.com/magazin/survivor-2027-ne-zaman-baslayacak-ertelendi-mi-survivor-2027-kadrosu-belli-oldu-mu-130100609997"
+   "https://www.mynet.com/magazin/survivor-2027-ne-zaman-baslayacak-ertelendi-mi-survivor-2027-kadrosu-belli-oldu-mu-130100609997",
+   "https://www.mynet.com/magazin/survivor-2027-ertelendi-ilk-bolum-1-ocak-yerine-2-ocak-ta-ekranda-20-kisilik-kadro-belli-oldu-130100609997"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
@@ -2954,8 +2954,6 @@
   ]
  },
  "recent_titles": [
-  "galatasaraydan osimhen ve rafael leao açıklaması",
-  "m çiçeği alarmı virüsün güçlü türü yayılıyor 300den fazla vaka görüldü",
   "türkiye kupasında son 16ya kalan takımlar belli oldu",
   "italianodan 50 sonrası transfer müjdesi",
   "musktan starlink tartışmasında sert çıkış sivil sistemler saldırı için tasarlanmadı",
@@ -4453,6 +4451,8 @@
   "survivor 2027 ne zaman başlayacak ertelendi mi survivor 2027 kadrosu belli oldu mu",
   "abdden kübaya seyahat uyarısı vatandaşlarına evlerinde kalın çağrısı",
   "seçimleri bilen şirket son anket sonuçlarını yayımladı partilerin oy oranları değişti mi",
-  "bakan kurum 2026 bilançosunu açıkladı sıfır atıkta 90 milyon tonluk tarihi başarı"
+  "bakan kurum 2026 bilançosunu açıkladı sıfır atıkta 90 milyon tonluk tarihi başarı",
+  "gözaltına alınan 11i beyin cerrahı 21 kişi adliyeye sevk edildi",
+  "survivor 2027 ertelendi ilk bölüm 1 ocak yerine 2 ocakta ekranda 20 kişilik kadro belli oldu"
  ]
 }
