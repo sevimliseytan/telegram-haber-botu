@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/besiktas/haber/3688584-premier-ligin-70-milyon-euroluk-yildizina-kartal-kancasi-transfer-formulu-hazir",
    "https://www.haber7.com/guncel/haber/3688581-prof-dr-medaim-yanik-vefat-etti-baskan-erdogandan-taziye-mesaji",
    "https://www.haber7.com/guncel/haber/3688561-israilin-suikast-girisimine-turkiye-kalkani-ankara-tum-karanlik-hesaplari-bozdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3688586-ekonomi-yonetimi-kulliyede-toplandi-kuresel-ticaret-ve-sanayi-politikalari-masada",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/fenerbahce/haber/3689045-fenerbahce-adina-transfer-girisimi-kulupten-gece-yarisi-aciklama-geldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689046-1-ocak-2027de-ne-degisecek-vergiden-bankaciliga-maaslardan-faturalara-yeni-donem",
    "https://www.haber7.com/resmi-ilanlar/haber/3687928-sile-3-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3688650-istanbul-anadolu-54-asliye-ceza-mahkemesi-hakimligi"
+   "https://www.haber7.com/resmi-ilanlar/haber/3688650-istanbul-anadolu-54-asliye-ceza-mahkemesi-hakimligi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689048-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/remzi-cayir-cok-konusulan-kurultay-goruntulerini-anlatti-haberim-yoktu-1111201830.html",
    "https://anlatilaninotesi.com.tr/20261222/rus-uzman-zaporojyedeki-kopruye-saldiri-ukrayna-ordusunun-kritik-ikmal-hattini-kesti-1111202232.html",
    "https://anlatilaninotesi.com.tr/20261222/cumhurbaskani-erdogan-cumhurbaskanligi-kultur-sanat-buyuk-odulleri-toreninde-konusuyor-1111202535.html",
    "https://anlatilaninotesi.com.tr/20261222/bakan-ciftciden-vandaki-depremlerin-ardindan-son-duruma-iliskin-aciklama-10-milyon-lira-acil-yardim-1111202729.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/hamaneyden-abdnin-kuba-saldirisina-tepki-zorbalik-tahakkum-ve-vahset-1111351465.html",
    "https://anlatilaninotesi.com.tr/20261229/nato-hattinda-sizinti-3-kisi-hastanelik-oldu-1111352122.html",
    "https://anlatilaninotesi.com.tr/20261229/ayni-market-ayni-urun-farkli-fiyat-internetten-alisveris-mi-daha-pahali-yoksa-magaza-mi-1111352250.html",
-   "https://anlatilaninotesi.com.tr/20261229/cumhurbaskani-erdogana-davos-daveti-1111352643.html"
+   "https://anlatilaninotesi.com.tr/20261229/cumhurbaskani-erdogana-davos-daveti-1111352643.html",
+   "https://anlatilaninotesi.com.tr/20261230/kuba-disisleri-bakani-bmgk-toplantisi-abdnin-kubaya-yonelik-saldirganliginin-genis-capta-1111352814.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,10 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "dursun özbekten rakiplere olay sözler galatasaray rahatsız ediyor",
-  "israil basınının türkiyenin artan askeri ve jeopolitik gücü nedeniyle yakınlaşma çabaları",
-  "alman basınından kizilelma itirafı",
-  "alman kizilelmayı konuşuyor göklerdeki türk gücü avrupayı hayran bıraktı",
   "ertuğrul doğandan hacıosmanoğluna gönderme yüzde 90 oran yok",
   "trabzonspordan ertuğrul doğanın ismini kullananlar hakkında suç duyurusu",
   "gece yarısı pompalı tüfekle şov yaptı polis ekipleri yakaladı",
@@ -4457,6 +4453,10 @@
   "fenerbahçe adına transfer girişimi kulüpten gece yarısı açıklama geldi",
   "1 ocak 2027de ne değişecek vergiden bankacılığa maaşlardan faturalara yeni dönem",
   "istanbul anadolu 54 asliye ceza mahkemesi hakimliği",
-  "iletişim başkanı durandan dünyaya türkiye mesajı barışın kurucu aktörüyüz"
+  "iletişim başkanı durandan dünyaya türkiye mesajı barışın kurucu aktörüyüz",
+  "bazı raylı sistem hatları 1 ocakta ücretsiz olacak",
+  "burhanettin durandan avrupaya gümrük birliği resti karşılık veririz",
+  "evine gelen kiracısını tabancayla öldürdü",
+  "küba dışişleri bakanı bmgk toplantısı abdnin kübaya yönelik saldırganlığının geniş çapta kınandığını gösterdi"
  ]
 }
