@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3688373-dunya-sporunun-yildizlari-dubaide-bulusuyor",
-   "https://spor.haber7.com/galatasaray/haber/3688374-kazimcan-karatasa-super-ligden-3-talip",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688375-1-ocakta-baslayacak-evde-elektrikli-aracini-sarj-edecekler-yandi",
-   "https://www.haber7.com/dunya/haber/3688376-iran-duyurdu-hurmuzde-2-petrol-tankerinde-patlama",
    "https://www.haber7.com/siyaset/haber/3688377-yeni-partili-yoneticilere-sert-uyari-10-bin-kisiyle-gelir-o-makamlardan-indiririm",
    "https://www.haber7.com/kultur/haber/3688378-turkiyede-tarih-yeniden-yaziliyor-32-bin-eser-gun-yuzune-cikarildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688379-bakan-kurum-urettigimiz-toplam-konut-sayisini-1-milyon-770-bine-cikardik",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/siyaset/haber/3688825-imamoglu-silivriden-hamlesini-yapti-ozelden-jet-uyari-geldi-taht-savaslari-ayyuka-cikti",
    "https://www.haber7.com/medya/haber/3688827-bireysellesme-yalnizlik-ve-aile-baglarindaki-degisim-ulkede-hayatta",
    "https://www.haber7.com/dunya/haber/3688828-kubaya-iha-kilifiyla-bombardiman",
-   "https://www.haber7.com/guncel/haber/3688831-adiyamanda-8-kisi-karbonmonoksit-gazindan-zehirlendi"
+   "https://www.haber7.com/guncel/haber/3688831-adiyamanda-8-kisi-karbonmonoksit-gazindan-zehirlendi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688830-turizmden-ekonomiye-28-trilyon-liralik-katki-tuik-kritik-rakamlari-acikladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688832-kamu-konutlarinin-2027-aylik-kira-bedelleri-belirlendi",
+   "https://www.haber7.com/dunya/haber/3688833-engelli-bakim-merkezinde-19-kisiyi-olduren-japon-idam-edildi",
+   "https://www.haber7.com/guncel/haber/3688834-izmirde-tarihi-eser-operasyonu-127-parca-eser-ele-gecirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/kylian-mbappe-nin-sevgilisi-ester-exposito-kimdir-2026-globe-soccer-awards-gecesine-damga-vurdu-130100609973"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/rusya-silahli-kuvvetleri-zaporojyede-bir-kopruyu-daha-havaya-ucurdu-1111182606.html",
    "https://anlatilaninotesi.com.tr/20261222/istifa-cagrisi-sonrasi-kritik-toplanti-tffde-olaganustu-kurul-toplantisindan-hangi-karar-cikacak-1111182842.html",
    "https://anlatilaninotesi.com.tr/20261222/ibbye-yonelik-kripto-para-sorusturmasinda-ikinci-dalga-26-supheli-yakalandi-1111183025.html",
    "https://anlatilaninotesi.com.tr/20261222/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza-1111183223.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/6-subat-depremi-sonrasi-kirmizi-bultenle-aranan-nilufer-apartmani-davasinin-firari-suphelisi-1111333854.html",
    "https://anlatilaninotesi.com.tr/20261229/yapay-zek-rehberinde-ogretmenlerden-beklenenler-tartisma-konusu-oldu-1111334181.html",
    "https://anlatilaninotesi.com.tr/20261229/yilbasi-oncesinde-denetimler-siklasti-haksiz-fiyat-artisina-yonelik-11-bin-289-isletme-denetlendi-1111334325.html",
-   "https://anlatilaninotesi.com.tr/20261229/fsbden-moskovada-operasyon-kievle-isbirligi-yaptigi-suphesiyle-bir-genel-mudur-gozaltina-alindi-1111334725.html"
+   "https://anlatilaninotesi.com.tr/20261229/fsbden-moskovada-operasyon-kievle-isbirligi-yaptigi-suphesiyle-bir-genel-mudur-gozaltina-alindi-1111334725.html",
+   "https://anlatilaninotesi.com.tr/20261229/tuik-acikladi-turkiyede-yoksulluk-orani-belli-oldu-oranin-en-yuksek-oldugu-il-hangisi-1111334519.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
