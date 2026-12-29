@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688567-karganin-avokado-yeme-mucadelesi-guvenlik-kamerasina-takildi",
    "https://www.haber7.com/dunya/haber/3688561-israilin-suikast-girisimine-turkiye-kalkani-ankara-tum-karanlik-hesaplari-bozdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3688568-borsa-gune-dususle-basladi",
    "https://spor.haber7.com/basketbol/haber/3688570-alperen-sengunun-36-sayisi-houston-rocketse-yetmedi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689026-yilbasi-tatiline-gidecek-suruculere-gizli-buzlanma-ve-lastik-uyarisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689029-e-defterini-ihmal-edene-170-bin-tl-ceza-mali-musavirlerden-esnafa-cagri-var",
    "https://www.haber7.com/siyaset/haber/3689028-bahceliden-yunanistan-israil-ve-fransaya-kibris-uyarisi",
-   "https://www.haber7.com/guncel/haber/3689030-bursada-taksilerde-yerli-arac-devrimi-togg-ile-kritik-gorusmeler-basladi"
+   "https://www.haber7.com/guncel/haber/3689030-bursada-taksilerde-yerli-arac-devrimi-togg-ile-kritik-gorusmeler-basladi",
+   "https://www.haber7.com/guncel/haber/3689031-gozler-galataya-kilitlendi-ceza-filistin-icin-seslendirdi-sosyal-medyayi-salladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/rus-gucleri-kremencugda-ukrayna-askeri-techizatinin-nakliyesi-icin-kullanilan-bir-kopruyu-vurdu-1111200721.html",
    "https://anlatilaninotesi.com.tr/20261222/hatay-aciklarinda-kopekbaligi-goruldu-1111201236.html",
    "https://anlatilaninotesi.com.tr/20261222/son-dakika-haberleri-belgrad-belediye-baskani-sapic-mal-varligini-gizledigi-suphesiyle-gozaltinda-1111201342.html",
    "https://anlatilaninotesi.com.tr/20261222/cocuklar-icin-sosyal-medya-donemi-bitiyor-mu-bakan-goktas-yeni-sistemin-detaylarini-anlatti-1111201536.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/kuba-lideri-diaz-canelden-abd-saldirisi-sonrasi-destegi-icin-rusyaya-tesekkur-1111350171.html",
    "https://anlatilaninotesi.com.tr/20261229/gokturk-1den-turkiyenin-simge-noktalarina-uzaydan-bakis-1111350836.html",
    "https://anlatilaninotesi.com.tr/20261229/cezaevine-girmeden-para-verip-cikma-meselesinin-perde-arkasi-1111350989.html",
-   "https://anlatilaninotesi.com.tr/20261229/tff-duyurdu-sabri-sarioglunun-aci-gunu-1111351216.html"
+   "https://anlatilaninotesi.com.tr/20261229/tff-duyurdu-sabri-sarioglunun-aci-gunu-1111351216.html",
+   "https://anlatilaninotesi.com.tr/20261229/sirketlere-kayyum-atanmasina-yeni-duzenleme-ankara-kulislerinde-calisma-baslatildi-1111351354.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,8 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "suriyedeki bombalı saldırı sonrası türkiyeden peş peşe açıklamalar",
-  "kredi notu öğrenmek isteyenler dikkat ücretsiz verilecek",
   "türkiye kupasında son 16 turu eşleşmeleri belli oldu işte 4 büyüklerin rakipleri",
   "atı arabasının arkasına bağlayıp koşturdu o sürücü yakalandı",
   "çinden abdye küba çağrısı güç kullanma tehditlerine derhal son verin",
@@ -4457,6 +4455,8 @@
   "edefterini ihmal edene 170 bin tl ceza mali müşavirlerden esnafa çağrı var",
   "bahçeliden yunanistan israil ve fransaya kıbrıs uyarısı",
   "tff duyurdu sabri sarıoğlunun acı günü",
-  "bursada taksilerde yerli araç devrimi togg ile kritik görüşmeler başladı"
+  "bursada taksilerde yerli araç devrimi togg ile kritik görüşmeler başladı",
+  "gözler galataya kilitlendi ceza filistin için seslendirdi sosyal medyayı salladı",
+  "şirketlere kayyum atanmasına yeni düzenleme ankara kulislerinde çalışma başlatıldı"
  ]
 }
