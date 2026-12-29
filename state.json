@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3688535-karsta-kristal-kar-keyfi-sarikamis-kayak-tutkunlarini-agirliyor",
-   "https://www.haber7.com/dunya/haber/3688534-openai-ceosu-sam-altmanin-dikkat-ceken-kiyamet-hazirligi-senator-sanders-soke-oldu",
    "https://www.haber7.com/guncel/haber/3688536-kalkinma-yolu-ve-ortak-gelecek",
    "https://www.haber7.com/dunya/haber/3688538-trumptan-yeni-hazirlik-bir-ulkeyle-para-transferi-yasaklaniyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3688537-benzin-ve-motorinde-90-tl-alarmi-4-buyuk-sehirde-guncel-fiyatlar-belli-oldu",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/futbol/haber/3688995-12-macta-80-gol-atip-iki-gol-yiyerek-sampiyon-oldular",
    "https://www.haber7.com/guncel/haber/3688996-mirac-kandili-4-ocak-pazartesi-gunu-idrak-edilecek",
    "https://spor.haber7.com/galatasaray/haber/3688997-ingiliz-efsaneden-osimhen-icin-takas-onerisi",
-   "https://spor.haber7.com/galatasaray/haber/3688998-ilkay-gundogandan-vara-destek"
+   "https://spor.haber7.com/galatasaray/haber/3688998-ilkay-gundogandan-vara-destek",
+   "https://www.haber7.com/dunya/haber/3689000-dunyayi-ayaga-kaldiran-saldiri-sonrasi-irandan-son-dakika-kuba-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3688999-kolombiya-cumhurbaskani-de-la-espriella-kuba-menseli-ihalara-sorusturma-acti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/fahis-zamdan-haksiz-otopark-ucretine-tuketicinin-bilmesi-gerekenler-1111197888.html",
    "https://anlatilaninotesi.com.tr/20261222/ceyhanda-yeni-baskan-belli-oldu-kadir-aydarin-yerine-sevil-aydar-yildiz-secildi-1111198236.html",
    "https://anlatilaninotesi.com.tr/20261222/bati-medyasi-abd-kongresi-kieve-en-az-100-savas-ucagi-satilmasini-talep-ediyor-1111198378.html",
    "https://anlatilaninotesi.com.tr/20261222/makine-bilinci-mi-yapay-zeka-ajanlari-filozoflara-e-posta-ile-is-basvurusu-yapiyor-1111198510.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/ekvadorlu-uzman-abdnin-kubaya-saldirisi-ic-sorunlardan-dikkatleri-uzaklastirma-cabasi-1111347198.html",
    "https://anlatilaninotesi.com.tr/20261229/nijeryada-trafik-faciasi-en-az-41-kisi-hayatini-kaybetti-71-kisi-yaralandi-1111346860.html",
    "https://anlatilaninotesi.com.tr/20261229/bmden-yemen-aciklamasi-yerinden-edilenlerin-sayisi-450-bine-yaklasti-1111343458.html",
-   "https://anlatilaninotesi.com.tr/20261229/son-dakika-haberleri-bm-guvenlik-konseyi-rusya-ve-cinin-talebiyle-acil-toplandi-guterresten-kuba-halki-cagrisi-1111347840.html"
+   "https://anlatilaninotesi.com.tr/20261229/son-dakika-haberleri-bm-guvenlik-konseyi-rusya-ve-cinin-talebiyle-acil-toplandi-guterresten-kuba-halki-cagrisi-1111347840.html",
+   "https://anlatilaninotesi.com.tr/20261229/trabzonda-muhammed-salahin-adi-yasadigi-sokaga-verildi-1111348258.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,8 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "kremlin ukraynanın ihlallerine rağmen rusya ateşkese uymayı sürdürüyor",
-  "yaprak dökümü ve çalıkuşu için 70 yıllık süre bitiyor 1 ocakta kamu malı olacaklar",
   "abdde kış fırtınası ulaşımı vurdu 7 bin 600den fazla uçuş ertelendi 700den fazlası iptal edildi",
   "kredi kartı olanlar dikkat yapmayan masraflı çıkıyor 1 ocaka kadar halledin",
   "karla kaplı manzaralar eşliğinde nostaljik yolculuk van gölü ekspresi",
@@ -4457,6 +4455,8 @@
   "dünyayı ayağa kaldıran saldırı sonrası irandan son dakika küba açıklaması",
   "kolombiya cumhurbaşkanı de la esprielladan küba yapımı iha soruşturması talimatı",
   "yeni yıla 2 gün kala eminönünde alışveriş yoğunluğu",
-  "bm güvenlik konseyi rusya ve çinin talebiyle acil toplandı guterresten küba halkı çağrısı"
+  "bm güvenlik konseyi rusya ve çinin talebiyle acil toplandı guterresten küba halkı çağrısı",
+  "kolombiya cumhurbaşkanı de la espriella küba menşeli ihalara soruşturma açtı",
+  "trabzonda muhammed salahın adı yaşadığı sokağa verildi"
  ]
 }
