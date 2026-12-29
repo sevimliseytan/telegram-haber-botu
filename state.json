@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688461-savasta-korkunc-bilanco-olu-ve-yarali-sayisi-aciklandi-bolgede-siddetli-catismalar",
-   "https://www.haber7.com/siyaset/haber/3688462-cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi",
-   "https://spor.haber7.com/basketbol/haber/3688456-dev-derbide-hakemler-soyunma-odasina-gitti-aziz-yildirim-olaya-el-atti",
-   "https://www.haber7.com/guncel/haber/3688464-5-gundur-mahsur-kalan-marti-1-saatlik-operasyonla-kurtarildi",
    "https://spor.haber7.com/ekonomi/haber/3688465-murat-ulker-hull-citynin-basarisi-bize-is-hayati-hakkinda-ne-soyluyor",
    "https://www.haber7.com/guncel/haber/3688466-yasa-disi-cinsiyet-degistirme-operasyonunda-sok-ifade-doktor-alkolluydu-hemsireler-yapti",
    "https://www.haber7.com/dunya/haber/3688467-irandan-abdyi-cildirtacak-duyuru-pezeskiyan-resmen-ilan-etti-iki-katina-cikarildi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/ulkede-bugun/haber/3688843-mardinde-aci-olay-4-yasindaki-asmin-kalp-krizi-gecirerek-hayatini-kaybetti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688914-taklit-tagsis-listesine-giren-edirnedeki-donerci-kepenk-indirdi",
    "https://www.haber7.com/guncel/haber/3688915-erdogandan-son-dakika-aciklamalar",
-   "https://www.haber7.com/guncel/haber/3688916-goktas-acilisini-yapti-emirdaga-582-milyon-liralik-dev-yatirim"
+   "https://www.haber7.com/guncel/haber/3688916-goktas-acilisini-yapti-emirdaga-582-milyon-liralik-dev-yatirim",
+   "https://www.haber7.com/guncel/haber/3688917-tir-dorsesinin-altinda-yakalanan-arif-kocabiyik-hakkinda-karar",
+   "https://www.haber7.com/yasam/haber/3687530-220-milyon-yillik-magaradan-cikanlar-agizlari-acik-biraktirdi-icinde",
+   "https://www.haber7.com/dunya/haber/3688901-5-milyon-nufuslu-ulke-abyi-veto-etti-made-in-eu-girisimi-avrupayi-parcalayabilir",
+   "https://www.haber7.com/guncel/haber/3688918-kilavuz-yayimlandi-saglik-bakanligi-29-bin-61-sozlesmeli-personel-alacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/peker-acikalin-dan-yillar-sonra-olay-itiraf-130100607948",
    "https://www.mynet.com/magazin/sila-ve-ilker-kaleli-neden-ayrildi-once-evleri-ayirdilar-130100607957",
    "https://www.mynet.com/magazin/29-kasim-masterchef-te-elenen-isim-sadi-oldu-sosyal-medya-karisti-130100607960",
    "https://www.mynet.com/magazin/danilo-zanna-eski-esiyle-kavga-etti-mi-iddialari-yalanladi-130100607966",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/gunesli-gunler-3-bolum-2-fragmani-izle-son-zamanlarin-en-iyisi-130100610009",
    "https://www.mynet.com/magazin/uzak-sehir-in-pakize-si-yaren-guldiken-den-veda-paylasimi-kalbimin-en-kiymetli-yerinde-saklayacagim-130100610012",
    "https://www.mynet.com/magazin/orhan-gencebay-neden-olduruldu-haberi-sevim-emre-yi-cileden-cikardi-130100609991",
-   "https://www.mynet.com/magazin/sienna-miller-45-yasinda-formunu-nasil-koruyor-magnezyum-banyosu-dikkat-cekti-130100610015"
+   "https://www.mynet.com/magazin/sienna-miller-45-yasinda-formunu-nasil-koruyor-magnezyum-banyosu-dikkat-cekti-130100610015",
+   "https://www.mynet.com/magazin/yeliz-yesilmen-insaat-isine-girdi-bodrum-da-67-tane-villa-yapiyoruz-130100609979"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/cinden-abdnin-cip-kisitlamalarina-tepki-karsi-tedbirler-alacagiz-1111189972.html",
    "https://anlatilaninotesi.com.tr/20261222/iranda-enerji-krizi-derinlesiyor-devlet-daireleri-bu-ay-ucuncu-kez-kapatildi-1111190611.html",
    "https://anlatilaninotesi.com.tr/20261222/kremlin-kirim-koprusune-yonelik-saldirilara-ragmen-rusyanin-ateskes-konusundaki-tutumu-degismedi-1111190776.html",
    "https://anlatilaninotesi.com.tr/20261222/asgari-ucrette-3uncu-toplantinin-saati-belli-oldu-1111190878.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/hurmuzdeki-yeni-gerilim-arz-endiselerini-artirdi-petrol-fiyatlari-yukseldi-1111340710.html",
    "https://anlatilaninotesi.com.tr/20261229/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-234-iha-dusuruldu-1111340956.html",
    "https://anlatilaninotesi.com.tr/20261229/abdde-kuba-operasyonuna-kamuoyu-destegi-yuzde-26da-kaldi-1111339450.html",
-   "https://anlatilaninotesi.com.tr/20261229/saglik-bakanligi-sozlesmeli-personel-alacak-tercihler-ne-zaman-basliyor-ne-zaman-sona-erecek-1111341070.html"
+   "https://anlatilaninotesi.com.tr/20261229/saglik-bakanligi-sozlesmeli-personel-alacak-tercihler-ne-zaman-basliyor-ne-zaman-sona-erecek-1111341070.html",
+   "https://anlatilaninotesi.com.tr/20261229/cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-kriziyle-karsi-karsiyadir-1111341218.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2955,11 +2955,6 @@
   ]
  },
  "recent_titles": [
-  "memleket parti çöplüğüne döndü diyerek çağrı yaptı mutlaka birleşmeliler",
-  "konyanın volkanik oluşumları sisle kaplandı karapınar jeoparkında seyirlik manzaralar",
-  "cuma hutbesi tam metni 25 aralık 2026 yılbaşı kutlamaları piyango ve şans oyunları uyarısı",
-  "bilal erdoğan putin ile görüştü",
-  "ikinci el otomobil satışında şartlar değişti 6 ay 6 bin kilometre şartı kalkıyor",
   "haklı olmak mı haklı kalmak mı",
   "trabzonda kavşakta feci kaza kamerada 4 kişi yaralandı",
   "kupa maçında şov yaptı okan buruk takımdan ayrılmasına onay vermedi",
@@ -4454,6 +4449,11 @@
   "tır dorsesinin altında yakalanan arif kocabıyık hakkında karar",
   "220 milyon yıllık mağaradan çıkanlar ağızları açık bıraktırdı içinde",
   "5 milyon nüfuslu ülke abyi veto etti made in eu girişimi avrupayı parçalayabilir",
-  "sağlık bakanlığı sözleşmeli personel alacak tercihler ne zaman başlıyor ne zaman sona erecek"
+  "sağlık bakanlığı sözleşmeli personel alacak tercihler ne zaman başlıyor ne zaman sona erecek",
+  "kılavuz yayımlandı sağlık bakanlığı 29 bin 61 sözleşmeli personel alacak",
+  "başsavcılıktan nilperi şahinkaya açıklaması sehven hata yapıldı",
+  "osimheni gözyaşlarına boğan çocukluk anısı",
+  "yeliz yeşilmen inşaat işine girdi bodrumda 67 tane villa yapıyoruz",
+  "cumhurbaşkanı erdoğan dünya bugün bir hakikat kriziyle karşı karşıyadır"
  ]
 }
