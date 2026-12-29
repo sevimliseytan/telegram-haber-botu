@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/fenerbahce/haber/3688443-fenerbahcede-mert-hakan-yandasin-sozlesmesi-feshedildi",
    "https://www.haber7.com/guncel/haber/3688445-minibusun-altinda-kalan-esnaf-yasadigi-korku-dolu-anlari-anlatti",
    "https://www.haber7.com/samsun/3688447-samsunda-akilalmaz-olay-pencereden-eve-girip-adam-bicakladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688446-bakan-kurum-duyurdu-tuzlada-508-yeni-anahtar-teslim-38-blokta-yasam-basladi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3688898-israil-sermayesinden-dibimizde-sinsi-kusatma-yaklasik-6-milyar-dolarlik-yatirim",
    "https://ekonomi.haber7.com/ekonomi/haber/3688899-yillarin-muhendislik-birikimi-tayfun-blok-3-tsk-envanterinde",
    "https://www.haber7.com/medya/haber/3688900-gelinde-iremi-ofkelendiren-haber-engel-olmak-icin-ne-yapacak",
-   "https://www.haber7.com/dunya/haber/3688902-irandan-umman-denizi-aciklamasi-2-yabanci-tekneye-el-koyduk"
+   "https://www.haber7.com/dunya/haber/3688902-irandan-umman-denizi-aciklamasi-2-yabanci-tekneye-el-koyduk",
+   "https://www.haber7.com/dunya/haber/3688898-yani-basimizda-yaklasik-6-milyar-dolarlik-hamle-sinsi-kusatma-akillara-zarar-rakamlar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/orhan-gencebay-neden-olduruldu-haberi-sevim-emre-yi-cileden-cikardi-130100609991"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/okula-kesici-aletle-girmeye-calisan-ogrenci-son-anda-yakalandi--1111188901.html",
    "https://anlatilaninotesi.com.tr/20261222/aym-baskani-inceden-ilk-mesaj-bireysel-basvuru-sistemini-acik-isler-ve-erisilebilir-tutmak-1111189019.html",
    "https://anlatilaninotesi.com.tr/20261222/mahkeme-salonu-tanigin-evine-tasindi-hakim-dahil-herkes-tanik-evine-gitti-1111189349.html",
    "https://anlatilaninotesi.com.tr/20261222/cinden-abdnin-cip-kisitlamalarina-tepki-karsi-tedbirler-alacagiz-1111189972.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/rusya-ile-ukrayna-arasinda-30-31-aralik-tarihlerinde-700e-700-esir-takasi-yapilacak-1111340256.html",
    "https://anlatilaninotesi.com.tr/20261229/akaryakitta-otv-artisi-uygulanmayacak-1111340034.html",
    "https://anlatilaninotesi.com.tr/20261229/iki-bakanlik-anlasti-iyi-halli-hukumluler-arkeolojik-kazilarda-calisacak-ilk-pilot-uygulama-hayata-1111340543.html",
-   "https://anlatilaninotesi.com.tr/20261229/hurmuzdeki-yeni-gerilim-arz-endiselerini-artirdi-petrol-fiyatlari-yukseldi-1111340710.html"
+   "https://anlatilaninotesi.com.tr/20261229/hurmuzdeki-yeni-gerilim-arz-endiselerini-artirdi-petrol-fiyatlari-yukseldi-1111340710.html",
+   "https://anlatilaninotesi.com.tr/20261229/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-234-iha-dusuruldu-1111340956.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2955,8 +2955,6 @@
   ]
  },
  "recent_titles": [
-  "kaanın başarısı dünya basınında yankı uyandırdı",
-  "meksikada havai fişek faciası hareket halindeyken alev topuna döndü",
   "şirketlerin yabancı para mevduatı yıl sonu arttı",
   "abdden irana 228 milyon dolar tazminat karar verildi",
   "2027de tüketiciyi mağdur etmenin faturası ağır olacak",
@@ -4454,6 +4452,8 @@
   "orhan gencebay neden öldürüldü haberi sevim emreyi çileden çıkardı",
   "hürmüzdeki yeni gerilim arz endişelerini artırdı petrol fiyatları yükseldi",
   "gelinde iremi öfkelendiren haber engel olmak için ne yapacak",
-  "irandan umman denizi açıklaması 2 yabancı tekneye el koyduk"
+  "irandan umman denizi açıklaması 2 yabancı tekneye el koyduk",
+  "rusya savunma bakanlığı son 24 saatte ukrayna ordusuna ait 234 iha düşürüldü",
+  "abdde küba operasyonuna kamuoyu desteği yüzde 26da kaldı"
  ]
 }
