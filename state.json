@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3688498-cinden-yeni-suv-hamlesi-251-beygirlik-model-825-bin-tlye-satisa-cikti",
    "https://www.haber7.com/guncel/haber/3688499-bursada-otomobil-refuje-carpti-5-yarali",
    "https://www.haber7.com/guncel/haber/3688500-tarihi-divrigi-ulu-camiinde-akustik-solen-seslendirdigi-ilahi-buyuk-begeni-topladi",
    "https://spor.haber7.com/basketbol/haber/3688501-kim-suclu-tartismasi-yarim-kalan-derbinin-ardindan-devler-arasinda-polemik",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3688955-nato-boru-hatti-delindi-ekipler-harekete-gecti-3-kisi-hastaneye-kaldirildi",
    "https://www.haber7.com/guncel/haber/3688956-cemil-ipekci-hastaneye-kaldirildi",
    "https://spor.haber7.com/super-lig/haber/3688957-alanyaspor-trabzonspordan-transfer-yapti",
-   "https://www.haber7.com/guncel/haber/3688959-konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi"
+   "https://www.haber7.com/guncel/haber/3688959-konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi",
+   "https://www.haber7.com/guncel/haber/3688962-sakaryada-direncli-sehir-icin-riskli-yapilarin-yikimi-100-gunde-tamamlandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/kushner-abdnin-ukraynaya-yonelik-guvenlik-garantilerinde-rusya-ile-anlasmalar-belirleyici-olacak-1111192777.html",
    "https://anlatilaninotesi.com.tr/20261222/irandan-abdye-misilleme-kuveytteki-patriot-sistemi-hedef-alindi-1111192271.html",
    "https://anlatilaninotesi.com.tr/20261222/dmitriyev-ingiltere-zelenskiyin-yerine-gececek-birini-ariyor-1111193461.html",
    "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/1-ocak-2027de-yeni-donem-vergiden-trafik-sigortasina-tarimdan-arac-kiralamaya-yeni-duzenlemeler-1111342676.html",
    "https://anlatilaninotesi.com.tr/20261229/danistay-kararini-verdi-sahap-kavcioglunun-itirazini-reddetti-1111343305.html",
    "https://anlatilaninotesi.com.tr/20261229/kimlik-ve-ehliyetini-yenilemeyen-yuz-binlerce-kisi-kaldi-2027de-86-milyon-kartin-suresi-dolacak-1111342845.html",
-   "https://anlatilaninotesi.com.tr/20261229/ispanya-krali-felipe-basbakan-adayi-olarak-feijooyu-gosterdi-1111344975.html"
+   "https://anlatilaninotesi.com.tr/20261229/ispanya-krali-felipe-basbakan-adayi-olarak-feijooyu-gosterdi-1111344975.html",
+   "https://anlatilaninotesi.com.tr/20261229/konyada-6-katli-binanin-cokmesi-3-supheli-daha-gozaltina-alindi-1111345190.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2956,12 +2956,6 @@
   ]
  },
  "recent_titles": [
-  "turkcellin yeni işveren markası seninle burası turkcell",
-  "ocak ayı galatasarayı yoracak",
-  "irakta curf elsahr bilmecesi bağdat yalanladı barrack kaos istiyorlar dedi",
-  "eruhsat ve iskan dönemi başlıyor onay süreci 1 güne düşecek",
-  "meteoroloji uzmanı gün verdi soğuk hava ve kar yağışı kapıda",
-  "almanyada tartışmalı atama şiddet hükümlüsü bakanlıkta işe alındı",
   "konyada çöken binada 3 kişi ölmüştü skandal ifade çökeceğini biliyorduk",
   "ak parti istanbul il başkanı abdullah özdemirden kılıçdaroğluna yanıt kabul etmiyoruz",
   "altında 2027nin şifresi çözüldü ikinci yarıya dikkat",
@@ -4455,6 +4449,12 @@
   "cemil ipekçi hastaneye kaldırıldı",
   "alanyaspor trabzonspordan transfer yaptı",
   "konyada 6 katlı binanın kısmen çökmesine ilişkin 3 şüpheli daha gözaltına alındı",
-  "ispanya kralı felipe başbakan adayı olarak feijooyu gösterdi"
+  "ispanya kralı felipe başbakan adayı olarak feijooyu gösterdi",
+  "sakaryada dirençli şehir için riskli yapıların yıkımı 100 günde tamamlandı",
+  "bakan çiftçi katarlı mevkidaşı ile bir araya geldi",
+  "kimlik süresi dolanlar nüfus müdürlüklerine koştu 2027de geçersiz olacak",
+  "sadece bilgisayarda değilmiş claude geri adım atıp özür diledi",
+  "ankarada made in eu zirvesi türkiyenin tedbirleri masada",
+  "altının kilogram fiyatı 6 milyon 12 bin liraya düştü"
  ]
 }
