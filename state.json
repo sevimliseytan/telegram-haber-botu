@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688381-samsun-carsamba-havalimaninda-yeni-donem-ucuslarda-kritik-sistem-yenilendi",
-   "https://www.haber7.com/guncel/haber/3688380-konyadaki-bina-faciasinin-nedeni-ortaya-cikti-bilirkisi-raporunda-skandal-detay",
-   "https://spor.haber7.com/futbol/haber/3688382-super-ligde-de-forma-giymisti-godfrey-bitok-stephen-26-yasinda-hayatini-kaybetti",
-   "https://www.haber7.com/guncel/haber/3688286-11-eve-60-bin-tllik-su-faturasi-fatihin-hesabini-bana-kesmisler",
    "https://spor.haber7.com/galatasaray/haber/3688383-italyanlar-galatasarayin-yildizi-icin-kesenin-agzini-aciyor-iste-teklif-edilecek-para",
    "https://www.haber7.com/guncel/haber/3688384-yesilay-tehlikenin-boyutunu-acikladi-toplumsal-seferberlik-cagrisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688385-en-fazla-savas-ucagi-olan-ulkeler-aciklandi-turkiyede-kac-tane-var-liste-guncellendi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3688834-izmirde-tarihi-eser-operasyonu-127-parca-eser-ele-gecirildi",
    "https://www.haber7.com/guncel/haber/3688835-5-ilde-sahte-icki-operasyonu-31-gozalti",
    "https://spor.haber7.com/fenerbahce/haber/3688836-romelu-lukakunun-fenerbahceden-ayrilmak-icin-tek-sarti-var",
-   "https://www.haber7.com/guncel/haber/3688838-fatihte-kafede-kahve-makinasi-patladi"
+   "https://www.haber7.com/guncel/haber/3688838-fatihte-kafede-kahve-makinasi-patladi",
+   "https://www.haber7.com/guncel/haber/3688837-adanada-otomobil-traktore-carpti-1-yarali",
+   "https://www.haber7.com/seyahat/haber/3688839-uludag-bu-yilin-da-favorisi-fiyatlar-gecen-yila-gore-daha-uygun",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688840-2027de-otomobil-piyasasi-hareketlenecek-14-markadan-20den-fazla-yeni-model-geliyor",
+   "https://spor.haber7.com/spor/haber/3688841-arda-gulerin-kazandigi-maradona-odulu-neden-veriliyor-kimlere-verilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/riza-kocaoglu-ve-ilay-erkok-yeni-aska-yelken-acti-iddiasi-130100607906",
    "https://www.mynet.com/magazin/jennifer-lopez-in-sahne-kiyafetlerine-oglundan-olay-yorum-neden-hic-pantolon-giymiyorsun-130100607909",
    "https://www.mynet.com/magazin/eski-es-o-mesajlari-gosterip-sikayetci-oldu-danilo-zanna-ya-dava-acildi-130100607912",
    "https://www.mynet.com/magazin/burcin-terzioglu-mukemmel-anneler-dizisiyle-anlasti-130100607915",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/arda-guler-i-yine-yalniz-birakmadi-duru-nayman-guzelligiyle-buyuledi-130100609961",
    "https://www.mynet.com/magazin/harry-potter-dizisi-tarihi-rekor-kirdi-3-gunde-46-8-milyon-izlenmeyle-house-of-the-dragon-i-gecti-130100609964",
    "https://www.mynet.com/magazin/kobra-murat-gelinlerinin-basindan-asagi-dolar-yagdirdi-altin-kemer-altin-tac-ne-varsa-takti-130100609967",
-   "https://www.mynet.com/magazin/kylian-mbappe-nin-sevgilisi-ester-exposito-kimdir-2026-globe-soccer-awards-gecesine-damga-vurdu-130100609973"
+   "https://www.mynet.com/magazin/kylian-mbappe-nin-sevgilisi-ester-exposito-kimdir-2026-globe-soccer-awards-gecesine-damga-vurdu-130100609973",
+   "https://www.mynet.com/magazin/aslihan-malbora-aileye-girdi-cagatay-ulusoy-u-yalniz-birakmadi-130100609982"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/ibbye-yonelik-kripto-para-sorusturmasinda-ikinci-dalga-26-supheli-yakalandi-1111183025.html",
    "https://anlatilaninotesi.com.tr/20261222/eminonu-alibeykoy-tramvay-hattinda-teknik-ariza-1111183223.html",
    "https://anlatilaninotesi.com.tr/20261222/yapay-zeka-yalnizligi-azaltiyor-mu-derinlestiriyor-mu-1111183352.html",
    "https://anlatilaninotesi.com.tr/20261222/altinin-dususu-surduruyor-gram-altin-6-bin-tl-altinda-1111183502.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/yilbasi-oncesinde-denetimler-siklasti-haksiz-fiyat-artisina-yonelik-11-bin-289-isletme-denetlendi-1111334325.html",
    "https://anlatilaninotesi.com.tr/20261229/fsbden-moskovada-operasyon-kievle-isbirligi-yaptigi-suphesiyle-bir-genel-mudur-gozaltina-alindi-1111334725.html",
    "https://anlatilaninotesi.com.tr/20261229/tuik-acikladi-turkiyede-yoksulluk-orani-belli-oldu-oranin-en-yuksek-oldugu-il-hangisi-1111334519.html",
-   "https://anlatilaninotesi.com.tr/20261229/sagopa-kajmerin-eski-menajerinin-evine-silahli-saldiri-unlu-isim-de-ifadeye-cagrildi-1111335070.html"
+   "https://anlatilaninotesi.com.tr/20261229/sagopa-kajmerin-eski-menajerinin-evine-silahli-saldiri-unlu-isim-de-ifadeye-cagrildi-1111335070.html",
+   "https://anlatilaninotesi.com.tr/20261229/kalibaf-abd-kubaya-saldirarak-iran-karsisindaki-yenilgilerini-ortbas-etmeye-calisiyor-1111335250.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2953,10 +2953,6 @@
   ]
  },
  "recent_titles": [
-  "ticaret bakanlığından made in eu açıklaması ortak çalışmalarımızı sürdürüyoruz",
-  "cumhurbaşkanı erdoğan aym başkanı inceyi kabul etti",
-  "azerbaycandan son dakika ermenistan açıklaması herkes tarafından bilinmeli",
-  "başkan erdoğandan tarihi paylaşım işte kaan 1 savaş uçağının ilk uçuşu yer gök inledi",
   "ürdünlü uzman imf ukrayna üzerinden rusyayı yıpratmayı amaçlayan batının siyasi araçlarından biri",
   "2026nın en iyi futbolcuları açıklandı arda güler ve 2 süper lig yıldızı da listede",
   "bakan şimşekten son dakika enflasyon açıklaması",
@@ -4452,6 +4448,10 @@
   "fatihte kafede kahve makinası patladı",
   "adanada otomobil traktöre çarptı 1 yaralı",
   "uludağ bu yılın da favorisi fiyatlar geçen yıla göre daha uygun",
-  "2027de otomobil piyasası hareketlenecek 14 markadan 20den fazla yeni model geliyor"
+  "2027de otomobil piyasası hareketlenecek 14 markadan 20den fazla yeni model geliyor",
+  "arda gülerin kazandığı maradona ödülü neden veriliyor kimlere verilir",
+  "aslıhan malbora aileye girdi çağatay ulusoyu yalnız bırakmadı",
+  "kylie jenner güne saat 0600da başlıyor kolajenli kahve pilates ve esnek beslenme rutini",
+  "kalibaf abd kübaya saldırarak iran karşısındaki yenilgilerini örtbas etmeye çalışıyor"
  ]
 }
