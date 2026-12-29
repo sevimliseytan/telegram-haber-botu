@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688394-hataydaki-tarihi-kilise-deprem-sonrasi-restore-edilerek-ibadete-acildi",
    "https://spor.haber7.com/basketbol/haber/3688393-anadolu-efesten-ayrilan-jordan-loyd-olympiakosa-imza-atti",
    "https://www.haber7.com/guncel/haber/3688396-eyupsultan-tem-otoyolunda-kaza-3-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3688398-spot-piyasada-elektrik-fiyatlari",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688821-kizilelmadan-yildirimhana-turkiyenin-savunmada-tarihi-yili",
    "https://ekonomi.haber7.com/ekonomi/haber/3688850-src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi",
    "https://www.haber7.com/guncel/haber/3688852-haydarpasa-garinda-korkutan-yangin",
-   "https://www.haber7.com/ekonomi/haber/3688851-t129-atak-icin-beklenen-imza-yeni-adresi-belli-oldu-6-adet-icin-anlasma-saglandi"
+   "https://www.haber7.com/ekonomi/haber/3688851-t129-atak-icin-beklenen-imza-yeni-adresi-belli-oldu-6-adet-icin-anlasma-saglandi",
+   "https://www.haber7.com/siyaset/haber/3688853-son-secimi-bilen-sirket-yeni-anket-sonuclarini-duyurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/susuz-yaz-5-bolum-3-tanitim-izle-aglamaktan-icim-disima-cikti-130100609994"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/bilim-insanlarindan-carpici-iddia-iki-kita-hala-birbirine-bagli-olabilir-1111184697.html",
    "https://anlatilaninotesi.com.tr/20261222/turkiyenin-koklu-tekstil-sirketi-iflas-etti-dunya-markalarina-uretim-yapiyordu--1111185183.html",
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
    "https://anlatilaninotesi.com.tr/20261222/istanbulda-universite-girisindeki-ust-gecidin-merdivenleri-coktu--1111186187.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/istanbul-fatihte-kafedeki-kahve-makinesi-patladi-dukkanda-hasar-olustu-1111335769.html",
    "https://anlatilaninotesi.com.tr/20261229/market-ve-restoranlarda-yeni-donem-hamburger-doner-sut-ve-peynirde-yeni-kurallar-1111335901.html",
    "https://anlatilaninotesi.com.tr/20261229/bakanlik-duyurdu-src-kurye-belgesi-icin-sure-verildi-1111336285.html",
-   "https://anlatilaninotesi.com.tr/20261229/kadir-inanirin-vasiyetinin-iptali-icin-acilan-davada-adi-gecen-soner-arica-dolayli-dahil-oldum--1111336469.html"
+   "https://anlatilaninotesi.com.tr/20261229/kadir-inanirin-vasiyetinin-iptali-icin-acilan-davada-adi-gecen-soner-arica-dolayli-dahil-oldum--1111336469.html",
+   "https://anlatilaninotesi.com.tr/20261229/haydarpasa-garinda-yangin-alevler-buyumeden-sonduruldu-1111336602.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2954,8 +2954,6 @@
   ]
  },
  "recent_titles": [
-  "sınırda hareketlilik türkiyenin yanı başında kanlı saldırı",
-  "bddkdan kredi kartı limitleri için yeni karar",
   "rashica şov yaptı beşiktaş gol olup yağdı",
   "beşiktaş eskişehirsporu 50 mağlup ederek tur atladı",
   "netanyahudan erdoğan itirafı bize karşı cephe alan türkiyedir",
@@ -4453,6 +4451,8 @@
   "srckurye belgesi için süre 1 temmuz 2027ye uzatıldı",
   "haydarpaşa garında korkutan yangın",
   "t129 atak için beklenen imza yeni adresi belli oldu 6 adet için anlaşma sağlandı",
-  "kadir inanırın vasiyetinin iptali için açılan davada adı geçen soner arıca dolaylı dahil oldum"
+  "kadir inanırın vasiyetinin iptali için açılan davada adı geçen soner arıca dolaylı dahil oldum",
+  "son seçimi bilen şirket yeni anket sonuçlarını duyurdu",
+  "haydarpaşa garında yangın alevler büyümeden söndürüldü"
  ]
 }
