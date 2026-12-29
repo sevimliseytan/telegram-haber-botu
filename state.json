@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688457-siber-saldiri-alarmi-ulkeler-harekete-gecti-nakit-para-bulundurun",
-   "https://spor.haber7.com/galatasaray/haber/3688458-sozlesmesi-feshedilecekti-galatasaraydan-ayrilmadan-yeni-takimi-belli-oldu",
-   "https://www.haber7.com/siyaset/haber/3688459-baskan-pehlivandan-cumhurbaskani-erdogana-incir-ikrami",
-   "https://spor.haber7.com/basketbol/haber/3688460-tofas-karsiyaka-deplasmaninda-galip",
    "https://www.haber7.com/dunya/haber/3688461-savasta-korkunc-bilanco-olu-ve-yarali-sayisi-aciklandi-bolgede-siddetli-catismalar",
    "https://www.haber7.com/siyaset/haber/3688462-cumhurbaskani-erdogan-milli-sair-mehmet-akif-ersoyu-andi",
    "https://spor.haber7.com/basketbol/haber/3688456-dev-derbide-hakemler-soyunma-odasina-gitti-aziz-yildirim-olaya-el-atti",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/siyaset/haber/3688913-kilicdaroglundan-yeni-partiye-olay-gonderme-kul-hakki-yiyenler-yanimizda-degil",
    "https://www.haber7.com/guncel/haber/3688912-yeni-araclarin-zorlandigi-yollarin-krali-ona-dag-kecisi-diyorlar",
    "https://ekonomi.haber7.com/ekonomi/haber/3688911-savunma-sanayisinde-cip-bagimsizligi-aselsan-kritik-teknolojileri-millilestiriyor",
-   "https://www.haber7.com/guncel/haber/3688914-taklit-tagsis-listesine-giren-edirnedeki-donerci-kepenk-indirdi"
+   "https://www.haber7.com/guncel/haber/3688914-taklit-tagsis-listesine-giren-edirnedeki-donerci-kepenk-indirdi",
+   "https://www.haber7.com/ulkede-bugun/haber/3688843-mardinde-aci-olay-4-yasindaki-asmin-kalp-krizi-gecirerek-hayatini-kaybetti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688914-taklit-tagsis-listesine-giren-edirnedeki-donerci-kepenk-indirdi",
+   "https://www.haber7.com/guncel/haber/3688915-erdogandan-son-dakika-aciklamalar",
+   "https://www.haber7.com/guncel/haber/3688916-goktas-acilisini-yapti-emirdaga-582-milyon-liralik-dev-yatirim"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sienna-miller-45-yasinda-formunu-nasil-koruyor-magnezyum-banyosu-dikkat-cekti-130100610015"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/mahkeme-salonu-tanigin-evine-tasindi-hakim-dahil-herkes-tanik-evine-gitti-1111189349.html",
    "https://anlatilaninotesi.com.tr/20261222/cinden-abdnin-cip-kisitlamalarina-tepki-karsi-tedbirler-alacagiz-1111189972.html",
    "https://anlatilaninotesi.com.tr/20261222/iranda-enerji-krizi-derinlesiyor-devlet-daireleri-bu-ay-ucuncu-kez-kapatildi-1111190611.html",
    "https://anlatilaninotesi.com.tr/20261222/kremlin-kirim-koprusune-yonelik-saldirilara-ragmen-rusyanin-ateskes-konusundaki-tutumu-degismedi-1111190776.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/iki-bakanlik-anlasti-iyi-halli-hukumluler-arkeolojik-kazilarda-calisacak-ilk-pilot-uygulama-hayata-1111340543.html",
    "https://anlatilaninotesi.com.tr/20261229/hurmuzdeki-yeni-gerilim-arz-endiselerini-artirdi-petrol-fiyatlari-yukseldi-1111340710.html",
    "https://anlatilaninotesi.com.tr/20261229/rusya-savunma-bakanligi-son-24-saatte-ukrayna-ordusuna-ait-234-iha-dusuruldu-1111340956.html",
-   "https://anlatilaninotesi.com.tr/20261229/abdde-kuba-operasyonuna-kamuoyu-destegi-yuzde-26da-kaldi-1111339450.html"
+   "https://anlatilaninotesi.com.tr/20261229/abdde-kuba-operasyonuna-kamuoyu-destegi-yuzde-26da-kaldi-1111339450.html",
+   "https://anlatilaninotesi.com.tr/20261229/saglik-bakanligi-sozlesmeli-personel-alacak-tercihler-ne-zaman-basliyor-ne-zaman-sona-erecek-1111341070.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2955,11 +2955,6 @@
   ]
  },
  "recent_titles": [
-  "geleceğin meslekleri geleceği olmayan meslekler",
-  "izmirde kaçak kazı operasyonu 7 kişi suçüstü yakalandı",
-  "türkiye kupasında kura heyecanı işte seri başı olan ve olmayan takımlar",
-  "altın ters köşe yaptı 6 bin liranın üzerine tutundu",
-  "el atına binen çabuk iner",
   "memleket parti çöplüğüne döndü diyerek çağrı yaptı mutlaka birleşmeliler",
   "konyanın volkanik oluşumları sisle kaplandı karapınar jeoparkında seyirlik manzaralar",
   "cuma hutbesi tam metni 25 aralık 2026 yılbaşı kutlamaları piyango ve şans oyunları uyarısı",
@@ -4454,6 +4449,11 @@
   "yeni araçların zorlandığı yolların kralı ona dağ keçisi diyorlar",
   "savunma sanayisinde çip bağımsızlığı aselsan kritik teknolojileri millileştiriyor",
   "taklittağşiş listesine giren edirnedeki dönerci kepenk indirdi",
-  "sienna miller 45 yaşında formunu nasıl koruyor magnezyum banyosu dikkat çekti"
+  "sienna miller 45 yaşında formunu nasıl koruyor magnezyum banyosu dikkat çekti",
+  "göktaş açılışını yaptı emirdağa 582 milyon liralık dev yatırım",
+  "tır dorsesinin altında yakalanan arif kocabıyık hakkında karar",
+  "220 milyon yıllık mağaradan çıkanlar ağızları açık bıraktırdı içinde",
+  "5 milyon nüfuslu ülke abyi veto etti made in eu girişimi avrupayı parçalayabilir",
+  "sağlık bakanlığı sözleşmeli personel alacak tercihler ne zaman başlıyor ne zaman sona erecek"
  ]
 }
