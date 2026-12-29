@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3688472-bir-donem-turkiyede-oynamisti-takim-kaptanina-yaptigi-hareket-dunyada-gundem-oldu",
-   "https://www.haber7.com/dunya/haber/3688473-turkiye-sinirindaki-salgin-buyuyor-can-kayiplari-artti-8-yildir-boylesi-yasanmadi",
    "https://www.haber7.com/dunya/haber/3688474-sudan-etiyopyayi-saldirgan-devlet-ilan-etti",
    "https://www.haber7.com/guncel/haber/3688475-iznikte-kamyonet-sarampole-uctu-yarali-var",
    "https://www.haber7.com/3sayfa/haber/3688476-apartman-dairesinde-korkunc-saldiri-okul-mudur-yardimcisi-olduruldu",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688924-bankacilik-sektorunun-net-kari-963-milyar-liraya-ulasti",
    "https://spor.haber7.com/ikinci-lig/haber/3688925-mardinde-huseyin-eroglu-donemi",
    "https://spor.haber7.com/spor/haber/3688926-keremin-yerine-eski-rakibi-geliyor-fenerbahceden-surpriz-sol-kanat-hamlesi",
-   "https://www.haber7.com/dunya/haber/3688927-nijeryada-ucak-yere-cakildi-biri-ukraynali-4-olu"
+   "https://www.haber7.com/dunya/haber/3688927-nijeryada-ucak-yere-cakildi-biri-ukraynali-4-olu",
+   "https://spor.haber7.com/spor/haber/3688926-keremin-yerine-eski-rakibi-geliyor-fenerbahceye-surpriz-sol-kanat-onerisi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688930-cumhurbaskani-erdogana-tayfun-fuzesi-icin-verilen-soz-tutuldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/midyeci-ahmet-kalamari-canli-canli-yedi-o-anlar-sosyal-medyada-gundem-oldu-130100610018"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/asgari-ucrette-3uncu-toplantinin-saati-belli-oldu-1111190878.html",
    "https://anlatilaninotesi.com.tr/20261222/rusya-harekata-devam-ediyor-rus-birlikleri-iki-yerlesimi-daha-kontrol-altina-aldi-1111190146.html",
    "https://anlatilaninotesi.com.tr/20261222/tbmmde-2027-hizli-baslayacak-ak-parti-ocak-ayindan-dort-teklif-verecek-1111190297.html",
    "https://anlatilaninotesi.com.tr/20261222/yapay-zekanin-krali-sam-altmanin-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ettigi-1111191185.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/saglik-bakanligi-sozlesmeli-personel-alacak-tercihler-ne-zaman-basliyor-ne-zaman-sona-erecek-1111341070.html",
    "https://anlatilaninotesi.com.tr/20261229/cumhurbaskani-erdogan-dunya-bugun-bir-hakikat-kriziyle-karsi-karsiyadir-1111341218.html",
    "https://anlatilaninotesi.com.tr/20261229/abd-basini-trumpin-kuba-kanitlarini-sorguladi-dronlar-internette-60-dolara-satiliyor-1111341566.html",
-   "https://anlatilaninotesi.com.tr/20261229/banglades-hasinanin-ulkesine-donme-girisimi-nedeniyle-hindistana-protesto-notasi-verdi-1111341928.html"
+   "https://anlatilaninotesi.com.tr/20261229/banglades-hasinanin-ulkesine-donme-girisimi-nedeniyle-hindistana-protesto-notasi-verdi-1111341928.html",
+   "https://anlatilaninotesi.com.tr/20261229/abdnin-kuba-hamlesinin-arkasinda-ne-var--1111336709.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2955,10 +2955,6 @@
   ]
  },
  "recent_titles": [
-  "real madridin yıldızı galatasarayın teklifine saniyesinde yanıt verdi",
-  "29 yıllık otobüs şirketine 1 ay daha süre verildi",
-  "tusaşta kritik zirve riyad ile kaan ve anka mesaisi",
-  "israilli komutandan itiraf başarısız olduk",
   "elif ece uzun şehri terk edip köye yerleşti 2 katlı dağ evi gündem oldu",
   "konyalı firma abdde fabrika kuracak kapa bildirildi 371 milyon tl",
   "kolluk kuvvetleri için zırhlı araç üretiyordu parası olan herkes sahip olabiliyor",
@@ -4454,6 +4450,10 @@
   "abd basını trumpın küba kanıtlarını sorguladı dronlar internette 60 dolara satılıyor",
   "nijeryada uçak yere çakıldı biri ukraynalı 4 ölü",
   "midyeci ahmet kalamarı canlı canlı yedi o anlar sosyal medyada gündem oldu",
-  "bangladeş hasinanın ülkesine dönme girişimi nedeniyle hindistana protesto notası verdi"
+  "bangladeş hasinanın ülkesine dönme girişimi nedeniyle hindistana protesto notası verdi",
+  "cumhurbaşkanı erdoğana tayfun füzesi için verilen söz tutuldu",
+  "kktcde başbakanlıkta devir teslim töreni incirli görevi devraldı",
+  "şampiyonlar ligini kazanacak ilk türk takımı 50 yıl içinde iki kez şampiyon",
+  "abdnin küba hamlesinin arkasında ne var"
  ]
 }
