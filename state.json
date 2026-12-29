@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/istanbul/3688390-kocasini-kizgin-yag-dokerek-olduren-saniga-16-yil-8-ay-hapis",
-   "https://www.haber7.com/dunya/haber/3688391-80-yil-sonra-eve-donus-zidanku-ipek-el-yazmalarinin-son-cildi-cinde",
-   "https://www.haber7.com/siyaset/haber/3688377-yeni-partiye-agir-suclama-gorulmemis-uyari-10-bin-kisiyle-gelir-makamlardan-indiririm",
    "https://www.haber7.com/dunya/haber/3688392-irak-ordusu-20-yildir-giremedigi-koylere-girdi",
    "https://www.haber7.com/guncel/haber/3688395-antalyayi-saganak-vurdu-3-aracta-mahsur-kalan-5-kisi-kurtarildi",
    "https://www.haber7.com/guncel/haber/3688394-hataydaki-tarihi-kilise-deprem-sonrasi-restore-edilerek-ibadete-acildi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/yasam/haber/3688847-yeni-kedi-turu-bulundu-100-yildir-boylesi-gorulmedi-hayrete-dusurdu",
    "https://spor.haber7.com/futbol/haber/3688846-turk-futbolu-filistin-icin-tek-yurek-galataya-davet",
    "https://www.haber7.com/egitim/haber/3688848-yksde-sasirtan-tablo-eksi-netle-universiteli-oldular-yuzde-50-burs-kazanan-bile-var",
-   "https://www.haber7.com/dunya/haber/3688849-dunyaca-unlu-eski-liderden-ailesine-talimat-beni-yok-edin"
+   "https://www.haber7.com/dunya/haber/3688849-dunyaca-unlu-eski-liderden-ailesine-talimat-beni-yok-edin",
+   "https://www.haber7.com/siyaset/haber/3688762-ak-partide-12-gorevlendirme-hayati-yazicinin-ekibinden-sadece-3-isim-kaldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688821-kizilelmadan-yildirimhana-turkiyenin-savunmada-tarihi-yili",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688850-src-kurye-belgesi-icin-sure-1-temmuz-2027ye-uzatildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/susuz-yaz-5-bolum-3-tanitim-izle-aglamaktan-icim-disima-cikti-130100609994"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/sgk-basuzmani-isa-karakas-az-calisanla-cok-calisan-arasinda-fark-kalmadi-1111184894.html",
    "https://anlatilaninotesi.com.tr/20261222/bilim-insanlarindan-carpici-iddia-iki-kita-hala-birbirine-bagli-olabilir-1111184697.html",
    "https://anlatilaninotesi.com.tr/20261222/turkiyenin-koklu-tekstil-sirketi-iflas-etti-dunya-markalarina-uretim-yapiyordu--1111185183.html",
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/yapay-zekanin-2027de-tehdit-ettigi-5-meslek-listede-kim-var-1111335581.html",
    "https://anlatilaninotesi.com.tr/20261229/istanbul-fatihte-kafedeki-kahve-makinesi-patladi-dukkanda-hasar-olustu-1111335769.html",
    "https://anlatilaninotesi.com.tr/20261229/market-ve-restoranlarda-yeni-donem-hamburger-doner-sut-ve-peynirde-yeni-kurallar-1111335901.html",
-   "https://anlatilaninotesi.com.tr/20261229/bakanlik-duyurdu-src-kurye-belgesi-icin-sure-verildi-1111336285.html"
+   "https://anlatilaninotesi.com.tr/20261229/bakanlik-duyurdu-src-kurye-belgesi-icin-sure-verildi-1111336285.html",
+   "https://anlatilaninotesi.com.tr/20261229/kadir-inanirin-vasiyetinin-iptali-icin-acilan-davada-adi-gecen-soner-arica-dolayli-dahil-oldum--1111336469.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2954,10 +2954,6 @@
   ]
  },
  "recent_titles": [
-  "victor osimhen gelişmesi galatasaraydan resmi açıklama",
-  "okuldaki atölyeyi temizliyorlardı 12 öğrenci hastaneye kaldırıldı",
-  "kredi kartı limitlerinde yeni dönem mevcut uygulama sona erdi doğrulama sistemi kurulacak",
-  "bakan bayraktar trumpla g20de yaptığı görüşmenin detaylarını anlattı",
   "sınırda hareketlilik türkiyenin yanı başında kanlı saldırı",
   "bddkdan kredi kartı limitleri için yeni karar",
   "rashica şov yaptı beşiktaş gol olup yağdı",
@@ -4453,6 +4449,10 @@
   "15 yaşındaki kızın öldüğü kazada sanığa beraat",
   "dünyaca ünlü eski liderden ailesine talimat beni yok edin",
   "kizilelmadan yildirimhana türkiyenin savunmada tarihi yılı",
-  "susuz yaz 5 bölüm 3 tanıtım izle ağlamaktan içim dışıma çıktı"
+  "susuz yaz 5 bölüm 3 tanıtım izle ağlamaktan içim dışıma çıktı",
+  "srckurye belgesi için süre 1 temmuz 2027ye uzatıldı",
+  "haydarpaşa garında korkutan yangın",
+  "t129 atak için beklenen imza yeni adresi belli oldu 6 adet için anlaşma sağlandı",
+  "kadir inanırın vasiyetinin iptali için açılan davada adı geçen soner arıca dolaylı dahil oldum"
  ]
 }
