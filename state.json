@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688396-eyupsultan-tem-otoyolunda-kaza-3-yarali",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688398-spot-piyasada-elektrik-fiyatlari",
    "https://ekonomi.haber7.com/ekonomi/haber/3688397-spot-piyasada-dogal-gaz-fiyatlari",
    "https://www.haber7.com/yasam/haber/3688399-ingiliz-sarah-longbottom-turkceyi-fethiyedeki-koroda-turkulerle-ogreniyor",
    "https://www.haber7.com/dunya/haber/3688392-irak-ordusu-20-yildir-giremedigi-koylere-girdi-yankisi-irandan-geldi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3688852-haydarpasa-garinda-korkutan-yangin",
    "https://www.haber7.com/ekonomi/haber/3688851-t129-atak-icin-beklenen-imza-yeni-adresi-belli-oldu-6-adet-icin-anlasma-saglandi",
    "https://www.haber7.com/siyaset/haber/3688853-son-secimi-bilen-sirket-yeni-anket-sonuclarini-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688855-memur-ve-emeklinin-gozu-4-ocakta-zam-orani-belli-olacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3688855-memur-ve-emeklinin-gozu-4-ocakta-zam-orani-belli-olacak",
+   "https://www.haber7.com/guncel/haber/3688854-mardinde-goz-gozu-gormedi-gorus-mesafesi-10-metreye-dustu",
+   "https://www.haber7.com/guncel/haber/3688856-kara-yolunda-feci-kaza-ayni-aileden-4-kisi-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/burcin-terzioglu-mukemmel-anneler-dizisiyle-anlasti-130100607915",
    "https://www.mynet.com/magazin/mine-tugay-48-yasinda-nasil-bu-kadar-fit-pozlarina-begeni-yagdi-130100607921",
    "https://www.mynet.com/magazin/masterchef-beyza-isleri-buyuttu-konya-dan-sonra-ankara-130100607924",
    "https://www.mynet.com/magazin/sana-deger-programi-bitti-mi-sessiz-sedasiz-final-yapildi-130100607927",
@@ -2257,10 +2256,10 @@
    "https://www.mynet.com/magazin/kylian-mbappe-nin-sevgilisi-ester-exposito-kimdir-2026-globe-soccer-awards-gecesine-damga-vurdu-130100609973",
    "https://www.mynet.com/magazin/aslihan-malbora-aileye-girdi-cagatay-ulusoy-u-yalniz-birakmadi-130100609982",
    "https://www.mynet.com/magazin/kylie-jenner-gune-saat-06-00-da-basliyor-kolajenli-kahve-pilates-ve-esnek-beslenme-rutini-130100609985",
-   "https://www.mynet.com/magazin/susuz-yaz-5-bolum-3-tanitim-izle-aglamaktan-icim-disima-cikti-130100609994"
+   "https://www.mynet.com/magazin/susuz-yaz-5-bolum-3-tanitim-izle-aglamaktan-icim-disima-cikti-130100609994",
+   "https://www.mynet.com/magazin/survivor-2027-ne-zaman-baslayacak-ertelendi-mi-survivor-2027-kadrosu-belli-oldu-mu-130100609997"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/turkiyenin-koklu-tekstil-sirketi-iflas-etti-dunya-markalarina-uretim-yapiyordu--1111185183.html",
    "https://anlatilaninotesi.com.tr/20261222/moskovada-teror-saldirisi-son-anda-onlendi-vince-yerlestirilen-bomba-patlamadan-etkisiz-hale-1111185541.html",
    "https://anlatilaninotesi.com.tr/20261222/istanbulda-universite-girisindeki-ust-gecidin-merdivenleri-coktu--1111186187.html",
    "https://anlatilaninotesi.com.tr/20261222/konyada-coken-binanin-enkazinda-kalan-aile-depremzede-cikti-6-subat-depremlerinden-kurtulmuslar-1111186320.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/market-ve-restoranlarda-yeni-donem-hamburger-doner-sut-ve-peynirde-yeni-kurallar-1111335901.html",
    "https://anlatilaninotesi.com.tr/20261229/bakanlik-duyurdu-src-kurye-belgesi-icin-sure-verildi-1111336285.html",
    "https://anlatilaninotesi.com.tr/20261229/kadir-inanirin-vasiyetinin-iptali-icin-acilan-davada-adi-gecen-soner-arica-dolayli-dahil-oldum--1111336469.html",
-   "https://anlatilaninotesi.com.tr/20261229/haydarpasa-garinda-yangin-alevler-buyumeden-sonduruldu-1111336602.html"
+   "https://anlatilaninotesi.com.tr/20261229/haydarpasa-garinda-yangin-alevler-buyumeden-sonduruldu-1111336602.html",
+   "https://anlatilaninotesi.com.tr/20261229/abdden-kubaya-seyahat-uyarisi-vatandaslarina-evlerinde-kalin-cagrisi-1111336894.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2954,8 +2954,6 @@
   ]
  },
  "recent_titles": [
-  "thomas reistan richarlison sözleri",
-  "müstehcen görüntülerini paylaşan şüpheli gözaltına alındı",
   "msb paylaştı kaan 1in tarihi uçuşundan yeni görüntüler",
   "kredi kartı limitlerine yeni düzenleme bddk duyurdu",
   "galatasaraydan osimhen ve rafael leao açıklaması",
@@ -4453,6 +4451,8 @@
   "haydarpaşa garında yangın alevler büyümeden söndürüldü",
   "memur ve emeklinin gözü 4 ocakta zam oranı belli olacak",
   "mardinde göz gözü görmedi görüş mesafesi 10 metreye düştü",
-  "kara yolunda feci kaza aynı aileden 4 kişi öldü"
+  "kara yolunda feci kaza aynı aileden 4 kişi öldü",
+  "survivor 2027 ne zaman başlayacak ertelendi mi survivor 2027 kadrosu belli oldu mu",
+  "abdden kübaya seyahat uyarısı vatandaşlarına evlerinde kalın çağrısı"
  ]
 }
