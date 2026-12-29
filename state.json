@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688499-bursada-otomobil-refuje-carpti-5-yarali",
-   "https://www.haber7.com/guncel/haber/3688500-tarihi-divrigi-ulu-camiinde-akustik-solen-seslendirdigi-ilahi-buyuk-begeni-topladi",
-   "https://spor.haber7.com/basketbol/haber/3688501-kim-suclu-tartismasi-yarim-kalan-derbinin-ardindan-devler-arasinda-polemik",
-   "https://www.haber7.com/ekonomi/haber/3688498-cinden-yeni-suv-hamlesi-251-beygirlik-model-825-bin-tlye-satisa-cikti",
-   "https://www.haber7.com/guncel/haber/3688502-boluda-supheli-valiz-alarmi-funyeyle-patlatildi",
-   "https://www.haber7.com/dunya/haber/3688490-sirbistanda-sicak-saatler-ulkenin-yeni-lideri-belli-oldu-secimde-zafer-ilan-ettiler",
    "https://spor.haber7.com/avrupa-ligleri/haber/3688503-buyuk-surpriz-lider-dusme-hattindaki-takima-takildi",
    "https://spor.haber7.com/basketbol/haber/3688504-milli-basketbolcu-ispanyada-tarihe-gecti",
    "https://spor.haber7.com/spor/haber/3688505-rakibini-sirtinda-tasidi-tribunler-ayakta-alkisladi-yesil-sahada-fair-play-dersi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/guncel/haber/3688956-cemil-ipekci-hastaneye-kaldirildi",
    "https://spor.haber7.com/super-lig/haber/3688957-alanyaspor-trabzonspordan-transfer-yapti",
    "https://www.haber7.com/guncel/haber/3688959-konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi",
-   "https://www.haber7.com/guncel/haber/3688962-sakaryada-direncli-sehir-icin-riskli-yapilarin-yikimi-100-gunde-tamamlandi"
+   "https://www.haber7.com/guncel/haber/3688962-sakaryada-direncli-sehir-icin-riskli-yapilarin-yikimi-100-gunde-tamamlandi",
+   "https://www.haber7.com/guncel/haber/3688965-bakan-ciftci-katarli-mevkidasi-ile-bir-araya-geldi",
+   "https://www.haber7.com/guncel/haber/3688964-kimlik-suresi-dolanlar-nufus-mudurluklerine-kostu-2027de-gecersiz-olacak",
+   "https://www.haber7.com/teknoloji/haber/3688963-sadece-bilgisayarda-degilmis-claude-geri-adim-atip-ozur-diledi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688967-ankarada-made-in-eu-zirvesi-turkiyenin-tedbirleri-masada",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688966-altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu",
+   "https://www.haber7.com/guncel/haber/3688970-cumhurbaskani-erdogan-onder-aksakali-kabul-etti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/irandan-abdye-misilleme-kuveytteki-patriot-sistemi-hedef-alindi-1111192271.html",
    "https://anlatilaninotesi.com.tr/20261222/dmitriyev-ingiltere-zelenskiyin-yerine-gececek-birini-ariyor-1111193461.html",
    "https://anlatilaninotesi.com.tr/20261222/hawaii-ziyaretcileri-cep-telefonu-uygulamalari-uzerinden-izlemek-icin-yaklasik-1-milyon-dolar-1111194678.html",
    "https://anlatilaninotesi.com.tr/20261222/hastanede-sirasini-beklerken-kalbi-durdu-koridordan-gecen-doktorun-mudahalesiyle-hayata-dondu-1111195752.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/danistay-kararini-verdi-sahap-kavcioglunun-itirazini-reddetti-1111343305.html",
    "https://anlatilaninotesi.com.tr/20261229/kimlik-ve-ehliyetini-yenilemeyen-yuz-binlerce-kisi-kaldi-2027de-86-milyon-kartin-suresi-dolacak-1111342845.html",
    "https://anlatilaninotesi.com.tr/20261229/ispanya-krali-felipe-basbakan-adayi-olarak-feijooyu-gosterdi-1111344975.html",
-   "https://anlatilaninotesi.com.tr/20261229/konyada-6-katli-binanin-cokmesi-3-supheli-daha-gozaltina-alindi-1111345190.html"
+   "https://anlatilaninotesi.com.tr/20261229/konyada-6-katli-binanin-cokmesi-3-supheli-daha-gozaltina-alindi-1111345190.html",
+   "https://anlatilaninotesi.com.tr/20261229/arif-kocabiyik-serbest-birakildi-1111345690.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2956,16 +2956,6 @@
   ]
  },
  "recent_titles": [
-  "konyada çöken binada 3 kişi ölmüştü skandal ifade çökeceğini biliyorduk",
-  "ak parti istanbul il başkanı abdullah özdemirden kılıçdaroğluna yanıt kabul etmiyoruz",
-  "altında 2027nin şifresi çözüldü ikinci yarıya dikkat",
-  "8 ilde mali suçlara yönelik operasyonlar 55 tutuklama",
-  "kazakistandan ankaraya yeni atama",
-  "borsa istanbulda 2027 için dikkat çeken tahmin mart ayına işaret etti",
-  "alexander nübel fire vermedi",
-  "dem parti grup başkanvekili temelli öcalanın siyasi statüsü net artık hukuki statüye ihtiyaç var",
-  "yargıtaydan modifiye araç kararı",
-  "tel avivde kavga büyüyor netanyahudan yeni yönetime iran ve kuzey kore benzetmesi",
   "kaanın ilk uçuşunun ardından o video yeniden gündem oldu",
   "trump ukraynaya nato üzerinden patriot füzeleri göndereceğiz",
   "içişleri bakanı çiftçiye sordu   polis neden intihar eder",
@@ -4455,6 +4445,16 @@
   "kimlik süresi dolanlar nüfus müdürlüklerine koştu 2027de geçersiz olacak",
   "sadece bilgisayarda değilmiş claude geri adım atıp özür diledi",
   "ankarada made in eu zirvesi türkiyenin tedbirleri masada",
-  "altının kilogram fiyatı 6 milyon 12 bin liraya düştü"
+  "altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
+  "cumhurbaşkanı erdoğan önder aksakalı kabul etti",
+  "istanbulda ateş pahası fiyatların zirve yaptığı ilçe belli oldu",
+  "gedik piliç bir kez daha anadolunun en büyük 50 şirketi arasında yer aldı",
+  "sosyal medyada silah teşhiri 7 kişi yakalandı",
+  "eski başbakan ünal üstel şikayet etmişti kıbrıslı gazeteci sabahattin ismail tutuklandı",
+  "başkan vekili biba yangın tankeri olmayan kırsal mahalle bırakmayacağız",
+  "çeyrek asrın siyasi ve tarihî panoraması medyada çeyrek asır",
+  "azerbaycanda 2027 islam medeniyeti yılı ilan edildi",
+  "tır dorsesinde yakalanmıştı arif kocabıyık serbest bırakıldı",
+  "mahmutbeybahçeşehiresenyurt metro hattı çalışmalarında önemli bir eşik aşıldı ne zaman açılacağı belli oldu"
  ]
 }
