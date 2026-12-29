@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688484-yariyil-tatili-ramazanla-birlesecek-mi-bakan-tekinden-beklenen-aciklama-geldi",
-   "https://www.haber7.com/guncel/haber/3688485-usakta-bicakli-kavgada-19-yasindaki-genc-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3688486-son-dakika-bir-ilimizden-kar-tatili-haberi",
    "https://www.haber7.com/guncel/haber/3688487-mardinde-bir-evde-2-kisi-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3688488-turkiye-dahil-6-ulkeden-son-dakika-sudan-aciklamasi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/ulkede-bugun/haber/3688935-antalyada-hortum-faciasi-15-tonluk-zayiat-emegine-degil-esine-uzuldu",
    "https://www.haber7.com/3sayfa/haber/3688940-didimde-yilbasi-oncesinde-359-litre-kacak-icki-ele-gecirildi",
    "https://www.haber7.com/dunya/haber/3688942-hindistanda-tren-ile-platform-arasina-sikisan-yolcu-olumden-dondu",
-   "https://www.haber7.com/guncel/haber/3688944-internetten-tanistigi-kisiyi-oldurdu-cinayet-davasinda-savci-mutalaasini-acikladi"
+   "https://www.haber7.com/guncel/haber/3688944-internetten-tanistigi-kisiyi-oldurdu-cinayet-davasinda-savci-mutalaasini-acikladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3688945-azerbaycan-doviz-rezervleri-kamu-borcunun-195-kati",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3688947-kenan-yildiz-icin-sure-verildi-48-saat-icerisinde-turk-futbol-tarihine-gecebilir"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ersin-korkut-hakkari-den-nasil-kactigini-anlatti-aslinda-babadan-kactim-tir-a-bindim-130100609955"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/tbmmde-2027-hizli-baslayacak-ak-parti-ocak-ayindan-dort-teklif-verecek-1111190297.html",
    "https://anlatilaninotesi.com.tr/20261222/yapay-zekanin-krali-sam-altmanin-kiyamet-siginagi-iceren-30-milyon-dolarlik-yerleske-insa-ettigi-1111191185.html",
    "https://anlatilaninotesi.com.tr/20261222/irandan-iraktaki-saldiriya-tepki-vatandaslarimizi-korumak-icin-tum-araclari-kullanacagiz-1111191370.html",
    "https://anlatilaninotesi.com.tr/20261222/yeni-arastirma-yapay-zeka-kuresel-karbon-emisyonlarinda-carpici-bir-artisa-yol-acti-1111192469.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/abd-basini-trumpin-kuba-kanitlarini-sorguladi-dronlar-internette-60-dolara-satiliyor-1111341566.html",
    "https://anlatilaninotesi.com.tr/20261229/banglades-hasinanin-ulkesine-donme-girisimi-nedeniyle-hindistana-protesto-notasi-verdi-1111341928.html",
    "https://anlatilaninotesi.com.tr/20261229/abdnin-kuba-hamlesinin-arkasinda-ne-var--1111336709.html",
-   "https://anlatilaninotesi.com.tr/20261229/turkiyesiz-koridorun-sifreleri-abd-israil-ve-avrupanin-plani-ne-1111342431.html"
+   "https://anlatilaninotesi.com.tr/20261229/turkiyesiz-koridorun-sifreleri-abd-israil-ve-avrupanin-plani-ne-1111342431.html",
+   "https://anlatilaninotesi.com.tr/20261229/1-ocak-2027de-yeni-donem-vergiden-trafik-sigortasina-tarimdan-arac-kiralamaya-yeni-duzenlemeler-1111342676.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2955,9 +2955,6 @@
   ]
  },
  "recent_titles": [
-  "uzun süre bacak bacak üzerine atmanın bedeli ağır olabilir uzman isimden uyarı",
-  "maç sırasında yıldırım düştü ölenler arasında futbolcular da var",
-  "defile performansı tartışma yarattı sütyeninden süt fışkırdı",
   "sinopta kaçak kazı operasyonu 7 şüpheli yakalandı",
   "fenerbahçenin eski yıldızı serie a ekibinin başına geçiyor",
   "trumptan peş peşe çıkışlar küba iran venezuela ve daha fazlası",
@@ -4454,6 +4451,9 @@
   "didimde yılbaşı öncesinde 359 litre kaçak içki ele geçirildi",
   "hindistanda tren ile platform arasına sıkışan yolcu ölümden döndü",
   "internetten tanıştığı kişiyi öldürdü cinayet davasında savcı mütalaasını açıkladı",
-  "azerbaycan döviz rezervleri kamu borcunun 195 katı"
+  "azerbaycan döviz rezervleri kamu borcunun 195 katı",
+  "kenan yıldız için süre verildi 48 saat içerisinde türk futbol tarihine geçebilir",
+  "nijeryada yolcu uçağı düştü sadece 1 kişi kurtulabildi",
+  "1 ocak 2027de yeni dönem vergiden trafik sigortasına tarımdan araç kiralamaya yeni düzenlemeler"
  ]
 }
