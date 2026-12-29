@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688553-kis-dalgasi-dunyayi-vurdu",
-   "https://www.haber7.com/guncel/haber/3688554-meteorolojiden-yeni-yil-tahmini-milyonlari-ilgilendiren-hava-durumu-aciklandi",
-   "https://www.haber7.com/guncel/haber/3688555-trafikte-kavga-eden-2-surucuye-560-bin-tl-ceza",
    "https://www.haber7.com/biyografi/haber/3688557-survivor-2027-ilknur-kurt-kimdir-kac-yasindadir-ne-is-yapiyor",
    "https://www.haber7.com/3sayfa/haber/3688556-izmirde-110-bin-sentetik-ecza-hap-ele-gecirildi-3-gozalti",
    "https://spor.haber7.com/fenerbahce/haber/3688558-lukaku-icin-anlasma-tamam-transferde-tek-engel-kaldi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3689013-baskan-altay-millet-bahcesi-kutuphanesinde-ogrencilerle-bulustu",
    "https://spor.haber7.com/fenerbahce/haber/3689015-aday-olacak-mi-acun-ilicalidan-fenerbahce-baskanligi-icin-aciklama",
    "https://spor.haber7.com/spor/haber/3689014-milyar-dolarlar-degerindeki-dunyanin-en-degerli-futbol-kulupleri-aciklandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689016-izsudan-2026da-izmire-85-milyar-liralik-yatirim"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689016-izsudan-2026da-izmire-85-milyar-liralik-yatirim",
+   "https://www.haber7.com/dunya/haber/3689017-dunya-devi-olan-yapay-zeka-sirketlerinin-ceolari-abdde-kongre-karsisina-cikacak",
+   "https://www.haber7.com/guncel/haber/3689018-bakan-tekin-alevi-bektasi-kultur-ve-cemevi-baskanligini-ziyaret-etti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689020-mackolik-myneti-450-milyon-liraya-satin-aliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/pakistan-ve-ummandan-ortak-aciklama-iran-savasina-bariscil-cozum-vurgusu-1111199669.html",
    "https://anlatilaninotesi.com.tr/20261222/kanadadan-vatandaslarina-nakit-para-cagrisi-72-saatlik-ihtiyaclarinizi-karsilayacak-kadar-1111200349.html",
    "https://anlatilaninotesi.com.tr/20261222/emekli-zamminda-hesap-degisti-ne-kadar-ne-zaman-odenecek-1111200548.html",
    "https://anlatilaninotesi.com.tr/20261222/rus-gucleri-kremencugda-ukrayna-askeri-techizatinin-nakliyesi-icin-kullanilan-bir-kopruyu-vurdu-1111200721.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261229/raul-castronun-abd-askerlerinin-eline-gecmektense-olmeyi-tercih-ettigi-iddia-edildi-1111349598.html",
    "https://anlatilaninotesi.com.tr/20261229/istanbulda-kira-haritasi-degisti-en-ucuz-ve-en-pahali-ilceler-belli-oldu-1111349781.html",
    "https://anlatilaninotesi.com.tr/20261229/kuba-lideri-diaz-canelden-abd-saldirisi-sonrasi-destegi-icin-rusyaya-tesekkur-1111350008.html",
-   "https://anlatilaninotesi.com.tr/20261229/kuba-lideri-diaz-canelden-abd-saldirisi-sonrasi-destegi-icin-rusyaya-tesekkur-1111350171.html"
+   "https://anlatilaninotesi.com.tr/20261229/kuba-lideri-diaz-canelden-abd-saldirisi-sonrasi-destegi-icin-rusyaya-tesekkur-1111350171.html",
+   "https://anlatilaninotesi.com.tr/20261229/gokturk-1den-turkiyenin-simge-noktalarina-uzaydan-bakis-1111350836.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,10 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "taşacak bu denize sürpriz transfer",
-  "istanbulda fahiş fiyat denetimleri devam ediyor",
-  "irandan çine abd çağrısı",
-  "türkiyenin insansı robotu için tarih verildi h01 sahneye çıkıyor",
   "ilkay gündoğan için transfer iddiası aynı ligden 2 talibi çıktı",
   "kadir inanırın miras kavgası büyüyor iptal davası açıldı",
   "dünyanın konuştuğu fotoğraf doğrulandı kudüs valiliğinden sert açıklama geldi",
@@ -4457,6 +4453,10 @@
   "milyar dolarlar değerindeki dünyanın en değerli futbol kulüpleri açıklandı",
   "izsudan 2026da izmire 85 milyar liralık yatırım",
   "dünya devi yapay zeka şirketlerinin ceoları abdde kongre karşısına çıkacak",
-  "bakan tekin alevibektaşi kültür ve cemevi başkanlığını ziyaret etti"
+  "bakan tekin alevibektaşi kültür ve cemevi başkanlığını ziyaret etti",
+  "maçkolik myneti 450 milyon liraya satın alıyor",
+  "vestel bankalarla anlaştı borçlar yeniden yapılandırılıyor",
+  "göktürk1den türkiyenin simge noktalarına uzaydan bakış",
+  "cezaevine girmeden para verip çıkma meselesinin perde arkası"
  ]
 }
