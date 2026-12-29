@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688533-moskovadan-2027-mesaji-yeni-dunya-duzeni-mucadelesinde-istihbaratin-gordugu-tablo",
    "https://www.haber7.com/seyahat/haber/3688535-karsta-kristal-kar-keyfi-sarikamis-kayak-tutkunlarini-agirliyor",
    "https://www.haber7.com/dunya/haber/3688534-openai-ceosu-sam-altmanin-dikkat-ceken-kiyamet-hazirligi-senator-sanders-soke-oldu",
    "https://www.haber7.com/guncel/haber/3688536-kalkinma-yolu-ve-ortak-gelecek",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3688994-rusyanin-petrol-gelirleri-hedefin-tam-1-trilyon-altinda-kalacak",
    "https://spor.haber7.com/futbol/haber/3688995-12-macta-80-gol-atip-iki-gol-yiyerek-sampiyon-oldular",
    "https://www.haber7.com/guncel/haber/3688996-mirac-kandili-4-ocak-pazartesi-gunu-idrak-edilecek",
-   "https://spor.haber7.com/galatasaray/haber/3688997-ingiliz-efsaneden-osimhen-icin-takas-onerisi"
+   "https://spor.haber7.com/galatasaray/haber/3688997-ingiliz-efsaneden-osimhen-icin-takas-onerisi",
+   "https://spor.haber7.com/galatasaray/haber/3688998-ilkay-gundogandan-vara-destek"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,8 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/yeni-parti-genel-baskani-ozgur-ozel-ve-3-vekilin-dokunulmazlik-dosyalari-tbmmye-gonderildi-1111197451.html",
-   "https://anlatilaninotesi.com.tr/20261222/bati-basini-abdli-yetkililer-yaptirimlarin-basarisizligini-kabul-etti-1111197595.html",
    "https://anlatilaninotesi.com.tr/20261222/fahis-zamdan-haksiz-otopark-ucretine-tuketicinin-bilmesi-gerekenler-1111197888.html",
    "https://anlatilaninotesi.com.tr/20261222/ceyhanda-yeni-baskan-belli-oldu-kadir-aydarin-yerine-sevil-aydar-yildiz-secildi-1111198236.html",
    "https://anlatilaninotesi.com.tr/20261222/bati-medyasi-abd-kongresi-kieve-en-az-100-savas-ucagi-satilmasini-talep-ediyor-1111198378.html",
@@ -2759,7 +2757,9 @@
    "https://anlatilaninotesi.com.tr/20261229/bebegin-emzigini-agzina-bantladigi-iddia-edilmisti-hemsire-gorevden-uzaklastirildi-1111346562.html",
    "https://anlatilaninotesi.com.tr/20261229/trump-ukraynadaki-catismanin-cozumune-yonelik-calismalari-surdurecegiz-1111347065.html",
    "https://anlatilaninotesi.com.tr/20261229/ekvadorlu-uzman-abdnin-kubaya-saldirisi-ic-sorunlardan-dikkatleri-uzaklastirma-cabasi-1111347198.html",
-   "https://anlatilaninotesi.com.tr/20261229/nijeryada-trafik-faciasi-en-az-41-kisi-hayatini-kaybetti-71-kisi-yaralandi-1111346860.html"
+   "https://anlatilaninotesi.com.tr/20261229/nijeryada-trafik-faciasi-en-az-41-kisi-hayatini-kaybetti-71-kisi-yaralandi-1111346860.html",
+   "https://anlatilaninotesi.com.tr/20261229/bmden-yemen-aciklamasi-yerinden-edilenlerin-sayisi-450-bine-yaklasti-1111343458.html",
+   "https://anlatilaninotesi.com.tr/20261229/son-dakika-haberleri-bm-guvenlik-konseyi-rusya-ve-cinin-talebiyle-acil-toplandi-guterresten-kuba-halki-cagrisi-1111347840.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,11 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "bağdatta suikast alarmı irak başbakanı beni öldürmeyi düşünüyorlar",
-  "satın aldığı gün kaza yapan otomobilin sürücüsü hayatını kaybetti",
-  "aleksey batrakovun menajerinden transfer açıklaması",
-  "pfdkden 4 kulübe para cezası galatasaray ve beşiktaş taraftarlarına bloke",
-  "kuzey marmara otoyolunda kaza bariyerlere çarpan araç pert oldu",
   "kremlin ukraynanın ihlallerine rağmen rusya ateşkese uymayı sürdürüyor",
   "yaprak dökümü ve çalıkuşu için 70 yıllık süre bitiyor 1 ocakta kamu malı olacaklar",
   "abdde kış fırtınası ulaşımı vurdu 7 bin 600den fazla uçuş ertelendi 700den fazlası iptal edildi",
@@ -4457,6 +4452,11 @@
   "ingiliz efsaneden osimhen için takas önerisi",
   "ekvadorlu uzman abdnin kübaya saldırısı iç sorunlardan dikkatleri uzaklaştırma çabası",
   "nijeryada trafik faciası en az 41 kişi hayatını kaybetti 71 kişi yaralandı",
-  "bmden yemen açıklaması yerinden edilenlerin sayısı 450 bine yaklaştı"
+  "bmden yemen açıklaması yerinden edilenlerin sayısı 450 bine yaklaştı",
+  "ilkay gündoğandan vara destek",
+  "dünyayı ayağa kaldıran saldırı sonrası irandan son dakika küba açıklaması",
+  "kolombiya cumhurbaşkanı de la esprielladan küba yapımı iha soruşturması talimatı",
+  "yeni yıla 2 gün kala eminönünde alışveriş yoğunluğu",
+  "bm güvenlik konseyi rusya ve çinin talebiyle acil toplandı guterresten küba halkı çağrısı"
  ]
 }
