@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3688623-galatasaray-fenerbahce-kadin-basketbol-finali-hangi-kanalda-kacinci-ceyrekte-baslayacak-skor-kac-kac-olacak",
    "https://www.haber7.com/guncel/haber/3688633-guneydoguda-kalkinma-hamlesi-gap-heyeti-4-ili-ziyaret-etti",
    "https://www.haber7.com/3sayfa/haber/3688632-manisada-46-yil-hapisle-aranan-hukumlu-yakalandi",
    "https://www.haber7.com/guncel/haber/3688635-erdogandan-son-dakika-aciklamalar",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689095-altinda-2013ten-bu-yana-en-kotu-yil-yuzde-18lik-kayip-sonrasi-gozler-fedde",
    "https://www.haber7.com/teknoloji/haber/3689097-microsoft-ai-ceosundan-korkutan-tahmin-2027-yilinda-issizlik-tavan-yapabilir",
    "https://www.haber7.com/ulkede-bugun/haber/3689096-13-yildir-yalniz-yasiyor-14-cocuk-sahibi-suleyman-dedenin-evlilik-sozleri-cok-konusuldu",
-   "https://www.haber7.com/guncel/haber/3689098-ege-denizinde-40-buyuklugunde-deprem"
+   "https://www.haber7.com/guncel/haber/3689098-ege-denizinde-40-buyuklugunde-deprem",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689100-cumhurbaskani-erdogan-talimati-verdi-bu-meseleyi-hizla-cozun"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/burak-ozcivit-ve-fahriye-evcen-den-aile-pozu-ogullari-kerem-in-onundeki-tableti-sildiler-130100610060"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/bbp-genel-baskani-destici-asgari-ucret-en-az-yuzde-44-oraninda-artirilmali-1111206485.html",
    "https://anlatilaninotesi.com.tr/20261223/ilac-fiyatlarinin-hesaplanmasinda-yeni-donem-5-ulkenin-fiyati-esas-alinacak-1111206655.html",
    "https://anlatilaninotesi.com.tr/20261223/yoke-4-yeni-uye-atandi-1111206822.html",
    "https://anlatilaninotesi.com.tr/20261223/bahis-eylemi-sebebiyle-pfdkya-sevk-edilen-448-kisiden-yalnizca-bir-kisi-ceza-almadi-1111206903.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/turkiye-ab-ticaretinde-yeni-donem-gumruklerde-ne-degisecek-1111356282.html",
    "https://anlatilaninotesi.com.tr/20261230/resmi-gazetede-yayimlandi-saglik-bakanligina-29-bin-personel-alinacak-1111356577.html",
    "https://anlatilaninotesi.com.tr/20261230/serbest-muhasebecilikte-2027-yili-asgari-ucret-tarifesi-belirlendi-1111356724.html",
-   "https://anlatilaninotesi.com.tr/20261230/rap-sanatcisi-cezadan-filistine-destek-mahcup-isimli-sarki-hazirladi--1111357037.html"
+   "https://anlatilaninotesi.com.tr/20261230/rap-sanatcisi-cezadan-filistine-destek-mahcup-isimli-sarki-hazirladi--1111357037.html",
+   "https://anlatilaninotesi.com.tr/20261230/ankarada-yilbasi-tedbirleri-yilbasi-etkinlikleri-dolayisiyla-bazi-yollar-arac-trafigine-kapatilacak-1111357225.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,10 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "iheanacho fırtınalar estirdi 1 lig tarihine geçti zirveye yerleşti",
-  "galatasarayın rakibinde yeni teknik direktör açıklandı",
-  "muriqi ailesine bakmak için 9 yaşındayken garsonluk yaptığı yere patron oldu",
-  "sabiha gökçen havalimanı 2nci pisti 3 yıldır hizmette",
   "ak partili yayman 2027 yılına işaret etti silahlar sonsuza kadar susacak",
   "erdoğan bm genel sekreteri guterres ile görüştü",
   "cumhurbaşkanı erdoğan bm genel sekreteri guterresle görüştü",
@@ -4457,6 +4453,10 @@
   "bahçeliden tarihi çağrı artık vakti geldi",
   "altında 2013ten bu yana en kötü yıl yüzde 18lik kayıp sonrası gözler fedde",
   "microsoft ai ceosundan korkutan tahmin 2027 yılında işsizlik tavan yapabilir",
-  "13 yıldır yalnız yaşıyor 14 çocuk sahibi süleyman dedenin evlilik sözleri çok konuşuldu"
+  "13 yıldır yalnız yaşıyor 14 çocuk sahibi süleyman dedenin evlilik sözleri çok konuşuldu",
+  "cumhurbaşkanı erdoğan talimatı verdi bu meseleyi hızla çözün",
+  "microsoft ai ceosundan korkutan tahmin kimler işsiz kalacak",
+  "iş dünyasında büyük değişim kapıda 2027de insanlığın en büyük sınavı olacak",
+  "ankarada yılbaşı tedbirleri yılbaşı etkinlikleri dolayısıyla bazı yollar araç trafiğine kapatılacak"
  ]
 }
