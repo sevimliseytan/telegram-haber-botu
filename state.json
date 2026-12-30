@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688674-gazzede-hayatini-kaybedenlerin-sayisi-75-bine-ulasti",
-   "https://www.haber7.com/guncel/haber/3688675-yilbasinda-uc-gunluk-izinle-vizesiz-tatil-yapilacak-ulkeler",
-   "https://www.haber7.com/3sayfa/haber/3688676-izmirde-25-kacak-gocmen-yakalandi",
    "https://www.haber7.com/medya/haber/3688677-basin-karti-komisyonu-toplandi-kararlar-e-devlette-erisime-acildi",
    "https://www.haber7.com/guncel/haber/3688678-3-arac-birbirine-girdi-1i-agir-3-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3688679-kuba-krizi-petrol-piyasasini-alarma-gecirdi-brent-petrolde-90-dolar-esigi-asildi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3689139-konya-sehit-mehmet-lutfi-gulsen-anadolu-imam-hatip-lisesinden-gazzeye-21-cadir-bagisi",
    "https://www.haber7.com/konya/3689140-konyada-suclulara-gecit-yok-5-bin-199-firari-yakalandi",
    "https://www.haber7.com/yasam/haber/3689142-toplu-tasima-kullanan-herkes-merak-ediyor-1-ocakta-toplu-tasima-ucretsiz-mi",
-   "https://www.haber7.com/dunya/haber/3689138-cincinnatide-3-saatlik-sir-toplanti"
+   "https://www.haber7.com/dunya/haber/3689138-cincinnatide-3-saatlik-sir-toplanti",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3689141-arda-guler-icin-800-milyon-euro-dunya-bu-karari-konusacak",
+   "https://www.haber7.com/dunya/haber/3689143-hindistanda-yogun-kar-yagisi-28-can-aldi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689144-btm-girisimleri-dunyaya-deger-katmak-icin-sahne-aldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tuba-buyukustun-vogue-arabia-nin-ocak-2027-kapaginda-dogal-tarzi-ve-yillara-meydan-okuyan-guzelligi-130100610069"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/adalet-bakanligi-belirledi-2027de-taniklik-ve-noter-ucretleri-degisiyor-1111207281.html",
    "https://anlatilaninotesi.com.tr/20261223/kripto-para-platformunda-guvenlik-alarmi-yatirma-ve-cekme-islemleri-durdu-sicak-cuzdanlarda-kisitli-1111207589.html",
    "https://anlatilaninotesi.com.tr/20261223/trump-eisenkot-ile-irani-gorustu-su-an-icin-acil-plan-yok-teslim-olmazlarsa-karar-vermek-zorunda-1111207923.html",
    "https://anlatilaninotesi.com.tr/20261223/hollywood-efsanesi-clint-eastwood-96-yasinda-hayatini-kaybetti-1111208802.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/ege-denizinde-4-buyuklugunde-deprem-afad-konumunu-acikladi-1111357620.html",
    "https://anlatilaninotesi.com.tr/20261230/fon-sorusturmasinda-yeni-gelisme-eski-bddk-4-daire-baskani-tas-dahil-4-supheli-tahliye-edildi-1111357392.html",
    "https://anlatilaninotesi.com.tr/20261230/msb-s-400-hava-savunma-sistemleri-turkiyeden-ayrildi-1111358033.html",
-   "https://anlatilaninotesi.com.tr/20261230/kacak-maden-ocaginda-gocuk-1-madenci-hayatini-kaybetti-1111358229.html"
+   "https://anlatilaninotesi.com.tr/20261230/kacak-maden-ocaginda-gocuk-1-madenci-hayatini-kaybetti-1111358229.html",
+   "https://anlatilaninotesi.com.tr/20261230/dunyanin-en-yasli-insanlarindan-birinin-dnasi-incelendi-uzun-yasaminin-sirrina-iliskin-carpici-1111358381.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,7 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "ukraynalı siyaset bilimci soskin kiev kriz yönetimi konusunda başarısız",
   "gaziosmanpaşa icra dairesi müdürlüğü",
   "istanbul anadolu 1 sulh hukuk mahkemesi",
   "istanbul 25 asliye ceza mahkemesi",
@@ -4457,6 +4456,7 @@
   "cıncınnatıde 3 saatlik sır toplantı",
   "hindistanda yoğun kar yağışı 28 can aldı",
   "btm girişimleri dünyaya değer katmak için sahne aldı",
-  "kaçak maden ocağında göçük 1 madenci hayatını kaybetti"
+  "kaçak maden ocağında göçük 1 madenci hayatını kaybetti",
+  "dünyanın en yaşlı insanlarından birinin dnası incelendi uzun yaşamının sırrına ilişkin çarpıcı bulgular"
  ]
 }
