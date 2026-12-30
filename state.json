@@ -892,20 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688865-gram-altinda-tarihi-esik-2027-sonunda-9-bin-tl-gorulebilir",
-   "https://www.haber7.com/ulkede-bugun/haber/3688866-sinavlardan-kaldi-ama-vazgecmedi-duzcede-61-yasinda-ehliyet-aldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688868-borsa-sirketlerinin-yuzde-75i-yatirimcisina-kaybettirdi",
-   "https://www.haber7.com/guncel/haber/3688869-cok-sayida-kadin-ifade-verdi-murat-ongun-hakkinda-fuhus-iddianamesi",
-   "https://spor.haber7.com/trabzonspor/haber/3688870-gedson-fernandes-yesil-isigi-yakti-adim-adim-super-lig-devine",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688871-milyonlari-ilgilendiren-degisim-yuzde-30-zam-geliyor",
-   "https://www.haber7.com/dunya/haber/3688872-yunanistani-karistiran-uniforma-askerimiz-turk-kumasi-giyecek",
-   "https://www.haber7.com/guncel/haber/3688873-karninda-sislikle-yasiyordu-gercek-ameliyatta-ortaya-cikti",
-   "https://www.haber7.com/guncel/haber/3688874-trafikte-gorenler-ne-oldugunu-sasirdi-surucuye-pahaliya-patladi-para-cezasi-uygulandi",
-   "https://spor.haber7.com/spor/haber/3688875-real-madridde-maaslar-belli-oldu-ardaya-bu-parayi-reva-gormusler",
-   "https://www.haber7.com/guncel/haber/3688852-bakanliktan-aciklama-geldi-haydarpasa-garindaki-duman-yangin-sanildi",
-   "https://www.haber7.com/guncel/haber/3688876-iletisim-baskani-durandan-suriye-mesaji",
-   "https://www.haber7.com/3sayfa/haber/3688878-16-yasindaki-gazelden-aci-haber-olu-bulundu",
-   "https://www.haber7.com/dunya/haber/3688877-banglades-hindistana-nota-verdi",
    "https://www.haber7.com/kahramanmaras/3688880-marasta-gokce-bebegin-bobregindeki-taslar-lazerle-kirildi",
    "https://www.haber7.com/guncel/haber/3688873-karninda-sislik-var-saniyordu-gercek-ameliyatta-ortaya-cikti",
    "https://www.haber7.com/dunya/haber/3688879-ingiltereden-abdye-rest-haksizsiniz-desteklemiyoruz",
@@ -1391,7 +1377,21 @@
    "https://www.haber7.com/resmi-ilanlar/haber/3689109-kayseri-3-infaz-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3689107-horasan-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3689105-osmancik-1-asliye-hukuk-mahkemesi-hakimligi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3689103-buyukcekmece-icra-dairesi-mudurlugu"
+   "https://www.haber7.com/resmi-ilanlar/haber/3689103-buyukcekmece-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689101-horasan-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688981-mersin-8-icra-dairesi-mudurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688979-horasan-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688975-istanbul-15-aile-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688973-esme-1-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688968-horasan-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688961-horasan-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688960-mugla-1-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688943-bozdogan-2-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688941-saray-sulh-hukuk-mahkemesi-satis-memurlugu",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688937-eregli-2-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688936-ankara-5-fikri-ve-sinai-haklar-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688934-ankara-26-sulh-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3688931-hatay-7-asliye-ceza-mahkemesi-hakimligi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-45-bolum-tanitimi-izleyici-senariste-seslendi-130100610090"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/belousov-sinir-hattindaki-guvenlik-kusaginin-genisletilmesine-iliskin-bilgi-aldi-1111227659.html",
    "https://anlatilaninotesi.com.tr/20261223/casusluk-davasinda-gazeteci-merdan-yanardag-hakkinda-karar-1111227840.html",
    "https://anlatilaninotesi.com.tr/20261223/eski-ukraynali-milletvekili-mi6-ukraynanin-bagimsizliginin-ardindan-ulkede-eleman-devsirmeye-1111228235.html",
    "https://anlatilaninotesi.com.tr/20261223/rus-uzman-ukrayna-ordusu-rus-birliklerin-saldirilari-karsisinda-giderek-daha-savunmasiz-hale-1111228363.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/musk-grok-haberinin-ardindan-new-york-timesi-yalan-soylemekle-sucladi-1111382032.html",
    "https://anlatilaninotesi.com.tr/20261230/kar-yagisi-egitimi-vurdu-cok-sayida-il-ve-ilcede-okullar-tatil-1111382380.html",
    "https://anlatilaninotesi.com.tr/20261230/brezilyada-tekne-kazasi-neymarin-takim-arkadasi-diogenesten-aci-haber-1111385842.html",
-   "https://anlatilaninotesi.com.tr/20261231/ukrayna-ordusu-lhcde-konut-ve-altyapiyi-hedef-aldi-1111386469.html"
+   "https://anlatilaninotesi.com.tr/20261231/ukrayna-ordusu-lhcde-konut-ve-altyapiyi-hedef-aldi-1111386469.html",
+   "https://anlatilaninotesi.com.tr/20261231/abd-disislerinden-f-35-aciklamasi-sartlarin-yerine-getirilmesi-icin-turkiye-ile-calismayi-1111386575.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2961,7 +2961,6 @@
   ]
  },
  "recent_titles": [
-  "başarı oranımız yüzde 100 diyen acun ilıcalı meslek sırrı diyerek açıkladı",
   "afrika ülkesinde kanlı gece ankaradan saldırıya kınama",
   "deü akademi ödülleri sahiplerini buldu",
   "bakan çiftçi acil durumların tek adresi 112",
@@ -4460,6 +4459,7 @@
   "ereğli 2 asliye hukuk mahkemesi",
   "ankara 5 fikrî ve sınai haklar hukuk mahkemesi",
   "ankara 26 sulh hukuk mahkemesi hakimliği",
-  "ukrayna ordusu lhcde konut ve altyapıyı hedef aldı"
+  "ukrayna ordusu lhcde konut ve altyapıyı hedef aldı",
+  "abd dışişlerinden f35 açıklaması şartların yerine getirilmesi için türkiye ile çalışmayı sabırsızlıkla bekliyoruz"
  ]
 }
