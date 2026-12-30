@@ -892,16 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688611-kuba-saldirisi-sonrasi-rusyadan-tepki-iliskilerimiz-etkilenebilir",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688610-abd-ve-kuba-ordu-ve-askeri-guc-karsilastirmasi-kara-deniz-ve-hava-kuvvetleri",
-   "https://www.haber7.com/teknoloji/haber/3688612-kuba-ilk-degil-iste-abdnin-simdiye-kadar-saldirdigi-butun-ulkeler",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688613-bitcoinde-sert-dususun-ardindan-surpriz-donus-50-bin-dolar-yeniden-goruldu",
-   "https://www.haber7.com/guncel/haber/3688614-4-aylik-bebegin-yogun-bakimda-agzini-bantladi-skandal-savunma",
-   "https://www.haber7.com/ekonomi/haber/3688615-haluk-gorgun-duyurdu-tayfun-fuzesinde-blok-2-ve-blok-3-testleri-basariyla-tamamlandi",
-   "https://www.haber7.com/dunya/haber/3688616-abd-kubayi-hangi-silahla-vurdu-iste-havana-operasyonunun-sifreleri",
-   "https://spor.haber7.com/basketbol/haber/3688617-euroleaguede-20-haftayi-fenerbahce-aciyor-iste-mac-programi",
-   "https://www.haber7.com/guncel/haber/3688619-13uncu-yuzyilin-hadis-kitabi-seyh-hamdullahin-hattiyla-ilim-ve-sanat-dunyasiyla-bulustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688618-kisin-talep-artti-sahte-anzer-bali-piyasaya-cikti-gercegi-boyle-anlasiliyor",
    "https://www.haber7.com/siyaset/haber/3688620-kilicdaroglundan-sinem-dedetasin-adayligiyla-ilgili-aciklama",
    "https://www.haber7.com/dunya/haber/3688621-rusyadan-son-dakika-turkiye-aciklamasi-tarih-verdiler",
    "https://www.haber7.com/guncel/haber/3688622-imamoglunun-savunmasinda-atif-yaptigi-gazeteci-konustu-diploma-cambazinin-ucuz-yalani",
@@ -1391,7 +1381,17 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689072-turkiye-ab-ticaretinde-yeni-donem",
    "https://www.haber7.com/guncel/haber/3689075-istanbul-valiligi-acikladi-yilbasi-ve-galata-yuruyusu-icin-kapanacak-yollar-belli-oldu",
    "https://www.haber7.com/dunya/haber/3689076-yunanistan-gercege-uyaniyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689072-bitcoinde-49-bin-400-dolar-alarmi-yatirimcilarin-kaderini-bu-seviye-belirleyebilir"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689072-bitcoinde-49-bin-400-dolar-alarmi-yatirimcilarin-kaderini-bu-seviye-belirleyebilir",
+   "https://www.haber7.com/balikesir/3689077-17-yil-sonra-bebek-cinayeti-cozuldu-babaya-agirlastirilmis-muebbet-hapis",
+   "https://www.haber7.com/guncel/haber/3689081-meteoroloji-alarm-verdi-14-il-sari-kodla-uyarildi-ruzgar-60-kilometreyi-bulacak",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689080-cezasi-138-bin-529-tl-oldu-izinsiz-yapan-yandi-herkes-icin-gecerli",
+   "https://www.haber7.com/dunya/haber/3689079-trumptan-dunyaya-meydan-okuma-ne-izin-isteriz-ne-ozur-dileriz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689078-aselsan-ile-ssb-arasinda-2743-milyon-dolarlik-anlasma",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689083-ulker-cevre-performansiyla-uc-kategoride-lider-seviyesinde",
+   "https://www.haber7.com/dunya/haber/3689082-trump-son-noktadayiz-dedi-tahrana-abluka-ve-yaptirim-sarti",
+   "https://www.haber7.com/otomobil/haber/3689085-seneler-sonra-geri-dondu-fiyati-539-bin-tlden-basliyor",
+   "https://www.haber7.com/guncel/haber/3689084-2026nin-en-cok-konusulan-basliklari-turkiyede-bir-tabu-yikildi",
+   "https://www.haber7.com/dunya/haber/3689087-11-yasindaki-abdli-cocuk-mogolistanin-dini-lideri-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/burak-ozcivit-ve-fahriye-evcen-den-aile-pozu-ogullari-kerem-in-onundeki-tableti-sildiler-130100610060"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/akaryakit-tabelalari-yeniden-degisiyor-benzine-zam-bekleniyor-1111205888.html",
    "https://anlatilaninotesi.com.tr/20261222/2027de-zamlaniyor-imei-kayit-ucreti-ne-kadar-olacak-1111206123.html",
    "https://anlatilaninotesi.com.tr/20261223/gazprom-abnin-fosil-yakitlardan-vazgecme-politikasi-dogal-gaz-fiyatlarini-artirdi-1111206375.html",
    "https://anlatilaninotesi.com.tr/20261223/bbp-genel-baskani-destici-asgari-ucret-en-az-yuzde-44-oraninda-artirilmali-1111206485.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/trt-bandrol-ucretleri-belli-oldu-2027de-ne-kadar-odenecek-1111355620.html",
    "https://anlatilaninotesi.com.tr/20261230/altin-bir-ayin-dibinde-piyasalarin-gozu-fed-tutanaklarinda-saat-kacta-aciklanacak-1111355933.html",
    "https://anlatilaninotesi.com.tr/20261230/lavrov-abd-ile-stratejik-istikrar-diyalogu-icin-somut-adimlar-gerekiyor-1111351684.html",
-   "https://anlatilaninotesi.com.tr/20261230/turkiye-ab-ticaretinde-yeni-donem-gumruklerde-ne-degisecek-1111356282.html"
+   "https://anlatilaninotesi.com.tr/20261230/turkiye-ab-ticaretinde-yeni-donem-gumruklerde-ne-degisecek-1111356282.html",
+   "https://anlatilaninotesi.com.tr/20261230/resmi-gazetede-yayimlandi-saglik-bakanligina-29-bin-personel-alinacak-1111356577.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,11 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "piyasalarda haftalık tablo en çok kazandıran belli oldu",
-  "hapiste unutulan başkan şükrü genç",
-  "kaanın p1 prototipinde 10 tonluk gizli güç doç dr murat aslan anlattı",
-  "kadir inanırın vasiyetinde kritik gelişme başvuru yapıldı işte tüm mal varlığı",
-  "ford otosanda görev değişimi üst düzey atamalar",
   "meril demiral süper lig dönecek mi çocukken hayalini kurardım diyerek cevap verdi",
   "2027de konut piyasasını neler bekliyor",
   "ilk yarıyı zirvede kapattı süper ligin en golcü takımı beşiktaş",
@@ -4457,6 +4452,11 @@
   "ülker çevre performansıyla üç kategoride lider seviyesinde",
   "trump son noktadayız dedi tahrana abluka ve yaptırım şartıé",
   "seneler sonra geri döndü fiyatı 539 bin tlden başlıyor",
-  "2026nın en çok konuşulan başlıkları türkiyede bir tabu yıkıldı"
+  "2026nın en çok konuşulan başlıkları türkiyede bir tabu yıkıldı",
+  "11 yaşındaki abdli çocuk moğolistanın dini lideri oldu",
+  "özgür beyin fantezileri ve değişmeyen zihniyeti",
+  "resmi gazetede yayımlandı sağlık bakanlığına 29 bin personel alınacak",
+  "serbest muhasebecilikte 2027 yılı asgari ücret tarifesi belirlendi",
+  "rap sanatçısı cezadan filistine destek mahcup isimli şarkı hazırladı"
  ]
 }
