@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688730-bursada-75-elektrikli-otobus-icin-imzalar-atildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688731-ibana-para-gonderenler-dikkat-ucretler-tamamen-degisti-iste-yeni-tarife",
    "https://ekonomi.haber7.com/ekonomi/haber/3688732-asgari-ucret-aciklandi-firsatcilar-harekete-gecti-149-tllik-urun-nasil-289-lira-oldu",
    "https://spor.haber7.com/avrupa-ligleri/haber/3688718-arda-gulere-buyuk-onur-2-odul-birden-kazandi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/galatasaray/haber/3689195-bu-sezon-1-golu-bile-yok-victor-osimhen-yerine-ezeli-rakibin-eski-forveti",
    "https://www.haber7.com/dunya/haber/3689194-washingtondan-dikkat-ceken-sam-aciklamasi-barracktan-israile-turkiye-mesaji",
    "https://www.haber7.com/guncel/haber/3689196-tdk-acikladi-2026-yilinin-kelimesi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3689198-tedavi-icin-gitti-olumden-dondu-doktordan-sikayetci-oldu"
+   "https://www.haber7.com/guncel/haber/3689198-tedavi-icin-gitti-olumden-dondu-doktordan-sikayetci-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689199-yeni-yilin-ilk-gunu-marmaraydan-izbana-5-hat-ucretsiz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/evinin-guvenligine-kadar-geldiler-danla-bilic-in-evine-izinsiz-girmeye-calistilar-130100608029",
    "https://www.mynet.com/magazin/fenomen-program-apar-topar-final-yapti-ugur-arslan-nedenini-acikladi-130100608035",
    "https://www.mynet.com/magazin/melek-mosso-ispanyol-sevgilisiyle-galada-ask-yaramis-130100608038",
    "https://www.mynet.com/magazin/cem-yilmaz-ile-eski-esi-ahu-yagtu-pisti-oldu-sevgilisini-alip-hemen-gitti-130100608044",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/tuba-buyukustun-vogue-arabia-nin-ocak-2027-kapaginda-dogal-tarzi-ve-yillara-meydan-okuyan-guzelligi-130100610069",
    "https://www.mynet.com/magazin/ilk-ucreti-350-dolardi-stilist-law-roach-zendaya-dan-10-yildir-ucret-almiyor-130100610072",
    "https://www.mynet.com/magazin/yeralti-29-bolum-oncesi-haydar-ali-sahnesi-sandalyeyle-cam-kirmasi-seyirciyi-ikna-etmedi-130100610063",
-   "https://www.mynet.com/magazin/temizlik-benim-isim-de-kaza-kadir-ezildi-sandalyeden-dustu-130100610078"
+   "https://www.mynet.com/magazin/temizlik-benim-isim-de-kaza-kadir-ezildi-sandalyeden-dustu-130100610078",
+   "https://www.mynet.com/magazin/yunus-emre-ozden-den-survivor-aciklamasi-acun-ilicali-ya-gonderme-130100610084"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261223/zaharova-batili-ulkeler-kaliningrad-senaryolariyla-kara-girdap-olusturuyor-halki-depresyona-sokuyor-1111213169.html",
@@ -2958,11 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "adananın binlerce yıllık tarihi yeniden gün yüzüne çıkıyor",
-  "uzayda bir ilk 64 ışık yılı uzaktaki gezegenden doğrudan radyo sinyali alındı",
-  "76ers deplasmanda lakersı devirdi adem bonadan 4 sayı",
-  "icardi bebek müjdesi vermişti wanda nara yüzük taktı",
-  "kayseride acı olay annesinin cansız bedenini buldu",
   "şakulü kayan toplum nasıl düzelir",
   "leaodan transfer açıklaması asla demedi kapıyı iki ülkeye açık bıraktı",
   "kentsel dönüşüme 1 milyon 750 bin tl destek verilecek şartlar belli oldu",
@@ -4457,6 +4452,11 @@
   "tdk açıkladı 2026 yılının kelimesi belli oldu",
   "tedavi için gitti ölümden döndü doktordan şikayetçi oldu",
   "temizlik benim işimde kaza kadir ezildi sandalyeden düştü",
-  "türkiyede yılın kelimesi belli oldu halk oylamasıyla seçildi"
+  "türkiyede yılın kelimesi belli oldu halk oylamasıyla seçildi",
+  "yeni yılın ilk günü marmaraydan izbana 5 hat ücretsiz",
+  "fenerbahçede yıldız oyuncuyla fesih an meselesi yeni takımı bile belli oldu",
+  "ak parti genel başkan yardımcısı yaymandan terörsüz türkiye mesajı",
+  "hawaiide korkutan anlar yanardağ patlaması 2 saat sürdü",
+  "yunus emre özdenden survivor açıklaması acun ilıcalıya gönderme"
  ]
 }
