@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688594-bakan-gurlek-duyurdu-zehir-tacirlerine-buyuk-darbe-903-ton-ele-gecirildi",
    "https://spor.haber7.com/super-lig/haber/3688595-gol-kralligina-oynayan-orbana-super-lig-devi-talip-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3688596-mert-hakan-yandas-sonrasi-fenerbahcede-bir-ayrilik-daha",
    "https://www.haber7.com/dunya/haber/3688598-eski-basbakan-hasina-idam-kararina-ragmen-ulkeye-giris-yapmaya-calisti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3689052-kabusu-yasadilar-hull-cityye-evinde-5-gollu-darbe",
    "https://www.haber7.com/guncel/haber/3689053-hasta-haklari-yonetmeliginde-degisiklik-resmi-gazetede",
    "https://ekonomi.haber7.com/ekonomi/haber/3689054-meclise-geliyor-baskan-erdogan-talimat-verdi-bu-meselesi-hizla-cozun",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689054-meclise-geliyor-baskan-erdogan-talimat-verdi-bu-meseleyi-hizla-cozun"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689054-meclise-geliyor-baskan-erdogan-talimat-verdi-bu-meseleyi-hizla-cozun",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689048-resmi-gazetede-yayimlandi-1-ocakta-ucretsiz-olacaklar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/sagopa-kajmer-in-eski-menajerinin-evine-silahli-saldiriyla-ilgili-5-supheli-tutuklandi-130100610027"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/kallas-abnin-ukraynaya-toprak-tavizi-icin-baski-yapmayacaginin-garantisi-yok-1111204104.html",
    "https://anlatilaninotesi.com.tr/20261222/zaharova-rusya-batinin-ulkemizi-stratejik-yenilgiye-ugratma-girisimlerine-karsi-koyuyor-1111204267.html",
    "https://anlatilaninotesi.com.tr/20261222/maradonanin-olumune-iliskin-davada-karar-1111204384.html",
    "https://anlatilaninotesi.com.tr/20261222/fenerbahce-erzincansporu-farkli-gecti-1111204717.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/kievde-elektrik-kesintilerine-tepki-baskent-sakinleri-yolu-trafige-kapatti-1111353572.html",
    "https://anlatilaninotesi.com.tr/20261230/savasin-bedeli-yakit-faturasi-680-milyar-dolar-artti-1111349296.html",
    "https://anlatilaninotesi.com.tr/20261230/abdde-yolcu-ucagina-bomba-ihbari-yolcular-tahliye-edildi-1111353712.html",
-   "https://anlatilaninotesi.com.tr/20261230/farelerin-genetigi-degisti-artik-normalden-daha-buyuk-ve-zehirlere-karsi-direncliler--1111353821.html"
+   "https://anlatilaninotesi.com.tr/20261230/farelerin-genetigi-degisti-artik-normalden-daha-buyuk-ve-zehirlere-karsi-direncliler--1111353821.html",
+   "https://anlatilaninotesi.com.tr/20261230/son-dakika-haberleri-bm-guvenlik-konseyi-rusya-ve-cinin-talebiyle-acil-toplandi-guterresten-kuba-halki-cagrisi-1111347840.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,8 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "iran avustralya deniz kuvvetlerini terör örgütü ilan etti",
-  "sivasta otomobil bariyerlere çarptı 1 ağır yaralı",
   "ak parti heyetinden gazeteci ekonomist ahmet kaplana nezaket ziyareti",
   "trabzonsporun 210 yabancısı richarlison",
   "televizyon izleme süreleri son 4 yılın zirvesinde işte türkiyenin izleme alışkanlıkları",
@@ -4457,6 +4455,8 @@
   "savaşın bedeli yakıt faturası 680 milyar dolar arttı",
   "abdde yolcu uçağına bomba ihbarı yolcular tahliye edildi",
   "meclise geliyor başkan erdoğan talimat verdi bu meselesi hızla çözün",
-  "farelerin genetiği değişti artık normalden daha büyük ve zehirlere karşı dirençliler"
+  "farelerin genetiği değişti artık normalden daha büyük ve zehirlere karşı dirençliler",
+  "resmi gazetede yayımlandı 1 ocakta ücretsiz olacaklar",
+  "bm güvenlik konseyi rusya ve çinin talebiyle acil toplandı trump rubioyu görevlendirdi kübadan yeni açıklama"
  ]
 }
