@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688611-kuba-saldirisi-sonrasi-pes-pese-tepkiler-rusya-iliskilerimiz-etkilenebilir",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688644-antarktikayi-aratmayan-goruntu-eksi-20-derecede-buz-kirip-balik-hasadi-yapiyorlar",
-   "https://spor.haber7.com/galatasaray/haber/3688645-galatasaraya-anderson-talisca-onerisi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688646-milyonlari-etkileyecek-duzenlemeler-belli-oldu-iste-1-ocakta-baslayacak-yenilikler",
    "https://www.haber7.com/guncel/haber/3688575-eksi-20-derecede-hudut-kartallari-vatan-nobetinde-25-katmanli-guvenlik-sistemi-devrede",
    "https://spor.haber7.com/basketbol/haber/3688647-besiktastan-sakatlik-aciklamasi-bag-yaralanmasi-tespit-edildi",
    "https://spor.haber7.com/trabzonspor/haber/3688648-trabzonsporda-ilk-yariya-salah-damgasi-super-lig-ekibinden-fazla-gol-atti",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/teknoloji/haber/3689097-microsoft-ai-ceosundan-korkutan-2027-tahmini-kimler-issiz-kalacak",
    "https://www.haber7.com/seyahat/haber/3689112-van-golunde-sasirtan-manzara-sular-cekildi-mezarlik-ortaya-cikti",
    "https://ekonomi.haber7.com/ekonomi/haber/3689114-elektronik-cihaz-ithalatcilarina-mujde-2027-bandrol-tarifesi-belli-oldu",
-   "https://www.haber7.com/guncel/haber/3689116-okul-muduru-ismail-bayramin-olumunde-flas-iddia-15-milyon-lira-istemisler"
+   "https://www.haber7.com/guncel/haber/3689116-okul-muduru-ismail-bayramin-olumunde-flas-iddia-15-milyon-lira-istemisler",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689115-goldman-sachs-yapay-zeka-enflasyonu-yukseltiyor",
+   "https://www.haber7.com/guncel/haber/3689117-fon-sorusturmasinda-son-dakika-gelismesi",
+   "https://www.haber7.com/guncel/haber/3689044-son-dakika-3-ilde-okullar-tatil-edildi",
+   "https://www.haber7.com/guncel/haber/3689118-bakan-gurlekten-son-dakika-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2958,7 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "trabzonspor potada farklı kaybetti",
   "yabancı temsilciler duruşmada ak partili acardan devletinize sadık olun çağrısı",
   "zaharova kiev rejimi batılı destekçilerine şantaj yapmaya başladı",
   "izmir büyükşehir belediye başkanı tugaydan yeni partililere cevap kurtulduğum için seviniyorum",
@@ -4457,6 +4456,7 @@
   "30 aralık çarşamba bu akşam hangi diziler var yeraltı ve sevdan bir ateş yeni bölüm var mı",
   "okul müdürü ismail bayramın ölümünde flaş iddia 15 milyon lira istemişler",
   "goldman sachs yapay zeka enflasyonu yükseltiyor",
-  "fon soruşturmasında son dakika gelişmesi"
+  "fon soruşturmasında son dakika gelişmesi",
+  "bakan gürlekten son dakika açıklamalar"
  ]
 }
