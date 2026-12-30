@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/trabzonspor/haber/3688662-trabzonspor-ic-saha-performansiyla-ilk-devreyi-iddiali-tamamladi",
    "https://www.haber7.com/dunya/haber/3688664-berlinin-silah-muslugu-acik-ihrac-ettigi-ilk-10-ulke-sasirtmadi",
    "https://www.haber7.com/dunya/haber/3688663-mirasimiz-derneginin-2026-kudus-bati-seria-ve-gazze-raporu-yayinlandi",
    "https://spor.haber7.com/besiktas/haber/3688665-besiktas-bombayi-patlatti-yildiz-oyuncuyla-anlasma-saglandi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689128-bangladesin-amiral-gemisine-turk-dokunusu-aselsan-savas-sistemleriyle-donatacak",
    "https://www.haber7.com/medya/haber/3689130-narsisizmin-aile-yapisina-etkileri-ve-aile-ici-iletisim-ulkede-hayatta",
    "https://spor.haber7.com/galatasaray/haber/3689131-galatasarayda-metin-ozturkten-disiplin-kararina-sert-tepki",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689132-askerlik-pasaport-ve-imeide-son-saatler-bugun-basvuran-kazanacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689132-askerlik-pasaport-ve-imeide-son-saatler-bugun-basvuran-kazanacak",
+   "https://www.haber7.com/yasam/haber/3689134-antalyada-hali-sahada-kalp-krizi-geciren-4-cocuk-babasi-oldu-o-anlar-kamerada"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608008",
    "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608011",
    "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011",
    "https://www.mynet.com/magazin/galada-talihsiz-anlar-su-kutlu-nun-elbisesi-koptu-130100608023",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/teklif-ustune-teklif-yagiyor-hande-ercel-yeni-dizisiyle-ekrana-donecek-130100610054",
    "https://www.mynet.com/magazin/sahra-isik-ve-idris-aybirdi-arasinda-velayet-davasi-4-aydir-nafaka-odemiyor-130100610057",
    "https://www.mynet.com/magazin/burak-ozcivit-ve-fahriye-evcen-den-aile-pozu-ogullari-kerem-in-onundeki-tableti-sildiler-130100610060",
-   "https://www.mynet.com/magazin/30-aralik-carsamba-bu-aksam-hangi-diziler-var-yeralti-ve-sevdan-bir-ates-yeni-bolum-var-mi-130100610066"
+   "https://www.mynet.com/magazin/30-aralik-carsamba-bu-aksam-hangi-diziler-var-yeralti-ve-sevdan-bir-ates-yeni-bolum-var-mi-130100610066",
+   "https://www.mynet.com/magazin/tuba-buyukustun-vogue-arabia-nin-ocak-2027-kapaginda-dogal-tarzi-ve-yillara-meydan-okuyan-guzelligi-130100610069"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261223/bahis-eylemi-sebebiyle-pfdkya-sevk-edilen-448-kisiden-yalnizca-bir-kisi-ceza-almadi-1111206903.html",
@@ -2958,9 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "bolattan made in eu mesajı ab ile ticaret ortaklığımızı korumak için gerekeni yapacağız",
-  "s400lerin endonezyaya sevkiyatı başladı",
-  "çorum belediye başkanı aşgın gastronomide başkent arıyorsak çorum var",
   "bakan kurumdan gaziantep kuzeyşehirdeki afet konutlarına ilişkin paylaşım",
   "alihan kuriş soruşturmasında 14 kişi tutuklandı",
   "acun ilıcalının golcüsü açıkladı süper lig devinden binlerce mesaj geldi",
@@ -4457,6 +4454,9 @@
   "bakan gürlekten son dakika diploma açıklaması ekrem imamoğlunun başvurusu yok",
   "narsisizmin aile yapısına etkileri ve aile içi iletişim ülkede hayatta",
   "galatasarayda metin öztürkten disiplin kararına sert tepki",
-  "askerlik pasaport ve imeide son saatler bugün başvuran kazanacak"
+  "askerlik pasaport ve imeide son saatler bugün başvuran kazanacak",
+  "antalyada halı sahada kalp krizi geçiren 4 çocuk babası öldü o anlar kamerada",
+  "gümrük müşavirliği ücretlerine 2027 tarifesi belli oldu 432 bin 850 tlye kadar çıkacak",
+  "tuba büyüküstün vogue arabianın ocak 2027 kapağında doğal tarzı ve yıllara meydan okuyan güzelliği"
  ]
 }
