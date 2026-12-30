@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/ikinci-lig/haber/3688722-bursaspordan-ilk-transfer-resmen-aciklandi",
-   "https://www.haber7.com/siyaset/haber/3688721-abdnin-kuba-saldirisi-sonrasi-turkiyeden-ilk-aciklama",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688723-bofadan-avrupa-borsalari-icin-sert-dusus-tahmini",
    "https://spor.haber7.com/futbol/haber/3688724-cristiano-ronaldodan-arda-guleri-gururlandiran-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3688726-2027de-altin-yeniden-parlayacak-mi",
    "https://www.haber7.com/guncel/haber/3688725-iletisim-baskani-durandan-gazze-icin-1-ocak-cagrisi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3689188-yerin-altindan-alevler-yukseldi-sokak-ulasima-kapatildi",
    "https://www.haber7.com/guncel/haber/3689190-yamactan-kopan-dev-kaya-otomobile-isabet-etti-1-yarali",
    "https://www.haber7.com/3sayfa/haber/3689189-elbise-dolabinda-kenevir-yetistiren-supheliye-gozalti",
-   "https://www.haber7.com/yasam/haber/3688076-suruculer-dikkat-10-gun-kurali-mecburi-oldu-yapmak-icin-acele-edin"
+   "https://www.haber7.com/yasam/haber/3688076-suruculer-dikkat-10-gun-kurali-mecburi-oldu-yapmak-icin-acele-edin",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689108-borsa-gunun-ilk-yarisinda-pozitif-seyretti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689191-kartalkayada-eski-yilbasi-hareketliligi-yok-kayak-merkezinde-3-otel-hizmet-verecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689192-selcuk-bayraktar-duyurdu-1000-kilometre-menzilli-mizrak-gokyuzunde"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yeralti-29-bolum-oncesi-haydar-ali-sahnesi-sandalyeyle-cam-kirmasi-seyirciyi-ikna-etmedi-130100610063"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/gribal-vakalar-yogun-bakimlari-doldurdu-uzmanindan-ilk-48-saat-uyarisi-1111212538.html",
    "https://anlatilaninotesi.com.tr/20261223/trumptan-cine-cip-ihracati-kisitlamalarina-supheci-yaklasim-abd-endustrisine-zarar-verebilir-1111212701.html",
    "https://anlatilaninotesi.com.tr/20261223/okul-saldirisinda-kizini-kaybeden-gulden-agaoglu-yavrularimiz-icin-emsal-bir-karar-istiyoruz-1111212914.html",
    "https://anlatilaninotesi.com.tr/20261223/zaharova-batili-ulkeler-kaliningrad-senaryolariyla-kara-girdap-olusturuyor-halki-depresyona-sokuyor-1111213169.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/5-yasindaki-kucuk-cocuk-influenzaya-bagli-nedenlerden-dolayi-hayatini-kaybetti-1111360579.html",
    "https://anlatilaninotesi.com.tr/20261230/nasadan-ay-ussu-icin-orduya-mesaj-uzay-kuvvetleri-bizi-korusun-1111360989.html",
    "https://anlatilaninotesi.com.tr/20261230/putinden-dunya-liderlerine-2027-mesaji-erdogan-ve-trumpi-da-kutladi-1111361426.html",
-   "https://anlatilaninotesi.com.tr/20261230/basvuru-yapacaklar-dikkat-bir-gun-geciken-42-bin-lira-fazla-odeyebilir-1111361570.html"
+   "https://anlatilaninotesi.com.tr/20261230/basvuru-yapacaklar-dikkat-bir-gun-geciken-42-bin-lira-fazla-odeyebilir-1111361570.html",
+   "https://anlatilaninotesi.com.tr/20261230/almanyada-coken-binada-can-kaybi-sekize-yukseldi-1111361179.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,7 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "altın fiyatları kritik seviyede işte güncel rakamlar",
   "tehditler sonrası sıcak gelişme korkulan oldu savaş gemisi yola çıktı",
   "avrupada yaşayan müslüman nüfusu açıklandı hangi ülke kaç milyon kardeşimiz var",
   "nesilden nesile aktarılan 80 yıllık meslek başarılarının sırrı dört kelimede saklı",
@@ -4457,6 +4456,7 @@
   "borsa günün ilk yarısında pozitif seyretti",
   "kartalkayada eski yılbaşı hareketliliği yok kayak merkezinde 3 otel hizmet verecek",
   "başvuru yapacaklar dikkat bir gün geciken 42 bin lira fazla ödeyebilir",
-  "almanyada çöken binada can kaybı sekize yükseldi"
+  "almanyada çöken binada can kaybı sekize yükseldi",
+  "selçuk bayraktar duyurdu 1000 kilometre menzilli mizrak gökyüzünde"
  ]
 }
