@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688696-prof-dr-medaim-yanika-veda-siyaset-ve-akademi-dunyasindan-cok-sayida-isim-katildi",
-   "https://spor.haber7.com/basketbol/haber/3688705-yarim-kalan-derbi-bugun-tamamlanacak",
-   "https://spor.haber7.com/spor/haber/3688704-rekorlar-basarilar-hayal-kirikliklari-2026-yilinda-sporda-neler-yasandi",
-   "https://www.haber7.com/dunya/haber/3688690-yeni-donem-mesaji-misirdan-aciklama-turkiye-suudi-arabistan-ve-pakistanla-anlastik",
    "https://www.haber7.com/dunya/haber/3688706-hurmuzde-sicak-saatler-2-petrol-tankerinde-patlama",
    "https://www.haber7.com/dunya/haber/3688707-eisenkottan-skandal-atama-katliam-sozcusu-terfi-etti-hagari-artik-devlet-sozcusu",
    "https://www.haber7.com/dunya/haber/3688708-trumptan-son-dakika-aciklamalar",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/3sayfa/haber/3689167-muhittin-bocek-ve-ogluna-yeni-dava",
    "https://www.haber7.com/dunya/haber/3689169-ulkuculer-fransada-hedef-gosterildi-iktidara-gelirsek-bu-tur-faaliyetlere-son-verecegiz",
    "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-gorevde-olacak-guvenlik-en-ust-seviyede",
-   "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-sahada-olacak-turkiye-genelinde-dev-onlem"
+   "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-sahada-olacak-turkiye-genelinde-dev-onlem",
+   "https://www.haber7.com/dunya/haber/3689172-moskovanin-pantsir-s1i-disarida-kaldi-brezilyadan-hisar-oya-yesil-isik",
+   "https://www.haber7.com/teknoloji/haber/3689173-trendyol-is-ortaklarini-yapay-zeka-egitimleriyle-gelecege-hazirliyo",
+   "https://www.haber7.com/medya/haber/3689174-bilmezler-ki-kalbimdesinde-imlienin-surpriz-cabasi-atharva-buzlarini-eritiyor-mu",
+   "https://www.haber7.com/teknoloji/haber/3689175-hibrit-banka-dolandiriciligina-karsi-6-kritik-onlem"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yeralti-29-bolum-oncesi-haydar-ali-sahnesi-sandalyeyle-cam-kirmasi-seyirciyi-ikna-etmedi-130100610063"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/askeri-mudahale-gundemde-abd-kuba-gerilimi-neden-tirmaniyor--1111210395.html",
    "https://anlatilaninotesi.com.tr/20261223/cevre-cezalarinin-yeni-oranlari-belli-oldu-sokaga-cop-atana-egzoz-olcumu-olmayana-kotu-haber-1111210736.html",
    "https://anlatilaninotesi.com.tr/20261223/2027-yediemin-otopark-ucretleri-belli-oldu-odemeler-ne-kadar-oldu-1111211017.html",
    "https://anlatilaninotesi.com.tr/20261223/rus-ordusu-baskent-kievi-vurdu-1111211685.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/ahmet-turkun-aci-gunu-kizi-hayatini-kaybetti-1111359525.html",
    "https://anlatilaninotesi.com.tr/20261230/bankada-parasi-olan-herkesi-ilgilendiriyor-yeni-duzenleme-1-ocakta-basliyor--1111359204.html",
    "https://anlatilaninotesi.com.tr/20261230/turkiye-her-15-dakikada-bir-sallandi-yaklasik-700-fayin-deprem-uretme-potansiyeli-var-1111359973.html",
-   "https://anlatilaninotesi.com.tr/20261230/dr-mahfi-egilmezden-2027-enflasyon-tahmini-mehmet-simsekin-aksine-iyimser-degilim-1111360314.html"
+   "https://anlatilaninotesi.com.tr/20261230/dr-mahfi-egilmezden-2027-enflasyon-tahmini-mehmet-simsekin-aksine-iyimser-degilim-1111360314.html",
+   "https://anlatilaninotesi.com.tr/20261230/harkov-bolgesinde-bir-yerlesim-merkezi-daha-rusyanin-kontrolune-gecti-1111360867.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,10 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "dev markadan skandal açıklama tüketiciyi kandırdık",
-  "misafirliğe gittiği evde öldürülmüştü silahlı fotoğraf ortaya çıktı",
-  "bankacılık dünyasında 48 milyar dolarlık hisse takası",
-  "meteoroloji duyurdu 2 il için kuvvetli yağış birçok bölge için sağanak uyarısı",
   "konak meydanında tarihi gün cumhurbaşkanı erdoğan izmire müjdeleri sıralayacak",
   "kalkınmanın ve refahın anahtarı enerjide yüzyılın yeni hikayesi",
   "netanyahunın bir yılı var",
@@ -4457,6 +4453,10 @@
   "trendyol iş ortaklarını yapay zeka eğitimleriyle geleceğe hazırlıyo",
   "bilmezler ki kalbimdesinde imlienin sürpriz çabası atharva buzlarını eritiyor mu",
   "dr mahfi eğilmezden 2027 enflasyon tahmini mehmet şimşekin aksine iyimser değilim",
-  "5 yaşındaki küçük çocuk influenzaya bağlı nedenlerden dolayı hayatını kaybetti"
+  "5 yaşındaki küçük çocuk influenzaya bağlı nedenlerden dolayı hayatını kaybetti",
+  "hibrit banka dolandırıcılığına karşı 6 kritik önlem",
+  "gözlerinle başladıda saileeyi yıkan haber yardımı kabul edecek mi",
+  "izmirde yalancılar kıraathanesi doğru söyleyen içeriye alınmıyor",
+  "harkov bölgesinde bir yerleşim merkezi daha rusyanın kontrolüne geçti"
  ]
 }
