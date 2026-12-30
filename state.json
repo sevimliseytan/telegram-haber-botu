@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3688703-super-ligin-17-haftasinin-programinda-degisiklik",
    "https://www.haber7.com/guncel/haber/3688696-prof-dr-medaim-yanika-veda-siyaset-ve-akademi-dunyasindan-cok-sayida-isim-katildi",
    "https://spor.haber7.com/basketbol/haber/3688705-yarim-kalan-derbi-bugun-tamamlanacak",
    "https://spor.haber7.com/spor/haber/3688704-rekorlar-basarilar-hayal-kirikliklari-2026-yilinda-sporda-neler-yasandi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689168-deik-baskani-olpaktan-made-in-eu-mesaji",
    "https://www.haber7.com/3sayfa/haber/3689167-muhittin-bocek-ve-ogluna-yeni-dava",
    "https://www.haber7.com/dunya/haber/3689169-ulkuculer-fransada-hedef-gosterildi-iktidara-gelirsek-bu-tur-faaliyetlere-son-verecegiz",
-   "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-gorevde-olacak-guvenlik-en-ust-seviyede"
+   "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-gorevde-olacak-guvenlik-en-ust-seviyede",
+   "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-sahada-olacak-turkiye-genelinde-dev-onlem"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yeralti-29-bolum-oncesi-haydar-ali-sahnesi-sandalyeyle-cam-kirmasi-seyirciyi-ikna-etmedi-130100610063"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/maradonanin-olum-davasinda-karar-6-kisiye-hapis-cezasi-1111210146.html",
    "https://anlatilaninotesi.com.tr/20261223/askeri-mudahale-gundemde-abd-kuba-gerilimi-neden-tirmaniyor--1111210395.html",
    "https://anlatilaninotesi.com.tr/20261223/cevre-cezalarinin-yeni-oranlari-belli-oldu-sokaga-cop-atana-egzoz-olcumu-olmayana-kotu-haber-1111210736.html",
    "https://anlatilaninotesi.com.tr/20261223/2027-yediemin-otopark-ucretleri-belli-oldu-odemeler-ne-kadar-oldu-1111211017.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/emekli-duzenlemesi-icin-son-toplanti-yilin-basinda-1111359378.html",
    "https://anlatilaninotesi.com.tr/20261230/ahmet-turkun-aci-gunu-kizi-hayatini-kaybetti-1111359525.html",
    "https://anlatilaninotesi.com.tr/20261230/bankada-parasi-olan-herkesi-ilgilendiriyor-yeni-duzenleme-1-ocakta-basliyor--1111359204.html",
-   "https://anlatilaninotesi.com.tr/20261230/turkiye-her-15-dakikada-bir-sallandi-yaklasik-700-fayin-deprem-uretme-potansiyeli-var-1111359973.html"
+   "https://anlatilaninotesi.com.tr/20261230/turkiye-her-15-dakikada-bir-sallandi-yaklasik-700-fayin-deprem-uretme-potansiyeli-var-1111359973.html",
+   "https://anlatilaninotesi.com.tr/20261230/dr-mahfi-egilmezden-2027-enflasyon-tahmini-mehmet-simsekin-aksine-iyimser-degilim-1111360314.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,11 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "kızılcık şerbeti 153 bölüm fragmanı izle izlerken sinir krizi geçirdim",
-  "özgenin sır ölümünde yeni detay abla beni kurtar",
-  "159 bin tllik bağa 8 milyonluk teklif bedelinin yaklaşık 50 katına satıldı",
-  "kylie jennerın eski aracından kocaelispor çıktı telefon listesindeki isim gündem oldu",
-  "hal yasası geliyor fırsatçılara ağır cezalar yolda",
   "dev markadan skandal açıklama tüketiciyi kandırdık",
   "misafirliğe gittiği evde öldürülmüştü silahlı fotoğraf ortaya çıktı",
   "bankacılık dünyasında 48 milyar dolarlık hisse takası",
@@ -4457,6 +4452,11 @@
   "bakan çiftçi açıkladı 310 bin 548 personel görevde olacak güvenlik en üst seviyede",
   "doktorlar bile şoke oldu 2 yaşındaki kızın bağırsaklarından 49 mıknatıs çıktı",
   "moskovanın pantsirs1i dışarıda kaldı brezilyadan hisaroya yeşil ışık",
-  "türkiye her 15 dakikada bir sallandı yaklaşık 700 fayın deprem üretme potansiyeli var"
+  "türkiye her 15 dakikada bir sallandı yaklaşık 700 fayın deprem üretme potansiyeli var",
+  "bakan çiftçi açıkladı 310 bin 548 personel sahada olacak türkiye genelinde dev önlem",
+  "trendyol iş ortaklarını yapay zeka eğitimleriyle geleceğe hazırlıyo",
+  "bilmezler ki kalbimdesinde imlienin sürpriz çabası atharva buzlarını eritiyor mu",
+  "dr mahfi eğilmezden 2027 enflasyon tahmini mehmet şimşekin aksine iyimser değilim",
+  "5 yaşındaki küçük çocuk influenzaya bağlı nedenlerden dolayı hayatını kaybetti"
  ]
 }
