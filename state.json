@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688768-cezaevinden-izinli-cikti-eski-esini-oldurdu",
-   "https://www.haber7.com/dunya/haber/3688769-turkiye-katar-ve-misirdan-uclu-ortaklik-sam-icin-26-milyar-dolarlik-hamle",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688770-ekmege-zam-yolda-iste-olasi-yeni-ekmek-fiyatlari",
    "https://www.haber7.com/dunya/haber/3688771-israilden-otonom-birligi-kurma-karari-basina-getirilen-general-belli-oldu",
    "https://www.haber7.com/guncel/haber/3688772-istanbul-valiligi-yilbasi-tedbirlerini-acikladi",
    "https://www.haber7.com/dunya/haber/3688773-3-sirket-kubaya-ucuslari-askiya-aldi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3689243-hindistanda-cagri-pazari-turklere-kaptirdik-erdoganin-modelini-inceleyin",
    "https://spor.haber7.com/spor/haber/3689244-brezilyali-futbolcu-tekne-kazasinin-ardindan-kayboldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3689245-ticaret-bakanligi-245-personel-alacak-basvurular-icin-tarih-belli-oldu",
-   "https://www.haber7.com/dunya/haber/3689247-iran-icin-yeni-savas-canlari-mi-trumpin-masasindaki-o-plan-sizdi"
+   "https://www.haber7.com/dunya/haber/3689247-iran-icin-yeni-savas-canlari-mi-trumpin-masasindaki-o-plan-sizdi",
+   "https://spor.haber7.com/super-lig/haber/3689246-basaksehir-genc-yetenegiyle-sozlesme-uzatti",
+   "https://www.haber7.com/guncel/haber/3689248-kocaelinde-ayni-kaldirim-4uncu-kez-coktu-1-kisi-cukurda-mahsur-kaldi",
+   "https://www.haber7.com/guncel/haber/3689249-bakanliktan-81-ile-uc-aylar-ve-ramazan-talimati-tum-illere-yazi-gonderildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-45-bolum-tanitimi-izleyici-senariste-seslendi-130100610090"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/bati-basini-uzayda-yeni-sputnik-ani-cin-yorungeden-fuze-firlatti-abd-geride-kaldi-1111215432.html",
    "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogan-butce-gorusmeleri-sorunsuz-gecti-1111215857.html",
    "https://anlatilaninotesi.com.tr/20261223/yapay-zeka-kiyameti-senaryosunda-turkiye-en-riskli-4-ulke-oldu-1111216443.html",
    "https://anlatilaninotesi.com.tr/20261223/bakan-gurlekten-tayfun-kahraman-aciklamasi-ihlal-kararinin-geregi-yerine-getirilmis-oldu-1111217515.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/mhpli-feti-yildizdan-ahmet-ozer-aciklamasi-ya-yargilama-sonuclanmali-ya-da-gorevine-donmeli-1111365522.html",
    "https://anlatilaninotesi.com.tr/20261230/iran-basini-tahran-yakinlarindaki-bombali-suikasttan-israili-sorumlu-tuttu-1111365641.html",
    "https://anlatilaninotesi.com.tr/20261230/trumpin-1-dolarlik-kanal-sozlerine-panamadan-yanit-kanal-bizim-ve-bizim-kalacak-1111364329.html",
-   "https://anlatilaninotesi.com.tr/20261230/3-ocak-oncesi-anahtar-cevrildi-abdde-savas-karsitligi-yok-1111366131.html"
+   "https://anlatilaninotesi.com.tr/20261230/3-ocak-oncesi-anahtar-cevrildi-abdde-savas-karsitligi-yok-1111366131.html",
+   "https://anlatilaninotesi.com.tr/20261230/yunanistanda-hastanelerde-maske-zorunlulugu-geri-dondu-dso-yeni-pandemi-uyarisi-yapti-1111365978.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2960,8 +2960,6 @@
   ]
  },
  "recent_titles": [
-  "uludağda telesiyej arızası mahsur kalan 76 kişiden 12si kurtarıldı",
-  "keçiörende 30 yıllık tapu sorunu bitti başkan özarslandan kışlabaşına imar müjdesi",
   "cumhurbaşkanlığı için son anket açıklandı işte sonuçlar",
   "türk bilim insanından tarihi başarı yutulan çip ile çığır açılacak",
   "tapu sahibi binlerce kişiyi ilgilendiriyor orman arazileriyle ilgili yeni düzenleme",
@@ -4459,6 +4457,8 @@
   "ticaret bakanlığı 245 personel alacak başvurular için tarih belli oldu",
   "iran için yeni savaş çanları mı trumpın masasındaki o plan sızdı",
   "başakşehir genç yeteneğiyle sözleşme uzattı",
-  "kocaelinde aynı kaldırım 4üncü kez çöktü 1 kişi çukurda mahsur kaldı"
+  "kocaelinde aynı kaldırım 4üncü kez çöktü 1 kişi çukurda mahsur kaldı",
+  "bakanlıktan 81 ile üç aylar ve ramazan talimatı tüm illere yazı gönderildi",
+  "yunanistanda hastanelerde maske zorunluluğu geri döndü dsö yeni pandemi uyarısı yaptı"
  ]
 }
