@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/siyaset/haber/3688762-ak-partide-12-gorevlendirme-hayati-yazicinin-tum-ekibi-degisti",
-   "https://www.haber7.com/guncel/haber/3688763-kayip-olarak-araniyordu-18-gun-sonra-aci-haber",
-   "https://www.haber7.com/dunya/haber/3688764-turkiyenin-basarisini-yazdilar-arka-bahcemize-kadar-uzandilar",
    "https://www.haber7.com/dunya/haber/3688765-komsuda-grip-ve-kovid-19-alarmi-maske-zorunlulugu-basladi",
    "https://spor.haber7.com/besiktas/haber/3688766-super-lig-devinden-florian-thauvin-hamlesi",
    "https://www.haber7.com/dunya/haber/3688767-israil-turkiyeyi-vurabilir-mi-diye-sordular-israilli-uzmanin-cevabi-soke-etti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3689237-kremlinden-son-dakika-s-400-aciklamasi-sistemler-turkiyenin-mulkiyetinde",
    "https://www.haber7.com/guncel/haber/3689239-bakan-ciftci-vanda-konustu-hizlica-koylerde-evlerin-temellerini-atacagiz",
    "https://ekonomi.haber7.com/ekonomi/haber/3689240-2026da-turkiye-ekonomisinde-yasanan-gelismeler",
-   "https://spor.haber7.com/spor/haber/3689241-vaclav-cerny-alman-ekibiyle-gorusmelere-basladi"
+   "https://spor.haber7.com/spor/haber/3689241-vaclav-cerny-alman-ekibiyle-gorusmelere-basladi",
+   "https://www.haber7.com/dunya/haber/3689236-suriyeden-israile-mesaj-haziriz-2-ay-icinde-masa-kurulacak-iddiasi",
+   "https://spor.haber7.com/spor/haber/3689242-saha-kenarinda-yurek-isitan-an-kucuk-cocuk-seccadesini-serip-namaz-kildi",
+   "https://www.haber7.com/dunya/haber/3689243-hindistanda-cagri-pazari-turklere-kaptirdik-erdoganin-modelini-inceleyin"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-45-bolum-tanitimi-izleyici-senariste-seslendi-130100610090"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/ayhan-bilgen-anayasa-bir-orgutun-ya-da-partinin-degil-butun-ulkenin-meselesidir-1111215149.html",
    "https://anlatilaninotesi.com.tr/20261223/bati-basini-uzayda-yeni-sputnik-ani-cin-yorungeden-fuze-firlatti-abd-geride-kaldi-1111215432.html",
    "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogan-butce-gorusmeleri-sorunsuz-gecti-1111215857.html",
    "https://anlatilaninotesi.com.tr/20261223/yapay-zeka-kiyameti-senaryosunda-turkiye-en-riskli-4-ulke-oldu-1111216443.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor-1111364947.html",
    "https://anlatilaninotesi.com.tr/20261230/mhpli-feti-yildizdan-ahmet-ozer-aciklamasi-ya-yargilama-sonuclanmali-ya-da-gorevine-donmeli-1111365522.html",
    "https://anlatilaninotesi.com.tr/20261230/iran-basini-tahran-yakinlarindaki-bombali-suikasttan-israili-sorumlu-tuttu-1111365641.html",
-   "https://anlatilaninotesi.com.tr/20261230/trumpin-1-dolarlik-kanal-sozlerine-panamadan-yanit-kanal-bizim-ve-bizim-kalacak-1111364329.html"
+   "https://anlatilaninotesi.com.tr/20261230/trumpin-1-dolarlik-kanal-sozlerine-panamadan-yanit-kanal-bizim-ve-bizim-kalacak-1111364329.html",
+   "https://anlatilaninotesi.com.tr/20261230/3-ocak-oncesi-anahtar-cevrildi-abdde-savas-karsitligi-yok-1111366131.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2960,9 +2960,6 @@
   ]
  },
  "recent_titles": [
-  "lebron ve oğlu bronny james tarihe geçti ilk kez rakip oldular",
-  "çadda askerlere kanlı pusu 56 ölü 145 yaralı",
-  "kaan p1in kokpitinde havelsan imzası işte o anlar",
   "tapulu arazisi ağaçlandırılanlara takas imkanı resmi gazetede yayımlandı",
   "şanlıurfa eski belediye başkanı izmirde hayatını kaybetti",
   "rusya savunma bakanlığı soyuz21b roketi askeri uyduyu yörüngeye başarıyla yerleştirildi",
@@ -4459,6 +4456,9 @@
   "iran basını tahran yakınlarındaki bombalı suikasttan israili sorumlu tuttu",
   "trumpın 1 dolarlık kanal sözlerine panamadan yanıt kanal bizim ve bizim kalacak",
   "suriyeden israile mesaj hazırız 2 ay içinde masa kurulacak iddiası",
-  "saha kenarında yürek ısıtan an küçük çocuk seccadesini serip namaz kıldı"
+  "saha kenarında yürek ısıtan an küçük çocuk seccadesini serip namaz kıldı",
+  "hindistanda çağrı pazarı türklere kaptırdık erdoğanın modelini inceleyin",
+  "brezilyalı futbolcu tekne kazasının ardından kayboldu",
+  "3 ocak öncesi anahtar çevrildi abdde savaş karşıtlığı yok"
  ]
 }
