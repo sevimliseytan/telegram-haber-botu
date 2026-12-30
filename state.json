@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3688841-arda-gulerin-kazandigi-maradona-odulu-neden-veriliyor-kimlere-verilir",
    "https://www.haber7.com/siyaset/haber/3688762-ak-partide-12-gorevlendirme-hayati-yazicinin-ekibinde-sadece-3-isim-kaldi",
    "https://spor.haber7.com/spor/haber/3688842-maradona-odulu-alan-arda-guler-i-will-never-stop-insallah",
    "https://www.haber7.com/mardin/3688843-mardinde-aci-olay-4-yasindaki-asmin-kalp-krizi-gecirerek-hayatini-kaybetti",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689301-unlu-isimlerden-1-ocak-cagrisi-herkes-sussa-biz-susmayiz",
    "https://www.haber7.com/dunya/haber/3689302-gazzedeki-soykirimda-75-bin-can-kaybi-harekete-gecmeniz-icin-daha-kac-sehit-gerekiyor",
    "https://spor.haber7.com/futbol/haber/3689303-besiktas-8-bucuk-milyona-gondermisti-tottenham-40-milyon-euroya-talip-oldu",
-   "https://www.haber7.com/guncel/haber/3689304-karsta-olumsuz-hava-kosullari-nedeniyle-egitime-1-gun-ara-verildi"
+   "https://www.haber7.com/guncel/haber/3689304-karsta-olumsuz-hava-kosullari-nedeniyle-egitime-1-gun-ara-verildi",
+   "https://www.haber7.com/guncel/haber/3689305-konya-sehir-tiyatrosu-2026da-da-on-binlerce-sanatseveri-tiyatroyla-bulusturdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-45-bolum-tanitimi-izleyici-senariste-seslendi-130100610090"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/lavrov-dis-aktorler-basra-korfezi-bolgesinde-istikrari-koruyamayacak-1111225332.html",
    "https://anlatilaninotesi.com.tr/20261223/paraguayda-iklim-felaketi-ilan-edildi-ordu-sahaya-iniyor-1111225881.html",
    "https://anlatilaninotesi.com.tr/20261223/jeoloji-muhendisi-uyardi-7den-buyuk-bir-deprem-yasayabiliriz-1111226644.html",
    "https://anlatilaninotesi.com.tr/20261223/vali-gul-duyurdu-istanbulda-ramazana-ozel-indirim-kampanyalari-duzenlenecek-1111226805.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/cinden-uzay-programinda-yeni-rekor-2026da-99-firlatis-gerceklestirildi-1111378335.html",
    "https://anlatilaninotesi.com.tr/20261230/mogolistanda-yeni-dini-lider-secildi-11-yasindaki-cocuk-budistlerin-ruhani-lideri-oldu-1111377779.html",
    "https://anlatilaninotesi.com.tr/20261230/abd-kongresinde-kuba-mesaisi-demokratlar-trumpin-askeri-yetkilerini-sinirlandirmak-istiyor-1111378686.html",
-   "https://anlatilaninotesi.com.tr/20261230/bankalar-siber-saldirilara-karsi-onlemlerini-artiriyor-dijital-hizmetlerde-kesintiler-yasaniyor-1111379093.html"
+   "https://anlatilaninotesi.com.tr/20261230/bankalar-siber-saldirilara-karsi-onlemlerini-artiriyor-dijital-hizmetlerde-kesintiler-yasaniyor-1111379093.html",
+   "https://anlatilaninotesi.com.tr/20261230/satrancta-dev-final-ediz-gurelin-rakibi-magnus-carlsen-oldu-1111379750.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2961,10 +2961,6 @@
   ]
  },
  "recent_titles": [
-  "mitten siber suçlulara operasyon yasa dışı ödeme sistemi deşifre edildi",
-  "fahiş aidatla karşılaşanlar dikkat paranızı geri alabilirsiniz",
-  "önce araca daha sonra lowbette çarptı 1 yaralı",
-  "yozgatta feci kaza alev alan otomobilde 2 kişi can verdi",
   "yozgatta menfeze çarpan otomobil alev aldı 2 ölü 1 yaralı",
   "haftanın yatırım şampiyonu belli oldu işte en çok kazandıranlar",
   "ekranlara teslim edilen çocuklara dikkat meryem hilyeden dijital çağda anneliğim",
@@ -4460,6 +4456,10 @@
   "ünlü isimlerden 1 ocak çağrısı herkes sussa biz susmayız",
   "gazzedeki soykırımda 75 bin can kaybı harekete geçmeniz için daha kaç şehit gerekiyor",
   "beşiktaş 8 buçuk milyona göndermişti tottenham 40 milyon euroya talip oldu",
-  "karsta olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi"
+  "karsta olumsuz hava koşulları nedeniyle eğitime 1 gün ara verildi",
+  "konya şehir tiyatrosu 2026da da on binlerce sanatseveri tiyatroyla buluşturdu",
+  "ediz gürel dünya ikincisi oldu",
+  "gaziantep büyükşehirden 2026da engelli ve yaşlı bireylere kapsamlı destek",
+  "satrançta dev final ediz gürelin rakibi magnus carlsen oldu"
  ]
 }
