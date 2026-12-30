@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3688657-nevsehirde-akilalmaz-olay-husumetlisini-traktorle-ezdi",
-   "https://spor.haber7.com/super-lig/haber/3688656-korfez-birakmadi-kocaelispor-sozlesmesini-3-yil-uzatti",
-   "https://www.haber7.com/guncel/haber/3688658-esenyurtta-yikim-yapilan-bina-yola-coktu-e-5-trafige-kapatildi",
    "https://www.haber7.com/guncel/haber/3688649-kucukcekmecede-trafikte-kendisini-polis-olarak-tanitan-zanli-hakkinda-karar",
    "https://www.haber7.com/3sayfa/haber/3688660-duzcede-tarihi-eser-kacakciligi-operasyonu-4-gozalti",
    "https://spor.haber7.com/super-lig/haber/3688656-korfez-birakmadi-kocaelispor-ugur-kaanin-sozlesmesini-uzatti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3689121-konya-icin-dikkat-ceken-deprem-uyarisi-dogrudan-etkilenecek",
    "https://www.haber7.com/guncel/haber/3689123-ispartada-rusvet-sorusturmasi-8i-beyin-cerrahi-9-supheli-tutuklandi",
    "https://spor.haber7.com/basketbol/haber/3689124-alperen-sengunun-28-sayisi-houston-rocketse-yetmedi",
-   "https://www.haber7.com/guncel/haber/3689125-zonguldakta-maden-ocaginda-gocuk-aci-haber-geldi"
+   "https://www.haber7.com/guncel/haber/3689125-zonguldakta-maden-ocaginda-gocuk-aci-haber-geldi",
+   "https://www.haber7.com/siyaset/haber/3689061-bahceliden-tarihi-cagri-artik-vakti-geldi-diyerek-duyurdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689126-borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti",
+   "https://www.haber7.com/guncel/haber/3689129-msbden-son-dakika-s-400-aciklamasi-ulkemizden-ayrildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/30-aralik-carsamba-bu-aksam-hangi-diziler-var-yeralti-ve-sevdan-bir-ates-yeni-bolum-var-mi-130100610066"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/yoke-4-yeni-uye-atandi-1111206822.html",
    "https://anlatilaninotesi.com.tr/20261223/bahis-eylemi-sebebiyle-pfdkya-sevk-edilen-448-kisiden-yalnizca-bir-kisi-ceza-almadi-1111206903.html",
    "https://anlatilaninotesi.com.tr/20261223/dmitriyev-guvenlik-konusunda-uzlasma-avrupanin-yararina-olur-1111207173.html",
    "https://anlatilaninotesi.com.tr/20261223/adalet-bakanligi-belirledi-2027de-taniklik-ve-noter-ucretleri-degisiyor-1111207281.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/serbest-muhasebecilikte-2027-yili-asgari-ucret-tarifesi-belirlendi-1111356724.html",
    "https://anlatilaninotesi.com.tr/20261230/rap-sanatcisi-cezadan-filistine-destek-mahcup-isimli-sarki-hazirladi--1111357037.html",
    "https://anlatilaninotesi.com.tr/20261230/ankarada-yilbasi-tedbirleri-yilbasi-etkinlikleri-dolayisiyla-bazi-yollar-arac-trafigine-kapatilacak-1111357225.html",
-   "https://anlatilaninotesi.com.tr/20261230/ege-denizinde-4-buyuklugunde-deprem-afad-konumunu-acikladi-1111357620.html"
+   "https://anlatilaninotesi.com.tr/20261230/ege-denizinde-4-buyuklugunde-deprem-afad-konumunu-acikladi-1111357620.html",
+   "https://anlatilaninotesi.com.tr/20261230/fon-sorusturmasinda-yeni-gelisme-eski-bddk-4-daire-baskani-tas-dahil-4-supheli-tahliye-edildi-1111357392.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,9 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "muğlaspordan şirketleşme modeli ile ilgili açıklama",
-  "fındık piyasasında durgunluk sezon 180 lira bandında bitebilir",
-  "dursun özbeki çıldırtan osimhen sorusu canlı yayında tepki gösterdi",
   "abdye savaş resti hazırız deyip ilan ettiler trumpı çıldırtacak duyuru",
   "ryabkov abd stratejik silahlar konusunda hareket serbestisini korumaya çalışıyor",
   "4 kişilik aile sobadan sızan gazdan öldü",
@@ -4457,6 +4454,9 @@
   "teksasta mucize kurtuluş duvarı yıkan kamyonet çalışanı teğet geçti",
   "ege denizinde 4 büyüklüğünde deprem afad konumunu açıkladı",
   "zonguldakta maden ocağında göçük acı haber geldi",
-  "borsa istanbulda yılbaşı tatili nedeniyle takas takvimi değişti"
+  "borsa istanbulda yılbaşı tatili nedeniyle takas takvimi değişti",
+  "msbden son dakika s400 açıklaması ülkemizden ayrıldı",
+  "bangladeşin amiral gemisine türk dokunuşu aselsan savaş sistemleriyle donatacak",
+  "fon soruşturmasında yeni gelişme eski bddk 4 daire başkanı taş dahil 4 şüpheli tahliye edildi"
  ]
 }
