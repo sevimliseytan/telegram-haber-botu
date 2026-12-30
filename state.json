@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/galatasaray/haber/3688638-galatasaraydan-surpriz-atak-trabzonsporun-yildiziyla-temas-kuruldu",
    "https://www.haber7.com/dunya/haber/3688640-israilli-yarbaydan-4-yasindaki-filistinlileri-oldurme-emri",
    "https://spor.haber7.com/fenerbahce/haber/3688641-fenerbahce-acikladi-4-futbolcu-kamp-kadrosuna-dahil-edilmedi",
    "https://www.haber7.com/guncel/haber/3688642-muglada-deprem-meydana-geldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689104-kirklarelindeki-ev-yangininda-1-kisi-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3689106-ucakta-yeni-donem-1-ocakta-resmen-basliyor-kurallara-uymayan-yandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689108-borsa-gune-yukselisle-basladi",
-   "https://www.haber7.com/otomobil/haber/3689110-2-otomobilin-uretimi-sona-eriyor-kimse-beklemiyordu-satis-rekoru-kirmisti"
+   "https://www.haber7.com/otomobil/haber/3689110-2-otomobilin-uretimi-sona-eriyor-kimse-beklemiyordu-satis-rekoru-kirmisti",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689113-issizlik-rakamlari-aciklandi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/750-bin-tl-ye-estetik-yaptirmisti-nagihan-dan-gecim-sikintisi-itirafi-130100608005",
    "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608008",
    "https://www.mynet.com/magazin/taner-olmez-in-yeni-dizisi-belli-oldu-demet-ozdemir-ve-kerem-bursin-le-ayni-projede-bulusacak-130100608011",
    "https://www.mynet.com/magazin/ricky-gervais-in-servetindeki-dudak-ucuklatan-artis-kazancinin-sirri-ortaya-cikti-130100608011",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/anne-yarisi-nda-zeynep-ve-ali-nin-opusme-sahnesine-tepki-15-bolum-fragmani-da-gundemde-130100610051",
    "https://www.mynet.com/magazin/teklif-ustune-teklif-yagiyor-hande-ercel-yeni-dizisiyle-ekrana-donecek-130100610054",
    "https://www.mynet.com/magazin/sahra-isik-ve-idris-aybirdi-arasinda-velayet-davasi-4-aydir-nafaka-odemiyor-130100610057",
-   "https://www.mynet.com/magazin/burak-ozcivit-ve-fahriye-evcen-den-aile-pozu-ogullari-kerem-in-onundeki-tableti-sildiler-130100610060"
+   "https://www.mynet.com/magazin/burak-ozcivit-ve-fahriye-evcen-den-aile-pozu-ogullari-kerem-in-onundeki-tableti-sildiler-130100610060",
+   "https://www.mynet.com/magazin/30-aralik-carsamba-bu-aksam-hangi-diziler-var-yeralti-ve-sevdan-bir-ates-yeni-bolum-var-mi-130100610066"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261223/ilac-fiyatlarinin-hesaplanmasinda-yeni-donem-5-ulkenin-fiyati-esas-alinacak-1111206655.html",
@@ -2958,10 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "gaziantep büyükşehir belediyesi kazım ar camii ibadete açıldı",
-  "gaziantepin kurtuluşunun 105inci yılı sanatla taçlandırıldı",
-  "1948den beri cezaevinde üretiliyor metrekaresi 120 bin lira",
-  "türkiyeden felaketle sarsılan ülkeye taziye mesajı çok sayıda kişi öldü",
   "dr hazar vural trump yolu güney kafkasyaya abd hançeri",
   "ekrem imamoğlu soruşturmasında son dakika gelişmesi",
   "serie aya transfer olacaktı emre belözoğlundan onay çıkmadı",
@@ -4457,6 +4453,10 @@
   "mark zuckerbergin aile fotoğrafında kipa detayı",
   "kırklarelindeki ev yangınında 1 kişi hayatını kaybetti",
   "uçakta yeni dönem 1 ocakta resmen başlıyor kurallara uymayan yandı",
-  "2 otomobilin üretimi sona eriyor kimse beklemiyordu satış rekoru kırmıştı"
+  "2 otomobilin üretimi sona eriyor kimse beklemiyordu satış rekoru kırmıştı",
+  "işsizlik rakamları açıklandı",
+  "van gölünde şaşırtan manzara sular çekildi mezarlık ortaya çıktı",
+  "elektronik cihaz ithalatçılarına müjde 2027 bandrol tarifesi belli oldu",
+  "30 aralık çarşamba bu akşam hangi diziler var yeraltı ve sevdan bir ateş yeni bölüm var mı"
  ]
 }
