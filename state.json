@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688731-ibana-para-gonderenler-dikkat-ucretler-tamamen-degisti-iste-yeni-tarife",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688732-asgari-ucret-aciklandi-firsatcilar-harekete-gecti-149-tllik-urun-nasil-289-lira-oldu",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3688718-arda-gulere-buyuk-onur-2-odul-birden-kazandi",
-   "https://www.haber7.com/guncel/haber/3688733-aydinda-6-bagimsiz-belediye-meclis-uyesi-ak-partiye-gecti",
    "https://spor.haber7.com/galatasaray/haber/3688734-okan-buruktan-transfer-aciklamasi",
    "https://www.haber7.com/dunya/haber/3688735-putin-avrupa-ile-iliskilerin-avrupalilara-bagli-oldugunu-belirtti",
    "https://ekonomi.haber7.com/ekonomi/haber/3688736-milyonlarca-telefon-3-gun-sonra-kullanilmayacak",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dunya/haber/3689194-washingtondan-dikkat-ceken-sam-aciklamasi-barracktan-israile-turkiye-mesaji",
    "https://www.haber7.com/guncel/haber/3689196-tdk-acikladi-2026-yilinin-kelimesi-belli-oldu",
    "https://www.haber7.com/guncel/haber/3689198-tedavi-icin-gitti-olumden-dondu-doktordan-sikayetci-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689199-yeni-yilin-ilk-gunu-marmaraydan-izbana-5-hat-ucretsiz"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689199-yeni-yilin-ilk-gunu-marmaraydan-izbana-5-hat-ucretsiz",
+   "https://spor.haber7.com/fenerbahce/haber/3689200-fenerbahcede-yildiz-oyuncuyla-fesih-an-meselesi-yeni-takimi-bile-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3689201-ak-parti-genel-baskan-yardimcisi-yaymandan-terorsuz-turkiye-mesaji",
+   "https://www.haber7.com/dunya/haber/3689202-hawaiide-korkutan-anlar-yanardag-patlamasi-2-saat-surdu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689203-macaristanda-avroya-gecis-takviminin-2027de-hazirlanmasi-planlaniyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yunus-emre-ozden-den-survivor-aciklamasi-acun-ilicali-ya-gonderme-130100610084"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/zaharova-batili-ulkeler-kaliningrad-senaryolariyla-kara-girdap-olusturuyor-halki-depresyona-sokuyor-1111213169.html",
    "https://anlatilaninotesi.com.tr/20261223/istanbula-balkan-sogugu-geliyor-akom-tarih-verdi-kar-yagacak-mi-1111213297.html",
    "https://anlatilaninotesi.com.tr/20261223/julide-kuraldan-levent-inanira-1-liralik-tazminat-davasi-yasimi-yasayamiyorum--1111213521.html",
    "https://anlatilaninotesi.com.tr/20261223/konyadaki-coken-binada-can-kaybi-3e-yukseldi-1111213743.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/basvuru-yapacaklar-dikkat-bir-gun-geciken-42-bin-lira-fazla-odeyebilir-1111361570.html",
    "https://anlatilaninotesi.com.tr/20261230/almanyada-coken-binada-can-kaybi-sekize-yukseldi-1111361179.html",
    "https://anlatilaninotesi.com.tr/20261230/turkiyede-yilin-kelimesi-belli-oldu-halk-oylamasiyla-secildi-1111361929.html",
-   "https://anlatilaninotesi.com.tr/20261230/eski-kuba-kultur-bakani-prieto-abdnin-ulkemize-yonelik-suclamalari-tamamen-yalan-1111362236.html"
+   "https://anlatilaninotesi.com.tr/20261230/eski-kuba-kultur-bakani-prieto-abdnin-ulkemize-yonelik-suclamalari-tamamen-yalan-1111362236.html",
+   "https://anlatilaninotesi.com.tr/20261230/yemende-husiler-ile-suudi-arabistan-arasindaki-gerilim-tirmaniyor-karsilikli-saldiri-aciklamalari-1111362962.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,9 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "şakulü kayan toplum nasıl düzelir",
-  "leaodan transfer açıklaması asla demedi kapıyı iki ülkeye açık bıraktı",
-  "kentsel dönüşüme 1 milyon 750 bin tl destek verilecek şartlar belli oldu",
   "15 nisan 2027 yeni israil hükümetinden gazze için son tarih",
   "prof dr arel gereli sputnik türkiye akademide anlattı masa başında çalışanlar neden sakatlanıyor",
   "içişleri bakanlığı duyurdu sergey magin antalyada yakalandı",
@@ -4457,6 +4454,9 @@
   "fenerbahçede yıldız oyuncuyla fesih an meselesi yeni takımı bile belli oldu",
   "ak parti genel başkan yardımcısı yaymandan terörsüz türkiye mesajı",
   "hawaiide korkutan anlar yanardağ patlaması 2 saat sürdü",
-  "yunus emre özdenden survivor açıklaması acun ilıcalıya gönderme"
+  "yunus emre özdenden survivor açıklaması acun ilıcalıya gönderme",
+  "macaristanda avroya geçiş takviminin 2027de hazırlanması planlanıyor",
+  "yemende husiler ile suudi arabistan arasındaki gerilim tırmanıyor karşılıklı saldırı açıklamaları",
+  "bakan gürlek açıkladı yönetim kayyumu yerine denetim kayyumu uygulamasına geçmek istiyoruz"
  ]
 }
