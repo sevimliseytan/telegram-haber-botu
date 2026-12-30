@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3688603-super-lig-ekibinde-teknik-direktorluk-icin-ibre-fatih-tekkeye-dondu-en-guclu-aday",
    "https://www.haber7.com/dunya/haber/3688604-endonezyada-motosikletliye-carpmamak-isteyen-lpg-yuklu-kamyon-tarlaya-daldi",
    "https://www.haber7.com/siyaset/haber/3688605-bahceli-2027-vizyonunu-acikladi-ankara-barisin-merkezi-olacak",
    "https://www.haber7.com/dunya/haber/3688606-italyada-akilalmaz-mac-kalan-25-saniye-seneye-oynanacak",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689060-30-aralik-2026-gazete-mansetleri-gidada-kurallar-yeniden-yaziliyor",
    "https://www.haber7.com/siyaset/haber/3689061-devlet-bahceliden-baris-2027-teklifi-54-ankara-modelinde-hangi-ulkeler-var",
    "https://www.haber7.com/seyahat/haber/3689062-6-saatte-hazirlaniyor-6-dakikada-bitiyor-unlu-lezzet-yeniden-sofralara-geldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689068-ab-ile-ticarette-yeni-donem-ticaret-bakanligi-1-ocak-2027de-yururluge-giriyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689068-ab-ile-ticarette-yeni-donem-ticaret-bakanligi-1-ocak-2027de-yururluge-giriyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689071-dolar-ve-euro-kac-tl-oldu-iste-gunun-ilk-rakamlari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/burak-ozcivit-ve-fahriye-evcen-den-aile-pozu-ogullari-kerem-in-onundeki-tableti-sildiler-130100610060"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261222/trump-rusya-ukrayna-gorusmeleri-benim-basarim-1111205780.html",
    "https://anlatilaninotesi.com.tr/20261222/akaryakit-tabelalari-yeniden-degisiyor-benzine-zam-bekleniyor-1111205888.html",
    "https://anlatilaninotesi.com.tr/20261222/2027de-zamlaniyor-imei-kayit-ucreti-ne-kadar-olacak-1111206123.html",
    "https://anlatilaninotesi.com.tr/20261223/gazprom-abnin-fosil-yakitlardan-vazgecme-politikasi-dogal-gaz-fiyatlarini-artirdi-1111206375.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/abd-yerine-israil-istihbaratina-guvenen-trump-kubaya-silah-veren-iran-olabilir-1111355377.html",
    "https://anlatilaninotesi.com.tr/20261230/trt-bandrol-ucretleri-belli-oldu-2027de-ne-kadar-odenecek-1111355620.html",
    "https://anlatilaninotesi.com.tr/20261230/altin-bir-ayin-dibinde-piyasalarin-gozu-fed-tutanaklarinda-saat-kacta-aciklanacak-1111355933.html",
-   "https://anlatilaninotesi.com.tr/20261230/lavrov-abd-ile-stratejik-istikrar-diyalogu-icin-somut-adimlar-gerekiyor-1111351684.html"
+   "https://anlatilaninotesi.com.tr/20261230/lavrov-abd-ile-stratejik-istikrar-diyalogu-icin-somut-adimlar-gerekiyor-1111351684.html",
+   "https://anlatilaninotesi.com.tr/20261230/turkiye-ab-ticaretinde-yeni-donem-gumruklerde-ne-degisecek-1111356282.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,11 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "ibbye yönelik kripto para soruşturması 19 şüpheli hakkında tutuklama talebi",
-  "bakan açıkladı hesaplara aktarılıyor",
-  "trump amerika için inanılmaz bir yıl olacak",
-  "vlahovic de devrede italianonun eski kaptanı beşiktaşa geliyor",
-  "chpde yağma ve talan şoku yeni partiye geçtiler ilçe binasını söküp götürdüler",
   "galatasarayda ilk ayrılık başakşehire gidiyor",
   "cezanın tügva ziyareti gündem olmuştu ibrahim beşinci teklif kendisinden geldi",
   "kübadan abdye burada kimse teslim olmayı düşünmüyor",
@@ -4457,6 +4452,11 @@
   "ab ile ticarette yeni dönem ticaret bakanlığı 1 ocak 2027de yürürlüğe giriyor",
   "burak özçivit ve fahriye evcenden aile pozu oğulları keremin önündeki tableti sildiler",
   "lavrov abd ile stratejik istikrar diyaloğu için somut adımlar gerekiyor",
-  "türkiyeab ticaretinde yeni dönem gümrüklerde ne değişecek"
+  "türkiyeab ticaretinde yeni dönem gümrüklerde ne değişecek",
+  "dolar ve euro kaç tl oldu işte günün ilk rakamları",
+  "müjdeli haber geldi akaryakıta indirim bekleniyor",
+  "sağlık bakanlığından 9582 ön lisans kadrosu işte en çok alım yapılacak 3 branş ve tam liste",
+  "türkiye ab ticaretinde yeni dönem",
+  "istanbul valiliği açıkladı yılbaşı ve galata yürüyüşü için kapanacak yollar belli oldu"
  ]
 }
