@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688760-trumptan-macrona-sert-tepki-fransiz-devrimiyle-ilgilen",
-   "https://www.haber7.com/guncel/haber/3688761-ebebek-kurucusu-erdogmustan-tepki-cuma-saati-magaza-acilmadigi-icin-tutanak-tutuldu",
    "https://www.haber7.com/siyaset/haber/3688762-ak-partide-12-gorevlendirme-hayati-yazicinin-tum-ekibi-degisti",
    "https://www.haber7.com/guncel/haber/3688763-kayip-olarak-araniyordu-18-gun-sonra-aci-haber",
    "https://www.haber7.com/dunya/haber/3688764-turkiyenin-basarisini-yazdilar-arka-bahcemize-kadar-uzandilar",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689235-ne-sariyer-ne-kadikoy-istanbulun-kira-sampiyonu-belli-oldu-104-bin-lirayi-asiyor",
    "https://www.haber7.com/guncel/haber/3689234-yilbasi-gecesi-hava-nasil-olacak-meteoroloji-uzmani-acikladi",
    "https://www.haber7.com/dunya/haber/3689237-kremlinden-son-dakika-s-400-aciklamasi-sistemler-turkiyenin-mulkiyetinde",
-   "https://www.haber7.com/guncel/haber/3689239-bakan-ciftci-vanda-konustu-hizlica-koylerde-evlerin-temellerini-atacagiz"
+   "https://www.haber7.com/guncel/haber/3689239-bakan-ciftci-vanda-konustu-hizlica-koylerde-evlerin-temellerini-atacagiz",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689240-2026da-turkiye-ekonomisinde-yasanan-gelismeler",
+   "https://spor.haber7.com/spor/haber/3689241-vaclav-cerny-alman-ekibiyle-gorusmelere-basladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-45-bolum-tanitimi-izleyici-senariste-seslendi-130100610090"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/gurultu-yapan-komsuya-17-bin-700-lira-cop-atana-11-bin-lira-ceza-geliyor-1111214710.html",
    "https://anlatilaninotesi.com.tr/20261223/ayhan-bilgen-anayasa-bir-orgutun-ya-da-partinin-degil-butun-ulkenin-meselesidir-1111215149.html",
    "https://anlatilaninotesi.com.tr/20261223/bati-basini-uzayda-yeni-sputnik-ani-cin-yorungeden-fuze-firlatti-abd-geride-kaldi-1111215432.html",
    "https://anlatilaninotesi.com.tr/20261223/cumhurbaskani-erdogan-butce-gorusmeleri-sorunsuz-gecti-1111215857.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/muhittin-bocek-ve-ogluna-yeni-rusvet-davasi-1111364819.html",
    "https://anlatilaninotesi.com.tr/20261230/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor-1111364947.html",
    "https://anlatilaninotesi.com.tr/20261230/mhpli-feti-yildizdan-ahmet-ozer-aciklamasi-ya-yargilama-sonuclanmali-ya-da-gorevine-donmeli-1111365522.html",
-   "https://anlatilaninotesi.com.tr/20261230/iran-basini-tahran-yakinlarindaki-bombali-suikasttan-israili-sorumlu-tuttu-1111365641.html"
+   "https://anlatilaninotesi.com.tr/20261230/iran-basini-tahran-yakinlarindaki-bombali-suikasttan-israili-sorumlu-tuttu-1111365641.html",
+   "https://anlatilaninotesi.com.tr/20261230/trumpin-1-dolarlik-kanal-sozlerine-panamadan-yanit-kanal-bizim-ve-bizim-kalacak-1111364329.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2960,8 +2960,6 @@
   ]
  },
  "recent_titles": [
-  "postacı güvercin değil uyuşturucu kuryesi sırtından bonzai çıktı",
-  "türkiyede enerji depolama yatırımlarında 2027 hedefi büyüdü",
   "lebron ve oğlu bronny james tarihe geçti ilk kez rakip oldular",
   "çadda askerlere kanlı pusu 56 ölü 145 yaralı",
   "kaan p1in kokpitinde havelsan imzası işte o anlar",
@@ -4459,6 +4457,8 @@
   "2026da türkiye ekonomisinde yaşanan gelişmeler",
   "taşacak bu deniz 45 bölüm tanıtımı izleyici senariste seslendi",
   "iran basını tahran yakınlarındaki bombalı suikasttan israili sorumlu tuttu",
-  "trumpın 1 dolarlık kanal sözlerine panamadan yanıt kanal bizim ve bizim kalacak"
+  "trumpın 1 dolarlık kanal sözlerine panamadan yanıt kanal bizim ve bizim kalacak",
+  "suriyeden israile mesaj hazırız 2 ay içinde masa kurulacak iddiası",
+  "saha kenarında yürek ısıtan an küçük çocuk seccadesini serip namaz kıldı"
  ]
 }
