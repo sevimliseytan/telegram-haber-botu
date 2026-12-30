@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688758-muzakereci-siyaset-mutabakat-icinde-rekabet-turkiyenin-onundeki-yeni-siyaset-firsati",
-   "https://www.haber7.com/resmi-ilanlar/haber/3688118-edirne-2-asliye-hukuk-mahkemesi-hakimligi",
-   "https://spor.haber7.com/futbol/haber/3688718-arda-gulere-buyuk-onur-2-odul-birden-kazandi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3687927-artvin-2-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3687942-sanliurfa-19-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3687923-sarikamis-1-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3687920-ankara-4-sulh-hukuk-mahkemesi",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/3sayfa/haber/3689227-usakta-otomobil-elektrik-diregine-carpti-1-olu",
    "https://www.haber7.com/mardin/3689226-mardinde-4-yasindaki-asmin-kalbine-yenik-dusmustu-aci-olayin-detaylari-ortaya-cikti",
    "https://spor.haber7.com/spor/haber/3689228-tffden-filistin-yuruyusune-destek-iyiligin-barisin-ve-adaletin-izi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689229-stellantisten-812-milyon-dolarlik-karar-batarya-tesisindeki-hisselerini-devrediyor"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689229-stellantisten-812-milyon-dolarlik-karar-batarya-tesisindeki-hisselerini-devrediyor",
+   "https://www.haber7.com/guncel/haber/3689230-alevilik-ve-bektasilik-ansiklopedisinin-tanitimi-yapildi",
+   "https://www.haber7.com/teknoloji/haber/3689231-dunyada-bir-ilk-bilim-kurgu-gercek-oldu-dans-edip-dovusebiliyor",
+   "https://www.haber7.com/guncel/haber/3689232-bakan-bolattan-made-in-eu-aciklamasi-canla-basla-mucadeleye-devam-edecegiz",
+   "https://www.haber7.com/dunya/haber/3689236-israilden-suriye-aciklamasi-yeni-hukumet-duyurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-kadir-i-burak-safak-nisanlisini-ilk-kez-paylasti-sosyal-medyada-tanismislar-130100610087"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/sgk-27-ilde-229-gayrimenkulu-satisa-cikardi-440-bin-liradan-basliyor-1111214352.html",
    "https://anlatilaninotesi.com.tr/20261223/kiberberkut-temsilcisi-ukraynali-komutan-misir-ve-istanbuldaki-protestolarda-yer-aldi-1111214573.html",
    "https://anlatilaninotesi.com.tr/20261223/gurultu-yapan-komsuya-17-bin-700-lira-cop-atana-11-bin-lira-ceza-geliyor-1111214710.html",
    "https://anlatilaninotesi.com.tr/20261223/ayhan-bilgen-anayasa-bir-orgutun-ya-da-partinin-degil-butun-ulkenin-meselesidir-1111215149.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/meteorolojiden-yilbasi-tahmini-yeni-yilin-ilk-gunu-sicakliklar-eksi-19u-gorecek-1111363595.html",
    "https://anlatilaninotesi.com.tr/20261230/fransiz-hava-kuvvetleri-ukrayna-uzerindeki-rus-fuzelerini-onleme-olasiligini-dislamadi-1111364521.html",
    "https://anlatilaninotesi.com.tr/20261230/muhittin-bocek-ve-ogluna-yeni-rusvet-davasi-1111364819.html",
-   "https://anlatilaninotesi.com.tr/20261230/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor-1111364947.html"
+   "https://anlatilaninotesi.com.tr/20261230/kremlin-s-400-meselesini-turkiyeyle-konustuk-fransa-gerilimi-tirmandiriyor-1111364947.html",
+   "https://anlatilaninotesi.com.tr/20261230/mhpli-feti-yildizdan-ahmet-ozer-aciklamasi-ya-yargilama-sonuclanmali-ya-da-gorevine-donmeli-1111365522.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2960,11 +2960,6 @@
   ]
  },
  "recent_titles": [
-  "1 ocak günü sipariş verecekler dikkat motokuryeler çalışmayabilir",
-  "yayıncılıkta dijitalleşme dönemi matbaadan yapay zekaya köklü değişim",
-  "istanbul ve çok sayıda il için alarm verildi akom ve meteoroloji gün verdi",
-  "uludağda telesiyej arızası 72 kişi mahsur kaldı",
-  "baran bölükbaşı kararını verdi ekrana dönüyor",
   "uludağda telesiyejde çok sayıda kişi mahsur kaldı kurtarma çalışmaları başladı",
   "mersinde 4 kişilik aile evlerinde ölü bulunmuştu yan yana toprağa verildiler",
   "ünlü oyuncu deniz baysalın acı günü",
@@ -4459,6 +4454,11 @@
   "stellantisten 812 milyon dolarlık karar batarya tesisindeki hisselerini devrediyor",
   "alevilik ve bektaşilik ansiklopedisinin tanıtımı yapıldı",
   "dünyada bir ilk bilim kurgu gerçek oldu dans edip dövüşebiliyor",
-  "bakan bolattan made in eu açıklaması canla başla mücadeleye devam edeceğiz"
+  "bakan bolattan made in eu açıklaması canla başla mücadeleye devam edeceğiz",
+  "israilden suriye açıklaması yeni hükümet duyurdu",
+  "ne sarıyer ne kadıköy istanbulun kira şampiyonu belli oldu 104 bin lirayı aşıyor",
+  "yılbaşı gecesi hava nasıl olacak meteoroloji uzmanı açıkladı",
+  "kremlinden son dakika s400 açıklaması sistemler türkiyenin mülkiyetinde",
+  "mhpli feti yıldızdan ahmet özer açıklaması ya yargılama sonuçlanmalı ya da görevine dönmeli"
  ]
 }
