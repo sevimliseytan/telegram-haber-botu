@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/super-lig/haber/3688673-kayserispor-yeni-hocasini-duyurdu-15-yillik-imza-atti",
    "https://www.haber7.com/dunya/haber/3688674-gazzede-hayatini-kaybedenlerin-sayisi-75-bine-ulasti",
    "https://www.haber7.com/guncel/haber/3688675-yilbasinda-uc-gunluk-izinle-vizesiz-tatil-yapilacak-ulkeler",
    "https://www.haber7.com/3sayfa/haber/3688676-izmirde-25-kacak-gocmen-yakalandi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3689138-washington-tel-aviv-hattinda-yogun-trafik",
    "https://www.haber7.com/guncel/haber/3689139-konya-sehit-mehmet-lutfi-gulsen-anadolu-imam-hatip-lisesinden-gazzeye-21-cadir-bagisi",
    "https://www.haber7.com/konya/3689140-konyada-suclulara-gecit-yok-5-bin-199-firari-yakalandi",
-   "https://www.haber7.com/yasam/haber/3689142-toplu-tasima-kullanan-herkes-merak-ediyor-1-ocakta-toplu-tasima-ucretsiz-mi"
+   "https://www.haber7.com/yasam/haber/3689142-toplu-tasima-kullanan-herkes-merak-ediyor-1-ocakta-toplu-tasima-ucretsiz-mi",
+   "https://www.haber7.com/dunya/haber/3689138-cincinnatide-3-saatlik-sir-toplanti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tuba-buyukustun-vogue-arabia-nin-ocak-2027-kapaginda-dogal-tarzi-ve-yillara-meydan-okuyan-guzelligi-130100610069"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/dmitriyev-guvenlik-konusunda-uzlasma-avrupanin-yararina-olur-1111207173.html",
    "https://anlatilaninotesi.com.tr/20261223/adalet-bakanligi-belirledi-2027de-taniklik-ve-noter-ucretleri-degisiyor-1111207281.html",
    "https://anlatilaninotesi.com.tr/20261223/kripto-para-platformunda-guvenlik-alarmi-yatirma-ve-cekme-islemleri-durdu-sicak-cuzdanlarda-kisitli-1111207589.html",
    "https://anlatilaninotesi.com.tr/20261223/trump-eisenkot-ile-irani-gorustu-su-an-icin-acil-plan-yok-teslim-olmazlarsa-karar-vermek-zorunda-1111207923.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/ankarada-yilbasi-tedbirleri-yilbasi-etkinlikleri-dolayisiyla-bazi-yollar-arac-trafigine-kapatilacak-1111357225.html",
    "https://anlatilaninotesi.com.tr/20261230/ege-denizinde-4-buyuklugunde-deprem-afad-konumunu-acikladi-1111357620.html",
    "https://anlatilaninotesi.com.tr/20261230/fon-sorusturmasinda-yeni-gelisme-eski-bddk-4-daire-baskani-tas-dahil-4-supheli-tahliye-edildi-1111357392.html",
-   "https://anlatilaninotesi.com.tr/20261230/msb-s-400-hava-savunma-sistemleri-turkiyeden-ayrildi-1111358033.html"
+   "https://anlatilaninotesi.com.tr/20261230/msb-s-400-hava-savunma-sistemleri-turkiyeden-ayrildi-1111358033.html",
+   "https://anlatilaninotesi.com.tr/20261230/kacak-maden-ocaginda-gocuk-1-madenci-hayatini-kaybetti-1111358229.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2958,10 +2958,6 @@
   ]
  },
  "recent_titles": [
-  "son dakika abd üssü vuruldu irak hizbullahından misilleme saldırısı",
-  "optimar araştırmadan parti parti son anket zirvede fark açılıyor",
-  "kadir inanırın tüm mirasını bıraktığı vasiyete itiraz edildi",
-  "jhon durandan sürpriz hamle kulübe ortak oldu",
   "ukraynalı siyaset bilimci soskin kiev kriz yönetimi konusunda başarısız",
   "gaziosmanpaşa icra dairesi müdürlüğü",
   "istanbul anadolu 1 sulh hukuk mahkemesi",
@@ -4457,6 +4453,10 @@
   "konya şehit mehmetlütfi gülşen anadolu imam hatip lisesinden gazzeye 21 çadır bağışı",
   "konyada suçlulara geçit yok 5 bin 199 firari yakalandı",
   "toplu taşıma kullanan herkes merak ediyor 1 ocakta toplu taşıma ücretsiz mi",
-  "arda güler için 800 milyon euro dünya bu kararı konuşacak"
+  "arda güler için 800 milyon euro dünya bu kararı konuşacak",
+  "cıncınnatıde 3 saatlik sır toplantı",
+  "hindistanda yoğun kar yağışı 28 can aldı",
+  "btm girişimleri dünyaya değer katmak için sahne aldı",
+  "kaçak maden ocağında göçük 1 madenci hayatını kaybetti"
  ]
 }
