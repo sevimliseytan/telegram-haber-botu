@@ -892,13 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688853-secimleri-bilen-sirket-son-anket-sonuclarini-yayimladi-partilerin-oy-oranlari-degisti-mi",
-   "https://spor.haber7.com/ikinci-lig/haber/3688860-karsiyakadan-cumhurbaskani-erdogana-tesekkur",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688812-borsada-anlasma-ve-geri-alim-ruzgari-bir-gunde-ibre-tersine-dondu",
-   "https://www.haber7.com/guncel/haber/3688861-ozgur-ozelden-turkiye-icin-yeni-sikayet-son-duragi-abd-oldu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688862-arabuluculukta-2027-ucret-tarifesi-belirlendi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688863-faizler-ne-zaman-dusecek-finans-devleri-acikladi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3688864-epdk-baskani-acikladi-elektrikli-araclara-50-bin-noktada-hizmet",
    "https://ekonomi.haber7.com/ekonomi/haber/3688865-gram-altinda-tarihi-esik-2027-sonunda-9-bin-tl-gorulebilir",
    "https://www.haber7.com/ulkede-bugun/haber/3688866-sinavlardan-kaldi-ama-vazgecmedi-duzcede-61-yasinda-ehliyet-aldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688868-borsa-sirketlerinin-yuzde-75i-yatirimcisina-kaybettirdi",
@@ -1391,7 +1384,14 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689321-dunya-devinde-kanser-davasi-krizi-johnson-johnsondan-kritik-hamle",
    "https://www.haber7.com/dunya/haber/3689318-abdden-son-dakika-turkiye-duyurusu-s-400-karari-sonrasi-aciklama-geldi-f-35-mesaji",
    "https://www.haber7.com/dunya/haber/3689322-komsu-ulkeden-sinir-karari-basbakan-zeydiden-kritik-hamle",
-   "https://spor.haber7.com/fenerbahce/haber/3689323-galatasaray-formasi-giymisti-fenerbahce-gorusmelere-basladi"
+   "https://spor.haber7.com/fenerbahce/haber/3689323-galatasaray-formasi-giymisti-fenerbahce-gorusmelere-basladi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689208-istanbul-3-sulh-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689111-golbasi-adiyaman-3-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689233-kayseri-9-aile-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689109-kayseri-3-infaz-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689107-horasan-asliye-hukuk-mahkemesi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689105-osmancik-1-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689103-buyukcekmece-icra-dairesi-mudurlugu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-45-bolum-tanitimi-izleyici-senariste-seslendi-130100610090"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261223/yarbay-ali-tatarin-olumune-neden-olan-fetocu-savcilar-hala-korunuyor-mu-1111227372.html",
    "https://anlatilaninotesi.com.tr/20261223/belousov-sinir-hattindaki-guvenlik-kusaginin-genisletilmesine-iliskin-bilgi-aldi-1111227659.html",
    "https://anlatilaninotesi.com.tr/20261223/casusluk-davasinda-gazeteci-merdan-yanardag-hakkinda-karar-1111227840.html",
    "https://anlatilaninotesi.com.tr/20261223/eski-ukraynali-milletvekili-mi6-ukraynanin-bagimsizliginin-ardindan-ulkede-eleman-devsirmeye-1111228235.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261230/fed-tutanaklari-yayimlandi-2027de-yeni-faiz-artislari-gundemde-1111381611.html",
    "https://anlatilaninotesi.com.tr/20261230/musk-grok-haberinin-ardindan-new-york-timesi-yalan-soylemekle-sucladi-1111382032.html",
    "https://anlatilaninotesi.com.tr/20261230/kar-yagisi-egitimi-vurdu-cok-sayida-il-ve-ilcede-okullar-tatil-1111382380.html",
-   "https://anlatilaninotesi.com.tr/20261230/brezilyada-tekne-kazasi-neymarin-takim-arkadasi-diogenesten-aci-haber-1111385842.html"
+   "https://anlatilaninotesi.com.tr/20261230/brezilyada-tekne-kazasi-neymarin-takim-arkadasi-diogenesten-aci-haber-1111385842.html",
+   "https://anlatilaninotesi.com.tr/20261231/ukrayna-ordusu-lhcde-konut-ve-altyapiyi-hedef-aldi-1111386469.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2961,16 +2961,6 @@
   ]
  },
  "recent_titles": [
-  "sivrihisarda kamyonet tarım arazisine devrildi yaralılar var",
-  "ağlara takılan fok balığını tombişim diyerek sevdiler",
-  "niğdeden kahreden haber 2si çocuk 4 kişi hastaneye kaldırıldı soruşturma başlatıldı",
-  "balıkçı ağına sürpriz misafir akdeniz fokunu tombişim diyerek sevdiler",
-  "chp genel başkanı kılıçdaroğlu tam ulaşmadı diyerek açıkladı gemi limana ulaştıktan sonra siyaseti bırakacağım",
-  "türkiyeden terör saldırısıyla sarsılan ülkeye taziye mesajı çok sayıda asker öldü",
-  "hafriyat yüklü kamyon dere yatağına devrildi 2 ağır yaralı",
-  "kübanın brezilya büyükelçisi saldırı durumunda ada abd için yeni bir vietnam olacak",
-  "yine bir ilke imza attılar dünyadaki tüm israillilerin ülkeye girişini yasakladılar",
-  "başkan erdoğana izmir mitingi öncesi ak partiden sürpriz hediye imzasını attı",
   "başarı oranımız yüzde 100 diyen acun ilıcalı meslek sırrı diyerek açıkladı",
   "afrika ülkesinde kanlı gece ankaradan saldırıya kınama",
   "deü akademi ödülleri sahiplerini buldu",
@@ -4460,6 +4450,16 @@
   "komşu ülkeden sınır kararı başbakan zeydiden kritik hamle",
   "brezilyada tekne kazası neymarın takım arkadaşı diogenesten acı haber",
   "galatasaray forması giymişti fenerbahçe görüşmelere başladı",
-  "hatay 7 asliye ceza mahkemesi hakimliği"
+  "hatay 7 asliye ceza mahkemesi hakimliği",
+  "büyükçekmece icra dairesi müdürlüğü",
+  "horasan asliye hukuk mahkemesi",
+  "mersin 8 icra dairesi müdürlüğü",
+  "istanbul 15 aile mahkemesi",
+  "muğla 1 sulh hukuk mahkemesi",
+  "saray sulh hukuk mahkemesi satış memurluğu",
+  "ereğli 2 asliye hukuk mahkemesi",
+  "ankara 5 fikrî ve sınai haklar hukuk mahkemesi",
+  "ankara 26 sulh hukuk mahkemesi hakimliği",
+  "ukrayna ordusu lhcde konut ve altyapıyı hedef aldı"
  ]
 }
