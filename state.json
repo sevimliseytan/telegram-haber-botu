@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689115-goldman-sachs-yapay-zeka-enflasyonu-yukseltiyor",
    "https://www.haber7.com/guncel/haber/3689117-fon-sorusturmasinda-son-dakika-gelismesi",
    "https://www.haber7.com/guncel/haber/3689044-son-dakika-3-ilde-okullar-tatil-edildi",
    "https://www.haber7.com/guncel/haber/3689118-bakan-gurlekten-son-dakika-aciklamalar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689537-disisleri-bakanligi-israilin-dera-ve-kuneytraya-yonelik-saldirilarini-kinadi",
    "https://spor.haber7.com/futbol/haber/3689539-tff-baskani-haciosmanoglundan-yeni-yil-mesaji",
    "https://www.haber7.com/dunya/haber/3689540-israilde-konut-krizi-netanyahu-ogrenci-evinde-eisenkot-otelde-kaliyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689541-ithalatta-yeni-donem-basliyor-elektrikli-aractan-oyuncaga-kadar-tum-kurallar-degisti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689541-ithalatta-yeni-donem-basliyor-elektrikli-aractan-oyuncaga-kadar-tum-kurallar-degisti",
+   "https://www.haber7.com/guncel/haber/3689537-ak-parti-sozcusu-celik-israilin-dera-ve-kuneytraya-yonelik-saldirilarini-kinadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hande-erc-el-in-son-pozlarina-begeni-yagdi-her-hali-baska-guzel-130100610180"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/robotik-cerrahide-yeni-donem-ameliyatlara-uzaktan-mudahale-mumkun-1111241853.html",
    "https://anlatilaninotesi.com.tr/20261224/zengezur-koridoru-avrasyada-dengeleri-nasil-degistirecek-1111237261.html",
    "https://anlatilaninotesi.com.tr/20261224/devletleri-istihbarat-orgutleri-yonetiyor-koro-halinde-savas-istiyorlar-1111243451.html",
    "https://anlatilaninotesi.com.tr/20261224/saglik-bakanligindan-salgin-aciklamasi-solunum-yolu-enfeksiyonlari-neden-artti-1111244014.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/turkiyenin-11-aylik-ihracati-2614-milyar-dolara-ulasti-otomotiv-zirvedeki-yerini-korudu-1111443578.html",
    "https://anlatilaninotesi.com.tr/20261231/rusyanin-dogusu-2027ye-merhaba-dedi-putinden-kutlama-mesaji-1111443793.html",
    "https://anlatilaninotesi.com.tr/20261231/konut-arsa-ve-is-yeri-satislarinda-yeni-donem-1111443894.html",
-   "https://anlatilaninotesi.com.tr/20261231/trump-dogu-akdeniz-yasasini-imzaladi-dort-ortak-ulke-sayildi-turkiye-listede-yok-1111444703.html"
+   "https://anlatilaninotesi.com.tr/20261231/trump-dogu-akdeniz-yasasini-imzaladi-dort-ortak-ulke-sayildi-turkiye-listede-yok-1111444703.html",
+   "https://anlatilaninotesi.com.tr/20261231/erhan-ustadan-savcilara-cagri-sahap-kavciogluna-bu-31-soruyu-sorun-1111445186.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2963,9 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "kamerunda konser öncesi izdiham en az dokuz kişi hayatını kaybetti",
-  "husiler elektrik tesisini hedef aldı suudi arabistan öncülüğündeki koalisyondan misilleme mesajı",
-  "galatasarayfenerbahçe 3 periyot oynanıyor  canli",
   "2 ay sonra 3 golle döndü sevinci kursağında kaldı",
   "dev derbide olaylar büyüdü salon boşaltılacak",
   "dev derbide olaylar büyüdü maç 2 kez durdu",
@@ -4462,6 +4459,9 @@
   "gaziantep büyükşehirden yüzmede büyük başarı",
   "tff başkanı hacıosmanoğlundan yeni yıl mesajı",
   "israilde konut krizi netanyahu öğrenci evinde eisenkot otelde kalıyor",
-  "ithalatta yeni dönem başlıyor elektrikli araçtan oyuncağa kadar tüm kurallar değişti"
+  "ithalatta yeni dönem başlıyor elektrikli araçtan oyuncağa kadar tüm kurallar değişti",
+  "ak parti sözcüsü çelik israilin dera ve kuneytraya yönelik saldırılarını kınadı",
+  "israilde büyük kriz netanyahu öğrenci evine eisenkot otele hapsoldu",
+  "erhan ustadan savcılara çağrı şahap kavcıoğluna bu 31 soruyu sorun"
  ]
 }
