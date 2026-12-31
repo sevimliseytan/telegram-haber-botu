@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3688995-12-macta-80-gol-atip-iki-gol-yiyerek-sampiyon-oldular",
    "https://www.haber7.com/guncel/haber/3688996-mirac-kandili-4-ocak-pazartesi-gunu-idrak-edilecek",
    "https://spor.haber7.com/galatasaray/haber/3688997-ingiliz-efsaneden-osimhen-icin-takas-onerisi",
    "https://spor.haber7.com/galatasaray/haber/3688998-ilkay-gundogandan-vara-destek",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/spor/haber/3689436-fenerbahce-asensionun-alternatifini-buldu-resmi-teklif-yapildi",
    "https://spor.haber7.com/spor/haber/3689436-fenerbahce-asensionun-alternatifini-buldu-yildiz-oyuncunun-pesinde",
    "https://ekonomi.haber7.com/ekonomi/haber/3689437-turkiyeye-93-milyar-dolarlik-yatirim-turkiyede-ibre-yeniden-yukari-dondu",
-   "https://spor.haber7.com/basketbol/haber/3689438-fenerbahce-galatasaray-derbisi-var-potada-14-hafta-heyecani"
+   "https://spor.haber7.com/basketbol/haber/3689438-fenerbahce-galatasaray-derbisi-var-potada-14-hafta-heyecani",
+   "https://spor.haber7.com/spor/haber/3689436-fenerbahce-asensionun-alternatifini-buldu-galatasaray-ile-anilmisti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2962,8 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "mücahit profesör abdurrab rasûl sayyâf bir ramazan günü 200 rus askerini böyle öldürdük",
-  "lübnan cumhurbaşkanı avndan israile tepki tehlikeli bir tırmanış",
   "cia duyurdu darbe hazırlığı yapılıyor adım adım iç savaşa seri suiakast planı",
   "türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
   "4 büyükler ile anılan mithat pala transfere açık kapı bıraktı oynamak istiyorum",
@@ -4461,6 +4459,8 @@
   "türkiyeye 93 milyar dolarlık yatırım türkiyede ibre yeniden yukarı döndü",
   "cumhurbaşkanı erdoğandan yeni yıl mesajı türk ekonomisi bu sene girdiği tüm sınavlardan yüksek not aldı",
   "fenerbahçegalatasaray derbisi var potada 14 hafta heyecanı",
-  "2026da siyasi dengeler yeniden şekillendi sandık başına giden ülkeler"
+  "2026da siyasi dengeler yeniden şekillendi sandık başına giden ülkeler",
+  "fenerbahçe asensionun alternatifini buldu galatasaray ile anılmıştı",
+  "türkiyeyi yasa boğan kazadan ilk görüntüler ortaya çıktı"
  ]
 }
