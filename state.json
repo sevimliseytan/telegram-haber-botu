@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689029-e-defterini-ihmal-edene-170-bin-tl-ceza-mali-musavirlerden-esnafa-cagri-var",
    "https://www.haber7.com/siyaset/haber/3689028-bahceliden-yunanistan-israil-ve-fransaya-kibris-uyarisi",
    "https://www.haber7.com/guncel/haber/3689030-bursada-taksilerde-yerli-arac-devrimi-togg-ile-kritik-gorusmeler-basladi",
    "https://www.haber7.com/guncel/haber/3689031-gozler-galataya-kilitlendi-ceza-filistin-icin-seslendirdi-sosyal-medyayi-salladi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689467-cin-otomobillerine-abd-kapisi-kapandi-trump-yasayi-imzaladi-tarih-2042",
    "https://www.haber7.com/dunya/haber/3689468-hindistanli-emekli-general-sudhakar-jeeden-turkiyeyi-6-ulke-ile-kusatma-cagrisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685608-cezasi-280-bin-tl-oldu-varsa-bir-an-once-degistirin-bugun-son-gun",
-   "https://spor.haber7.com/super-lig/haber/3689469-basaksehirin-isim-sponsoru-degisti"
+   "https://spor.haber7.com/super-lig/haber/3689469-basaksehirin-isim-sponsoru-degisti",
+   "https://www.haber7.com/guncel/haber/3688071-almanak-bir-yilin-hafizasi-2026da-turkiyede-neler-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/cemre-uyanik-serhat-akin-ile-tanisma-donemini-anlatti-bana-gelinlik-giydirdiler-130100610165"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/yeni-parti-genel-baskani-ozelden-cumhurbaskani-adayi-aciklamasi-yeni-aday-gerekirse-elbette-1111240443.html",
    "https://anlatilaninotesi.com.tr/20261224/arastirma-ortaya-koydu-oturma-sekliniz-demans-riskini-azaltabilir-1111241068.html",
    "https://anlatilaninotesi.com.tr/20261224/bakan-bayraktar-akkuyu-ngsden-ilk-elektrik-2027de-1111241609.html",
    "https://anlatilaninotesi.com.tr/20261224/pakistanda-cenaze-torenine-bombali-saldiri-en-az-27-kisi-hayatini-kaybetti-37-yarali-1111241416.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/turkiyenin-yerli-savunma-sanayisinde-2026-hamleleri-kizilelma-envantere-girdi-ihracat-93-milyar-1111441004.html",
    "https://anlatilaninotesi.com.tr/20261231/turkiye-turizminde-2026nin-bilancosu-en-cok-turist-rusyadan-1111441200.html",
    "https://anlatilaninotesi.com.tr/20261231/area-arastirma-ak-partinin-10-yilda-20-puanlik-oy-kaybi-var-ancak-hala-muhafazakr-secmenin-en-guclu-1111442584.html",
-   "https://anlatilaninotesi.com.tr/20261231/erdogan-2026-yilinda-9-ulkeye-11-yurt-disi-ziyareti-gerceklestirdi-1111443110.html"
+   "https://anlatilaninotesi.com.tr/20261231/erdogan-2026-yilinda-9-ulkeye-11-yurt-disi-ziyareti-gerceklestirdi-1111443110.html",
+   "https://anlatilaninotesi.com.tr/20261231/turkiyenin-11-aylik-ihracati-2614-milyar-dolara-ulasti-otomotiv-zirvedeki-yerini-korudu-1111443578.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,9 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "böyle doktor mu olur gazzede yeteri kadar bebek öldürülmedi",
-  "sırbistan cumhurbaşkanını seçiyor",
-  "izmirde kayıp aşçı 2 gündür kayıp olarak aranıyor",
   "ömür usta 14 bölümde neler olacak fragman yayında mete vuruldu",
   "izmirde kayıp aşçı 2 gündür aranıyor",
   "yoğun kar yağışı burdurantalya kara yolu ulaşıma kapandı",
@@ -4461,6 +4458,9 @@
   "hindistanlı emekli general sudhakar jeeden türkiyeyi 6 ülke ile kuşatma çağrısı",
   "cezası 280 bin tl oldu varsa bir an önce değiştirin bugün son gün",
   "başakşehirin isim sponsoru değişti",
-  "cemre uyanık serhat akın ile tanışma dönemini anlattı bana gelinlik giydirdiler"
+  "cemre uyanık serhat akın ile tanışma dönemini anlattı bana gelinlik giydirdiler",
+  "almanak  bir yılın hafızası 2026da türkiyede neler oldu",
+  "uludağda kaynak kavgası kayak takımlarıyla birbirlerine girdiler",
+  "türkiyenin 11 aylık ihracatı 2614 milyar dolara ulaştı otomotiv zirvedeki yerini korudu"
  ]
 }
