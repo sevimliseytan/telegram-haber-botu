@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689016-izsudan-2026da-izmire-85-milyar-liralik-yatirim",
    "https://www.haber7.com/dunya/haber/3689017-dunya-devi-olan-yapay-zeka-sirketlerinin-ceolari-abdde-kongre-karsisina-cikacak",
    "https://www.haber7.com/guncel/haber/3689018-bakan-tekin-alevi-bektasi-kultur-ve-cemevi-baskanligini-ziyaret-etti",
    "https://ekonomi.haber7.com/ekonomi/haber/3689020-mackolik-myneti-450-milyon-liraya-satin-aliyor",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689455-turkiyenin-tasimacilik-ihracati-426-milyar-dolara-ulasti-orta-koridorda-yuk-yuzde-22-artti",
    "https://www.haber7.com/dunya/haber/3689454-23-cana-mal-olan-kaza-sonrasi-ulkelerden-turkiye-mesajlari",
    "https://spor.haber7.com/spor/haber/3689456-dunyanin-en-degerli-25-futbolcusu-aciklandi-arda-guler-dev-yildizlari-geride-birakti",
-   "https://www.haber7.com/dunya/haber/3689457-libermandan-netanyahu-itirafi-kan-istiyor-suriye-icin-dikkat-ceken-ifade"
+   "https://www.haber7.com/dunya/haber/3689457-libermandan-netanyahu-itirafi-kan-istiyor-suriye-icin-dikkat-ceken-ifade",
+   "https://www.haber7.com/izmir/3689458-baskan-tugay-2027-izmirde-degisim-ve-yenilenme-yili-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/muge-anli-1-ocak-ta-var-mi-muge-anli-ile-tatli-sert-yilbasinda-yayinlanacak-mi-130100610156"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/asgari-ucret-zammi-sonrasi-istanbulda-fahis-fiyat-denetimi-bir-gunde-12-milyon-liralik-islem-1111239798.html",
    "https://anlatilaninotesi.com.tr/20261224/kremlin-rusya-ukrayna-ile-ateskes-anlasmalarina-son-derece-sorumlu-yaklasiyor-1111240611.html",
    "https://anlatilaninotesi.com.tr/20261224/cumhurbaskani-erdogan-aliyev-ile-telefonda-gorustu-1111240735.html",
    "https://anlatilaninotesi.com.tr/20261224/yeni-parti-genel-baskani-ozelden-cumhurbaskani-adayi-aciklamasi-yeni-aday-gerekirse-elbette-1111240443.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/bolgemizde-cozum-arayislari-s-400lerin-devri-yeni-buyukelci-versinin-2026da-turk-rus-iliskilerinde-1111426784.html",
    "https://anlatilaninotesi.com.tr/20261231/galeri--objektiflerden-2026-dunyanin-hafizasina-kazinan-anlar-1109658143.html",
    "https://anlatilaninotesi.com.tr/20261231/tbmm-2026da-28-kanunu-kabul-etti-emekliden-trafige-enerjiden-terorsuz-turkiyeye-bircok-alanda-1111440465.html",
-   "https://anlatilaninotesi.com.tr/20261231/turkiyenin-yerli-savunma-sanayisinde-2026-hamleleri-kizilelma-envantere-girdi-ihracat-93-milyar-1111441004.html"
+   "https://anlatilaninotesi.com.tr/20261231/turkiyenin-yerli-savunma-sanayisinde-2026-hamleleri-kizilelma-envantere-girdi-ihracat-93-milyar-1111441004.html",
+   "https://anlatilaninotesi.com.tr/20261231/turkiye-turizminde-2026nin-bilancosu-en-cok-turist-rusyadan-1111441200.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,9 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "80 yıl sonra eve dönüş zidanku ipek el yazmalarının son cildi çinde",
-  "buse terim okul eleştirilerine yanıt verdi erzurumda tatilde değiller",
-  "yeni partiye ağır suçlama görülmemiş uyarı 10 bin kişiyle gelir makamlardan indiririm",
   "irak ordusu 20 yıldır giremediği köylere girdi",
   "putin ukraynada barışın bir an önce tesis edilmesini umarım",
   "antalyayı sağanak vurdu 3 araçta mahsur kalan 5 kişi kurtarıldı",
@@ -4461,6 +4458,9 @@
   "libermandan netanyahu itirafı kan istiyor suriye için dikkat çeken ifade",
   "müge anlı 1 ocakta var mı müge anlı ile tatlı sert yılbaşında yayınlanacak mı",
   "tbmm 2026da 28 kanunu kabul etti emekliden trafiğe enerjiden terörsüz türkiyeye birçok alanda düzenleme yapıldı",
-  "türkiyenin yerli savunma sanayisinde 2026 hamleleri kızılelma envantere girdi ihracat 93 milyar dolara ulaştı"
+  "türkiyenin yerli savunma sanayisinde 2026 hamleleri kızılelma envantere girdi ihracat 93 milyar dolara ulaştı",
+  "başkan tugay 2027 izmirde değişim ve yenilenme yılı olacak",
+  "dünyada 2027ye giren ilk ülke kiribati oldu",
+  "türkiye turizminde 2026nın bilançosu en çok turist rusyadan"
  ]
 }
