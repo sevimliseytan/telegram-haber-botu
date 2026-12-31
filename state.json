@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3689006-israilden-katar-hamlesi-kanun-teklifi-sundular",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689007-ataktan-gokbeye-turkiyenin-helikopter-vizyonu",
    "https://spor.haber7.com/besiktas/haber/3689008-besiktas-transferde-sona-yaklasti-maasi-bile-belli-oldu",
    "https://spor.haber7.com/fenerbahce/haber/3689009-leonie-fiebich-fenerbahcede",
    "https://spor.haber7.com/fenerbahce/haber/3689010-greenwooddan-emre-belozoglu-sozleri",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/medya/haber/3689444-gozlerinle-basladida-sailee-evlenmeyi-kabul-ediyor-nasil-etkileyecek",
    "https://www.haber7.com/guncel/haber/3689445-ufku-olmayan-bir-kisinin-ankaraliya-attigi-kazik-yavasin-kulelerine-tepkiler-artiyor",
    "https://www.haber7.com/guncel/haber/3689446-erzurumdaki-kazada-yaralanan-vatandaslar-yasadiklari-dehseti-anlatti",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689447-antalyadaki-dev-avm-8-milyar-liraya-satisa-cikarildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689447-antalyadaki-dev-avm-8-milyar-liraya-satisa-cikarildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689448-hazine-ve-maliye-bakanligi-borc-stoku-verilerini-acikladi",
+   "https://www.haber7.com/guncel/haber/3689450-yeni-yila-saatler-kala-81-ilde-harekete-gecildi-bakan-ciftci-duyurdu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ulkeye-doner-donmez-cezaevine-gonderilmisti-unlu-rapci-ati242-izne-cikti-130100610153"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/iran-hurmuzde-3-tanker-mayina-carpti-abdye-ait-mq-9-dusuruldu-1111238820.html",
    "https://anlatilaninotesi.com.tr/20261224/prof-dr-orhan-sen-geldi-diyerek-uyardi-zemheri-soguklari-basladi-tam-40-gun-surecek-1111239149.html",
    "https://anlatilaninotesi.com.tr/20261224/arjantin-devlet-baskani-milei-filistinlileri-savunmaktan-daha-sacma-bir-sey-yok-1111239343.html",
    "https://anlatilaninotesi.com.tr/20261224/bir-salginla-karsi-karsiyayiz-diyerek-uyardi-her-hasta-15-kisiye-bulastiriyor-1111239623.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/bir-yilda-kac-tarih-yazilir-voleyboldan-futbola-buz-yuzmeden-bilardoya-turk-sporunun-2026-yili-1111396989.html",
    "https://anlatilaninotesi.com.tr/20261231/msb-s-400lerin-devredildigi-ulke-aciklanmayacak-1111439824.html",
    "https://anlatilaninotesi.com.tr/20261231/2026-boyunca-en-cok-izlenen-ve-konusulan-videolar-nelerdi-1111371029.html",
-   "https://anlatilaninotesi.com.tr/20261231/11-bin-yillik-heykelden-kiskanan-catlasin-mozaigine-2026-yili-turkiyenin-kultur-sanat-hafizasina-1111392530.html"
+   "https://anlatilaninotesi.com.tr/20261231/11-bin-yillik-heykelden-kiskanan-catlasin-mozaigine-2026-yili-turkiyenin-kultur-sanat-hafizasina-1111392530.html",
+   "https://anlatilaninotesi.com.tr/20261231/bolgemizde-cozum-arayislari-s-400lerin-devri-yeni-buyukelci-versinin-2026da-turk-rus-iliskilerinde-1111426784.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,9 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "konyadaki bina faciasının nedeni ortaya çıktı bilirkişi raporunda skandal detay",
-  "süper ligde de forma giymişti godfrey bitok stephen 26 yaşında hayatını kaybetti",
-  "türkiyenin 2026 arkeoloji bilançosu 11 bin 300 eser gün yüzüne çıkarıldı",
   "11 eve 60 bin tllik su faturası fatihin hesabını bana kesmişler",
   "italyanlar galatasarayın yıldızı için kesenin ağzını açıyor işte teklif edilecek para",
   "yeşilay tehlikenin boyutunu açıkladı toplumsal seferberlik çağrısı",
@@ -4461,6 +4458,9 @@
   "erzurumdaki kazada yaralanan vatandaşlar yaşadıkları dehşeti anlattı",
   "antalyadaki dev avm 8 milyar liraya satışa çıkarıldı",
   "hazine ve maliye bakanlığı borç stoku verilerini açıkladı",
-  "11 bin yıllık heykelden kıskanan çatlasın mozaiğine 2026 yılı türkiyenin kültür sanat hafızasına neler kattı"
+  "11 bin yıllık heykelden kıskanan çatlasın mozaiğine 2026 yılı türkiyenin kültür sanat hafızasına neler kattı",
+  "yeni yıla saatler kala 81 ilde harekete geçildi bakan çiftçi duyurdu",
+  "rekabet kurumu dondurma sektörüne ilişkin kapsamlı inceleme raporu yayımladı",
+  "bölgemizde çözüm arayışları s400lerin devri yeni büyükelçi verşinin 2026da türkrus ilişkilerinde öne çıkanlar"
  ]
 }
