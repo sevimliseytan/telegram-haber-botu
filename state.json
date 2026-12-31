@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688930-cumhurbaskani-erdogana-tayfun-fuzesi-icin-verilen-soz-tutuldu",
-   "https://spor.haber7.com/spor/haber/3688926-keremin-yerine-eski-rakibi-geliyor-fenerbahce-tamam-derse-imza-an-meselesi",
    "https://www.haber7.com/dunya/haber/3688929-kktcde-basbakanlikta-devir-teslim-toreni-incirli-gorevi-devraldi",
    "https://spor.haber7.com/spor/haber/3688928-sampiyonlar-ligini-kazanacak-ilk-turk-takimi-50-yil-icinde-iki-kez-sampiyon",
    "https://www.haber7.com/guncel/haber/3688932-rojin-kabais-davasinda-kritik-rapor-feth-i-kabir-olacak-mi",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/dunya/haber/3689384-israilin-irana-saldirilarinda-en-az-400-sivil-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3689385-adanmis-bir-kultur-savascisi",
    "https://www.haber7.com/guncel/haber/3689387-cekmekoyde-korku-dolu-anlar-alev-topuna-donen-arac-yokus-asagi-boyle-indi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689388-tuik-verileri-acikladi-dis-ticaret-acigi-artti"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689388-tuik-verileri-acikladi-dis-ticaret-acigi-artti",
+   "https://www.haber7.com/yasam/haber/3689389-survivor-2027-baslamadan-ortalik-karisti-acun-ilicalidan-konseyde-turabiye-sert-uyari",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689390-altinda-2027-hesabi-degisti-zirveye-donmek-icin-yuzde-57-yukselmesi-gerekiyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/bu-aksam-hangi-kanalda-hangi-yilbasi-programi-var-31-aralik-2026-tv-yayin-akisi-130100610135"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/pakistan-afganistana-hava-saldirisi-duzenledi-en-az-12-kisi-hayatini-kaybetti-1111220244.html",
    "https://anlatilaninotesi.com.tr/20261224/mgmden-3-il-icin-saat-1800e-kadar-kuvvetli-saganak-uyarisi-1111232708.html",
    "https://anlatilaninotesi.com.tr/20261224/benzine-beklenenden-daha-buyuk-zam-geldi-50-litrelik-depo-kac-liraya-doluyor-1111233001.html",
    "https://anlatilaninotesi.com.tr/20261224/resmi-gazetede-yayinlandi-ikinci-cocuk-icin-dogum-yardimina-iki-asamali-zam-geldi-1111233532.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/2026nin-dunya-capindaki-kayiplari-siyasetten-sanata-kimler-yasamini-yitirdi-1111384625.html",
    "https://anlatilaninotesi.com.tr/20261231/2027-secim-takvimi-dunyada-hangi-ulke-ne-zaman-sandik-basinda-olacak-1111372609.html",
    "https://anlatilaninotesi.com.tr/20261231/turkiye-diyanet-vakfi-duyurdu-bilgi-sistemlerine-yonelik-siber-saldiri-girisimi-1111424241.html",
-   "https://anlatilaninotesi.com.tr/20261231/bakanlik-duyurdu-100-ve-uzeri-calisani-bulunan-is-yerlerinde-artik-zorunlu-1111427965.html"
+   "https://anlatilaninotesi.com.tr/20261231/bakanlik-duyurdu-100-ve-uzeri-calisani-bulunan-is-yerlerinde-artik-zorunlu-1111427965.html",
+   "https://anlatilaninotesi.com.tr/20261231/ay-yolculugundan-bilge-kaganin-izine-2026da-bilim-teknoloji-ve-arkeoloji-dunyasinda-neler-yasandi-1111403719.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,9 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "hastanede doktorun altınların çaldı kameralar hırsızı ortaya çıkardı",
-  "sanat dünyasını sarsan taciz iddiası",
-  "botaşın gelir tavanı yükseldi 2027de uygulanacak yeni rakam belli oldu",
   "sanat dünyasını sarsan taciz iddiası genç kızların kabusu oldular",
   "altın fiyatlarında haftanın son tablosu gram çeyrek ve ons altın ne kadar oldu",
   "fenerbahçenin yeni golcüsü brezilyadan 20 milyon euro gözden çıkarıldı",
@@ -4461,6 +4458,9 @@
   "çekmeköyde korku dolu anlar alev topuna dönen araç yokuş aşağı böyle indi",
   "tüik verileri açıkladı dış ticaret açığı arttı",
   "survivor 2027 başlamadan ortalık karıştı acun ilıcalıdan konseyde turabiye sert uyarı",
-  "bakanlık duyurdu 100 ve üzeri çalışanı bulunan iş yerlerinde artık zorunlu"
+  "bakanlık duyurdu 100 ve üzeri çalışanı bulunan iş yerlerinde artık zorunlu",
+  "altında 2027 hesabı değişti zirveye dönmek için yüzde 57 yükselmesi gerekiyor",
+  "kardiyoloji uzmanı uyardı çocuklarda gizli kalp hastalıklarına karşı önleminizi alın",
+  "ay yolculuğundan bilge kağanın izine 2026da bilim teknoloji ve arkeoloji dünyasında neler yaşandı"
  ]
 }
