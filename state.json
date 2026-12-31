@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/teknoloji/haber/3689099-is-dunyasinda-buyuk-degisim-kapida-2027de-insanligin-en-buyuk-sinavi-olacak",
-   "https://www.haber7.com/dunya/haber/3689102-mark-zuckerbergin-aile-fotografinda-kipa-detayi",
-   "https://www.haber7.com/guncel/haber/3689104-kirklarelindeki-ev-yangininda-1-kisi-hayatini-kaybetti",
    "https://www.haber7.com/guncel/haber/3689106-ucakta-yeni-donem-1-ocakta-resmen-basliyor-kurallara-uymayan-yandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689108-borsa-gune-yukselisle-basladi",
    "https://www.haber7.com/otomobil/haber/3689110-2-otomobilin-uretimi-sona-eriyor-kimse-beklemiyordu-satis-rekoru-kirmisti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3689530-abdde-korkunc-kaza-polisten-kacan-arac-kazaya-yol-acti-3-olu",
    "https://www.haber7.com/guncel/haber/3689526-muglada-lastik-bottaki-45-duzensiz-gocmen-yakalandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689531-abdde-issizlik-maasi-basvurulari-artti",
-   "https://www.haber7.com/guncel/haber/3689532-baykardan-2026-ozeti-bir-gun-olsun-geri-durmadik"
+   "https://www.haber7.com/guncel/haber/3689532-baykardan-2026-ozeti-bir-gun-olsun-geri-durmadik",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689474-aselsandan-govde-gosterisi-celikkubbeyi-ilmek-ilmek-oruyoruz",
+   "https://www.haber7.com/teknoloji/haber/3689533-celik-kubbeye-yilin-son-takviyesi-aselsandan-pes-pese-teslimatlar",
+   "https://www.haber7.com/guncel/haber/3689534-savunma-sanayii-baskani-haluk-gorgun-tayfunda-seri-uretim-donemi-ikinci-asamaya-gecti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hande-erc-el-in-son-pozlarina-begeni-yagdi-her-hali-baska-guzel-130100610180"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/pakistanda-cenaze-torenine-bombali-saldiri-en-az-27-kisi-hayatini-kaybetti-37-yarali-1111241416.html",
    "https://anlatilaninotesi.com.tr/20261224/robotik-cerrahide-yeni-donem-ameliyatlara-uzaktan-mudahale-mumkun-1111241853.html",
    "https://anlatilaninotesi.com.tr/20261224/zengezur-koridoru-avrasyada-dengeleri-nasil-degistirecek-1111237261.html",
    "https://anlatilaninotesi.com.tr/20261224/devletleri-istihbarat-orgutleri-yonetiyor-koro-halinde-savas-istiyorlar-1111243451.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/erdogan-2026-yilinda-9-ulkeye-11-yurt-disi-ziyareti-gerceklestirdi-1111443110.html",
    "https://anlatilaninotesi.com.tr/20261231/turkiyenin-11-aylik-ihracati-2614-milyar-dolara-ulasti-otomotiv-zirvedeki-yerini-korudu-1111443578.html",
    "https://anlatilaninotesi.com.tr/20261231/rusyanin-dogusu-2027ye-merhaba-dedi-putinden-kutlama-mesaji-1111443793.html",
-   "https://anlatilaninotesi.com.tr/20261231/konut-arsa-ve-is-yeri-satislarinda-yeni-donem-1111443894.html"
+   "https://anlatilaninotesi.com.tr/20261231/konut-arsa-ve-is-yeri-satislarinda-yeni-donem-1111443894.html",
+   "https://anlatilaninotesi.com.tr/20261231/trump-dogu-akdeniz-yasasini-imzaladi-dort-ortak-ulke-sayildi-turkiye-listede-yok-1111444703.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2963,9 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "cumhurbaşkanı erdoğan milli şair mehmet akif ersoyu andı",
-  "dev derbide hakemler soyunma odasına gitti aziz yıldırım olaya el attı",
-  "5 gündür mahsur kalan martı 1 saatlik operasyonla kurtarıldı",
   "murat ülker hull citynin başarısı bize iş hayatı hakkında ne söylüyor",
   "yasa dışı cinsiyet değiştirme operasyonunda şok ifade doktor alkollüydü hemşireler yaptı",
   "nepalde helikopter kazası dört kişi hayatını kaybetti",
@@ -4462,6 +4459,9 @@
   "tff harcama limitlerini açıkladı en yüksek rakam galatasarayda",
   "abdde korkunç kaza polisten kaçan araç kazaya yol açtı 3 ölü",
   "abdde işsizlik maaşı başvuruları arttı",
-  "baykardan 2026 özeti bir gün olsun geri durmadık"
+  "baykardan 2026 özeti bir gün olsun geri durmadık",
+  "savunma sanayii başkanı haluk görgün tayfunda seri üretim dönemi ikinci aşamaya geçti",
+  "trabzonsporda ayrılık süper lig ekibine imza attı",
+  "trump doğu akdeniz yasasını imzaladı dört ortak ülke sayıldı türkiye listede yok"
  ]
 }
