@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/spor/haber/3689039-eski-galatasarayli-yildiz-umreye-gitti-kabeden-elhamdulillah-paylasimi",
    "https://www.haber7.com/dunya/haber/3689041-avrupa-ulkesinde-muslumanlara-skandal-yasak-goreve-gelir-gelmez-karar-cikardilar",
    "https://www.haber7.com/guncel/haber/3689042-baskan-vekili-biba-yangin-tankeri-olmayan-kirsal-mahalle-birakmayacagiz",
    "https://www.haber7.com/guncel/haber/3689043-esenlere-yeni-sosyal-tesis-geliyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/antalya/3689475-yer-antalya-genc-hekim-evinde-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3689476-filistin-yuruyusu-oncesinde-istanbulun-simgeleri-kefiye-kusandi",
    "https://spor.haber7.com/fenerbahce/haber/3689477-ismail-kartaldan-fenerbahce-yonetimine-sok-sozler",
-   "https://www.haber7.com/guncel/haber/3689478-hakikatin-gur-sesi-hasan-karakaya-vefatinin-11-yilinda-anildi"
+   "https://www.haber7.com/guncel/haber/3689478-hakikatin-gur-sesi-hasan-karakaya-vefatinin-11-yilinda-anildi",
+   "https://www.haber7.com/guncel/haber/3689230-alevi-toplumuna-4-bin-660-maddelik-ilim-hazinesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134",
    "https://www.mynet.com/magazin/emma-corrin-ozel-tasarim-chanel-elbisesi-dikkat-cekti-her-detayi-iddiali-130100608137",
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-3-fragman-izle-opusme-sahnesi-tt-oldu-130100608140",
    "https://www.mynet.com/magazin/sevdigim-sensin-27-bolum-fragmani-yayinlandi-erkan-ve-dicle-yi-bekleyen-buyuk-tehlike-130100608143",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/muge-anli-1-ocak-ta-var-mi-muge-anli-ile-tatli-sert-yilbasinda-yayinlanacak-mi-130100610156",
    "https://www.mynet.com/magazin/serenay-sarikaya-formunu-nasil-koruyor-listesinde-badem-yumurta-ve-zeytin-one-cikiyor-130100610162",
    "https://www.mynet.com/magazin/cemre-uyanik-serhat-akin-ile-tanisma-donemini-anlatti-bana-gelinlik-giydirdiler-130100610165",
-   "https://www.mynet.com/magazin/fatih-portakal-2027-ye-ilk-giren-turk-olmak-icin-kiribati-ye-gitti-130100610171"
+   "https://www.mynet.com/magazin/fatih-portakal-2027-ye-ilk-giren-turk-olmak-icin-kiribati-ye-gitti-130100610171",
+   "https://www.mynet.com/magazin/yaprak-dokumu-nun-hayriye-si-son-haliyle-gundem-oldu-bambaska-biri-gibi-130100610174"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261224/arastirma-ortaya-koydu-oturma-sekliniz-demans-riskini-azaltabilir-1111241068.html",
@@ -2963,11 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "fazıl say ve howard griffiths 17 yıl sonra istanbul senfonisi için buluştu",
-  "yeni partide miting hüsranı özgür özel umduğunu bulamadı boş meydana konuştu",
-  "80 yaşında 7 kitap yazdı şiirleriyle gençlere sesleniyor",
-  "manisada kahreden kaza anne öldü eşi ve bebeği yaralandı",
-  "stockholmde silahlı saldırı 2 ölü 2 gözaltı",
   "ekonomi koordinasyon kurulu yarın toplanıyor masadaki kritik başlıklar belli oldu",
   "alibeyköyde silahlı saldırı 1 yaralı şüpheli yakalandı",
   "psgli yıldızların dondurma alırken çaresiz kaldıkları anlar",
@@ -4462,6 +4457,11 @@
   "yer antalya genç hekim evinde ölü bulundu",
   "filistin yürüyüşü öncesinde istanbulun simgeleri kefiye kuşandı",
   "ismail kartaldan fenerbahçe yönetimine şok sözler",
-  "hakikatin gür sesi hasan karakaya vefatının 11 yılında anıldı"
+  "hakikatin gür sesi hasan karakaya vefatının 11 yılında anıldı",
+  "alevi toplumuna 4 bin 660 maddelik ilim hazinesi",
+  "rusya ile ukrayna arasındaki 1400 kişilik esir takası tamamlandı",
+  "bahçeliden 2027 mesajı bu fırsatın heder edilmesine göz yummayacağız",
+  "konyada yüzyıllardır saklı kalan tarihi hazine gün yüzüne çıkıyor",
+  "yaprak dökümünün hayriyesi son haliyle gündem oldu bambaşka biri gibi"
  ]
 }
