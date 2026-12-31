@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3688924-bankacilik-sektorunun-net-kari-963-milyar-liraya-ulasti",
-   "https://spor.haber7.com/ikinci-lig/haber/3688925-mardinde-huseyin-eroglu-donemi",
-   "https://spor.haber7.com/spor/haber/3688926-keremin-yerine-eski-rakibi-geliyor-fenerbahceden-surpriz-sol-kanat-hamlesi",
    "https://www.haber7.com/dunya/haber/3688927-nijeryada-ucak-yere-cakildi-biri-ukraynali-4-olu",
    "https://spor.haber7.com/spor/haber/3688926-keremin-yerine-eski-rakibi-geliyor-fenerbahceye-surpriz-sol-kanat-onerisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688930-cumhurbaskani-erdogana-tayfun-fuzesi-icin-verilen-soz-tutuldu",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689379-dolartl-5184-seviyesinde-islem-goruyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3689381-brent-petrolun-varili-8768-dolardan-islem-goruyor",
    "https://spor.haber7.com/basketbol/haber/3689380-alperen-sengunun-17-sayisina-ragmen-houston-rockets-golden-statee-1-sayiyla-boyun-egdi",
-   "https://www.haber7.com/dunya/haber/3689382-endonezyada-61-buyuklugunde-deprem"
+   "https://www.haber7.com/dunya/haber/3689382-endonezyada-61-buyuklugunde-deprem",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689383-borsa-gune-yukselisle-basladi",
+   "https://www.haber7.com/dunya/haber/3689384-israilin-irana-saldirilarinda-en-az-400-sivil-hayatini-kaybetti",
+   "https://www.haber7.com/guncel/haber/3689385-adanmis-bir-kultur-savascisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2962,8 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "elektrik faturalarında yeni düzenleme devlet desteği devam edecek 1 ocakta başlıyor",
-  "netanyahunun çağrısıyla yine sokağa çıktılar israilde protestolar ve şiddet artıyor tehlikeli kışkırtma",
   "âkiften bize ne kaldı",
   "epdk 2027 şarj ağı işletmeci lisansı bedellerini belirledi",
   "doğal gazda 2027 tarifesi belli oldu lisans ve sertifika bedelleri açıklandı",
@@ -4461,6 +4459,8 @@
   "alperen şengünün 17 sayısına rağmen houston rockets golden statee 1 sayıyla boyun eğdi",
   "türkiye diyanet vakfı duyurdu bilgi sistemlerine yönelik siber saldırı girişimi",
   "endonezyada 61 büyüklüğünde deprem",
-  "israilin irana saldırılarında en az 400 sivil hayatını kaybetti"
+  "israilin irana saldırılarında en az 400 sivil hayatını kaybetti",
+  "adanmış bir kültür savaşçısı",
+  "çekmeköyde korku dolu anlar alev topuna dönen araç yokuş aşağı böyle indi"
  ]
 }
