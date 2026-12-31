@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689098-ege-denizinde-4-buyuklugunde-deprem",
-   "https://www.haber7.com/dunya/haber/3689119-abdden-cin-uyarisi-askeri-hazirlik-dikkat-cekti",
    "https://www.haber7.com/memur/haber/3689120-memur-maaslarinda-yeni-ocak-hesabi-12-meslek-icin-zamli-tablo-ortaya-cikti",
    "https://spor.haber7.com/galatasaray/haber/3689122-turk-futbolunda-bu-rakam-yok-baris-alper-yilmaz-icin-galatasarayin-aklini-celecek-teklif",
    "https://www.haber7.com/guncel/haber/3689121-konya-icin-dikkat-ceken-deprem-uyarisi-dogrudan-etkilenecek",
@@ -1391,7 +1389,9 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689543-bu-hafta-en-cok-kazandiran-yatirim-araclari-belli-oldu",
    "https://www.haber7.com/dunya/haber/3689544-trumptan-kongre-hamlesi-tek-tek-imzaladi-15-yil-boyunca-yasaklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689545-bakan-bolat-2026-yilinda-ticaretimizde-yeni-rekorlara-imza-attik",
-   "https://www.haber7.com/guncel/haber/3689546-vebale-girmemek-icin-istifa-etmisti-iste-bilinmeyen-hikayesi"
+   "https://www.haber7.com/guncel/haber/3689546-vebale-girmemek-icin-istifa-etmisti-iste-bilinmeyen-hikayesi",
+   "https://www.haber7.com/guncel/haber/3689547-son-dakika-2027-yurt-disina-cikis-harci-belli-oldu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689548-son-dakika-2027-mtv-ucretleri-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hande-erc-el-in-son-pozlarina-begeni-yagdi-her-hali-baska-guzel-130100610180"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/zengezur-koridoru-avrasyada-dengeleri-nasil-degistirecek-1111237261.html",
    "https://anlatilaninotesi.com.tr/20261224/devletleri-istihbarat-orgutleri-yonetiyor-koro-halinde-savas-istiyorlar-1111243451.html",
    "https://anlatilaninotesi.com.tr/20261224/saglik-bakanligindan-salgin-aciklamasi-solunum-yolu-enfeksiyonlari-neden-artti-1111244014.html",
    "https://anlatilaninotesi.com.tr/20261224/suudi-arabistanda-erken-uyari-sistemi-alarm-verdi-husiler-aramco-tesisini-hedef-aldik-1111244375.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/rusyanin-dogusu-2027ye-merhaba-dedi-putinden-kutlama-mesaji-1111443793.html",
    "https://anlatilaninotesi.com.tr/20261231/konut-arsa-ve-is-yeri-satislarinda-yeni-donem-1111443894.html",
    "https://anlatilaninotesi.com.tr/20261231/trump-dogu-akdeniz-yasasini-imzaladi-dort-ortak-ulke-sayildi-turkiye-listede-yok-1111444703.html",
-   "https://anlatilaninotesi.com.tr/20261231/erhan-ustadan-savcilara-cagri-sahap-kavciogluna-bu-31-soruyu-sorun-1111445186.html"
+   "https://anlatilaninotesi.com.tr/20261231/erhan-ustadan-savcilara-cagri-sahap-kavciogluna-bu-31-soruyu-sorun-1111445186.html",
+   "https://anlatilaninotesi.com.tr/20261231/turkiyede-her-uc-cocuktan-biri-yoksulluk-ve-sosyal-dislanma-riski-altinda-1111445639.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2963,7 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "sudan etiyopyayı saldırgan devlet ilan etti",
   "irakta güvenlik güçleri ülke genelinde konuşlandırıldı ketaib hizbullah ile gerilim artıyor",
   "iznikte kamyonet şarampole uçtu yaralı var",
   "apartman dairesinde korkunç saldırı okul müdür yardımcısı öldürüldü",
@@ -4462,6 +4461,7 @@
   "bakan bolat 2026 yılında ticaretimizde yeni rekorlara imza attık",
   "vebale girmemek için istifa etmişti işte bilinmeyen hikayesi",
   "son dakika 2027 yurt dışına çıkış harcı belli oldu",
-  "son dakika 2027 mtv ücretleri belli oldu"
+  "son dakika 2027 mtv ücretleri belli oldu",
+  "türkiyede her üç çocuktan biri yoksulluk ve sosyal dışlanma riski altında"
  ]
 }
