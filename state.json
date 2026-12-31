@@ -892,15 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/yasam/haber/3687530-220-milyon-yillik-magaradan-cikanlar-agizlari-acik-biraktirdi-icinde",
-   "https://www.haber7.com/dunya/haber/3688901-5-milyon-nufuslu-ulke-abyi-veto-etti-made-in-eu-girisimi-avrupayi-parcalayabilir",
-   "https://www.haber7.com/guncel/haber/3688918-kilavuz-yayimlandi-saglik-bakanligi-29-bin-61-sozlesmeli-personel-alacak",
-   "https://www.haber7.com/guncel/haber/3688919-bassavciliktan-nilperi-sahinkaya-aciklamasi-sehven-hata-yapildi",
-   "https://spor.haber7.com/spor/haber/3688920-osimheni-gozyaslarina-bogan-cocukluk-anisi",
-   "https://www.haber7.com/dunya/haber/3688921-yunan-basini-tetikte-biz-f-35lerle-ugrasirken-turkler-pes-pese-duyuruyor",
-   "https://www.haber7.com/ulkede-bugun/haber/3688922-antalyada-can-pazari-alevlerin-arasindan-kurtarildilar-caresizlik-kamerada",
-   "https://www.haber7.com/dunya/haber/3688923-nepalde-yolcu-alan-cip-150-metreden-ucuruma-yuvarlandi-2-olu-4-agir-yarali",
-   "https://www.haber7.com/guncel/haber/3688915-erdogandan-yapay-zeka-uyarisi-sinirlari-ele-alinmali",
    "https://ekonomi.haber7.com/ekonomi/haber/3688924-bankacilik-sektorunun-net-kari-963-milyar-liraya-ulasti",
    "https://spor.haber7.com/ikinci-lig/haber/3688925-mardinde-huseyin-eroglu-donemi",
    "https://spor.haber7.com/spor/haber/3688926-keremin-yerine-eski-rakibi-geliyor-fenerbahceden-surpriz-sol-kanat-hamlesi",
@@ -1391,7 +1382,16 @@
    "https://www.haber7.com/yasam/haber/3689372-2027-pasaport-ucretleri-belli-oldu-yarindan-itibaren-zamli-tarife-uygulanacak",
    "https://www.haber7.com/dunya/haber/3689371-pes-pese-7-patlama-hurmuz-gece-boyu-alev-alev-yandi",
    "https://www.haber7.com/guncel/haber/3689373-18-yasindaki-serdar-polis-merkezinde-oldurulmustu-karar-aciklandi-anne-isyan-etti",
-   "https://www.haber7.com/guncel/haber/3689362-erzurumdaki-faciaya-sahitlik-eden-tur-sahibi-konustu-dehset-kazaya-ne-sebep-oldu"
+   "https://www.haber7.com/guncel/haber/3689362-erzurumdaki-faciaya-sahitlik-eden-tur-sahibi-konustu-dehset-kazaya-ne-sebep-oldu",
+   "https://www.haber7.com/guncel/haber/3689370-23-kisinin-hayatini-kaybettigi-kazada-korkunc-gercek-50-metreden-yuvarlandi",
+   "https://www.haber7.com/guncel/haber/3689376-mehmet-sevigenden-ozgur-ozele-sert-sozler-yuzune-tukursunler",
+   "https://www.haber7.com/adana/3689375-adanali-ureticiden-dikkat-ceken-yontem-15-gun-boyunca-ucretsiz-ikram-edecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689377-ev-alip-satacaklar-dikkat-o-sistem-artik-zorunlu-1-ocakta-resmen-basliyor",
+   "https://www.haber7.com/guncel/haber/3689378-turkiyesiz-bir-dunya-ve-bolge-mumkun-mu",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689379-dolartl-5184-seviyesinde-islem-goruyor",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689381-brent-petrolun-varili-8768-dolardan-islem-goruyor",
+   "https://spor.haber7.com/basketbol/haber/3689380-alperen-sengunun-17-sayisina-ragmen-houston-rockets-golden-statee-1-sayiyla-boyun-egdi",
+   "https://www.haber7.com/dunya/haber/3689382-endonezyada-61-buyuklugunde-deprem"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2962,8 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "eski çalışandan fabrikaya silahlı saldırı 1 ölü 1 yaralı",
-  "imalathaneler basıldı 81 ilde kaçak ve sahte içki operasyonu",
   "elektrik faturalarında yeni düzenleme devlet desteği devam edecek 1 ocakta başlıyor",
   "netanyahunun çağrısıyla yine sokağa çıktılar israilde protestolar ve şiddet artıyor tehlikeli kışkırtma",
   "âkiften bize ne kaldı",
@@ -4461,6 +4459,8 @@
   "türkiyesiz bir dünya ve bölge mümkün mü",
   "dolartl 5184 seviyesinde işlem görüyor",
   "alperen şengünün 17 sayısına rağmen houston rockets golden statee 1 sayıyla boyun eğdi",
-  "türkiye diyanet vakfı duyurdu bilgi sistemlerine yönelik siber saldırı girişimi"
+  "türkiye diyanet vakfı duyurdu bilgi sistemlerine yönelik siber saldırı girişimi",
+  "endonezyada 61 büyüklüğünde deprem",
+  "israilin irana saldırılarında en az 400 sivil hayatını kaybetti"
  ]
 }
