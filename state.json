@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688989-abd-baskani-trump-iranda-enflasyon-yuzde-301-anlasmaya-muhtaclar",
-   "https://www.haber7.com/dunya/haber/3688990-havanada-sicak-saatler-kuba-ve-rusyadan-son-dakika-gorusmesi-putinden-hamle",
    "https://spor.haber7.com/fenerbahce/haber/3688992-emre-belozoglundan-asensio-aciklamasi-birkac-gune-kadar",
    "https://www.haber7.com/dunya/haber/3688993-abdnin-havana-saldirisi-guvenlik-kamerasinda-patlama-anlari-saniye-saniye-kaydedildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3688994-rusyanin-petrol-gelirleri-hedefin-tam-1-trilyon-altinda-kalacak",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/guncel/haber/3689432-kocaelide-can-alan-kaldirim-cokmesinde-kritik-tespit-zemindeki-su-cokmeyi-tetikledi",
    "https://www.haber7.com/guncel/haber/3689433-erdogandan-2027-mesaji-firtina-durulacak-diyerek-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3689435-pes-artik-4-katli-villasini-isitti-faturasinin-yarisini-devlet-odedi-yine-de-isyan-etti",
-   "https://www.haber7.com/guncel/haber/3689434-bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-ucuncu-kurucusu-olmustur"
+   "https://www.haber7.com/guncel/haber/3689434-bakan-tekin-cumhurbaskanimiz-imam-hatip-okullarinin-ucuncu-kurucusu-olmustur",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689435-4-katli-villasini-isitti-faturasinin-yarisini-devlet-odedi-yine-de-isyan-etti",
+   "https://spor.haber7.com/spor/haber/3689436-fenerbahce-asensionun-alternatifini-buldu-resmi-teklif-yapildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/oktay-kaynarca-baskan-dizisinin-neden-yayinlanmadigini-acikladi-siyasi-koseler-icerdigi-icin-130100610147"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/prof-dr-esin-davutoglu-senol-grip-sezonu-erken-basladi-insanlar-cok-daha-fazla-etkileniyor-1111235971.html",
    "https://anlatilaninotesi.com.tr/20261224/imar-yonetmeliginde-yeni-donem-cam-balkon-ve-teraslara-yeni-sartlar-getirildi-1111236247.html",
    "https://anlatilaninotesi.com.tr/20261224/sokak-lambasindan-kacak-elektrik-kullanildigi-ortaya-cikti-priz-takip-elektrikli-bisikletleri-sarj-1111236164.html",
    "https://anlatilaninotesi.com.tr/20261224/trump-rusya-ile-ukrayna-arasindaki-noel-ateskesi-barisa-atilan-bir-adim-1111236885.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/2026da-turkiye-ne-yasadi-bir-yilin-hafizalara-kazinan-gelismeleri-1111408015.html",
    "https://anlatilaninotesi.com.tr/20261231/katliam-gibi-kazada-soforun-31-trafik-cezasinin-oldugu-ortaya-cikti-1111436051.html",
    "https://anlatilaninotesi.com.tr/20261231/sonsuzluga-ugurladik-turkiyede-2026da-kimler-geldi-kimler-gecti-1111406967.html",
-   "https://anlatilaninotesi.com.tr/20261231/katliam-gibi-kazadan-sag-kurtulanlar-yasadiklarini-anlatti-virajli-yolda-otobus-2-3-defa-savruldu-1111438193.html"
+   "https://anlatilaninotesi.com.tr/20261231/katliam-gibi-kazadan-sag-kurtulanlar-yasadiklarini-anlatti-virajli-yolda-otobus-2-3-defa-savruldu-1111438193.html",
+   "https://anlatilaninotesi.com.tr/20261231/2026nin-dogal-afetleri-depremler-seller-heyelanlar-1111434622.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,7 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "mustafa desticiden çine sert tepki",
   "milli şair mehmet akif ersoy mezarı başında anıldı",
   "türkiyenin lojistik haritası değişiyor 2027de üç yeni güzergah öne çıkacak",
   "galatasaraya 30 milyon euroluk teklif karar verildi",
@@ -4461,6 +4460,7 @@
   "bakan tekin cumhurbaşkanımız imam hatip okullarının üçüncü kurucusu olmuştur",
   "oktay kaynarca başkan dizisinin neden yayınlanmadığını açıkladı siyasi köşeler içerdiği için",
   "katliam gibi kazadan sağ kurtulanlar yaşadıklarını anlattı virajlı yolda otobüs 23 defa savruldu",
-  "2026nın doğal afetleri depremler seller heyelanlar"
+  "2026nın doğal afetleri depremler seller heyelanlar",
+  "fenerbahçe asensionun alternatifini buldu resmi teklif yapıldı"
  ]
 }
