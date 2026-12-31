@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3688986-igdirda-285-altin-sikke-ele-gecirildi-2-gozalti",
    "https://www.haber7.com/dunya/haber/3688985-iki-komsu-ulke-arasinda-gerilim-buyuyor-bilanco-agirlasiyor-savas-ilan-ettiler",
    "https://ekonomi.haber7.com/ekonomi/haber/3688987-memur-ve-emeklinin-gozu-4-ocakta-enflasyon-beklentisi-belli-oldu",
    "https://www.haber7.com/guncel/haber/3688988-istanbulda-mesai-sonu-trafik-yogunlugu-yollar-kilitlendi",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/avrupa-ligleri/haber/3689428-fenerbahceden-ayrilan-dirk-kuyt-mahkemelik-oldu",
    "https://www.haber7.com/guncel/haber/3689429-son-dakika-s-400ler-hangi-ulkeye-gonderildi-msbden-kritik-aciklama-geldi",
    "https://www.haber7.com/yasam/haber/3687860-kredi-karti-sahipleri-dikkat-yarina-kadar-halletmeyen-masrafli-cikiyor",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689430-2027de-turkiye-nukleer-enerji-ligine-yukselecek"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689430-2027de-turkiye-nukleer-enerji-ligine-yukselecek",
+   "https://www.haber7.com/siyaset/haber/3689431-bir-yilda-neler-yasandi-2026nin-tarihi-olaylari"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/melisa-dongel-ekrana-donuyor-evlat-dizisiyle-anlasti-130100610150"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/taksilere-yeni-imkan-kdvde-hasilat-esasli-vergilendirme-usulu-geliyor-1111235705.html",
    "https://anlatilaninotesi.com.tr/20261224/elektrik-sayaclarinda-muayene-ve-degisim-zorunlulugu-son-tarih-31-aralik-2027-1111235854.html",
    "https://anlatilaninotesi.com.tr/20261224/prof-dr-esin-davutoglu-senol-grip-sezonu-erken-basladi-insanlar-cok-daha-fazla-etkileniyor-1111235971.html",
    "https://anlatilaninotesi.com.tr/20261224/imar-yonetmeliginde-yeni-donem-cam-balkon-ve-teraslara-yeni-sartlar-getirildi-1111236247.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/altin-ve-gumuste-2026-tarihi-zirvelerden-sert-dususlere-bir-yilda-neler-yasandi-1111390221.html",
    "https://anlatilaninotesi.com.tr/20261231/kesmirde-cig-felaketi-en-az-60-kisinin-oldugunden-endise-ediliyor-1111435651.html",
    "https://anlatilaninotesi.com.tr/20261231/2026da-turkiye-ne-yasadi-bir-yilin-hafizalara-kazinan-gelismeleri-1111408015.html",
-   "https://anlatilaninotesi.com.tr/20261231/katliam-gibi-kazada-soforun-31-trafik-cezasinin-oldugu-ortaya-cikti-1111436051.html"
+   "https://anlatilaninotesi.com.tr/20261231/katliam-gibi-kazada-soforun-31-trafik-cezasinin-oldugu-ortaya-cikti-1111436051.html",
+   "https://anlatilaninotesi.com.tr/20261231/sonsuzluga-ugurladik-turkiyede-2026da-kimler-geldi-kimler-gecti-1111406967.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,10 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "hafta sonu uludağa akın ettiler pistler ziyaretçilerle doldu taştı",
-  "galatasaray için ses getiren dusan vlahovic iddiası",
-  "noel faciası 39 kişi hayatını kaybetti",
-  "cem yiğit üzümoğlu 300 euro ile bir aylık avrupa seyahati yaptı sokakta kaldım",
   "20 yaşındaki cooper flagg 226 sayının atıldığı maçta nba tarihine geçti",
   "apartman ve sitelerde aidat sistemi değişiyor mu fazla ödemeler için dikkat çeken öneri",
   "atatürkün ankaraya gelişinin 107 yılı atatürk garnizon koşusu düzenlendi",
@@ -4461,6 +4457,10 @@
   "fenerbahçeden ayrılan dirk kuyt mahkemelik oldu",
   "son dakika s400ler hangi ülkeye gönderildi msbden kritik açıklama geldi",
   "kredi kartı sahipleri dikkat yarına kadar halletmeyen masraflı çıkıyor",
-  "2027de türkiye nükleer enerji ligine yükselecek"
+  "2027de türkiye nükleer enerji ligine yükselecek",
+  "bir yılda neler yaşandı 2026nın tarihi olayları",
+  "kocaelide can alan kaldırım çökmesinde kritik tespit zemindeki su çökmeyi tetikledi",
+  "erdoğandan 2027 mesajı fırtına durulacak diyerek duyurdu",
+  "sonsuzluğa uğurladık türkiyede 2026da kimler geldi kimler geçti"
  ]
 }
