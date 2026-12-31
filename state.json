@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688955-nato-boru-hatti-delindi-ekipler-harekete-gecti-3-kisi-hastaneye-kaldirildi",
-   "https://www.haber7.com/guncel/haber/3688956-cemil-ipekci-hastaneye-kaldirildi",
-   "https://spor.haber7.com/super-lig/haber/3688957-alanyaspor-trabzonspordan-transfer-yapti",
-   "https://www.haber7.com/guncel/haber/3688959-konyada-6-katli-binanin-kismen-cokmesine-iliskin-3-supheli-daha-gozaltina-alindi",
    "https://www.haber7.com/guncel/haber/3688962-sakaryada-direncli-sehir-icin-riskli-yapilarin-yikimi-100-gunde-tamamlandi",
    "https://www.haber7.com/guncel/haber/3688965-bakan-ciftci-katarli-mevkidasi-ile-bir-araya-geldi",
    "https://www.haber7.com/guncel/haber/3688964-kimlik-suresi-dolanlar-nufus-mudurluklerine-kostu-2027de-gecersiz-olacak",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/guncel/haber/3689409-erdogandan-erzurumdaki-feci-kaza-sonrasi-taziye-mesaji",
    "https://www.haber7.com/izmir/3689397-izmirde-750-bin-tllik-hesap-kabusu-musteriyi-kacirdilar",
    "https://www.haber7.com/otomobil/haber/3689410-bombayi-patlatti-surpriz-araba-geliyor-ortunun-altinda-saklaniyor",
-   "https://www.haber7.com/guncel/haber/3689409-erdogandan-erzurumdaki-feci-kaza-sonrasi-aciklama"
+   "https://www.haber7.com/guncel/haber/3689409-erdogandan-erzurumdaki-feci-kaza-sonrasi-aciklama",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689411-yeni-tunel-ile-yol-7-kilometre-kisaliyor-seyahat-suresi-32-dakikadan-12-dakikaya-dusecek",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689412-istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi",
+   "https://www.haber7.com/antalya/3689413-antalyada-14-yil-once-bulunun-cesedin-kimligi-tespit-edildi",
+   "https://www.haber7.com/guncel/haber/3689414-turkiyenin-celik-yumrugu-buyuyor-iste-altayin-seri-uretim-hattindan-yeni-goruntuler"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/harry-potter-dizisinin-yayin-tarihi-ve-saati-belli-oldu-hbo-max-te-ne-zaman-baslayacak-130100608095",
    "https://www.mynet.com/magazin/evinin-guvenligine-kadar-geldiler-danla-bilic-e-not-birakan-kisi-ortaya-cikti-130100608101",
    "https://www.mynet.com/magazin/rihanna-dan-victoria-s-secret-itirafi-reddedilince-1-milyar-dolarlik-marka-kurdu-130100608104",
    "https://www.mynet.com/magazin/50-milyonluk-zina-davasi-aydin-erdem-ve-dolunay-soysert-in-otel-kayitlari-ortaya-cikti-130100608107",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/bu-aksam-hangi-kanalda-hangi-yilbasi-programi-var-31-aralik-2026-tv-yayin-akisi-130100610135",
    "https://www.mynet.com/magazin/engin-akyurek-ekrana-donuyor-daha-baslamadan-ertelendi-130100610141",
    "https://www.mynet.com/magazin/harry-potter-hayranlarinin-gozunden-kacmadi-hagrid-sahnesinde-hamburger-hatasi-130100610144",
-   "https://www.mynet.com/magazin/2026-da-en-cok-izlenen-diziler-belli-oldu-uzak-sehir-tasacak-bu-deniz-ve-susuz-yaz-130100610138"
+   "https://www.mynet.com/magazin/2026-da-en-cok-izlenen-diziler-belli-oldu-uzak-sehir-tasacak-bu-deniz-ve-susuz-yaz-130100610138",
+   "https://www.mynet.com/magazin/melisa-dongel-ekrana-donuyor-evlat-dizisiyle-anlasti-130100610150"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261224/canakkale-bogazinda-tekne-suruklendi-2-kisi-kurtarildi-1111235132.html",
@@ -2962,7 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "galatasarayda 2027nin ilk imzası iç transferde atılıyor okan buruk çok sevinecek",
   "gece yarısı denizde can pazarı teknedeki 2 kişi kurtarıldı",
   "grip bu yıl erken vurdu süper k yeni bir virüs mü aşılar etkili mi",
   "harry potter 3 bölüm yayın tarihi belli oldu 10 günlük ara sonrası 4 ocak 2027de",
@@ -4461,6 +4460,7 @@
   "erdoğandan erzurumdaki feci kaza sonrası açıklama",
   "antalyada 14 yıl önce bulunun cesedin kimliği tespit edildi",
   "türkiyenin çelik yumruğu büyüyor işte altayın seri üretim hattından yeni görüntüler",
-  "altın ve gümüşte 2026 tarihi zirvelerden sert düşüşlere bir yılda neler yaşandı"
+  "altın ve gümüşte 2026 tarihi zirvelerden sert düşüşlere bir yılda neler yaşandı",
+  "melisa döngel ekrana dönüyor evlat dizisiyle anlaştı"
  ]
 }
