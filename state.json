@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3688650-istanbul-anadolu-54-asliye-ceza-mahkemesi-hakimligi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689048-bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak",
    "https://www.haber7.com/guncel/haber/3689047-burhanettin-durandan-avrupaya-gumruk-birligi-resti-karsilik-veririz",
    "https://www.haber7.com/guncel/haber/3689049-evine-gelen-kiracisini-tabancayla-oldurdu",
    "https://www.haber7.com/guncel/haber/3689047-burhanettin-durandan-avrupaya-rest-karsilik-veririz",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/saglik/haber/3689482-nadir-vaka-doktorlari-bile-soke-etti-mesanesinden-50-tas-cikti-boyutlari-dikkat-cekti",
    "https://www.haber7.com/mugla/3689482-nadir-vaka-doktorlari-bile-soke-etti-mesanesinden-50-tas-cikti-boyutlari-dikkat-cekti",
    "https://ekonomi.haber7.com/ekonomi/haber/3689483-yurt-disinda-yerlesiklerin-hisse-senedi-dibs-ve-ost-stoku",
-   "https://spor.haber7.com/basketbol/haber/3689484-omer-faruk-yurtseven-yunan-ekibine-imza-atti"
+   "https://spor.haber7.com/basketbol/haber/3689484-omer-faruk-yurtseven-yunan-ekibine-imza-atti",
+   "https://spor.haber7.com/spor/haber/3689456-dunyanin-en-degerli-20-futbolcusu-aciklandi-arda-guler-dev-yildizlari-geride-birakti",
+   "https://www.haber7.com/3sayfa/haber/3689486-istanbul-havalimani-ipsala-ve-esenderede-uyusturucu-operasyonu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yaprak-dokumu-nun-hayriye-si-son-haliyle-gundem-oldu-bambaska-biri-gibi-130100610174"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/arastirma-ortaya-koydu-oturma-sekliniz-demans-riskini-azaltabilir-1111241068.html",
    "https://anlatilaninotesi.com.tr/20261224/bakan-bayraktar-akkuyu-ngsden-ilk-elektrik-2027de-1111241609.html",
    "https://anlatilaninotesi.com.tr/20261224/pakistanda-cenaze-torenine-bombali-saldiri-en-az-27-kisi-hayatini-kaybetti-37-yarali-1111241416.html",
    "https://anlatilaninotesi.com.tr/20261224/robotik-cerrahide-yeni-donem-ameliyatlara-uzaktan-mudahale-mumkun-1111241853.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/turkiye-turizminde-2026nin-bilancosu-en-cok-turist-rusyadan-1111441200.html",
    "https://anlatilaninotesi.com.tr/20261231/area-arastirma-ak-partinin-10-yilda-20-puanlik-oy-kaybi-var-ancak-hala-muhafazakr-secmenin-en-guclu-1111442584.html",
    "https://anlatilaninotesi.com.tr/20261231/erdogan-2026-yilinda-9-ulkeye-11-yurt-disi-ziyareti-gerceklestirdi-1111443110.html",
-   "https://anlatilaninotesi.com.tr/20261231/turkiyenin-11-aylik-ihracati-2614-milyar-dolara-ulasti-otomotiv-zirvedeki-yerini-korudu-1111443578.html"
+   "https://anlatilaninotesi.com.tr/20261231/turkiyenin-11-aylik-ihracati-2614-milyar-dolara-ulasti-otomotiv-zirvedeki-yerini-korudu-1111443578.html",
+   "https://anlatilaninotesi.com.tr/20261231/rusyanin-dogusu-2027ye-merhaba-dedi-putinden-kutlama-mesaji-1111443793.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2963,10 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "daha 17 31 bölüm özeti leyladan arasa kıskançlık uyarısı",
-  "pezeşkiyan füze ve iha üretiminin 24 saat sürmesi için düzenleme yapıldı",
-  "trafikte aracından inip başka sürücüyle tartışan iki kişiye 360 bin lira ceza",
-  "lavrov rusya batı ile diyalogdan vazgeçmiyor",
   "izmirde yarısı bizden kampanyası başlıyor destek tutarları belli oldu",
   "hakan çalhanoğlu imzayı atıyor",
   "ekonomi koordinasyon kurulu yarın toplanacak son gelişmeler masaya yatırılacak",
@@ -4462,6 +4458,10 @@
   "yaprak dökümünün hayriyesi son haliyle gündem oldu bambaşka biri gibi",
   "nadir vaka doktorları bile şoke etti mesanesinden 50 taş çıktı boyutları dikkat çekti",
   "yurt dışında yerleşiklerin hisse senedi dibs ve öst stoku",
-  "ömer faruk yurtseven yunan ekibine imza attı"
+  "ömer faruk yurtseven yunan ekibine imza attı",
+  "istanbul havalimanı ipsala ve esenderede uyuşturucu operasyonu",
+  "filistinden sıfır atıka emine erdoğanın 2026daki küresel diplomasi trafiği",
+  "ibana para transferi yaparken bunları sakın yazmayın bedeli ağır oluyor",
+  "rusyanın doğusu 2027ye merhaba dedi putinden kutlama mesajı"
  ]
 }
