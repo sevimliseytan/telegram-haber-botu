@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3688948-hollandada-korkutan-kaza-bariyeri-asan-otobus-4-metre-asagi-dustu",
    "https://www.haber7.com/dunya/haber/3688949-luladan-abdye-sert-tepki-bmgk-acil-toplansin",
    "https://www.haber7.com/3sayfa/haber/3688950-kirklarelide-ele-gecirilen-14-ton-sakatat-imha-edildi",
    "https://www.haber7.com/guncel/haber/3688951-danistay-kararini-verdi-sahap-kavcioglunun-sorusturma-izni-kesinlesti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/trabzonspor/haber/3689401-thomas-reisten-mohamed-salah-itirafi-ondan-ogreniyorum",
    "https://www.haber7.com/dunya/haber/3689400-trumptan-cin-karari-2042ye-kadar-yasaklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri",
-   "https://www.haber7.com/guncel/haber/3689403-bayraktar-akinci-tolun-f-ile-hedefe-tam-isabet-sagladi"
+   "https://www.haber7.com/guncel/haber/3689403-bayraktar-akinci-tolun-f-ile-hedefe-tam-isabet-sagladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689404-bitcoin-yilin-son-gununde-gaza-basti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/harry-potter-hayranlarinin-gozunden-kacmadi-hagrid-sahnesinde-hamburger-hatasi-130100610144"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/resmi-gazetede-yayinlandi-ikinci-cocuk-icin-dogum-yardimina-iki-asamali-zam-geldi-1111233532.html",
    "https://anlatilaninotesi.com.tr/20261224/bag-kur-ve-gss-borcu-olanlar-2027de-nerede-tedavi-olabilecek-1111233999.html",
    "https://anlatilaninotesi.com.tr/20261224/sam-altmandan-yapay-zekaya-sinir-koyacak-federal-kurum-onerisi-1111234384.html",
    "https://anlatilaninotesi.com.tr/20261224/td-securities-uc-kosul-siraladi-ons-altin-5-bin-dolari-asar-mi--1111234695.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/bakanlik-duyurdu-100-ve-uzeri-calisani-bulunan-is-yerlerinde-artik-zorunlu-1111427965.html",
    "https://anlatilaninotesi.com.tr/20261231/ay-yolculugundan-bilge-kaganin-izine-2026da-bilim-teknoloji-ve-arkeoloji-dunyasinda-neler-yasandi-1111403719.html",
    "https://anlatilaninotesi.com.tr/20261231/turkiyede-39-yildir-kagit-helva-uretiyordu-dev-sirket-iflas-etti-1111430698.html",
-   "https://anlatilaninotesi.com.tr/20261231/borsa-istanbulda-rekorlardan-sert-dususlere-piyasalari-sarsan-bir-yil-1111415136.html"
+   "https://anlatilaninotesi.com.tr/20261231/borsa-istanbulda-rekorlardan-sert-dususlere-piyasalari-sarsan-bir-yil-1111415136.html",
+   "https://anlatilaninotesi.com.tr/20261231/2026-yapay-zekanin-bankalari-ve-devletleri-alarma-gecirdigi-bir-yil-oldu--1111401859.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,8 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "nasa paylaştı binler akın etti dünyanın en iyileri arasındaki türk köyünün son hali",
-  "erzurumda doğada sürpriz donan barajda yunus şeklinde buz ortaya çıktı",
   "pastanede ilginç olay dedektörle gelen müşteri pastalarda altın aradı",
   "fbahçede karar verildi asensionun yerine milli yıldız transferde dikkat çeken detay",
   "dua lipanın sabah alışkanlığı yoğun programında enerjisini böyle koruyor",
@@ -4461,6 +4459,8 @@
   "harry potter hayranlarının gözünden kaçmadı hagrid sahnesinde hamburger hatası",
   "türkiyede 39 yıldır kağıt helva üretiyordu dev şirket iflas etti",
   "bayraktar akinci tolun f ile hedefe tam isabet sağladı",
-  "borsa istanbulda rekorlardan sert düşüşlere piyasaları sarsan bir yıl"
+  "borsa istanbulda rekorlardan sert düşüşlere piyasaları sarsan bir yıl",
+  "bitcoin yılın son gününde gaza bastı",
+  "2026 yapay zekanın bankaları ve devletleri alarma geçirdiği bir yıl oldu"
  ]
 }
