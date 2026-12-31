@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3688999-kolombiya-cumhurbaskani-de-la-espriella-kuba-menseli-ihalara-sorusturma-acti",
-   "https://www.haber7.com/dunya/haber/3688993-abdnin-kuba-saldirisi-guvenlik-kamerasinda-patlama-anlari-saniye-saniye-kaydedildi",
-   "https://www.haber7.com/guncel/haber/3689001-yeni-yila-2-gun-kala-eminonunde-alisveris-yogunlugu",
    "https://www.haber7.com/guncel/haber/3689002-prof-dr-medaim-yanik-yalovada-son-yolculuguna-ugurlandi",
    "https://www.haber7.com/kultur/haber/3689003-gokhan-kelesin-fantazmagorya-sergisi-dijital-cagin-gozetim-ve-yalnizligini-sorguluyor",
    "https://www.haber7.com/guncel/haber/3689004-teslaya-yonelik-sorusturma-genisletildi-milyonlarca-araci-kapsayacak",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/guncel/haber/3689439-turkiyeyi-yasa-bogan-kazadan-ilk-goruntuler-ortaya-cikti",
    "https://www.haber7.com/guncel/haber/3689402-insanligin-olumune-kayitsiz-kalmak-bize-yakismaz-galatanin-sesi-gazzenin-sesi-olacak",
    "https://www.haber7.com/teknoloji/haber/3689440-ozel-egitim-almadi-araba-kullanmayi-da-ogrendiler",
-   "https://spor.haber7.com/besiktas/haber/3689441-pesini-birakmiyorlar-dusan-vlahovice-cok-buyuk-talip"
+   "https://spor.haber7.com/besiktas/haber/3689441-pesini-birakmiyorlar-dusan-vlahovice-cok-buyuk-talip",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689442-2027de-piyasalarin-kaderini-degistirebilecek-12-gelisme",
+   "https://www.haber7.com/teknoloji/haber/3689158-kimse-boyle-bir-yili-beklemiyordu-teknoloji-dunyasinda-12-ayda-buyuk-degisim",
+   "https://www.haber7.com/medya/haber/3689443-bilmezler-ki-kalbimdesinde-atharva-gercegi-acikliyor-nelere-sebep-olacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/ulkeye-doner-donmez-cezaevine-gonderilmisti-unlu-rapci-ati242-izne-cikti-130100610153"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/ekrem-imamogluna-yeni-dava-kisisel-verileri-yayma-iddiasiyla-7-yil-hapsi-istendi-1111237725.html",
    "https://anlatilaninotesi.com.tr/20261224/cia-direktoru-ratcliffeten-trumpin-ekibindeki-isme-tehdit-iddiasi-seni-mahvederim-1111238398.html",
    "https://anlatilaninotesi.com.tr/20261224/iran-hurmuzde-3-tanker-mayina-carpti-abdye-ait-mq-9-dusuruldu-1111238820.html",
    "https://anlatilaninotesi.com.tr/20261224/prof-dr-orhan-sen-geldi-diyerek-uyardi-zemheri-soguklari-basladi-tam-40-gun-surecek-1111239149.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/2026-kripto-icin-ayi-piyasasi-rekor-soygunlar-ve-dibin-dibi-1111436192.html",
    "https://anlatilaninotesi.com.tr/20261231/colani-israilin-istegini-kabul-ederse-suriye-turkiyenin-ekseninden-cikar-1111439406.html",
    "https://anlatilaninotesi.com.tr/20261231/bir-yilda-kac-tarih-yazilir-voleyboldan-futbola-buz-yuzmeden-bilardoya-turk-sporunun-2026-yili-1111396989.html",
-   "https://anlatilaninotesi.com.tr/20261231/msb-s-400lerin-devredildigi-ulke-aciklanmayacak-1111439824.html"
+   "https://anlatilaninotesi.com.tr/20261231/msb-s-400lerin-devredildigi-ulke-aciklanmayacak-1111439824.html",
+   "https://anlatilaninotesi.com.tr/20261231/2026-boyunca-en-cok-izlenen-ve-konusulan-videolar-nelerdi-1111371029.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2962,8 +2962,6 @@
   ]
  },
  "recent_titles": [
-  "kazımcan karataşa süper ligden 3 talip",
-  "1 ocakta başlayacak evde elektrikli aracını şarj edecekler yandı",
   "iran duyurdu hürmüzde 2 petrol tankerinde patlama",
   "yeni partili yöneticilere sert uyarı 10 bin kişiyle gelir o makamlardan indiririm",
   "türkiyede tarih yeniden yazılıyor 32 bin eser gün yüzüne çıkarıldı",
@@ -4461,6 +4459,8 @@
   "msb s400lerin devredildiği ülke açıklanmayacak",
   "peşini bırakmıyorlar dusan vlahovice çok büyük talip",
   "2027de piyasaların kaderini değiştirebilecek 12 gelişme",
-  "kimse böyle bir yılı beklemiyordu teknoloji dünyasında 12 ayda büyük değişim"
+  "kimse böyle bir yılı beklemiyordu teknoloji dünyasında 12 ayda büyük değişim",
+  "bilmezler ki kalbimdesinde atharva gerçeği açıklıyor nelere sebep olacak",
+  "2026 boyunca en çok izlenen ve konuşulan videolar nelerdi"
  ]
 }
