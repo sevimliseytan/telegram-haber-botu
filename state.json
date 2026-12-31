@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689031-gozler-galataya-kilitlendi-ceza-filistin-icin-seslendirdi-sosyal-medyayi-salladi",
-   "https://spor.haber7.com/futbol/haber/3689032-26-yasinda-super-ligin-efsane-takimina-baskan-oldu",
    "https://spor.haber7.com/super-lig/haber/3689033-corum-fkda-sportif-direktorluge-mert-cetin-getirildi",
    "https://spor.haber7.com/basketbol/haber/3689034-turk-telekomdan-avrupada-farkli-galibiyet",
    "https://www.haber7.com/dunya/haber/3689035-bm-kuba-icin-toplandi-3-ulke-trumpa-kazan-kaldirdi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3689469-basaksehirin-isim-sponsoru-degisti",
    "https://www.haber7.com/guncel/haber/3688071-almanak-bir-yilin-hafizasi-2026da-turkiyede-neler-oldu",
    "https://www.haber7.com/guncel/haber/3689470-uludagda-kaynak-kavgasi-kayak-takimlariyla-birbirlerine-girdiler",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689471-bu-meslekleri-yapanlar-dikkat-uzaktan-calisma-tesvikinde-yeni-donem-icin-tarih-verildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689471-bu-meslekleri-yapanlar-dikkat-uzaktan-calisma-tesvikinde-yeni-donem-icin-tarih-verildi",
+   "https://www.haber7.com/guncel/haber/3689470-uludagda-kaynak-kavgasi-kayak-takimlariyla-birbirlerine-saldirdilar",
+   "https://www.haber7.com/3sayfa/haber/3689472-bakan-ciftciden-erzurumdaki-faciya-iliskin-flas-aciklamalar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/ilyas-ilbey-mustakbel-damadi-sayesinde-hayata-tutundu-hastaneden-ilk-fotograf-130100608131",
    "https://www.mynet.com/magazin/arzum-onan-ile-orkan-ozkan-neden-ayrildi-ayriligin-perde-arkasini-ilk-kez-anlatti-130100608134",
    "https://www.mynet.com/magazin/emma-corrin-ozel-tasarim-chanel-elbisesi-dikkat-cekti-her-detayi-iddiali-130100608137",
    "https://www.mynet.com/magazin/kizilcik-serbeti-149-bolum-3-fragman-izle-opusme-sahnesi-tt-oldu-130100608140",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/esra-erol-bugun-var-mi-yok-mu-esra-erol-yilbasinda-yayinlanacak-mi-130100610159",
    "https://www.mynet.com/magazin/muge-anli-1-ocak-ta-var-mi-muge-anli-ile-tatli-sert-yilbasinda-yayinlanacak-mi-130100610156",
    "https://www.mynet.com/magazin/serenay-sarikaya-formunu-nasil-koruyor-listesinde-badem-yumurta-ve-zeytin-one-cikiyor-130100610162",
-   "https://www.mynet.com/magazin/cemre-uyanik-serhat-akin-ile-tanisma-donemini-anlatti-bana-gelinlik-giydirdiler-130100610165"
+   "https://www.mynet.com/magazin/cemre-uyanik-serhat-akin-ile-tanisma-donemini-anlatti-bana-gelinlik-giydirdiler-130100610165",
+   "https://www.mynet.com/magazin/fatih-portakal-2027-ye-ilk-giren-turk-olmak-icin-kiribati-ye-gitti-130100610171"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261224/arastirma-ortaya-koydu-oturma-sekliniz-demans-riskini-azaltabilir-1111241068.html",
@@ -2963,8 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "yoğun kar yağışı burdurantalya kara yolu ulaşıma kapandı",
-  "hristodulidisten bmye alçak mektup türk askerini hedef aldı",
   "orkun kökçü her 2 maçta 1 kez sarı kart gördü",
   "sırbistan erken cumhurbaşkanı seçimi için sandık başında vucicin partisi boykot ediyor",
   "herkesin beklediği otomobil togg t6x ne zaman çıkacak ne kadar olacak",
@@ -4462,6 +4460,8 @@
   "uludağda kaynak kavgası kayak takımlarıyla birbirlerine girdiler",
   "türkiyenin 11 aylık ihracatı 2614 milyar dolara ulaştı otomotiv zirvedeki yerini korudu",
   "bu meslekleri yapanlar dikkat uzaktan çalışma teşvikinde yeni dönem için tarih verildi",
-  "başkan sami güleçyüzden yeni yıl kutlama mesajı"
+  "başkan sami güleçyüzden yeni yıl kutlama mesajı",
+  "bakan çiftçiden erzurumdaki faciya ilişkin flaş açıklamalar",
+  "fatih portakal 2027ye ilk giren türk olmak için kiribatiye gitti"
  ]
 }
