@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689125-zonguldakta-maden-ocaginda-gocuk-aci-haber-geldi",
-   "https://www.haber7.com/siyaset/haber/3689061-bahceliden-tarihi-cagri-artik-vakti-geldi-diyerek-duyurdu",
    "https://ekonomi.haber7.com/ekonomi/haber/3689126-borsa-istanbulda-yilbasi-tatili-nedeniyle-takas-takvimi-degisti",
    "https://www.haber7.com/guncel/haber/3689129-msbden-son-dakika-s-400-aciklamasi-ulkemizden-ayrildi",
    "https://www.haber7.com/guncel/haber/3689118-bakan-gurlekten-son-dakika-diploma-aciklamasi-ekrem-imamoglunun-basvurusu-yok",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/memur/haber/3689120-memur-maaslarinda-yeni-ocak-hesabi-12-meslek-icin-zamli-tablo-ortaya-cikti",
    "https://spor.haber7.com/spor/haber/3689549-bakan-bak-tarihi-rakami-duyurdu-tam-7-bin-27-madalya-kazandik",
    "https://ekonomi.haber7.com/ekonomi/haber/3689550-bakan-bolat-2027-ticaretin-yuzyili-hedefine-yaklastigimiz-yil-olacak",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689551-yilin-son-gununde-mujde-geldi-gabarda-tum-zamanlarin-rekoru-kirildi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689551-yilin-son-gununde-mujde-geldi-gabarda-tum-zamanlarin-rekoru-kirildi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689551-son-dakika-yilin-son-gununde-mujde-geldi-gabarda-tum-zamanlarin-rekoru-kirildi",
+   "https://www.haber7.com/guncel/haber/3689552-genel-mudur-abdulkadir-caydan-yeni-yil-mesaji"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2963,7 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "aydında feci olay trenin altında kalan genç kadın hayatını kaybetti",
   "galatasarayfenerbahçe derbisinde büyük olaylar maç tatil edildi",
   "meteorolojiden 3 uyarı birden kuvvetli yağış yoğun kar ve fırtına geliyor",
   "kerem aktürkoğlundan mert hakan yandaşa duygusal veda",
@@ -4462,6 +4461,7 @@
   "bakan bak tarihi rakamı duyurdu tam 7 bin 27 madalya kazandık",
   "2027de yeni ücretler yürürlüğe giriyor yurt dışına çıkış harcı bin 590 tl oldu",
   "bakan bolat 2027 ticaretin yüzyılı hedefine yaklaştığımız yıl olacak",
-  "yılın son gününde müjde geldi gabarda tüm zamanların rekoru kırıldı"
+  "yılın son gününde müjde geldi gabarda tüm zamanların rekoru kırıldı",
+  "genel müdür abdulkadir çaydan yeni yıl mesajı"
  ]
 }
