@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689121-konya-icin-dikkat-ceken-deprem-uyarisi-dogrudan-etkilenecek",
    "https://www.haber7.com/guncel/haber/3689123-ispartada-rusvet-sorusturmasi-8i-beyin-cerrahi-9-supheli-tutuklandi",
    "https://spor.haber7.com/basketbol/haber/3689124-alperen-sengunun-28-sayisi-houston-rocketse-yetmedi",
    "https://www.haber7.com/guncel/haber/3689125-zonguldakta-maden-ocaginda-gocuk-aci-haber-geldi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689547-son-dakika-2027-yurt-disina-cikis-harci-belli-oldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3689548-son-dakika-2027-mtv-ucretleri-belli-oldu",
    "https://www.haber7.com/guncel/haber/3689537-israilin-suriyeye-yonelik-saldirilarina-pes-pese-sert-kinamalar-geldi",
-   "https://www.haber7.com/memur/haber/3689120-memur-maaslarinda-yeni-ocak-hesabi-12-meslek-icin-zamli-tablo-ortaya-cikti"
+   "https://www.haber7.com/memur/haber/3689120-memur-maaslarinda-yeni-ocak-hesabi-12-meslek-icin-zamli-tablo-ortaya-cikti",
+   "https://spor.haber7.com/spor/haber/3689549-bakan-bak-tarihi-rakami-duyurdu-tam-7-bin-27-madalya-kazandik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/hande-erc-el-in-son-pozlarina-begeni-yagdi-her-hali-baska-guzel-130100610180"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/devletleri-istihbarat-orgutleri-yonetiyor-koro-halinde-savas-istiyorlar-1111243451.html",
    "https://anlatilaninotesi.com.tr/20261224/saglik-bakanligindan-salgin-aciklamasi-solunum-yolu-enfeksiyonlari-neden-artti-1111244014.html",
    "https://anlatilaninotesi.com.tr/20261224/suudi-arabistanda-erken-uyari-sistemi-alarm-verdi-husiler-aramco-tesisini-hedef-aldik-1111244375.html",
    "https://anlatilaninotesi.com.tr/20261224/vatan-partisi-genel-sekreteri-bursali-ukrayna-bati-emperyalizminin-ve-natonun-uzun-yillardir-1111243263.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20261231/konut-arsa-ve-is-yeri-satislarinda-yeni-donem-1111443894.html",
    "https://anlatilaninotesi.com.tr/20261231/trump-dogu-akdeniz-yasasini-imzaladi-dort-ortak-ulke-sayildi-turkiye-listede-yok-1111444703.html",
    "https://anlatilaninotesi.com.tr/20261231/erhan-ustadan-savcilara-cagri-sahap-kavciogluna-bu-31-soruyu-sorun-1111445186.html",
-   "https://anlatilaninotesi.com.tr/20261231/turkiyede-her-uc-cocuktan-biri-yoksulluk-ve-sosyal-dislanma-riski-altinda-1111445639.html"
+   "https://anlatilaninotesi.com.tr/20261231/turkiyede-her-uc-cocuktan-biri-yoksulluk-ve-sosyal-dislanma-riski-altinda-1111445639.html",
+   "https://anlatilaninotesi.com.tr/20261231/2027de-yeni-ucretler-yururluge-giriyor-yurt-disina-cikis-harci-bin-590-tl-oldu-1111445833.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2963,8 +2963,6 @@
   ]
  },
  "recent_titles": [
-  "iznikte kamyonet şarampole uçtu yaralı var",
-  "apartman dairesinde korkunç saldırı okul müdür yardımcısı öldürüldü",
   "kadınlar basketbol türkiye kupası final maçı olaylar nedeniyle durdu",
   "istanbul üniversitesi materyal ücreti 5 yılda 14 kat zamlandı tüfenin iki katı reel artış",
   "aydında feci olay trenin altında kalan genç kadın hayatını kaybetti",
@@ -4462,6 +4460,8 @@
   "son dakika 2027 yurt dışına çıkış harcı belli oldu",
   "son dakika 2027 mtv ücretleri belli oldu",
   "türkiyede her üç çocuktan biri yoksulluk ve sosyal dışlanma riski altında",
-  "israilin suriyeye yönelik saldırılarına peş peşe sert kınamalar geldi"
+  "israilin suriyeye yönelik saldırılarına peş peşe sert kınamalar geldi",
+  "bakan bak tarihi rakamı duyurdu tam 7 bin 27 madalya kazandık",
+  "2027de yeni ücretler yürürlüğe giriyor yurt dışına çıkış harcı bin 590 tl oldu"
  ]
 }
