@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/otomobil/haber/3688104-sevilen-arabalar-tarih-oluyor-bir-donem-bitiyor-artik-kaldiriliyor",
    "https://www.haber7.com/guncel/haber/3689187-imamoglu-davasinda-yeni-karar-36-sanik-tutuklu-kalacak",
    "https://www.haber7.com/guncel/haber/3689188-yerin-altindan-alevler-yukseldi-sokak-ortasinda-korkutan-manzara",
    "https://www.haber7.com/guncel/haber/3689188-yerin-altindan-alevler-yukseldi-sokak-ulasima-kapatildi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689617-muglada-190-milyonluk-ihale-mercek-altinda-sartnameden-cikanlar-sasirtti",
    "https://ekonomi.haber7.com/ekonomi/haber/3689618-abd-ile-kanada-arasinda-vergi-savasi-buyuyor-trumptan-yeni-hamle",
    "https://www.haber7.com/guncel/haber/3689619-unlu-isimler-sinan-akcil-semicenk-gorkem-sevindikten-mesaj-mujde-bekliyoruz",
-   "https://www.haber7.com/guncel/haber/3689620-istanbulda-tarihi-bulusma-on-binler-yollara-dokuldu-filistin-icin-tek-yurek"
+   "https://www.haber7.com/guncel/haber/3689620-istanbulda-tarihi-bulusma-on-binler-yollara-dokuldu-filistin-icin-tek-yurek",
+   "https://www.haber7.com/dunya/haber/3689621-peruda-sel-sularina-kapilan-minibus-suruklendi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/susuz-yaz-2-bolum-fragmani-izle-hasan-dan-ahlaksiz-teklif-130100608149",
    "https://www.mynet.com/magazin/alti-ustu-istanbul-un-yildizi-elcin-zehra-irem-aska-geldi-sevgilisinin-dogum-gununu-kutladi-130100608155",
    "https://www.mynet.com/magazin/susuz-yaz-ilk-bolumuyle-konusuldu-reyting-birincisi-oldu-130100608086",
    "https://www.mynet.com/magazin/arnold-schwarzenegger-in-oglu-christopher-113-kilo-vererek-bambaska-biri-oldu-130100608158",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/devrim-ozkan-o-ses-turkiye-ye-damga-vurdu-saci-makyaji-ve-sesi-tam-not-aldi-130100610186",
    "https://www.mynet.com/magazin/antep-gelini-1-bolum-1-tanitim-izle-bu-dizi-tutar-130100610195",
    "https://www.mynet.com/magazin/irem-derici-yasadigi-zorlu-sureci-anlatti-hastayi-kaybediyoruz-dediklerini-duydum-130100610198",
-   "https://www.mynet.com/magazin/kizilcik-serbeti-bu-aksam-var-mi-yok-mu-kizilcik-serbeti-153-yeni-bolum-ne-zaman-130100610204"
+   "https://www.mynet.com/magazin/kizilcik-serbeti-bu-aksam-var-mi-yok-mu-kizilcik-serbeti-153-yeni-bolum-ne-zaman-130100610204",
+   "https://www.mynet.com/magazin/unlu-isimler-filistin-ve-gazze-icin-yurudu-semicenk-gorkem-sevindik-ve-asli-hunel-de-oradaydi-130100610210"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261224/otel-insaatindaki-iskele-coktu-2-isci-hayatini-kaybetti-1111245171.html",
@@ -2966,9 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "avmlerde cuma namazı kararı bakanlık duyurdu denetlenecek para cezası uygulanacak",
-  "trumptan yeni hazırlık bir ülkeyle para transferi yasaklanıyor",
-  "benzin ve motorinde 90 tl alarmı 4 büyük şehirde güncel fiyatlar belli oldu",
   "brent petrolün varili 9088 dolardan işlem görüyor",
   "çanakkalenin bayramiçli evladı akif bir milletin istiklâlini destanlaştırdı",
   "göçmen botunda doğum yapan kadın ve bebeği ölü bulundu",
@@ -4465,6 +4462,9 @@
   "muğlada 190 milyonluk ihale mercek altında şartnameden çıkanlar şaşırttı",
   "abd ile kanada arasında vergi savaşı büyüyor trumptan yeni hamle",
   "ünlü isimler sinan akçıl semicenk görkem sevindikten mesaj müjde bekliyoruz",
-  "istanbulda tarihi buluşma on binler yollara döküldü filistin için tek yürek"
+  "istanbulda tarihi buluşma on binler yollara döküldü filistin için tek yürek",
+  "peruda sel sularına kapılan minibüs sürüklendi",
+  "yeni saldırı dalgası kapıda mı washingtondan vatandaşlarına küba uyarısı",
+  "ünlü isimler filistin ve gazze için yürüdü semicenk görkem sevindik ve aslı hünel de oradaydı"
  ]
 }
