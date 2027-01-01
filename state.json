@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3688943-bozdogan-2-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3688941-saray-sulh-hukuk-mahkemesi-satis-memurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3688937-eregli-2-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3688936-ankara-5-fikri-ve-sinai-haklar-hukuk-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689774-mehmet-gormezden-hucurat-suresi-vurgusu-kardeslik-hukuku-icin-her-hafta-okunmali",
    "https://www.haber7.com/yasam/haber/3689775-turkiye-nasayi-gecti-dunyaya-damga-vuran-tarihi-kesif-zirveye-yerlesti",
    "https://www.haber7.com/dunya/haber/3689776-abdyi-soke-eden-siber-saldiri-5-eyalette-olaganustu-hal-ilan-edildi",
-   "https://spor.haber7.com/besiktas/haber/3689777-ayrilik-an-meselesi-vaclav-cerny-almanya-yolcusu"
+   "https://spor.haber7.com/besiktas/haber/3689777-ayrilik-an-meselesi-vaclav-cerny-almanya-yolcusu",
+   "https://www.haber7.com/guncel/haber/3689778-moraran-1-aylik-bebegi-telefonla-kurtardi-112-gorevlisinin-saniyelerle-yarisi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/demet-o-zdemir-yeni-yil-karelerini-paylasti-oh-be-2027-130100610237"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/hazine-ve-maliye-bakani-simsek-emeklilerin-durumunu-iyilestirecegiz-1111250640.html",
    "https://anlatilaninotesi.com.tr/20261224/kredi-karti-limitlerinde-yeni-donem-mevcut-uygulama-sona-erdi-dogrulama-sistemi-kurulacak-1111251490.html",
    "https://anlatilaninotesi.com.tr/20261224/bakan-bayraktar-trumpla-g20de-yaptigi-gorusmenin-detaylarini-anlatti-1111251645.html",
    "https://anlatilaninotesi.com.tr/20261224/besiktas-eskisehirsporu-5-0-maglup-ederek-tur-atladi-1111252130.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/eisenkot-doneminin-en-yuksek-bilancosu-gazzede-yeni-yilin-ilk-gununde-en-az-19-kisi-oldu-1111463364.html",
    "https://anlatilaninotesi.com.tr/20270101/tavuk-ureticileri-uretimi-durdurmustu-bakanliktan-ilk-aciklama-1111463560.html",
    "https://anlatilaninotesi.com.tr/20270101/musteri-verilerinin-calindigi-iddia-edildi-unlu-bankadan-aciklama-geldi-1111463674.html",
-   "https://anlatilaninotesi.com.tr/20270101/eisenkottan-irana-olasi-saldiri-mesaji-kararlarimizi-sagduyuyla-alacagiz-1111463911.html"
+   "https://anlatilaninotesi.com.tr/20270101/eisenkottan-irana-olasi-saldiri-mesaji-kararlarimizi-sagduyuyla-alacagiz-1111463911.html",
+   "https://anlatilaninotesi.com.tr/20270101/irlandali-boksor-davasinda-karar-esnafa-92-bin-lira-tazminat-cezasi-1111464122.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2966,8 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "3 araç birbirine girdi 1i ağır 3 yaralı",
-  "küba krizi petrol piyasasını alarma geçirdi brent petrolde 90 dolar eşiği aşıldı",
   "kktcde hava sahası ihlali krizi lefkoşadan bmye net mesaj",
   "ak partide myk toplandı",
   "fenerbahçenin evinde rakibi panathinaikos",
@@ -4465,6 +4463,8 @@
   "türkiye nasayı geçti dünyaya damga vuran tarihi keşif zirveye yerleşti",
   "abdyi şoke eden siber saldırı 5 eyalette olağanüstü hal ilan edildi",
   "ayrılık an meselesi vaclav cerny almanya yolcusu",
-  "eisenkottan irana olası saldırı mesajı kararlarımızı sağduyuyla alacağız"
+  "eisenkottan irana olası saldırı mesajı kararlarımızı sağduyuyla alacağız",
+  "moraran 1 aylık bebeği telefonla kurtardı 112 görevlisinin saniyelerle yarışı",
+  "irlandalı boksör davasında karar esnafa 92 bin lira tazminat cezası"
  ]
 }
