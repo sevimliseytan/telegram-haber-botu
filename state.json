@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689325-sifir-atik-kadin-elcileri-programina-81-ilden-1242-basvuru",
    "https://www.haber7.com/guncel/haber/3689326-zihinsel-engelli-kisiyi-olduren-muhtar-tutuklandi",
    "https://www.haber7.com/guncel/haber/3689327-bilal-erdogandan-genc-nesillere-kulturel-miras-mesaji",
    "https://www.haber7.com/guncel/haber/3689328-karstan-kahreden-haber-cenaze-donusu-facia-3-vatandas-oldu-yaralilar-var",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/futbol/haber/3689781-son-macinda-psgye-karsi-final-oynamisti-24-yasindaki-futbolcu-hayatini-kaybetti",
    "https://www.haber7.com/yerel-secim/haber/3689782-konyada-rayli-sistem-atagi-ag-dort-katina-cikiyor-test-surusleri-2027de",
    "https://www.haber7.com/dunya/haber/3689783-ingiltereden-beklenmedik-iran-karari-vatandaslara-son-dakika-uyarisi",
-   "https://spor.haber7.com/spor/haber/3689784-dunyanin-en-iyi-10-takimi-aciklandi-milli-takimimiz-da-listede"
+   "https://spor.haber7.com/spor/haber/3689784-dunyanin-en-iyi-10-takimi-aciklandi-milli-takimimiz-da-listede",
+   "https://www.haber7.com/teknoloji/haber/3689785-mujdat-gokceden-yapay-zeka-uyarisi-asil-mesele-kimin-nerede-dur-diyecegi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/demet-o-zdemir-yeni-yil-karelerini-paylasti-oh-be-2027-130100610237"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/bakan-bayraktar-trumpla-g20de-yaptigi-gorusmenin-detaylarini-anlatti-1111251645.html",
    "https://anlatilaninotesi.com.tr/20261224/besiktas-eskisehirsporu-5-0-maglup-ederek-tur-atladi-1111252130.html",
    "https://anlatilaninotesi.com.tr/20261224/galatasaraydan-osimhen-ve-rafael-leao-aciklamasi-1111252286.html",
    "https://anlatilaninotesi.com.tr/20261224/musktan-starlink-tartismasinda-sert-cikis-sivil-sistemler-saldiri-icin-tasarlanmadi-1111252457.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/musteri-verilerinin-calindigi-iddia-edildi-unlu-bankadan-aciklama-geldi-1111463674.html",
    "https://anlatilaninotesi.com.tr/20270101/eisenkottan-irana-olasi-saldiri-mesaji-kararlarimizi-sagduyuyla-alacagiz-1111463911.html",
    "https://anlatilaninotesi.com.tr/20270101/irlandali-boksor-davasinda-karar-esnafa-92-bin-lira-tazminat-cezasi-1111464122.html",
-   "https://anlatilaninotesi.com.tr/20270101/fatma-betul-sayan-kayanin-avmye-gittigi-yonundeki-iddia-bassavciliktan-aciklama-1111464289.html"
+   "https://anlatilaninotesi.com.tr/20270101/fatma-betul-sayan-kayanin-avmye-gittigi-yonundeki-iddia-bassavciliktan-aciklama-1111464289.html",
+   "https://anlatilaninotesi.com.tr/20270101/acun-ilicalinin-hull-citysinde-kayip-futbolcu-krizi-nerede-oldugunu-bilmiyorum-1111464639.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2966,10 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "bakan işıkhan duyurdu işkur programlarındaki günlük ödeme yüzde 30 arttı",
-  "bakan memişloğlu tarih verdi türkiyenin sağlık gücüne gökbey takviyesi",
-  "son dakika ak parti sözcüsü çelikten abdnin kübaya saldırısına dair açıklama",
-  "vanda 13 noktada bin 625 depremzede misafir ediliyor",
   "thyden avantajlı bilet kampanyası",
   "putin ficonun rusya ziyareti avrupa ile ilişkilerin yeniden tesis edilmesine zemin hazırlayabilir",
   "mısırdan açıklama türkiye suudi arabistan ve pakistanla anlaştık",
@@ -4465,6 +4461,10 @@
   "konyada raylı sistem atağı ağ dört katına çıkıyor test sürüşleri 2027de",
   "fatma betül sayan kayanın avmye gittiği yönündeki iddia başsavcılıktan açıklama",
   "ingiltereden beklenmedik iran kararı vatandaşlara son dakika uyarısı",
-  "dünyanın en iyi 10 takımı açıklandı milli takımımız da listede"
+  "dünyanın en iyi 10 takımı açıklandı milli takımımız da listede",
+  "müjdat gökçeden yapay zekâ uyarısı asıl mesele kimin nerede dur diyeceği",
+  "israilin gazzeye düzenlediği saldırılarda 20 kişi hayatını kaybetti",
+  "minibüsün bagajından 400 kilo bozuk et çıktı",
+  "acun ilıcalının hull citysinde kayıp futbolcu krizi nerede olduğunu bilmiyorum"
  ]
 }
