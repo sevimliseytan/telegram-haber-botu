@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3689341-ordudaki-magarada-kritik-kesif-22-bin-yillik-olabilir",
    "https://www.haber7.com/guncel/haber/3689336-erzurumda-katliam-gibi-kaza-onlarca-olu-ve-yarali-var-olayin-sebebine-iliskin-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3689343-akaryakitta-tabela-degisti-guncel-rakamlar-pompaya-yansidi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689344-saglik-hizmetlerinde-yeni-tarife-hastanelerde-muayene-ucreti-degisti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/futbol/haber/3689799-quaresmadan-dikkat-ceken-cami-ziyareti-paylasimindaki-sozleri-gundem-oldu",
    "https://www.haber7.com/guncel/haber/3689800-gazzede-n-turkiyeye-tesekkur-al-yildizli-bayraklari-enkazlar-arasinda-dalgalandirdilar",
    "https://www.haber7.com/guncel/haber/3689800-gazzeden-turkiyeye-tesekkur-al-yildizli-bayraklari-enkazlar-arasinda-dalgalandirdilar",
-   "https://www.haber7.com/dunya/haber/3689801-micotakisten-istanbulda-skandal-sozler-konstantinopolisten-ilan-etmek-istiyorum"
+   "https://www.haber7.com/dunya/haber/3689801-micotakisten-istanbulda-skandal-sozler-konstantinopolisten-ilan-etmek-istiyorum",
+   "https://www.haber7.com/guncel/haber/3689802-disisleri-bakanligindan-israile-kinama-bu-durum-derhal-son-bulmali"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yilmaz-morgul-e-katarli-hayranindan-altin-taki-hediyesi-130100610240"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/musktan-starlink-tartismasinda-sert-cikis-sivil-sistemler-saldiri-icin-tasarlanmadi-1111252457.html",
    "https://anlatilaninotesi.com.tr/20261224/trumptan-kubaya-askeri-mudahale-aciklamasi-karar-icin-birkac-haftalik-sure-verdi-1111252590.html",
    "https://anlatilaninotesi.com.tr/20261225/diyarbakirdaki-kreste-cocuklara-siddet-iddiasi-bassavciliktan-aciklama-1111252807.html",
    "https://anlatilaninotesi.com.tr/20261225/piyasaya-surulmeye-hazir-16-bin-sahte-temizlik-ve-kisisel-bakim-urunu-ele-gecirildi-1111252925.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/fatma-betul-sayan-kayanin-avmye-gittigi-yonundeki-iddia-bassavciliktan-aciklama-1111464289.html",
    "https://anlatilaninotesi.com.tr/20270101/acun-ilicalinin-hull-citysinde-kayip-futbolcu-krizi-nerede-oldugunu-bilmiyorum-1111464639.html",
    "https://anlatilaninotesi.com.tr/20270101/ingilterede-yeni-donem-genclere-sigara-satisi-yasaklandi-1111464801.html",
-   "https://anlatilaninotesi.com.tr/20270101/icisleri-bakani-ciftciden-memur-alimina-inceleme-talimati-1111464946.html"
+   "https://anlatilaninotesi.com.tr/20270101/icisleri-bakani-ciftciden-memur-alimina-inceleme-talimati-1111464946.html",
+   "https://anlatilaninotesi.com.tr/20270101/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-1111465273.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2966,10 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "prof dr medaim yanıka veda siyaset ve akademi dünyasından çok sayıda isim katıldı",
-  "yarım kalan derbi bugün tamamlanacak",
-  "rekorlar başarılar hayal kırıklıkları 2026 yılında sporda neler yaşandı",
-  "hürmüzde sıcak saatler 2 petrol tankerinde patlama",
   "zıplayan top faciaya dönüştü 21 aylık bebek toprağa verildi",
   "eisenkottan skandal atama katliam sözcüsü terfi etti hagari artık devlet sözcüsü",
   "trumptan son dakika açıklamalar",
@@ -4465,6 +4461,10 @@
   "trump ve israilden son dakika görüşmesi bomba iran iddiası",
   "quaresmadan dikkat çeken cami ziyareti paylaşımındaki sözleri gündem oldu",
   "gazzede n türkiyeye teşekkür al yıldızlı bayrakları enkazlar arasında dalgalandırdılar",
-  "miçotakisten istanbulda skandal sözler konstantinopolisten ilan etmek istiyorum"
+  "miçotakisten istanbulda skandal sözler konstantinopolisten ilan etmek istiyorum",
+  "dışişleri bakanlığından israile kınama bu durum derhal son bulmalı",
+  "abdullah avcının acı günü babası vefat etti",
+  "israil basınından iran iddiası trumpın kararı öncesi en üst düzey alarm",
+  "galatasaray ve fenerbahçeye 5er maç seyircisiz oynama cezası"
  ]
 }
