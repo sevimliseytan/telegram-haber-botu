@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3688979-horasan-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3688975-istanbul-15-aile-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3688973-esme-1-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3688968-horasan-asliye-hukuk-mahkemesi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689768-tarim-ve-orman-bakanligindan-beyaz-et-arzi-ve-uretim-endiselerine-resmi-aciklama-geldi",
    "https://spor.haber7.com/besiktas/haber/3689769-besiktasta-surpriz-semih-kilicsoy-gelismesi",
    "https://www.haber7.com/guncel/haber/3689770-vanin-bir-ilcesinde-okullar-1-hafta-tatil-edildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689771-turkiyenin-yol-haritasi-2027de-uretim-yapan-kazanacak"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689771-turkiyenin-yol-haritasi-2027de-uretim-yapan-kazanacak",
+   "https://www.haber7.com/guncel/haber/3689772-rize-kultur-ve-sanat-merkezine-ziyaret-emine-erdogandan-kadin-emegine-vurgu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/demet-o-zdemir-yeni-yil-karelerini-paylasti-oh-be-2027-130100610237"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/pentagon-siber-tehditlerle-mucadelede-ozel-sirketlerden-yararlanacak-1111250518.html",
    "https://anlatilaninotesi.com.tr/20261224/suat-kilic-yeniden-refah-partisinden-istifa-etti-1111250674.html",
    "https://anlatilaninotesi.com.tr/20261224/trabzonspor-sebatsporu-4-1-maglup-ederek-son-16-turuna-yukseldi-1111251020.html",
    "https://anlatilaninotesi.com.tr/20261224/hazine-ve-maliye-bakani-simsek-emeklilerin-durumunu-iyilestirecegiz-1111250640.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/bakan-simsek-2026yi-degerlendirdi-2026-zor-bir-yildi-1111462257.html",
    "https://anlatilaninotesi.com.tr/20270101/depremler-yasanmisti-muradiyede-egitime-5-gun-ara-1111462557.html",
    "https://anlatilaninotesi.com.tr/20270101/tuzlada-kacak-silah-imalathanesine-operasyon-1111463011.html",
-   "https://anlatilaninotesi.com.tr/20270101/eisenkot-doneminin-en-yuksek-bilancosu-gazzede-yeni-yilin-ilk-gununde-en-az-19-kisi-oldu-1111463364.html"
+   "https://anlatilaninotesi.com.tr/20270101/eisenkot-doneminin-en-yuksek-bilancosu-gazzede-yeni-yilin-ilk-gununde-en-az-19-kisi-oldu-1111463364.html",
+   "https://anlatilaninotesi.com.tr/20270101/tavuk-ureticileri-uretimi-durdurmustu-bakanliktan-ilk-aciklama-1111463560.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2966,9 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "doğu türkistan gerçekleri abdulahat nur anlattı çinin hedefinde 10 milyon türk var",
-  "çıraklıktan patronluğa kendi fabrikasında üretiyor 4 ülkeye ihraç ediyor",
-  "venezuelalı uzman vazdan küba saldırısına dair yorum abdnin havanada kurabileceği alternatif bir yönetim yok",
   "abdküba krizinin 72 yıllık tarihi bugüne nasıl gelindi",
   "kayserispor yeni hocasını duyurdu 15 yıllık imza attı",
   "gazzede hayatını kaybedenlerin sayısı 75 bine ulaştı",
@@ -4465,6 +4462,9 @@
   "tuzlada kaçak silah imalathanesine operasyon",
   "vanın bir ilçesinde okullar 1 hafta tatil edildi",
   "türkiyenin yol haritası 2027de üretim yapan kazanacak",
-  "eisenkot döneminin en yüksek bilançosu gazzede yeni yılın ilk gününde en az 19 kişi öldü"
+  "eisenkot döneminin en yüksek bilançosu gazzede yeni yılın ilk gününde en az 19 kişi öldü",
+  "rize kültür ve sanat merkezine ziyaret emine erdoğandan kadın emeğine vurgu",
+  "israilden son dakika iran duyurusu yeni lider eisenkot ilan etti alçak suriye kararı",
+  "tavuk üreticileri üretimi durdurmuştu bakanlıktan ilk açıklama"
  ]
 }
