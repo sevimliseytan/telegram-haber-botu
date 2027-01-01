@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689359-tasarruflu-isinmanin-ipuclari-1-derece-bile-fark-yaratiyor",
-   "https://www.haber7.com/bursa/3689352-bursada-sirra-kadem-basti-398-gundur-haber-yok",
-   "https://spor.haber7.com/basketbol/haber/3689353-sampiyonlar-liginde-normal-sezonun-en-iyi-5i-aciklandi-galatasarayin-yildizi-da-var",
    "https://www.haber7.com/guncel/haber/3689355-hanzala-yuzunu-bize-donsun-diye",
    "https://www.haber7.com/guncel/haber/3689354-risk-ve-firsatlar-penceresinden-yeni-yil-manzaralari",
    "https://www.haber7.com/egitim/haber/3689357-sinavlari-ogrencilerin-dogrulari-mi-kazandirir-yoksa-velilerin-dogrulari-mi",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3689804-israil-basinindan-iran-iddiasi-trumpin-karari-oncesi-en-ust-duzey-alarm",
    "https://www.haber7.com/guncel/haber/3689805-tom-barrack-yeni-yil-mesajinda-mevlananin-sozune-yer-verdi",
    "https://www.haber7.com/guncel/haber/3689806-hulusi-akarin-avukatindan-fon-vurgunu-iddialarina-iliskin-aciklama-somut-dayanagi-yok",
-   "https://www.haber7.com/dunya/haber/3689804-israilde-iran-alarmi-itiraf-gibi-aciklama-tek-basimiza-yapma-imkanimiz-yok"
+   "https://www.haber7.com/dunya/haber/3689804-israilde-iran-alarmi-itiraf-gibi-aciklama-tek-basimiza-yapma-imkanimiz-yok",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689714-izmir-22-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/resmi-ilanlar/haber/3689711-alanya-8-asliye-hukuk-mahkemesi-hakimligi",
+   "https://www.haber7.com/guncel/haber/3689808-mahkemelerde-bilirkisi-seciminde-yeni-donem-artik-sistem-otomatik-atayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2962,12 +2962,11 @@
    "https://www.turkiyehaberajansi.com/baskan-sami-gulecyuz-den-yeni-yil-kutlama-mesaji/132113/",
    "https://www.turkiyehaberajansi.com/esenler-kaymakami-suleyman-ozcakici-gucumuz-birligimiz-gelecegimiz-esenler/132114/",
    "https://www.turkiyehaberajansi.com/abdullah-ozdemir-den-2027-mesaji-bolgemizde-hicbir-annenin-gozu-yasli-olmasin/132112/",
-   "https://www.turkiyehaberajansi.com/vali-davut-gul-taksim-de-yilbasi-istanbul-a-yakisir-huzurla-geciyor/132115/"
+   "https://www.turkiyehaberajansi.com/vali-davut-gul-taksim-de-yilbasi-istanbul-a-yakisir-huzurla-geciyor/132115/",
+   "https://www.turkiyehaberajansi.com/grip-vakalari-zirvede-yogun-bakimlar-zorlaniyor-h1n1-ve-maske-uyarisi/132116/"
   ]
  },
  "recent_titles": [
-  "barış alper yılmaz adım adım premier lige menajeri ingiltereye gitti",
-  "rus güçleri hmelnitskiy bölgesinde ukrayna askeri sanayi tesislerini besleyen bir trafo merkezini vurdu",
   "ünlü oyuncu selim erdoğan yoğun bakıma alındı",
   "türkiye kupasının son 16 turu maçlarının programı açıklandı dört büyüklerin maç tarihleri",
   "yıkılan binadan yeni görüntü akım videosu çekerken çığlıklarla kaçtı",
@@ -4465,6 +4464,8 @@
   "tom barrack yeni yıl mesajında mevlananın sözüne yer verdi",
   "hulusi akarın avukatından fon vurgunu iddialarına ilişkin açıklama somut dayanağı yok",
   "israilde iran alarmı itiraf gibi açıklama tek başımıza yapma imkânımız yok",
-  "iran gündeminde kritik gelişmeler ingiltere tahrandan çekildi trump israil başbakanı ile görüştü"
+  "iran gündeminde kritik gelişmeler ingiltere tahrandan çekildi trump israil başbakanı ile görüştü",
+  "mahkemelerde bilirkişi seçiminde yeni dönem artık sistem otomatik atayacak",
+  "grip vakaları zirvede yoğun bakımlar zorlanıyor h1n1 ve maske uyarısı"
  ]
 }
