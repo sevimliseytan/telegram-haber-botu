@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689224-beylikduzu-e-5te-panelvan-alev-aldi-buyukcekmece-yonunde-trafik-kilitlendi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689080-cezasi-138-bin-529-tl-oldu-izin-almadan-yapan-yandi-herkesi-kapsiyor",
-   "https://www.haber7.com/guncel/haber/3689196-bakan-ersoy-2026-yilinin-kelimesinin-gerceklik-oldugunu-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689225-musiaddan-abye-made-with-europe-cagrisi",
-   "https://www.haber7.com/3sayfa/haber/3689227-usakta-otomobil-elektrik-diregine-carpti-1-olu",
    "https://www.haber7.com/mardin/3689226-mardinde-4-yasindaki-asmin-kalbine-yenik-dusmustu-aci-olayin-detaylari-ortaya-cikti",
    "https://spor.haber7.com/spor/haber/3689228-tffden-filistin-yuruyusune-destek-iyiligin-barisin-ve-adaletin-izi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689229-stellantisten-812-milyon-dolarlik-karar-batarya-tesisindeki-hisselerini-devrediyor",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/dunya/haber/3689656-2026da-catismalarda-olen-abd-askeri-sayisi-onceki-4-yilin-toplaminin-iki-katini-asti",
    "https://ekonomi.haber7.com/ekonomi/haber/3689657-spkdan-2027-ayari-piyasa-bozana-agir-fatura-yatirimciya-yeni-limit",
    "https://spor.haber7.com/trabzonspor/haber/3689659-trabzonspor-acikladi-iste-richarlisonun-gelis-saati",
-   "https://www.haber7.com/dunya/haber/3689656-pentagonun-aci-tablosu-gercek-kayip-sayisi-aciklanandan-fazla-mi"
+   "https://www.haber7.com/dunya/haber/3689656-pentagonun-aci-tablosu-gercek-kayip-sayisi-aciklanandan-fazla-mi",
+   "https://www.haber7.com/dunya/haber/3689658-alman-basininda-mekke-ittifaki-iddiasi-yeni-uye-mi-geliyor",
+   "https://www.haber7.com/kultur/haber/3689660-nedime-hanim-konagi-artik-comuze-olarak-kapilarini-ziyaretcilere-acti",
+   "https://spor.haber7.com/spor/haber/3689661-17-macta-20-gol-atti-gece-yarisi-rakibe-sattilar",
+   "https://www.haber7.com/guncel/haber/3689662-karamanda-kacak-icki-ve-uyusturucu-ele-gecirildi-13-tutuklama",
+   "https://www.haber7.com/guncel/haber/3689663-eski-diyanet-isleri-baskani-gormez-girnata-son-kaleydi-gazze-insallah-olmayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/aylardir-kanserle-mucadele-ediyor-serap-pakoz-un-son-hali-ortaya-cikti-130100610219"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/otel-insaatindaki-iskele-coktu-2-isci-hayatini-kaybetti-1111245171.html",
    "https://anlatilaninotesi.com.tr/20261224/fransa-icisleri-bakanliginin-bilisim-sistemi-siber-saldiriya-ugradi-1111245372.html",
    "https://anlatilaninotesi.com.tr/20261224/dis-politika-uzmani-tuba-cebi-ukraynali-isimlerin-bati-adina-bolgesel-faaliyetleri-egemenlik-1111245523.html",
    "https://anlatilaninotesi.com.tr/20261224/ingiliz-istihbarati-ukraynali-komutani-nasil-kullandi-1111245655.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/putin-1-ocak-saat-0000da-yeni-yil-ozel-aciklamasi-yapacak-1111388018.html",
    "https://anlatilaninotesi.com.tr/20270101/turkiye-2027ye-cosuyla-girdi-denizde-yeni-yili-karsilayanlar-halay-cekenler-havai-fisek-gosterileri-1111454870.html",
    "https://anlatilaninotesi.com.tr/20270101/moskovada-yeni-yil-soleni-hosgeldin-2027-1111455974.html",
-   "https://anlatilaninotesi.com.tr/20270101/dunya-2027yi-karsiladi-dort-bir-yanda-renkli-yilbasi-kutlamalari-1111456120.html"
+   "https://anlatilaninotesi.com.tr/20270101/dunya-2027yi-karsiladi-dort-bir-yanda-renkli-yilbasi-kutlamalari-1111456120.html",
+   "https://anlatilaninotesi.com.tr/20270101/filistine-destek-eylemi-yaklasik-670-bin-kisi-galata-koprusunde--1111457147.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2966,10 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "spk tasfiye edilen yatırım fonlarında 1995 milyar tl ödeme yapıldı",
-  "2127 aralık 2026 haftası reyting lideri susuz yaz taşacak bu deniz ve yeraltı geride kaldı",
-  "aralıkta ekonomik güven geriledi",
-  "survivor emre sarıaydın aslında kimdir yarışmayı kazanırsa evlenecek",
   "ömer aslan kimdir survivor 2027 kadrosundaki konyalı john wick ne iş yapıyor",
   "âkif olmak bir şahsiyet meselesi mehmed âkif ersoy",
   "iran abdnin küba saldırısını kınadı",
@@ -4465,6 +4461,10 @@
   "pentagonun acı tablosu gerçek kayıp sayısı açıklanandan fazla mı",
   "nedime hanım konağı artık çomüze olarak kapılarını ziyaretçilere açtı",
   "17 maçta 20 gol attı gece yarısı rakibe sattılar",
-  "karamanda kaçak içki ve uyuşturucu ele geçirildi 13 tutuklama"
+  "karamanda kaçak içki ve uyuşturucu ele geçirildi 13 tutuklama",
+  "eski diyanet işleri başkanı görmez gırnata son kaleydi gazze inşallah olmayacak",
+  "muğlada korkunç kaza 1 ölü 1 yaralı",
+  "mesut özilden galatada gazze mesajı inşallah barışa kavuşurlar",
+  "filistine destek eylemi yaklaşık 670 bin kişi galata köprüsünde"
  ]
 }
