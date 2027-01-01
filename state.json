@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/resmi-ilanlar/haber/3689107-horasan-asliye-hukuk-mahkemesi",
-   "https://www.haber7.com/resmi-ilanlar/haber/3689105-osmancik-1-asliye-hukuk-mahkemesi-hakimligi",
    "https://www.haber7.com/resmi-ilanlar/haber/3689103-buyukcekmece-icra-dairesi-mudurlugu",
    "https://www.haber7.com/resmi-ilanlar/haber/3689101-horasan-asliye-hukuk-mahkemesi",
    "https://www.haber7.com/resmi-ilanlar/haber/3688981-mersin-8-icra-dairesi-mudurlugu",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/siyaset/haber/3689763-uzun-suredir-bekleniyordu-ozlem-vural-gurzelden-yeni-yilin-ilk-mujdesi",
    "https://spor.haber7.com/spor/haber/3689764-gaziantep-belediye-spor-kulubunden-2026-yilinda-701-sportif-basari",
    "https://spor.haber7.com/birinci-lig/haber/3689765-bursaspordan-savunmaya-super-lig-takviyesi-resmen-aciklandi",
-   "https://spor.haber7.com/fenerbahce/haber/3689766-fenerbahceden-orta-sahaya-3-yerli-aday-galatasaray-ve-besiktasin-eski-yildizlari"
+   "https://spor.haber7.com/fenerbahce/haber/3689766-fenerbahceden-orta-sahaya-3-yerli-aday-galatasaray-ve-besiktasin-eski-yildizlari",
+   "https://www.haber7.com/guncel/haber/3689767-gurlekten-gazze-ve-kudus-aciklamasi-yasanan-zulumlerin-hesabi-sorulacak",
+   "https://www.haber7.com/guncel/haber/3689768-tarim-ve-orman-bakanligindan-beyaz-et-arzi-ve-uretim-endiselerine-resmi-aciklama-geldi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2966,7 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "beşiktaş bombayı patlattı yıldız oyuncuyla anlaşma sağlandı",
   "dünyaca ünlü şampiyon arda gülerle fotoğraf paylaştı kardeş",
   "merakla bekleniyordu kpss yerleştirme sonuçları açıklandı",
   "bilal erdoğan geçmişini bilmeyenin kendine ait bir geleceği olamaz",
@@ -4465,6 +4464,7 @@
   "bursaspordan savunmaya süper lig takviyesi resmen açıklandı",
   "depremler yaşanmıştı muradiyede eğitime 5 gün ara",
   "fenerbahçeden orta sahaya 3 yerli aday galatasaray ve beşiktaşın eski yıldızları",
-  "gürlekten gazze ve kudüs açıklaması yaşanan zulümlerin hesabı sorulacak"
+  "gürlekten gazze ve kudüs açıklaması yaşanan zulümlerin hesabı sorulacak",
+  "tarım ve orman bakanlığından beyaz et arzı ve üretim endişelerine resmi açıklama geldi"
  ]
 }
