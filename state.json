@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/edirne/3689251-12-yasindaki-gultenin-cinayete-kurban-gittigi-ortaya-cikti-baba-tutulandi",
-   "https://www.haber7.com/saglik/haber/3689253-saglik-bakanligi-2026-raporunu-acikladi-bekleyen-randevu-sayisi-yuzde-90-azaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689254-bakan-memisoglu-2026nin-bilancosunu-acikladi-460-milyon-basvuru-34-yeni-hastane",
    "https://www.haber7.com/guncel/haber/3689248-kocaelide-ayni-kaldirim-4uncu-kez-coktu-1-kisi-mahsur-kaldi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689255-murat-ulker-yazdi-luzumu-uzerine-yine-benden-bir-roportaj",
@@ -1391,7 +1389,9 @@
    "https://www.haber7.com/ulkede-bugun/haber/3689683-diyarbakirda-vatandaslar-isyan-etti-olumlerin-ardi-arkasi-kesilmiyor",
    "https://spor.haber7.com/fenerbahce/haber/3689684-fenerbahceyi-ocak-ayinda-yogun-fikstur-bekliyor",
    "https://www.haber7.com/diyarbakir/3689683-diyarbakirda-vatandaslar-isyan-etti-olumlerin-ardi-arkasi-kesilmiyor",
-   "https://www.haber7.com/guncel/haber/3689676-erdogan-cuma-namazini-rize-sahil-camiinde-kildi"
+   "https://www.haber7.com/guncel/haber/3689676-erdogan-cuma-namazini-rize-sahil-camiinde-kildi",
+   "https://www.haber7.com/guncel/haber/3689676-erdogan-cuma-namazinirize-sahil-camiinde-kildi",
+   "https://www.haber7.com/guncel/haber/3689685-cezaevinde-gida-zehirlenmesi-suphesi-5-mahkum-hastaneye-kaldirildi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2966,7 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "esranın eşi tarafından öldürüldüğü olaya ilişkin görüntüler ortaya çıktı",
   "ağrının ünlü gölü buz tuttu trekking rotası oldu bize kutupları anımsattı",
   "3 ocakta teşkilat var mı trt karar değiştirdi yılbaşı tatilinde yeni bölüm yayınlanacak",
   "hakkında idam cezası verilmişti bangladeşin eski başbakanı hasinanın ülkeye dönüşüne izin verilmedi",
@@ -4465,6 +4464,7 @@
   "diyarbakırda vatandaşlar isyan etti ölümlerin ardı arkası kesilmiyor",
   "fenerbahçeyi ocak ayında yoğun fikstür bekliyor",
   "erdoğan cuma namazıni rize sahil camiinde kıldı",
-  "iran devrim muhafızları abd iranı beş küçük ülkeye bölmek istiyor"
+  "iran devrim muhafızları abd iranı beş küçük ülkeye bölmek istiyor",
+  "cezaevinde gıda zehirlenmesi şüphesi 5 mahkum hastaneye kaldırıldı"
  ]
 }
