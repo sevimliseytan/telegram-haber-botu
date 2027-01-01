@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689360-alevler-geri-donusum-tesisini-sardi-mudahale-icin-tomalar-devreye-girdi",
    "https://www.haber7.com/dunya/haber/3689364-dunyanin-butun-iscileri-ayrilin",
    "https://www.haber7.com/3sayfa/haber/3689365-depoyu-cakmakla-kontrol-etti-akaryakit-istasyonunda-yangin-cikardi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689367-altinda-13-yilin-darbesi-rekor-seviyeden-yuzde-17-dususe-yatirimcilari-korkutan-ihtimal",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3689812-israile-tesekkur-etmislerdi-bagimsizliklarini-ilan-edip-bayraklarini-gondere-cektiler",
    "https://spor.haber7.com/besiktas/haber/3689813-besiktas-istiyordu-fenerbahce-de-devreye-girdi",
    "https://www.haber7.com/dunya/haber/3689810-abdyi-kizdiracak-gelisme-cinden-kuba-karari",
-   "https://www.haber7.com/guncel/haber/3689814-cekmekoyde-taksiciye-silah-ceken-supheli-tutuklandi-2-tabanca-ele-gecirildi"
+   "https://www.haber7.com/guncel/haber/3689814-cekmekoyde-taksiciye-silah-ceken-supheli-tutuklandi-2-tabanca-ele-gecirildi",
+   "https://www.haber7.com/dunya/haber/3689798-abd-ve-israil-dugmeye-basti-trump-harekete-gecti-bomba-iran-iddiasi-savas-an-meselesi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/yilmaz-morgul-e-katarli-hayranindan-altin-taki-hediyesi-130100610240"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/afad-yonetiminde-degisiklik-3-ust-duzey-isim-gorevden-alindi-1111253027.html",
    "https://anlatilaninotesi.com.tr/20261225/milyonlarca-dolar-calinmisti-paribudan-kripto-hirsizlarina-pazarlik-teklifi-1111253266.html",
    "https://anlatilaninotesi.com.tr/20261225/dhcde-noel-ateskesi-sirasinda-ukrayna-ordusunun-iki-saldirisi-kaydedildi-1111253735.html",
    "https://anlatilaninotesi.com.tr/20261225/istanbul-bogazinda-deniz-yuzeyinde-kirlilik-yagi-andiran-tabaka-goruldu-1111253876.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/galatasaray-ve-fenerbahceye-5er-mac-seyircisiz-oynama-cezasi-1111465273.html",
    "https://anlatilaninotesi.com.tr/20270101/disisleri-bakanligindan-israilin-gazze-saldirilarina-tepki-1111465410.html",
    "https://anlatilaninotesi.com.tr/20270101/iran-gundeminde-kritik-gelismeler-ingiltere-tahrandan-cekildi-trump-israil-basbakani-ile-gorustu-1111465556.html",
-   "https://anlatilaninotesi.com.tr/20270102/milyonlarca-calisan-merakla-bekliyordu-yemek-bedeli-istisnasi-belli-oldu-1111465685.html"
+   "https://anlatilaninotesi.com.tr/20270102/milyonlarca-calisan-merakla-bekliyordu-yemek-bedeli-istisnasi-belli-oldu-1111465685.html",
+   "https://anlatilaninotesi.com.tr/20270102/tcmb-duyurdu-temerrut-faizi-belli-oldu-1111465890.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "tayfunun yeni kabiliyetleri türkiyenin caydırıcılık gücünü artırıyor",
-  "olaylı derbi tamamlandı kupa galatasarayın",
   "tüm dünya küba saldırısına karşı çıkarken 2 ülkeden abdye destek geldi",
   "galatasaray çağdaş faktoring fenerbahçe tarfini 5551 yenerek şampiyon oldu",
   "arda gülere büyük onur yılın golü seçildi",
@@ -4466,6 +4464,8 @@
   "israile teşekkür etmişlerdi bağımsızlıklarını ilan edip bayraklarını göndere çektiler",
   "beşiktaş istiyordu fenerbahçe de devreye girdi",
   "çekmeköyde taksiciye silah çeken şüpheli tutuklandı 2 tabanca ele geçirildi",
-  "milyonlarca çalışan merakla bekliyordu yemek bedeli istisnası belli oldu"
+  "milyonlarca çalışan merakla bekliyordu yemek bedeli istisnası belli oldu",
+  "abd ve israil düğmeye bastı trump harekete geçti bomba iran iddiası savaş an meselesi",
+  "tcmb duyurdu temerrüt faizi belli oldu"
  ]
 }
