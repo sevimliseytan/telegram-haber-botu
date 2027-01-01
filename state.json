@@ -892,12 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://spor.haber7.com/futbol/haber/3689317-dunyada-gorulmemis-olay-100-milyon-euroluk-teknik-direktor-transferi",
-   "https://www.haber7.com/dunya/haber/3689318-ve-abd-mujdeyi-verdi-son-dakika-turkiye-duyurusu-f-35lerde-yeni-donem",
-   "https://www.haber7.com/guncel/haber/3689304-kar-yagisi-etkisini-artirdi-pes-pese-tatil-haberleri-geliyor",
-   "https://spor.haber7.com/spor/haber/3689319-bakan-baktan-dunya-ikincisi-milli-satrancci-ediz-gurele-ovgu",
-   "https://www.haber7.com/dunya/haber/3689320-kievde-kritik-noktada-patlama-enkaz-altinda-kalan-insanlar-olabilir",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689321-dunya-devinde-kanser-davasi-krizi-johnson-johnsondan-kritik-hamle",
    "https://www.haber7.com/dunya/haber/3689318-abdden-son-dakika-turkiye-duyurusu-s-400-karari-sonrasi-aciklama-geldi-f-35-mesaji",
    "https://www.haber7.com/dunya/haber/3689322-komsu-ulkeden-sinir-karari-basbakan-zeydiden-kritik-hamle",
    "https://spor.haber7.com/fenerbahce/haber/3689323-galatasaray-formasi-giymisti-fenerbahce-gorusmelere-basladi",
@@ -1391,7 +1385,13 @@
    "https://www.haber7.com/gaziantep/3689753-gaziantep-buyuksehir-calismalara-basladi-ucretsiz-olacak",
    "https://ekonomi.haber7.com/ekonomi/haber/3689752-trump-imzasini-atti-piyasada-dengeler-degisti-fiyatlar-bir-anda-yukseldi",
    "https://www.haber7.com/guncel/haber/3689754-abdden-turkiyenin-caatsa-aciklamasina-duzeltme-hata-yapildi",
-   "https://spor.haber7.com/fenerbahce/haber/3689755-kojo-peprah-oppong-super-kupayi-kazanmak-istiyoruz"
+   "https://spor.haber7.com/fenerbahce/haber/3689755-kojo-peprah-oppong-super-kupayi-kazanmak-istiyoruz",
+   "https://www.haber7.com/guncel/haber/3689754-abdden-turkiye-aciklamasina-duzeltme-hata-yapildi",
+   "https://www.haber7.com/guncel/haber/3689756-milli-savunma-bakani-guler-ve-tsk-komuta-kademesinden-baskan-altaya-ziyaret",
+   "https://www.haber7.com/guncel/haber/3689757-turkiye-diyanet-vakfindan-siber-saldiri-aciklamasi",
+   "https://www.haber7.com/seyahat/haber/3689759-bir-gelen-bir-kez-daha-gelmek-istiyor-ayvacik-essiz-dogasiyla-kesfedilmeyi-bekliyor",
+   "https://www.haber7.com/kultur/haber/3689758-tyb-2026-yili-odulleri-1-ocakta-duyurulacak",
+   "https://www.haber7.com/ulkede-bugun/haber/3689760-bursada-ehliyetsiz-surucu-istersen-500-bin-yaz-diyerek-anahtarini-istedi-polis-acimadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2966,7 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "deniz baysalı cenazede yalnız bıraktığı iddiasıyla eleştirildi çağlar ertuğrul yanıt verdi",
   "düzcede tarihi eser kaçakçılığı operasyonu 4 gözaltı",
   "bakan işıkhan açıkladı işkur gençlik programında günlük ödemelerde artış",
   "beşiktaştan quaresma için portekiz çıkarması",
@@ -4465,6 +4464,7 @@
   "milli savunma bakanı güler ve tsk komuta kademesinden başkan altaya ziyaret",
   "türkiye diyanet vakfından siber saldırı açıklaması",
   "bir gelen bir kez daha gelmek istiyor ayvacık eşsiz doğasıyla keşfedilmeyi bekliyor",
-  "tyb 2026 yılı ödülleri 1 ocakta duyurulacak"
+  "tyb 2026 yılı ödülleri 1 ocakta duyurulacak",
+  "bursada ehliyetsiz sürücü istersen 500 bin yaz diyerek anahtarını istedi polis acımadı"
  ]
 }
