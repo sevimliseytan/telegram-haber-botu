@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3689282-erzurumda-is-yerinde-silahli-kavga-1-olu-2-gozalti",
    "https://www.haber7.com/dunya/haber/3689283-nato-acik-acik-hedef-gosterdi-hazirliklarimizi-yapiyoruz",
    "https://www.haber7.com/dunya/haber/3689283-nato-acik-acik-hedef-gosterdi-savas-dunyanin-otesine-tasiniyor",
    "https://spor.haber7.com/trabzonspor/haber/3689284-trabzonspor-besiktasin-istedigi-oyuncuya-talip-oldu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689717-cumhurbaskani-erdogan-baba-ocaginda",
    "https://www.haber7.com/teknoloji/haber/3689719-ingiltereden-carpici-liste-2026nin-en-buyuk-kesfi-turkiyeden",
    "https://www.haber7.com/guncel/haber/3689722-afad-37-bin-332-deprem-izlendi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689723-gecen-yil-21-tunel-ve-161-kopru-tamamlandi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689723-gecen-yil-21-tunel-ve-161-kopru-tamamlandi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689723-1756-kilometrelik-dev-altyapi-izmir-van-arasindan-daha-uzun"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/tasacak-bu-deniz-bu-aksam-var-mi-yok-mu-1-ocak-2027-cuma-trt1-yayin-akisi-130100610234"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261224/burkina-faso-liderinden-batiya-cagri-bizi-rahat-birakin-1111242015.html",
    "https://anlatilaninotesi.com.tr/20261224/son-15-yilda-70-hekim-oldu-saglik-bakanligi-neden-sessiz-1111247433.html",
    "https://anlatilaninotesi.com.tr/20261224/putin-ukrayna-yonetiminin-mesruiyeti-konusu-rusya-icin-onemli-1111247812.html",
    "https://anlatilaninotesi.com.tr/20261224/ak-partili-kulunk-turkiye-ve-rusyayi-hedef-alan-ayni-akildir-1111248050.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270101/rusya-savunma-bakanligi-ukrayna-ordusu-1-ocak-itibariyla-ateskesi-4007-kez-ihlal-etti-1111458729.html",
    "https://anlatilaninotesi.com.tr/20270101/2027de-vergi-ve-harclar-degisti-mtv-pasaport-ehliyet-ve-telefon-harclari-ne-kadar-oldu-1111458175.html",
    "https://anlatilaninotesi.com.tr/20270101/cubuklu-istinye-arabali-vapur-hatti-yeniden-hizmete-basliyor-1111460311.html",
-   "https://anlatilaninotesi.com.tr/20270101/almanya-ve-belcikada-yilbasi-siddet-ve-kargasayla-basladi-1111460745.html"
+   "https://anlatilaninotesi.com.tr/20270101/almanya-ve-belcikada-yilbasi-siddet-ve-kargasayla-basladi-1111460745.html",
+   "https://anlatilaninotesi.com.tr/20270101/trumptan-kanadaya-ek-gumruk-vergisi-carney-karara-tepki-gosterdi-1111461099.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2966,11 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "rtükün yapay zeka platformu aynı anda 800den fazla kanalı izleyebiliyor",
-  "güneydoğuda kalkınma hamlesi gap heyeti 4 ili ziyaret etti",
-  "manisada 46 yıl hapisle aranan hükümlü yakalandı",
-  "bakanlık duyurdu jandarma helikopterle bölgeye inip operasyon yaptı",
-  "erdoğandan son dakika açıklamalar",
   "mihribanın katilinin cezası belli oldu",
   "galatasaray  fenerbahçe kadın basketbol finali hangi kanalda kaçıncı çeyrekte başlayacak skor kaç kaç olacak",
   "rusya dışişleri bakanlığı abdnin kübaya yönelik saldırılarını kınadı",
@@ -4465,6 +4460,11 @@
   "ingiltereden çarpıcı liste 2026nın en büyük keşfi türkiyeden",
   "afad 37 bin 332 deprem izlendi",
   "geçen yıl 21 tünel ve 161 köprü tamamlandı",
-  "taşacak bu deniz bu akşam var mı yok mu 1 ocak 2027 cuma trt1 yayın akışı"
+  "taşacak bu deniz bu akşam var mı yok mu 1 ocak 2027 cuma trt1 yayın akışı",
+  "1756 kilometrelik dev altyapı izmirvan arasından daha uzun",
+  "hindistandaki istasyonda büyük patlama araç hurdaya döndü 2 can kaybı",
+  "uluslararası öğrenciler filistin için galatada buluştu",
+  "ak partiden 103 bin teşkilat mensubuna eğitim",
+  "trumptan kanadaya ek gümrük vergisi carney karara tepki gösterdi"
  ]
 }
