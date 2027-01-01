@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-gorevde-olacak-guvenlik-en-ust-seviyede",
    "https://www.haber7.com/guncel/haber/3689171-bakan-ciftci-acikladi-310-bin-548-personel-sahada-olacak-turkiye-genelinde-dev-onlem",
    "https://www.haber7.com/dunya/haber/3689172-moskovanin-pantsir-s1i-disarida-kaldi-brezilyadan-hisar-oya-yesil-isik",
    "https://www.haber7.com/teknoloji/haber/3689173-trendyol-is-ortaklarini-yapay-zeka-egitimleriyle-gelecege-hazirliyo",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3689590-israilden-yeni-yilin-gununde-gazzeye-saldiri-ayni-aileden-6-sehit",
    "https://www.haber7.com/dunya/haber/3689590-israilden-yeni-yilin-ilk-gununde-gazzeye-saldiri",
    "https://www.haber7.com/seyahat/haber/3689596-vakif-muzeleri-2026da-da-yogun-ilgi-gordu-ziyaretci-sayisi-15-milyonu-asti",
-   "https://www.haber7.com/guncel/haber/3689598-tayfun-fuzeleri-ve-turkiyenin-degisen-caydiricilik-paradigmasi"
+   "https://www.haber7.com/guncel/haber/3689598-tayfun-fuzeleri-ve-turkiyenin-degisen-caydiricilik-paradigmasi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689600-al-sana-almanak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/serenay-sarikaya-bornozuyla-yatagindan-paylasti-begeni-yagdi-130100608146",
    "https://www.mynet.com/magazin/susuz-yaz-2-bolum-fragmani-izle-hasan-dan-ahlaksiz-teklif-130100608149",
    "https://www.mynet.com/magazin/alti-ustu-istanbul-un-yildizi-elcin-zehra-irem-aska-geldi-sevgilisinin-dogum-gununu-kutladi-130100608155",
    "https://www.mynet.com/magazin/susuz-yaz-ilk-bolumuyle-konusuldu-reyting-birincisi-oldu-130100608086",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/hande-erc-el-in-son-pozlarina-begeni-yagdi-her-hali-baska-guzel-130100610180",
    "https://www.mynet.com/magazin/devrim-ozkan-o-ses-turkiye-ye-damga-vurdu-saci-makyaji-ve-sesi-tam-not-aldi-130100610186",
    "https://www.mynet.com/magazin/antep-gelini-1-bolum-1-tanitim-izle-bu-dizi-tutar-130100610195",
-   "https://www.mynet.com/magazin/irem-derici-yasadigi-zorlu-sureci-anlatti-hastayi-kaybediyoruz-dediklerini-duydum-130100610198"
+   "https://www.mynet.com/magazin/irem-derici-yasadigi-zorlu-sureci-anlatti-hastayi-kaybediyoruz-dediklerini-duydum-130100610198",
+   "https://www.mynet.com/magazin/kizilcik-serbeti-bu-aksam-var-mi-yok-mu-kizilcik-serbeti-153-yeni-bolum-ne-zaman-130100610204"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261224/otel-insaatindaki-iskele-coktu-2-isci-hayatini-kaybetti-1111245171.html",
@@ -2966,10 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "grip geçse de öksürük neden haftalarca devam ediyor",
-  "trump abdnin en büyük ve en tehlikeli düşmanını ilan etti",
-  "altın haftaya sert düşüşle başladı gram altın ne kadar",
-  "eminönünde yüzyıllardır ayakta duran saklı bizans kulesi",
   "trumpın gizli yazısı ortaya çıktı bunu imzalarsam 3 dünya savaşı çıkar",
   "ukraynanın rostovnadonuya düzenlediği saldırıda 6 kişi yaralandı",
   "bir kez daha sallandı vanın muradiye ilçesinde deprem oldu",
@@ -4465,6 +4461,10 @@
   "israilden yeni yılın gününde gazzeye saldırı aynı aileden 6 şehit",
   "israilden yeni yılın ilk gününde gazzeye saldırı",
   "vakıf müzeleri 2026da da yoğun ilgi gördü ziyaretçi sayısı 15 milyonu aştı",
-  "tayfun füzeleri ve türkiyenin değişen caydırıcılık paradigması"
+  "tayfun füzeleri ve türkiyenin değişen caydırıcılık paradigması",
+  "al sana almanak",
+  "iyimser olabilir miyiz",
+  "meteorolojiden yılın ilk günü için peş peşe uyarılar sağanak rüzgar sis",
+  "kızılcık şerbeti bu akşam var mı yok mu kızılcık şerbeti 153 yeni bölüm ne zaman"
  ]
 }
