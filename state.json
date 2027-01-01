@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3689341-ordudaki-magarada-kritk-kesif-22-bin-yillik-olabilir",
-   "https://www.haber7.com/guncel/haber/3689336-erzurumda-katliam-gibi-kaza-onlarca-olu-ve-yarali-var",
    "https://www.haber7.com/seyahat/haber/3689341-ordudaki-magarada-kritik-kesif-22-bin-yillik-olabilir",
    "https://www.haber7.com/guncel/haber/3689336-erzurumda-katliam-gibi-kaza-onlarca-olu-ve-yarali-var-olayin-sebebine-iliskin-aciklama",
    "https://ekonomi.haber7.com/ekonomi/haber/3689343-akaryakitta-tabela-degisti-guncel-rakamlar-pompaya-yansidi",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/super-lig/haber/3689797-basaksehirden-bundesliga-ekibine-transfer-oldu",
    "https://www.haber7.com/dunya/haber/3689798-trump-ve-israilden-son-dakika-gorusmesi-bomba-iran-iddiasi",
    "https://spor.haber7.com/futbol/haber/3689799-quaresmadan-dikkat-ceken-cami-ziyareti-paylasimindaki-sozleri-gundem-oldu",
-   "https://www.haber7.com/guncel/haber/3689800-gazzede-n-turkiyeye-tesekkur-al-yildizli-bayraklari-enkazlar-arasinda-dalgalandirdilar"
+   "https://www.haber7.com/guncel/haber/3689800-gazzede-n-turkiyeye-tesekkur-al-yildizli-bayraklari-enkazlar-arasinda-dalgalandirdilar",
+   "https://www.haber7.com/guncel/haber/3689800-gazzeden-turkiyeye-tesekkur-al-yildizli-bayraklari-enkazlar-arasinda-dalgalandirdilar",
+   "https://www.haber7.com/dunya/haber/3689801-micotakisten-istanbulda-skandal-sozler-konstantinopolisten-ilan-etmek-istiyorum"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2966,7 +2966,6 @@
   ]
  },
  "recent_titles": [
-  "süper ligin 17 haftasının programında değişiklik",
   "prof dr medaim yanıka veda siyaset ve akademi dünyasından çok sayıda isim katıldı",
   "yarım kalan derbi bugün tamamlanacak",
   "rekorlar başarılar hayal kırıklıkları 2026 yılında sporda neler yaşandı",
@@ -4465,6 +4464,7 @@
   "başakşehirden bundesliga ekibine transfer oldu",
   "trump ve israilden son dakika görüşmesi bomba iran iddiası",
   "quaresmadan dikkat çeken cami ziyareti paylaşımındaki sözleri gündem oldu",
-  "gazzede n türkiyeye teşekkür al yıldızlı bayrakları enkazlar arasında dalgalandırdılar"
+  "gazzede n türkiyeye teşekkür al yıldızlı bayrakları enkazlar arasında dalgalandırdılar",
+  "miçotakisten istanbulda skandal sözler konstantinopolisten ilan etmek istiyorum"
  ]
 }
