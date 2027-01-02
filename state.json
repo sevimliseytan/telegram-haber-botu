@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3689459-dunyada-2027ye-giren-ilk-ulkeler-kiribative-yeni-zelanda-oldu",
    "https://www.haber7.com/guncel/haber/3689485-filistinden-sifir-atika-emine-erdoganin-2026daki-kuresel-diplomasi-trafigi",
    "https://www.haber7.com/yasam/haber/3684920-ibana-para-transferi-yaparken-bunlari-sakin-yazmayin-bedeli-agir-oluyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3689489-timden-made-in-eu-duzenlemesine-iliskin-aciklama",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3689927-cin-ve-rusyadan-abdye-iran-cagrisi-derhal-durdurun",
    "https://spor.haber7.com/fenerbahce/haber/3689940-romelu-lukakunun-menajerinden-aciklama-celta-vigoya-gidecek-mi",
    "https://www.haber7.com/siyaset/haber/3689941-israil-ve-abd-irani-vurdu-bahceliden-flas-aciklama-ofkeyle-kalkan-zararla-oturur",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689936-abdnin-suikast-listesi-ifsa-oldu-iste-listedeki-17-iranli-ust-duzey-yonetici"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689936-abdnin-suikast-listesi-ifsa-oldu-iste-listedeki-17-iranli-ust-duzey-yonetici",
+   "https://www.haber7.com/yasam/haber/3689942-erzincandaki-lokantada-40-yillik-sofor-hatiralari-yasatiliyor"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/gel-konusalim-yayin-akisindan-cikarildi-yerine-bakin-ne-getirildi-130100610297"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html",
    "https://anlatilaninotesi.com.tr/20261225/dem-parti-grup-baskanvekili-temelli-ocalanin-siyasi-statusu-net-artik-hukuki-statuye-ihtiyac-var-1111258833.html",
    "https://anlatilaninotesi.com.tr/20261225/trump-ukraynaya-nato-uzerinden-patriot-fuzeleri-gonderecegiz-1111259048.html",
    "https://anlatilaninotesi.com.tr/20261225/rusya-ukrayna-ordusu-son-24-saatte-ateskesi-3-bin-210-kez-ihlal-etti-1111259463.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/turkiye-iran-sinirinda-yogun-hareketlilik-yasandigi-iddiasina-dmmden-aciklama-1111475076.html",
    "https://anlatilaninotesi.com.tr/20270102/hakan-fidan-iranli-mevkidasi-arakci-ile-gorustu-1111475754.html",
    "https://anlatilaninotesi.com.tr/20270102/turkiyenin-tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-uyarisi-1111475978.html",
-   "https://anlatilaninotesi.com.tr/20270102/bahceliden-abd-ve-israilin-irana-yonelik-saldirilarina-tepki-ofkeyle-kalkan-zararla-oturur-1111476383.html"
+   "https://anlatilaninotesi.com.tr/20270102/bahceliden-abd-ve-israilin-irana-yonelik-saldirilarina-tepki-ofkeyle-kalkan-zararla-oturur-1111476383.html",
+   "https://anlatilaninotesi.com.tr/20270102/iran-devrim-muhafizlari-komutani-vahidi-hamaney-ile-birlikte-suikasta-ugradigi-iddialarini-1111476597.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,9 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "izmirde tarihi eser operasyonu 127 parça eser ele geçirildi",
-  "fsbden moskovada operasyon kievle işbirliği yaptığı şüphesiyle bir genel müdür gözaltına alındı",
-  "tüik açıkladı türkiyede yoksulluk oranı belli oldu oranın en yüksek olduğu il hangisi",
   "5 ilde sahte içki operasyonu 31 gözaltı",
   "romelu lukakunun fenerbahçeden ayrılmak için tek şartı var",
   "sagopa kajmerin eski menajerinin evine silahlı saldırı ünlü isim de ifadeye çağrıldı",
@@ -4466,6 +4463,9 @@
   "romelu lukakunun menajerinden açıklama celta vigoya gidecek mi",
   "israil ve abd iranı vurdu bahçeliden flaş açıklama öfkeyle kalkan zararla oturur",
   "bahçeliden abd ve israilin irana yönelik saldırılarına tepki öfkeyle kalkan zararla oturur",
-  "abdnin suikast listesi ifşa oldu işte listedeki 17 iranlı üst düzey yönetici"
+  "abdnin suikast listesi ifşa oldu işte listedeki 17 iranlı üst düzey yönetici",
+  "erzincandaki lokantada 40 yıllık şoför hatıraları yaşatılıyor",
+  "bahçeli destansı öfke adını verenlere türk milletinin sözünü hatırlatmak isterim",
+  "iran devrim muhafızları komutanı vahidi hamaney ile birlikte suikasta uğradığı iddialarını yalanladı"
  ]
 }
