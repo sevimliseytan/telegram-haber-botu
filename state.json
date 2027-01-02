@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3689472-bakan-ciftciden-erzurumdaki-faciya-iliskin-flas-aciklamalar",
    "https://www.haber7.com/3sayfa/haber/3689472-bakan-ciftci-erzurumdaki-faciya-iliskin-kahreden-detaylari-acikladi",
    "https://www.haber7.com/sanliurfa/3689473-baskan-gulpinardan-yeni-yil-mesaji",
    "https://ekonomi.haber7.com/ekonomi/haber/3689474-celik-kubbeye-yilin-son-takviyesi-aselsandan-pes-pese-teslimatlar",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3689923-misirda-ayakkabisini-baglamak-icin-duran-genc-patlamadan-kurtuldu",
    "https://ekonomi.haber7.com/ekonomi/haber/3689925-bitcoin-yatirimcisina-cifte-darbe-orta-dogu-gerilimiyle-kayiplar-derinlesti",
    "https://www.haber7.com/guncel/haber/3689926-tusastan-milli-muharip-ucak-kaana-ait-yeni-goruntuler",
-   "https://www.haber7.com/dunya/haber/3689927-cinden-abdye-iran-cagrisi-derhal-durdurun"
+   "https://www.haber7.com/dunya/haber/3689927-cinden-abdye-iran-cagrisi-derhal-durdurun",
+   "https://www.haber7.com/guncel/haber/3689900-msb-kaynaklarindan-abd-israil-iddialarina-yalanlama-turk-hava-sahasi-aciklamasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/saba-tumer-in-son-pozlarina-yorum-yagdi-kimse-taniyamadi-130100610291"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/zorunlu-tedavi-duzenlemesi-geliyor-tum-turkiyede-uygulanacak-riza-aranmayacak-1111257989.html",
    "https://anlatilaninotesi.com.tr/20261225/turkiye-kupasinda-65-yil-sonra-bir-ilk-alt-liglerden-hicbir-takim-son-16ya-kalamadi-1111258141.html",
    "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html",
    "https://anlatilaninotesi.com.tr/20261225/meteoroloji-uzmani-gun-verdi-soguk-hava-ve-kar-yagisi-kapida-1111258475.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/kiliste-duyulan-patlama-sesinin-nedeni-belli-oldu-valilikten-aciklama-1111474072.html",
    "https://anlatilaninotesi.com.tr/20270102/istanbulda-aralik-ayinin-zam-sampiyonu-belli-oldu-en-cok-hangi-urunlerin-fiyati-artti-1111474421.html",
    "https://anlatilaninotesi.com.tr/20270102/abd-israil-saldirilarinda-iranin-eski-nukleer-muzakerecisi-ve-guvenlik-yetkilisi-olduruldu-1111474850.html",
-   "https://anlatilaninotesi.com.tr/20270102/turkiye-iran-sinirinda-yogun-hareketlilik-yasandigi-iddiasina-dmmden-aciklama-1111475076.html"
+   "https://anlatilaninotesi.com.tr/20270102/turkiye-iran-sinirinda-yogun-hareketlilik-yasandigi-iddiasina-dmmden-aciklama-1111475076.html",
+   "https://anlatilaninotesi.com.tr/20270102/hakan-fidan-iranli-mevkidasi-arakci-ile-gorustu-1111475754.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "arkadaşına kefil oldu hayatı karardı borç 6 milyona çıktı oğlunun cenazesini alırsın",
-  "küba hamlesi kıvılcımı çaktı sokaklar karıştı washingtona öfke taştı",
   "tofaştan egea sonrası dev yatırım türkiyede iki yeni suv modeli üretilecek",
   "fenerbahçenin eski yıldızı okocha ölümden döndü uçak kazasından kıl payı kurtuldu",
   "4 aylık bebeğin emziğini ağzına bantlamıştı hemşire hakkında karar",
@@ -4466,6 +4464,8 @@
   "türkiyeiran sınırında yoğun hareketlilik yaşandığı iddiasına dmmden açıklama",
   "çinden abdye iran çağrısı derhal durdurun",
   "türkiye iran sınırında algı operasyonu iddialara yalanlama geldi olağandışı durum yok",
-  "sıfır araçta boya hatası gizli ayıp sayıldı mahkemeden emsal karar"
+  "sıfır araçta boya hatası gizli ayıp sayıldı mahkemeden emsal karar",
+  "msb kaynaklarından abdisrail iddialarına yalanlama türk hava sahası açıklaması",
+  "hakan fidan iranlı mevkidaşı arakçi ile görüştü"
  ]
 }
