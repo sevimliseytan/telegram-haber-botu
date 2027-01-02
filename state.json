@@ -892,10 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689506-petrol-fiyatlari-orta-doguda-artan-arz-endiseleriyle-yuzde-5-yukseldi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689507-edirnenin-hayvancilik-gucu-yilda-8-bin-tonu-askin-et-uretiliyor",
-   "https://www.haber7.com/siyaset/haber/3689431-bir-yilda-neler-yasandi-2026nin-tarihi-olaylari-almanak-2026",
-   "https://www.haber7.com/guncel/haber/3688071-bir-yilin-hafizasi-2026da-turkiyede-neler-oldu-almanak-2026",
    "https://www.haber7.com/guncel/haber/3689508-kpss-sarti-yok-msb-50-bin-personel-alacak-iste-basvuru-tarihi-ve-detaylar",
    "https://www.haber7.com/guncel/haber/3689509-msb-50-bin-personel-alacak-uzman-erbas-ve-sozlesmeli-er-basvuru-tarihleri-aciklandi",
    "https://www.haber7.com/guncel/haber/3689510-turk-islam-ulkusunun-mimari-ahmet-arvasi-dualarla-aniliyor",
@@ -1391,7 +1387,11 @@
    "https://www.haber7.com/dini-bilgiler/haber/3689957-hamaneyin-paylasimi-sonrasi-gundem-oldu-nasr-suresinin-anlami-nedir",
    "https://www.haber7.com/guncel/haber/3689958-kayseride-korkunc-olum-12-kattan-dustu",
    "https://www.haber7.com/dunya/haber/3689959-son-dakika-eisenkottan-yeni-aciklama-operasyon-genisletilebilir",
-   "https://www.haber7.com/dini-bilgiler/haber/3689957-oldugu-iddia-ediliyordu-hamaneyden-nasr-suresi-paylasimi-anlami-nedir"
+   "https://www.haber7.com/dini-bilgiler/haber/3689957-oldugu-iddia-ediliyordu-hamaneyden-nasr-suresi-paylasimi-anlami-nedir",
+   "https://www.haber7.com/dunya/haber/3689959-son-dakika-eisenkottan-yeni-aciklama-iran-saldirisi-genisletilebilir",
+   "https://www.haber7.com/dunya/haber/3689960-macrondan-abd-israilin-iran-saldirilarina-tepki",
+   "https://spor.haber7.com/trabzonspor/haber/3689961-richarlison-imzayi-atti-fenerbahce-hakkinda-konustu",
+   "https://www.haber7.com/3sayfa/haber/3689962-mardinde-basibos-kopekler-9-yasindaki-cocuga-saldirdi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/fusun-demirel-kararini-verdi-star-tv-ile-anlasti-130100610300"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/gozler-mebe-cevrildi-yari-yil-tatili-ertelenecek-mi-somestr-tatili-uzatilacak-mi-1111259677.html",
    "https://anlatilaninotesi.com.tr/20261225/ozgur-ozel-kemal-kilicdaroglunun-elini-sikmadi-1111259566.html",
    "https://anlatilaninotesi.com.tr/20261225/koklu-otobus-firmasinin-konkordato-surecinde-yeni-gelisme-mahkeme-kararini-verdi-1111260200.html",
    "https://anlatilaninotesi.com.tr/20261225/arakci-kuzey-guney-koridorunun-gelistirilmesi-icin-calisma-grubu-kurulacak-1111260350.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/iran-devrim-muhafizlari-komutani-vahidi-hamaney-ile-birlikte-suikasta-ugradigi-iddialarini-1111476597.html",
    "https://anlatilaninotesi.com.tr/20270102/rus-uzman-irana-yonelik-saldirilarin-arkasinda-gazze-ve-suriye-pazarligi-var-1111477065.html",
    "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-irandan-kaynaklandigi-one-surulen-tehditlere-iliskin-iddialar-uydurma-1111477585.html",
-   "https://anlatilaninotesi.com.tr/20270102/turk-disislerinden-irana-yonelik-saldirilara-iliskin-aciklama-daha-yikici-bir-savas-ihtimalinden-1111478080.html"
+   "https://anlatilaninotesi.com.tr/20270102/turk-disislerinden-irana-yonelik-saldirilara-iliskin-aciklama-daha-yikici-bir-savas-ihtimalinden-1111478080.html",
+   "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-hukuk-departmani-baskani-musihin-kurallara-dayali-duzen-siyasi-bir-1111478358.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "haydarpaşa garında korkutan yangın",
-  "t129 atak için beklenen imza yeni adresi belli oldu 6 adet için anlaşma sağlandı",
   "kadir inanırın vasiyetinin iptali için açılan davada adı geçen soner arıca dolaylı dahil oldum",
   "son seçimi bilen şirket yeni anket sonuçlarını duyurdu",
   "haydarpaşa garında yangın alevler büyümeden söndürüldü",
@@ -4466,6 +4464,8 @@
   "son dakika eisenkottan yeni açıklama operasyon genişletilebilir",
   "macrondan abdisrailin iran saldırılarına tepki",
   "richarlison imzayı attı fenerbahçe hakkında konuştu",
-  "öldüğü iddia ediliyordu hamaneyden nasr suresi paylaşımı anlamı nedir"
+  "öldüğü iddia ediliyordu hamaneyden nasr suresi paylaşımı anlamı nedir",
+  "mardinde başıboş köpekler 9 yaşındaki çocuğa saldırdı",
+  "rusya dışişleri bakanlığı hukuk departmanı başkanı musihin kurallara dayalı düzen siyasi bir kurgudur"
  ]
 }
