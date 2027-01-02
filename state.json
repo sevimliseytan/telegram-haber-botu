@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3689472-bakan-ciftci-erzurumdaki-faciya-iliskin-kahreden-detaylari-acikladi",
-   "https://www.haber7.com/sanliurfa/3689473-baskan-gulpinardan-yeni-yil-mesaji",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689474-celik-kubbeye-yilin-son-takviyesi-aselsandan-pes-pese-teslimatlar",
    "https://www.haber7.com/antalya/3689475-yer-antalya-genc-hekim-evinde-olu-bulundu",
    "https://www.haber7.com/guncel/haber/3689476-filistin-yuruyusu-oncesinde-istanbulun-simgeleri-kefiye-kusandi",
    "https://spor.haber7.com/fenerbahce/haber/3689477-ismail-kartaldan-fenerbahce-yonetimine-sok-sozler",
@@ -1391,7 +1388,10 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689925-bitcoin-yatirimcisina-cifte-darbe-orta-dogu-gerilimiyle-kayiplar-derinlesti",
    "https://www.haber7.com/guncel/haber/3689926-tusastan-milli-muharip-ucak-kaana-ait-yeni-goruntuler",
    "https://www.haber7.com/dunya/haber/3689927-cinden-abdye-iran-cagrisi-derhal-durdurun",
-   "https://www.haber7.com/guncel/haber/3689900-msb-kaynaklarindan-abd-israil-iddialarina-yalanlama-turk-hava-sahasi-aciklamasi"
+   "https://www.haber7.com/guncel/haber/3689900-msb-kaynaklarindan-abd-israil-iddialarina-yalanlama-turk-hava-sahasi-aciklamasi",
+   "https://www.haber7.com/guncel/haber/3689928-turkiye-iran-sinirinda-algi-operasyonu-iddialara-yalanlama-geldi-olagandisi-durum-yok",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689929-sifir-aracta-boya-hatasi-gizli-ayip-sayildi-mahkemeden-emsal-karar",
+   "https://www.haber7.com/guncel/haber/3689930-bakan-fidandan-iranli-mevkidasiyla-kritik-gorusme-diplomatik-destege-haziriz"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/helin-elveren-teklifleri-kabul-etmiyor-kendimi-yipratmak-istemiyorum-130100608209",
    "https://www.mynet.com/magazin/afra-saracoglu-29-yasini-afrika-da-kutladi-kabile-uyeleri-ile-dans-etti-130100608227",
    "https://www.mynet.com/magazin/prens-4-sezondan-ilk-tanitim-geldi-hasharia-yasiyor-mu-130100608233",
    "https://www.mynet.com/magazin/cem-yilmaz-garajini-acip-araba-koleksiyonunu-gosterdi-serveti-merak-edildi-130100608239",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/1-ocak-cuma-reyting-sonuclari-belli-oldu-hamal-mi-tasacak-bu-deniz-mi-130100610279",
    "https://www.mynet.com/magazin/ibrahim-tatlises-yeni-yasini-sahnede-kutladi-son-hali-gundem-oldu-130100610282",
    "https://www.mynet.com/magazin/uzak-sehir-in-pakize-si-yaren-guldiken-in-son-pozlari-gundemde-cok-guzelsin-130100610288",
-   "https://www.mynet.com/magazin/saba-tumer-in-son-pozlarina-yorum-yagdi-kimse-taniyamadi-130100610291"
+   "https://www.mynet.com/magazin/saba-tumer-in-son-pozlarina-yorum-yagdi-kimse-taniyamadi-130100610291",
+   "https://www.mynet.com/magazin/bakan-ersoy-guzel-sanatlar-alaninda-2026-yilinin-karnesini-acikladi-1-yilda-bin-874-etkinlik-130100610294"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261225/turkiye-kupasinda-65-yil-sonra-bir-ilk-alt-liglerden-hicbir-takim-son-16ya-kalamadi-1111258141.html",
@@ -2967,10 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "tofaştan egea sonrası dev yatırım türkiyede iki yeni suv modeli üretilecek",
-  "fenerbahçenin eski yıldızı okocha ölümden döndü uçak kazasından kıl payı kurtuldu",
-  "4 aylık bebeğin emziğini ağzına bantlamıştı hemşire hakkında karar",
-  "kylian mbappenin sevgilisi ester exposito kimdir 2026 globe soccer awards gecesine damga vurdu",
   "bu kadarı beklenmiyordu hem sevdik hem de korktuk işte 2026 yılında teknoloji",
   "son dakika bakan yumaklıdan önemli açıklamalar",
   "fırsatçılara ticaret bakanlığı freni 2 milyon üründe aykırılık tespit edildi",
@@ -4466,6 +4462,10 @@
   "türkiye iran sınırında algı operasyonu iddialara yalanlama geldi olağandışı durum yok",
   "sıfır araçta boya hatası gizli ayıp sayıldı mahkemeden emsal karar",
   "msb kaynaklarından abdisrail iddialarına yalanlama türk hava sahası açıklaması",
-  "hakan fidan iranlı mevkidaşı arakçi ile görüştü"
+  "hakan fidan iranlı mevkidaşı arakçi ile görüştü",
+  "bakan fidandan iranlı mevkidaşıyla kritik görüşme diplomatik desteğe hazırız",
+  "izmirde polisin üzerine araç sürdü magandaya4 434 bin 622 tl ceza",
+  "bakan gürlekin safımız belli mesajı çıldırttı bir israil bir de onlar rahatsız",
+  "bakan ersoy güzel sanatlar alanında 2026 yılının karnesini açıkladı 1 yılda bin 874 etkinlik"
  ]
 }
