@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689526-muglada-lastik-bottaki-5-duzensiz-gocmen-yakalandi",
    "https://www.haber7.com/guncel/haber/3689525-rojin-kabais-davasinda-flas-gelisme-502-kisiden-kan-ve-dna-ornegi-alindi",
    "https://www.haber7.com/dunya/haber/3689527-cinde-ters-seride-giren-otomobil-yayalara-carpti-5-olu-10larca-yarali",
    "https://ekonomi.haber7.com/ekonomi/haber/3689528-aselsandan-govde-gosterisi-celikkubbeyi-ilmek-ilmek-oruyoruz",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689973-meteorolojiden-firtina-uyarisi-geldi-kuzey-egede-alarm",
    "https://spor.haber7.com/avrupa-ligleri/haber/3689974-ferdi-kadioglu-asist-yapti-6-gollu-duelloda-zirveye-1-adim-daha-yaklastilar",
    "https://www.haber7.com/dunya/haber/3689975-ingiltereden-aciklama-saldirilarda-yer-almadik-ve-desteklemiyoruz",
-   "https://spor.haber7.com/super-lig/haber/3689976-kasimpasanin-yeni-teknik-direktoru-belli-oldu"
+   "https://spor.haber7.com/super-lig/haber/3689976-kasimpasanin-yeni-teknik-direktoru-belli-oldu",
+   "https://spor.haber7.com/trabzonspor/haber/3689977-trabzonspordan-transfer-yalanlamasi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/fusun-demirel-kararini-verdi-star-tv-ile-anlasti-130100610300"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/koklu-otobus-firmasinin-konkordato-surecinde-yeni-gelisme-mahkeme-kararini-verdi-1111260200.html",
    "https://anlatilaninotesi.com.tr/20261225/arakci-kuzey-guney-koridorunun-gelistirilmesi-icin-calisma-grubu-kurulacak-1111260350.html",
    "https://anlatilaninotesi.com.tr/20261225/kremlin-ukraynanin-ihlallerine-ragmen-rusya-ateskese-uymayi-surduruyor-1111260548.html",
    "https://anlatilaninotesi.com.tr/20261225/yaprak-dokumu-ve-calikusu-icin-70-yillik-sure-bitiyor-1-ocakta-kamu-mali-olacaklar-1111260649.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-irandan-kaynaklandigi-one-surulen-tehditlere-iliskin-iddialar-uydurma-1111477585.html",
    "https://anlatilaninotesi.com.tr/20270102/turk-disislerinden-irana-yonelik-saldirilara-iliskin-aciklama-daha-yikici-bir-savas-ihtimalinden-1111478080.html",
    "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-hukuk-departmani-baskani-musihin-kurallara-dayali-duzen-siyasi-bir-1111478358.html",
-   "https://anlatilaninotesi.com.tr/20270102/abd-baskani-trump-irana-yonelik-saldiri-destansi-ofke-operasyonu-kapsamindaki-saldirilardan-daha-1111478738.html"
+   "https://anlatilaninotesi.com.tr/20270102/abd-baskani-trump-irana-yonelik-saldiri-destansi-ofke-operasyonu-kapsamindaki-saldirilardan-daha-1111478738.html",
+   "https://anlatilaninotesi.com.tr/20270102/iran-saldirganlara-hesaplarinin-cok-otesinde-bedel-odetecegiz-1111480376.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "özgür özelden türkiye için yeni şikayet son durağı abd oldu",
-  "arabuluculukta 2027 ücret tarifesi belirlendi",
   "faizler ne zaman düşecek finans devleri açıkladı",
   "yılbaşı haftasında karakuyu yayınlanacak mı 31 aralık için karar verildi",
   "epdk başkanı açıkladı elektrikli araçlara 50 bin noktada hizmet",
@@ -4466,6 +4464,8 @@
   "meteorolojiden fırtına uyarısı geldi kuzey egede alarm",
   "ferdi kadıoğlu asist yaptı 6 gollü düelloda zirveye 1 adım daha yaklaştılar",
   "ingiltereden açıklama saldırılarda yer almadık ve desteklemiyoruz",
-  "kasımpaşanın yeni teknik direktörü belli oldu"
+  "kasımpaşanın yeni teknik direktörü belli oldu",
+  "trabzonspordan transfer yalanlaması",
+  "iran saldırganlara hesaplarının çok ötesinde bedel ödeteceğiz"
  ]
 }
