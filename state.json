@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689494-bankacilik-sektorunun-mevduati-artti",
    "https://www.haber7.com/guncel/haber/3689493-tur-sirketi-olay-yerindeki-muhabirleri-hipotermi-yalaniyla-manipule-etmeye-calismis",
    "https://www.haber7.com/guncel/haber/3689495-ozel-harekat-polisinden-aci-haber-memleketinde-topraga-verildi",
    "https://www.haber7.com/ulkede-bugun/haber/3689496-kirsehirde-ayni-aileden-4-kisi-hayatini-kaybetmisti-cenazede-helallik-krizi",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/ardahan/3689946-ardahan-sicaklik-eksi-269-derece-oldu",
    "https://www.haber7.com/guncel/haber/3689947-kucuk-rananin-olumunde-karar-2-belediye-gorevlisine-6-ay-26sar-gun-hapis",
    "https://www.haber7.com/dunya/haber/3689948-son-dakika-basra-korfezi-ve-umman-denizinde-kirmizi-alarm-iran-1-saat-verdi",
-   "https://www.haber7.com/guncel/haber/3689949-erciyes-kayak-merkezi-yeni-yilin-ilk-gununde-ziyaretci-akinina-ugradi"
+   "https://www.haber7.com/guncel/haber/3689949-erciyes-kayak-merkezi-yeni-yilin-ilk-gununde-ziyaretci-akinina-ugradi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689950-8-banka-emekli-promosyonu-rakamlarini-acikladi-iki-bankada-odeme-30-bin-tlye-cikti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/fusun-demirel-kararini-verdi-star-tv-ile-anlasti-130100610300"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/trump-ukraynaya-nato-uzerinden-patriot-fuzeleri-gonderecegiz-1111259048.html",
    "https://anlatilaninotesi.com.tr/20261225/rusya-ukrayna-ordusu-son-24-saatte-ateskesi-3-bin-210-kez-ihlal-etti-1111259463.html",
    "https://anlatilaninotesi.com.tr/20261225/gozler-mebe-cevrildi-yari-yil-tatili-ertelenecek-mi-somestr-tatili-uzatilacak-mi-1111259677.html",
    "https://anlatilaninotesi.com.tr/20261225/ozgur-ozel-kemal-kilicdaroglunun-elini-sikmadi-1111259566.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/turkiyenin-tahran-buyukelciliginden-irandaki-turk-vatandaslarina-guvenlik-uyarisi-1111475978.html",
    "https://anlatilaninotesi.com.tr/20270102/bahceliden-abd-ve-israilin-irana-yonelik-saldirilarina-tepki-ofkeyle-kalkan-zararla-oturur-1111476383.html",
    "https://anlatilaninotesi.com.tr/20270102/iran-devrim-muhafizlari-komutani-vahidi-hamaney-ile-birlikte-suikasta-ugradigi-iddialarini-1111476597.html",
-   "https://anlatilaninotesi.com.tr/20270102/rus-uzman-irana-yonelik-saldirilarin-arkasinda-gazze-ve-suriye-pazarligi-var-1111477065.html"
+   "https://anlatilaninotesi.com.tr/20270102/rus-uzman-irana-yonelik-saldirilarin-arkasinda-gazze-ve-suriye-pazarligi-var-1111477065.html",
+   "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-irandan-kaynaklandigi-one-surulen-tehditlere-iliskin-iddialar-uydurma-1111477585.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,9 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "kalibaf abd kübaya saldırarak iran karşısındaki yenilgilerini örtbas etmeye çalışıyor",
-  "ak partide 12 görevlendirme hayati yazıcının ekibinde sadece 3 isim kaldı",
-  "maradona ödülü alan arda güler i will never stop inşallah",
   "mardinde acı olay 4 yaşındaki asmin kalp krizi geçirerek hayatını kaybetti",
   "yozgatta trafik kazası 1 ölü 3 yaralı",
   "elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
@@ -4466,6 +4463,9 @@
   "rus uzman irana yönelik saldırıların arkasında gazze ve suriye pazarlığı var",
   "küçük rananın ölümünde karar 2 belediye görevlisine 6 ay 26şar gün hapis",
   "son dakika basra körfezi ve umman denizinde kırmızı alarm iran 1 saat verdi",
-  "erciyes kayak merkezi yeni yılın ilk gününde ziyaretçi akınına uğradı"
+  "erciyes kayak merkezi yeni yılın ilk gününde ziyaretçi akınına uğradı",
+  "8 banka emekli promosyonu rakamlarını açıkladı iki bankada ödeme 30 bin tlye çıktı",
+  "bodrumda feci kaza eve giren otomobilin 18 yaşındaki sürücüsü öldü",
+  "rusya dışişleri bakanlığı irandan kaynaklandığı öne sürülen tehditlere ilişkin iddialar uydurma niteliktedir"
  ]
 }
