@@ -892,11 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://ekonomi.haber7.com/ekonomi/haber/3689447-antalyadaki-dev-avm-8-milyar-liraya-satisa-cikarildi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689448-hazine-ve-maliye-bakanligi-borc-stoku-verilerini-acikladi",
-   "https://www.haber7.com/guncel/haber/3689450-yeni-yila-saatler-kala-81-ilde-harekete-gecildi-bakan-ciftci-duyurdu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689449-rekabet-kurumu-dondurma-sektorune-iliskin-kapsamli-inceleme-raporu-yayimladi",
-   "https://spor.haber7.com/trabzonspor/haber/3689451-trabzonspor-richarlisona-kavusuyor",
    "https://www.haber7.com/gaziantep/3689452-baskan-sahin-2027-her-yonuyle-gaziantepin-yili-olacak",
    "https://www.haber7.com/guncel/haber/3689453-turkiyeyi-yasa-bogan-facia-nasil-gerceklesti-kaza-ani-adim-adim-canlandirildi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689455-turkiyenin-tasimacilik-ihracati-426-milyar-dolara-ulasti-orta-koridorda-yuk-yuzde-22-artti",
@@ -1391,7 +1386,12 @@
    "https://www.haber7.com/guncel/haber/3689900-son-dakika-msbden-abd-israil-iddialarina-yalanlama-gorseller-gercegi-yansitmiyor",
    "https://ekonomi.haber7.com/ekonomi/haber/3689902-mtvde-ilk-taksit-odemeleri-basladi-son-gun-belli-oldu",
    "https://www.haber7.com/3sayfa/haber/3689903-asure-birakmak-icin-girdigi-evde-komsusunu-oldurdu-istenen-ceza-belli-oldu",
-   "https://spor.haber7.com/galatasaray/haber/3689905-baris-alper-yilmazin-ayrilik-ihtimalini-guclendirengelisme-baskan-acikladi"
+   "https://spor.haber7.com/galatasaray/haber/3689905-baris-alper-yilmazin-ayrilik-ihtimalini-guclendirengelisme-baskan-acikladi",
+   "https://www.haber7.com/bursa/3689903-asure-birakmak-icin-girdigi-evde-komsusunu-oldurdu-istenen-ceza-belli-oldu",
+   "https://www.haber7.com/guncel/haber/3689904-erzurumlu-kanaat-onderi-veli-velioglu-vefat-etti",
+   "https://www.haber7.com/dunya/haber/3689907-iran-fuzesinin-israili-vurdugu-an-fox-newsin-canli-yayinina-yansidi",
+   "https://www.haber7.com/dunya/haber/3689906-abdde-yolcu-ucagi-on-inis-takimi-acilmadan-inis-yapti",
+   "https://www.haber7.com/dunya/haber/3689908-kibrista-iran-fuzesi-panigi-gkry-alarma-gecti-agroturda-sirenler-susmadi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-pakize-si-yaren-guldiken-in-son-pozlari-gundemde-cok-guzelsin-130100610288"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/altin-ters-kose-yapti-6-bin-liranin-uzerine-tutundu-1111256931.html",
    "https://anlatilaninotesi.com.tr/20261225/ikinci-el-otomobil-satisinda-sartlar-degisti-6-ay-6-bin-kilometre-sarti-kalkiyor-1111256674.html",
    "https://anlatilaninotesi.com.tr/20261225/trump-gelismis-yapay-zeka-ciplerinin-ihracatini-kisitlayan-tasariyi-imzalayacak-1111257343.html",
    "https://anlatilaninotesi.com.tr/20261225/moskovada-ust-duzey-askere-yonelik-bombali-saldiri-girisimi-onlendi-1111257509.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/yeni-yil-ateskesi-sona-erdi-ukrayna-ordusundan-2-gunde-6-bin-770-ihlal-1111472310.html",
    "https://anlatilaninotesi.com.tr/20270102/trump-harita-paylasti-27-bolgede-159-noktaya-saldiri-duzenlendi-1111472408.html",
    "https://anlatilaninotesi.com.tr/20270102/olduruldugu-iddia-edilen-hamaneyin-hesabindan-paylasim-yapildi-1111473049.html",
-   "https://anlatilaninotesi.com.tr/20270102/atmden-para-gonderenler-dikkat-eft-fast-ve-havale-ucretleri-degisti-1111473278.html"
+   "https://anlatilaninotesi.com.tr/20270102/atmden-para-gonderenler-dikkat-eft-fast-ve-havale-ucretleri-degisti-1111473278.html",
+   "https://anlatilaninotesi.com.tr/20270102/abd-ucaklari-turk-hava-sahasini-kullandi-iddialarina-msb-kaynaklarindan-aciklama-1111473586.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "eğitimde yeni düzenlemeler her okulda olacak",
-  "tekmanda öğrenci servisi ile bir araç çarpıştı 5 yaralı",
   "oyuncak gibi gözüken lazer ışıkları kör edebilir uzman isim uyardı",
   "zirvede kar sahilde güneş antalyada fırtına sonrası deniz keyfi",
   "trumpın saldırı bahanesini istihbarat kaynakları yalanladı",
@@ -4466,6 +4464,8 @@
   "barış alper yılmazın ayrılık ihtimalini güçlendirengelişme başkan açıkladı",
   "erzurumlu kanaat önderi veli velioğlu vefat etti",
   "iran füzesinin israili vurduğu an fox newsin canlı yayınına yansıdı",
-  "abdde yolcu uçağı ön iniş takımı açılmadan iniş yaptı"
+  "abdde yolcu uçağı ön iniş takımı açılmadan iniş yaptı",
+  "kıbrısta iran füzesi paniği gkry alarma geçti ağroturda sirenler susmadı",
+  "abd uçakları türk hava sahasını kullandı iddialarına msb kaynaklarından açıklama"
  ]
 }
