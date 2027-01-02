@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3689496-kirsehirde-ayni-aileden-4-kisi-hayatini-kaybetmisti-cenazede-helallik-krizi",
    "https://www.haber7.com/kirsehir/3689496-kirsehirde-ayni-aileden-4-kisi-hayatini-kaybetmisti-cenazede-helallik-krizi",
    "https://spor.haber7.com/basketbol/haber/3689497-fenerbahce-acikladi-yildiz-oyuncu-3-ay-abdde-oynayip-geri-donecek",
    "https://www.haber7.com/3sayfa/haber/3689499-muglada-supheli-olum-evin-bahcesinde-cansiz-bedeni-bulundu",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689949-erciyes-kayak-merkezi-yeni-yilin-ilk-gununde-ziyaretci-akinina-ugradi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689950-8-banka-emekli-promosyonu-rakamlarini-acikladi-iki-bankada-odeme-30-bin-tlye-cikti",
    "https://www.haber7.com/3sayfa/haber/3689951-bodrumda-feci-kaza-eve-giren-otomobilin-18-yasindaki-surucusu-oldu",
-   "https://www.haber7.com/aydin/3689952-aydinda-seytani-plan-nakliyeci-hamali-is-yalaniyla-kandirdilar"
+   "https://www.haber7.com/aydin/3689952-aydinda-seytani-plan-nakliyeci-hamali-is-yalaniyla-kandirdilar",
+   "https://www.haber7.com/dunya/haber/3689948-son-dakika-korfez-icin-bir-saat-sure-vermisti-arakci-bogazi-kapattik"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/fusun-demirel-kararini-verdi-star-tv-ile-anlasti-130100610300"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/rusya-ukrayna-ordusu-son-24-saatte-ateskesi-3-bin-210-kez-ihlal-etti-1111259463.html",
    "https://anlatilaninotesi.com.tr/20261225/gozler-mebe-cevrildi-yari-yil-tatili-ertelenecek-mi-somestr-tatili-uzatilacak-mi-1111259677.html",
    "https://anlatilaninotesi.com.tr/20261225/ozgur-ozel-kemal-kilicdaroglunun-elini-sikmadi-1111259566.html",
    "https://anlatilaninotesi.com.tr/20261225/koklu-otobus-firmasinin-konkordato-surecinde-yeni-gelisme-mahkeme-kararini-verdi-1111260200.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/bahceliden-abd-ve-israilin-irana-yonelik-saldirilarina-tepki-ofkeyle-kalkan-zararla-oturur-1111476383.html",
    "https://anlatilaninotesi.com.tr/20270102/iran-devrim-muhafizlari-komutani-vahidi-hamaney-ile-birlikte-suikasta-ugradigi-iddialarini-1111476597.html",
    "https://anlatilaninotesi.com.tr/20270102/rus-uzman-irana-yonelik-saldirilarin-arkasinda-gazze-ve-suriye-pazarligi-var-1111477065.html",
-   "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-irandan-kaynaklandigi-one-surulen-tehditlere-iliskin-iddialar-uydurma-1111477585.html"
+   "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-irandan-kaynaklandigi-one-surulen-tehditlere-iliskin-iddialar-uydurma-1111477585.html",
+   "https://anlatilaninotesi.com.tr/20270102/turk-disislerinden-irana-yonelik-saldirilara-iliskin-aciklama-daha-yikici-bir-savas-ihtimalinden-1111478080.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,9 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "yozgatta trafik kazası 1 ölü 3 yaralı",
-  "elektrikli araçlara 50 bin 694 şarj noktası hizmet veriyor",
-  "yapay zekanın 2027de tehdit ettiği 5 meslek listede kim var",
   "istanbul fatihte kafedeki kahve makinesi patladı dükkanda hasar oluştu",
   "yeni kedi türü bulundu 100 yıldır böylesi görülmedi hayrete düşürdü",
   "türk futbolu filistin için tek yürek galataya davet",
@@ -4466,6 +4463,9 @@
   "8 banka emekli promosyonu rakamlarını açıkladı iki bankada ödeme 30 bin tlye çıktı",
   "bodrumda feci kaza eve giren otomobilin 18 yaşındaki sürücüsü öldü",
   "rusya dışişleri bakanlığı irandan kaynaklandığı öne sürülen tehditlere ilişkin iddialar uydurma niteliktedir",
-  "aydında şeytani plan nakliyeci hamalı iş yalanıyla kandırdılar"
+  "aydında şeytani plan nakliyeci hamalı iş yalanıyla kandırdılar",
+  "son dakika körfez için bir saat süre vermişti arakçi boğazı kapattık",
+  "savaş yeniden başladı türkiyeden son dakika açıklaması",
+  "türk dışişlerinden irana yönelik saldırılara ilişkin açıklama daha yıkıcı bir savaş ihtimalinden endişe duyuyoruz"
  ]
 }
