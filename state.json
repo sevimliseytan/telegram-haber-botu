@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/dunya/haber/3689466-hindistanda-bir-koye-cig-dustu-en-az-65-olu",
    "https://ekonomi.haber7.com/ekonomi/haber/3689467-cin-otomobillerine-abd-kapisi-kapandi-trump-yasayi-imzaladi-tarih-2042",
    "https://www.haber7.com/dunya/haber/3689468-hindistanli-emekli-general-sudhakar-jeeden-turkiyeyi-6-ulke-ile-kusatma-cagrisi",
    "https://ekonomi.haber7.com/ekonomi/haber/3685608-cezasi-280-bin-tl-oldu-varsa-bir-an-once-degistirin-bugun-son-gun",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/dunya/haber/3689916-hamaney-hayatta-mi-bakan-arakciden-aciklama",
    "https://www.haber7.com/konya/3689914-konyada-pancar-can-aldi-2-olu-3-agir-yarali",
    "https://spor.haber7.com/trabzonspor/haber/3689917-transfer-iddiasi-vardi-arsenalden-mohamed-salah-aciklamasi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689918-mtv-ilk-taksit-odemesi-basladi"
+   "https://ekonomi.haber7.com/ekonomi/haber/3689918-mtv-ilk-taksit-odemesi-basladi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689919-ramazan-oncesi-kritik-karar-fiyatlar-sabitlendi-zam-yapilmayacak"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/uzak-sehir-in-pakize-si-yaren-guldiken-in-son-pozlari-gundemde-cok-guzelsin-130100610288"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/ikinci-el-otomobil-satisinda-sartlar-degisti-6-ay-6-bin-kilometre-sarti-kalkiyor-1111256674.html",
    "https://anlatilaninotesi.com.tr/20261225/trump-gelismis-yapay-zeka-ciplerinin-ihracatini-kisitlayan-tasariyi-imzalayacak-1111257343.html",
    "https://anlatilaninotesi.com.tr/20261225/moskovada-ust-duzey-askere-yonelik-bombali-saldiri-girisimi-onlendi-1111257509.html",
    "https://anlatilaninotesi.com.tr/20261225/calisma-bakani-acikladi-sgknin-geri-odeme-listesine-66-ilac-daha-eklendi-1111257648.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/trump-harita-paylasti-27-bolgede-159-noktaya-saldiri-duzenlendi-1111472408.html",
    "https://anlatilaninotesi.com.tr/20270102/olduruldugu-iddia-edilen-hamaneyin-hesabindan-paylasim-yapildi-1111473049.html",
    "https://anlatilaninotesi.com.tr/20270102/atmden-para-gonderenler-dikkat-eft-fast-ve-havale-ucretleri-degisti-1111473278.html",
-   "https://anlatilaninotesi.com.tr/20270102/abd-ucaklari-turk-hava-sahasini-kullandi-iddialarina-msb-kaynaklarindan-aciklama-1111473586.html"
+   "https://anlatilaninotesi.com.tr/20270102/abd-ucaklari-turk-hava-sahasini-kullandi-iddialarina-msb-kaynaklarindan-aciklama-1111473586.html",
+   "https://anlatilaninotesi.com.tr/20270102/mtv-odemeleri-basladi-2027-yili-ilk-taksit-odemesi-ne-zaman-sona-erecek-1111473862.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "resmi gazetede yayımlandı hastanelerde yeni dönem kurallar değişti",
-  "lapa lapa kar yağacak kaç gün etkili olacak meteoroloji duyurdu",
   "diyarbakırda insan yüzünü andıran kaya fikir ayrılığına neden oldu",
   "bakanlık duyurdu kritik davanın firari şüphelisi irakta yakalandı türkiyeye getirildi",
   "çorbacıdaki kanlı saldırıda kahreden detay asıl hedef başkalarıymış",
@@ -4466,6 +4464,8 @@
   "konyada pancar can aldı 2 ölü 3 yaralı",
   "hamaney hayatta mı bakan arakçiden açıklama",
   "transfer iddiası vardı arsenalden mohamed salah açıklaması",
-  "mtv ilk taksit ödemesi başladı"
+  "mtv ilk taksit ödemesi başladı",
+  "ramazan öncesi kritik karar fiyatlar sabitlendi zam yapılmayacak",
+  "mtv ödemeleri başladı 2027 yılı ilk taksit ödemesi ne zaman sona erecek"
  ]
 }
