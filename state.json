@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/ulkede-bugun/haber/3689397-izmirde-750-bin-tllik-hesap-kabusu-musteriyi-kacirdilar",
-   "https://spor.haber7.com/trabzonspor/haber/3689401-thomas-reisten-mohamed-salah-itirafi-ondan-ogreniyorum",
-   "https://www.haber7.com/dunya/haber/3689400-trumptan-cin-karari-2042ye-kadar-yasaklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689399-elektrik-ve-dogalgazda-2027-tarifesi-aciklandi-iste-yeni-abonelik-ve-guvence-bedelleri",
    "https://www.haber7.com/guncel/haber/3689403-bayraktar-akinci-tolun-f-ile-hedefe-tam-isabet-sagladi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689404-bitcoin-yilin-son-gununde-gaza-basti",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/van/3689847-vanda-canavar-alarmi-30-koyunu-parcaladi-25-koyun-yarali",
    "https://www.haber7.com/guncel/haber/3689851-yeni-yilin-ilk-gunu-israil-vahsetine-ak-partiden-sert-tepki",
    "https://www.haber7.com/dunya/haber/3689850-iran-operasyonunun-sifresi-haftalardir-gorusuyorlardi",
-   "https://www.haber7.com/dunya/haber/3689852-fecr-iha-operasyonu-nedir-iran-hangi-ulkeleri-ve-abd-uslerini-vurdu"
+   "https://www.haber7.com/dunya/haber/3689852-fecr-iha-operasyonu-nedir-iran-hangi-ulkeleri-ve-abd-uslerini-vurdu",
+   "https://www.haber7.com/guncel/haber/3689851-yeni-yilin-ilk-gunu-israil-saldirilarina-ak-partiden-sert-tepki",
+   "https://spor.haber7.com/besiktas/haber/3689854-fabrizio-romano-acikladi-dusan-vlahovic-besiktastan-ayrilacak-mi",
+   "https://ekonomi.haber7.com/ekonomi/haber/3689855-makas-drift-kirmizi-isik-kurallara-uymayanlarin-cebini-yakacak-ceza"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2967,7 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "öğrenemez dediler kuranı kerim okuyarak ön yargıları yıktı",
   "sagopa kajmerin eski menajerinin evine silahlı saldırı alican parlak ünlü sanatçıyı suçladı",
   "1 lig ekibinin yeni teknik direktörü açıklandı",
   "bakan çiftçiden vatandaşlara uyarı kimlik ve ehliyetleri kontrol edin",
@@ -4466,6 +4465,7 @@
   "iran operasyonunun şifresi haftalardır görüşüyorlardı",
   "fecr iha operasyonu nedir iran hangi ülkeleri ve abd üslerini vurdu",
   "fabrizio romano açıkladı dusan vlahovic beşiktaştan ayrılacak mı",
-  "iran cumhurbaşkanı pezeşkiyan saldırılar önceki girişimler gibi başarısız olacak"
+  "iran cumhurbaşkanı pezeşkiyan saldırılar önceki girişimler gibi başarısız olacak",
+  "makas drift kırmızı ışık kurallara uymayanların cebini yakacak ceza"
  ]
 }
