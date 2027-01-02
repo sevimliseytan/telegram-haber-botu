@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689526-muglada-lastik-bottaki-45-duzensiz-gocmen-yakalandi",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689531-abdde-issizlik-maasi-basvurulari-artti",
    "https://www.haber7.com/guncel/haber/3689532-baykardan-2026-ozeti-bir-gun-olsun-geri-durmadik",
    "https://ekonomi.haber7.com/ekonomi/haber/3689474-aselsandan-govde-gosterisi-celikkubbeyi-ilmek-ilmek-oruyoruz",
    "https://www.haber7.com/teknoloji/haber/3689533-celik-kubbeye-yilin-son-takviyesi-aselsandan-pes-pese-teslimatlar",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/fenerbahce/haber/3689979-fenerbahcede-super-kupa-oncesi-transfer-aciklamasi-emre-belozoglu-onceligi-acikladi",
    "https://spor.haber7.com/galatasaray/haber/3689980-galatasaraya-barcelonadan-genc-yildiz",
    "https://www.haber7.com/dunya/haber/3689965-trumptan-irana-acik-mesaj-tam-zafer-kazanana-kadar-durmayacagiz",
-   "https://www.haber7.com/dunya/haber/3689981-iranin-fuzesinde-flas-detay-made-in-usa-yazisi-dikkat-cekti"
+   "https://www.haber7.com/dunya/haber/3689981-iranin-fuzesinde-flas-detay-made-in-usa-yazisi-dikkat-cekti",
+   "https://www.haber7.com/guncel/haber/3689982-2026da-sanat-dolu-bir-yil-turkiyenin-kultur-ve-sanat-bilancosu-aciklandi",
+   "https://www.haber7.com/guncel/haber/3689983-mericten-hazara-guvenlik-diplomasisi-bakan-ciftciden-9-ulkeye-10-resmi-ziyaret"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/fusun-demirel-kararini-verdi-star-tv-ile-anlasti-130100610300"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/arakci-kuzey-guney-koridorunun-gelistirilmesi-icin-calisma-grubu-kurulacak-1111260350.html",
    "https://anlatilaninotesi.com.tr/20261225/kremlin-ukraynanin-ihlallerine-ragmen-rusya-ateskese-uymayi-surduruyor-1111260548.html",
    "https://anlatilaninotesi.com.tr/20261225/yaprak-dokumu-ve-calikusu-icin-70-yillik-sure-bitiyor-1-ocakta-kamu-mali-olacaklar-1111260649.html",
    "https://anlatilaninotesi.com.tr/20261225/abdde-kis-firtinasi-ulasimi-vurdu-7-bin-600den-fazla-ucus-ertelendi-700den-fazlasi-iptal-edildi-1111260920.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/turk-disislerinden-irana-yonelik-saldirilara-iliskin-aciklama-daha-yikici-bir-savas-ihtimalinden-1111478080.html",
    "https://anlatilaninotesi.com.tr/20270102/rusya-disisleri-bakanligi-hukuk-departmani-baskani-musihin-kurallara-dayali-duzen-siyasi-bir-1111478358.html",
    "https://anlatilaninotesi.com.tr/20270102/abd-baskani-trump-irana-yonelik-saldiri-destansi-ofke-operasyonu-kapsamindaki-saldirilardan-daha-1111478738.html",
-   "https://anlatilaninotesi.com.tr/20270102/iran-saldirganlara-hesaplarinin-cok-otesinde-bedel-odetecegiz-1111480376.html"
+   "https://anlatilaninotesi.com.tr/20270102/iran-saldirganlara-hesaplarinin-cok-otesinde-bedel-odetecegiz-1111480376.html",
+   "https://anlatilaninotesi.com.tr/20270102/trump-yonetiminin-ust-duzey-isimlerinden-iran-aciklamasi-artik-bombalarla-muzakere-ediyoruz-1111480865.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "çok sayıda kadın ifade verdi murat ongun hakkında fuhuş suçlaması",
-  "gedson fernandes yeşil ışığı yaktı adım adım süper lig devine",
   "milyonları ilgilendiren değişim yüzde 30 zam geliyor",
   "yunanistanı karıştıran üniforma askerimiz türk kumaşı giyecek",
   "karnında şişlikle yaşıyordu gerçek ameliyatta ortaya çıktı",
@@ -4466,6 +4464,8 @@
   "trumptan irana açık mesaj tam zafer kazanana kadar durmayacağız",
   "iranın füzesinde flaş detay made in usa yazısı gündeme oturdu",
   "iranın füzesinde flaş detay made in usa yazısı dikkat çekti",
-  "2026da sanat dolu bir yıl türkiyenin kültür ve sanat bilançosu açıklandı"
+  "2026da sanat dolu bir yıl türkiyenin kültür ve sanat bilançosu açıklandı",
+  "meriçten hazara güvenlik diplomasisi bakan çiftçiden 9 ülkeye 10 resmi ziyaret",
+  "trump yönetiminin üst düzey isimlerinden iran açıklaması artık bombalarla müzakere ediyoruz"
  ]
 }
