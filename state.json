@@ -892,8 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3689524-haber-alinamayan-3-cocuk-babasi-bahcede-olu-bulundu",
-   "https://www.haber7.com/otomobil/haber/3689523-schumacherin-sel-hasarli-bugatti-eb110u-satisa-cikiyor",
    "https://www.haber7.com/guncel/haber/3689526-muglada-lastik-bottaki-5-duzensiz-gocmen-yakalandi",
    "https://www.haber7.com/guncel/haber/3689525-rojin-kabais-davasinda-flas-gelisme-502-kisiden-kan-ve-dna-ornegi-alindi",
    "https://www.haber7.com/dunya/haber/3689527-cinde-ters-seride-giren-otomobil-yayalara-carpti-5-olu-10larca-yarali",
@@ -1391,7 +1389,9 @@
    "https://spor.haber7.com/galatasaray/haber/3689969-galatasarayda-konyaspor-mesaisi-devam-ediyor",
    "https://spor.haber7.com/dunya-ligleri/haber/3689972-savas-suudi-arabistani-etkiledi-2-mac-tedbiren-ertelendi",
    "https://www.haber7.com/guncel/haber/3689973-meteorolojiden-firtina-uyarisi-geldi-kuzey-egede-alarm",
-   "https://spor.haber7.com/avrupa-ligleri/haber/3689974-ferdi-kadioglu-asist-yapti-6-gollu-duelloda-zirveye-1-adim-daha-yaklastilar"
+   "https://spor.haber7.com/avrupa-ligleri/haber/3689974-ferdi-kadioglu-asist-yapti-6-gollu-duelloda-zirveye-1-adim-daha-yaklastilar",
+   "https://www.haber7.com/dunya/haber/3689975-ingiltereden-aciklama-saldirilarda-yer-almadik-ve-desteklemiyoruz",
+   "https://spor.haber7.com/super-lig/haber/3689976-kasimpasanin-yeni-teknik-direktoru-belli-oldu"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2967,7 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "borsada anlaşma ve geri alım rüzgarı bir günde ibre tersine döndü",
   "özgür özelden türkiye için yeni şikayet son durağı abd oldu",
   "arabuluculukta 2027 ücret tarifesi belirlendi",
   "faizler ne zaman düşecek finans devleri açıkladı",
@@ -4466,6 +4465,7 @@
   "savaş suudi arabistanı etkiledi 2 maç tedbiren ertelendi",
   "meteorolojiden fırtına uyarısı geldi kuzey egede alarm",
   "ferdi kadıoğlu asist yaptı 6 gollü düelloda zirveye 1 adım daha yaklaştılar",
-  "ingiltereden açıklama saldırılarda yer almadık ve desteklemiyoruz"
+  "ingiltereden açıklama saldırılarda yer almadık ve desteklemiyoruz",
+  "kasımpaşanın yeni teknik direktörü belli oldu"
  ]
 }
