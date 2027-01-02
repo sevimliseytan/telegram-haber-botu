@@ -892,9 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/guncel/haber/3689422-canli-yayinda-mustafa-surprizi-milyonlari-ekran-basina-kilitleyen-o-anlar",
-   "https://www.haber7.com/dunya/haber/3689423-ekvadorda-facia-askeri-ucak-yerlesim-yerine-dustu",
-   "https://ekonomi.haber7.com/ekonomi/haber/3689424-yilbasi-tatilinde-oteller-doldu-turkiye-genelinde-doluluk-orani-yuzde-90i-asti",
    "https://www.haber7.com/guncel/haber/3689425-erzurumdaki-faciada-takograf-kayitlari-ortaya-cikti-meger-otobusu-kullanan-baskasiymis",
    "https://www.haber7.com/dunya/haber/3689426-ogretmen-cete-lideri-cikti-hapse-atildi",
    "https://www.haber7.com/dunya/haber/3689427-nihai-rapor-yayimlandi-epstein-ciftliginde-korkunc-detaylar",
@@ -1391,7 +1388,10 @@
    "https://www.haber7.com/dunya/haber/3689873-cinden-abdyi-kizdiracak-kuba-karari",
    "https://www.haber7.com/guncel/haber/3689874-tartistigi-sevgilisini-bogan-kadin-tutuklandi",
    "https://ekonomi.haber7.com/ekonomi/haber/3689875-engelli-ve-eski-hukumlulere-139-milyon-liralik-destek-iskurdan-iki-ayda-dev-kaynak",
-   "https://www.haber7.com/dunya/haber/3689876-abdde-gizli-rapor-acildi-iran-saldirisina-gerekce-gosterildi-suikast-iddiasi"
+   "https://www.haber7.com/dunya/haber/3689876-abdde-gizli-rapor-acildi-iran-saldirisina-gerekce-gosterildi-suikast-iddiasi",
+   "https://www.haber7.com/guncel/haber/3689877-atv-duvara-carpti-1i-cocuk-2-olu",
+   "https://spor.haber7.com/galatasaray/haber/3689878-carlos-cuesta-galatasaraya-dondu",
+   "https://www.haber7.com/guncel/haber/3689879-okul-bahcesinde-facia-36-gun-sonra-hayatini-kaybetti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2260,7 +2260,6 @@
    "https://www.mynet.com/magazin/buse-varol-gelin-evi-nden-ayrildi-yerine-songul-karli-geldi-130100610273"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
-   "https://anlatilaninotesi.com.tr/20261225/meteorolojiden-12-ile-sari-kod-saganak-ve-firtina-alarmi-1111255045.html",
    "https://anlatilaninotesi.com.tr/20261225/kanadada-havalimaninda-iki-dev-ucak-carpisti-1111255785.html",
    "https://anlatilaninotesi.com.tr/20261225/alisveriste-sorun-yasayanlar-dikkat-1-ocakta-sinir-degisiyor-1111255975.html",
    "https://anlatilaninotesi.com.tr/20261225/yuzyilin-bosanmasinda-son-perde-706-milyon-dolar-kime-gitti-1111256184.html",
@@ -2759,7 +2758,8 @@
    "https://anlatilaninotesi.com.tr/20270102/iran-saldirilarinda-kullanilmasiyla-gundeme-gelen-bombalarin-anasi-nedir-1111469154.html",
    "https://anlatilaninotesi.com.tr/20270102/turkiye-dahil-6-ulke-iranda-bulusacakti-buyuk-zirve-oncesi-saldiri-detayi-dikkat-cekti-1111470573.html",
    "https://anlatilaninotesi.com.tr/20270102/iran-cumhurbaskani-pezeskiyan-saldirilar-onceki-girisimler-gibi-basarisiz-olacak-1111471452.html",
-   "https://anlatilaninotesi.com.tr/20270102/memur-ve-emekli-maaslari-ne-kadar-olacak-zam-icin-son-viraj-1111471757.html"
+   "https://anlatilaninotesi.com.tr/20270102/memur-ve-emekli-maaslari-ne-kadar-olacak-zam-icin-son-viraj-1111471757.html",
+   "https://anlatilaninotesi.com.tr/20270102/sifir-otomobilde-gizli-ayip-karari-arac-yenisiyle-degistirilecek-1111472069.html"
   ],
   "http://www.turkiyehaberajansi.com/rss.xml": [
    "https://www.turkiyehaberajansi.com/sehit-polisin-esine-okulda-ogretmenler-gunu-ziyareti/131942/",
@@ -2967,7 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "ak partide 12 görevlendirme hayati yazıcının tüm ekibi değişti",
   "doğuda kar yağışı eğitimi durdurdu hakkaride okullar tatil edildi",
   "verilerinize dikkat edin varlığı doğrulandı yapay zeka bilgisayarınızdan veri topluyor",
   "kayıp olarak aranıyordu 18 gün sonra acı haber",
@@ -4466,6 +4465,7 @@
   "abdde gizli rapor açıldı iran saldırısına gerekçe gösterildi suikast iddiası",
   "atv duvara çarptı 1i çocuk 2 ölü",
   "carlos cuesta galatasaraya döndü",
-  "okul bahçesinde facia 36 gün sonra hayatını kaybetti"
+  "okul bahçesinde facia 36 gün sonra hayatını kaybetti",
+  "sıfır otomobilde gizli ayıp kararı araç yenisiyle değiştirilecek"
  ]
 }
