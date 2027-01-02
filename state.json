@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/seyahat/haber/3689522-antalyada-sahiller-yilin-son-gunu-de-bos-kalmadi-kimi-yuzdu-kimi-guneslendi",
    "https://www.haber7.com/3sayfa/haber/3689524-haber-alinamayan-3-cocuk-babasi-bahcede-olu-bulundu",
    "https://www.haber7.com/otomobil/haber/3689523-schumacherin-sel-hasarli-bugatti-eb110u-satisa-cikiyor",
    "https://www.haber7.com/guncel/haber/3689526-muglada-lastik-bottaki-5-duzensiz-gocmen-yakalandi",
@@ -1391,7 +1390,8 @@
    "https://ekonomi.haber7.com/ekonomi/haber/3689970-almanyada-irana-yonelik-saldirilarin-ardindan-yeni-enerji-fiyati-soku-uyarisi",
    "https://spor.haber7.com/galatasaray/haber/3689969-galatasarayda-konyaspor-mesaisi-devam-ediyor",
    "https://spor.haber7.com/dunya-ligleri/haber/3689972-savas-suudi-arabistani-etkiledi-2-mac-tedbiren-ertelendi",
-   "https://www.haber7.com/guncel/haber/3689973-meteorolojiden-firtina-uyarisi-geldi-kuzey-egede-alarm"
+   "https://www.haber7.com/guncel/haber/3689973-meteorolojiden-firtina-uyarisi-geldi-kuzey-egede-alarm",
+   "https://spor.haber7.com/avrupa-ligleri/haber/3689974-ferdi-kadioglu-asist-yapti-6-gollu-duelloda-zirveye-1-adim-daha-yaklastilar"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "desticiden küba protestolarına tepki katil çin doğu türkistandan defol diyemiyorlar",
-  "karşıyakadan cumhurbaşkanı erdoğana teşekkür",
   "borsada anlaşma ve geri alım rüzgarı bir günde ibre tersine döndü",
   "özgür özelden türkiye için yeni şikayet son durağı abd oldu",
   "arabuluculukta 2027 ücret tarifesi belirlendi",
@@ -4466,6 +4464,8 @@
   "galatasarayda konyaspor mesaisi devam ediyor",
   "abd başkanı trump irana yönelik saldırı destansı öfke operasyonu kapsamındaki saldırılardan daha geniş çaplıydı",
   "savaş suudi arabistanı etkiledi 2 maç tedbiren ertelendi",
-  "meteorolojiden fırtına uyarısı geldi kuzey egede alarm"
+  "meteorolojiden fırtına uyarısı geldi kuzey egede alarm",
+  "ferdi kadıoğlu asist yaptı 6 gollü düelloda zirveye 1 adım daha yaklaştılar",
+  "ingiltereden açıklama saldırılarda yer almadık ve desteklemiyoruz"
  ]
 }
