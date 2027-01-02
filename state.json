@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/3sayfa/haber/3689408-bursada-280-sise-kacak-ve-sahte-icki-ele-gecirildi-4-gozalti",
    "https://www.haber7.com/guncel/haber/3689409-erdogandan-erzurumdaki-feci-kaza-sonrasi-taziye-mesaji",
    "https://www.haber7.com/izmir/3689397-izmirde-750-bin-tllik-hesap-kabusu-musteriyi-kacirdilar",
    "https://www.haber7.com/otomobil/haber/3689410-bombayi-patlatti-surpriz-araba-geliyor-ortunun-altinda-saklaniyor",
@@ -1391,7 +1390,8 @@
    "https://www.haber7.com/guncel/haber/3689858-savasin-seyrini-degistirecek-zirveye-saatler-kala-abd-saldirdi-turkiye-de-katilacakti",
    "https://www.haber7.com/dunya/haber/3689859-bolge-yaniyor-fuzeler-tel-avive-yoneldi-israil-siginaklara-gomuldu",
    "https://www.haber7.com/dunya/haber/3689860-trump-son-kozunu-oynadi-demokratlar-azil-sureci-baslatiyor-zamanlama-dikkat-cekti",
-   "https://www.haber7.com/teknoloji/haber/3689861-iranin-en-olumcul-15-silahi-tekrar-kullanabilir-iste-en-buyuk-kozu"
+   "https://www.haber7.com/teknoloji/haber/3689861-iranin-en-olumcul-15-silahi-tekrar-kullanabilir-iste-en-buyuk-kozu",
+   "https://www.haber7.com/guncel/haber/3689858-dunya-turkiyenin-de-katilacagi-toplantiya-kilitlenmisti-abd-ve-israil-saldiri-baslatti"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/iddiali-sahneleri-gundem-olmustu-rivals-3-sezonuyla-geri-donecek-mi-130100608197",
    "https://www.mynet.com/magazin/unlu-rapci-eypio-15-kilo-verdi-son-hali-ortaya-cikti-130100608203",
    "https://www.mynet.com/magazin/baskalarinin-hayati-10-bolum-2-tanitim-final-yakismadi-130100608206",
    "https://www.mynet.com/magazin/ulkeyi-terk-edip-dubai-ye-yerlesmisti-engin-altan-duzyatan-o-teklife-hayir-diyemedi-130100608215",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/yilmaz-morgul-e-katarli-hayranindan-altin-taki-hediyesi-130100610240",
    "https://www.mynet.com/magazin/sahneye-para-sacildi-hulya-avsar-izin-vermedi-130100610249",
    "https://www.mynet.com/magazin/helin-elveren-in-basrol-olacagi-duyurulmustu-kar-kuresi-filminde-her-sey-sil-bastan-130100610258",
-   "https://www.mynet.com/magazin/ebru-s-ahin-6-derecede-suya-girdi-sosyal-medya-onu-konusuyor-130100610264"
+   "https://www.mynet.com/magazin/ebru-s-ahin-6-derecede-suya-girdi-sosyal-medya-onu-konusuyor-130100610264",
+   "https://www.mynet.com/magazin/guller-ve-gunahlar-bu-aksam-var-mi-yok-mu-guller-ve-gunahlar-48-yeni-bolum-ne-zaman-130100610270"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261225/30-yillik-gizemde-ilk-ipucu-kis-uykusuna-yatan-kadinin-beyni-incelendi-1111254866.html",
@@ -2967,9 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "prof dr uzgel abd venezuelada yaptığını birebir tekrar edemedi küba başka bir hikaye",
-  "imfnin giremediği 13 ülke açıklandı avrupa ve afrikadan ülkeler şaşırttı",
-  "dışişleri bakanı fidan suudi arabistan dışişleri bakanı faysal bin ferhanla görüştü",
   "bakan çiftçiden kimlik kartlarının geçerlilik süresine ilişkin uyarı mesai saatleri 1 saat uzatıldı",
   "kübadan sert açıklama hiçbir zaman vazgeçmeyeceğiz",
   "kübaya saldırı fede eleştiri petrol altın ve dolar için kritik senaryolar",
@@ -4466,6 +4463,9 @@
   "savaşın seyrini değiştirecek zirveye saatler kala abd saldırdı türkiye de katılacaktı",
   "bölge yanıyor füzeler tel avive yöneldi israil sığınaklara gömüldü",
   "trump son kozunu oynadı demokratlar azil süreci başlatıyor zamanlama dikkat çekti",
-  "iranın en ölümcül 15 silahı tekrar kullanabilir işte en büyük kozu"
+  "iranın en ölümcül 15 silahı tekrar kullanabilir işte en büyük kozu",
+  "dünya türkiyenin de katılacağı toplantıya kilitlenmişti abd ve israil saldırı başlattı",
+  "malatyada cemaat canından bezdi seçiyor deniyor alıp gidiyor",
+  "güller ve günahlar bu akşam var mı yok mu güller ve günahlar 48 yeni bölüm ne zaman"
  ]
 }
