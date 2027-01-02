@@ -892,7 +892,6 @@
    "https://www.haber7.com/haber.php?haber_id=3679507"
   ],
   "http://sondakika.haber7.com/sondakika.rss": [
-   "https://www.haber7.com/mugla/3689482-nadir-vaka-doktorlari-bile-soke-etti-mesanesinden-50-tas-cikti-boyutlari-dikkat-cekti",
    "https://ekonomi.haber7.com/ekonomi/haber/3689483-yurt-disinda-yerlesiklerin-hisse-senedi-dibs-ve-ost-stoku",
    "https://spor.haber7.com/basketbol/haber/3689484-omer-faruk-yurtseven-yunan-ekibine-imza-atti",
    "https://spor.haber7.com/spor/haber/3689456-dunyanin-en-degerli-20-futbolcusu-aciklandi-arda-guler-dev-yildizlari-geride-birakti",
@@ -1391,7 +1390,8 @@
    "https://spor.haber7.com/super-lig/haber/3689935-selcuk-inandan-fenerbahce-aciklamasi",
    "https://www.haber7.com/guncel/haber/3689930-son-dakika-bakan-fidandan-pes-pese-kritik-gorusmeler-diplomatik-destege-haziriz",
    "https://ekonomi.haber7.com/ekonomi/haber/3689937-bakan-uraloglu-duyurdu-bolgedeki-hava-trafigi-icin-acil-onlem-alindi",
-   "https://www.haber7.com/dunya/haber/3689939-son-dakikatahran-buyukelciliginden-acil-guvenlik-duyurusu"
+   "https://www.haber7.com/dunya/haber/3689939-son-dakikatahran-buyukelciliginden-acil-guvenlik-duyurusu",
+   "https://www.haber7.com/siyaset/haber/3689938-irana-ilk-darbeyi-neden-meshedden-vurdular-uzman-isim-acikladi"
   ],
   "https://www.ensonhaber.com/rss/gundem.xml": [
    "https://www.ensonhaber.com/donald-trumpin-paylasimlarini-ilk-goruntulemek-isteyenler-para-odeyecek-h1550453",
@@ -1758,7 +1758,6 @@
    "https://www.ensonhaber.com/alti-ustu-istanbuldaki-ziyankar-mahallesi-bakin-neresi-cikti-o-detay-ele-verdi-h1546150"
   ],
   "https://www.mynet.com/magazin/rss": [
-   "https://www.mynet.com/magazin/afra-saracoglu-29-yasini-afrika-da-kutladi-kabile-uyeleri-ile-dans-etti-130100608227",
    "https://www.mynet.com/magazin/prens-4-sezondan-ilk-tanitim-geldi-hasharia-yasiyor-mu-130100608233",
    "https://www.mynet.com/magazin/cem-yilmaz-garajini-acip-araba-koleksiyonunu-gosterdi-serveti-merak-edildi-130100608239",
    "https://www.mynet.com/magazin/yeralti-25-bolumde-sultan-in-hamilelik-haberi-ortaligi-karistirdi-seyirci-ikiye-bolundu-130100608218",
@@ -2257,7 +2256,8 @@
    "https://www.mynet.com/magazin/ibrahim-tatlises-yeni-yasini-sahnede-kutladi-son-hali-gundem-oldu-130100610282",
    "https://www.mynet.com/magazin/uzak-sehir-in-pakize-si-yaren-guldiken-in-son-pozlari-gundemde-cok-guzelsin-130100610288",
    "https://www.mynet.com/magazin/saba-tumer-in-son-pozlarina-yorum-yagdi-kimse-taniyamadi-130100610291",
-   "https://www.mynet.com/magazin/bakan-ersoy-guzel-sanatlar-alaninda-2026-yilinin-karnesini-acikladi-1-yilda-bin-874-etkinlik-130100610294"
+   "https://www.mynet.com/magazin/bakan-ersoy-guzel-sanatlar-alaninda-2026-yilinin-karnesini-acikladi-1-yilda-bin-874-etkinlik-130100610294",
+   "https://www.mynet.com/magazin/gel-konusalim-yayin-akisindan-cikarildi-yerine-bakin-ne-getirildi-130100610297"
   ],
   "https://tr.sputniknews.com/export/rss2/archive/index.xml": [
    "https://anlatilaninotesi.com.tr/20261225/e-ruhsat-ve-iskan-donemi-basliyor-onay-sureci-1-gune-dusecek-1111258335.html",
@@ -2967,8 +2967,6 @@
   ]
  },
  "recent_titles": [
-  "kübaya iha kılıfıyla bombardıman",
-  "4 aylık bebeğin ağzını bantlayan hemşire için karar verildi",
   "adıyamanda 8 kişi karbonmonoksit gazından zehirlendi",
   "turizmden ekonomiye 28 trilyon liralık katkı tüik kritik rakamları açıkladı",
   "kamu konutlarının 2027 aylık kira bedelleri belirlendi",
@@ -4466,6 +4464,8 @@
   "bakan uraloğlu duyurdu bölgedeki hava trafiği için acil önlem alındı",
   "türkiyenin tahran büyükelçiliğinden irandaki türk vatandaşlarına güvenlik uyarısı",
   "son dakika bakan fidandan peş peşe kritik görüşmeler diplomatik desteğe hazırız",
-  "son dakikatahran büyükelçiliğinden acil güvenlik duyurusu"
+  "son dakikatahran büyükelçiliğinden acil güvenlik duyurusu",
+  "irana ilk darbeyi neden meşhedden vurdular uzman isim açıkladı",
+  "gel konuşalım yayın akışından çıkarıldı yerine bakın ne getirildi"
  ]
 }
